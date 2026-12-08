@@ -26,7 +26,7 @@ test.describe("mobile layout", () => {
   test("search opens from the header and domain filter works as a select", async ({ page }) => {
     await page.goto("/concepts/");
     await page.getByLabel("Filter by domain").selectOption("urban-complexity");
-    await expect(page.getByTestId("atlas-count")).toContainText("of 12 concepts in Urban Complexity");
+    await expect(page.getByTestId("atlas-count")).toContainText("of 20 concepts in Urban Complexity");
     await page.getByRole("button", { name: "Search", exact: true }).click();
     await expect(page.getByRole("dialog")).toBeVisible();
   });

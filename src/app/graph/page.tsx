@@ -27,13 +27,14 @@ export default function GraphPage() {
         description={
           <>
             <p>
-              {number(graph.stats.nodes)} nodes and {number(graph.stats.edges)} links, each derived from a row of the source workbook. Nothing here is a newly asserted scientific
-              relationship: a link exists only because a worksheet row states it.
+              {number(graph.stats.nodes)} nodes and {number(graph.stats.edges)} links, each derived from a row of the source workbook or of the editorial supplement. No link is computed from
+              similarity: a link exists only because a recorded row states it.
             </p>
             <p className="mt-2">
               {number(byVerification["direct-workbook"])} links are <strong className="text-ink">direct</strong> (a worksheet column or heading makes the connection).{" "}
-              {number(byVerification["inferred"])} are <strong className="text-ink">inferred</strong>: a person&apos;s exact name appears inside a Concept Originators note, so the person is
-              linked to that concept. Inferred links are drawn dashed and can be switched off. The explorer opens on a local neighbourhood; expand nodes to go further.
+              {number(byVerification["supplement"])} come from the <strong className="text-ink">supplement</strong> (a row of data/supplement states the connection).{" "}
+              {number(byVerification["inferred"])} are <strong className="text-ink">inferred</strong>: a person&apos;s exact name appears inside an originator note, so the person is linked
+              to that concept. Inferred links are drawn dashed and can be switched off. The explorer opens on a local neighbourhood; expand nodes to go further.
             </p>
           </>
         }

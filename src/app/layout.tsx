@@ -31,7 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main" className="flex-1">
             {children}
           </main>
-          <Footer workbook={dataset.workbook} counts={{ concepts: stats.distinctConcepts, domains: stats.domains, researchers: stats.researcherProfiles }} />
+          <Footer workbook={dataset.workbook} counts={{ concepts: stats.distinctConcepts, domains: stats.domains, researchers: stats.researcherProfiles, supplementConcepts: stats.supplement.concepts }} />
           <CommandPalette />
         </SearchProvider>
       </body>

@@ -2,6 +2,12 @@ import { z } from "zod";
 
 /** Zod schemas for the JSON produced by scripts/import_excel.py and scripts/build_graph.py. */
 
+/**
+ * Where a record comes from: the source workbook, or the editorial supplement
+ * in data/supplement/*.csv that extends it.
+ */
+export const sourceSchema = z.enum(["workbook", "supplement"]);
+
 export const provenanceSchema = z.object({
   workbook: z.string(),
   worksheet: z.string(),
@@ -14,11 +20,14 @@ export const referenceSchema = z.object({
   generatedByFormula: z.boolean(),
   status: z.enum(["unchecked", "ok", "redirect", "missing", "disambiguation"]),
   resolvedTitle: z.string().nullish(),
+  /** Absent on workbook references. */
+  source: sourceSchema.optional(),
 });
 
 export const matchLinkSchema = z.object({
-  method: z.enum(["map-match-column", "originator-note-exact-name"]),
-  status: z.enum(["direct", "inferred"]),
+  method: z.enum(["map-match-column", "originator-note-exact-name", "supplement-history-row"]),
+  /** "direct": stated by a workbook row. "supplement": stated by a supplement row. "inferred": exact-name match in an attribution note. */
+  status: z.enum(["direct", "supplement", "inferred"]),
   provenance: z.array(provenanceSchema).min(1),
 });
 
@@ -34,6 +43,7 @@ export const conceptSchema = z.object({
   id: z.string(),
   slug: z.string(),
   name: z.string(),
+  source: sourceSchema,
   sourceOrder: z.number().int(),
   domainIds: z.array(z.string()).min(1),
   researcherIds: z.array(z.string()),
@@ -49,6 +59,7 @@ export const domainSchema = z.object({
   slug: z.string(),
   order: z.number().int(),
   name: z.string(),
+  source: sourceSchema,
   sourceLabel: z.string(),
   conceptIds: z.array(z.string()),
   entryCount: z.number().int(),
@@ -59,8 +70,12 @@ export const researcherSchema = z.object({
   id: z.string(),
   slug: z.string(),
   name: z.string(),
-  /** "profile": a row of the People sheet. "map-figure": named only in Map Originators. */
+  /** "profile": has group, field and key contribution. "map-figure": named only in Map Originators. */
   kind: z.enum(["profile", "map-figure"]),
+  /** Where the person is first recorded. */
+  source: sourceSchema,
+  /** Where the profile fields come from; null for map-only figures. A workbook map figure can carry a supplement profile. */
+  profileSource: sourceSchema.nullable(),
   /** True when the source cell names several people in one string; it is never split. */
   isGroupLabel: z.boolean(),
   group: z.string().nullable(),
@@ -78,6 +93,7 @@ export const researcherSchema = z.object({
 
 export const historySchema = z.object({
   id: z.string(),
+  source: sourceSchema,
   trackId: z.string().nullable(),
   trackLabel: z.string().nullable(),
   mapConcept: z.string().nullable(),
@@ -95,6 +111,7 @@ export const historySchema = z.object({
 
 export const originatorSchema = z.object({
   id: z.string(),
+  source: sourceSchema,
   conceptName: z.string().nullable(),
   conceptId: z.string().nullable(),
   text: z.string().nullable(),
@@ -108,6 +125,7 @@ export const trackSchema = z.object({
   slug: z.string(),
   order: z.number().int(),
   name: z.string(),
+  source: sourceSchema,
   sourceLabel: z.string(),
   contributionIds: z.array(z.string()),
   provenance: z.array(provenanceSchema),
@@ -117,7 +135,14 @@ export const metadataSchema = z.object({
   workbook: z.string(),
   workbookSha256: z.string(),
   worksheets: z.array(z.string()),
+  /** Totals across workbook and supplement. */
   counts: z.record(z.string(), z.number()),
+  workbookCounts: z.record(z.string(), z.number()),
+  supplement: z.object({
+    directory: z.string(),
+    files: z.record(z.string(), z.string()),
+    counts: z.record(z.string(), z.number()),
+  }),
   eras: z.array(z.object({ label: z.string(), sortKey: z.number().nullable(), count: z.number() })),
   researchGroups: z.array(z.string()),
   researchFields: z.array(z.string()),
@@ -151,7 +176,7 @@ export const graphEdgeSchema = z.object({
   type: z.enum(EDGE_TYPES),
   provenance: z.array(provenanceSchema).min(1),
   matchingMethod: z.string(),
-  verificationStatus: z.enum(["direct-workbook", "inferred"]),
+  verificationStatus: z.enum(["direct-workbook", "supplement", "inferred"]),
 });
 
 export const graphSchema = z.looseObject({

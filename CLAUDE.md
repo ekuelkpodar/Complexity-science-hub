@@ -1,11 +1,11 @@
 # Complexity Atlas — project conventions
 
-Static Next.js (App Router) site generated from `Complex Systems.xlsx`. Read `docs/ARCHITECTURE.md` and `docs/DATA_MODEL.md` before structural changes.
+Static Next.js (App Router) site generated from `Complex Systems.xlsx` plus the editorial supplement in `data/supplement/*.csv`. Read `docs/ARCHITECTURE.md` and `docs/DATA_MODEL.md` before structural changes.
 
 ## Commands
 
 ```bash
-npm run data        # workbook → data/processed/*.json + data/reports/* (Python 3, pandas, openpyxl)
+npm run data        # workbook + data/supplement/*.csv → data/processed/*.json + data/reports/* (Python 3, pandas, openpyxl)
 npm run dev         # development server
 npm run lint && npm run typecheck && npm test
 npm run build       # static export to ./out
@@ -16,12 +16,15 @@ npm run test:e2e    # Playwright against ./out — run `npm run build` first
 
 1. **Never modify `Complex Systems.xlsx`.** The pipeline opens it read-only. Edit data by editing the workbook yourself and re-running `npm run data`.
 2. **Never hand-edit `data/processed/*.json`.** They are build artefacts of `scripts/`.
-3. **Do not invent scientific content.** No generated definitions, equations, citations, dates or relationships for workbook entities. A field with no source is omitted or shown with `AwaitingContent`.
+3. **Do not invent scientific content.** No generated definitions, equations, citations, dates or relationships for workbook entities. A field with no source is omitted or shown with `AwaitingContent`. New concepts, people, history rows and attribution notes go only in `data/supplement/*.csv` (added at the owner's request), never into workbook-sourced records.
+   - Supplement records carry `source: "supplement"`, provenance `{ workbook: "data/supplement", worksheet: "<file>.csv", row }` and a visible "Supplement" label (`SourceBadge`). They are unverified pointers, and the UI says so.
+   - The supplement never overrides the workbook: a row whose concept name/slug or person profile already exists is skipped and listed in `import_report.json` (`supplementSkippedRows`). A person named only on the workbook map may gain a supplement profile (`profileSource: "supplement"`) on an identical name.
+   - Supplement Wikipedia links must resolve: run `python3 scripts/check_urls.py`, then fix or blank any that are missing.
 4. **Do not silently correct the source.** Questionable attributions, era labels and dead links are shown as recorded, with a visible note where a check failed.
-5. **Every record keeps provenance** (`workbook`, `worksheet`, `row`). Every graph edge also has `matchingMethod` and `verificationStatus` (`direct-workbook` | `inferred`).
+5. **Every record keeps provenance** (`workbook`, `worksheet`, `row`) and a `source` (`workbook` | `supplement`). Every graph edge also has `matchingMethod` and `verificationStatus` (`direct-workbook` | `supplement` | `inferred`).
 6. **People are merged only on identical names.** Near matches go in `possibleSameAs` and the validation report; multi-person cells (`isGroupLabel`) are never split.
-7. **Era labels are approximate map periods**, never birth, discovery or publication dates. `eraSortKey` exists only to order columns.
-8. **Counts in the UI are computed** from the data (`stats`, `metadata.counts`), never typed in.
+7. **Workbook era labels are approximate map periods**, never birth, discovery or publication dates. Supplement era labels are the approximate decade of the cited work. `eraSortKey` exists only to order columns.
+8. **Counts in the UI are computed** from the data (`stats`, `stats.workbook`, `stats.supplement`, `metadata.counts`), never typed in.
 9. Editorial content (learning paths, simulation text, resources, featured lists) lives in `src/lib/data/{learning,resources,featured}.ts` and `src/lib/simulations/registry.ts`, must reference only concept names that exist (unit-tested), and is labelled editorial in the UI.
 
 ## Architecture decisions

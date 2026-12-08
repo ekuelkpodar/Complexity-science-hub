@@ -33,6 +33,7 @@ const DEFAULT_FOCUS = "concept-emergence";
 const MAX_NODES = 350;
 const DEFAULT_NODE_TYPES: NodeType[] = ["concept", "domain", "researcher", "contribution", "track"];
 const RELATION_PAGE = 8;
+const VERIFICATION_LABEL = { "direct-workbook": "Direct from workbook", supplement: "From supplement", inferred: "Inferred" } as const;
 const NODE_SIZE: Record<NodeType, number> = { domain: 26, concept: 18, track: 22, researcher: 14, contribution: 12, originator: 11, reference: 9 };
 
 function toggled<T>(set: ReadonlySet<T>, value: T): Set<T> {
@@ -392,7 +393,7 @@ export function GraphExplorer() {
           </span>
         </button>
         <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
-          <Badge variant={edge.verificationStatus === "inferred" ? "warn" : "accent"}>{edge.verificationStatus === "inferred" ? "Inferred" : "Direct from workbook"}</Badge>
+          <Badge variant={edge.verificationStatus === "inferred" ? "warn" : edge.verificationStatus === "supplement" ? "teal" : "accent"}>{VERIFICATION_LABEL[edge.verificationStatus]}</Badge>
           <Badge title="Matching method">{edge.matchingMethod}</Badge>
         </div>
         <ProvenanceList items={edge.provenance.slice(0, 4)} className="mt-1.5" />
@@ -573,7 +574,7 @@ export function GraphExplorer() {
                 <span className="font-mono text-accent-2">{describedEdge.type}</span>
                 {" → "}
                 <span className="text-ink">{shortLabel(index.nodes.get(describedEdge.target) ?? { id: "", type: "concept", label: describedEdge.target, href: null })}</span>
-                {` · ${describedEdge.verificationStatus === "inferred" ? "inferred" : "direct from workbook"} · ${describedEdge.matchingMethod}`}
+                {` · ${VERIFICATION_LABEL[describedEdge.verificationStatus].toLowerCase()} · ${describedEdge.matchingMethod}`}
               </>
             ) : (
               "Hover or tap a link to see its relationship type. Double-click a node to expand its neighbours."

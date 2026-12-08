@@ -7,7 +7,7 @@ import { PageHeader, PageShell } from "@/components/layout/page-header";
 import { Badge } from "@/components/ui/badge";
 import { AwaitingContent, Section } from "@/components/ui/card";
 import { PillLinks, SimulationLinks } from "@/components/ui/entity-links";
-import { ProvenanceList, ReferenceLink } from "@/components/ui/provenance";
+import { ProvenanceList, ReferenceLink, SourceBadge, formatProvenance } from "@/components/ui/provenance";
 import {
   concepts,
   conceptsSharingResearchers,
@@ -78,6 +78,12 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
             </li>
           ))}
         </ul>
+        {concept.source === "supplement" ? (
+          <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-muted">
+            <SourceBadge source={concept.source} />
+            This concept is not in the source workbook. It was added from the editorial supplement, and its attribution note has not been independently verified.
+          </p>
+        ) : null}
         <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 font-mono text-xs text-muted">
           <div>
             <dt className="inline">Source entries </dt>
@@ -103,7 +109,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
         <div className="space-y-10">
           <Section id="definition" title="Definition and scientific explanation">
             <AwaitingContent>
-              The source workbook records this concept&apos;s name, domain placement, attribution notes and a reference link, but no definition or explanation. None is shown here rather
+              The {concept.source === "supplement" ? "supplement" : "source workbook"} records this concept&apos;s name, domain placement, attribution notes and a reference link, but no definition or explanation. None is shown here rather
               than generating one.
             </AwaitingContent>
           </Section>
@@ -111,10 +117,14 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
           <Section
             id="origin"
             title="Historical origin"
-            description="Attribution notes as recorded in the workbook's Concept Originators sheet, which describes them as general knowledge rather than content from the source map. Discoveries usually have several contributors; the notes are reproduced without correction or independent verification."
+            description={
+              concept.source === "supplement"
+                ? "Attribution note from the editorial supplement. Discoveries usually have several contributors; the note is a compact pointer to commonly cited originators and has not been independently verified."
+                : "Attribution notes as recorded in the workbook's Concept Originators sheet, which describes them as general knowledge rather than content from the source map. Discoveries usually have several contributors; the notes are reproduced without correction or independent verification."
+            }
           >
             {originatorRecords.length === 0 ? (
-              <AwaitingContent>The workbook has no originator note for this concept.</AwaitingContent>
+              <AwaitingContent>No originator note is recorded for this concept.</AwaitingContent>
             ) : (
               originatorRecords.map((record) => (
                 <div key={record.id} className="rounded-lg border border-line bg-panel p-4">
@@ -140,10 +150,10 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
           <Section
             id="researchers"
             title="Key researchers"
-            description="People linked to this concept by the workbook. “Direct” links come from a Map Originators row; “inferred” links mean the person's exact name appears in the originator note above."
+            description="People linked to this concept. “Direct” links come from a workbook Map Originators row, “supplement” links from a supplement history row; “inferred” links mean the person's exact name appears in the originator note above."
           >
             {concept.researcherLinks.length === 0 ? (
-              <p className="text-sm text-muted">The workbook links no named people to this concept.</p>
+              <p className="text-sm text-muted">No named people are linked to this concept.</p>
             ) : (
               <ul className="grid gap-3 sm:grid-cols-2">
                 {pick(researcherById, concept.researcherIds).map((r) => {
@@ -157,7 +167,9 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
                       <ul className="mt-2 space-y-1.5">
                         {links.map((l) => (
                           <li key={l.method} className="flex flex-wrap items-center gap-1.5 text-xs text-muted">
-                            <Badge variant={l.status === "direct" ? "accent" : "warn"}>{l.status === "direct" ? "Direct" : "Inferred"}</Badge>
+                            <Badge variant={l.status === "direct" ? "accent" : l.status === "supplement" ? "teal" : "warn"}>
+                              {l.status === "direct" ? "Direct" : l.status === "supplement" ? "Supplement" : "Inferred"}
+                            </Badge>
                             {LINK_METHOD_LABEL[l.method]}
                           </li>
                         ))}
@@ -186,7 +198,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
             )}
           </Section>
 
-          <Section id="related" title="Related concepts" description="Derived only from structure present in the workbook; no semantic similarity is computed or assumed.">
+          <Section id="related" title="Related concepts" description="Derived only from structure present in the data (shared linked people, shared domain); no semantic similarity is computed or assumed.">
             {sharing.length > 0 ? (
               <div className="mb-5">
                 <h3 className="mb-2 font-sans text-sm font-semibold text-ink">Share a linked researcher</h3>
@@ -202,7 +214,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
                 <div key={d.id} className="mb-4">
                   <h3 className="mb-2 font-sans text-sm font-semibold text-ink">
                     Adjacent in <Link href={`/domains/${d.slug}`} className="text-accent-2 hover:underline">{d.name}</Link>{" "}
-                    <span className="font-normal text-muted">(workbook order)</span>
+                    <span className="font-normal text-muted">(source order)</span>
                   </h3>
                   <div className="flex flex-wrap gap-2">
                     {previous ? (
@@ -227,23 +239,23 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
             </Section>
           ) : null}
 
-          <Section id="sources" title="Workbook source records" description={`Every row of ${dataset.workbook} that this page is built from.`}>
+          <Section id="sources" title="Source records" description={concept.source === "supplement" ? "The supplement row this page is built from." : `Every row of ${dataset.workbook} that this page is built from.`}>
             <div className="overflow-x-auto rounded-lg border border-line">
               <table className="w-full min-w-[640px] text-left text-sm">
                 <caption className="sr-only">Source rows for {concept.name}</caption>
                 <thead className="bg-panel font-mono text-[0.68rem] uppercase tracking-widest text-muted">
                   <tr>
-                    <th scope="col" className="px-3 py-2">Sheet · row</th>
+                    <th scope="col" className="px-3 py-2">Source · row</th>
                     <th scope="col" className="px-3 py-2">Domain heading</th>
-                    <th scope="col" className="px-3 py-2">Map-linked researchers (col C)</th>
-                    <th scope="col" className="px-3 py-2">Originator notes (col D)</th>
+                    <th scope="col" className="px-3 py-2">Map-linked researchers</th>
+                    <th scope="col" className="px-3 py-2">Originator notes</th>
                   </tr>
                 </thead>
                 <tbody>
                   {concept.sourceEntries.map((e) => (
-                    <tr key={e.row} className="border-t border-line align-top">
+                    <tr key={`${e.worksheet}-${e.row}`} className="border-t border-line align-top">
                       <td className="whitespace-nowrap px-3 py-2 font-mono text-xs text-ink">
-                        {e.worksheet} · {e.row}
+                        {formatProvenance(e)}
                       </td>
                       <td className="px-3 py-2 text-muted">{domainById.get(e.domainId)?.sourceLabel}</td>
                       <td className="px-3 py-2 text-muted">{e.mapLinkedResearchers ?? "—"}</td>
@@ -271,11 +283,12 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
             </div>
             {unresolved || concept.references.length === 0 ? (
               <p className="mt-4 border-t border-line pt-3 text-xs leading-relaxed text-muted">
-                The workbook link did not resolve to an article when checked. It is shown unchanged. As an alternative, you can{" "}
+                {concept.references.length === 0 ? "No article link is recorded for this concept." : "The recorded link did not resolve to an article when checked. It is shown unchanged."} As an
+                alternative, you can{" "}
                 <a href={wikipediaSearchUrl(concept.name)} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
                   search Wikipedia for “{concept.name}”
                 </a>{" "}
-                (link generated by this site, not from the workbook).
+                (link generated by this site, not from the source data).
               </p>
             ) : null}
           </div>
@@ -287,7 +300,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
               <li>Real-world applications</li>
               <li>Peer-reviewed scientific references</li>
             </ul>
-            <p className="mt-3 text-xs leading-relaxed text-muted">These fields are not in the source workbook and are left empty until verified content is added.</p>
+            <p className="mt-3 text-xs leading-relaxed text-muted">These fields are not in the source data and are left empty until verified content is added.</p>
           </div>
           {primaryDomain ? (
             <Link href={`/concepts?domain=${primaryDomain.slug}`} className="block rounded-lg border border-line bg-panel p-4 text-sm text-muted hover:border-accent/60 hover:text-ink">

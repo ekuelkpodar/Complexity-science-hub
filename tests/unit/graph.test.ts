@@ -28,7 +28,7 @@ describe("graph index", () => {
       expect(index.nodes.has(edge.source), edge.id).toBe(true);
       expect(index.nodes.has(edge.target), edge.id).toBe(true);
       expect(edge.provenance.length, edge.id).toBeGreaterThan(0);
-      expect(["direct-workbook", "inferred"]).toContain(edge.verificationStatus);
+      expect(["direct-workbook", "supplement", "inferred"]).toContain(edge.verificationStatus);
       expect(edge.matchingMethod.length).toBeGreaterThan(0);
     }
   });
@@ -70,7 +70,7 @@ describe("neighborhood", () => {
     for (const id of noBelongs.edgeIds) expect(index.edges.get(id)!.type).not.toBe("BELONGS_TO");
     expect([...noBelongs.nodeIds].some((id) => index.nodes.get(id)!.type === "domain")).toBe(false);
     const direct = neighborhood(index, [SEED], 2, filters({ includeInferred: false }));
-    for (const id of direct.edgeIds) expect(index.edges.get(id)!.verificationStatus).toBe("direct-workbook");
+    for (const id of direct.edgeIds) expect(index.edges.get(id)!.verificationStatus).not.toBe("inferred");
   });
 
   it("flags truncation when the node cap is reached", () => {

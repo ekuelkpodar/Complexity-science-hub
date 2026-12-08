@@ -19,9 +19,10 @@ export default function OriginatorsPage() {
         crumbs={[{ label: "Originators" }]}
         description={
           <>
-            {stats.originatorRecords} records from the workbook&apos;s Concept Originators sheet, whose own column heading describes them as “general knowledge, not from the map”. Most
-            ideas in science have several contributors, and many notes list more than one. The text is reproduced as written and has not been independently verified. Names shown as links
-            are exact matches to a person elsewhere in the workbook.
+            {stats.originatorRecords} attribution records: {stats.workbook.originatorRecords} from the workbook&apos;s Concept Originators sheet, whose own column heading describes them
+            as “general knowledge, not from the map”, and {stats.supplement.originatorRecords} from the editorial supplement, labelled as such. Most ideas in science have several
+            contributors, and many notes list more than one. The text is reproduced as written and has not been independently verified. Names shown as links are exact matches to a person
+            elsewhere in the atlas.
           </>
         }
       />
@@ -29,6 +30,7 @@ export default function OriginatorsPage() {
         <OriginatorExplorer
           records={originators.map((o) => ({
             id: o.id,
+            source: o.source,
             conceptName: o.conceptName,
             conceptSlug: o.conceptId ? (conceptById.get(o.conceptId)?.slug ?? null) : null,
             text: o.text,

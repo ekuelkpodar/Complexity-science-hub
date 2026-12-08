@@ -69,10 +69,11 @@ describe("processed dataset", () => {
   });
 
   it("keeps provenance on every record", () => {
-    expect(concepts.every((c) => c.sourceEntries.every((e) => e.worksheet === "Sheet1" && e.row > 0))).toBe(true);
-    expect(history.every((h) => h.provenance[0]?.worksheet === "Map Originators")).toBe(true);
-    expect(originators.every((o) => o.provenance[0]?.worksheet === "Concept Originators")).toBe(true);
-    expect(profiledResearchers.every((r) => r.provenance.some((p) => p.worksheet === "People"))).toBe(true);
+    const wb = <T extends { source: string }>(list: T[]) => list.filter((x) => x.source === "workbook");
+    expect(wb(concepts).every((c) => c.sourceEntries.every((e) => e.worksheet === "Sheet1" && e.row > 0))).toBe(true);
+    expect(wb(history).every((h) => h.provenance[0]?.worksheet === "Map Originators")).toBe(true);
+    expect(wb(originators).every((o) => o.provenance[0]?.worksheet === "Concept Originators")).toBe(true);
+    expect(researchers.filter((r) => r.profileSource === "workbook").every((r) => r.provenance.some((p) => p.worksheet === "People"))).toBe(true);
   });
 
   it("does not merge similarly named people", () => {
@@ -105,6 +106,69 @@ describe("processed dataset", () => {
   it("exposes headline statistics computed from the data", () => {
     expect(stats.distinctConcepts).toBe(concepts.length);
     expect(stats.researcherProfiles + stats.mapOnlyFigures).toBe(researchers.length);
+  });
+});
+
+describe("supplement", () => {
+  const SUPPLEMENT = "data/supplement";
+
+  it("leaves every workbook record in place", () => {
+    expect(concepts.filter((c) => c.source === "workbook").length).toBe(metadata.workbookCounts.distinctConcepts);
+    expect(domains.filter((d) => d.source === "workbook").length).toBe(metadata.workbookCounts.domains);
+    expect(history.filter((h) => h.source === "workbook").length).toBe(metadata.workbookCounts.historicalContributions);
+    expect(originators.filter((o) => o.source === "workbook").length).toBe(metadata.workbookCounts.originatorRecords);
+    expect(researchers.filter((r) => r.profileSource === "workbook").length).toBe(metadata.workbookCounts.researcherProfiles);
+    // Workbook concepts keep their order ahead of every supplement concept.
+    const firstSupplement = concepts.findIndex((c) => c.source === "supplement");
+    expect(concepts.slice(firstSupplement).every((c) => c.source === "supplement")).toBe(true);
+    expect(domains.slice(0, metadata.workbookCounts.domains).every((d) => d.source === "workbook")).toBe(true);
+  });
+
+  it("adds records and counts them from the data", () => {
+    expect(stats.supplement.concepts).toBe(metadata.supplement.counts.concepts);
+    expect(stats.supplement.researcherProfiles).toBe(metadata.supplement.counts.researcherProfiles);
+    expect(stats.supplement.historicalContributions).toBe(metadata.supplement.counts.historicalContributions);
+    expect(stats.supplement.concepts).toBeGreaterThan(0);
+    expect(stats.workbook.concepts + stats.supplement.concepts).toBe(concepts.length);
+    expect(metadata.supplement.counts.skippedRows).toBe(0);
+  });
+
+  it("marks every supplement record with supplement provenance and never a workbook row", () => {
+    for (const c of concepts.filter((x) => x.source === "supplement")) {
+      expect(c.sourceEntries.every((e) => e.workbook === SUPPLEMENT && e.worksheet === "concepts.csv")).toBe(true);
+      expect(c.references.every((r) => r.source === "supplement" && !r.generatedByFormula)).toBe(true);
+    }
+    for (const h of history.filter((x) => x.source === "supplement")) expect(h.provenance[0]?.workbook).toBe(SUPPLEMENT);
+    for (const o of originators.filter((x) => x.source === "supplement")) expect(o.provenance[0]?.workbook).toBe(SUPPLEMENT);
+    for (const r of researchers.filter((x) => x.source === "supplement")) expect(r.provenance.every((p) => p.workbook === SUPPLEMENT)).toBe(true);
+    for (const c of concepts.filter((x) => x.source === "workbook")) expect(c.sourceEntries.every((e) => e.workbook !== SUPPLEMENT)).toBe(true);
+  });
+
+  it("gives workbook map figures a supplement profile only on an identical name, keeping their map rows", () => {
+    const poincare = researcherById.get("person-henri-poincare")!;
+    expect(poincare.source).toBe("workbook");
+    expect(poincare.profileSource).toBe("supplement");
+    expect(poincare.kind).toBe("profile");
+    expect(poincare.provenance.some((p) => p.worksheet === "Map Originators")).toBe(true);
+    expect(poincare.provenance.some((p) => p.workbook === SUPPLEMENT)).toBe(true);
+    // A workbook People profile is never overwritten.
+    const cowan = researcherById.get("person-george-cowan")!;
+    expect(cowan.profileSource).toBe("workbook");
+    expect(cowan.contribution).toBe("Founded the Santa Fe Institute in 1984");
+  });
+
+  it("links supplement history rows to existing concepts and profiled people only", () => {
+    for (const h of history.filter((x) => x.source === "supplement")) {
+      if (h.matchingConceptName) expect(h.conceptId, h.matchingConceptName).not.toBeNull();
+      expect(h.researcherId && researcherById.get(h.researcherId)?.kind, h.originatorName ?? "").toBe("profile");
+    }
+    const linkStatuses = new Set(researchers.flatMap((r) => r.conceptLinks.filter((l) => l.method === "supplement-history-row").map((l) => l.status)));
+    expect([...linkStatuses]).toEqual(["supplement"]);
+  });
+
+  it("drops no supplement Wikipedia link that was checked as missing", () => {
+    const bad = concepts.filter((c) => c.source === "supplement").flatMap((c) => c.references).filter((r) => r.status === "missing" || r.status === "disambiguation");
+    expect(bad.map((r) => r.url)).toEqual([]);
   });
 });
 

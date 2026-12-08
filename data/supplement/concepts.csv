@@ -1,0 +1,463 @@
+domain,concept,wikipedia_url,originators
+Foundations of Complex Systems,Synergetics,https://en.wikipedia.org/wiki/Synergetics_(Haken),"Hermann Haken (1969; Synergetics: An Introduction, 1977)"
+Foundations of Complex Systems,Tektology,https://en.wikipedia.org/wiki/Tektology,Alexander Bogdanov (1912–1917)
+Foundations of Complex Systems,Holism,https://en.wikipedia.org/wiki/Holism,"Jan Smuts (Holism and Evolution, 1926)"
+Foundations of Complex Systems,Equifinality,https://en.wikipedia.org/wiki/Equifinality,"Hans Driesch; Ludwig von Bertalanffy (open systems, 1950)"
+Foundations of Complex Systems,Open Systems,https://en.wikipedia.org/wiki/Open_system_(systems_theory),Ludwig von Bertalanffy (1950)
+Foundations of Complex Systems,Living Systems Theory,https://en.wikipedia.org/wiki/Living_systems,"James Grier Miller (Living Systems, 1978)"
+Foundations of Complex Systems,Degeneracy,https://en.wikipedia.org/wiki/Degeneracy_(biology),Gerald Edelman & Joseph Gally (2001)
+Foundations of Complex Systems,Heterarchy,https://en.wikipedia.org/wiki/Heterarchy,Warren McCulloch (1945)
+Foundations of Complex Systems,Teleonomy,https://en.wikipedia.org/wiki/Teleonomy,Colin Pittendrigh (1958)
+Foundations of Complex Systems,Symmetry Breaking,https://en.wikipedia.org/wiki/Symmetry_breaking,"Philip W. Anderson (“More Is Different”, 1972)"
+Foundations of Complex Systems,Self-Similarity,https://en.wikipedia.org/wiki/Self-similarity,Benoit Mandelbrot (1967)
+Foundations of Complex Systems,Scale Invariance,https://en.wikipedia.org/wiki/Scale_invariance,
+Dynamical Systems and Complexity,Logistic Map,https://en.wikipedia.org/wiki/Logistic_map,"Pierre-François Verhulst (logistic equation, 1838); Robert May (1976)"
+Dynamical Systems and Complexity,Lorenz System,https://en.wikipedia.org/wiki/Lorenz_system,Edward Lorenz (1963)
+Dynamical Systems and Complexity,Butterfly Effect,https://en.wikipedia.org/wiki/Butterfly_effect,"Edward Lorenz (1963; lecture title, 1972)"
+Dynamical Systems and Complexity,Period-Doubling Bifurcation,https://en.wikipedia.org/wiki/Period-doubling_bifurcation,"Mitchell Feigenbaum (universality, 1978)"
+Dynamical Systems and Complexity,Feigenbaum Constants,https://en.wikipedia.org/wiki/Feigenbaum_constants,Mitchell Feigenbaum (1975–1978)
+Dynamical Systems and Complexity,Hopf Bifurcation,https://en.wikipedia.org/wiki/Hopf_bifurcation,Henri Poincaré; Aleksandr Andronov (1929); Eberhard Hopf (1942)
+Dynamical Systems and Complexity,Limit Cycles,https://en.wikipedia.org/wiki/Limit_cycle,Henri Poincaré (1880s)
+Dynamical Systems and Complexity,Poincaré Map,https://en.wikipedia.org/wiki/Poincar%C3%A9_map,Henri Poincaré
+Dynamical Systems and Complexity,Phase Space,https://en.wikipedia.org/wiki/Phase_space,"Ludwig Boltzmann, Henri Poincaré and Josiah Willard Gibbs (late 19th century)"
+Dynamical Systems and Complexity,KAM Theory,https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Arnold%E2%80%93Moser_theorem,Andrei Kolmogorov (1954); Jürgen Moser (1962); Vladimir Arnold (1963)
+Dynamical Systems and Complexity,Ergodic Theory,https://en.wikipedia.org/wiki/Ergodic_theory,"Ludwig Boltzmann (ergodic hypothesis); John von Neumann & George Birkhoff (ergodic theorems, 1931–1932)"
+Dynamical Systems and Complexity,Kuramoto Model,https://en.wikipedia.org/wiki/Kuramoto_model,Yoshiki Kuramoto (1975)
+Dynamical Systems and Complexity,Chimera States,,"Yoshiki Kuramoto & Dorjsuren Battogtokh (2002); Daniel Abrams & Steven Strogatz (named, 2004)"
+Dynamical Systems and Complexity,Coupled Map Lattices,https://en.wikipedia.org/wiki/Coupled_map_lattice,Kunihiko Kaneko (1984)
+Dynamical Systems and Complexity,Excitable Media,https://en.wikipedia.org/wiki/Excitable_medium,Norbert Wiener & Arturo Rosenblueth (1946)
+Dynamical Systems and Complexity,Belousov–Zhabotinsky Reaction,https://en.wikipedia.org/wiki/Belousov%E2%80%93Zhabotinsky_reaction,Boris Belousov (1951); Anatol Zhabotinsky (1964)
+Dynamical Systems and Complexity,Reaction–Diffusion Systems,https://en.wikipedia.org/wiki/Reaction%E2%80%93diffusion_system,Alan Turing (1952)
+Dynamical Systems and Complexity,Turing Patterns,https://en.wikipedia.org/wiki/Turing_pattern,"Alan Turing (“The Chemical Basis of Morphogenesis”, 1952)"
+Dynamical Systems and Complexity,Lotka–Volterra Equations,https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations,Alfred Lotka (1925); Vito Volterra (1926)
+Dynamical Systems and Complexity,Intermittency,https://en.wikipedia.org/wiki/Intermittency,Yves Pomeau & Paul Manneville (1980)
+Dynamical Systems and Complexity,Multistability,https://en.wikipedia.org/wiki/Multistability,
+Dynamical Systems and Complexity,Hysteresis,https://en.wikipedia.org/wiki/Hysteresis,"James Alfred Ewing (coined the term, 1880s)"
+Dynamical Systems and Complexity,Stochastic Resonance,https://en.wikipedia.org/wiki/Stochastic_resonance,"Roberto Benzi, Alfonso Sutera & Angelo Vulpiani (1981)"
+Dynamical Systems and Complexity,Three-Body Problem,https://en.wikipedia.org/wiki/Three-body_problem,Isaac Newton (1687); Henri Poincaré (1890)
+Dynamical Systems and Complexity,Hénon Map,https://en.wikipedia.org/wiki/H%C3%A9non_map,Michel Hénon (1976)
+Dynamical Systems and Complexity,Rössler Attractor,https://en.wikipedia.org/wiki/R%C3%B6ssler_attractor,Otto Rössler (1976)
+Dynamical Systems and Complexity,Smale Horseshoe,https://en.wikipedia.org/wiki/Horseshoe_map,Stephen Smale (1960s)
+Dynamical Systems and Complexity,Symbolic Dynamics,https://en.wikipedia.org/wiki/Symbolic_dynamics,Jacques Hadamard (1898); Marston Morse & Gustav Hedlund (1938)
+Network Science,Degree Distribution,https://en.wikipedia.org/wiki/Degree_distribution,
+Network Science,Clustering Coefficient,https://en.wikipedia.org/wiki/Clustering_coefficient,Duncan Watts & Steven Strogatz (1998)
+Network Science,Centrality,https://en.wikipedia.org/wiki/Centrality,Alex Bavelas (1948); Linton Freeman (1979)
+Network Science,Betweenness Centrality,https://en.wikipedia.org/wiki/Betweenness_centrality,Linton Freeman (1977)
+Network Science,PageRank,https://en.wikipedia.org/wiki/PageRank,Larry Page & Sergey Brin (1998)
+Network Science,Erdős–Rényi Model,https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model,Paul Erdős & Alfréd Rényi (1959); Edgar Gilbert (1959)
+Network Science,Watts–Strogatz Model,https://en.wikipedia.org/wiki/Watts%E2%80%93Strogatz_model,Duncan Watts & Steven Strogatz (1998)
+Network Science,Barabási–Albert Model,https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model,Albert-László Barabási & Réka Albert (1999)
+Network Science,Configuration Model,https://en.wikipedia.org/wiki/Configuration_model,Edward Bender & Rodney Canfield (1978); Béla Bollobás (1980); Michael Molloy & Bruce Reed (1995)
+Network Science,Giant Component,https://en.wikipedia.org/wiki/Giant_component,Paul Erdős & Alfréd Rényi (1960)
+Network Science,Assortativity,https://en.wikipedia.org/wiki/Assortativity,Mark Newman (2002)
+Network Science,Rich-Club Phenomenon,https://en.wikipedia.org/wiki/Rich-club_coefficient,Shi Zhou & Raúl Mondragón (2004)
+Network Science,k-Core Decomposition,https://en.wikipedia.org/wiki/Degeneracy_(graph_theory),Stephen Seidman (1983)
+Network Science,Six Degrees of Separation,https://en.wikipedia.org/wiki/Six_degrees_of_separation,Frigyes Karinthy (1929); Stanley Milgram (1967)
+Network Science,Strength of Weak Ties,https://en.wikipedia.org/wiki/Interpersonal_ties,Mark Granovetter (1973)
+Network Science,Bipartite Networks,https://en.wikipedia.org/wiki/Bipartite_graph,
+Network Science,Spatial Networks,https://en.wikipedia.org/wiki/Spatial_network,
+Network Science,SIR Model,https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology,William Kermack & Anderson McKendrick (1927)
+Network Science,Epidemic Threshold,,"Romualdo Pastor-Satorras & Alessandro Vespignani (absence of a threshold in scale-free networks, 2001)"
+Network Science,Link Prediction,https://en.wikipedia.org/wiki/Link_prediction,David Liben-Nowell & Jon Kleinberg (2003)
+Network Science,Louvain Method,https://en.wikipedia.org/wiki/Louvain_method,"Vincent Blondel, Jean-Loup Guillaume, Renaud Lambiotte & Etienne Lefebvre (2008)"
+Network Science,Exponential Random Graph Models,https://en.wikipedia.org/wiki/Exponential_family_random_graph_models,Paul Holland & Samuel Leinhardt (1981); Ove Frank & David Strauss (1986)
+Network Science,Small-World Routing,https://en.wikipedia.org/wiki/Small-world_routing,Jon Kleinberg (2000)
+Network Science,Triadic Closure,https://en.wikipedia.org/wiki/Triadic_closure,Georg Simmel (1908); Mark Granovetter (1973)
+Network Science,Structural Balance,https://en.wikipedia.org/wiki/Balance_theory,Fritz Heider (1946); Dorwin Cartwright & Frank Harary (1956)
+Network Science,Interdependent Networks,https://en.wikipedia.org/wiki/Interdependent_networks,"Sergey Buldyrev, Roni Parshani, Gerald Paul, H. Eugene Stanley & Shlomo Havlin (2010)"
+Information and Complexity,Transfer Entropy,https://en.wikipedia.org/wiki/Transfer_entropy,Thomas Schreiber (2000)
+Information and Complexity,Kullback–Leibler Divergence,https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence,Solomon Kullback & Richard Leibler (1951)
+Information and Complexity,Fisher Information,https://en.wikipedia.org/wiki/Fisher_information,Ronald Fisher (1925)
+Information and Complexity,Channel Capacity,https://en.wikipedia.org/wiki/Channel_capacity,Claude Shannon (1948)
+Information and Complexity,Maxwell's Demon,https://en.wikipedia.org/wiki/Maxwell's_demon,James Clerk Maxwell (1867); Leo Szilard (1929)
+Information and Complexity,Rate–Distortion Theory,https://en.wikipedia.org/wiki/Rate%E2%80%93distortion_theory,"Claude Shannon (1948, 1959)"
+Information and Complexity,Lempel–Ziv Complexity,https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv_complexity,Abraham Lempel & Jacob Ziv (1976)
+Information and Complexity,Solomonoff Induction,https://en.wikipedia.org/wiki/Solomonoff's_theory_of_inductive_inference,Ray Solomonoff (1964)
+Information and Complexity,Granger Causality,https://en.wikipedia.org/wiki/Granger_causality,Clive Granger (1969)
+Information and Complexity,Rényi Entropy,https://en.wikipedia.org/wiki/R%C3%A9nyi_entropy,Alfréd Rényi (1961)
+Information and Complexity,Tsallis Entropy,https://en.wikipedia.org/wiki/Tsallis_entropy,Constantino Tsallis (1988)
+Information and Complexity,Information Geometry,https://en.wikipedia.org/wiki/Information_geometry,C. R. Rao (1945); Shun'ichi Amari (1980s)
+Information and Complexity,Permutation Entropy,,Christoph Bandt & Bernd Pompe (2002)
+Computational Complexity Science,Turing Machine,https://en.wikipedia.org/wiki/Turing_machine,Alan Turing (1936)
+Computational Complexity Science,Universal Turing Machine,https://en.wikipedia.org/wiki/Universal_Turing_machine,Alan Turing (1936)
+Computational Complexity Science,Conway's Game of Life,https://en.wikipedia.org/wiki/Conway's_Game_of_Life,John Conway (1970)
+Computational Complexity Science,Von Neumann Universal Constructor,https://en.wikipedia.org/wiki/Von_Neumann_universal_constructor,John von Neumann (1940s; published 1966)
+Computational Complexity Science,Langton's Ant,https://en.wikipedia.org/wiki/Langton's_ant,Christopher Langton (1986)
+Computational Complexity Science,Boids,https://en.wikipedia.org/wiki/Boids,Craig Reynolds (1986)
+Computational Complexity Science,Schelling Segregation Model,https://en.wikipedia.org/wiki/Schelling's_model_of_segregation,Thomas Schelling (1971)
+Computational Complexity Science,Sugarscape,https://en.wikipedia.org/wiki/Sugarscape,Joshua Epstein & Robert Axtell (1996)
+Computational Complexity Science,Tierra,https://en.wikipedia.org/wiki/Tierra_(computer_simulation),Thomas Ray (1991)
+Computational Complexity Science,Avida,https://en.wikipedia.org/wiki/Avida_(software),"Christoph Adami, C. Titus Brown & Charles Ofria (1993)"
+Computational Complexity Science,Lenia,https://en.wikipedia.org/wiki/Lenia,Bert Wang-Chak Chan (2019)
+Computational Complexity Science,Rule 30,https://en.wikipedia.org/wiki/Rule_30,Stephen Wolfram (1983)
+Computational Complexity Science,NetLogo,https://en.wikipedia.org/wiki/NetLogo,Uri Wilensky (1999)
+Computational Complexity Science,Particle Swarm Optimization,https://en.wikipedia.org/wiki/Particle_swarm_optimization,James Kennedy & Russell Eberhart (1995)
+Computational Complexity Science,Ant Colony Optimization,https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms,Marco Dorigo (1992)
+Computational Complexity Science,Simulated Annealing,https://en.wikipedia.org/wiki/Simulated_annealing,"Scott Kirkpatrick, C. Daniel Gelatt & Mario Vecchi (1983)"
+Computational Complexity Science,Lattice Gas Automata,https://en.wikipedia.org/wiki/Lattice_gas_automaton,"Jean Hardy, Yves Pomeau & Olivier de Pazzis (1973); Uriel Frisch, Brosl Hasslacher & Yves Pomeau (1986)"
+Computational Complexity Science,Random Boolean Networks,https://en.wikipedia.org/wiki/Boolean_network,Stuart Kauffman (1969)
+Computational Complexity Science,L-Systems,https://en.wikipedia.org/wiki/L-system,Aristid Lindenmayer (1968)
+Computational Complexity Science,Open-Ended Evolution,,
+Computational Complexity Science,Metropolis Algorithm,https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm,"Nicholas Metropolis, Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller & Edward Teller (1953); W. K. Hastings (1970)"
+Computational Complexity Science,Gillespie Algorithm,https://en.wikipedia.org/wiki/Gillespie_algorithm,Daniel Gillespie (1976–1977)
+Biological Complexity,Kleiber's Law,https://en.wikipedia.org/wiki/Kleiber's_law,Max Kleiber (1932)
+Biological Complexity,Allometry,https://en.wikipedia.org/wiki/Allometry,Otto Snell (1892); Julian Huxley & Georges Teissier (1936)
+Biological Complexity,Fitness Landscapes,https://en.wikipedia.org/wiki/Fitness_landscape,Sewall Wright (1932)
+Biological Complexity,Canalization,https://en.wikipedia.org/wiki/Canalisation_(genetics),Conrad Waddington (1942)
+Biological Complexity,Red Queen Hypothesis,https://en.wikipedia.org/wiki/Red_Queen_hypothesis,Leigh Van Valen (1973)
+Biological Complexity,Punctuated Equilibrium,https://en.wikipedia.org/wiki/Punctuated_equilibrium,Niles Eldredge & Stephen Jay Gould (1972)
+Biological Complexity,Symbiogenesis,https://en.wikipedia.org/wiki/Symbiogenesis,Konstantin Mereschkowski (1905); Lynn Margulis (1967)
+Biological Complexity,Kin Selection,https://en.wikipedia.org/wiki/Kin_selection,William Hamilton (1964)
+Biological Complexity,Multilevel Selection,https://en.wikipedia.org/wiki/Group_selection,David Sloan Wilson & Elliott Sober (1994)
+Biological Complexity,Quorum Sensing,https://en.wikipedia.org/wiki/Quorum_sensing,"Kenneth Nealson, Terry Platt & J. Woodland Hastings (1970)"
+Biological Complexity,Connectome,https://en.wikipedia.org/wiki/Connectome,"Olaf Sporns, Giulio Tononi & Rolf Kötter (2005); Patric Hagmann (2005)"
+Biological Complexity,Neural Oscillations,https://en.wikipedia.org/wiki/Neural_oscillation,"Hans Berger (electroencephalography, 1924)"
+Biological Complexity,Hodgkin–Huxley Model,https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model,Alan Hodgkin & Andrew Huxley (1952)
+Biological Complexity,Hebbian Learning,https://en.wikipedia.org/wiki/Hebbian_theory,Donald Hebb (1949)
+Biological Complexity,Keystone Species,https://en.wikipedia.org/wiki/Keystone_species,Robert Paine (1969)
+Biological Complexity,Trophic Cascades,https://en.wikipedia.org/wiki/Trophic_cascade,"Nelson Hairston, Frederick Smith & Lawrence Slobodkin (1960); Robert Paine (term, 1980)"
+Biological Complexity,Immune Network Theory,https://en.wikipedia.org/wiki/Immune_network_theory,Niels Jerne (1974)
+Biological Complexity,Positional Information,https://en.wikipedia.org/wiki/French_flag_model,Lewis Wolpert (1969)
+Biological Complexity,Evolutionary Developmental Biology,https://en.wikipedia.org/wiki/Evolutionary_developmental_biology,
+Biological Complexity,Systems Ecology,https://en.wikipedia.org/wiki/Systems_ecology,Howard Odum
+Biological Complexity,Metabolic Control Analysis,https://en.wikipedia.org/wiki/Metabolic_control_analysis,Henrik Kacser & Jim Burns (1973); Reinhart Heinrich & Tom Rapoport (1974)
+Biological Complexity,Flux Balance Analysis,https://en.wikipedia.org/wiki/Flux_balance_analysis,
+Biological Complexity,Synthetic Biology,https://en.wikipedia.org/wiki/Synthetic_biology,"Michael Elowitz & Stanislas Leibler (repressilator, 2000); Timothy Gardner, Charles Cantor & James Collins (toggle switch, 2000)"
+Social Complexity,Dunbar's Number,https://en.wikipedia.org/wiki/Dunbar's_number,Robin Dunbar (1992)
+Social Complexity,Tragedy of the Commons,https://en.wikipedia.org/wiki/Tragedy_of_the_commons,William Forster Lloyd (1833); Garrett Hardin (1968)
+Social Complexity,Collective Action Problem,https://en.wikipedia.org/wiki/Collective_action_problem,"Mancur Olson (The Logic of Collective Action, 1965)"
+Social Complexity,Social Capital,https://en.wikipedia.org/wiki/Social_capital,Pierre Bourdieu (1986); James Coleman (1988); Robert Putnam (1993)
+Social Complexity,Diffusion of Innovations,https://en.wikipedia.org/wiki/Diffusion_of_innovations,Gabriel Tarde (1890); Everett Rogers (1962)
+Social Complexity,Bass Diffusion Model,https://en.wikipedia.org/wiki/Bass_diffusion_model,Frank Bass (1969)
+Social Complexity,Small-World Experiment,https://en.wikipedia.org/wiki/Small-world_experiment,Stanley Milgram (1967)
+Social Complexity,Tipping Points (Sociology),https://en.wikipedia.org/wiki/Tipping_point_(sociology),Morton Grodzins (1957); Thomas Schelling (1971); Mark Granovetter (1978)
+Social Complexity,Herd Behavior,https://en.wikipedia.org/wiki/Herd_behavior,
+Social Complexity,Preference Falsification,https://en.wikipedia.org/wiki/Preference_falsification,"Timur Kuran (1987, 1995)"
+Social Complexity,Echo Chambers,https://en.wikipedia.org/wiki/Echo_chamber_(media),
+Social Complexity,Filter Bubbles,https://en.wikipedia.org/wiki/Filter_bubble,Eli Pariser (2011)
+Social Complexity,Voter Model,https://en.wikipedia.org/wiki/Voter_model,Peter Clifford & Aidan Sudbury (1973); Richard Holley & Thomas Liggett (1975)
+Social Complexity,Dissemination of Culture Model,,Robert Axelrod (1997)
+Social Complexity,Actor–Network Theory,https://en.wikipedia.org/wiki/Actor%E2%80%93network_theory,"Bruno Latour, Michel Callon & John Law (1980s)"
+Mathematical Complexity Science,Lévy Flights,https://en.wikipedia.org/wiki/L%C3%A9vy_flight,Paul Lévy; Benoit Mandelbrot (named)
+Social Complexity,World-Systems Theory,https://en.wikipedia.org/wiki/World-systems_theory,Immanuel Wallerstein (1974)
+Social Complexity,Social Contagion,https://en.wikipedia.org/wiki/Social_contagion,Gustave Le Bon (1895); Nicholas Christakis & James Fowler (2007)
+Economic Complexity,Invisible Hand,https://en.wikipedia.org/wiki/Invisible_hand,"Adam Smith (1759, 1776)"
+Economic Complexity,Creative Destruction,https://en.wikipedia.org/wiki/Creative_destruction,Joseph Schumpeter (1942)
+Economic Complexity,Evolutionary Economics,https://en.wikipedia.org/wiki/Evolutionary_economics,Thorstein Veblen (1898); Richard Nelson & Sidney Winter (1982)
+Economic Complexity,Adaptive Market Hypothesis,https://en.wikipedia.org/wiki/Adaptive_market_hypothesis,Andrew Lo (2004)
+Economic Complexity,Santa Fe Artificial Stock Market,,"W. Brian Arthur, John Holland, Blake LeBaron, Richard Palmer & Paul Tayler (1997)"
+Economic Complexity,Pareto Distribution,https://en.wikipedia.org/wiki/Pareto_distribution,Vilfredo Pareto (1896)
+Economic Complexity,Network Effects,https://en.wikipedia.org/wiki/Network_effect,Michael Katz & Carl Shapiro (1985)
+Economic Complexity,Reflexivity,https://en.wikipedia.org/wiki/Reflexivity_(social_theory),"George Soros (The Alchemy of Finance, 1987)"
+Economic Complexity,Leverage Cycle,https://en.wikipedia.org/wiki/Leverage_cycle,John Geanakoplos
+Economic Complexity,Stylized Facts,https://en.wikipedia.org/wiki/Stylized_fact,Nicholas Kaldor (1961)
+Economic Complexity,Kondratiev Waves,https://en.wikipedia.org/wiki/Kondratiev_wave,Nikolai Kondratiev (1925)
+Economic Complexity,Gibrat's Law,https://en.wikipedia.org/wiki/Gibrat's_law,Robert Gibrat (1931)
+Economic Complexity,Bullwhip Effect,https://en.wikipedia.org/wiki/Bullwhip_effect,"Jay Forrester (Industrial Dynamics, 1961)"
+Economic Complexity,Gravity Model of Trade,https://en.wikipedia.org/wiki/Gravity_model_of_trade,Jan Tinbergen (1962)
+Political Complexity,Security Dilemma,https://en.wikipedia.org/wiki/Security_dilemma,John Herz (1950)
+Political Complexity,Punctuated Equilibrium in Policy,https://en.wikipedia.org/wiki/Punctuated_equilibrium_in_social_theory,Frank Baumgartner & Bryan Jones (1993)
+Political Complexity,Complex Interdependence,https://en.wikipedia.org/wiki/Complex_interdependence,Robert Keohane & Joseph Nye (1977)
+Political Complexity,Statistics of Deadly Quarrels,,Lewis Fry Richardson (1948; book published 1960)
+Political Complexity,Civil Violence Model,,Joshua Epstein (2002)
+Political Complexity,Institutional Analysis and Development Framework,https://en.wikipedia.org/wiki/Institutional_analysis_and_development_framework,Elinor Ostrom
+Collective Intelligence,Condorcet Jury Theorem,https://en.wikipedia.org/wiki/Condorcet's_jury_theorem,Marquis de Condorcet (1785)
+Collective Intelligence,Diversity Prediction Theorem,,"Scott Page (The Difference, 2007)"
+Collective Intelligence,Collective Intelligence Factor,,"Anita Woolley, Christopher Chabris, Alex Pentland, Nada Hashmi & Thomas Malone (2010)"
+Collective Intelligence,Citizen Science,https://en.wikipedia.org/wiki/Citizen_science,
+Collective Intelligence,Commons-Based Peer Production,https://en.wikipedia.org/wiki/Commons-based_peer_production,Yochai Benkler (2002)
+Collective Intelligence,Delphi Method,https://en.wikipedia.org/wiki/Delphi_method,"Olaf Helmer & Norman Dalkey (RAND Corporation, 1950s)"
+Collective Intelligence,Global Brain,https://en.wikipedia.org/wiki/Global_brain,Peter Russell (1982)
+Collective Intelligence,Superorganism,https://en.wikipedia.org/wiki/Superorganism,William Morton Wheeler (1911)
+Collective Intelligence,Human Computation,https://en.wikipedia.org/wiki/Human-based_computation,Luis von Ahn (2005)
+Collective Intelligence,Collective Animal Behavior,https://en.wikipedia.org/wiki/Collective_animal_behavior,
+Collective Intelligence,Vicsek Model,https://en.wikipedia.org/wiki/Vicsek_model,"Tamás Vicsek, András Czirók, Eshel Ben-Jacob, Inon Cohen & Ofer Shochet (1995)"
+Collective Intelligence,Superforecasting,https://en.wikipedia.org/wiki/Superforecaster,"Philip Tetlock (Good Judgment Project, 2011)"
+Urban Complexity,Central Place Theory,https://en.wikipedia.org/wiki/Central_place_theory,Walter Christaller (1933)
+Urban Complexity,Rank–Size Rule,https://en.wikipedia.org/wiki/Rank%E2%80%93size_distribution,Felix Auerbach (1913); George Zipf (1949)
+Urban Complexity,Space Syntax,https://en.wikipedia.org/wiki/Space_syntax,Bill Hillier & Julienne Hanson (1984)
+Urban Complexity,Urban Metabolism,https://en.wikipedia.org/wiki/Urban_metabolism,Abel Wolman (1965)
+Urban Complexity,Fractal Cities,,Michael Batty & Paul Longley (1994)
+Urban Complexity,Braess's Paradox,https://en.wikipedia.org/wiki/Braess's_paradox,Dietrich Braess (1968)
+Urban Complexity,Nagel–Schreckenberg Model,https://en.wikipedia.org/wiki/Nagel%E2%80%93Schreckenberg_model,Kai Nagel & Michael Schreckenberg (1992)
+Urban Complexity,Fundamental Diagram of Traffic Flow,https://en.wikipedia.org/wiki/Fundamental_diagram_of_traffic_flow,Bruce Greenshields (1935)
+Infrastructure Complexity,Smart Grid,https://en.wikipedia.org/wiki/Smart_grid,
+Infrastructure Complexity,Cyber-Physical Systems,https://en.wikipedia.org/wiki/Cyber-physical_system,"Helen Gill (coined the term, 2006)"
+Infrastructure Complexity,System of Systems,https://en.wikipedia.org/wiki/System_of_systems,Mark Maier (1998)
+Infrastructure Complexity,Internet of Things,https://en.wikipedia.org/wiki/Internet_of_things,"Kevin Ashton (coined the term, 1999)"
+Environmental Complexity,Daisyworld,https://en.wikipedia.org/wiki/Daisyworld,James Lovelock & Andrew Watson (1983)
+Environmental Complexity,Limits to Growth,https://en.wikipedia.org/wiki/The_Limits_to_Growth,"Donella Meadows, Dennis Meadows, Jørgen Randers & William Behrens III (1972)"
+Environmental Complexity,Anthropocene,https://en.wikipedia.org/wiki/Anthropocene,Paul Crutzen & Eugene Stoermer (2000)
+Environmental Complexity,Regime Shifts,https://en.wikipedia.org/wiki/Regime_shift,
+Environmental Complexity,Alternative Stable States,https://en.wikipedia.org/wiki/Alternative_stable_state,Richard Lewontin (1969); Robert May (1977)
+Environmental Complexity,Carrying Capacity,https://en.wikipedia.org/wiki/Carrying_capacity,"Pierre-François Verhulst (logistic growth, 1838)"
+Environmental Complexity,Coupled Human and Natural Systems,https://en.wikipedia.org/wiki/Coupled_human%E2%80%93environment_system,Jianguo Liu and colleagues (2007)
+Environmental Complexity,Ecosystem Services,https://en.wikipedia.org/wiki/Ecosystem_service,Gretchen Daily (1997); Robert Costanza and colleagues (1997)
+Environmental Complexity,Maximum Power Principle,https://en.wikipedia.org/wiki/Maximum_power_principle,Alfred Lotka (1922); Howard Odum
+Environmental Complexity,Emergy,https://en.wikipedia.org/wiki/Emergy,Howard Odum
+Environmental Complexity,Biosphere,https://en.wikipedia.org/wiki/Biosphere,Eduard Suess (1875); Vladimir Vernadsky (1926)
+Environmental Complexity,Ecological Footprint,https://en.wikipedia.org/wiki/Ecological_footprint,Mathis Wackernagel & William Rees (1990s)
+Resilience Science,Redundancy (Engineering),https://en.wikipedia.org/wiki/Redundancy_(engineering),
+Resilience Science,Precautionary Principle,https://en.wikipedia.org/wiki/Precautionary_principle,
+Resilience Science,Risk Society,https://en.wikipedia.org/wiki/Risk_society,Ulrich Beck (1986)
+Resilience Science,Polycrisis,https://en.wikipedia.org/wiki/Polycrisis,Edgar Morin & Anne Brigitte Kern (1993)
+Cognitive Complexity,Embodied Cognition,https://en.wikipedia.org/wiki/Embodied_cognition,"Francisco Varela, Evan Thompson & Eleanor Rosch (The Embodied Mind, 1991)"
+Cognitive Complexity,Enactivism,https://en.wikipedia.org/wiki/Enactivism,"Francisco Varela, Evan Thompson & Eleanor Rosch (1991)"
+Cognitive Complexity,Extended Mind,https://en.wikipedia.org/wiki/Extended_mind_thesis,Andy Clark & David Chalmers (1998)
+Cognitive Complexity,Predictive Coding,https://en.wikipedia.org/wiki/Predictive_coding,Rajesh Rao & Dana Ballard (1999)
+Cognitive Complexity,Global Workspace Theory,https://en.wikipedia.org/wiki/Global_workspace_theory,Bernard Baars (1988)
+Cognitive Complexity,Society of Mind,https://en.wikipedia.org/wiki/Society_of_Mind,Marvin Minsky (1986)
+Cognitive Complexity,Affordances,https://en.wikipedia.org/wiki/Affordance,"James J. Gibson (1966, 1979)"
+Cognitive Complexity,Metastability in the Brain,https://en.wikipedia.org/wiki/Metastability_in_the_brain,J. A. Scott Kelso
+Cognitive Complexity,Neural Darwinism,https://en.wikipedia.org/wiki/Neural_Darwinism,"Gerald Edelman (1978, 1987)"
+Cognitive Complexity,Heuristics and Biases,https://en.wikipedia.org/wiki/Heuristic_(psychology),Amos Tversky & Daniel Kahneman (1974)
+Cognitive Complexity,Prospect Theory,https://en.wikipedia.org/wiki/Prospect_theory,Daniel Kahneman & Amos Tversky (1979)
+Cognitive Complexity,Transactive Memory,https://en.wikipedia.org/wiki/Transactive_memory,Daniel Wegner (1985)
+Cognitive Complexity,Coordination Dynamics,,"Hermann Haken, J. A. Scott Kelso & Herbert Bunz (1985)"
+Complexity and Machine Learning,Backpropagation,https://en.wikipedia.org/wiki/Backpropagation,"Seppo Linnainmaa (1970); Paul Werbos (1974); David Rumelhart, Geoffrey Hinton & Ronald Williams (1986)"
+Complexity and Machine Learning,Perceptron,https://en.wikipedia.org/wiki/Perceptron,Frank Rosenblatt (1958)
+Complexity and Machine Learning,Deep Learning,https://en.wikipedia.org/wiki/Deep_learning,"Yann LeCun, Yoshua Bengio & Geoffrey Hinton"
+Complexity and Machine Learning,Reinforcement Learning,https://en.wikipedia.org/wiki/Reinforcement_learning,Richard Sutton & Andrew Barto
+Complexity and Machine Learning,Boltzmann Machines,https://en.wikipedia.org/wiki/Boltzmann_machine,"David Ackley, Geoffrey Hinton & Terrence Sejnowski (1985)"
+Complexity and Machine Learning,Transformer Architecture,https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture),"Ashish Vaswani and colleagues (“Attention Is All You Need”, 2017)"
+Complexity and Machine Learning,Large Language Models,https://en.wikipedia.org/wiki/Large_language_model,
+Complexity and Machine Learning,Double Descent,https://en.wikipedia.org/wiki/Double_descent,"Mikhail Belkin, Daniel Hsu, Siyuan Ma & Soumik Mandal (2019)"
+Complexity and Machine Learning,Grokking,https://en.wikipedia.org/wiki/Grokking_(machine_learning),Alethea Power and colleagues (2022)
+Complexity and Machine Learning,Lottery Ticket Hypothesis,https://en.wikipedia.org/wiki/Lottery_ticket_hypothesis,Jonathan Frankle & Michael Carbin (2019)
+Complexity and Machine Learning,Neural Tangent Kernel,https://en.wikipedia.org/wiki/Neural_tangent_kernel,"Arthur Jacot, Franck Gabriel & Clément Hongler (2018)"
+Complexity and Machine Learning,Self-Organizing Maps,https://en.wikipedia.org/wiki/Self-organizing_map,Teuvo Kohonen (1982)
+Complexity and Machine Learning,Echo State Networks,https://en.wikipedia.org/wiki/Echo_state_network,Herbert Jaeger (2001)
+Complexity and Machine Learning,Mechanistic Interpretability,https://en.wikipedia.org/wiki/Mechanistic_interpretability,
+Complexity and Machine Learning,Physics-Informed Neural Networks,https://en.wikipedia.org/wiki/Physics-informed_neural_networks,"Maziar Raissi, Paris Perdikaris & George Karniadakis (2019)"
+Complexity and Machine Learning,Generative Adversarial Networks,https://en.wikipedia.org/wiki/Generative_adversarial_network,Ian Goodfellow and colleagues (2014)
+Complexity and Machine Learning,Multi-Agent Reinforcement Learning,https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning,"Michael Littman (Markov games, 1994)"
+Complexity and Machine Learning,Diffusion Models,https://en.wikipedia.org/wiki/Diffusion_model,"Jascha Sohl-Dickstein and colleagues (2015); Jonathan Ho, Ajay Jain & Pieter Abbeel (2020)"
+Mathematical Complexity Science,Random Matrix Theory,https://en.wikipedia.org/wiki/Random_matrix,Eugene Wigner (1950s); Freeman Dyson (1962)
+Mathematical Complexity Science,Markov Chains,https://en.wikipedia.org/wiki/Markov_chain,Andrey Markov (1906)
+Mathematical Complexity Science,Brownian Motion,https://en.wikipedia.org/wiki/Brownian_motion,Robert Brown (1827); Albert Einstein (1905); Norbert Wiener (1923)
+Mathematical Complexity Science,Random Walks,https://en.wikipedia.org/wiki/Random_walk,"Karl Pearson (coined the term, 1905)"
+Mathematical Complexity Science,Master Equation,https://en.wikipedia.org/wiki/Master_equation,
+Mathematical Complexity Science,Fokker–Planck Equation,https://en.wikipedia.org/wiki/Fokker%E2%80%93Planck_equation,Adriaan Fokker (1914); Max Planck (1917)
+Mathematical Complexity Science,Langevin Equation,https://en.wikipedia.org/wiki/Langevin_equation,Paul Langevin (1908)
+Mathematical Complexity Science,Mandelbrot Set,https://en.wikipedia.org/wiki/Mandelbrot_set,Robert Brooks & Peter Matelski (1978); Benoit Mandelbrot (1980)
+Mathematical Complexity Science,Hausdorff Dimension,https://en.wikipedia.org/wiki/Hausdorff_dimension,Felix Hausdorff (1918)
+Mathematical Complexity Science,Multifractals,https://en.wikipedia.org/wiki/Multifractal_system,Benoit Mandelbrot (1974)
+Mathematical Complexity Science,Mean-Field Theory,https://en.wikipedia.org/wiki/Mean-field_theory,Pierre Weiss (1907)
+Mathematical Complexity Science,Large Deviations Theory,https://en.wikipedia.org/wiki/Large_deviations_theory,Harald Cramér (1938); S. R. Srinivasa Varadhan (1966)
+Mathematical Complexity Science,Extreme Value Theory,https://en.wikipedia.org/wiki/Extreme_value_theory,Ronald Fisher & Leonard Tippett (1928); Boris Gnedenko (1943); Emil Gumbel (1958)
+Mathematical Complexity Science,Stable Distributions,https://en.wikipedia.org/wiki/Stable_distribution,Paul Lévy (1920s)
+Mathematical Complexity Science,Replica Method,https://en.wikipedia.org/wiki/Replica_trick,Samuel Edwards & Philip W. Anderson (1975); Giorgio Parisi (1979)
+Mathematical Complexity Science,Graphons,https://en.wikipedia.org/wiki/Graphon,László Lovász & Balázs Szegedy (2006)
+Complexity Applications,Basic Reproduction Number,https://en.wikipedia.org/wiki/Basic_reproduction_number,George Macdonald (1952)
+Complexity Applications,Herd Immunity,https://en.wikipedia.org/wiki/Herd_immunity,
+Complexity Applications,Superspreading,https://en.wikipedia.org/wiki/Superspreading_event,James Lloyd-Smith and colleagues (2005)
+Complexity Applications,Systems Engineering,https://en.wikipedia.org/wiki/Systems_engineering,
+Grand Unified Complexity Science,More Is Different,https://en.wikipedia.org/wiki/More_Is_Different,Philip W. Anderson (1972)
+Grand Unified Complexity Science,Consilience,https://en.wikipedia.org/wiki/Consilience,William Whewell (1840); E. O. Wilson (1998)
+Grand Unified Complexity Science,Constructor Theory,https://en.wikipedia.org/wiki/Constructor_theory,David Deutsch (2012); Chiara Marletto
+"Control, Regulation and Cybernetics",Negative Feedback,https://en.wikipedia.org/wiki/Negative_feedback,Harold Black (1927); Norbert Wiener (1948)
+"Control, Regulation and Cybernetics",Positive Feedback,https://en.wikipedia.org/wiki/Positive_feedback,"Magoroh Maruyama (deviation-amplifying processes, 1963)"
+"Control, Regulation and Cybernetics",Control Theory,https://en.wikipedia.org/wiki/Control_theory,"James Clerk Maxwell (“On Governors”, 1868)"
+"Control, Regulation and Cybernetics",PID Control,https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller,Nicolas Minorsky (1922)
+"Control, Regulation and Cybernetics",Kalman Filter,https://en.wikipedia.org/wiki/Kalman_filter,Rudolf Kálmán (1960)
+"Control, Regulation and Cybernetics",Optimal Control,https://en.wikipedia.org/wiki/Optimal_control,Lev Pontryagin (1956); Richard Bellman (1957)
+"Control, Regulation and Cybernetics",Black Box,https://en.wikipedia.org/wiki/Black_box,"W. Ross Ashby (An Introduction to Cybernetics, 1956)"
+"Control, Regulation and Cybernetics",Homeostat,https://en.wikipedia.org/wiki/Homeostat,W. Ross Ashby (1948)
+"Control, Regulation and Cybernetics",Double Bind,https://en.wikipedia.org/wiki/Double_bind,"Gregory Bateson, Don Jackson, Jay Haley & John Weakland (1956)"
+"Control, Regulation and Cybernetics",System Archetypes,https://en.wikipedia.org/wiki/System_archetype,Peter Senge (1990)
+"Control, Regulation and Cybernetics",Cybersyn,https://en.wikipedia.org/wiki/Project_Cybersyn,Stafford Beer (1971–1973)
+"Control, Regulation and Cybernetics",Macy Conferences,https://en.wikipedia.org/wiki/Macy_conferences,"Warren McCulloch (chair, 1946–1953)"
+"Control, Regulation and Cybernetics",Perceptual Control Theory,https://en.wikipedia.org/wiki/Perceptual_control_theory,William T. Powers (1973)
+"Control, Regulation and Cybernetics",Critical Systems Thinking,https://en.wikipedia.org/wiki/Critical_systems_thinking,Werner Ulrich (1983); Michael C. Jackson
+Physics of Complexity,Ising Model,https://en.wikipedia.org/wiki/Ising_model,"Wilhelm Lenz (1920); Ernst Ising (1925); Lars Onsager (two-dimensional solution, 1944)"
+Physics of Complexity,Order Parameter,https://en.wikipedia.org/wiki/Order_parameter,Lev Landau (1937)
+Physics of Complexity,Entropy Production,https://en.wikipedia.org/wiki/Entropy_production,"Ilya Prigogine (minimum entropy production, 1945)"
+Physics of Complexity,Fluctuation Theorem,https://en.wikipedia.org/wiki/Fluctuation_theorem,"Denis Evans, E. G. D. Cohen & Gary Morriss (1993); Gavin Crooks (1999)"
+Physics of Complexity,Jarzynski Equality,https://en.wikipedia.org/wiki/Jarzynski_equality,Christopher Jarzynski (1997)
+Physics of Complexity,Rayleigh–Bénard Convection,https://en.wikipedia.org/wiki/Rayleigh%E2%80%93B%C3%A9nard_convection,Henri Bénard (1900); Lord Rayleigh (1916)
+Physics of Complexity,Sandpile Model,https://en.wikipedia.org/wiki/Abelian_sandpile_model,"Per Bak, Chao Tang & Kurt Wiesenfeld (1987); Deepak Dhar (1990)"
+Physics of Complexity,Self-Assembly,https://en.wikipedia.org/wiki/Self-assembly,
+Physics of Complexity,Soft Matter,https://en.wikipedia.org/wiki/Soft_matter,"Pierre-Gilles de Gennes (Nobel lecture, 1991)"
+Physics of Complexity,Glass Transition,https://en.wikipedia.org/wiki/Glass_transition,
+Physics of Complexity,Jamming,https://en.wikipedia.org/wiki/Jamming_(physics),Andrea Liu & Sidney Nagel (1998)
+Physics of Complexity,Granular Matter,https://en.wikipedia.org/wiki/Granular_material,
+Physics of Complexity,Energy Cascade,https://en.wikipedia.org/wiki/Energy_cascade,Lewis Fry Richardson (1922); Andrei Kolmogorov (1941)
+Physics of Complexity,Diffusion-Limited Aggregation,https://en.wikipedia.org/wiki/Diffusion-limited_aggregation,Thomas Witten & Leonard Sander (1981)
+Physics of Complexity,Pink Noise,https://en.wikipedia.org/wiki/Pink_noise,
+Physics of Complexity,Directed Percolation,https://en.wikipedia.org/wiki/Directed_percolation,Simon Broadbent & John Hammersley (1957)
+Physics of Complexity,Forest-Fire Model,https://en.wikipedia.org/wiki/Forest-fire_model,Barbara Drossel & Franz Schwabl (1992)
+"Prediction, Transitions and Data-Driven Dynamics",Critical Slowing Down,,C. Wissel (1984); Marten Scheffer and colleagues (2009)
+"Prediction, Transitions and Data-Driven Dynamics",Recurrence Plots,https://en.wikipedia.org/wiki/Recurrence_plot,"Jean-Pierre Eckmann, Sylvie Oliffson Kamphorst & David Ruelle (1987)"
+"Prediction, Transitions and Data-Driven Dynamics",Detrended Fluctuation Analysis,https://en.wikipedia.org/wiki/Detrended_fluctuation_analysis,Chung-Kang Peng and colleagues (1994)
+"Prediction, Transitions and Data-Driven Dynamics",Hurst Exponent,https://en.wikipedia.org/wiki/Hurst_exponent,Harold Edwin Hurst (1951)
+"Prediction, Transitions and Data-Driven Dynamics",Empirical Dynamic Modeling,https://en.wikipedia.org/wiki/Empirical_dynamic_modeling,George Sugihara
+"Prediction, Transitions and Data-Driven Dynamics",Dynamic Mode Decomposition,https://en.wikipedia.org/wiki/Dynamic_mode_decomposition,Peter Schmid (2010)
+"Prediction, Transitions and Data-Driven Dynamics",Ensemble Forecasting,https://en.wikipedia.org/wiki/Ensemble_forecasting,Edward Epstein (1969); Cecil Leith (1974)
+"Prediction, Transitions and Data-Driven Dynamics",Lyapunov Time,https://en.wikipedia.org/wiki/Lyapunov_time,
+"Prediction, Transitions and Data-Driven Dynamics",Symbolic Regression,https://en.wikipedia.org/wiki/Symbolic_regression,John Koza (1992); Michael Schmidt & Hod Lipson (2009)
+"Prediction, Transitions and Data-Driven Dynamics",Data Assimilation,https://en.wikipedia.org/wiki/Data_assimilation,
+Origins of Life and Major Transitions,RNA World,https://en.wikipedia.org/wiki/RNA_world,"Carl Woese, Francis Crick & Leslie Orgel (1967–1968); Walter Gilbert (named, 1986)"
+Origins of Life and Major Transitions,Miller–Urey Experiment,https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment,Stanley Miller & Harold Urey (1952–1953)
+Origins of Life and Major Transitions,Abiogenesis,https://en.wikipedia.org/wiki/Abiogenesis,Alexander Oparin (1924); J. B. S. Haldane (1929)
+Origins of Life and Major Transitions,Autocatalytic Sets,https://en.wikipedia.org/wiki/Autocatalytic_set,"Stuart Kauffman (1971, 1986)"
+Origins of Life and Major Transitions,Chemoton,https://en.wikipedia.org/wiki/Chemoton,Tibor Gánti (1971)
+Origins of Life and Major Transitions,Protocells,https://en.wikipedia.org/wiki/Protocell,
+Origins of Life and Major Transitions,Iron–Sulfur World,https://en.wikipedia.org/wiki/Iron%E2%80%93sulfur_world_hypothesis,Günter Wächtershäuser (1988)
+Origins of Life and Major Transitions,Dissipative Adaptation,,Jeremy England (2013)
+Origins of Life and Major Transitions,Astrobiology,https://en.wikipedia.org/wiki/Astrobiology,
+Origins of Life and Major Transitions,What Is Life?,https://en.wikipedia.org/wiki/What_Is_Life%3F,Erwin Schrödinger (1944)
+Origins of Life and Major Transitions,Relational Biology,,"Nicolas Rashevsky (1954); Robert Rosen ((M,R) systems, 1958)"
+Origins of Life and Major Transitions,Last Universal Common Ancestor,https://en.wikipedia.org/wiki/Last_universal_common_ancestor,
+Origins of Life and Major Transitions,Information Theory of Individuality,,"David Krakauer, Nils Bertschinger, Eckehard Olbrich, Jessica Flack & Nihat Ay (2020)"
+"Societies, History and Institutions",Seshat Global History Databank,https://en.wikipedia.org/wiki/Seshat_(project),"Peter Turchin, Harvey Whitehouse & Pieter François (2011)"
+"Societies, History and Institutions",Secular Cycles,,Peter Turchin & Sergey Nefedov (2009)
+"Societies, History and Institutions",Elite Overproduction,https://en.wikipedia.org/wiki/Elite_overproduction,Peter Turchin
+"Societies, History and Institutions",Big History,https://en.wikipedia.org/wiki/Big_History,David Christian (1989)
+"Societies, History and Institutions",Energy Return on Investment,https://en.wikipedia.org/wiki/Energy_return_on_investment,Charles Hall
+"Societies, History and Institutions",Institutional Isomorphism,https://en.wikipedia.org/wiki/Isomorphism_(sociology),Paul DiMaggio & Walter Powell (1983)
+"Societies, History and Institutions",Loose Coupling,,Robert Glassman (1973); Karl Weick (1976)
+"Societies, History and Institutions",Satisficing,https://en.wikipedia.org/wiki/Satisficing,Herbert Simon (1956)
+"Societies, History and Institutions",Incrementalism,https://en.wikipedia.org/wiki/Incrementalism,"Charles Lindblom (“The Science of Muddling Through”, 1959)"
+"Societies, History and Institutions",Organizational Ecology,https://en.wikipedia.org/wiki/Organizational_ecology,Michael Hannan & John Freeman (1977)
+"Societies, History and Institutions",Complexity Leadership Theory,,"Mary Uhl-Bien, Russ Marion & Bill McKelvey (2007)"
+"Societies, History and Institutions",Goodhart's Law,https://en.wikipedia.org/wiki/Goodhart's_law,Charles Goodhart (1975)
+"Societies, History and Institutions",Campbell's Law,https://en.wikipedia.org/wiki/Campbell's_law,Donald T. Campbell (1976)
+"Societies, History and Institutions",Unintended Consequences,https://en.wikipedia.org/wiki/Unintended_consequences,Robert Merton (1936)
+"Societies, History and Institutions",Gall's Law,https://en.wikipedia.org/wiki/Systemantics,"John Gall (Systemantics, 1975)"
+"Societies, History and Institutions",Conway's Law,https://en.wikipedia.org/wiki/Conway's_law,Melvin Conway (1968)
+"Societies, History and Institutions",Dual Inheritance Theory,https://en.wikipedia.org/wiki/Dual_inheritance_theory,Luigi Cavalli-Sforza & Marcus Feldman (1981); Robert Boyd & Peter Richerson (1985)
+Safety and Socio-Technical Systems,Swiss Cheese Model,https://en.wikipedia.org/wiki/Swiss_cheese_model,James Reason (1990)
+Safety and Socio-Technical Systems,Normalization of Deviance,https://en.wikipedia.org/wiki/Normalization_of_deviance,Diane Vaughan (1996)
+Safety and Socio-Technical Systems,Functional Resonance Analysis Method,,Erik Hollnagel (2004)
+Safety and Socio-Technical Systems,Just Culture,https://en.wikipedia.org/wiki/Just_culture,James Reason (1997); Sidney Dekker (2007)
+Safety and Socio-Technical Systems,Human Factors and Ergonomics,https://en.wikipedia.org/wiki/Human_factors_and_ergonomics,
+Safety and Socio-Technical Systems,Hindsight Bias,https://en.wikipedia.org/wiki/Hindsight_bias,Baruch Fischhoff (1975)
+Safety and Socio-Technical Systems,Ironies of Automation,,Lisanne Bainbridge (1983)
+Safety and Socio-Technical Systems,Practical Drift,,"Scott Snook (Friendly Fire, 2000)"
+Safety and Socio-Technical Systems,Graceful Extensibility,,David Woods (2015)
+Safety and Socio-Technical Systems,Fault Tree Analysis,https://en.wikipedia.org/wiki/Fault_tree_analysis,"H. A. Watson (Bell Laboratories, 1962)"
+Safety and Socio-Technical Systems,Root Cause Analysis,https://en.wikipedia.org/wiki/Root_cause_analysis,
+Safety and Socio-Technical Systems,Safety Culture,https://en.wikipedia.org/wiki/Safety_culture,"International Nuclear Safety Advisory Group (after Chernobyl, 1986)"
+Safety and Socio-Technical Systems,Chaos Engineering,https://en.wikipedia.org/wiki/Chaos_engineering,"Netflix engineering team (Chaos Monkey, 2011)"
+Safety and Socio-Technical Systems,Site Reliability Engineering,https://en.wikipedia.org/wiki/Site_reliability_engineering,"Benjamin Treynor Sloss (Google, 2003)"
+Advanced Networks and Information,Network Embedding,,"Bryan Perozzi, Rami Al-Rfou & Steven Skiena (DeepWalk, 2014); Aditya Grover & Jure Leskovec (node2vec, 2016)"
+Advanced Networks and Information,Core–Periphery Structure,https://en.wikipedia.org/wiki/Core%E2%80%93periphery_structure,Stephen Borgatti & Martin Everett (1999)
+Advanced Networks and Information,Explosive Percolation,,"Dimitris Achlioptas, Raissa D'Souza & Joel Spencer (2009)"
+Advanced Networks and Information,Hyperbolic Network Geometry,https://en.wikipedia.org/wiki/Hyperbolic_geometric_graph,Dmitri Krioukov and colleagues (2010)
+Advanced Networks and Information,Map Equation,,Martin Rosvall & Carl Bergstrom (2008)
+Game Theory and Strategic Interaction,Game Theory,https://en.wikipedia.org/wiki/Game_theory,John von Neumann (1928); John von Neumann & Oskar Morgenstern (1944)
+Game Theory and Strategic Interaction,Nash Equilibrium,https://en.wikipedia.org/wiki/Nash_equilibrium,John Nash (1950)
+Game Theory and Strategic Interaction,Prisoner's Dilemma,https://en.wikipedia.org/wiki/Prisoner's_dilemma,Merrill Flood & Melvin Dresher (1950); Albert Tucker (named)
+Game Theory and Strategic Interaction,Evolutionary Game Theory,https://en.wikipedia.org/wiki/Evolutionary_game_theory,John Maynard Smith & George Price (1973)
+Game Theory and Strategic Interaction,Evolutionarily Stable Strategy,https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy,John Maynard Smith & George Price (1973)
+Game Theory and Strategic Interaction,Replicator Dynamics,https://en.wikipedia.org/wiki/Replicator_equation,Peter Taylor & Leo Jonker (1978)
+Game Theory and Strategic Interaction,Tit for Tat,https://en.wikipedia.org/wiki/Tit_for_tat,"Anatol Rapoport (submitted to Robert Axelrod's tournaments, 1980)"
+Game Theory and Strategic Interaction,Public Goods Game,https://en.wikipedia.org/wiki/Public_goods_game,
+Game Theory and Strategic Interaction,Stag Hunt,https://en.wikipedia.org/wiki/Stag_hunt,Jean-Jacques Rousseau (1755)
+Game Theory and Strategic Interaction,Hawk–Dove Game,https://en.wikipedia.org/wiki/Chicken_(game),John Maynard Smith & George Price (1973)
+Game Theory and Strategic Interaction,Ultimatum Game,https://en.wikipedia.org/wiki/Ultimatum_game,"Werner Güth, Rolf Schmittberger & Bernd Schwarze (1982)"
+Game Theory and Strategic Interaction,Mechanism Design,https://en.wikipedia.org/wiki/Mechanism_design,"Leonid Hurwicz (1960, 1972)"
+Game Theory and Strategic Interaction,Schelling Point,https://en.wikipedia.org/wiki/Focal_point_(game_theory),"Thomas Schelling (The Strategy of Conflict, 1960)"
+Game Theory and Strategic Interaction,Spatial Games,,Martin Nowak & Robert May (1992)
+Game Theory and Strategic Interaction,Arrow's Impossibility Theorem,https://en.wikipedia.org/wiki/Arrow's_impossibility_theorem,Kenneth Arrow (1951)
+Game Theory and Strategic Interaction,Price of Anarchy,https://en.wikipedia.org/wiki/Price_of_anarchy,Elias Koutsoupias & Christos Papadimitriou (1999)
+Game Theory and Strategic Interaction,Mean-Field Games,https://en.wikipedia.org/wiki/Mean-field_game_theory,"Jean-Michel Lasry & Pierre-Louis Lions (2006); Minyi Huang, Roland Malhamé & Peter Caines (2006)"
+Game Theory and Strategic Interaction,Signaling Games,https://en.wikipedia.org/wiki/Signaling_game,David Lewis (1969); Michael Spence (1973)
+Game Theory and Strategic Interaction,Zero-Determinant Strategies,,William Press & Freeman Dyson (2012)
+Complexity in Medicine and Physiology,Network Medicine,https://en.wikipedia.org/wiki/Network_medicine,Albert-László Barabási (2007)
+Complexity in Medicine and Physiology,Fractal Physiology,,Ary Goldberger; Bruce West
+Complexity in Medicine and Physiology,Heart Rate Variability,https://en.wikipedia.org/wiki/Heart_rate_variability,
+Complexity in Medicine and Physiology,Allostasis,https://en.wikipedia.org/wiki/Allostasis,Peter Sterling & Joseph Eyer (1988)
+Complexity in Medicine and Physiology,Allostatic Load,https://en.wikipedia.org/wiki/Allostatic_load,Bruce McEwen & Eliot Stellar (1993)
+Complexity in Medicine and Physiology,Dynamical Diseases,,Michael Mackey & Leon Glass (1977)
+Complexity in Medicine and Physiology,Mackey–Glass Equations,https://en.wikipedia.org/wiki/Mackey%E2%80%93Glass_equations,Michael Mackey & Leon Glass (1977)
+Complexity in Medicine and Physiology,Approximate Entropy,https://en.wikipedia.org/wiki/Approximate_entropy,Steve Pincus (1991)
+Complexity in Medicine and Physiology,Sample Entropy,https://en.wikipedia.org/wiki/Sample_entropy,Joshua Richman & J. Randall Moorman (2000)
+Complexity in Medicine and Physiology,Multiscale Entropy,,"Madalena Costa, Ary Goldberger & Chung-Kang Peng (2002)"
+Complexity in Medicine and Physiology,Loss of Complexity with Aging,,Lewis Lipsitz & Ary Goldberger (1992)
+Complexity in Medicine and Physiology,Network Theory of Mental Disorders,,"Denny Borsboom (2008, 2017)"
+Complexity in Medicine and Physiology,Somatic Evolution in Cancer,https://en.wikipedia.org/wiki/Somatic_evolution_in_cancer,Peter Nowell (1976)
+Complexity in Medicine and Physiology,Syndemics,https://en.wikipedia.org/wiki/Syndemic,Merrill Singer (1990s)
+Complexity in Medicine and Physiology,Human Disease Network,https://en.wikipedia.org/wiki/Human_disease_network,Kwang-Il Goh and colleagues (2007)
+Philosophy of Complexity,Reductionism,https://en.wikipedia.org/wiki/Reductionism,
+Philosophy of Complexity,Emergentism,https://en.wikipedia.org/wiki/Emergentism,John Stuart Mill (1843); George Henry Lewes (1875); C. D. Broad (1925)
+Philosophy of Complexity,Supervenience,https://en.wikipedia.org/wiki/Supervenience,Donald Davidson (1970); Jaegwon Kim
+Philosophy of Complexity,Complex Thought,,"Edgar Morin (La Méthode, 1977–2004)"
+Philosophy of Complexity,Multiple Realizability,https://en.wikipedia.org/wiki/Multiple_realizability,Hilary Putnam (1967); Jerry Fodor (1974)
+Philosophy of Complexity,Process Philosophy,https://en.wikipedia.org/wiki/Process_philosophy,"Alfred North Whitehead (Process and Reality, 1929)"
+Philosophy of Complexity,All Models Are Wrong,https://en.wikipedia.org/wiki/All_models_are_wrong,George Box (1976)
+Philosophy of Complexity,Laplace's Demon,https://en.wikipedia.org/wiki/Laplace's_demon,Pierre-Simon Laplace (1814)
+Philosophy of Complexity,Post-Normal Science,https://en.wikipedia.org/wiki/Post-normal_science,Silvio Funtowicz & Jerome Ravetz (1993)
+Philosophy of Complexity,Transdisciplinarity,https://en.wikipedia.org/wiki/Transdisciplinarity,Jean Piaget (1970)
+Philosophy of Complexity,Systems Philosophy,https://en.wikipedia.org/wiki/Systems_philosophy,Ervin László (1972)
+Philosophy of Complexity,Assemblage Theory,https://en.wikipedia.org/wiki/Assemblage_(philosophy),Gilles Deleuze & Félix Guattari (1980); Manuel DeLanda (2006)
+Philosophy of Complexity,Organicism,https://en.wikipedia.org/wiki/Organicism,
+Philosophy of Complexity,Paradigm Shift,https://en.wikipedia.org/wiki/Paradigm_shift,"Thomas Kuhn (The Structure of Scientific Revolutions, 1962)"
+Philosophy of Complexity,Map–Territory Relation,https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation,Alfred Korzybski (1931)
+Philosophy of Complexity,Real Patterns,,Daniel Dennett (1991)
+"Modelling, Inference and Methods",Stock and Flow Models,https://en.wikipedia.org/wiki/Stock_and_flow,Jay Forrester (1961)
+"Modelling, Inference and Methods",Causal Loop Diagrams,https://en.wikipedia.org/wiki/Causal_loop_diagram,
+"Modelling, Inference and Methods",Sensitivity Analysis,https://en.wikipedia.org/wiki/Sensitivity_analysis,
+"Modelling, Inference and Methods",Uncertainty Quantification,https://en.wikipedia.org/wiki/Uncertainty_quantification,
+"Modelling, Inference and Methods",Pattern-Oriented Modelling,,Volker Grimm and colleagues (2005)
+"Modelling, Inference and Methods",ODD Protocol,,Volker Grimm and colleagues (2006)
+"Modelling, Inference and Methods",Participatory Modelling,https://en.wikipedia.org/wiki/Participatory_modeling,
+"Modelling, Inference and Methods",Surrogate Data Testing,https://en.wikipedia.org/wiki/Surrogate_data_testing,James Theiler and colleagues (1992)
+"Modelling, Inference and Methods",Bayesian Inference,https://en.wikipedia.org/wiki/Bayesian_inference,Thomas Bayes (1763); Pierre-Simon Laplace (1774)
+"Modelling, Inference and Methods",Approximate Bayesian Computation,https://en.wikipedia.org/wiki/Approximate_Bayesian_computation,Donald Rubin (1984); Simon Tavaré and colleagues (1997)
+"Modelling, Inference and Methods",Causal Inference,https://en.wikipedia.org/wiki/Causal_inference,Donald Rubin (1974); Judea Pearl (2000)
+"Modelling, Inference and Methods",Path Analysis,https://en.wikipedia.org/wiki/Path_analysis_(statistics),Sewall Wright (1921)
+"Modelling, Inference and Methods",Qualitative Comparative Analysis,https://en.wikipedia.org/wiki/Qualitative_comparative_analysis,Charles Ragin (1987)
+"Modelling, Inference and Methods",Scenario Planning,https://en.wikipedia.org/wiki/Scenario_planning,"Herman Kahn (RAND Corporation, 1950s); Pierre Wack (Royal Dutch Shell, 1970s)"
+"Modelling, Inference and Methods",Exploratory Modelling,,Steven Bankes (1993)
+"Modelling, Inference and Methods",Robust Decision-Making,https://en.wikipedia.org/wiki/Robust_decision-making,"Robert Lempert, Steven Popper & Steven Bankes (2003)"
+"Modelling, Inference and Methods",Multiscale Modelling,https://en.wikipedia.org/wiki/Multiscale_modeling,
+"Modelling, Inference and Methods",Power-Law Fitting,,"Aaron Clauset, Cosma Shalizi & Mark Newman (2009)"
+Institutions and Landmark Works,Santa Fe Institute,https://en.wikipedia.org/wiki/Santa_Fe_Institute,"George Cowan, David Pines, Stirling Colgate, Murray Gell-Mann, Nicholas Metropolis and colleagues (founded 1984)"
+Institutions and Landmark Works,New England Complex Systems Institute,https://en.wikipedia.org/wiki/New_England_Complex_Systems_Institute,Yaneer Bar-Yam (1996)
+Institutions and Landmark Works,Complexity Science Hub Vienna,https://en.wikipedia.org/wiki/Complexity_Science_Hub_Vienna,Stefan Thurner (founding president; established in the mid-2010s)
+Institutions and Landmark Works,Max Planck Institute for the Physics of Complex Systems,https://en.wikipedia.org/wiki/Max_Planck_Institute_for_the_Physics_of_Complex_Systems,"Peter Fulde (founding director, 1993)"
+Institutions and Landmark Works,Society for General Systems Research,https://en.wikipedia.org/wiki/International_Society_for_the_Systems_Sciences,"Ludwig von Bertalanffy, Kenneth Boulding, Ralph Gerard & Anatol Rapoport (1954–1956)"
+Institutions and Landmark Works,Club of Rome,https://en.wikipedia.org/wiki/Club_of_Rome,Aurelio Peccei & Alexander King (1968)
+Institutions and Landmark Works,Biological Computer Laboratory,https://en.wikipedia.org/wiki/Biological_Computer_Laboratory,"Heinz von Foerster (University of Illinois, 1958)"
+Institutions and Landmark Works,International Institute for Applied Systems Analysis,https://en.wikipedia.org/wiki/International_Institute_for_Applied_Systems_Analysis,Founded 1972; Howard Raiffa (first director)
+Institutions and Landmark Works,Center for Nonlinear Studies,,Los Alamos National Laboratory (1980)
+Institutions and Landmark Works,Institute for Scientific Interchange,https://en.wikipedia.org/wiki/Institute_for_Scientific_Interchange,"Mario Rasetti (Turin, 1983)"
+Institutions and Landmark Works,Ratio Club,https://en.wikipedia.org/wiki/Ratio_Club,"John Bates (founder, 1949)"
+Institutions and Landmark Works,Dynamical Systems Collective,,"J. Doyne Farmer, Norman Packard, James Crutchfield & Robert Shaw (University of California, Santa Cruz, late 1970s)"
+Institutions and Landmark Works,Dartmouth Workshop,https://en.wikipedia.org/wiki/Dartmouth_workshop,"John McCarthy, Marvin Minsky, Nathaniel Rochester & Claude Shannon (1956)"
+Institutions and Landmark Works,Complex Systems (Journal),https://en.wikipedia.org/wiki/Complex_Systems_(journal),Stephen Wolfram (1987)
+Institutions and Landmark Works,Science and Complexity,,"Warren Weaver (American Scientist, 1948)"
+Institutions and Landmark Works,The Architecture of Complexity,,Herbert Simon (1962)
+Institutions and Landmark Works,Cybernetics: Or Control and Communication in the Animal and the Machine,https://en.wikipedia.org/wiki/Cybernetics:_Or_Control_and_Communication_in_the_Animal_and_the_Machine,Norbert Wiener (1948)
+Institutions and Landmark Works,A Mathematical Theory of Communication,https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication,Claude Shannon (1948)
+Institutions and Landmark Works,On Growth and Form,https://en.wikipedia.org/wiki/On_Growth_and_Form,D'Arcy Thompson (1917)
+Institutions and Landmark Works,Design for a Brain,,W. Ross Ashby (1952)
+Institutions and Landmark Works,Steps to an Ecology of Mind,https://en.wikipedia.org/wiki/Steps_to_an_Ecology_of_Mind,Gregory Bateson (1972)
+Institutions and Landmark Works,The Sciences of the Artificial,https://en.wikipedia.org/wiki/The_Sciences_of_the_Artificial,Herbert Simon (1969)
+Institutions and Landmark Works,Order Out of Chaos,,Ilya Prigogine & Isabelle Stengers (1984)
+Institutions and Landmark Works,Chaos: Making a New Science,https://en.wikipedia.org/wiki/Chaos:_Making_a_New_Science,James Gleick (1987)
+Institutions and Landmark Works,Complexity: The Emerging Science at the Edge of Order and Chaos,,M. Mitchell Waldrop (1992)
+Institutions and Landmark Works,The Origins of Order,,Stuart Kauffman (1993)
+Institutions and Landmark Works,The Quark and the Jaguar,,Murray Gell-Mann (1994)
+Institutions and Landmark Works,Hidden Order,,John Holland (1995)
+Institutions and Landmark Works,"Gödel, Escher, Bach","https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach",Douglas Hofstadter (1979)
+Institutions and Landmark Works,A New Kind of Science,https://en.wikipedia.org/wiki/A_New_Kind_of_Science,Stephen Wolfram (2002)
+Institutions and Landmark Works,Micromotives and Macrobehavior,https://en.wikipedia.org/wiki/Micromotives_and_Macrobehavior,Thomas Schelling (1978)
+Institutions and Landmark Works,Thinking in Systems,,"Donella Meadows (published posthumously, 2008)"
+Institutions and Landmark Works,The Fractal Geometry of Nature,https://en.wikipedia.org/wiki/The_Fractal_Geometry_of_Nature,Benoit Mandelbrot (1982)
+Institutions and Landmark Works,Complexity: A Guided Tour,,Melanie Mitchell (2009)
+Institutions and Landmark Works,Linked: The New Science of Networks,https://en.wikipedia.org/wiki/Linked:_The_New_Science_of_Networks,Albert-László Barabási (2002)
+Institutions and Landmark Works,Sync: The Emerging Science of Spontaneous Order,,Steven Strogatz (2003)
+Institutions and Landmark Works,Scale (Book),,Geoffrey West (2017)
+Institutions and Landmark Works,The Self-Organizing Universe,,Erich Jantsch (1980)
+Institutions and Landmark Works,How Nature Works,,Per Bak (1996)
+Institutions and Landmark Works,At Home in the Universe,,Stuart Kauffman (1995)
+Institutions and Landmark Works,Growing Artificial Societies,,Joshua Epstein & Robert Axtell (1996)
+Institutions and Landmark Works,Period Three Implies Chaos,,Tien Yien Li & James Yorke (1975)
+Institutions and Landmark Works,Deterministic Nonperiodic Flow,,Edward Lorenz (1963)
+Institutions and Landmark Works,Fermi–Pasta–Ulam–Tsingou Problem,https://en.wikipedia.org/wiki/Fermi%E2%80%93Pasta%E2%80%93Ulam%E2%80%93Tsingou_problem,"Enrico Fermi, John Pasta, Stanislaw Ulam & Mary Tsingou (1955)"
+Institutions and Landmark Works,The Chemical Basis of Morphogenesis,https://en.wikipedia.org/wiki/The_Chemical_Basis_of_Morphogenesis,Alan Turing (1952)
+Institutions and Landmark Works,"Behavior, Purpose and Teleology",,"Arturo Rosenblueth, Norbert Wiener & Julian Bigelow (1943)"
+Institutions and Landmark Works,A Logical Calculus of the Ideas Immanent in Nervous Activity,https://en.wikipedia.org/wiki/A_Logical_Calculus_of_the_Ideas_Immanent_in_Nervous_Activity,Warren McCulloch & Walter Pitts (1943)
+Institutions and Landmark Works,The Use of Knowledge in Society,https://en.wikipedia.org/wiki/The_Use_of_Knowledge_in_Society,Friedrich Hayek (1945)

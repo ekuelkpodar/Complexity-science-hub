@@ -6,7 +6,7 @@ import { HistoryCard } from "@/components/history/history-card";
 import { PageHeader, PageShell } from "@/components/layout/page-header";
 import { Badge } from "@/components/ui/badge";
 import { Section } from "@/components/ui/card";
-import { ProvenanceList, ReferenceLink } from "@/components/ui/provenance";
+import { ProvenanceList, ReferenceLink, SourceBadge } from "@/components/ui/provenance";
 import { conceptById, getResearcher, historyById, originatorById, pick, researcherById, researchers } from "@/lib/data";
 import { toHistoryCard } from "@/lib/data/cards";
 import { LINK_METHOD_LABEL } from "@/lib/labels";
@@ -61,6 +61,7 @@ export default async function ResearcherPage({ params }: { params: Promise<{ slu
               {r.group}
             </Link>
           ) : null}
+          <SourceBadge source={r.profileSource} label={r.source === "supplement" ? "Supplement" : "Supplement profile"} />
           {r.isGroupLabel ? <Badge variant="warn">Several people in one workbook cell</Badge> : null}
           <Link href={`/graph?focus=${r.id}`} className="inline-flex items-center gap-1 font-mono text-xs text-accent hover:underline">
             <Network aria-hidden className="size-3.5" /> View in knowledge graph
@@ -74,7 +75,7 @@ export default async function ResearcherPage({ params }: { params: Promise<{ slu
             <div className="flex gap-3 rounded-lg border border-warn/40 bg-warn/5 p-4 text-sm text-muted">
               <TriangleAlert aria-hidden className="mt-0.5 size-4 shrink-0 text-warn" />
               <p>
-                The workbook also contains{" "}
+                The atlas also contains{" "}
                 {lookalikes.map((o, i) => (
                   <span key={o.id}>
                     {i > 0 ? ", " : ""}
@@ -90,7 +91,16 @@ export default async function ResearcherPage({ params }: { params: Promise<{ slu
 
           <Section id="contribution" title="Key scientific contribution">
             {r.contribution ? (
-              <p className="text-[1.05rem] leading-relaxed text-ink">{r.contribution}</p>
+              <>
+                <p className="text-[1.05rem] leading-relaxed text-ink">{r.contribution}</p>
+                {r.profileSource === "supplement" ? (
+                  <p className="mt-3 text-sm text-muted">
+                    {r.source === "supplement"
+                      ? "This person is not in the source workbook. The field, group and contribution above come from the editorial supplement and have not been independently verified."
+                      : "The workbook names this person only on its map. The field, group and contribution above come from the editorial supplement and have not been independently verified."}
+                  </p>
+                ) : null}
+              </>
             ) : (
               <p className="text-sm text-muted">
                 {r.name} has no row in the People sheet, so no discipline, group or key contribution is recorded. The Map Originators rows below are the only source for this page.
@@ -101,9 +111,9 @@ export default async function ResearcherPage({ params }: { params: Promise<{ slu
             ) : null}
           </Section>
 
-          <Section id="concepts" title="Associated concepts" description="Concepts the workbook connects to this person, with the basis for each link.">
+          <Section id="concepts" title="Associated concepts" description="Concepts the source data connects to this person, with the basis for each link.">
             {r.conceptLinks.length === 0 ? (
-              <p className="text-sm text-muted">No documented workbook association links this person to a concept in the atlas.</p>
+              <p className="text-sm text-muted">No documented association links this person to a concept in the atlas.</p>
             ) : (
               <ul className="grid gap-3 sm:grid-cols-2">
                 {pick(conceptById, r.conceptIds).map((c) => {
@@ -116,7 +126,9 @@ export default async function ResearcherPage({ params }: { params: Promise<{ slu
                       <ul className="mt-2 space-y-1.5">
                         {links.map((l) => (
                           <li key={l.method} className="flex flex-wrap items-center gap-1.5 text-xs text-muted">
-                            <Badge variant={l.status === "direct" ? "accent" : "warn"}>{l.status === "direct" ? "Direct" : "Inferred"}</Badge>
+                            <Badge variant={l.status === "direct" ? "accent" : l.status === "supplement" ? "teal" : "warn"}>
+                              {l.status === "direct" ? "Direct" : l.status === "supplement" ? "Supplement" : "Inferred"}
+                            </Badge>
                             {LINK_METHOD_LABEL[l.method]}
                           </li>
                         ))}
@@ -129,9 +141,9 @@ export default async function ResearcherPage({ params }: { params: Promise<{ slu
             )}
           </Section>
 
-          <Section id="history" title="Historical contributions" description="Rows of the Map Originators sheet naming this person. Era labels are approximate periods of the map placement, not dates of birth, discovery or publication.">
+          <Section id="history" title="Historical contributions" description="Workbook Map Originators rows and supplement history rows naming this person. Workbook era labels are approximate periods of the map placement; supplement eras are approximate decades of the cited work. Neither is a date of birth.">
             {historyRecords.length === 0 ? (
-              <p className="text-sm text-muted">This person is not named in the Map Originators sheet.</p>
+              <p className="text-sm text-muted">This person is not named in a historical contribution row.</p>
             ) : (
               <div className="grid gap-3 sm:grid-cols-2">
                 {historyRecords.map((h) => (
@@ -142,7 +154,7 @@ export default async function ResearcherPage({ params }: { params: Promise<{ slu
           </Section>
 
           {mentions.length > 0 ? (
-            <Section id="mentions" title="Mentions in originator notes" description="Concept Originators records whose text contains this exact name.">
+            <Section id="mentions" title="Mentions in originator notes" description="Originator records whose text contains this exact name.">
               <ul className="space-y-3">
                 {mentions.map((o) => (
                   <li key={o.id} className="rounded-lg border border-line bg-panel p-4 text-sm">
@@ -166,7 +178,7 @@ export default async function ResearcherPage({ params }: { params: Promise<{ slu
                 <ReferenceLink key={ref.url} reference={ref} />
               ))}
             </div>
-            <p className="mt-3 text-xs leading-relaxed text-muted">The workbook stores a search link for each person rather than a specific article, so the destination is not guaranteed to be about this individual.</p>
+            <p className="mt-3 text-xs leading-relaxed text-muted">Each person has a Wikipedia search link rather than a specific article, so the destination is not guaranteed to be about this individual.</p>
           </div>
           <div className="rounded-lg border border-line bg-panel p-4">
             <h2 className="eyebrow mb-3">Source provenance</h2>

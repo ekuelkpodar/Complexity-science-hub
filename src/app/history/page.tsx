@@ -20,10 +20,11 @@ export default function HistoryPage() {
         crumbs={[{ label: "History" }]}
         description={
           <>
-            {stats.historicalContributions} contributions from the workbook&apos;s Map Originators sheet, organised by its {stats.tracks} research tracks.{" "}
-            <strong className="font-semibold text-ink">Reading the eras:</strong> each era is the approximate period under which a topic is placed on the source map. It is not the date of a
-            person&apos;s birth, of a discovery or of a publication — several figures were active long before or after the era their topic is filed under. Labels and attributions are shown
-            exactly as recorded, without correction.
+            {stats.historicalContributions} contributions in {stats.tracks} research tracks: {stats.workbook.historicalContributions} from the workbook&apos;s Map Originators sheet and{" "}
+            {stats.supplement.historicalContributions} from the editorial supplement, labelled as such. <strong className="font-semibold text-ink">Reading the eras:</strong> for workbook
+            rows, each era is the approximate period under which a topic is placed on the source map. It is not the date of a person&apos;s birth, of a discovery or of a publication —
+            several figures were active long before or after the era their topic is filed under — and it is shown exactly as recorded, without correction. For supplement rows, the era is
+            the approximate decade of the cited work.
           </>
         }
       />

@@ -1,10 +1,10 @@
 {
   "source": "https://en.wikipedia.org/w/api.php",
-  "checked": 427,
+  "checked": 829,
   "summary": {
     "missing": 273,
-    "ok": 41,
-    "redirect": 104,
+    "ok": 433,
+    "redirect": 114,
     "disambiguation": 9
   },
   "results": {
@@ -12,9 +12,33 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/A_Logical_Calculus_of_the_Ideas_Immanent_in_Nervous_Activity": {
+      "status": "ok",
+      "resolvedTitle": "A Logical Calculus of the Ideas Immanent in Nervous Activity"
+    },
+    "https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication": {
+      "status": "ok",
+      "resolvedTitle": "A Mathematical Theory of Communication"
+    },
+    "https://en.wikipedia.org/wiki/A_New_Kind_of_Science": {
+      "status": "ok",
+      "resolvedTitle": "A New Kind of Science"
+    },
+    "https://en.wikipedia.org/wiki/Abelian_sandpile_model": {
+      "status": "ok",
+      "resolvedTitle": "Abelian sandpile model"
+    },
+    "https://en.wikipedia.org/wiki/Abiogenesis": {
+      "status": "ok",
+      "resolvedTitle": "Abiogenesis"
+    },
     "https://en.wikipedia.org/wiki/Active_Matter": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Actor%E2%80%93network_theory": {
+      "status": "ok",
+      "resolvedTitle": "Actor–network theory"
     },
     "https://en.wikipedia.org/wiki/Adaptability": {
       "status": "ok",
@@ -52,6 +76,14 @@
       "status": "redirect",
       "resolvedTitle": "Adaptive system"
     },
+    "https://en.wikipedia.org/wiki/Adaptive_market_hypothesis": {
+      "status": "ok",
+      "resolvedTitle": "Adaptive market hypothesis"
+    },
+    "https://en.wikipedia.org/wiki/Affordance": {
+      "status": "ok",
+      "resolvedTitle": "Affordance"
+    },
     "https://en.wikipedia.org/wiki/Agent-Based_Economics": {
       "status": "missing",
       "resolvedTitle": null
@@ -72,17 +104,57 @@
       "status": "disambiguation",
       "resolvedTitle": "Algorithmic complexity"
     },
+    "https://en.wikipedia.org/wiki/All_models_are_wrong": {
+      "status": "ok",
+      "resolvedTitle": "All models are wrong"
+    },
     "https://en.wikipedia.org/wiki/Alliances": {
       "status": "redirect",
       "resolvedTitle": "Alliance"
+    },
+    "https://en.wikipedia.org/wiki/Allometry": {
+      "status": "ok",
+      "resolvedTitle": "Allometry"
+    },
+    "https://en.wikipedia.org/wiki/Allostasis": {
+      "status": "ok",
+      "resolvedTitle": "Allostasis"
+    },
+    "https://en.wikipedia.org/wiki/Allostatic_load": {
+      "status": "ok",
+      "resolvedTitle": "Allostatic load"
+    },
+    "https://en.wikipedia.org/wiki/Alternative_stable_state": {
+      "status": "ok",
+      "resolvedTitle": "Alternative stable state"
     },
     "https://en.wikipedia.org/wiki/Ant_Colonies": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms": {
+      "status": "ok",
+      "resolvedTitle": "Ant colony optimization algorithms"
+    },
+    "https://en.wikipedia.org/wiki/Anthropocene": {
+      "status": "ok",
+      "resolvedTitle": "Anthropocene"
+    },
     "https://en.wikipedia.org/wiki/Antifragility": {
       "status": "ok",
       "resolvedTitle": "Antifragility"
+    },
+    "https://en.wikipedia.org/wiki/Approximate_Bayesian_computation": {
+      "status": "ok",
+      "resolvedTitle": "Approximate Bayesian computation"
+    },
+    "https://en.wikipedia.org/wiki/Approximate_entropy": {
+      "status": "ok",
+      "resolvedTitle": "Approximate entropy"
+    },
+    "https://en.wikipedia.org/wiki/Arrow's_impossibility_theorem": {
+      "status": "ok",
+      "resolvedTitle": "Arrow's impossibility theorem"
     },
     "https://en.wikipedia.org/wiki/Artificial_Intelligence": {
       "status": "redirect",
@@ -92,9 +164,21 @@
       "status": "redirect",
       "resolvedTitle": "Artificial life"
     },
+    "https://en.wikipedia.org/wiki/Assemblage_(philosophy)": {
+      "status": "ok",
+      "resolvedTitle": "Assemblage (philosophy)"
+    },
     "https://en.wikipedia.org/wiki/Assembly_Theory": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Assortativity": {
+      "status": "ok",
+      "resolvedTitle": "Assortativity"
+    },
+    "https://en.wikipedia.org/wiki/Astrobiology": {
+      "status": "ok",
+      "resolvedTitle": "Astrobiology"
     },
     "https://en.wikipedia.org/wiki/Atmospheric_Systems": {
       "status": "missing",
@@ -108,25 +192,69 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Autocatalytic_set": {
+      "status": "ok",
+      "resolvedTitle": "Autocatalytic set"
+    },
     "https://en.wikipedia.org/wiki/Autopoiesis": {
       "status": "ok",
       "resolvedTitle": "Autopoiesis"
+    },
+    "https://en.wikipedia.org/wiki/Avida_(software)": {
+      "status": "ok",
+      "resolvedTitle": "Avida (software)"
+    },
+    "https://en.wikipedia.org/wiki/Backpropagation": {
+      "status": "ok",
+      "resolvedTitle": "Backpropagation"
+    },
+    "https://en.wikipedia.org/wiki/Balance_theory": {
+      "status": "ok",
+      "resolvedTitle": "Balance theory"
     },
     "https://en.wikipedia.org/wiki/Banking_Networks": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model": {
+      "status": "ok",
+      "resolvedTitle": "Barabási–Albert model"
+    },
     "https://en.wikipedia.org/wiki/Basal_Cognition": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Basic_reproduction_number": {
+      "status": "ok",
+      "resolvedTitle": "Basic reproduction number"
+    },
+    "https://en.wikipedia.org/wiki/Bass_diffusion_model": {
+      "status": "ok",
+      "resolvedTitle": "Bass diffusion model"
+    },
+    "https://en.wikipedia.org/wiki/Bayesian_inference": {
+      "status": "ok",
+      "resolvedTitle": "Bayesian inference"
     },
     "https://en.wikipedia.org/wiki/Bee_Colonies": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Belousov%E2%80%93Zhabotinsky_reaction": {
+      "status": "ok",
+      "resolvedTitle": "Belousov–Zhabotinsky reaction"
+    },
+    "https://en.wikipedia.org/wiki/Betweenness_centrality": {
+      "status": "ok",
+      "resolvedTitle": "Betweenness centrality"
+    },
     "https://en.wikipedia.org/wiki/Bifurcation_Theory": {
       "status": "redirect",
       "resolvedTitle": "Bifurcation theory"
+    },
+    "https://en.wikipedia.org/wiki/Big_History": {
+      "status": "ok",
+      "resolvedTitle": "Big History"
     },
     "https://en.wikipedia.org/wiki/Biodiversity_Dynamics": {
       "status": "missing",
@@ -140,6 +268,18 @@
       "status": "redirect",
       "resolvedTitle": "Biofilm"
     },
+    "https://en.wikipedia.org/wiki/Biological_Computer_Laboratory": {
+      "status": "ok",
+      "resolvedTitle": "Biological Computer Laboratory"
+    },
+    "https://en.wikipedia.org/wiki/Biosphere": {
+      "status": "ok",
+      "resolvedTitle": "Biosphere"
+    },
+    "https://en.wikipedia.org/wiki/Bipartite_graph": {
+      "status": "ok",
+      "resolvedTitle": "Bipartite graph"
+    },
     "https://en.wikipedia.org/wiki/Bird_Flocking": {
       "status": "missing",
       "resolvedTitle": null
@@ -148,13 +288,57 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Black_box": {
+      "status": "ok",
+      "resolvedTitle": "Black box"
+    },
+    "https://en.wikipedia.org/wiki/Boids": {
+      "status": "ok",
+      "resolvedTitle": "Boids"
+    },
+    "https://en.wikipedia.org/wiki/Boltzmann_machine": {
+      "status": "ok",
+      "resolvedTitle": "Boltzmann machine"
+    },
+    "https://en.wikipedia.org/wiki/Boolean_network": {
+      "status": "ok",
+      "resolvedTitle": "Boolean network"
+    },
     "https://en.wikipedia.org/wiki/Bounded_Rationality": {
       "status": "redirect",
       "resolvedTitle": "Bounded rationality"
     },
+    "https://en.wikipedia.org/wiki/Braess's_paradox": {
+      "status": "ok",
+      "resolvedTitle": "Braess's paradox"
+    },
     "https://en.wikipedia.org/wiki/Brain_Dynamics": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Brownian_motion": {
+      "status": "ok",
+      "resolvedTitle": "Brownian motion"
+    },
+    "https://en.wikipedia.org/wiki/Bullwhip_effect": {
+      "status": "ok",
+      "resolvedTitle": "Bullwhip effect"
+    },
+    "https://en.wikipedia.org/wiki/Butterfly_effect": {
+      "status": "ok",
+      "resolvedTitle": "Butterfly effect"
+    },
+    "https://en.wikipedia.org/wiki/Campbell's_law": {
+      "status": "ok",
+      "resolvedTitle": "Campbell's law"
+    },
+    "https://en.wikipedia.org/wiki/Canalisation_(genetics)": {
+      "status": "ok",
+      "resolvedTitle": "Canalisation (genetics)"
+    },
+    "https://en.wikipedia.org/wiki/Carrying_capacity": {
+      "status": "ok",
+      "resolvedTitle": "Carrying capacity"
     },
     "https://en.wikipedia.org/wiki/Cascading_Failures": {
       "status": "ok",
@@ -176,13 +360,37 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Causal_inference": {
+      "status": "ok",
+      "resolvedTitle": "Causal inference"
+    },
+    "https://en.wikipedia.org/wiki/Causal_loop_diagram": {
+      "status": "ok",
+      "resolvedTitle": "Causal loop diagram"
+    },
     "https://en.wikipedia.org/wiki/Cellular_Automata": {
       "status": "redirect",
       "resolvedTitle": "Cellular automaton"
     },
+    "https://en.wikipedia.org/wiki/Central_place_theory": {
+      "status": "ok",
+      "resolvedTitle": "Central place theory"
+    },
+    "https://en.wikipedia.org/wiki/Centrality": {
+      "status": "ok",
+      "resolvedTitle": "Centrality"
+    },
     "https://en.wikipedia.org/wiki/Chaitin_Complexity": {
       "status": "redirect",
       "resolvedTitle": "Kolmogorov complexity"
+    },
+    "https://en.wikipedia.org/wiki/Channel_capacity": {
+      "status": "ok",
+      "resolvedTitle": "Channel capacity"
+    },
+    "https://en.wikipedia.org/wiki/Chaos:_Making_a_New_Science": {
+      "status": "ok",
+      "resolvedTitle": "Chaos: Making a New Science"
     },
     "https://en.wikipedia.org/wiki/Chaos_Control": {
       "status": "disambiguation",
@@ -192,9 +400,25 @@
       "status": "redirect",
       "resolvedTitle": "Chaos theory"
     },
+    "https://en.wikipedia.org/wiki/Chaos_engineering": {
+      "status": "ok",
+      "resolvedTitle": "Chaos engineering"
+    },
+    "https://en.wikipedia.org/wiki/Chemoton": {
+      "status": "ok",
+      "resolvedTitle": "Chemoton"
+    },
+    "https://en.wikipedia.org/wiki/Chicken_(game)": {
+      "status": "ok",
+      "resolvedTitle": "Chicken (game)"
+    },
     "https://en.wikipedia.org/wiki/Cities_as_Complex_Systems": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Citizen_science": {
+      "status": "ok",
+      "resolvedTitle": "Citizen science"
     },
     "https://en.wikipedia.org/wiki/Civil_Wars": {
       "status": "disambiguation",
@@ -207,6 +431,14 @@
     "https://en.wikipedia.org/wiki/Cliodynamics": {
       "status": "ok",
       "resolvedTitle": "Cliodynamics"
+    },
+    "https://en.wikipedia.org/wiki/Club_of_Rome": {
+      "status": "ok",
+      "resolvedTitle": "Club of Rome"
+    },
+    "https://en.wikipedia.org/wiki/Clustering_coefficient": {
+      "status": "ok",
+      "resolvedTitle": "Clustering coefficient"
     },
     "https://en.wikipedia.org/wiki/Coalition_Formation": {
       "status": "missing",
@@ -252,6 +484,18 @@
       "status": "redirect",
       "resolvedTitle": "Collective intelligence"
     },
+    "https://en.wikipedia.org/wiki/Collective_action_problem": {
+      "status": "ok",
+      "resolvedTitle": "Collective action problem"
+    },
+    "https://en.wikipedia.org/wiki/Collective_animal_behavior": {
+      "status": "ok",
+      "resolvedTitle": "Collective animal behavior"
+    },
+    "https://en.wikipedia.org/wiki/Commons-based_peer_production": {
+      "status": "ok",
+      "resolvedTitle": "Commons-based peer production"
+    },
     "https://en.wikipedia.org/wiki/Commons_Governance": {
       "status": "missing",
       "resolvedTitle": null
@@ -267,6 +511,10 @@
     "https://en.wikipedia.org/wiki/Community_Detection": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Compartmental_models_in_epidemiology": {
+      "status": "redirect",
+      "resolvedTitle": "Compartmental models (epidemiology)"
     },
     "https://en.wikipedia.org/wiki/Complex_Adaptive_AI": {
       "status": "missing",
@@ -288,9 +536,17 @@
       "status": "ok",
       "resolvedTitle": "Complex Networks"
     },
+    "https://en.wikipedia.org/wiki/Complex_Systems_(journal)": {
+      "status": "ok",
+      "resolvedTitle": "Complex Systems (journal)"
+    },
     "https://en.wikipedia.org/wiki/Complex_Systems_Simulation": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Complex_interdependence": {
+      "status": "ok",
+      "resolvedTitle": "Complex interdependence"
     },
     "https://en.wikipedia.org/wiki/Complexity_Economics": {
       "status": "missing",
@@ -299,6 +555,10 @@
     "https://en.wikipedia.org/wiki/Complexity_Metrics": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Complexity_Science_Hub_Vienna": {
+      "status": "redirect",
+      "resolvedTitle": "Complexity Science Hub"
     },
     "https://en.wikipedia.org/wiki/Complexity_theory": {
       "status": "disambiguation",
@@ -328,6 +588,14 @@
       "status": "ok",
       "resolvedTitle": "Computational complexity"
     },
+    "https://en.wikipedia.org/wiki/Condorcet's_jury_theorem": {
+      "status": "ok",
+      "resolvedTitle": "Condorcet's jury theorem"
+    },
+    "https://en.wikipedia.org/wiki/Configuration_model": {
+      "status": "ok",
+      "resolvedTitle": "Configuration model"
+    },
     "https://en.wikipedia.org/wiki/Conflict_Dynamics": {
       "status": "missing",
       "resolvedTitle": null
@@ -340,6 +608,18 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Connectome": {
+      "status": "ok",
+      "resolvedTitle": "Connectome"
+    },
+    "https://en.wikipedia.org/wiki/Consilience": {
+      "status": "ok",
+      "resolvedTitle": "Consilience"
+    },
+    "https://en.wikipedia.org/wiki/Constructor_theory": {
+      "status": "ok",
+      "resolvedTitle": "Constructor theory"
+    },
     "https://en.wikipedia.org/wiki/Contagion_Models": {
       "status": "missing",
       "resolvedTitle": null
@@ -347,6 +627,10 @@
     "https://en.wikipedia.org/wiki/Continuous_Automata": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Control_theory": {
+      "status": "ok",
+      "resolvedTitle": "Control theory"
     },
     "https://en.wikipedia.org/wiki/Controllability": {
       "status": "ok",
@@ -360,9 +644,33 @@
       "status": "redirect",
       "resolvedTitle": "Conversation theory"
     },
+    "https://en.wikipedia.org/wiki/Conway's_Game_of_Life": {
+      "status": "ok",
+      "resolvedTitle": "Conway's Game of Life"
+    },
+    "https://en.wikipedia.org/wiki/Conway's_law": {
+      "status": "ok",
+      "resolvedTitle": "Conway's law"
+    },
+    "https://en.wikipedia.org/wiki/Core%E2%80%93periphery_structure": {
+      "status": "ok",
+      "resolvedTitle": "Core–periphery structure"
+    },
     "https://en.wikipedia.org/wiki/Coupled_Systems": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Coupled_human%E2%80%93environment_system": {
+      "status": "ok",
+      "resolvedTitle": "Coupled human–environment system"
+    },
+    "https://en.wikipedia.org/wiki/Coupled_map_lattice": {
+      "status": "ok",
+      "resolvedTitle": "Coupled map lattice"
+    },
+    "https://en.wikipedia.org/wiki/Creative_destruction": {
+      "status": "ok",
+      "resolvedTitle": "Creative destruction"
     },
     "https://en.wikipedia.org/wiki/Crisis_Management": {
       "status": "redirect",
@@ -379,6 +687,10 @@
     "https://en.wikipedia.org/wiki/Critical_Transitions": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Critical_systems_thinking": {
+      "status": "ok",
+      "resolvedTitle": "Critical systems thinking"
     },
     "https://en.wikipedia.org/wiki/Criticality": {
       "status": "disambiguation",
@@ -404,29 +716,73 @@
       "status": "redirect",
       "resolvedTitle": "Cultural evolution"
     },
+    "https://en.wikipedia.org/wiki/Cyber-physical_system": {
+      "status": "ok",
+      "resolvedTitle": "Cyber-physical system"
+    },
     "https://en.wikipedia.org/wiki/Cybernetics": {
       "status": "ok",
       "resolvedTitle": "Cybernetics"
+    },
+    "https://en.wikipedia.org/wiki/Cybernetics:_Or_Control_and_Communication_in_the_Animal_and_the_Machine": {
+      "status": "ok",
+      "resolvedTitle": "Cybernetics: Or Control and Communication in the Animal and the Machine"
     },
     "https://en.wikipedia.org/wiki/Cynefin_Framework": {
       "status": "redirect",
       "resolvedTitle": "Cynefin framework"
     },
+    "https://en.wikipedia.org/wiki/Daisyworld": {
+      "status": "ok",
+      "resolvedTitle": "Daisyworld"
+    },
+    "https://en.wikipedia.org/wiki/Dartmouth_workshop": {
+      "status": "ok",
+      "resolvedTitle": "Dartmouth workshop"
+    },
+    "https://en.wikipedia.org/wiki/Data_assimilation": {
+      "status": "ok",
+      "resolvedTitle": "Data assimilation"
+    },
     "https://en.wikipedia.org/wiki/Decision_Systems": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Deep_learning": {
+      "status": "ok",
+      "resolvedTitle": "Deep learning"
     },
     "https://en.wikipedia.org/wiki/Defense_and_Security_Complexity": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Degeneracy_(biology)": {
+      "status": "ok",
+      "resolvedTitle": "Degeneracy (biology)"
+    },
+    "https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)": {
+      "status": "ok",
+      "resolvedTitle": "Degeneracy (graph theory)"
+    },
+    "https://en.wikipedia.org/wiki/Degree_distribution": {
+      "status": "ok",
+      "resolvedTitle": "Degree distribution"
+    },
     "https://en.wikipedia.org/wiki/Delay_Embedding": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Delphi_method": {
+      "status": "ok",
+      "resolvedTitle": "Delphi method"
+    },
     "https://en.wikipedia.org/wiki/Deterministic_Chaos": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Detrended_fluctuation_analysis": {
+      "status": "ok",
+      "resolvedTitle": "Detrended fluctuation analysis"
     },
     "https://en.wikipedia.org/wiki/Developmental_Dynamics": {
       "status": "ok",
@@ -436,9 +792,21 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Diffusion-limited_aggregation": {
+      "status": "ok",
+      "resolvedTitle": "Diffusion-limited aggregation"
+    },
     "https://en.wikipedia.org/wiki/Diffusion_Processes": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Diffusion_model": {
+      "status": "ok",
+      "resolvedTitle": "Diffusion model"
+    },
+    "https://en.wikipedia.org/wiki/Diffusion_of_innovations": {
+      "status": "ok",
+      "resolvedTitle": "Diffusion of innovations"
     },
     "https://en.wikipedia.org/wiki/Digital_Organisms": {
       "status": "missing",
@@ -455,6 +823,10 @@
     "https://en.wikipedia.org/wiki/Directed_Graphs": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Directed_percolation": {
+      "status": "ok",
+      "resolvedTitle": "Directed percolation"
     },
     "https://en.wikipedia.org/wiki/Disaster_Dynamics": {
       "status": "missing",
@@ -480,6 +852,14 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Double_bind": {
+      "status": "ok",
+      "resolvedTitle": "Double bind"
+    },
+    "https://en.wikipedia.org/wiki/Double_descent": {
+      "status": "ok",
+      "resolvedTitle": "Double descent"
+    },
     "https://en.wikipedia.org/wiki/Downward_Causation": {
       "status": "missing",
       "resolvedTitle": null
@@ -492,9 +872,21 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Dual_inheritance_theory": {
+      "status": "ok",
+      "resolvedTitle": "Dual inheritance theory"
+    },
+    "https://en.wikipedia.org/wiki/Dunbar's_number": {
+      "status": "ok",
+      "resolvedTitle": "Dunbar's number"
+    },
     "https://en.wikipedia.org/wiki/Dynamic_Graph_Learning": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Dynamic_mode_decomposition": {
+      "status": "ok",
+      "resolvedTitle": "Dynamic mode decomposition"
     },
     "https://en.wikipedia.org/wiki/Early_Warning_Signals": {
       "status": "missing",
@@ -504,9 +896,21 @@
       "status": "redirect",
       "resolvedTitle": "Earth system science"
     },
+    "https://en.wikipedia.org/wiki/Echo_chamber_(media)": {
+      "status": "ok",
+      "resolvedTitle": "Echo chamber (media)"
+    },
+    "https://en.wikipedia.org/wiki/Echo_state_network": {
+      "status": "ok",
+      "resolvedTitle": "Echo state network"
+    },
     "https://en.wikipedia.org/wiki/Ecological_Complexity": {
       "status": "ok",
       "resolvedTitle": "Ecological Complexity"
+    },
+    "https://en.wikipedia.org/wiki/Ecological_footprint": {
+      "status": "ok",
+      "resolvedTitle": "Ecological footprint"
     },
     "https://en.wikipedia.org/wiki/Ecology": {
       "status": "ok",
@@ -540,6 +944,10 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Ecosystem_service": {
+      "status": "ok",
+      "resolvedTitle": "Ecosystem service"
+    },
     "https://en.wikipedia.org/wiki/Edge_of_Chaos": {
       "status": "redirect",
       "resolvedTitle": "Edge of chaos"
@@ -555,6 +963,14 @@
     "https://en.wikipedia.org/wiki/Elementary_Automata": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Elite_overproduction": {
+      "status": "redirect",
+      "resolvedTitle": "Peter Turchin"
+    },
+    "https://en.wikipedia.org/wiki/Embodied_cognition": {
+      "status": "ok",
+      "resolvedTitle": "Embodied cognition"
     },
     "https://en.wikipedia.org/wiki/Emergence": {
       "status": "ok",
@@ -576,6 +992,22 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Emergentism": {
+      "status": "ok",
+      "resolvedTitle": "Emergentism"
+    },
+    "https://en.wikipedia.org/wiki/Emergy": {
+      "status": "ok",
+      "resolvedTitle": "Emergy"
+    },
+    "https://en.wikipedia.org/wiki/Empirical_dynamic_modeling": {
+      "status": "ok",
+      "resolvedTitle": "Empirical dynamic modeling"
+    },
+    "https://en.wikipedia.org/wiki/Enactivism": {
+      "status": "ok",
+      "resolvedTitle": "Enactivism"
+    },
     "https://en.wikipedia.org/wiki/Energy_Complexity": {
       "status": "missing",
       "resolvedTitle": null
@@ -588,6 +1020,18 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Energy_cascade": {
+      "status": "ok",
+      "resolvedTitle": "Energy cascade"
+    },
+    "https://en.wikipedia.org/wiki/Energy_return_on_investment": {
+      "status": "ok",
+      "resolvedTitle": "Energy return on investment"
+    },
+    "https://en.wikipedia.org/wiki/Ensemble_forecasting": {
+      "status": "ok",
+      "resolvedTitle": "Ensemble forecasting"
+    },
     "https://en.wikipedia.org/wiki/Entropy": {
       "status": "ok",
       "resolvedTitle": "Entropy"
@@ -596,9 +1040,25 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Entropy_production": {
+      "status": "ok",
+      "resolvedTitle": "Entropy production"
+    },
     "https://en.wikipedia.org/wiki/Epidemic_Spreading": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Equifinality": {
+      "status": "ok",
+      "resolvedTitle": "Equifinality"
+    },
+    "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model": {
+      "status": "ok",
+      "resolvedTitle": "Erdős–Rényi model"
+    },
+    "https://en.wikipedia.org/wiki/Ergodic_theory": {
+      "status": "ok",
+      "resolvedTitle": "Ergodic theory"
     },
     "https://en.wikipedia.org/wiki/Error_Threshold": {
       "status": "missing",
@@ -620,6 +1080,10 @@
       "status": "redirect",
       "resolvedTitle": "The Evolution of Cooperation"
     },
+    "https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy": {
+      "status": "ok",
+      "resolvedTitle": "Evolutionarily stable strategy"
+    },
     "https://en.wikipedia.org/wiki/Evolutionary_AI": {
       "status": "missing",
       "resolvedTitle": null
@@ -640,17 +1104,61 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Evolutionary_developmental_biology": {
+      "status": "ok",
+      "resolvedTitle": "Evolutionary developmental biology"
+    },
+    "https://en.wikipedia.org/wiki/Evolutionary_economics": {
+      "status": "ok",
+      "resolvedTitle": "Evolutionary economics"
+    },
+    "https://en.wikipedia.org/wiki/Evolutionary_game_theory": {
+      "status": "ok",
+      "resolvedTitle": "Evolutionary game theory"
+    },
     "https://en.wikipedia.org/wiki/Evolvability": {
       "status": "ok",
       "resolvedTitle": "Evolvability"
+    },
+    "https://en.wikipedia.org/wiki/Excitable_medium": {
+      "status": "ok",
+      "resolvedTitle": "Excitable medium"
     },
     "https://en.wikipedia.org/wiki/Exploration_vs_Exploitation": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Exponential_family_random_graph_models": {
+      "status": "ok",
+      "resolvedTitle": "Exponential family random graph models"
+    },
+    "https://en.wikipedia.org/wiki/Extended_mind_thesis": {
+      "status": "ok",
+      "resolvedTitle": "Extended mind thesis"
+    },
+    "https://en.wikipedia.org/wiki/Extreme_value_theory": {
+      "status": "ok",
+      "resolvedTitle": "Extreme value theory"
+    },
+    "https://en.wikipedia.org/wiki/Fault_tree_analysis": {
+      "status": "ok",
+      "resolvedTitle": "Fault tree analysis"
+    },
     "https://en.wikipedia.org/wiki/Feedback_Loops": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Feigenbaum_constants": {
+      "status": "ok",
+      "resolvedTitle": "Feigenbaum constants"
+    },
+    "https://en.wikipedia.org/wiki/Fermi%E2%80%93Pasta%E2%80%93Ulam%E2%80%93Tsingou_problem": {
+      "status": "ok",
+      "resolvedTitle": "Fermi–Pasta–Ulam–Tsingou problem"
+    },
+    "https://en.wikipedia.org/wiki/Filter_bubble": {
+      "status": "ok",
+      "resolvedTitle": "Filter bubble"
     },
     "https://en.wikipedia.org/wiki/Financial_Complexity": {
       "status": "missing",
@@ -668,6 +1176,30 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Fisher_information": {
+      "status": "ok",
+      "resolvedTitle": "Fisher information"
+    },
+    "https://en.wikipedia.org/wiki/Fitness_landscape": {
+      "status": "ok",
+      "resolvedTitle": "Fitness landscape"
+    },
+    "https://en.wikipedia.org/wiki/Fluctuation_theorem": {
+      "status": "ok",
+      "resolvedTitle": "Fluctuation theorem"
+    },
+    "https://en.wikipedia.org/wiki/Flux_balance_analysis": {
+      "status": "ok",
+      "resolvedTitle": "Flux balance analysis"
+    },
+    "https://en.wikipedia.org/wiki/Focal_point_(game_theory)": {
+      "status": "ok",
+      "resolvedTitle": "Focal point (game theory)"
+    },
+    "https://en.wikipedia.org/wiki/Fokker%E2%80%93Planck_equation": {
+      "status": "ok",
+      "resolvedTitle": "Fokker–Planck equation"
+    },
     "https://en.wikipedia.org/wiki/Food_Webs": {
       "status": "missing",
       "resolvedTitle": null
@@ -675,6 +1207,10 @@
     "https://en.wikipedia.org/wiki/Forecasting": {
       "status": "ok",
       "resolvedTitle": "Forecasting"
+    },
+    "https://en.wikipedia.org/wiki/Forest-fire_model": {
+      "status": "ok",
+      "resolvedTitle": "Forest-fire model"
     },
     "https://en.wikipedia.org/wiki/Fractal_Dimensions": {
       "status": "missing",
@@ -688,13 +1224,29 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/French_flag_model": {
+      "status": "ok",
+      "resolvedTitle": "French flag model"
+    },
     "https://en.wikipedia.org/wiki/Friendship_Paradox": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Fundamental_diagram_of_traffic_flow": {
+      "status": "ok",
+      "resolvedTitle": "Fundamental diagram of traffic flow"
+    },
+    "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach": {
+      "status": "ok",
+      "resolvedTitle": "Gödel, Escher, Bach"
+    },
     "https://en.wikipedia.org/wiki/Gaia_Hypothesis": {
       "status": "redirect",
       "resolvedTitle": "Gaia hypothesis"
+    },
+    "https://en.wikipedia.org/wiki/Game_theory": {
+      "status": "ok",
+      "resolvedTitle": "Game theory"
     },
     "https://en.wikipedia.org/wiki/Garbage_Can_Model": {
       "status": "redirect",
@@ -708,6 +1260,10 @@
       "status": "redirect",
       "resolvedTitle": "Systems theory"
     },
+    "https://en.wikipedia.org/wiki/Generative_adversarial_network": {
+      "status": "ok",
+      "resolvedTitle": "Generative adversarial network"
+    },
     "https://en.wikipedia.org/wiki/Genetic_Algorithms": {
       "status": "redirect",
       "resolvedTitle": "Genetic algorithm"
@@ -720,6 +1276,22 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Giant_component": {
+      "status": "ok",
+      "resolvedTitle": "Giant component"
+    },
+    "https://en.wikipedia.org/wiki/Gibrat's_law": {
+      "status": "ok",
+      "resolvedTitle": "Gibrat's law"
+    },
+    "https://en.wikipedia.org/wiki/Gillespie_algorithm": {
+      "status": "ok",
+      "resolvedTitle": "Gillespie algorithm"
+    },
+    "https://en.wikipedia.org/wiki/Glass_transition": {
+      "status": "ok",
+      "resolvedTitle": "Glass transition"
+    },
     "https://en.wikipedia.org/wiki/Global_Systems": {
       "status": "missing",
       "resolvedTitle": null
@@ -728,13 +1300,33 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Global_brain": {
+      "status": "ok",
+      "resolvedTitle": "Global brain"
+    },
+    "https://en.wikipedia.org/wiki/Global_workspace_theory": {
+      "status": "ok",
+      "resolvedTitle": "Global workspace theory"
+    },
     "https://en.wikipedia.org/wiki/Good_Regulator_Theorem": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Goodhart's_law": {
+      "status": "ok",
+      "resolvedTitle": "Goodhart's law"
+    },
     "https://en.wikipedia.org/wiki/Governance_Systems": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Granger_causality": {
+      "status": "ok",
+      "resolvedTitle": "Granger causality"
+    },
+    "https://en.wikipedia.org/wiki/Granular_material": {
+      "status": "ok",
+      "resolvedTitle": "Granular material"
     },
     "https://en.wikipedia.org/wiki/Graph_Neural_Networks": {
       "status": "redirect",
@@ -744,13 +1336,37 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Graphon": {
+      "status": "ok",
+      "resolvedTitle": "Graphon"
+    },
+    "https://en.wikipedia.org/wiki/Gravity_model_of_trade": {
+      "status": "ok",
+      "resolvedTitle": "Gravity model of trade"
+    },
+    "https://en.wikipedia.org/wiki/Grokking_(machine_learning)": {
+      "status": "ok",
+      "resolvedTitle": "Grokking (machine learning)"
+    },
     "https://en.wikipedia.org/wiki/Group_Dynamics": {
       "status": "redirect",
       "resolvedTitle": "Group dynamics"
     },
+    "https://en.wikipedia.org/wiki/Group_selection": {
+      "status": "ok",
+      "resolvedTitle": "Group selection"
+    },
+    "https://en.wikipedia.org/wiki/H%C3%A9non_map": {
+      "status": "ok",
+      "resolvedTitle": "Hénon map"
+    },
     "https://en.wikipedia.org/wiki/Halstead_complexity_measures": {
       "status": "ok",
       "resolvedTitle": "Halstead complexity measures"
+    },
+    "https://en.wikipedia.org/wiki/Hausdorff_dimension": {
+      "status": "ok",
+      "resolvedTitle": "Hausdorff dimension"
     },
     "https://en.wikipedia.org/wiki/Health_Networks": {
       "status": "missing",
@@ -760,9 +1376,33 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Heart_rate_variability": {
+      "status": "ok",
+      "resolvedTitle": "Heart rate variability"
+    },
     "https://en.wikipedia.org/wiki/Heavy-Tailed_Distributions": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Hebbian_theory": {
+      "status": "ok",
+      "resolvedTitle": "Hebbian theory"
+    },
+    "https://en.wikipedia.org/wiki/Herd_behavior": {
+      "status": "ok",
+      "resolvedTitle": "Herd behavior"
+    },
+    "https://en.wikipedia.org/wiki/Herd_immunity": {
+      "status": "ok",
+      "resolvedTitle": "Herd immunity"
+    },
+    "https://en.wikipedia.org/wiki/Heterarchy": {
+      "status": "ok",
+      "resolvedTitle": "Heterarchy"
+    },
+    "https://en.wikipedia.org/wiki/Heuristic_(psychology)": {
+      "status": "ok",
+      "resolvedTitle": "Heuristic (psychology)"
     },
     "https://en.wikipedia.org/wiki/Hierarchical_Dynamics": {
       "status": "missing",
@@ -784,21 +1424,45 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Hindsight_bias": {
+      "status": "ok",
+      "resolvedTitle": "Hindsight bias"
+    },
+    "https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model": {
+      "status": "ok",
+      "resolvedTitle": "Hodgkin–Huxley model"
+    },
     "https://en.wikipedia.org/wiki/Holarchies": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Holism": {
+      "status": "ok",
+      "resolvedTitle": "Holism"
     },
     "https://en.wikipedia.org/wiki/Homeostasis": {
       "status": "ok",
       "resolvedTitle": "Homeostasis"
     },
+    "https://en.wikipedia.org/wiki/Homeostat": {
+      "status": "ok",
+      "resolvedTitle": "Homeostat"
+    },
     "https://en.wikipedia.org/wiki/Homophily": {
       "status": "ok",
       "resolvedTitle": "Homophily"
     },
+    "https://en.wikipedia.org/wiki/Hopf_bifurcation": {
+      "status": "ok",
+      "resolvedTitle": "Hopf bifurcation"
+    },
     "https://en.wikipedia.org/wiki/Hopfield_Networks": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Horseshoe_map": {
+      "status": "ok",
+      "resolvedTitle": "Horseshoe map"
     },
     "https://en.wikipedia.org/wiki/How_Complex_Systems_Fail": {
       "status": "missing",
@@ -808,6 +1472,10 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Human-based_computation": {
+      "status": "ok",
+      "resolvedTitle": "Human-based computation"
+    },
     "https://en.wikipedia.org/wiki/Human_Collective_Intelligence": {
       "status": "missing",
       "resolvedTitle": null
@@ -815,6 +1483,18 @@
     "https://en.wikipedia.org/wiki/Human_Mobility": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Human_disease_network": {
+      "status": "ok",
+      "resolvedTitle": "Human disease network"
+    },
+    "https://en.wikipedia.org/wiki/Human_factors_and_ergonomics": {
+      "status": "redirect",
+      "resolvedTitle": "Ergonomics"
+    },
+    "https://en.wikipedia.org/wiki/Hurst_exponent": {
+      "status": "ok",
+      "resolvedTitle": "Hurst exponent"
     },
     "https://en.wikipedia.org/wiki/Hybrid_Intelligence": {
       "status": "missing",
@@ -828,6 +1508,10 @@
       "status": "redirect",
       "resolvedTitle": "Hybrid warfare"
     },
+    "https://en.wikipedia.org/wiki/Hyperbolic_geometric_graph": {
+      "status": "ok",
+      "resolvedTitle": "Hyperbolic geometric graph"
+    },
     "https://en.wikipedia.org/wiki/Hypercycles": {
       "status": "missing",
       "resolvedTitle": null
@@ -836,9 +1520,21 @@
       "status": "redirect",
       "resolvedTitle": "Hypergraph"
     },
+    "https://en.wikipedia.org/wiki/Hysteresis": {
+      "status": "ok",
+      "resolvedTitle": "Hysteresis"
+    },
+    "https://en.wikipedia.org/wiki/Immune_network_theory": {
+      "status": "ok",
+      "resolvedTitle": "Immune network theory"
+    },
     "https://en.wikipedia.org/wiki/Increasing_Returns": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Incrementalism": {
+      "status": "ok",
+      "resolvedTitle": "Incrementalism"
     },
     "https://en.wikipedia.org/wiki/Indirect_Reciprocity": {
       "status": "missing",
@@ -888,6 +1584,10 @@
       "status": "redirect",
       "resolvedTitle": "Information theory"
     },
+    "https://en.wikipedia.org/wiki/Information_geometry": {
+      "status": "ok",
+      "resolvedTitle": "Information geometry"
+    },
     "https://en.wikipedia.org/wiki/Infrastructure_Coupling": {
       "status": "missing",
       "resolvedTitle": null
@@ -908,9 +1608,17 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Institute_for_Scientific_Interchange": {
+      "status": "ok",
+      "resolvedTitle": "Institute for Scientific Interchange"
+    },
     "https://en.wikipedia.org/wiki/Institutional_Dynamics": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Institutional_analysis_and_development_framework": {
+      "status": "ok",
+      "resolvedTitle": "Institutional analysis and development framework"
     },
     "https://en.wikipedia.org/wiki/Institutions": {
       "status": "redirect",
@@ -924,21 +1632,85 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Interdependent_networks": {
+      "status": "ok",
+      "resolvedTitle": "Interdependent networks"
+    },
+    "https://en.wikipedia.org/wiki/Intermittency": {
+      "status": "ok",
+      "resolvedTitle": "Intermittency"
+    },
     "https://en.wikipedia.org/wiki/International_Conflict": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/International_Institute_for_Applied_Systems_Analysis": {
+      "status": "ok",
+      "resolvedTitle": "International Institute for Applied Systems Analysis"
+    },
+    "https://en.wikipedia.org/wiki/International_Society_for_the_Systems_Sciences": {
+      "status": "ok",
+      "resolvedTitle": "International Society for the Systems Sciences"
     },
     "https://en.wikipedia.org/wiki/Internet_Topology": {
       "status": "redirect",
       "resolvedTitle": "Topology of the World Wide Web"
     },
+    "https://en.wikipedia.org/wiki/Internet_of_things": {
+      "status": "ok",
+      "resolvedTitle": "Internet of things"
+    },
+    "https://en.wikipedia.org/wiki/Interpersonal_ties": {
+      "status": "ok",
+      "resolvedTitle": "Interpersonal ties"
+    },
     "https://en.wikipedia.org/wiki/Intervention_Theory": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Invisible_hand": {
+      "status": "ok",
+      "resolvedTitle": "Invisible hand"
+    },
+    "https://en.wikipedia.org/wiki/Iron%E2%80%93sulfur_world_hypothesis": {
+      "status": "ok",
+      "resolvedTitle": "Iron–sulfur world hypothesis"
+    },
+    "https://en.wikipedia.org/wiki/Ising_model": {
+      "status": "ok",
+      "resolvedTitle": "Ising model"
+    },
     "https://en.wikipedia.org/wiki/Island_Biogeography": {
       "status": "redirect",
       "resolvedTitle": "Insular biogeography"
+    },
+    "https://en.wikipedia.org/wiki/Jamming_(physics)": {
+      "status": "ok",
+      "resolvedTitle": "Jamming (physics)"
+    },
+    "https://en.wikipedia.org/wiki/Jarzynski_equality": {
+      "status": "ok",
+      "resolvedTitle": "Jarzynski equality"
+    },
+    "https://en.wikipedia.org/wiki/Just_culture": {
+      "status": "ok",
+      "resolvedTitle": "Just culture"
+    },
+    "https://en.wikipedia.org/wiki/Kalman_filter": {
+      "status": "ok",
+      "resolvedTitle": "Kalman filter"
+    },
+    "https://en.wikipedia.org/wiki/Keystone_species": {
+      "status": "ok",
+      "resolvedTitle": "Keystone species"
+    },
+    "https://en.wikipedia.org/wiki/Kin_selection": {
+      "status": "ok",
+      "resolvedTitle": "Kin selection"
+    },
+    "https://en.wikipedia.org/wiki/Kleiber's_law": {
+      "status": "ok",
+      "resolvedTitle": "Kleiber's law"
     },
     "https://en.wikipedia.org/wiki/Knowledge_Graphs": {
       "status": "missing",
@@ -952,25 +1724,77 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Arnold%E2%80%93Moser_theorem": {
+      "status": "ok",
+      "resolvedTitle": "Kolmogorov–Arnold–Moser theorem"
+    },
     "https://en.wikipedia.org/wiki/Kolmogorov_Complexity": {
       "status": "redirect",
       "resolvedTitle": "Kolmogorov complexity"
+    },
+    "https://en.wikipedia.org/wiki/Kondratiev_wave": {
+      "status": "ok",
+      "resolvedTitle": "Kondratiev wave"
     },
     "https://en.wikipedia.org/wiki/Koopman_Operator_Theory": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence": {
+      "status": "ok",
+      "resolvedTitle": "Kullback–Leibler divergence"
+    },
+    "https://en.wikipedia.org/wiki/Kuramoto_model": {
+      "status": "ok",
+      "resolvedTitle": "Kuramoto model"
+    },
+    "https://en.wikipedia.org/wiki/L%C3%A9vy_flight": {
+      "status": "ok",
+      "resolvedTitle": "Lévy flight"
+    },
+    "https://en.wikipedia.org/wiki/L-system": {
+      "status": "ok",
+      "resolvedTitle": "L-system"
+    },
     "https://en.wikipedia.org/wiki/Landauer's_Principle": {
       "status": "redirect",
       "resolvedTitle": "Landauer's principle"
+    },
+    "https://en.wikipedia.org/wiki/Langevin_equation": {
+      "status": "ok",
+      "resolvedTitle": "Langevin equation"
+    },
+    "https://en.wikipedia.org/wiki/Langton's_ant": {
+      "status": "ok",
+      "resolvedTitle": "Langton's ant"
     },
     "https://en.wikipedia.org/wiki/Language_Evolution": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Laplace's_demon": {
+      "status": "ok",
+      "resolvedTitle": "Laplace's demon"
+    },
     "https://en.wikipedia.org/wiki/Large-Scale_Simulation": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Large_deviations_theory": {
+      "status": "ok",
+      "resolvedTitle": "Large deviations theory"
+    },
+    "https://en.wikipedia.org/wiki/Large_language_model": {
+      "status": "ok",
+      "resolvedTitle": "Large language model"
+    },
+    "https://en.wikipedia.org/wiki/Last_universal_common_ancestor": {
+      "status": "ok",
+      "resolvedTitle": "Last universal common ancestor"
+    },
+    "https://en.wikipedia.org/wiki/Lattice_gas_automaton": {
+      "status": "ok",
+      "resolvedTitle": "Lattice gas automaton"
     },
     "https://en.wikipedia.org/wiki/Law_of_Requisite_Variety": {
       "status": "redirect",
@@ -988,13 +1812,45 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv_complexity": {
+      "status": "ok",
+      "resolvedTitle": "Lempel–Ziv complexity"
+    },
+    "https://en.wikipedia.org/wiki/Lenia": {
+      "status": "ok",
+      "resolvedTitle": "Lenia"
+    },
     "https://en.wikipedia.org/wiki/Leverage_Points": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Leverage_cycle": {
+      "status": "ok",
+      "resolvedTitle": "Leverage cycle"
+    },
+    "https://en.wikipedia.org/wiki/Limit_cycle": {
+      "status": "ok",
+      "resolvedTitle": "Limit cycle"
+    },
+    "https://en.wikipedia.org/wiki/Link_prediction": {
+      "status": "ok",
+      "resolvedTitle": "Link prediction"
+    },
+    "https://en.wikipedia.org/wiki/Linked:_The_New_Science_of_Networks": {
+      "status": "ok",
+      "resolvedTitle": "Linked: The New Science of Networks"
+    },
+    "https://en.wikipedia.org/wiki/Living_systems": {
+      "status": "ok",
+      "resolvedTitle": "Living systems"
+    },
     "https://en.wikipedia.org/wiki/Logical_Depth": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Logistic_map": {
+      "status": "ok",
+      "resolvedTitle": "Logistic map"
     },
     "https://en.wikipedia.org/wiki/Logistics_Networks": {
       "status": "missing",
@@ -1004,9 +1860,37 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Lorenz_system": {
+      "status": "ok",
+      "resolvedTitle": "Lorenz system"
+    },
+    "https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations": {
+      "status": "ok",
+      "resolvedTitle": "Lotka–Volterra equations"
+    },
+    "https://en.wikipedia.org/wiki/Lottery_ticket_hypothesis": {
+      "status": "ok",
+      "resolvedTitle": "Lottery ticket hypothesis"
+    },
+    "https://en.wikipedia.org/wiki/Louvain_method": {
+      "status": "ok",
+      "resolvedTitle": "Louvain method"
+    },
     "https://en.wikipedia.org/wiki/Lyapunov_Exponents": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Lyapunov_time": {
+      "status": "ok",
+      "resolvedTitle": "Lyapunov time"
+    },
+    "https://en.wikipedia.org/wiki/Mackey%E2%80%93Glass_equations": {
+      "status": "ok",
+      "resolvedTitle": "Mackey–Glass equations"
+    },
+    "https://en.wikipedia.org/wiki/Macy_conferences": {
+      "status": "ok",
+      "resolvedTitle": "Macy conferences"
     },
     "https://en.wikipedia.org/wiki/Major_Transitions_in_Evolution": {
       "status": "missing",
@@ -1016,9 +1900,17 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Mandelbrot_set": {
+      "status": "ok",
+      "resolvedTitle": "Mandelbrot set"
+    },
     "https://en.wikipedia.org/wiki/Manufacturing_Ecosystems": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation": {
+      "status": "ok",
+      "resolvedTitle": "Map–territory relation"
     },
     "https://en.wikipedia.org/wiki/Market_Dynamics": {
       "status": "missing",
@@ -1028,13 +1920,49 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Markov_chain": {
+      "status": "ok",
+      "resolvedTitle": "Markov chain"
+    },
+    "https://en.wikipedia.org/wiki/Master_equation": {
+      "status": "ok",
+      "resolvedTitle": "Master equation"
+    },
     "https://en.wikipedia.org/wiki/Matthew_Effect": {
       "status": "redirect",
       "resolvedTitle": "Matthew effect"
     },
+    "https://en.wikipedia.org/wiki/Max_Planck_Institute_for_the_Physics_of_Complex_Systems": {
+      "status": "ok",
+      "resolvedTitle": "Max Planck Institute for the Physics of Complex Systems"
+    },
     "https://en.wikipedia.org/wiki/Maximum_Entropy_Principle": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Maximum_power_principle": {
+      "status": "ok",
+      "resolvedTitle": "Maximum power principle"
+    },
+    "https://en.wikipedia.org/wiki/Maxwell's_demon": {
+      "status": "ok",
+      "resolvedTitle": "Maxwell's demon"
+    },
+    "https://en.wikipedia.org/wiki/Mean-field_game_theory": {
+      "status": "ok",
+      "resolvedTitle": "Mean-field game theory"
+    },
+    "https://en.wikipedia.org/wiki/Mean-field_theory": {
+      "status": "ok",
+      "resolvedTitle": "Mean-field theory"
+    },
+    "https://en.wikipedia.org/wiki/Mechanism_design": {
+      "status": "ok",
+      "resolvedTitle": "Mechanism design"
+    },
+    "https://en.wikipedia.org/wiki/Mechanistic_interpretability": {
+      "status": "ok",
+      "resolvedTitle": "Mechanistic interpretability"
     },
     "https://en.wikipedia.org/wiki/Meme_Dynamics": {
       "status": "missing",
@@ -1052,9 +1980,21 @@
       "status": "redirect",
       "resolvedTitle": "Metabolic theory of ecology"
     },
+    "https://en.wikipedia.org/wiki/Metabolic_control_analysis": {
+      "status": "ok",
+      "resolvedTitle": "Metabolic control analysis"
+    },
     "https://en.wikipedia.org/wiki/Metapopulations": {
       "status": "redirect",
       "resolvedTitle": "Metapopulation"
+    },
+    "https://en.wikipedia.org/wiki/Metastability_in_the_brain": {
+      "status": "ok",
+      "resolvedTitle": "Metastability in the brain"
+    },
+    "https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm": {
+      "status": "ok",
+      "resolvedTitle": "Metropolis–Hastings algorithm"
     },
     "https://en.wikipedia.org/wiki/Microbial_Systems": {
       "status": "missing",
@@ -1064,9 +2004,17 @@
       "status": "redirect",
       "resolvedTitle": "Microbiome"
     },
+    "https://en.wikipedia.org/wiki/Micromotives_and_Macrobehavior": {
+      "status": "redirect",
+      "resolvedTitle": "Thomas Schelling"
+    },
     "https://en.wikipedia.org/wiki/Migration_to_the_Boundary": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment": {
+      "status": "ok",
+      "resolvedTitle": "Miller–Urey experiment"
     },
     "https://en.wikipedia.org/wiki/Minimum_Description_Length": {
       "status": "missing",
@@ -1087,6 +2035,10 @@
     "https://en.wikipedia.org/wiki/Monte_Carlo_Methods": {
       "status": "redirect",
       "resolvedTitle": "Monte Carlo method"
+    },
+    "https://en.wikipedia.org/wiki/More_Is_Different": {
+      "status": "redirect",
+      "resolvedTitle": "Philip W. Anderson"
     },
     "https://en.wikipedia.org/wiki/Morphogenesis": {
       "status": "ok",
@@ -1116,9 +2068,29 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning": {
+      "status": "ok",
+      "resolvedTitle": "Multi-agent reinforcement learning"
+    },
+    "https://en.wikipedia.org/wiki/Multifractal_system": {
+      "status": "ok",
+      "resolvedTitle": "Multifractal system"
+    },
+    "https://en.wikipedia.org/wiki/Multiple_realizability": {
+      "status": "ok",
+      "resolvedTitle": "Multiple realizability"
+    },
     "https://en.wikipedia.org/wiki/Multiplex_Networks": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Multiscale_modeling": {
+      "status": "ok",
+      "resolvedTitle": "Multiscale modeling"
+    },
+    "https://en.wikipedia.org/wiki/Multistability": {
+      "status": "ok",
+      "resolvedTitle": "Multistability"
     },
     "https://en.wikipedia.org/wiki/Mutual_Information": {
       "status": "redirect",
@@ -1128,9 +2100,25 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Nagel%E2%80%93Schreckenberg_model": {
+      "status": "ok",
+      "resolvedTitle": "Nagel–Schreckenberg model"
+    },
+    "https://en.wikipedia.org/wiki/Nash_equilibrium": {
+      "status": "ok",
+      "resolvedTitle": "Nash equilibrium"
+    },
+    "https://en.wikipedia.org/wiki/Negative_feedback": {
+      "status": "ok",
+      "resolvedTitle": "Negative feedback"
+    },
     "https://en.wikipedia.org/wiki/Nested_Systems": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/NetLogo": {
+      "status": "ok",
+      "resolvedTitle": "NetLogo"
     },
     "https://en.wikipedia.org/wiki/Network_Control": {
       "status": "missing",
@@ -1152,9 +2140,21 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Network_effect": {
+      "status": "ok",
+      "resolvedTitle": "Network effect"
+    },
+    "https://en.wikipedia.org/wiki/Network_medicine": {
+      "status": "ok",
+      "resolvedTitle": "Network medicine"
+    },
     "https://en.wikipedia.org/wiki/Neural_Cellular_Automata": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Neural_Darwinism": {
+      "status": "ok",
+      "resolvedTitle": "Neural Darwinism"
     },
     "https://en.wikipedia.org/wiki/Neural_Networks": {
       "status": "redirect",
@@ -1163,6 +2163,14 @@
     "https://en.wikipedia.org/wiki/Neural_Scaling_Laws": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Neural_oscillation": {
+      "status": "ok",
+      "resolvedTitle": "Neural oscillation"
+    },
+    "https://en.wikipedia.org/wiki/Neural_tangent_kernel": {
+      "status": "ok",
+      "resolvedTitle": "Neural tangent kernel"
     },
     "https://en.wikipedia.org/wiki/Neuroevolution": {
       "status": "ok",
@@ -1179,6 +2187,10 @@
     "https://en.wikipedia.org/wiki/Neutral_Theory_of_Biodiversity": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/New_England_Complex_Systems_Institute": {
+      "status": "ok",
+      "resolvedTitle": "New England Complex Systems Institute"
     },
     "https://en.wikipedia.org/wiki/Niche_Construction": {
       "status": "missing",
@@ -1204,6 +2216,10 @@
       "status": "ok",
       "resolvedTitle": "Normal Accidents"
     },
+    "https://en.wikipedia.org/wiki/Normalization_of_deviance": {
+      "status": "ok",
+      "resolvedTitle": "Normalization of deviance"
+    },
     "https://en.wikipedia.org/wiki/Observability": {
       "status": "ok",
       "resolvedTitle": "Observability"
@@ -1212,9 +2228,29 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/On_Growth_and_Form": {
+      "status": "ok",
+      "resolvedTitle": "On Growth and Form"
+    },
+    "https://en.wikipedia.org/wiki/Open_system_(systems_theory)": {
+      "status": "ok",
+      "resolvedTitle": "Open system (systems theory)"
+    },
     "https://en.wikipedia.org/wiki/Opinion_Dynamics": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Optimal_control": {
+      "status": "ok",
+      "resolvedTitle": "Optimal control"
+    },
+    "https://en.wikipedia.org/wiki/Order_parameter": {
+      "status": "redirect",
+      "resolvedTitle": "Phase transition"
+    },
+    "https://en.wikipedia.org/wiki/Organicism": {
+      "status": "ok",
+      "resolvedTitle": "Organicism"
     },
     "https://en.wikipedia.org/wiki/Organizational_Complexity": {
       "status": "missing",
@@ -1224,21 +2260,49 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Organizational_ecology": {
+      "status": "ok",
+      "resolvedTitle": "Organizational ecology"
+    },
     "https://en.wikipedia.org/wiki/Oscillator_Networks": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/PageRank": {
+      "status": "ok",
+      "resolvedTitle": "PageRank"
     },
     "https://en.wikipedia.org/wiki/Panarchy": {
       "status": "disambiguation",
       "resolvedTitle": "Panarchy"
     },
+    "https://en.wikipedia.org/wiki/Paradigm_shift": {
+      "status": "ok",
+      "resolvedTitle": "Paradigm shift"
+    },
+    "https://en.wikipedia.org/wiki/Pareto_distribution": {
+      "status": "ok",
+      "resolvedTitle": "Pareto distribution"
+    },
     "https://en.wikipedia.org/wiki/Partial_Information_Decomposition": {
       "status": "redirect",
       "resolvedTitle": "Partial information decomposition"
     },
+    "https://en.wikipedia.org/wiki/Participatory_modeling": {
+      "status": "ok",
+      "resolvedTitle": "Participatory modeling"
+    },
+    "https://en.wikipedia.org/wiki/Particle_swarm_optimization": {
+      "status": "ok",
+      "resolvedTitle": "Particle swarm optimization"
+    },
     "https://en.wikipedia.org/wiki/Path_Dependence": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Path_analysis_(statistics)": {
+      "status": "ok",
+      "resolvedTitle": "Path analysis (statistics)"
     },
     "https://en.wikipedia.org/wiki/Pattern_Formation": {
       "status": "redirect",
@@ -1248,9 +2312,21 @@
       "status": "redirect",
       "resolvedTitle": "Pattern language"
     },
+    "https://en.wikipedia.org/wiki/Perceptron": {
+      "status": "ok",
+      "resolvedTitle": "Perceptron"
+    },
+    "https://en.wikipedia.org/wiki/Perceptual_control_theory": {
+      "status": "ok",
+      "resolvedTitle": "Perceptual control theory"
+    },
     "https://en.wikipedia.org/wiki/Percolation": {
       "status": "ok",
       "resolvedTitle": "Percolation"
+    },
+    "https://en.wikipedia.org/wiki/Period-doubling_bifurcation": {
+      "status": "ok",
+      "resolvedTitle": "Period-doubling bifurcation"
     },
     "https://en.wikipedia.org/wiki/Persistent_Homology": {
       "status": "missing",
@@ -1260,9 +2336,25 @@
       "status": "redirect",
       "resolvedTitle": "Phase transition"
     },
+    "https://en.wikipedia.org/wiki/Phase_space": {
+      "status": "ok",
+      "resolvedTitle": "Phase space"
+    },
+    "https://en.wikipedia.org/wiki/Physics-informed_neural_networks": {
+      "status": "ok",
+      "resolvedTitle": "Physics-informed neural networks"
+    },
+    "https://en.wikipedia.org/wiki/Pink_noise": {
+      "status": "ok",
+      "resolvedTitle": "Pink noise"
+    },
     "https://en.wikipedia.org/wiki/Planetary_Boundaries": {
       "status": "redirect",
       "resolvedTitle": "Planetary boundaries"
+    },
+    "https://en.wikipedia.org/wiki/Poincar%C3%A9_map": {
+      "status": "ok",
+      "resolvedTitle": "Poincaré map"
     },
     "https://en.wikipedia.org/wiki/Political_Networks": {
       "status": "missing",
@@ -1272,9 +2364,21 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Polycrisis": {
+      "status": "ok",
+      "resolvedTitle": "Polycrisis"
+    },
     "https://en.wikipedia.org/wiki/Population_Dynamics": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Positive_feedback": {
+      "status": "ok",
+      "resolvedTitle": "Positive feedback"
+    },
+    "https://en.wikipedia.org/wiki/Post-normal_science": {
+      "status": "ok",
+      "resolvedTitle": "Post-normal science"
     },
     "https://en.wikipedia.org/wiki/Power_Grids": {
       "status": "missing",
@@ -1287,6 +2391,10 @@
     "https://en.wikipedia.org/wiki/Power_Structures": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Precautionary_principle": {
+      "status": "ok",
+      "resolvedTitle": "Precautionary principle"
     },
     "https://en.wikipedia.org/wiki/Precision_Medicine": {
       "status": "redirect",
@@ -1304,17 +2412,49 @@
       "status": "redirect",
       "resolvedTitle": "Predictive modelling"
     },
+    "https://en.wikipedia.org/wiki/Predictive_coding": {
+      "status": "ok",
+      "resolvedTitle": "Predictive coding"
+    },
+    "https://en.wikipedia.org/wiki/Preference_falsification": {
+      "status": "ok",
+      "resolvedTitle": "Preference falsification"
+    },
     "https://en.wikipedia.org/wiki/Preferential_Attachment": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Price_of_anarchy": {
+      "status": "ok",
+      "resolvedTitle": "Price of anarchy"
+    },
+    "https://en.wikipedia.org/wiki/Prisoner's_dilemma": {
+      "status": "ok",
+      "resolvedTitle": "Prisoner's dilemma"
     },
     "https://en.wikipedia.org/wiki/Probabilistic_Automata": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Process_philosophy": {
+      "status": "ok",
+      "resolvedTitle": "Process philosophy"
+    },
     "https://en.wikipedia.org/wiki/Product_Space_Analysis": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Project_Cybersyn": {
+      "status": "ok",
+      "resolvedTitle": "Project Cybersyn"
+    },
+    "https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller": {
+      "status": "redirect",
+      "resolvedTitle": "PID controller"
+    },
+    "https://en.wikipedia.org/wiki/Prospect_theory": {
+      "status": "ok",
+      "resolvedTitle": "Prospect theory"
     },
     "https://en.wikipedia.org/wiki/Protein_Interaction_Networks": {
       "status": "redirect",
@@ -1324,9 +2464,45 @@
       "status": "redirect",
       "resolvedTitle": "Protest"
     },
+    "https://en.wikipedia.org/wiki/Protocell": {
+      "status": "ok",
+      "resolvedTitle": "Protocell"
+    },
+    "https://en.wikipedia.org/wiki/Public_goods_game": {
+      "status": "ok",
+      "resolvedTitle": "Public goods game"
+    },
+    "https://en.wikipedia.org/wiki/Punctuated_equilibrium": {
+      "status": "ok",
+      "resolvedTitle": "Punctuated equilibrium"
+    },
+    "https://en.wikipedia.org/wiki/Punctuated_equilibrium_in_social_theory": {
+      "status": "ok",
+      "resolvedTitle": "Punctuated equilibrium in social theory"
+    },
+    "https://en.wikipedia.org/wiki/Qualitative_comparative_analysis": {
+      "status": "ok",
+      "resolvedTitle": "Qualitative comparative analysis"
+    },
     "https://en.wikipedia.org/wiki/Quasispecies": {
       "status": "redirect",
       "resolvedTitle": "Quasispecies model"
+    },
+    "https://en.wikipedia.org/wiki/Quorum_sensing": {
+      "status": "ok",
+      "resolvedTitle": "Quorum sensing"
+    },
+    "https://en.wikipedia.org/wiki/R%C3%A9nyi_entropy": {
+      "status": "ok",
+      "resolvedTitle": "Rényi entropy"
+    },
+    "https://en.wikipedia.org/wiki/R%C3%B6ssler_attractor": {
+      "status": "ok",
+      "resolvedTitle": "Rössler attractor"
+    },
+    "https://en.wikipedia.org/wiki/RNA_world": {
+      "status": "ok",
+      "resolvedTitle": "RNA world"
     },
     "https://en.wikipedia.org/wiki/Random_Graphs": {
       "status": "missing",
@@ -1340,6 +2516,34 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Random_matrix": {
+      "status": "ok",
+      "resolvedTitle": "Random matrix"
+    },
+    "https://en.wikipedia.org/wiki/Random_walk": {
+      "status": "ok",
+      "resolvedTitle": "Random walk"
+    },
+    "https://en.wikipedia.org/wiki/Rank%E2%80%93size_distribution": {
+      "status": "ok",
+      "resolvedTitle": "Rank–size distribution"
+    },
+    "https://en.wikipedia.org/wiki/Rate%E2%80%93distortion_theory": {
+      "status": "ok",
+      "resolvedTitle": "Rate–distortion theory"
+    },
+    "https://en.wikipedia.org/wiki/Ratio_Club": {
+      "status": "ok",
+      "resolvedTitle": "Ratio Club"
+    },
+    "https://en.wikipedia.org/wiki/Rayleigh%E2%80%93B%C3%A9nard_convection": {
+      "status": "ok",
+      "resolvedTitle": "Rayleigh–Bénard convection"
+    },
+    "https://en.wikipedia.org/wiki/Reaction%E2%80%93diffusion_system": {
+      "status": "ok",
+      "resolvedTitle": "Reaction–diffusion system"
+    },
     "https://en.wikipedia.org/wiki/Recovery_Dynamics": {
       "status": "missing",
       "resolvedTitle": null
@@ -1348,6 +2552,34 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Recurrence_plot": {
+      "status": "ok",
+      "resolvedTitle": "Recurrence plot"
+    },
+    "https://en.wikipedia.org/wiki/Red_Queen_hypothesis": {
+      "status": "ok",
+      "resolvedTitle": "Red Queen hypothesis"
+    },
+    "https://en.wikipedia.org/wiki/Reductionism": {
+      "status": "ok",
+      "resolvedTitle": "Reductionism"
+    },
+    "https://en.wikipedia.org/wiki/Redundancy_(engineering)": {
+      "status": "ok",
+      "resolvedTitle": "Redundancy (engineering)"
+    },
+    "https://en.wikipedia.org/wiki/Reflexivity_(social_theory)": {
+      "status": "ok",
+      "resolvedTitle": "Reflexivity (social theory)"
+    },
+    "https://en.wikipedia.org/wiki/Regime_shift": {
+      "status": "ok",
+      "resolvedTitle": "Regime shift"
+    },
+    "https://en.wikipedia.org/wiki/Reinforcement_learning": {
+      "status": "ok",
+      "resolvedTitle": "Reinforcement learning"
+    },
     "https://en.wikipedia.org/wiki/Renewable_Integration": {
       "status": "missing",
       "resolvedTitle": null
@@ -1355,6 +2587,14 @@
     "https://en.wikipedia.org/wiki/Renormalization_Group": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Replica_trick": {
+      "status": "ok",
+      "resolvedTitle": "Replica trick"
+    },
+    "https://en.wikipedia.org/wiki/Replicator_equation": {
+      "status": "ok",
+      "resolvedTitle": "Replicator equation"
     },
     "https://en.wikipedia.org/wiki/Reservoir_Computing": {
       "status": "missing",
@@ -1372,21 +2612,41 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Rich-club_coefficient": {
+      "status": "ok",
+      "resolvedTitle": "Rich-club coefficient"
+    },
     "https://en.wikipedia.org/wiki/Risk_Systems": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Risk_society": {
+      "status": "ok",
+      "resolvedTitle": "Risk society"
     },
     "https://en.wikipedia.org/wiki/Robust_Yet_Fragile": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Robust_decision-making": {
+      "status": "ok",
+      "resolvedTitle": "Robust decision-making"
+    },
     "https://en.wikipedia.org/wiki/Robustness": {
       "status": "ok",
       "resolvedTitle": "Robustness"
     },
+    "https://en.wikipedia.org/wiki/Root_cause_analysis": {
+      "status": "redirect",
+      "resolvedTitle": "Root-cause analysis"
+    },
     "https://en.wikipedia.org/wiki/Rule_110_Universality": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Rule_30": {
+      "status": "ok",
+      "resolvedTitle": "Rule 30"
     },
     "https://en.wikipedia.org/wiki/STAMP": {
       "status": "missing",
@@ -1396,13 +2656,41 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Safety_culture": {
+      "status": "ok",
+      "resolvedTitle": "Safety culture"
+    },
+    "https://en.wikipedia.org/wiki/Sample_entropy": {
+      "status": "ok",
+      "resolvedTitle": "Sample entropy"
+    },
+    "https://en.wikipedia.org/wiki/Santa_Fe_Institute": {
+      "status": "ok",
+      "resolvedTitle": "Santa Fe Institute"
+    },
+    "https://en.wikipedia.org/wiki/Satisficing": {
+      "status": "ok",
+      "resolvedTitle": "Satisficing"
+    },
     "https://en.wikipedia.org/wiki/Scale-Free_Networks": {
       "status": "redirect",
       "resolvedTitle": "Scale-free network"
     },
+    "https://en.wikipedia.org/wiki/Scale_invariance": {
+      "status": "ok",
+      "resolvedTitle": "Scale invariance"
+    },
     "https://en.wikipedia.org/wiki/Scaling_Laws": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Scenario_planning": {
+      "status": "ok",
+      "resolvedTitle": "Scenario planning"
+    },
+    "https://en.wikipedia.org/wiki/Schelling's_model_of_segregation": {
+      "status": "ok",
+      "resolvedTitle": "Schelling's model of segregation"
     },
     "https://en.wikipedia.org/wiki/Science_of_Science": {
       "status": "missing",
@@ -1424,6 +2712,10 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Security_dilemma": {
+      "status": "ok",
+      "resolvedTitle": "Security dilemma"
+    },
     "https://en.wikipedia.org/wiki/Self-Improving_Systems": {
       "status": "missing",
       "resolvedTitle": null
@@ -1440,17 +2732,61 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Self-assembly": {
+      "status": "ok",
+      "resolvedTitle": "Self-assembly"
+    },
+    "https://en.wikipedia.org/wiki/Self-organizing_map": {
+      "status": "ok",
+      "resolvedTitle": "Self-organizing map"
+    },
+    "https://en.wikipedia.org/wiki/Self-similarity": {
+      "status": "ok",
+      "resolvedTitle": "Self-similarity"
+    },
     "https://en.wikipedia.org/wiki/Sensemaking": {
       "status": "ok",
       "resolvedTitle": "Sensemaking"
+    },
+    "https://en.wikipedia.org/wiki/Sensitivity_analysis": {
+      "status": "ok",
+      "resolvedTitle": "Sensitivity analysis"
     },
     "https://en.wikipedia.org/wiki/Sensor_Networks": {
       "status": "redirect",
       "resolvedTitle": "Wireless sensor network"
     },
+    "https://en.wikipedia.org/wiki/Seshat_(project)": {
+      "status": "ok",
+      "resolvedTitle": "Seshat (project)"
+    },
     "https://en.wikipedia.org/wiki/Shannon_Information": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Signaling_game": {
+      "status": "ok",
+      "resolvedTitle": "Signaling game"
+    },
+    "https://en.wikipedia.org/wiki/Simulated_annealing": {
+      "status": "ok",
+      "resolvedTitle": "Simulated annealing"
+    },
+    "https://en.wikipedia.org/wiki/Site_reliability_engineering": {
+      "status": "ok",
+      "resolvedTitle": "Site reliability engineering"
+    },
+    "https://en.wikipedia.org/wiki/Six_degrees_of_separation": {
+      "status": "ok",
+      "resolvedTitle": "Six degrees of separation"
+    },
+    "https://en.wikipedia.org/wiki/Small-world_experiment": {
+      "status": "ok",
+      "resolvedTitle": "Small-world experiment"
+    },
+    "https://en.wikipedia.org/wiki/Small-world_routing": {
+      "status": "ok",
+      "resolvedTitle": "Small-world routing"
     },
     "https://en.wikipedia.org/wiki/Small_World_Networks": {
       "status": "missing",
@@ -1459,6 +2795,10 @@
     "https://en.wikipedia.org/wiki/Smart_Cities": {
       "status": "redirect",
       "resolvedTitle": "Smart city"
+    },
+    "https://en.wikipedia.org/wiki/Smart_grid": {
+      "status": "ok",
+      "resolvedTitle": "Smart grid"
     },
     "https://en.wikipedia.org/wiki/Social_Development_Index": {
       "status": "missing",
@@ -1492,6 +2832,18 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Social_capital": {
+      "status": "ok",
+      "resolvedTitle": "Social capital"
+    },
+    "https://en.wikipedia.org/wiki/Social_contagion": {
+      "status": "ok",
+      "resolvedTitle": "Social contagion"
+    },
+    "https://en.wikipedia.org/wiki/Society_of_Mind": {
+      "status": "ok",
+      "resolvedTitle": "Society of Mind"
+    },
     "https://en.wikipedia.org/wiki/Socio-Ecological_Systems": {
       "status": "missing",
       "resolvedTitle": null
@@ -1500,9 +2852,29 @@
       "status": "redirect",
       "resolvedTitle": "Soft systems methodology"
     },
+    "https://en.wikipedia.org/wiki/Soft_matter": {
+      "status": "ok",
+      "resolvedTitle": "Soft matter"
+    },
+    "https://en.wikipedia.org/wiki/Solomonoff's_theory_of_inductive_inference": {
+      "status": "ok",
+      "resolvedTitle": "Solomonoff's theory of inductive inference"
+    },
+    "https://en.wikipedia.org/wiki/Somatic_evolution_in_cancer": {
+      "status": "ok",
+      "resolvedTitle": "Somatic evolution in cancer"
+    },
+    "https://en.wikipedia.org/wiki/Space_syntax": {
+      "status": "ok",
+      "resolvedTitle": "Space syntax"
+    },
     "https://en.wikipedia.org/wiki/Sparse_Identification_of_Nonlinear_Dynamics": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Spatial_network": {
+      "status": "ok",
+      "resolvedTitle": "Spatial network"
     },
     "https://en.wikipedia.org/wiki/Spectral_Networks": {
       "status": "redirect",
@@ -1520,6 +2892,14 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Stable_distribution": {
+      "status": "ok",
+      "resolvedTitle": "Stable distribution"
+    },
+    "https://en.wikipedia.org/wiki/Stag_hunt": {
+      "status": "ok",
+      "resolvedTitle": "Stag hunt"
+    },
     "https://en.wikipedia.org/wiki/Statistical_Complexity": {
       "status": "missing",
       "resolvedTitle": null
@@ -1527,6 +2907,10 @@
     "https://en.wikipedia.org/wiki/Statistical_Physics_of_Complexity": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Steps_to_an_Ecology_of_Mind": {
+      "status": "ok",
+      "resolvedTitle": "Steps to an Ecology of Mind"
     },
     "https://en.wikipedia.org/wiki/Stigmergy": {
       "status": "ok",
@@ -1539,6 +2923,14 @@
     "https://en.wikipedia.org/wiki/Stochastic_Thermodynamics": {
       "status": "redirect",
       "resolvedTitle": "Stochastic thermodynamics"
+    },
+    "https://en.wikipedia.org/wiki/Stochastic_resonance": {
+      "status": "ok",
+      "resolvedTitle": "Stochastic resonance"
+    },
+    "https://en.wikipedia.org/wiki/Stock_and_flow": {
+      "status": "ok",
+      "resolvedTitle": "Stock and flow"
     },
     "https://en.wikipedia.org/wiki/Strange_Attractors": {
       "status": "ok",
@@ -1564,6 +2956,30 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Stylized_fact": {
+      "status": "ok",
+      "resolvedTitle": "Stylized fact"
+    },
+    "https://en.wikipedia.org/wiki/Sugarscape": {
+      "status": "ok",
+      "resolvedTitle": "Sugarscape"
+    },
+    "https://en.wikipedia.org/wiki/Superforecaster": {
+      "status": "ok",
+      "resolvedTitle": "Superforecaster"
+    },
+    "https://en.wikipedia.org/wiki/Superorganism": {
+      "status": "ok",
+      "resolvedTitle": "Superorganism"
+    },
+    "https://en.wikipedia.org/wiki/Superspreading_event": {
+      "status": "ok",
+      "resolvedTitle": "Superspreading event"
+    },
+    "https://en.wikipedia.org/wiki/Supervenience": {
+      "status": "ok",
+      "resolvedTitle": "Supervenience"
+    },
     "https://en.wikipedia.org/wiki/Supply_Chain_Complexity": {
       "status": "missing",
       "resolvedTitle": null
@@ -1571,6 +2987,10 @@
     "https://en.wikipedia.org/wiki/Supply_Chains": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Surrogate_data_testing": {
+      "status": "ok",
+      "resolvedTitle": "Surrogate data testing"
     },
     "https://en.wikipedia.org/wiki/Sustainability_Science": {
       "status": "redirect",
@@ -1580,13 +3000,45 @@
       "status": "redirect",
       "resolvedTitle": "Swarm intelligence"
     },
+    "https://en.wikipedia.org/wiki/Swiss_cheese_model": {
+      "status": "ok",
+      "resolvedTitle": "Swiss cheese model"
+    },
+    "https://en.wikipedia.org/wiki/Symbiogenesis": {
+      "status": "ok",
+      "resolvedTitle": "Symbiogenesis"
+    },
+    "https://en.wikipedia.org/wiki/Symbolic_dynamics": {
+      "status": "ok",
+      "resolvedTitle": "Symbolic dynamics"
+    },
+    "https://en.wikipedia.org/wiki/Symbolic_regression": {
+      "status": "ok",
+      "resolvedTitle": "Symbolic regression"
+    },
+    "https://en.wikipedia.org/wiki/Symmetry_breaking": {
+      "status": "ok",
+      "resolvedTitle": "Symmetry breaking"
+    },
     "https://en.wikipedia.org/wiki/Synchronization": {
       "status": "ok",
       "resolvedTitle": "Synchronization"
     },
+    "https://en.wikipedia.org/wiki/Syndemic": {
+      "status": "ok",
+      "resolvedTitle": "Syndemic"
+    },
+    "https://en.wikipedia.org/wiki/Synergetics_(Haken)": {
+      "status": "ok",
+      "resolvedTitle": "Synergetics (Haken)"
+    },
     "https://en.wikipedia.org/wiki/Synthetic_Ecosystems": {
       "status": "redirect",
       "resolvedTitle": "Synthetic ecosystems"
+    },
+    "https://en.wikipedia.org/wiki/Synthetic_biology": {
+      "status": "ok",
+      "resolvedTitle": "Synthetic biology"
     },
     "https://en.wikipedia.org/wiki/System_Identification": {
       "status": "redirect",
@@ -1599,6 +3051,18 @@
     "https://en.wikipedia.org/wiki/System_Robustness": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/System_archetype": {
+      "status": "ok",
+      "resolvedTitle": "System archetype"
+    },
+    "https://en.wikipedia.org/wiki/System_of_systems": {
+      "status": "ok",
+      "resolvedTitle": "System of systems"
+    },
+    "https://en.wikipedia.org/wiki/Systemantics": {
+      "status": "ok",
+      "resolvedTitle": "Systemantics"
     },
     "https://en.wikipedia.org/wiki/Systemic_Risk": {
       "status": "missing",
@@ -1616,25 +3080,81 @@
       "status": "redirect",
       "resolvedTitle": "Systems theory"
     },
+    "https://en.wikipedia.org/wiki/Systems_ecology": {
+      "status": "ok",
+      "resolvedTitle": "Systems ecology"
+    },
+    "https://en.wikipedia.org/wiki/Systems_engineering": {
+      "status": "ok",
+      "resolvedTitle": "Systems engineering"
+    },
+    "https://en.wikipedia.org/wiki/Systems_philosophy": {
+      "status": "ok",
+      "resolvedTitle": "Systems philosophy"
+    },
     "https://en.wikipedia.org/wiki/Team_Cognition": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Tektology": {
+      "status": "ok",
+      "resolvedTitle": "Tektology"
+    },
+    "https://en.wikipedia.org/wiki/Teleonomy": {
+      "status": "ok",
+      "resolvedTitle": "Teleonomy"
     },
     "https://en.wikipedia.org/wiki/Temporal_Networks": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/The_Chemical_Basis_of_Morphogenesis": {
+      "status": "ok",
+      "resolvedTitle": "The Chemical Basis of Morphogenesis"
+    },
+    "https://en.wikipedia.org/wiki/The_Fractal_Geometry_of_Nature": {
+      "status": "ok",
+      "resolvedTitle": "The Fractal Geometry of Nature"
+    },
+    "https://en.wikipedia.org/wiki/The_Limits_to_Growth": {
+      "status": "ok",
+      "resolvedTitle": "The Limits to Growth"
+    },
+    "https://en.wikipedia.org/wiki/The_Sciences_of_the_Artificial": {
+      "status": "ok",
+      "resolvedTitle": "The Sciences of the Artificial"
+    },
+    "https://en.wikipedia.org/wiki/The_Use_of_Knowledge_in_Society": {
+      "status": "ok",
+      "resolvedTitle": "The Use of Knowledge in Society"
+    },
     "https://en.wikipedia.org/wiki/Thermodynamic_Depth": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Three-body_problem": {
+      "status": "ok",
+      "resolvedTitle": "Three-body problem"
     },
     "https://en.wikipedia.org/wiki/Threshold_Models": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Tierra_(computer_simulation)": {
+      "status": "ok",
+      "resolvedTitle": "Tierra (computer simulation)"
+    },
     "https://en.wikipedia.org/wiki/Tipping_Elements": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Tipping_point_(sociology)": {
+      "status": "ok",
+      "resolvedTitle": "Tipping point (sociology)"
+    },
+    "https://en.wikipedia.org/wiki/Tit_for_tat": {
+      "status": "ok",
+      "resolvedTitle": "Tit for tat"
     },
     "https://en.wikipedia.org/wiki/Topological_Data_Analysis": {
       "status": "redirect",
@@ -1648,25 +3168,81 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Tragedy_of_the_commons": {
+      "status": "ok",
+      "resolvedTitle": "Tragedy of the commons"
+    },
+    "https://en.wikipedia.org/wiki/Transactive_memory": {
+      "status": "ok",
+      "resolvedTitle": "Transactive memory"
+    },
+    "https://en.wikipedia.org/wiki/Transdisciplinarity": {
+      "status": "ok",
+      "resolvedTitle": "Transdisciplinarity"
+    },
+    "https://en.wikipedia.org/wiki/Transfer_entropy": {
+      "status": "ok",
+      "resolvedTitle": "Transfer entropy"
+    },
     "https://en.wikipedia.org/wiki/Transformability": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)": {
+      "status": "redirect",
+      "resolvedTitle": "Transformer (deep learning)"
     },
     "https://en.wikipedia.org/wiki/Transportation_Systems": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Triadic_closure": {
+      "status": "ok",
+      "resolvedTitle": "Triadic closure"
+    },
+    "https://en.wikipedia.org/wiki/Trophic_cascade": {
+      "status": "ok",
+      "resolvedTitle": "Trophic cascade"
+    },
+    "https://en.wikipedia.org/wiki/Tsallis_entropy": {
+      "status": "ok",
+      "resolvedTitle": "Tsallis entropy"
+    },
     "https://en.wikipedia.org/wiki/Turbulence": {
       "status": "ok",
       "resolvedTitle": "Turbulence"
+    },
+    "https://en.wikipedia.org/wiki/Turing_machine": {
+      "status": "ok",
+      "resolvedTitle": "Turing machine"
+    },
+    "https://en.wikipedia.org/wiki/Turing_pattern": {
+      "status": "ok",
+      "resolvedTitle": "Turing pattern"
+    },
+    "https://en.wikipedia.org/wiki/Ultimatum_game": {
+      "status": "ok",
+      "resolvedTitle": "Ultimatum game"
     },
     "https://en.wikipedia.org/wiki/Ultrastability": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Uncertainty_quantification": {
+      "status": "ok",
+      "resolvedTitle": "Uncertainty quantification"
+    },
     "https://en.wikipedia.org/wiki/Undecidability": {
       "status": "disambiguation",
       "resolvedTitle": "Undecidable"
+    },
+    "https://en.wikipedia.org/wiki/Unintended_consequences": {
+      "status": "ok",
+      "resolvedTitle": "Unintended consequences"
+    },
+    "https://en.wikipedia.org/wiki/Universal_Turing_machine": {
+      "status": "ok",
+      "resolvedTitle": "Universal Turing machine"
     },
     "https://en.wikipedia.org/wiki/Universality": {
       "status": "disambiguation",
@@ -1684,13 +3260,33 @@
       "status": "redirect",
       "resolvedTitle": "Urban scaling"
     },
+    "https://en.wikipedia.org/wiki/Urban_metabolism": {
+      "status": "ok",
+      "resolvedTitle": "Urban metabolism"
+    },
     "https://en.wikipedia.org/wiki/Viable_Systems_Theory": {
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/Vicsek_model": {
+      "status": "ok",
+      "resolvedTitle": "Vicsek model"
+    },
+    "https://en.wikipedia.org/wiki/Von_Neumann_universal_constructor": {
+      "status": "ok",
+      "resolvedTitle": "Von Neumann universal constructor"
+    },
+    "https://en.wikipedia.org/wiki/Voter_model": {
+      "status": "ok",
+      "resolvedTitle": "Voter model"
+    },
     "https://en.wikipedia.org/wiki/Water_Systems": {
       "status": "missing",
       "resolvedTitle": null
+    },
+    "https://en.wikipedia.org/wiki/Watts%E2%80%93Strogatz_model": {
+      "status": "ok",
+      "resolvedTitle": "Watts–Strogatz model"
     },
     "https://en.wikipedia.org/wiki/Weak_Emergence": {
       "status": "missing",
@@ -1704,6 +3300,10 @@
       "status": "missing",
       "resolvedTitle": null
     },
+    "https://en.wikipedia.org/wiki/What_Is_Life%3F": {
+      "status": "ok",
+      "resolvedTitle": "What Is Life?"
+    },
     "https://en.wikipedia.org/wiki/Wicked_Problems": {
       "status": "missing",
       "resolvedTitle": null
@@ -1712,9 +3312,17 @@
       "status": "redirect",
       "resolvedTitle": "The Wisdom of Crowds"
     },
+    "https://en.wikipedia.org/wiki/World-systems_theory": {
+      "status": "ok",
+      "resolvedTitle": "World-systems theory"
+    },
     "https://en.wikipedia.org/wiki/Zipf's_Law": {
       "status": "redirect",
       "resolvedTitle": "Zipf's law"
+    },
+    "https://en.wikipedia.org/wiki/Isomorphism_(sociology)": {
+      "status": "ok",
+      "resolvedTitle": "Isomorphism (sociology)"
     }
   }
 }

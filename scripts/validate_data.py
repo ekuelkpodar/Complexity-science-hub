@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the processed datasets against the workbook and write reports.
+"""Validate the processed datasets against the workbook and the supplement, and write reports.
 
 Outputs data/reports/validation_report.json and validation_report.md.
 Exit code is non-zero when a hard check fails.
@@ -11,7 +11,7 @@ from __future__ import annotations
 import pandas as pd
 
 from common import (
-    PROCESSED_DIR, REPORTS_DIR, SHEET_CONCEPTS, SHEET_MAP, SHEET_ORIGINATORS, SHEET_PEOPLE,
+    PROCESSED_DIR, REPORTS_DIR, SUPPLEMENT_DIR, SHEET_CONCEPTS, SHEET_MAP, SHEET_ORIGINATORS, SHEET_PEOPLE,
     WORKBOOK_PATH, is_safe_http_url, read_json, sha256_of, write_json,
 )
 
@@ -49,10 +49,37 @@ def main() -> int:
         "tracks": int(sheets[SHEET_MAP].iloc[1:, 0].dropna().nunique()),
     }
     for key, value in raw.items():
-        check(f"count:{key}", metadata["counts"][key] == value, f"workbook={value} processed={metadata['counts'][key]}")
+        check(f"count:{key}", metadata["workbookCounts"][key] == value, f"workbook={value} processed={metadata['workbookCounts'][key]}")
+
+    # Supplement: every CSV row is either imported or listed as skipped, and
+    # no workbook-sourced record was displaced by it.
+    supp = metadata["supplement"]["counts"]
+    skipped = imported["supplementSkippedRows"]
+
+    def csv_rows(name: str) -> int:
+        path = SUPPLEMENT_DIR / name
+        return int(pd.read_csv(path, dtype=str).dropna(how="all").shape[0]) if path.exists() else 0
+
+    def skipped_in(name: str) -> int:
+        return sum(1 for s in skipped if s["worksheet"] == name)
+
+    check("supplement:domains", supp["domains"] == csv_rows("domains.csv") - skipped_in("domains.csv"))
+    check("supplement:concepts", supp["concepts"] == csv_rows("concepts.csv") - skipped_in("concepts.csv"))
+    check("supplement:profiles", supp["researcherProfiles"] == csv_rows("people.csv") - skipped_in("people.csv"))
+    check("supplement:history", supp["historicalContributions"] == csv_rows("history.csv") - skipped_in("history.csv"))
+    check("supplement history rows match an existing concept or leave the cell empty", not imported["unmatchedSupplementHistoricalRecords"],
+          str(imported["unmatchedSupplementHistoricalRecords"][:3]))
+    check("supplement history originators all have a profile",
+          not [r["name"] for r in researchers if r["source"] == "supplement" and r["kind"] == "map-figure"])
+    check("supplement files unchanged since import",
+          metadata["supplement"]["files"] == {p.name: sha256_of(p) for p in sorted(SUPPLEMENT_DIR.glob("*.csv"))})
+    for key in ("distinctConcepts", "domains", "historicalContributions", "originatorRecords"):
+        label = {"distinctConcepts": concepts, "domains": domains, "historicalContributions": history, "originatorRecords": originators}[key]
+        check(f"workbook records intact:{key}", sum(1 for r in label if r["source"] == "workbook") == raw[key])
+    check("workbook profiles intact", sum(1 for r in researchers if r["profileSource"] == "workbook") == raw["researcherProfiles"])
 
     check("workbook unchanged since import", metadata["workbookSha256"] == sha256_of(WORKBOOK_PATH))
-    check("every concept entry preserved", sum(len(c["sourceEntries"]) for c in concepts) == raw["conceptEntries"])
+    check("every concept entry preserved", sum(len(c["sourceEntries"]) for c in concepts if c["source"] == "workbook") == raw["conceptEntries"])
     check("domain order is 1..N", [d["order"] for d in domains] == list(range(1, len(domains) + 1)))
 
     for label, records in (("concept", concepts), ("domain", domains), ("researcher", researchers)):
@@ -108,6 +135,9 @@ def main() -> int:
     report = {
         "passed": all(c["passed"] for c in checks),
         "importedRecordCounts": metadata["counts"],
+        "workbookCounts": metadata["workbookCounts"],
+        "supplementCounts": supp,
+        "supplementSkippedRows": skipped,
         "workbookRecount": raw,
         "checks": checks,
         "duplicateConceptNames": imported["duplicateConceptNames"],
@@ -129,7 +159,11 @@ def main() -> int:
 
     lines = ["# Data validation report", "", f"Overall: **{'PASS' if report['passed'] else 'FAIL'}**", "",
              "## Imported record counts", "", "| Dataset | Workbook recount | Processed |", "|---|---:|---:|"]
-    lines += [f"| {k} | {v} | {metadata['counts'][k]} |" for k, v in raw.items()]
+    lines += [f"| {k} | {v} | {metadata['workbookCounts'][k]} |" for k, v in raw.items()]
+    lines += ["", "## Supplement (data/supplement/*.csv)", "", "| Dataset | Records |", "|---|---:|"]
+    lines += [f"| {k} | {v} |" for k, v in supp.items()]
+    lines += ["", "## Totals shown on the site", "", "| Dataset | Records |", "|---|---:|"]
+    lines += [f"| {k} | {v} |" for k, v in metadata["counts"].items()]
     lines += ["", "## Checks", ""] + [f"- [{'x' if c['passed'] else ' '}] {c['check']} {c['detail']}".rstrip() for c in checks]
     lines += ["", "## Findings", "",
               f"- Concept names with more than one source entry: {len(report['duplicateConceptNames'])} (grouped into one page each; all entries kept)",

@@ -50,7 +50,7 @@ export function GraphPreview({ center, neighbors }: { center: PreviewNode; neigh
         <span className="inline-flex items-center gap-1.5"><span className="size-2 rounded-full" style={{ background: COLOR.concept }} /> Concept</span>
         <span className="inline-flex items-center gap-1.5"><span className="size-2 rounded-full" style={{ background: COLOR.domain }} /> Domain</span>
         <span className="inline-flex items-center gap-1.5"><span className="size-2 rounded-full" style={{ background: COLOR.researcher }} /> Researcher</span>
-        <span>· real links from the workbook</span>
+        <span>· real links from the atlas data</span>
       </figcaption>
     </figure>
   );

@@ -7,7 +7,7 @@ import { HistoryCard } from "@/components/history/history-card";
 import { PageHeader, PageShell } from "@/components/layout/page-header";
 import { AwaitingContent, Section } from "@/components/ui/card";
 import { PillLinks, SimulationLinks } from "@/components/ui/entity-links";
-import { ProvenanceList } from "@/components/ui/provenance";
+import { ProvenanceList, SourceBadge } from "@/components/ui/provenance";
 import { conceptById, domainHistory, domainResearchers, domains, getDomain, metadata as dataset, pick, relatedDomains } from "@/lib/data";
 import { toConceptCard, toHistoryCard } from "@/lib/data/cards";
 import { simulationsForDomain } from "@/lib/data/editorial";
@@ -39,12 +39,20 @@ export default async function DomainPage({ params }: { params: Promise<{ slug: s
   const historyRecords = domainHistory(domain);
   const related = relatedDomains(domain);
   const sims = simulationsForDomain(domain);
+  const workbookRows = domainConcepts.flatMap((c) => c.sourceEntries.filter((e) => e.domainId === domain.id && c.source === "workbook").map((e) => e.row));
+  const supplementConcepts = domainConcepts.filter((c) => c.source === "supplement").length;
   const previous = domains.find((d) => d.order === domain.order - 1);
   const next = domains.find((d) => d.order === domain.order + 1);
 
   return (
     <PageShell>
       <PageHeader eyebrow={`Domain ${String(domain.order).padStart(2, "0")} of ${domains.length}`} title={domain.name} crumbs={[{ label: "Scientific Domains", href: "/domains" }, { label: domain.name }]}>
+        {domain.source === "supplement" ? (
+          <p className="mt-4 flex flex-wrap items-center gap-2 text-sm text-muted">
+            <SourceBadge source={domain.source} />
+            This domain is not a heading of the source workbook. It was added from the editorial supplement.
+          </p>
+        ) : null}
         <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-2 font-mono text-xs text-muted">
           <div>
             <dt className="inline">Concepts </dt>
@@ -63,17 +71,17 @@ export default async function DomainPage({ params }: { params: Promise<{ slug: s
 
       <div className="space-y-12">
         <Section id="overview" title="Overview">
-          <AwaitingContent>The workbook gives this domain a title and a list of concepts but no descriptive overview. None has been written in its place.</AwaitingContent>
+          <AwaitingContent>The source data gives this domain a title and a list of concepts but no descriptive overview. None has been written in its place.</AwaitingContent>
         </Section>
 
         <Section id="concepts" title="Concepts">
           <ConceptCollection concepts={domainConcepts.map(toConceptCard)} />
         </Section>
 
-        <Section id="researchers" title="Associated researchers" description="People the workbook links to at least one concept in this domain, either through a Map Originators row or by an exact-name mention in an originator note.">
+        <Section id="researchers" title="Associated researchers" description="People the source data links to at least one concept in this domain, either through a Map Originators row or by an exact-name mention in an originator note.">
           <PillLinks
             label="Associated researchers"
-            empty="The workbook links no named people to concepts in this domain."
+            empty="No named people are linked to concepts in this domain."
             items={people.map((r) => ({ href: `/researchers/${r.slug}`, label: r.name }))}
           />
         </Section>
@@ -125,8 +133,11 @@ export default async function DomainPage({ params }: { params: Promise<{ slug: s
 
         <Section id="sources" title="Source references">
           <p className="mb-3 text-sm text-muted">
-            Heading “{domain.sourceLabel}” in {dataset.workbook}; its {domain.entryCount} concept rows follow in rows {domainConcepts[0]?.sourceEntries.find((e) => e.domainId === domain.id)?.row}–
-            {Math.max(...domainConcepts.flatMap((c) => c.sourceEntries.filter((e) => e.domainId === domain.id).map((e) => e.row)))}.
+            {domain.source === "supplement"
+              ? `Domain added by the editorial supplement (data/supplement/domains.csv), with ${supplementConcepts} concepts from data/supplement/concepts.csv.`
+              : `Heading “${domain.sourceLabel}” in ${dataset.workbook}; its ${workbookRows.length} concept rows follow in rows ${Math.min(...workbookRows)}–${Math.max(...workbookRows)}.${
+                  supplementConcepts > 0 ? ` A further ${supplementConcepts} concepts in this domain come from the editorial supplement and are labelled as such.` : ""
+                }`}
           </p>
           <ProvenanceList items={domain.provenance} />
         </Section>

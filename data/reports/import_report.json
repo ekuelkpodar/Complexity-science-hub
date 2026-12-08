@@ -1,21 +1,2353 @@
 {
   "counts": {
+    "conceptEntries": 904,
+    "distinctConcepts": 889,
+    "domains": 31,
+    "historicalContributions": 698,
+    "researcherProfiles": 582,
+    "mapOnlyFigures": 98,
+    "peopleRecordsTotal": 680,
+    "originatorRecords": 747,
+    "tracks": 7,
+    "eras": 10,
+    "conceptsWithMultipleEntries": 14,
+    "conceptsWithHistoricalContributions": 362,
+    "conceptsWithOriginatorRecords": 747,
+    "historyRowsWithoutMatchingConcept": 140,
+    "formulaGeneratedConceptUrls": 304
+  },
+  "workbookCounts": {
     "conceptEntries": 442,
     "distinctConcepts": 427,
     "domains": 26,
     "historicalContributions": 233,
+    "tracks": 5,
     "researcherProfiles": 115,
     "mapOnlyFigures": 229,
     "peopleRecordsTotal": 344,
-    "originatorRecords": 326,
-    "tracks": 5,
-    "eras": 7,
-    "conceptsWithMultipleEntries": 14,
-    "conceptsWithHistoricalContributions": 40,
-    "conceptsWithOriginatorRecords": 326,
-    "historyRowsWithoutMatchingConcept": 99,
-    "formulaGeneratedConceptUrls": 304
+    "originatorRecords": 326
   },
+  "supplementCounts": {
+    "concepts": 462,
+    "domains": 5,
+    "researcherProfiles": 467,
+    "newPeople": 336,
+    "profilesForWorkbookMapFigures": 131,
+    "historicalContributions": 465,
+    "originatorRecords": 421,
+    "tracks": 2,
+    "skippedRows": 0
+  },
+  "supplementSkippedRows": [],
+  "supplementProfilesForWorkbookMapFigures": [
+    {
+      "name": "Murray Gell-Mann",
+      "id": "person-murray-gell-mann",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 98
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 2
+        }
+      ]
+    },
+    {
+      "name": "Philip W. Anderson",
+      "id": "person-philip-w-anderson",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 88
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 3
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 121
+        }
+      ]
+    },
+    {
+      "name": "Warren Weaver",
+      "id": "person-warren-weaver",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 87
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 4
+        }
+      ]
+    },
+    {
+      "name": "John Holland",
+      "id": "person-john-holland",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 200
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 12
+        }
+      ]
+    },
+    {
+      "name": "Christopher Langton",
+      "id": "person-christopher-langton",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 201
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 13
+        }
+      ]
+    },
+    {
+      "name": "Melanie Mitchell",
+      "id": "person-melanie-mitchell",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 216
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 14
+        }
+      ]
+    },
+    {
+      "name": "Geoffrey West",
+      "id": "person-geoffrey-west",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 101
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 15
+        }
+      ]
+    },
+    {
+      "name": "Claude Shannon",
+      "id": "person-claude-shannon",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 133
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 16
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 232
+        }
+      ]
+    },
+    {
+      "name": "John von Neumann",
+      "id": "person-john-von-neumann",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 192
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 17
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 409
+        }
+      ]
+    },
+    {
+      "name": "Ilya Prigogine",
+      "id": "person-ilya-prigogine",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 89
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 18
+        }
+      ]
+    },
+    {
+      "name": "Hermann Haken",
+      "id": "person-hermann-haken",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 92
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 19
+        }
+      ]
+    },
+    {
+      "name": "Per Bak",
+      "id": "person-per-bak",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 91
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 20
+        }
+      ]
+    },
+    {
+      "name": "Benoit Mandelbrot",
+      "id": "person-benoit-mandelbrot",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 10
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 21
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 35
+        }
+      ]
+    },
+    {
+      "name": "Edward Lorenz",
+      "id": "person-edward-lorenz",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 14
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 22
+        }
+      ]
+    },
+    {
+      "name": "Mitchell Feigenbaum",
+      "id": "person-mitchell-feigenbaum",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 15
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 23
+        }
+      ]
+    },
+    {
+      "name": "Henri Poincaré",
+      "id": "person-henri-poincare",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 2
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 24
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 2
+        }
+      ]
+    },
+    {
+      "name": "Andrei Kolmogorov",
+      "id": "person-andrei-kolmogorov",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 3
+        },
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 193
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 25
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 160
+        }
+      ]
+    },
+    {
+      "name": "Stephen Smale",
+      "id": "person-stephen-smale",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 4
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 26
+        }
+      ]
+    },
+    {
+      "name": "James Yorke",
+      "id": "person-james-yorke",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 12
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 27
+        }
+      ]
+    },
+    {
+      "name": "Tien Yien Li",
+      "id": "person-tien-yien-li",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 11
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 28
+        }
+      ]
+    },
+    {
+      "name": "Otto Rössler",
+      "id": "person-otto-rossler",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 13
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 29
+        }
+      ]
+    },
+    {
+      "name": "Stephen Wolfram",
+      "id": "person-stephen-wolfram",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 194
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 30
+        }
+      ]
+    },
+    {
+      "name": "John Conway",
+      "id": "person-john-conway",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 202
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 31
+        }
+      ]
+    },
+    {
+      "name": "James Crutchfield",
+      "id": "person-james-crutchfield",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 24
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 32
+        }
+      ]
+    },
+    {
+      "name": "Stephanie Forrest",
+      "id": "person-stephanie-forrest",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 26
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 33
+        }
+      ]
+    },
+    {
+      "name": "John Doyle",
+      "id": "person-john-doyle",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 20
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 34
+        }
+      ]
+    },
+    {
+      "name": "Jean Carlson",
+      "id": "person-jean-carlson",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 21
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 35
+        }
+      ]
+    },
+    {
+      "name": "Lotfi Zadeh",
+      "id": "person-lotfi-zadeh",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 18
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 36
+        }
+      ]
+    },
+    {
+      "name": "Bart Kosko",
+      "id": "person-bart-kosko",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 19
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 37
+        }
+      ]
+    },
+    {
+      "name": "Stephen Cook",
+      "id": "person-stephen-cook",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 197
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 38
+        }
+      ]
+    },
+    {
+      "name": "Jeannette Wing",
+      "id": "person-jeannette-wing",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 218
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 39
+        }
+      ]
+    },
+    {
+      "name": "Hector Zenil",
+      "id": "person-hector-zenil",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 199
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 40
+        }
+      ]
+    },
+    {
+      "name": "Peter Coveney",
+      "id": "person-peter-coveney",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 217
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 41
+        }
+      ]
+    },
+    {
+      "name": "Susan Stepney",
+      "id": "person-susan-stepney",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 68
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 42
+        }
+      ]
+    },
+    {
+      "name": "Steven Strogatz",
+      "id": "person-steven-strogatz",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 109
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 128
+        }
+      ]
+    },
+    {
+      "name": "Duncan Watts",
+      "id": "person-duncan-watts",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 111
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 129
+        }
+      ]
+    },
+    {
+      "name": "Albert-László Barabási",
+      "id": "person-albert-laszlo-barabasi",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 113
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 130
+        }
+      ]
+    },
+    {
+      "name": "Réka Albert",
+      "id": "person-reka-albert",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 112
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 131
+        }
+      ]
+    },
+    {
+      "name": "Alessandro Vespignani",
+      "id": "person-alessandro-vespignani",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 115
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 132
+        }
+      ]
+    },
+    {
+      "name": "Luís M. A. Bettencourt",
+      "id": "person-luis-m-a-bettencourt",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 102
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 133
+        }
+      ]
+    },
+    {
+      "name": "Nicholas Christakis",
+      "id": "person-nicholas-christakis",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 79
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 134
+        }
+      ]
+    },
+    {
+      "name": "Jean-Louis Deneubourg",
+      "id": "person-jean-louis-deneubourg",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 100
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 135
+        }
+      ]
+    },
+    {
+      "name": "Eric Bonabeau",
+      "id": "person-eric-bonabeau",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 99
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 136
+        }
+      ]
+    },
+    {
+      "name": "Lada Adamic",
+      "id": "person-lada-adamic",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 206
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 137
+        }
+      ]
+    },
+    {
+      "name": "Barry Wellman",
+      "id": "person-barry-wellman",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 116
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 138
+        }
+      ]
+    },
+    {
+      "name": "Yamir Moreno",
+      "id": "person-yamir-moreno",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 66
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 139
+        }
+      ]
+    },
+    {
+      "name": "Roberta Sinatra",
+      "id": "person-roberta-sinatra",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 114
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 140
+        }
+      ]
+    },
+    {
+      "name": "Stuart Kauffman",
+      "id": "person-stuart-kauffman",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 95
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 168
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 288
+        }
+      ]
+    },
+    {
+      "name": "Robert May",
+      "id": "person-robert-may",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 64
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 169
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 23
+        }
+      ]
+    },
+    {
+      "name": "John Maynard Smith",
+      "id": "person-john-maynard-smith",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 8
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 170
+        }
+      ]
+    },
+    {
+      "name": "Humberto Maturana",
+      "id": "person-humberto-maturana",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 48
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 171
+        }
+      ]
+    },
+    {
+      "name": "James Lovelock",
+      "id": "person-james-lovelock",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 46
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 172
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 55
+        }
+      ]
+    },
+    {
+      "name": "Lynn Margulis",
+      "id": "person-lynn-margulis",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 44
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 173
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 324
+        }
+      ]
+    },
+    {
+      "name": "Howard Odum",
+      "id": "person-howard-odum",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 40
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 174
+        }
+      ]
+    },
+    {
+      "name": "Marten Scheffer",
+      "id": "person-marten-scheffer",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 107
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 175
+        }
+      ]
+    },
+    {
+      "name": "Carl Folke",
+      "id": "person-carl-folke",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 108
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 176
+        }
+      ]
+    },
+    {
+      "name": "Hiroaki Kitano",
+      "id": "person-hiroaki-kitano",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 22
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 177
+        }
+      ]
+    },
+    {
+      "name": "Jessica Flack",
+      "id": "person-jessica-flack",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 63
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 178
+        }
+      ]
+    },
+    {
+      "name": "Eshel Ben-Jacob",
+      "id": "person-eshel-ben-jacob",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 93
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 179
+        }
+      ]
+    },
+    {
+      "name": "Jennifer Dunne",
+      "id": "person-jennifer-dunne",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 43
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 180
+        }
+      ]
+    },
+    {
+      "name": "Carlos Castillo-Chavez",
+      "id": "person-carlos-castillo-chavez",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 65
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 181
+        }
+      ]
+    },
+    {
+      "name": "Pier Luigi Luisi",
+      "id": "person-pier-luigi-luisi",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 71
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 182
+        }
+      ]
+    },
+    {
+      "name": "Thomas Schelling",
+      "id": "person-thomas-schelling",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 7
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 251
+        }
+      ]
+    },
+    {
+      "name": "Robert Axelrod",
+      "id": "person-robert-axelrod",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 9
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 252
+        }
+      ]
+    },
+    {
+      "name": "Herbert Simon",
+      "id": "person-herbert-simon",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 184
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 253
+        }
+      ]
+    },
+    {
+      "name": "Friedrich Hayek",
+      "id": "person-friedrich-hayek",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 161
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 254
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 384
+        }
+      ]
+    },
+    {
+      "name": "W. Brian Arthur",
+      "id": "person-w-brian-arthur",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 157
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 255
+        }
+      ]
+    },
+    {
+      "name": "Mark Granovetter",
+      "id": "person-mark-granovetter",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 110
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 256
+        }
+      ]
+    },
+    {
+      "name": "Scott Page",
+      "id": "person-scott-page",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 175
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 257
+        }
+      ]
+    },
+    {
+      "name": "César Hidalgo",
+      "id": "person-cesar-hidalgo",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 160
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 258
+        }
+      ]
+    },
+    {
+      "name": "Samuel Bowles",
+      "id": "person-samuel-bowles",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 158
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 259
+        }
+      ]
+    },
+    {
+      "name": "Manuel Castells",
+      "id": "person-manuel-castells",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 118
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 260
+        }
+      ]
+    },
+    {
+      "name": "Immanuel Wallerstein",
+      "id": "person-immanuel-wallerstein",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 117
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 261
+        }
+      ]
+    },
+    {
+      "name": "Niklas Luhmann",
+      "id": "person-niklas-luhmann",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 143
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 262
+        }
+      ]
+    },
+    {
+      "name": "Talcott Parsons",
+      "id": "person-talcott-parsons",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 140
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 263
+        }
+      ]
+    },
+    {
+      "name": "Michael Batty",
+      "id": "person-michael-batty",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 51
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 264
+        }
+      ]
+    },
+    {
+      "name": "Kurt Lewin",
+      "id": "person-kurt-lewin",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 38
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 265
+        }
+      ]
+    },
+    {
+      "name": "Nigel Gilbert",
+      "id": "person-nigel-gilbert",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 205
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 266
+        }
+      ]
+    },
+    {
+      "name": "David Snowden",
+      "id": "person-david-snowden",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 126
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 267
+        }
+      ]
+    },
+    {
+      "name": "Ralph Stacey",
+      "id": "person-ralph-stacey",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 53
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 268
+        }
+      ]
+    },
+    {
+      "name": "Brian Castellani",
+      "id": "person-brian-castellani",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 229
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 269
+        }
+      ]
+    },
+    {
+      "name": "David Byrne",
+      "id": "person-david-byrne",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 225
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 270
+        }
+      ]
+    },
+    {
+      "name": "Peter Allen",
+      "id": "person-peter-allen",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 50
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 271
+        }
+      ]
+    },
+    {
+      "name": "Juval Portugali",
+      "id": "person-juval-portugali",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 49
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 272
+        }
+      ]
+    },
+    {
+      "name": "Bruce Edmonds",
+      "id": "person-bruce-edmonds",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 203
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 273
+        }
+      ]
+    },
+    {
+      "name": "Flaminio Squazzoni",
+      "id": "person-flaminio-squazzoni",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 207
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 274
+        }
+      ]
+    },
+    {
+      "name": "Loet Leydesdorff",
+      "id": "person-loet-leydesdorff",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 209
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 275
+        }
+      ]
+    },
+    {
+      "name": "John Urry",
+      "id": "person-john-urry",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 119
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 276
+        }
+      ]
+    },
+    {
+      "name": "Walter Buckley",
+      "id": "person-walter-buckley",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 144
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 277
+        }
+      ]
+    },
+    {
+      "name": "David Easton",
+      "id": "person-david-easton",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 174
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 278
+        }
+      ]
+    },
+    {
+      "name": "Margaret Archer",
+      "id": "person-margaret-archer",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 152
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 279
+        }
+      ]
+    },
+    {
+      "name": "Eve Mitleton-Kelly",
+      "id": "person-eve-mitleton-kelly",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 179
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 280
+        }
+      ]
+    },
+    {
+      "name": "Charles Ragin",
+      "id": "person-charles-ragin",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 226
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 346
+        }
+      ]
+    },
+    {
+      "name": "Norbert Wiener",
+      "id": "person-norbert-wiener",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 131
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 347
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 8
+        }
+      ]
+    },
+    {
+      "name": "W. Ross Ashby",
+      "id": "person-w-ross-ashby",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 132
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 348
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 230
+        }
+      ]
+    },
+    {
+      "name": "Warren McCulloch",
+      "id": "person-warren-mcculloch",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 183
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 349
+        }
+      ]
+    },
+    {
+      "name": "Walter Pitts",
+      "id": "person-walter-pitts",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 182
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 350
+        }
+      ]
+    },
+    {
+      "name": "Heinz von Foerster",
+      "id": "person-heinz-von-foerster",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 137
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 351
+        }
+      ]
+    },
+    {
+      "name": "Gregory Bateson",
+      "id": "person-gregory-bateson",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 134
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 352
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 233
+        }
+      ]
+    },
+    {
+      "name": "Margaret Mead",
+      "id": "person-margaret-mead",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 32
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 353
+        }
+      ]
+    },
+    {
+      "name": "Ludwig von Bertalanffy",
+      "id": "person-ludwig-von-bertalanffy",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 30
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 354
+        }
+      ]
+    },
+    {
+      "name": "Kenneth Boulding",
+      "id": "person-kenneth-boulding",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 33
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 355
+        }
+      ]
+    },
+    {
+      "name": "Anatol Rapoport",
+      "id": "person-anatol-rapoport",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 35
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 356
+        }
+      ]
+    },
+    {
+      "name": "Jay Forrester",
+      "id": "person-jay-forrester",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 139
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 357
+        }
+      ]
+    },
+    {
+      "name": "Donella Meadows",
+      "id": "person-donella-meadows",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 41
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 358
+        }
+      ]
+    },
+    {
+      "name": "Peter Checkland",
+      "id": "person-peter-checkland",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 142
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 359
+        }
+      ]
+    },
+    {
+      "name": "Alexander Bogdanov",
+      "id": "person-alexander-bogdanov",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 31
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 360
+        }
+      ]
+    },
+    {
+      "name": "James Grier Miller",
+      "id": "person-james-grier-miller",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 47
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 361
+        }
+      ]
+    },
+    {
+      "name": "Fritjof Capra",
+      "id": "person-fritjof-capra",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 42
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 362
+        }
+      ]
+    },
+    {
+      "name": "Buckminster Fuller",
+      "id": "person-buckminster-fuller",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 96
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 363
+        }
+      ]
+    },
+    {
+      "name": "George Klir",
+      "id": "person-george-klir",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 141
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 364
+        }
+      ]
+    },
+    {
+      "name": "Arturo Rosenblueth",
+      "id": "person-arturo-rosenblueth",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 135
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 365
+        }
+      ]
+    },
+    {
+      "name": "Francis Heylighen",
+      "id": "person-francis-heylighen",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 136
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 366
+        }
+      ]
+    },
+    {
+      "name": "Erich Jantsch",
+      "id": "person-erich-jantsch",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 90
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 367
+        }
+      ]
+    },
+    {
+      "name": "Francisco Varela",
+      "id": "person-francisco-varela",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 94
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 386
+        }
+      ]
+    },
+    {
+      "name": "Marvin Minsky",
+      "id": "person-marvin-minsky",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 186
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 387
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 268
+        }
+      ]
+    },
+    {
+      "name": "Frank Rosenblatt",
+      "id": "person-frank-rosenblatt",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 195
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 388
+        }
+      ]
+    },
+    {
+      "name": "Teuvo Kohonen",
+      "id": "person-teuvo-kohonen",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 196
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 389
+        }
+      ]
+    },
+    {
+      "name": "Noam Chomsky",
+      "id": "person-noam-chomsky",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 191
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 390
+        }
+      ]
+    },
+    {
+      "name": "Evan Thompson",
+      "id": "person-evan-thompson",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 188
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 391
+        }
+      ]
+    },
+    {
+      "name": "Eleanor Rosch",
+      "id": "person-eleanor-rosch",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 189
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 392
+        }
+      ]
+    },
+    {
+      "name": "Michael Wooldridge",
+      "id": "person-michael-wooldridge",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 210
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 393
+        }
+      ]
+    },
+    {
+      "name": "Denny Borsboom",
+      "id": "person-denny-borsboom",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 58
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 394
+        }
+      ]
+    },
+    {
+      "name": "Andrzej Nowak",
+      "id": "person-andrzej-nowak",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 56
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 395
+        }
+      ]
+    },
+    {
+      "name": "Edgar Morin",
+      "id": "person-edgar-morin",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 153
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 424
+        }
+      ]
+    },
+    {
+      "name": "Bruno Latour",
+      "id": "person-bruno-latour",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 156
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 425
+        }
+      ]
+    },
+    {
+      "name": "Manuel DeLanda",
+      "id": "person-manuel-delanda",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 154
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 426
+        }
+      ]
+    },
+    {
+      "name": "Ervin László",
+      "id": "person-ervin-laszlo",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 155
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 427
+        }
+      ]
+    },
+    {
+      "name": "Paul Cilliers",
+      "id": "person-paul-cilliers",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 103
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 428
+        }
+      ]
+    },
+    {
+      "name": "Katherine Hayles",
+      "id": "person-katherine-hayles",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 151
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 429
+        }
+      ]
+    },
+    {
+      "name": "Arne Næss",
+      "id": "person-arne-naess",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 45
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "people.csv",
+          "row": 430
+        }
+      ]
+    }
+  ],
   "duplicateConceptNames": [
     {
       "name": "Statistical Complexity",
@@ -258,6 +2590,7 @@
   ],
   "unmatchedOriginatorRecords": [],
   "unmatchedHistoricalRecords": [],
+  "unmatchedSupplementHistoricalRecords": [],
   "historyRowsWithoutMatchingConcept": [
     {
       "workbook": "Complex Systems.xlsx",
@@ -1003,6 +3336,159 @@
   ],
   "exactNameMergesAcrossSheets": [
     {
+      "name": "George Cowan",
+      "id": "person-george-cowan",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 2
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 122
+        }
+      ]
+    },
+    {
+      "name": "David Pines",
+      "id": "person-david-pines",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 3
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 123
+        }
+      ]
+    },
+    {
+      "name": "Stafford Beer",
+      "id": "person-stafford-beer",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 6
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 237
+        }
+      ]
+    },
+    {
+      "name": "Gordon Pask",
+      "id": "person-gordon-pask",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 7
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 238
+        }
+      ]
+    },
+    {
+      "name": "Russell Ackoff",
+      "id": "person-russell-ackoff",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 8
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 75
+        }
+      ]
+    },
+    {
+      "name": "C. West Churchman",
+      "id": "person-c-west-churchman",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 9
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 76
+        }
+      ]
+    },
+    {
+      "name": "Peter Senge",
+      "id": "person-peter-senge",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 10
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 71
+        }
+      ]
+    },
+    {
+      "name": "Christopher Alexander",
+      "id": "person-christopher-alexander",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 11
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 89
+        }
+      ]
+    },
+    {
+      "name": "Jane Jacobs",
+      "id": "person-jane-jacobs",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 12
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 88
+        }
+      ]
+    },
+    {
       "name": "Yaneer Bar-Yam",
       "id": "person-yaneer-bar-yam",
       "method": "exact-name",
@@ -1016,6 +3502,555 @@
           "workbook": "Complex Systems.xlsx",
           "worksheet": "Map Originators",
           "row": 25
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 125
+        }
+      ]
+    },
+    {
+      "name": "Leo Kadanoff",
+      "id": "person-leo-kadanoff",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 15
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 135
+        }
+      ]
+    },
+    {
+      "name": "Kenneth Wilson",
+      "id": "person-kenneth-wilson",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 16
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 136
+        }
+      ]
+    },
+    {
+      "name": "Giorgio Parisi",
+      "id": "person-giorgio-parisi",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 17
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 139
+        }
+      ]
+    },
+    {
+      "name": "John Hopfield",
+      "id": "person-john-hopfield",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 18
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 273
+        }
+      ]
+    },
+    {
+      "name": "René Thom",
+      "id": "person-rene-thom",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 19
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 33
+        }
+      ]
+    },
+    {
+      "name": "Christopher Zeeman",
+      "id": "person-christopher-zeeman",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 20
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 34
+        }
+      ]
+    },
+    {
+      "name": "David Ruelle",
+      "id": "person-david-ruelle",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 21
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 25
+        }
+      ]
+    },
+    {
+      "name": "Floris Takens",
+      "id": "person-floris-takens",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 22
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 26
+        }
+      ]
+    },
+    {
+      "name": "Edward Ott",
+      "id": "person-edward-ott",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 23
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 29
+        }
+      ]
+    },
+    {
+      "name": "Celso Grebogi",
+      "id": "person-celso-grebogi",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 24
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 30
+        }
+      ]
+    },
+    {
+      "name": "Lars Onsager",
+      "id": "person-lars-onsager",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 26
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 133
+        }
+      ]
+    },
+    {
+      "name": "Rolf Landauer",
+      "id": "person-rolf-landauer",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 27
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 146
+        }
+      ]
+    },
+    {
+      "name": "Charles Bennett",
+      "id": "person-charles-bennett",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 28
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 211
+        }
+      ]
+    },
+    {
+      "name": "Edwin Jaynes",
+      "id": "person-edwin-jaynes",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 29
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 143
+        }
+      ]
+    },
+    {
+      "name": "Christopher Jarzynski",
+      "id": "person-christopher-jarzynski",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 30
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 145
+        }
+      ]
+    },
+    {
+      "name": "William Bialek",
+      "id": "person-william-bialek",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 31
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 216
+        }
+      ]
+    },
+    {
+      "name": "Naftali Tishby",
+      "id": "person-naftali-tishby",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 32
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 215
+        }
+      ]
+    },
+    {
+      "name": "Jorma Rissanen",
+      "id": "person-jorma-rissanen",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 33
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 214
+        }
+      ]
+    },
+    {
+      "name": "Konrad Zuse",
+      "id": "person-konrad-zuse",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 34
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 294
+        }
+      ]
+    },
+    {
+      "name": "Edward Fredkin",
+      "id": "person-edward-fredkin",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 35
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 295
+        }
+      ]
+    },
+    {
+      "name": "Tommaso Toffoli",
+      "id": "person-tommaso-toffoli",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 36
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 296
+        }
+      ]
+    },
+    {
+      "name": "Matthew Cook",
+      "id": "person-matthew-cook",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 37
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 297
+        }
+      ]
+    },
+    {
+      "name": "Cosma Shalizi",
+      "id": "person-cosma-shalizi",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 38
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 305
+        }
+      ]
+    },
+    {
+      "name": "Aaron Clauset",
+      "id": "person-aaron-clauset",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 39
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 196
+        }
+      ]
+    },
+    {
+      "name": "Steven Brunton",
+      "id": "person-steven-brunton",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 40
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 43
+        }
+      ]
+    },
+    {
+      "name": "Herbert Jaeger",
+      "id": "person-herbert-jaeger",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 41
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 280
+        }
+      ]
+    },
+    {
+      "name": "George Sugihara",
+      "id": "person-george-sugihara",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 42
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 372
+        }
+      ]
+    },
+    {
+      "name": "Mark Newman",
+      "id": "person-mark-newman",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 43
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 179
+        }
+      ]
+    },
+    {
+      "name": "Santo Fortunato",
+      "id": "person-santo-fortunato",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 44
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 180
+        }
+      ]
+    },
+    {
+      "name": "Alex Arenas",
+      "id": "person-alex-arenas",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 45
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 185
+        }
+      ]
+    },
+    {
+      "name": "Federico Battiston",
+      "id": "person-federico-battiston",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 47
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 188
+        }
+      ]
+    },
+    {
+      "name": "Ronald Burt",
+      "id": "person-ronald-burt",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 48
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 175
         }
       ]
     },
@@ -1033,6 +4068,1121 @@
           "workbook": "Complex Systems.xlsx",
           "worksheet": "Map Originators",
           "row": 67
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 181
+        }
+      ]
+    },
+    {
+      "name": "Iain Couzin",
+      "id": "person-iain-couzin",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 51
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 164
+        }
+      ]
+    },
+    {
+      "name": "Deborah Gordon",
+      "id": "person-deborah-gordon",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 52
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 165
+        }
+      ]
+    },
+    {
+      "name": "Thomas Seeley",
+      "id": "person-thomas-seeley",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 53
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 166
+        }
+      ]
+    },
+    {
+      "name": "Pierre-Paul Grassé",
+      "id": "person-pierre-paul-grasse",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 54
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 167
+        }
+      ]
+    },
+    {
+      "name": "Dirk Helbing",
+      "id": "person-dirk-helbing",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 55
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 302
+        }
+      ]
+    },
+    {
+      "name": "Alex Pentland",
+      "id": "person-alex-pentland",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 56
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 450
+        }
+      ]
+    },
+    {
+      "name": "Damon Centola",
+      "id": "person-damon-centola",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 57
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 195
+        }
+      ]
+    },
+    {
+      "name": "Sinan Aral",
+      "id": "person-sinan-aral",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 58
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 449
+        }
+      ]
+    },
+    {
+      "name": "James Fowler",
+      "id": "person-james-fowler",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 59
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 445
+        }
+      ]
+    },
+    {
+      "name": "Manfred Eigen",
+      "id": "person-manfred-eigen",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 60
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 331
+        }
+      ]
+    },
+    {
+      "name": "Peter Schuster",
+      "id": "person-peter-schuster",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 61
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 332
+        }
+      ]
+    },
+    {
+      "name": "Walter Fontana",
+      "id": "person-walter-fontana",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 62
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 292
+        }
+      ]
+    },
+    {
+      "name": "Eörs Szathmáry",
+      "id": "person-eors-szathmary",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 63
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 333
+        }
+      ]
+    },
+    {
+      "name": "Kevin Laland",
+      "id": "person-kevin-laland",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 64
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 335
+        }
+      ]
+    },
+    {
+      "name": "Andreas Wagner",
+      "id": "person-andreas-wagner",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 65
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 334
+        }
+      ]
+    },
+    {
+      "name": "Simon Levin",
+      "id": "person-simon-levin",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 66
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 371
+        }
+      ]
+    },
+    {
+      "name": "Joel Cohen",
+      "id": "person-joel-cohen",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 67
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 369
+        }
+      ]
+    },
+    {
+      "name": "Stephen Carpenter",
+      "id": "person-stephen-carpenter",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 68
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 374
+        }
+      ]
+    },
+    {
+      "name": "Stephen Hubbell",
+      "id": "person-stephen-hubbell",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 69
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 373
+        }
+      ]
+    },
+    {
+      "name": "Richard Levins",
+      "id": "person-richard-levins",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 70
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 367
+        }
+      ]
+    },
+    {
+      "name": "Robert MacArthur",
+      "id": "person-robert-macarthur",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 71
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 364
+        }
+      ]
+    },
+    {
+      "name": "James Brown",
+      "id": "person-james-brown",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 72
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 208
+        }
+      ]
+    },
+    {
+      "name": "Timothy Lenton",
+      "id": "person-timothy-lenton",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 73
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 59
+        }
+      ]
+    },
+    {
+      "name": "Johan Rockström",
+      "id": "person-johan-rockstrom",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 74
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 58
+        }
+      ]
+    },
+    {
+      "name": "Brian Walker",
+      "id": "person-brian-walker",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 75
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 68
+        }
+      ]
+    },
+    {
+      "name": "Lance Gunderson",
+      "id": "person-lance-gunderson",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 76
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 67
+        }
+      ]
+    },
+    {
+      "name": "Karl Friston",
+      "id": "person-karl-friston",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 77
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 220
+        }
+      ]
+    },
+    {
+      "name": "Giulio Tononi",
+      "id": "person-giulio-tononi",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 78
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 218
+        }
+      ]
+    },
+    {
+      "name": "Erik Hoel",
+      "id": "person-erik-hoel",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 79
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 219
+        }
+      ]
+    },
+    {
+      "name": "Olaf Sporns",
+      "id": "person-olaf-sporns",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 80
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 197
+        }
+      ]
+    },
+    {
+      "name": "John Beggs",
+      "id": "person-john-beggs",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 81
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 200
+        }
+      ]
+    },
+    {
+      "name": "Dietmar Plenz",
+      "id": "person-dietmar-plenz",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 82
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 201
+        }
+      ]
+    },
+    {
+      "name": "Michael Levin",
+      "id": "person-michael-levin",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 83
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 318
+        }
+      ]
+    },
+    {
+      "name": "Sara Walker",
+      "id": "person-sara-walker",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 84
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 346
+        }
+      ]
+    },
+    {
+      "name": "Lee Cronin",
+      "id": "person-lee-cronin",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 85
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 345
+        }
+      ]
+    },
+    {
+      "name": "Jean-Philippe Bouchaud",
+      "id": "person-jean-philippe-bouchaud",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 87
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 395
+        }
+      ]
+    },
+    {
+      "name": "Didier Sornette",
+      "id": "person-didier-sornette",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 88
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 209
+        }
+      ]
+    },
+    {
+      "name": "Hyman Minsky",
+      "id": "person-hyman-minsky",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 89
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 386
+        }
+      ]
+    },
+    {
+      "name": "Paul David",
+      "id": "person-paul-david",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 90
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 390
+        }
+      ]
+    },
+    {
+      "name": "Eric Beinhocker",
+      "id": "person-eric-beinhocker",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 91
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 407
+        }
+      ]
+    },
+    {
+      "name": "Herbert Gintis",
+      "id": "person-herbert-gintis",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 92
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 413
+        }
+      ]
+    },
+    {
+      "name": "Karl Sigmund",
+      "id": "person-karl-sigmund",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 93
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 412
+        }
+      ]
+    },
+    {
+      "name": "William Hamilton",
+      "id": "person-william-hamilton",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 94
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 322
+        }
+      ]
+    },
+    {
+      "name": "Damien Challet",
+      "id": "person-damien-challet",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 95
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 396
+        }
+      ]
+    },
+    {
+      "name": "Yi-Cheng Zhang",
+      "id": "person-yi-cheng-zhang",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 96
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 397
+        }
+      ]
+    },
+    {
+      "name": "Morris DeGroot",
+      "id": "person-morris-degroot",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 97
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 429
+        }
+      ]
+    },
+    {
+      "name": "Rainer Hegselmann",
+      "id": "person-rainer-hegselmann",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 98
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 433
+        }
+      ]
+    },
+    {
+      "name": "Robert Merton",
+      "id": "person-robert-merton",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 99
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 426
+        }
+      ]
+    },
+    {
+      "name": "Kathleen Carley",
+      "id": "person-kathleen-carley",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 100
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 443
+        }
+      ]
+    },
+    {
+      "name": "Peter Turchin",
+      "id": "person-peter-turchin",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 101
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 459
+        }
+      ]
+    },
+    {
+      "name": "Joseph Tainter",
+      "id": "person-joseph-tainter",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 102
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 455
+        }
+      ]
+    },
+    {
+      "name": "Jack Goldstone",
+      "id": "person-jack-goldstone",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 103
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 456
+        }
+      ]
+    },
+    {
+      "name": "Ian Morris",
+      "id": "person-ian-morris",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 104
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 460
+        }
+      ]
+    },
+    {
+      "name": "Horst Rittel",
+      "id": "person-horst-rittel",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 105
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 80
+        }
+      ]
+    },
+    {
+      "name": "James March",
+      "id": "person-james-march",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 106
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 117
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 118
+        }
+      ]
+    },
+    {
+      "name": "Karl Weick",
+      "id": "person-karl-weick",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 107
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 116
+        }
+      ]
+    },
+    {
+      "name": "Charles Perrow",
+      "id": "person-charles-perrow",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 108
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 97
+        }
+      ]
+    },
+    {
+      "name": "Nancy Leveson",
+      "id": "person-nancy-leveson",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 109
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 102
+        }
+      ]
+    },
+    {
+      "name": "David Woods",
+      "id": "person-david-woods",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 110
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 104
+        }
+      ]
+    },
+    {
+      "name": "Sidney Dekker",
+      "id": "person-sidney-dekker",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 111
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 105
+        }
+      ]
+    },
+    {
+      "name": "Richard Cook",
+      "id": "person-richard-cook",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 112
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 110
+        }
+      ]
+    },
+    {
+      "name": "Erik Hollnagel",
+      "id": "person-erik-hollnagel",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 113
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 103
+        }
+      ]
+    },
+    {
+      "name": "Jens Rasmussen",
+      "id": "person-jens-rasmussen",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 114
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 106
+        }
+      ]
+    },
+    {
+      "name": "Todd La Porte",
+      "id": "person-todd-la-porte",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 115
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 108
+        }
+      ]
+    },
+    {
+      "name": "Nassim Nicholas Taleb",
+      "id": "person-nassim-nicholas-taleb",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 116
+        },
+        {
+          "workbook": "data/supplement",
+          "worksheet": "history.csv",
+          "row": 210
         }
       ]
     }

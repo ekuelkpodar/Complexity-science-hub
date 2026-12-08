@@ -3,6 +3,7 @@
 import { useMemo } from "react";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
+import { SourceBadge } from "@/components/ui/provenance";
 import { SearchInput, Select } from "@/components/ui/input";
 import { Pagination } from "@/components/ui/pagination";
 import { useUrlParams, useUrlText } from "@/lib/use-url-state";
@@ -12,6 +13,8 @@ export interface ResearcherRow {
   slug: string;
   name: string;
   kind: "profile" | "map-figure";
+  /** Where the profile fields come from; null when the person is only named in history rows. */
+  profileSource: "workbook" | "supplement" | null;
   group: string | null;
   field: string | null;
   contribution: string | null;
@@ -35,7 +38,9 @@ export function ResearcherDirectory({ researchers, groups, fields }: { researche
     const list = researchers.filter((r) => {
       if (group && r.group !== group) return false;
       if (field && r.field !== field) return false;
-      if (kind && r.kind !== kind) return false;
+      if (kind === "profile" && r.profileSource !== "workbook") return false;
+      if (kind === "supplement" && r.profileSource !== "supplement") return false;
+      if (kind === "map-figure" && r.kind !== "map-figure") return false;
       return !q || r.name.toLowerCase().includes(q);
     });
     list.sort((a, b) => (sort === "az" ? a.name.localeCompare(b.name) : b.name.localeCompare(a.name)));
@@ -66,7 +71,8 @@ export function ResearcherDirectory({ researchers, groups, fields }: { researche
         </Select>
         <Select label="Record type" value={kind} onChange={(e) => update("kind", e.target.value)}>
           <option value="">All records</option>
-          <option value="profile">Profiles (People sheet)</option>
+          <option value="profile">Workbook profiles (People sheet)</option>
+          <option value="supplement">Supplement profiles</option>
           <option value="map-figure">Named on the map only</option>
         </Select>
         <Select label="Sort" value={sort} onChange={(e) => update("sort", e.target.value === "az" ? "" : e.target.value)}>
@@ -89,11 +95,12 @@ export function ResearcherDirectory({ researchers, groups, fields }: { researche
                 </Link>
               </h2>
               <p className="mt-0.5 text-xs text-accent-2">{r.kind === "profile" ? (r.field ?? "") : "Named on the source map"}</p>
-              <p className="mt-2 line-clamp-2 flex-1 text-sm text-muted">{r.contribution ?? (r.kind === "map-figure" ? "No People-sheet profile; see map contributions." : "")}</p>
+              <p className="mt-2 line-clamp-2 flex-1 text-sm text-muted">{r.contribution ?? (r.kind === "map-figure" ? "No profile recorded; see map contributions." : "")}</p>
               <div className="mt-3 flex flex-wrap gap-1.5">
+                <SourceBadge source={r.profileSource} label="Supplement profile" />
                 {r.group ? <Badge>{r.group}</Badge> : null}
                 {r.conceptCount > 0 ? <Badge variant="accent">{r.conceptCount} concepts</Badge> : null}
-                {r.historyCount > 0 ? <Badge variant="teal">{r.historyCount} map rows</Badge> : null}
+                {r.historyCount > 0 ? <Badge variant="teal">{r.historyCount} history rows</Badge> : null}
               </div>
             </article>
           </li>

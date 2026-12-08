@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
+import { SourceBadge } from "@/components/ui/provenance";
 
 export interface ConceptCardData {
   slug: string;
   name: string;
+  source: "workbook" | "supplement";
   order: number;
   domains: { id: string; slug: string; name: string }[];
   originatorText: string | null;
@@ -28,6 +30,11 @@ export function ConceptCard({ concept, headingLevel = "h3" }: { concept: Concept
             <Badge variant="teal">{d.name}</Badge>
           </li>
         ))}
+        {concept.source === "supplement" ? (
+          <li>
+            <SourceBadge source={concept.source} />
+          </li>
+        ) : null}
       </ul>
       <p className="mt-3 line-clamp-3 flex-1 text-sm leading-relaxed text-muted">
         {concept.originatorText ? (
@@ -36,7 +43,7 @@ export function ConceptCard({ concept, headingLevel = "h3" }: { concept: Concept
             {concept.originatorText}
           </>
         ) : (
-          <span className="italic text-muted/70">No originator note recorded in the workbook.</span>
+          <span className="italic text-muted/70">No originator note recorded.</span>
         )}
       </p>
       <div className="mt-4 flex items-center justify-between gap-3 border-t border-line pt-3">

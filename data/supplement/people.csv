@@ -1,0 +1,468 @@
+name,group,field,key_contribution
+Murray Gell-Mann,Founders and institution builders,Physics,Quark model; Santa Fe Institute co-founder; effective complexity; The Quark and the Jaguar (1994)
+Philip W. Anderson,Founders and institution builders,Physics,“More Is Different” (1972); localization and spin glasses; Santa Fe Institute co-founder
+Warren Weaver,Founders and institution builders,Mathematics,"“Science and Complexity” (1948), distinguishing organized from disorganized complexity"
+Stirling Colgate,Founders and institution builders,Physics,Member of the founding group of the Santa Fe Institute
+Aurelio Peccei,Founders and institution builders,Industry,Co-founded the Club of Rome (1968)
+Alexander King,Founders and institution builders,Chemistry,Co-founded the Club of Rome (1968)
+Howard Raiffa,Founders and institution builders,Decision analysis,First director of the International Institute for Applied Systems Analysis (1972)
+Frank Fremont-Smith,Founders and institution builders,Medicine,Organized the Macy conferences as medical director of the Macy Foundation
+Mario Rasetti,Founders and institution builders,Physics,Founded the Institute for Scientific Interchange in Turin
+Stefan Thurner,Founders and institution builders,Physics,Founding president of the Complexity Science Hub Vienna; Introduction to the Theory of Complex Systems (2018)
+John Holland,"Physics, mathematics and computation",Computer science,Genetic algorithms; complex adaptive systems; Hidden Order (1995)
+Christopher Langton,"Physics, mathematics and computation",Computer science,Organized the first Artificial Life workshop (1987); Langton's ant; edge of chaos
+Melanie Mitchell,"Physics, mathematics and computation",Computer science,Complexity: A Guided Tour (2009); genetic algorithms and analogy-making
+Geoffrey West,"Physics, mathematics and computation",Physics,Metabolic scaling theory with Brown and Enquist; urban scaling; Scale (2017)
+Claude Shannon,"Physics, mathematics and computation",Information theory,“A Mathematical Theory of Communication” (1948); entropy and channel capacity
+John von Neumann,"Physics, mathematics and computation",Mathematics,Game theory; self-reproducing automata; stored-program computer architecture
+Ilya Prigogine,"Physics, mathematics and computation",Physical chemistry,Dissipative structures; Nobel Prize in Chemistry 1977; Order Out of Chaos (1984)
+Hermann Haken,"Physics, mathematics and computation",Physics,Synergetics; laser theory; Haken–Kelso–Bunz model
+Per Bak,"Physics, mathematics and computation",Physics,Self-organized criticality; How Nature Works (1996)
+Benoit Mandelbrot,"Physics, mathematics and computation",Mathematics,Fractal geometry; Mandelbrot set; heavy tails in financial returns
+Edward Lorenz,"Physics, mathematics and computation",Meteorology,Lorenz system (1963); sensitive dependence on initial conditions
+Mitchell Feigenbaum,"Physics, mathematics and computation",Physics,Universality in period doubling; Feigenbaum constants
+Henri Poincaré,"Physics, mathematics and computation",Mathematics,Qualitative theory of dynamical systems; three-body problem
+Andrei Kolmogorov,"Physics, mathematics and computation",Mathematics,Axioms of probability; algorithmic complexity; KAM theory; 1941 turbulence scaling
+Stephen Smale,"Physics, mathematics and computation",Mathematics,Horseshoe map; hyperbolic dynamics; Fields Medal 1966
+James Yorke,"Physics, mathematics and computation",Mathematics,"“Period Three Implies Chaos” (1975, with Li); OGY chaos control"
+Tien Yien Li,"Physics, mathematics and computation",Mathematics,"“Period Three Implies Chaos” (1975, with Yorke)"
+Otto Rössler,"Physics, mathematics and computation",Theoretical biochemistry,Rössler attractor (1976)
+Stephen Wolfram,"Physics, mathematics and computation","Physics, computing",Classification of elementary cellular automata; A New Kind of Science (2002)
+John Conway,"Physics, mathematics and computation",Mathematics,Game of Life (1970)
+James Crutchfield,"Physics, mathematics and computation",Physics,Computational mechanics; ε-machines; statistical complexity
+Stephanie Forrest,"Physics, mathematics and computation",Computer science,Computational immunology; artificial immune systems
+John Doyle,"Physics, mathematics and computation",Control theory,Robust control; highly optimized tolerance; robust-yet-fragile systems
+Jean Carlson,"Physics, mathematics and computation",Physics,Highly optimized tolerance (with Doyle)
+Lotfi Zadeh,"Physics, mathematics and computation",Computer science,Fuzzy sets (1965)
+Bart Kosko,"Physics, mathematics and computation",Engineering,Fuzzy cognitive maps
+Stephen Cook,"Physics, mathematics and computation",Computer science,Cook–Levin theorem and NP-completeness (1971)
+Jeannette Wing,"Physics, mathematics and computation",Computer science,“Computational Thinking” (2006)
+Hector Zenil,"Physics, mathematics and computation",Computer science,Algorithmic information dynamics
+Peter Coveney,"Physics, mathematics and computation","Chemistry, computational science","Multiscale modelling; Frontiers of Complexity (1995, with Highfield)"
+Susan Stepney,"Physics, mathematics and computation",Computer science,Unconventional computing; complex systems modelling and simulation
+Alan Turing,"Physics, mathematics and computation",Mathematics,Turing machine (1936); reaction–diffusion theory of morphogenesis (1952)
+Ludwig Boltzmann,"Physics, mathematics and computation",Physics,Statistical mechanics; statistical interpretation of entropy
+Josiah Willard Gibbs,"Physics, mathematics and computation",Physics,Statistical ensembles; chemical thermodynamics
+James Clerk Maxwell,"Physics, mathematics and computation",Physics,Kinetic theory of gases; Maxwell's demon; “On Governors” (1868)
+Aleksandr Lyapunov,"Physics, mathematics and computation",Mathematics,General theory of the stability of motion (1892)
+Andrey Markov,"Physics, mathematics and computation",Mathematics,Markov chains
+Paul Erdős,"Physics, mathematics and computation",Mathematics,Random graph theory with Rényi; the probabilistic method
+Alfréd Rényi,"Physics, mathematics and computation",Mathematics,Random graph theory with Erdős; Rényi entropy
+Leonhard Euler,"Physics, mathematics and computation",Mathematics,"Königsberg bridges problem (1736), a starting point of graph theory"
+Vladimir Arnold,"Physics, mathematics and computation",Mathematics,KAM theory; Arnold diffusion; singularity theory
+Jürgen Moser,"Physics, mathematics and computation",Mathematics,KAM theory
+Aleksandr Andronov,"Physics, mathematics and computation",Physics,Theory of self-oscillations; structural stability (with Pontryagin)
+Eberhard Hopf,"Physics, mathematics and computation",Mathematics,Hopf bifurcation; ergodic theory
+George Birkhoff,"Physics, mathematics and computation",Mathematics,Pointwise ergodic theorem (1931)
+Yakov Sinai,"Physics, mathematics and computation",Mathematics,Kolmogorov–Sinai entropy; dynamical billiards
+Michel Hénon,"Physics, mathematics and computation",Astronomy,Hénon map; Hénon–Heiles system
+Mary Cartwright,"Physics, mathematics and computation",Mathematics,"With J. E. Littlewood, early analysis of chaotic behaviour in the forced van der Pol equation"
+Balthasar van der Pol,"Physics, mathematics and computation","Physics, engineering",Van der Pol oscillator; relaxation oscillations
+Leon Chua,"Physics, mathematics and computation",Engineering,Chua's circuit; the memristor
+Louis Pecora,"Physics, mathematics and computation",Physics,"Synchronization of chaotic systems (with Carroll, 1990)"
+Peter Grassberger,"Physics, mathematics and computation",Physics,Correlation dimension of strange attractors (with Procaccia)
+Norman Packard,"Physics, mathematics and computation",Physics,“Geometry from a Time Series” (1980); Dynamical Systems Collective
+Robert Shaw,"Physics, mathematics and computation",Physics,The dripping faucet as a model chaotic system; Dynamical Systems Collective
+Albert Libchaber,"Physics, mathematics and computation",Physics,Experimental observation of period doubling in convection
+Harry Swinney,"Physics, mathematics and computation",Physics,Experiments on the onset of turbulence and on pattern formation
+Yoshiki Kuramoto,"Physics, mathematics and computation",Physics,Kuramoto model of coupled oscillators; chimera states
+Kunihiko Kaneko,"Physics, mathematics and computation",Physics,Coupled map lattices; complex-systems biology
+Boris Belousov,"Physics, mathematics and computation",Chemistry,Discovered the oscillating reaction now called the Belousov–Zhabotinsky reaction
+Anatol Zhabotinsky,"Physics, mathematics and computation",Biophysics,Established the mechanism of the Belousov–Zhabotinsky reaction
+Yves Pomeau,"Physics, mathematics and computation",Physics,Intermittency route to chaos; lattice gas automata
+Lev Landau,"Physics, mathematics and computation",Physics,Theory of second-order phase transitions; order parameter
+Ernst Ising,"Physics, mathematics and computation",Physics,Ising model (1925)
+Michael Fisher,"Physics, mathematics and computation",Physics,Critical exponents and scaling; renormalization-group expansion (with Wilson)
+H. Eugene Stanley,"Physics, mathematics and computation",Physics,Phase transitions and critical phenomena; introduced the term “econophysics”
+Chao Tang,"Physics, mathematics and computation",Physics,"Self-organized criticality (Bak–Tang–Wiesenfeld, 1987)"
+Kurt Wiesenfeld,"Physics, mathematics and computation",Physics,"Self-organized criticality (Bak–Tang–Wiesenfeld, 1987)"
+Deepak Dhar,"Physics, mathematics and computation",Physics,Abelian sandpile model
+Pierre-Gilles de Gennes,"Physics, mathematics and computation",Physics,Soft matter; Nobel Prize in Physics 1991
+Constantino Tsallis,"Physics, mathematics and computation",Physics,Nonextensive statistical mechanics
+Scott Kirkpatrick,"Physics, mathematics and computation",Physics,Simulated annealing; Sherrington–Kirkpatrick spin-glass model
+Samuel Edwards,"Physics, mathematics and computation",Physics,Edwards–Anderson spin-glass model; replica method
+Marc Mézard,"Physics, mathematics and computation",Physics,Spin-glass theory and the cavity method (with Parisi and Virasoro)
+Bernard Derrida,"Physics, mathematics and computation",Physics,Random energy model; annealed approximation for Boolean networks
+Eugene Wigner,"Physics, mathematics and computation",Physics,Random matrix theory
+Freeman Dyson,"Physics, mathematics and computation",Physics,"Random matrix ensembles; zero-determinant strategies (2012, with Press)"
+Nicholas Metropolis,"Physics, mathematics and computation",Physics,Monte Carlo method; Metropolis algorithm
+Stanislaw Ulam,"Physics, mathematics and computation",Mathematics,Monte Carlo method; cellular automata with von Neumann; Fermi–Pasta–Ulam–Tsingou problem
+Mary Tsingou,"Physics, mathematics and computation","Physics, computing",Programmed the Fermi–Pasta–Ulam–Tsingou numerical experiment (1955)
+Ray Solomonoff,"Physics, mathematics and computation",Computer science,Algorithmic probability and inductive inference
+Gregory Chaitin,"Physics, mathematics and computation",Mathematics,Algorithmic information theory; Chaitin's constant
+Seth Lloyd,"Physics, mathematics and computation",Physics,Measures of complexity; thermodynamic depth (with Pagels); quantum computation
+Heinz Pagels,"Physics, mathematics and computation",Physics,Thermodynamic depth (with Lloyd); The Dreams of Reason (1988)
+Leo Szilard,"Physics, mathematics and computation",Physics,Analysis of Maxwell's demon (1929)
+Thomas Schreiber,"Physics, mathematics and computation",Physics,Transfer entropy; nonlinear time-series analysis
+Harold Edwin Hurst,"Physics, mathematics and computation",Hydrology,Hurst exponent; rescaled-range analysis of Nile flows
+Lewis Fry Richardson,"Physics, mathematics and computation","Mathematics, meteorology",Numerical weather prediction; coastline measurement; statistics of deadly quarrels
+Felix Hausdorff,"Physics, mathematics and computation",Mathematics,Hausdorff dimension
+Paul Lévy,"Physics, mathematics and computation",Mathematics,Stable distributions; Lévy processes
+Pierre-Simon Laplace,"Physics, mathematics and computation",Mathematics,Laplace's demon; Bayesian probability; celestial mechanics
+Kurt Gödel,"Physics, mathematics and computation",Logic,Incompleteness theorems (1931)
+Richard Bellman,"Physics, mathematics and computation",Mathematics,Dynamic programming
+Lev Pontryagin,"Physics, mathematics and computation",Mathematics,Maximum principle of optimal control
+Daniel Gillespie,"Physics, mathematics and computation",Physics,Stochastic simulation algorithm
+John Koza,"Physics, mathematics and computation",Computer science,Genetic programming
+Ingo Rechenberg,"Physics, mathematics and computation",Engineering,Evolution strategies
+Craig Reynolds,"Physics, mathematics and computation",Computer graphics,Boids model of flocking
+Christoph Adami,"Physics, mathematics and computation","Physics, biology",Avida; information-theoretic approaches to evolution
+Uri Wilensky,"Physics, mathematics and computation","Computer science, education",NetLogo
+Kai Nagel,"Physics, mathematics and computation","Physics, transport",Nagel–Schreckenberg traffic model
+Dietrich Braess,"Physics, mathematics and computation",Mathematics,Braess's paradox
+David Deutsch,"Physics, mathematics and computation",Physics,Quantum computation; constructor theory
+Shun'ichi Amari,"Physics, mathematics and computation",Mathematical engineering,Information geometry; neural field theory
+J. Nathan Kutz,"Physics, mathematics and computation",Applied mathematics,Data-driven dynamical systems (with Brunton)
+Igor Mezić,"Physics, mathematics and computation",Applied mathematics,Koopman operator methods for nonlinear dynamics
+Gunnar Carlsson,"Physics, mathematics and computation",Mathematics,Topological data analysis; “Topology and Data” (2009)
+László Lovász,"Physics, mathematics and computation",Mathematics,Graph limits; Abel Prize 2021
+Jeremy England,"Physics, mathematics and computation",Physics,Dissipative adaptation
+Dante Chialvo,"Physics, mathematics and computation",Physics,Criticality in brain dynamics
+Sidney Redner,"Physics, mathematics and computation",Physics,Kinetic approaches to statistical physics; citation statistics
+Serge Galam,"Physics, mathematics and computation",Physics,Sociophysics
+Claudio Castellano,"Physics, mathematics and computation",Physics,Statistical physics of social dynamics
+Katarzyna Sznajd-Weron,"Physics, mathematics and computation",Physics,Sznajd model of opinion formation
+Klaus Hasselmann,"Physics, mathematics and computation",Climate physics,Stochastic climate models; Nobel Prize in Physics 2021
+Syukuro Manabe,"Physics, mathematics and computation",Climate science,General circulation models of climate; Nobel Prize in Physics 2021
+Tim Palmer,"Physics, mathematics and computation",Meteorology,Ensemble forecasting; stochastic parameterization
+Steven Strogatz,Networks and collective behaviour,Applied mathematics,"Small-world networks (1998, with Watts); synchronization; Sync (2003)"
+Duncan Watts,Networks and collective behaviour,Sociology,Small-world networks; global cascades model (2002)
+Albert-László Barabási,Networks and collective behaviour,Physics,Scale-free networks and preferential attachment (1999); network medicine
+Réka Albert,Networks and collective behaviour,Physics,Barabási–Albert model; error and attack tolerance of networks
+Alessandro Vespignani,Networks and collective behaviour,Physics,Epidemic spreading on networks; computational epidemiology
+Luís M. A. Bettencourt,Networks and collective behaviour,"Physics, urban science",Urban scaling laws and a quantitative theory of cities
+Nicholas Christakis,Networks and collective behaviour,"Sociology, medicine",Social contagion in networks (with Fowler)
+Jean-Louis Deneubourg,Networks and collective behaviour,Theoretical biology,Self-organization in social insects
+Eric Bonabeau,Networks and collective behaviour,Complexity science,"Swarm Intelligence (1999, with Dorigo and Theraulaz)"
+Lada Adamic,Networks and collective behaviour,Network science,Structure of the web and of online social networks; information diffusion
+Barry Wellman,Networks and collective behaviour,Sociology,Networked individualism; founded the International Network for Social Network Analysis
+Yamir Moreno,Networks and collective behaviour,Physics,Epidemic and multilayer network dynamics
+Roberta Sinatra,Networks and collective behaviour,Network science,Science of science
+Tamás Vicsek,Networks and collective behaviour,Physics,Vicsek model of collective motion
+Andrea Cavagna,Networks and collective behaviour,Physics,Field studies of starling flocks; scale-free correlations
+Marco Dorigo,Networks and collective behaviour,Computer science,Ant colony optimization
+Raissa D'Souza,Networks and collective behaviour,Physics,Explosive percolation; interdependent networks
+Shlomo Havlin,Networks and collective behaviour,Physics,Percolation on interdependent networks; fractals
+Romualdo Pastor-Satorras,Networks and collective behaviour,Physics,Epidemic spreading in scale-free networks
+Jon Kleinberg,Networks and collective behaviour,Computer science,Hubs and authorities; navigable small-world networks
+Linton Freeman,Networks and collective behaviour,Sociology,Centrality measures for social networks
+Harrison White,Networks and collective behaviour,Sociology,Blockmodels and structural equivalence
+Stanley Milgram,Networks and collective behaviour,Social psychology,Small-world experiment
+Jacob Moreno,Networks and collective behaviour,Psychiatry,Sociometry and the sociogram
+Frank Harary,Networks and collective behaviour,Mathematics,Graph theory; structural balance (with Cartwright)
+Derek de Solla Price,Networks and collective behaviour,History of science,Networks of scientific papers (1965); cumulative advantage
+Larry Page,Networks and collective behaviour,Computer science,PageRank (with Brin)
+Sergey Brin,Networks and collective behaviour,Computer science,PageRank (with Page)
+Ginestra Bianconi,Networks and collective behaviour,Physics,Bianconi–Barabási fitness model; multilayer and higher-order networks
+Mason Porter,Networks and collective behaviour,Mathematics,Multilayer networks and community structure
+Tiago Peixoto,Networks and collective behaviour,Physics,Bayesian inference of stochastic block models
+Martin Rosvall,Networks and collective behaviour,Physics,Map equation and the Infomap algorithm
+Jure Leskovec,Networks and collective behaviour,Computer science,Large-scale network analysis; node2vec
+Petter Holme,Networks and collective behaviour,Physics,Temporal networks
+Guido Caldarelli,Networks and collective behaviour,Physics,Scale-free networks; financial networks
+Dmitri Krioukov,Networks and collective behaviour,Physics,Hyperbolic geometry of complex networks
+Vittoria Colizza,Networks and collective behaviour,"Physics, epidemiology",Metapopulation models of epidemic spread
+Marc Barthelemy,Networks and collective behaviour,Physics,Spatial networks; quantitative study of cities
+Danielle Bassett,Networks and collective behaviour,"Neuroscience, network science",Network neuroscience
+Ed Bullmore,Networks and collective behaviour,Neuroscience,Complex brain networks
+Stuart Kauffman,"Biology, ecology and the origin of life",Theoretical biology,Random Boolean networks; NK fitness landscapes; autocatalytic sets
+Robert May,"Biology, ecology and the origin of life",Theoretical ecology,Chaos in the logistic map (1976); stability and complexity in model ecosystems
+John Maynard Smith,"Biology, ecology and the origin of life",Evolutionary biology,Evolutionarily stable strategies; evolutionary game theory; major transitions in evolution
+Humberto Maturana,"Biology, ecology and the origin of life",Biology,Autopoiesis (with Varela)
+James Lovelock,"Biology, ecology and the origin of life",Earth science,Gaia hypothesis; Daisyworld
+Lynn Margulis,"Biology, ecology and the origin of life",Biology,Endosymbiotic theory; Gaia hypothesis (with Lovelock)
+Howard Odum,"Biology, ecology and the origin of life",Ecology,Systems ecology; energy systems language; emergy
+Marten Scheffer,"Biology, ecology and the origin of life",Ecology,Critical transitions and early-warning signals in ecosystems
+Carl Folke,"Biology, ecology and the origin of life",Sustainability science,Social-ecological resilience
+Hiroaki Kitano,"Biology, ecology and the origin of life",Systems biology,Biological robustness; systems biology
+Jessica Flack,"Biology, ecology and the origin of life",Evolutionary biology,Collective computation; conflict management in primate societies
+Eshel Ben-Jacob,"Biology, ecology and the origin of life",Physics,Pattern formation and self-organization in bacterial colonies
+Jennifer Dunne,"Biology, ecology and the origin of life",Ecology,Structure and robustness of food webs
+Carlos Castillo-Chavez,"Biology, ecology and the origin of life",Mathematical biology,Mathematical epidemiology
+Pier Luigi Luisi,"Biology, ecology and the origin of life",Chemistry,"Chemical autopoiesis; The Systems View of Life (2014, with Capra)"
+Arthur Winfree,"Biology, ecology and the origin of life",Theoretical biology,Biological rhythms and phase resetting; spiral waves; The Geometry of Biological Time (1980)
+Aristid Lindenmayer,"Biology, ecology and the origin of life",Biology,L-systems
+Thomas Ray,"Biology, ecology and the origin of life",Ecology,Tierra
+Leon Glass,"Biology, ecology and the origin of life","Physiology, mathematics",Dynamical diseases; Mackey–Glass equations
+Michael Mackey,"Biology, ecology and the origin of life",Physiology,Mackey–Glass equations
+Ary Goldberger,"Biology, ecology and the origin of life",Medicine,Fractal dynamics in physiology
+Bruce McEwen,"Biology, ecology and the origin of life",Neuroendocrinology,Allostatic load
+Ronald Fisher,"Biology, ecology and the origin of life","Statistics, genetics",Fisher information; The Genetical Theory of Natural Selection (1930)
+Sewall Wright,"Biology, ecology and the origin of life",Genetics,Fitness landscapes; shifting-balance theory; path analysis
+J. B. S. Haldane,"Biology, ecology and the origin of life",Genetics,Population genetics; primordial-soup hypothesis for the origin of life
+Nicolas Rashevsky,"Biology, ecology and the origin of life",Mathematical biophysics,Mathematical biophysics; relational biology
+Robert Rosen,"Biology, ecology and the origin of life",Theoretical biology,"(M,R) systems; anticipatory systems; Life Itself (1991)"
+Conrad Waddington,"Biology, ecology and the origin of life",Developmental biology,Epigenetic landscape; canalization
+D'Arcy Thompson,"Biology, ecology and the origin of life","Biology, mathematics",On Growth and Form (1917)
+Alfred Lotka,"Biology, ecology and the origin of life",Biophysics,Lotka–Volterra equations; Elements of Physical Biology (1925)
+Vito Volterra,"Biology, ecology and the origin of life",Mathematics,Predator–prey equations
+Erwin Schrödinger,"Physics, mathematics and computation",Physics,What Is Life? (1944)
+Charles Darwin,"Biology, ecology and the origin of life",Natural history,Natural selection; On the Origin of Species (1859)
+Max Kleiber,"Biology, ecology and the origin of life",Physiology,Kleiber's law
+Brian Enquist,"Biology, ecology and the origin of life",Ecology,Metabolic scaling theory (with West and Brown)
+Brian Goodwin,"Biology, ecology and the origin of life",Biology,Structuralist approach to morphogenesis; How the Leopard Changed Its Spots (1994)
+Hans Meinhardt,"Biology, ecology and the origin of life",Developmental biology,Activator–inhibitor model of pattern formation (with Gierer)
+Lewis Wolpert,"Biology, ecology and the origin of life",Developmental biology,Positional information
+James Murray,"Biology, ecology and the origin of life",Mathematical biology,Mathematical Biology (1989); models of biological pattern formation
+Martin Nowak,"Biology, ecology and the origin of life",Mathematical biology,Evolutionary dynamics; rules for the evolution of cooperation
+George Price,"Biology, ecology and the origin of life",Population genetics,Price equation; evolutionarily stable strategy (with Maynard Smith)
+Robert Trivers,"Biology, ecology and the origin of life",Evolutionary biology,Reciprocal altruism
+Richard Dawkins,"Biology, ecology and the origin of life",Evolutionary biology,The Selfish Gene (1976); the meme
+Stephen Jay Gould,"Biology, ecology and the origin of life",Palaeontology,Punctuated equilibrium (with Eldredge)
+Niles Eldredge,"Biology, ecology and the origin of life",Palaeontology,Punctuated equilibrium (with Gould)
+Motoo Kimura,"Biology, ecology and the origin of life",Population genetics,Neutral theory of molecular evolution
+Leigh Van Valen,"Biology, ecology and the origin of life",Evolutionary biology,Red Queen hypothesis
+E. O. Wilson,"Biology, ecology and the origin of life",Biology,Island biogeography (with MacArthur); sociobiology; Consilience (1998)
+Bert Hölldobler,"Biology, ecology and the origin of life",Biology,"The Ants (1990) and The Superorganism (2008), with E. O. Wilson"
+C. S. Holling,"Biology, ecology and the origin of life",Ecology,Resilience and stability of ecological systems (1973); adaptive cycle; panarchy
+Robert Paine,"Biology, ecology and the origin of life",Ecology,Keystone species
+Ramon Margalef,"Biology, ecology and the origin of life",Ecology,Information theory in ecology
+Robert Ulanowicz,"Biology, ecology and the origin of life",Theoretical ecology,Ascendency
+Eugene Odum,"Biology, ecology and the origin of life",Ecology,Ecosystem ecology; Fundamentals of Ecology (1953)
+Vladimir Vernadsky,"Biology, ecology and the origin of life",Geochemistry,The Biosphere (1926)
+Tibor Gánti,"Biology, ecology and the origin of life",Chemistry,Chemoton model
+Alexander Oparin,"Biology, ecology and the origin of life",Biochemistry,Chemical-evolution account of the origin of life
+Stanley Miller,"Biology, ecology and the origin of life",Chemistry,Miller–Urey experiment
+Carl Woese,"Biology, ecology and the origin of life",Microbiology,Archaea and the three-domain system; early RNA-world proposal
+Leslie Orgel,"Biology, ecology and the origin of life",Chemistry,RNA-world hypothesis
+Günter Wächtershäuser,"Biology, ecology and the origin of life",Chemistry,Iron–sulfur world hypothesis
+Harold Morowitz,"Biology, ecology and the origin of life",Biophysics,Energy Flow in Biology (1968); metabolism-first views of the origin of life
+Denis Noble,"Biology, ecology and the origin of life",Physiology,First mathematical model of cardiac cells (1960)
+Eric Davidson,"Biology, ecology and the origin of life",Developmental biology,Gene regulatory networks in development
+François Jacob,"Biology, ecology and the origin of life",Molecular biology,"Operon model of gene regulation (with Monod, 1961)"
+Jacques Monod,"Biology, ecology and the origin of life",Molecular biology,"Operon model of gene regulation (with Jacob, 1961); Chance and Necessity (1970)"
+Michael Elowitz,"Biology, ecology and the origin of life",Synthetic biology,"The repressilator (with Leibler, 2000)"
+James Collins,"Biology, ecology and the origin of life",Bioengineering,Genetic toggle switch (2000)
+Leroy Hood,"Biology, ecology and the origin of life",Systems biology,Co-founded the Institute for Systems Biology
+Niels Jerne,"Biology, ecology and the origin of life",Immunology,Immune network theory; Nobel Prize 1984
+Alan Perelson,"Biology, ecology and the origin of life",Theoretical immunology,Mathematical models of immune and viral dynamics
+Ricard Solé,"Biology, ecology and the origin of life","Physics, biology",Complex-systems approaches to biology
+Anderson McKendrick,"Biology, ecology and the origin of life",Epidemiology,Kermack–McKendrick epidemic model (1927)
+Ronald Ross,"Biology, ecology and the origin of life",Medicine,Mathematical models of malaria transmission
+Roy Anderson,"Biology, ecology and the origin of life",Epidemiology,"Infectious Diseases of Humans (1991, with May)"
+Garrett Hardin,"Biology, ecology and the origin of life",Ecology,“The Tragedy of the Commons” (1968)
+Charles Hall,"Biology, ecology and the origin of life",Systems ecology,Energy return on investment
+Volker Grimm,"Biology, ecology and the origin of life",Ecology,Pattern-oriented modelling; ODD protocol
+Paul Crutzen,"Biology, ecology and the origin of life",Atmospheric chemistry,Proposed the Anthropocene; Nobel Prize in Chemistry 1995
+Will Steffen,"Biology, ecology and the origin of life",Earth system science,The Great Acceleration; planetary boundaries
+Hans Joachim Schellnhuber,"Biology, ecology and the origin of life","Physics, climate science",Tipping elements in the climate system
+Gretchen Daily,"Biology, ecology and the origin of life",Ecology,Nature's Services (1997)
+Luigi Cavalli-Sforza,"Biology, ecology and the origin of life",Genetics,Cultural transmission models; human population genetics
+Thomas Schelling,"Economics, society and history",Economics,Segregation model; focal points; Micromotives and Macrobehavior (1978)
+Robert Axelrod,"Economics, society and history",Political science,The Evolution of Cooperation (1984); model of the dissemination of culture
+Herbert Simon,"Economics, society and history","Economics, computer science",Bounded rationality; satisficing; “The Architecture of Complexity” (1962)
+Friedrich Hayek,"Economics, society and history",Economics,Spontaneous order; “The Use of Knowledge in Society” (1945)
+W. Brian Arthur,"Economics, society and history",Economics,Increasing returns and path dependence; complexity economics; El Farol bar problem
+Mark Granovetter,"Economics, society and history",Sociology,“The Strength of Weak Ties” (1973); threshold models of collective behaviour
+Scott Page,"Economics, society and history",Social science,The Difference (2007); diversity prediction theorem
+César Hidalgo,"Economics, society and history","Physics, economics",Economic complexity index; product space
+Samuel Bowles,"Economics, society and history",Economics,Evolution of cooperation and institutions; inequality
+Manuel Castells,"Economics, society and history",Sociology,The Rise of the Network Society (1996)
+Immanuel Wallerstein,"Economics, society and history",Sociology,World-systems analysis
+Niklas Luhmann,"Economics, society and history",Sociology,Theory of social systems
+Talcott Parsons,"Economics, society and history",Sociology,Structural functionalism; theory of the social system
+Michael Batty,"Economics, society and history",Urban science,"Fractal Cities (1994, with Longley); The New Science of Cities (2013)"
+Kurt Lewin,"Economics, society and history",Psychology,Field theory; group dynamics
+Nigel Gilbert,"Economics, society and history",Computational sociology,Social simulation; founding editor of the Journal of Artificial Societies and Social Simulation
+David Snowden,"Economics, society and history",Management,Cynefin framework
+Ralph Stacey,"Economics, society and history",Management,Complex responsive processes in organizations
+Brian Castellani,"Economics, society and history",Sociology,Map of the complexity sciences; case-based complexity
+David Byrne,"Economics, society and history",Sociology,Complexity Theory and the Social Sciences (1998)
+Peter Allen,"Economics, society and history",Physics,Evolutionary models of cities and economies
+Juval Portugali,"Economics, society and history",Geography,Self-Organization and the City (2000)
+Bruce Edmonds,"Economics, society and history",Social simulation,Agent-based social simulation; Centre for Policy Modelling
+Flaminio Squazzoni,"Economics, society and history",Sociology,Agent-Based Computational Sociology (2012)
+Loet Leydesdorff,"Economics, society and history",Science studies,Triple-helix model; scientometrics
+John Urry,"Economics, society and history",Sociology,Global Complexity (2003)
+Walter Buckley,"Economics, society and history",Sociology,Sociology and Modern Systems Theory (1967)
+David Easton,"Economics, society and history",Political science,Systems analysis of political life
+Margaret Archer,"Economics, society and history",Sociology,Morphogenetic approach
+Eve Mitleton-Kelly,"Economics, society and history",Management,Complexity research programme at the London School of Economics
+Joshua Epstein,"Economics, society and history",Social science,Sugarscape (with Axtell); generative social science; civil violence model
+Robert Axtell,"Economics, society and history",Social science,Sugarscape (with Epstein); agent-based models of firms
+Elinor Ostrom,"Economics, society and history",Political economy,Governing the Commons (1990); Nobel Memorial Prize 2009
+Vincent Ostrom,"Economics, society and history",Political science,Polycentricity
+Mancur Olson,"Economics, society and history",Economics,The Logic of Collective Action (1965)
+Adam Smith,"Economics, society and history",Political economy,The invisible hand; The Wealth of Nations (1776)
+Vilfredo Pareto,"Economics, society and history","Economics, sociology",Pareto distribution; Pareto efficiency
+Joseph Schumpeter,"Economics, society and history",Economics,Creative destruction
+Thorstein Veblen,"Economics, society and history",Economics,Evolutionary and institutional economics
+Richard Nelson,"Economics, society and history",Economics,"An Evolutionary Theory of Economic Change (1982, with Winter)"
+Sidney Winter,"Economics, society and history",Economics,"An Evolutionary Theory of Economic Change (1982, with Nelson)"
+Alan Kirman,"Economics, society and history",Economics,Ant-recruitment model of herding; critique of the representative agent
+Thomas Lux,"Economics, society and history",Economics,Agent-based models of financial markets
+Rosario Mantegna,"Economics, society and history",Physics,Econophysics; correlation-based financial networks
+Blake LeBaron,"Economics, society and history",Economics,Santa Fe Artificial Stock Market
+Leigh Tesfatsion,"Economics, society and history",Economics,Agent-based computational economics
+Andrew Lo,"Economics, society and history",Finance,Adaptive markets hypothesis
+John Geanakoplos,"Economics, society and history",Economics,Leverage cycle
+Andrew Haldane,"Economics, society and history",Central banking,“Rethinking the Financial Network” (2009)
+Stefano Battiston,"Economics, society and history","Physics, economics",DebtRank; systemic risk in financial networks
+Ricardo Hausmann,"Economics, society and history",Economics,The Atlas of Economic Complexity (with Hidalgo)
+Paul Krugman,"Economics, society and history",Economics,The Self-Organizing Economy (1996); new economic geography
+George Soros,"Economics, society and history",Finance,Reflexivity
+Robert Shiller,"Economics, society and history",Economics,Irrational Exuberance (2000); narrative economics
+Nikolai Kondratiev,"Economics, society and history",Economics,Long waves in economic life
+Clive Granger,"Economics, society and history",Econometrics,Granger causality; cointegration
+Charles Goodhart,"Economics, society and history",Economics,Goodhart's law
+John Nash,"Economics, society and history",Mathematics,Nash equilibrium
+Oskar Morgenstern,"Economics, society and history",Economics,"Theory of Games and Economic Behavior (1944, with von Neumann)"
+Leonid Hurwicz,"Economics, society and history",Economics,Mechanism design
+Ernst Fehr,"Economics, society and history",Economics,Experiments on altruistic punishment and social preferences
+Peyton Young,"Economics, society and history",Economics,Stochastic evolutionary game theory; evolution of conventions
+Robert Boyd,"Economics, society and history",Anthropology,"Culture and the Evolutionary Process (1985, with Richerson)"
+Peter Richerson,"Economics, society and history",Anthropology,"Culture and the Evolutionary Process (1985, with Boyd)"
+Joseph Henrich,"Economics, society and history",Anthropology,Cultural evolution; The Secret of Our Success (2016)
+Robin Dunbar,"Economics, society and history",Anthropology,Dunbar's number; social brain hypothesis
+Everett Rogers,"Economics, society and history",Communication,Diffusion of Innovations (1962)
+Gabriel Tarde,"Economics, society and history",Sociology,The Laws of Imitation (1890)
+Georg Simmel,"Economics, society and history",Sociology,"Formal sociology of dyads, triads and group affiliations"
+James Coleman,"Economics, society and history",Sociology,Micro–macro “boat” diagram; social capital; Foundations of Social Theory (1990)
+Michael Macy,"Economics, society and history",Sociology,"Computational sociology; “From Factors to Actors” (2002, with Willer)"
+Matthew Salganik,"Economics, society and history",Sociology,MusicLab experiment on cumulative advantage in cultural markets
+David Lazer,"Economics, society and history",Political science,"“Computational Social Science” (Science, 2009)"
+Timur Kuran,"Economics, society and history",Economics,Preference falsification
+Guillaume Deffuant,"Economics, society and history",Social simulation,Bounded-confidence model of opinion dynamics
+George Zipf,"Economics, society and history",Linguistics,Zipf's law; principle of least effort
+Walter Christaller,"Economics, society and history",Geography,Central place theory
+Waldo Tobler,"Economics, society and history",Geography,First law of geography; cellular geography
+Torsten Hägerstrand,"Economics, society and history",Geography,Spatial diffusion of innovations; time geography
+Alan Wilson,"Economics, society and history","Geography, mathematics",Entropy-maximizing models of spatial interaction
+Bill Hillier,"Economics, society and history",Architecture,Space syntax
+David Christian,"Economics, society and history",History,Big History
+Jared Diamond,"Economics, society and history",Geography,"Guns, Germs, and Steel (1997); Collapse (2005)"
+Vaclav Smil,"Economics, society and history",Energy studies,Energy in world history
+Nicholas Georgescu-Roegen,"Economics, society and history",Economics,The Entropy Law and the Economic Process (1971)
+Robert Costanza,"Economics, society and history",Ecological economics,Valuation of the world's ecosystem services (1997)
+Thomas Malone,"Economics, society and history",Management,MIT Center for Collective Intelligence
+James Surowiecki,"Economics, society and history",Journalism,The Wisdom of Crowds (2004)
+Francis Galton,"Economics, society and history",Statistics,“Vox Populi” (1907); regression toward the mean
+Marquis de Condorcet,"Economics, society and history","Mathematics, philosophy",Jury theorem; Condorcet paradox
+Philip Tetlock,"Economics, society and history",Psychology,Expert Political Judgment (2005); superforecasting
+Charles Lindblom,"Economics, society and history",Political science,“The Science of Muddling Through” (1959)
+Robert Jervis,"Economics, society and history",Political science,System Effects (1997)
+Margaret Wheatley,"Economics, society and history",Management,Leadership and the New Science (1992)
+Chris Argyris,"Economics, society and history",Organizational learning,Double-loop learning
+Charles Ragin,Philosophy and method,Sociology,Qualitative comparative analysis
+Norbert Wiener,Cybernetics and systems thinking,Mathematics,Cybernetics (1948); mathematical theory of Brownian motion
+W. Ross Ashby,Cybernetics and systems thinking,"Psychiatry, cybernetics",Law of requisite variety; homeostat; Design for a Brain (1952)
+Warren McCulloch,Cybernetics and systems thinking,Neurophysiology,McCulloch–Pitts neuron (1943); chaired the Macy conferences
+Walter Pitts,Cybernetics and systems thinking,Logic,McCulloch–Pitts neuron (1943)
+Heinz von Foerster,Cybernetics and systems thinking,"Physics, cybernetics",Second-order cybernetics; Biological Computer Laboratory
+Gregory Bateson,Cybernetics and systems thinking,Anthropology,Double bind; Steps to an Ecology of Mind (1972)
+Margaret Mead,Cybernetics and systems thinking,Anthropology,Macy conferences participant; “Cybernetics of Cybernetics” (1968)
+Ludwig von Bertalanffy,Cybernetics and systems thinking,Biology,General system theory; open systems
+Kenneth Boulding,Cybernetics and systems thinking,Economics,Co-founded the Society for General Systems Research; “General Systems Theory: The Skeleton of Science” (1956)
+Anatol Rapoport,Cybernetics and systems thinking,Mathematical psychology,Co-founded the Society for General Systems Research; Tit for Tat
+Jay Forrester,Cybernetics and systems thinking,Engineering,System dynamics; Industrial Dynamics (1961); World Dynamics (1971)
+Donella Meadows,Cybernetics and systems thinking,Environmental science,The Limits to Growth (1972); leverage points; Thinking in Systems
+Peter Checkland,Cybernetics and systems thinking,Systems,Soft systems methodology
+Alexander Bogdanov,Cybernetics and systems thinking,"Philosophy, medicine",Tektology
+James Grier Miller,Cybernetics and systems thinking,"Psychiatry, systems science",Living systems theory
+Fritjof Capra,Cybernetics and systems thinking,Physics,"The Web of Life (1996); The Systems View of Life (2014, with Luisi)"
+Buckminster Fuller,Cybernetics and systems thinking,Design,Synergetic geometry; geodesic dome
+George Klir,Cybernetics and systems thinking,Systems science,General systems methodology; generalized information theory
+Arturo Rosenblueth,Cybernetics and systems thinking,Physiology,"“Behavior, Purpose and Teleology” (1943, with Wiener and Bigelow)"
+Francis Heylighen,Cybernetics and systems thinking,Cybernetics,Principia Cybernetica project; global brain
+Erich Jantsch,Cybernetics and systems thinking,Astrophysics,The Self-Organizing Universe (1980)
+Rudolf Kálmán,Cybernetics and systems thinking,Engineering,Kalman filter; controllability and observability
+Harold Black,Cybernetics and systems thinking,Engineering,Negative-feedback amplifier
+Dennis Meadows,Cybernetics and systems thinking,Systems,The Limits to Growth (1972); World3 model
+John Sterman,Cybernetics and systems thinking,System dynamics,Business Dynamics (2000)
+Magoroh Maruyama,Cybernetics and systems thinking,Cybernetics,“The Second Cybernetics” (1963)
+William T. Powers,Cybernetics and systems thinking,Control theory,Perceptual control theory
+Ernst von Glasersfeld,Cybernetics and systems thinking,Philosophy,Radical constructivism
+Valentin Turchin,Cybernetics and systems thinking,"Physics, cybernetics",Metasystem transition; The Phenomenon of Science (1977)
+Viktor Glushkov,Cybernetics and systems thinking,Computer science,Soviet cybernetics; the OGAS national network project
+Geoffrey Vickers,Cybernetics and systems thinking,Systems,Appreciative systems
+Werner Ulrich,Cybernetics and systems thinking,Systems,Critical systems heuristics
+Michael C. Jackson,Cybernetics and systems thinking,Systems,Critical systems thinking
+Gerald Midgley,Cybernetics and systems thinking,Systems,Systemic intervention; boundary critique
+Gerald Weinberg,Cybernetics and systems thinking,Computer science,An Introduction to General Systems Thinking (1975)
+John Gall,Cybernetics and systems thinking,Medicine,Systemantics (1975)
+Julian Bigelow,Cybernetics and systems thinking,Engineering,"“Behavior, Purpose and Teleology” (1943); chief engineer of the IAS computer"
+Grey Walter,Cybernetics and systems thinking,Neurophysiology,Autonomous robot “tortoises”; Ratio Club member
+Qian Xuesen,Cybernetics and systems thinking,Engineering,Engineering Cybernetics (1954)
+Francisco Varela,"Mind, cognition and artificial intelligence","Biology, cognitive science",Autopoiesis (with Maturana); enactivism; The Embodied Mind (1991)
+Marvin Minsky,"Mind, cognition and artificial intelligence",Computer science,"Perceptrons (1969, with Papert); The Society of Mind (1986)"
+Frank Rosenblatt,"Mind, cognition and artificial intelligence",Psychology,The perceptron (1958)
+Teuvo Kohonen,"Mind, cognition and artificial intelligence",Computer science,Self-organizing maps
+Noam Chomsky,"Mind, cognition and artificial intelligence",Linguistics,Generative grammar; Chomsky hierarchy
+Evan Thompson,"Mind, cognition and artificial intelligence",Philosophy,The Embodied Mind (1991); Mind in Life (2007)
+Eleanor Rosch,"Mind, cognition and artificial intelligence",Psychology,Prototype theory; The Embodied Mind (1991)
+Michael Wooldridge,"Mind, cognition and artificial intelligence",Computer science,Multi-agent systems
+Denny Borsboom,"Mind, cognition and artificial intelligence",Psychology,Network theory of mental disorders
+Andrzej Nowak,"Mind, cognition and artificial intelligence",Psychology,Dynamical social psychology
+Geoffrey Hinton,"Mind, cognition and artificial intelligence",Computer science,Backpropagation; Boltzmann machines; deep learning; Nobel Prize in Physics 2024
+Yann LeCun,"Mind, cognition and artificial intelligence",Computer science,Convolutional neural networks
+Yoshua Bengio,"Mind, cognition and artificial intelligence",Computer science,Deep learning; neural language models
+Jürgen Schmidhuber,"Mind, cognition and artificial intelligence",Computer science,Long short-term memory (with Hochreiter)
+David Rumelhart,"Mind, cognition and artificial intelligence",Psychology,Backpropagation; parallel distributed processing
+Richard Sutton,"Mind, cognition and artificial intelligence",Computer science,Temporal-difference learning; Reinforcement Learning: An Introduction (with Barto)
+Andrew Barto,"Mind, cognition and artificial intelligence",Computer science,Reinforcement Learning: An Introduction (with Sutton)
+Judea Pearl,"Mind, cognition and artificial intelligence",Computer science,Bayesian networks; causal calculus
+Donald Hebb,"Mind, cognition and artificial intelligence",Psychology,Hebbian learning; The Organization of Behavior (1949)
+Terrence Sejnowski,"Mind, cognition and artificial intelligence",Neuroscience,Boltzmann machines (with Hinton); computational neuroscience
+John McCarthy,"Mind, cognition and artificial intelligence",Computer science,Coined “artificial intelligence”; Lisp
+Allen Newell,"Mind, cognition and artificial intelligence",Computer science,Logic Theorist and General Problem Solver (with Simon)
+Douglas Hofstadter,"Mind, cognition and artificial intelligence",Cognitive science,"Gödel, Escher, Bach (1979)"
+Rodney Brooks,"Mind, cognition and artificial intelligence",Robotics,Subsumption architecture; “Intelligence without Representation” (1991)
+Wolfgang Maass,"Mind, cognition and artificial intelligence",Computer science,Liquid state machines
+Andy Clark,"Mind, cognition and artificial intelligence",Philosophy,Extended mind (with Chalmers); predictive processing
+J. A. Scott Kelso,"Mind, cognition and artificial intelligence",Neuroscience,Coordination dynamics; Haken–Kelso–Bunz model
+Gerald Edelman,"Mind, cognition and artificial intelligence","Biology, neuroscience",Neural Darwinism
+Walter Freeman,"Mind, cognition and artificial intelligence",Neuroscience,Nonlinear dynamics of the olfactory system
+Bernard Baars,"Mind, cognition and artificial intelligence",Psychology,Global workspace theory
+Daniel Kahneman,"Mind, cognition and artificial intelligence",Psychology,Heuristics and biases; prospect theory (with Tversky)
+Amos Tversky,"Mind, cognition and artificial intelligence",Psychology,Heuristics and biases; prospect theory (with Kahneman)
+Gerd Gigerenzer,"Mind, cognition and artificial intelligence",Psychology,Fast-and-frugal heuristics; ecological rationality
+James J. Gibson,"Mind, cognition and artificial intelligence",Psychology,Ecological psychology; affordances
+Edwin Hutchins,"Mind, cognition and artificial intelligence",Cognitive science,Distributed cognition; Cognition in the Wild (1995)
+Esther Thelen,"Mind, cognition and artificial intelligence",Developmental psychology,Dynamic systems approach to development (with Linda Smith)
+Alan Hodgkin,"Mind, cognition and artificial intelligence",Physiology,Hodgkin–Huxley model of the action potential (1952)
+Andrew Huxley,"Mind, cognition and artificial intelligence",Physiology,Hodgkin–Huxley model of the action potential (1952)
+Edgar Morin,Philosophy and method,"Philosophy, sociology",Complex thought; La Méthode
+Bruno Latour,Philosophy and method,Sociology of science,Actor–network theory
+Manuel DeLanda,Philosophy and method,Philosophy,Assemblage theory; A Thousand Years of Nonlinear History (1997)
+Ervin László,Philosophy and method,Philosophy,Systems philosophy
+Paul Cilliers,Philosophy and method,Philosophy,Complexity and Postmodernism (1998)
+Katherine Hayles,Philosophy and method,Literary theory,How We Became Posthuman (1999)
+Arne Næss,Philosophy and method,Philosophy,Deep ecology
+Jan Smuts,Philosophy and method,"Philosophy, statesmanship",Holism and Evolution (1926)
+Arthur Koestler,Philosophy and method,Writing,The holon; The Ghost in the Machine (1967)
+Alfred North Whitehead,Philosophy and method,"Philosophy, mathematics",Process philosophy; Process and Reality (1929)
+John Stuart Mill,Philosophy and method,Philosophy,"Distinction between homopathic and heteropathic laws, a precursor of emergentism"
+George Henry Lewes,Philosophy and method,Philosophy,Introduced the term “emergent” (1875)
+C. D. Broad,Philosophy and method,Philosophy,The Mind and Its Place in Nature (1925)
+Mark Bedau,Philosophy and method,Philosophy,Weak emergence
+Jaegwon Kim,Philosophy and method,Philosophy,Supervenience; the causal exclusion argument
+William Wimsatt,Philosophy and method,Philosophy,Re-Engineering Philosophy for Limited Beings (2007)
+Sandra Mitchell,Philosophy and method,Philosophy,Integrative pluralism; Unsimple Truths (2009)
+Thomas Kuhn,Philosophy and method,History and philosophy of science,The Structure of Scientific Revolutions (1962)
+Michael Polanyi,Philosophy and method,"Chemistry, philosophy",Tacit knowledge; “Life's Irreducible Structure” (1968)
+Isabelle Stengers,Philosophy and method,Philosophy,"Order Out of Chaos (1984, with Prigogine)"
+Jerome Ravetz,Philosophy and method,Philosophy of science,Post-normal science (with Funtowicz)
+George Box,Philosophy and method,Statistics,“All models are wrong”
+Donald T. Campbell,Philosophy and method,Psychology,Campbell's law; evolutionary epistemology; downward causation
+Daniel Dennett,Philosophy and method,Philosophy,“Real Patterns” (1991); the intentional stance
+Brian Skyrms,Philosophy and method,Philosophy,Evolution of the Social Contract (1996); signalling games
+James Ladyman,Philosophy and method,Philosophy,"What Is a Complex System? (2020, with Wiesner)"
+Alicia Juarrero,Philosophy and method,Philosophy,Dynamics in Action (1999)
+Terrence Deacon,Philosophy and method,Anthropology,Incomplete Nature (2011)
+Evelyn Fox Keller,Philosophy and method,History and philosophy of science,Keller–Segel model of slime-mould aggregation; Making Sense of Life (2002)
+James Gleick,Philosophy and method,Science writing,Chaos: Making a New Science (1987)
+M. Mitchell Waldrop,Philosophy and method,Science writing,Complexity: The Emerging Science at the Edge of Order and Chaos (1992)
+James Reason,Safety and socio-technical systems,Psychology,Swiss cheese model; Human Error (1990)
+Diane Vaughan,Safety and socio-technical systems,Sociology,Normalization of deviance; The Challenger Launch Decision (1996)
+Scott Sagan,Safety and socio-technical systems,Political science,The Limits of Safety (1993)
+Karlene Roberts,Safety and socio-technical systems,Organizational behaviour,High-reliability organization research
+Kathleen Sutcliffe,Safety and socio-technical systems,Organizational behaviour,Managing the Unexpected (with Weick)
+Lisanne Bainbridge,Safety and socio-technical systems,Psychology,“Ironies of Automation” (1983)
+Scott Snook,Safety and socio-technical systems,Organizational behaviour,Practical drift; Friendly Fire (2000)
+John Allspaw,Safety and socio-technical systems,Software engineering,Blameless post-incident reviews; resilience engineering in software operations
+Barry Turner,Safety and socio-technical systems,Sociology,Man-Made Disasters (1978)
+Gary Klein,Safety and socio-technical systems,Psychology,Naturalistic decision making; recognition-primed decisions
+Ulrich Beck,Safety and socio-technical systems,Sociology,Risk Society (1986)
+Don Norman,Safety and socio-technical systems,"Cognitive science, design",The Design of Everyday Things (1988)
+Aaron Wildavsky,Safety and socio-technical systems,Political science,Searching for Safety (1988)
+Trisha Greenhalgh,Safety and socio-technical systems,Primary care,"“The Challenge of Complexity in Health Care” (BMJ, 2001, with Plsek)"

@@ -61,11 +61,11 @@ test.describe("homepage", () => {
     await page.goto("/");
     const stats = page.getByTestId("home-stat");
     await expect(stats).toHaveCount(5);
-    await expect(stats.nth(0)).toContainText("427");
-    await expect(stats.nth(1)).toContainText("26");
-    await expect(stats.nth(2)).toContainText("115");
-    await expect(stats.nth(3)).toContainText("233");
-    await expect(stats.nth(4)).toContainText("326");
+    await expect(stats.nth(0)).toContainText("889");
+    await expect(stats.nth(1)).toContainText("31");
+    await expect(stats.nth(2)).toContainText("582");
+    await expect(stats.nth(3)).toContainText("698");
+    await expect(stats.nth(4)).toContainText("747");
     await expect(page.getByText("Illustrative network")).toBeVisible();
     const featured = page.locator("section", { has: page.getByRole("heading", { name: "Featured concepts" }) });
     await expect(featured.getByRole("link", { name: "Emergence", exact: true })).toBeVisible();
@@ -80,12 +80,12 @@ test.describe("concept atlas", () => {
     await page.goto("/concepts/");
     const cards = page.getByTestId("atlas-grid").locator("article");
     await expect(cards).toHaveCount(24);
-    await expect(page.getByTestId("atlas-count")).toContainText("1–24 of 427");
+    await expect(page.getByTestId("atlas-count")).toContainText("1–24 of 889");
     await expect(cards.first()).toContainText("Complexity Theory");
 
     await page.getByRole("button", { name: "Page 2" }).click();
     await expect(page).toHaveURL(/page=2/);
-    await expect(page.getByTestId("atlas-count")).toContainText("25–48 of 427");
+    await expect(page.getByTestId("atlas-count")).toContainText("25–48 of 889");
 
     await page.getByTestId("atlas-sort").selectOption("za");
     await expect(page).toHaveURL(/sort=za/);
@@ -93,7 +93,7 @@ test.describe("concept atlas", () => {
 
     await page.getByRole("button", { name: /Network Science/ }).click();
     await expect(page).toHaveURL(/domain=network-science/);
-    await expect(page.getByTestId("atlas-count")).toContainText("of 23 concepts in Network Science");
+    await expect(page.getByTestId("atlas-count")).toContainText("of 49 concepts in Network Science");
 
     await page.getByTestId("atlas-search").fill("small world");
     await expect(cards).toHaveCount(1);
@@ -102,7 +102,7 @@ test.describe("concept atlas", () => {
 
   test("restores state from a shared URL", async ({ page }) => {
     await page.goto("/concepts/?domain=resilience-science&sort=az");
-    await expect(page.getByTestId("atlas-count")).toContainText("of 11 concepts in Resilience Science");
+    await expect(page.getByTestId("atlas-count")).toContainText("of 15 concepts in Resilience Science");
     await expect(page.getByTestId("atlas-grid").locator("article").first()).toContainText("Adaptability");
   });
 
@@ -127,16 +127,62 @@ test.describe("concept atlas", () => {
   });
 });
 
+test.describe("supplement", () => {
+  test("atlas filters by source and labels supplement concepts", async ({ page }) => {
+    await page.goto("/concepts/");
+    await page.getByTestId("atlas-source").selectOption("supplement");
+    await expect(page).toHaveURL(/source=supplement/);
+    await expect(page.getByTestId("atlas-count")).toContainText("of 462 concepts from the supplement");
+    const cards = page.getByTestId("atlas-grid").locator("article");
+    await expect(cards.first()).toContainText("Synergetics");
+    await expect(cards.first().getByTestId("supplement-badge")).toBeVisible();
+    await page.getByTestId("atlas-source").selectOption("workbook");
+    await expect(page.getByTestId("atlas-count")).toContainText("of 427 concepts from the workbook");
+    await expect(page.getByTestId("atlas-grid").getByTestId("supplement-badge")).toHaveCount(0);
+  });
+
+  test("supplement concept page states its origin and shows supplement provenance", async ({ page }) => {
+    await page.goto("/concepts/game-theory/");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Game Theory");
+    await expect(page.getByText("This concept is not in the source workbook")).toBeVisible();
+    await expect(page.locator("#origin")).toContainText("John von Neumann (1928)");
+    await expect(page.locator("#sources tbody tr").first()).toContainText("Supplement · concepts.csv · row");
+    await expect(page.locator("#definition")).toContainText("Awaiting verified content");
+    await expect(page.locator("#researchers")).toContainText("Oskar Morgenstern");
+  });
+
+  test("workbook concept pages carry no supplement label", async ({ page }) => {
+    await page.goto("/concepts/coevolution/");
+    await expect(page.getByText("This concept is not in the source workbook")).toHaveCount(0);
+    await expect(page.locator("#sources")).not.toContainText("Supplement ·");
+  });
+
+  test("researcher pages distinguish workbook profiles, supplement profiles and supplement-only people", async ({ page }) => {
+    await page.goto("/researchers/alan-turing/");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Alan Turing");
+    await expect(page.getByText("This person is not in the source workbook")).toBeVisible();
+    await page.goto("/researchers/henri-poincare/");
+    await expect(page.getByText("The workbook names this person only on its map")).toBeVisible();
+    await expect(page.locator("#history").getByTestId("history-card")).toHaveCount(2);
+    await page.goto("/researchers/george-cowan/");
+    await expect(page.locator("#contribution")).toContainText("Founded the Santa Fe Institute in 1984");
+    await expect(page.locator("#contribution")).not.toContainText("supplement");
+  });
+});
+
 test.describe("domains", () => {
-  test("lists all 26 domains in workbook order and opens a domain page", async ({ page }) => {
+  test("lists all 31 domains, workbook domains first, and opens a domain page", async ({ page }) => {
     await page.goto("/domains/");
     const items = page.locator("main ol.grid > li");
-    await expect(items).toHaveCount(26);
+    await expect(items).toHaveCount(31);
     await expect(items.first()).toContainText("Foundations of Complex Systems");
-    await expect(items.last()).toContainText("Advanced Networks and Information");
+    await expect(items.nth(25)).toContainText("Advanced Networks and Information");
+    await expect(items.nth(25).getByTestId("supplement-badge")).toHaveCount(0);
+    await expect(items.last()).toContainText("Institutions and Landmark Works");
+    await expect(items.last().getByTestId("supplement-badge")).toBeVisible();
     await items.nth(2).getByRole("link").click();
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Network Science");
-    await expect(page.locator("#concepts article")).toHaveCount(23);
+    await expect(page.locator("#concepts article")).toHaveCount(49);
     await page.getByLabel("Search concepts in this domain").fill("graph");
     await expect(page.locator("#concepts article").first()).toContainText("Graph");
   });
@@ -145,9 +191,9 @@ test.describe("domains", () => {
 test.describe("researchers", () => {
   test("searches by name and filters by group", async ({ page }) => {
     await page.goto("/researchers/");
-    await expect(page.getByTestId("researcher-count")).toContainText("of 344 people");
+    await expect(page.getByTestId("researcher-count")).toContainText("of 680 people");
     await page.getByTestId("researcher-group").selectOption("Safety and socio-technical systems");
-    await expect(page.getByTestId("researcher-count")).toContainText("of 9 people");
+    await expect(page.getByTestId("researcher-count")).toContainText("of 23 people");
     await expect(page).toHaveURL(/group=Safety/);
     await page.getByTestId("researcher-search").fill("leveson");
     await expect(page.locator("main article")).toHaveCount(1);
@@ -166,9 +212,9 @@ test.describe("researchers", () => {
 test.describe("history and originators", () => {
   test("history filters by track, era and search", async ({ page }) => {
     await page.goto("/history/");
-    await expect(page.getByTestId("history-count")).toHaveText("233 of 233 historical contributions");
+    await expect(page.getByTestId("history-count")).toHaveText("698 of 698 historical contributions");
     await page.getByTestId("history-track").selectOption("1-mathematics");
-    await expect(page.getByTestId("history-count")).toContainText("28 of 233");
+    await expect(page.getByTestId("history-count")).toContainText("73 of 698");
     await page.getByTestId("history-era").selectOption("1980s");
     await expect(page).toHaveURL(/track=1-mathematics.*era=1980s/);
     await page.getByTestId("history-search").fill("butterfly");
@@ -185,7 +231,7 @@ test.describe("history and originators", () => {
 
   test("originators can be searched by concept and by originator", async ({ page }) => {
     await page.goto("/originators/");
-    await expect(page.getByTestId("originator-count")).toContainText("of 326 originator records");
+    await expect(page.getByTestId("originator-count")).toContainText("of 747 originator records");
     await page.getByTestId("originator-person-search").fill("Poincaré");
     await expect(page.getByTestId("originator-card").first()).toContainText("Poincaré");
     await page.getByTestId("originator-concept-search").fill("Chaos Theory");

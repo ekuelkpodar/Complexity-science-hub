@@ -4,6 +4,7 @@
     "slug": "1-mathematics",
     "order": 1,
     "name": "Mathematics",
+    "source": "workbook",
     "sourceLabel": "1 Mathematics",
     "contributionIds": [
       "hist-r2",
@@ -33,7 +34,52 @@
       "hist-r26",
       "hist-r27",
       "hist-r28",
-      "hist-r29"
+      "hist-r29",
+      "hist-s2",
+      "hist-s3",
+      "hist-s4",
+      "hist-s5",
+      "hist-s6",
+      "hist-s7",
+      "hist-s8",
+      "hist-s9",
+      "hist-s10",
+      "hist-s11",
+      "hist-s12",
+      "hist-s13",
+      "hist-s14",
+      "hist-s15",
+      "hist-s16",
+      "hist-s17",
+      "hist-s18",
+      "hist-s19",
+      "hist-s20",
+      "hist-s21",
+      "hist-s22",
+      "hist-s23",
+      "hist-s24",
+      "hist-s25",
+      "hist-s26",
+      "hist-s27",
+      "hist-s28",
+      "hist-s29",
+      "hist-s30",
+      "hist-s31",
+      "hist-s32",
+      "hist-s33",
+      "hist-s34",
+      "hist-s35",
+      "hist-s36",
+      "hist-s37",
+      "hist-s38",
+      "hist-s39",
+      "hist-s40",
+      "hist-s41",
+      "hist-s42",
+      "hist-s43",
+      "hist-s44",
+      "hist-s45",
+      "hist-s46"
     ],
     "provenance": [
       {
@@ -175,6 +221,231 @@
         "workbook": "Complex Systems.xlsx",
         "worksheet": "Map Originators",
         "row": 29
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 2
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 3
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 4
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 5
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 6
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 7
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 8
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 9
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 10
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 11
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 12
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 13
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 14
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 15
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 16
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 17
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 18
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 19
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 20
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 21
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 22
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 23
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 24
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 25
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 26
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 27
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 28
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 29
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 30
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 31
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 32
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 33
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 34
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 35
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 36
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 37
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 38
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 39
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 40
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 41
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 42
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 43
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 44
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 45
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 46
       }
     ]
   },
@@ -183,6 +454,7 @@
     "slug": "2-systems",
     "order": 2,
     "name": "Systems",
+    "source": "workbook",
     "sourceLabel": "2 Systems",
     "contributionIds": [
       "hist-r30",
@@ -241,7 +513,81 @@
       "hist-r83",
       "hist-r84",
       "hist-r85",
-      "hist-r86"
+      "hist-r86",
+      "hist-s47",
+      "hist-s48",
+      "hist-s49",
+      "hist-s50",
+      "hist-s51",
+      "hist-s52",
+      "hist-s53",
+      "hist-s54",
+      "hist-s55",
+      "hist-s56",
+      "hist-s57",
+      "hist-s58",
+      "hist-s59",
+      "hist-s60",
+      "hist-s61",
+      "hist-s62",
+      "hist-s63",
+      "hist-s64",
+      "hist-s65",
+      "hist-s66",
+      "hist-s67",
+      "hist-s68",
+      "hist-s69",
+      "hist-s70",
+      "hist-s71",
+      "hist-s72",
+      "hist-s73",
+      "hist-s74",
+      "hist-s75",
+      "hist-s76",
+      "hist-s77",
+      "hist-s78",
+      "hist-s79",
+      "hist-s80",
+      "hist-s81",
+      "hist-s82",
+      "hist-s83",
+      "hist-s84",
+      "hist-s85",
+      "hist-s86",
+      "hist-s87",
+      "hist-s88",
+      "hist-s89",
+      "hist-s90",
+      "hist-s91",
+      "hist-s92",
+      "hist-s93",
+      "hist-s94",
+      "hist-s95",
+      "hist-s96",
+      "hist-s97",
+      "hist-s98",
+      "hist-s99",
+      "hist-s100",
+      "hist-s101",
+      "hist-s102",
+      "hist-s103",
+      "hist-s104",
+      "hist-s105",
+      "hist-s106",
+      "hist-s107",
+      "hist-s108",
+      "hist-s109",
+      "hist-s110",
+      "hist-s111",
+      "hist-s112",
+      "hist-s113",
+      "hist-s114",
+      "hist-s115",
+      "hist-s116",
+      "hist-s117",
+      "hist-s118",
+      "hist-s119",
+      "hist-s120"
     ],
     "provenance": [
       {
@@ -528,6 +874,376 @@
         "workbook": "Complex Systems.xlsx",
         "worksheet": "Map Originators",
         "row": 86
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 47
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 48
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 49
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 50
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 51
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 52
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 53
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 54
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 55
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 56
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 57
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 58
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 59
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 60
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 61
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 62
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 63
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 64
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 65
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 66
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 67
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 68
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 69
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 70
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 71
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 72
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 73
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 74
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 75
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 76
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 77
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 78
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 79
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 80
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 81
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 82
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 83
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 84
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 85
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 86
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 87
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 88
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 89
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 90
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 91
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 92
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 93
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 94
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 95
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 96
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 97
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 98
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 99
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 100
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 101
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 102
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 103
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 104
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 105
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 106
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 107
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 108
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 109
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 110
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 111
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 112
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 113
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 114
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 115
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 116
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 117
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 118
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 119
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 120
       }
     ]
   },
@@ -536,6 +1252,7 @@
     "slug": "3-complexity",
     "order": 3,
     "name": "Complexity",
+    "source": "workbook",
     "sourceLabel": "3 Complexity",
     "contributionIds": [
       "hist-r87",
@@ -581,7 +1298,109 @@
       "hist-r127",
       "hist-r128",
       "hist-r129",
-      "hist-r130"
+      "hist-r130",
+      "hist-s121",
+      "hist-s122",
+      "hist-s123",
+      "hist-s124",
+      "hist-s125",
+      "hist-s126",
+      "hist-s127",
+      "hist-s128",
+      "hist-s129",
+      "hist-s130",
+      "hist-s131",
+      "hist-s132",
+      "hist-s133",
+      "hist-s134",
+      "hist-s135",
+      "hist-s136",
+      "hist-s137",
+      "hist-s138",
+      "hist-s139",
+      "hist-s140",
+      "hist-s141",
+      "hist-s142",
+      "hist-s143",
+      "hist-s144",
+      "hist-s145",
+      "hist-s146",
+      "hist-s147",
+      "hist-s148",
+      "hist-s149",
+      "hist-s150",
+      "hist-s151",
+      "hist-s152",
+      "hist-s153",
+      "hist-s154",
+      "hist-s155",
+      "hist-s156",
+      "hist-s157",
+      "hist-s158",
+      "hist-s159",
+      "hist-s160",
+      "hist-s161",
+      "hist-s162",
+      "hist-s163",
+      "hist-s164",
+      "hist-s165",
+      "hist-s166",
+      "hist-s167",
+      "hist-s168",
+      "hist-s169",
+      "hist-s170",
+      "hist-s171",
+      "hist-s172",
+      "hist-s173",
+      "hist-s174",
+      "hist-s175",
+      "hist-s176",
+      "hist-s177",
+      "hist-s178",
+      "hist-s179",
+      "hist-s180",
+      "hist-s181",
+      "hist-s182",
+      "hist-s183",
+      "hist-s184",
+      "hist-s185",
+      "hist-s186",
+      "hist-s187",
+      "hist-s188",
+      "hist-s189",
+      "hist-s190",
+      "hist-s191",
+      "hist-s192",
+      "hist-s193",
+      "hist-s194",
+      "hist-s195",
+      "hist-s196",
+      "hist-s197",
+      "hist-s198",
+      "hist-s199",
+      "hist-s200",
+      "hist-s201",
+      "hist-s202",
+      "hist-s203",
+      "hist-s204",
+      "hist-s205",
+      "hist-s206",
+      "hist-s207",
+      "hist-s208",
+      "hist-s209",
+      "hist-s210",
+      "hist-s211",
+      "hist-s212",
+      "hist-s213",
+      "hist-s214",
+      "hist-s215",
+      "hist-s216",
+      "hist-s217",
+      "hist-s218",
+      "hist-s219",
+      "hist-s220",
+      "hist-s221",
+      "hist-s222"
     ],
     "provenance": [
       {
@@ -803,6 +1622,516 @@
         "workbook": "Complex Systems.xlsx",
         "worksheet": "Map Originators",
         "row": 130
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 121
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 122
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 123
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 124
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 125
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 126
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 127
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 128
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 129
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 130
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 131
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 132
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 133
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 134
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 135
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 136
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 137
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 138
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 139
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 140
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 141
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 142
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 143
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 144
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 145
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 146
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 147
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 148
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 149
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 150
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 151
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 152
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 153
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 154
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 155
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 156
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 157
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 158
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 159
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 160
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 161
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 162
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 163
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 164
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 165
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 166
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 167
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 168
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 169
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 170
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 171
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 172
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 173
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 174
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 175
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 176
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 177
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 178
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 179
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 180
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 181
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 182
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 183
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 184
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 185
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 186
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 187
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 188
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 189
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 190
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 191
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 192
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 193
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 194
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 195
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 196
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 197
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 198
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 199
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 200
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 201
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 202
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 203
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 204
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 205
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 206
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 207
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 208
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 209
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 210
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 211
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 212
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 213
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 214
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 215
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 216
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 217
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 218
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 219
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 220
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 221
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 222
       }
     ]
   },
@@ -811,6 +2140,7 @@
     "slug": "4-cybernetics",
     "order": 4,
     "name": "Cybernetics",
+    "source": "workbook",
     "sourceLabel": "4 Cybernetics",
     "contributionIds": [
       "hist-r131",
@@ -863,7 +2193,45 @@
       "hist-r178",
       "hist-r179",
       "hist-r180",
-      "hist-r181"
+      "hist-r181",
+      "hist-s223",
+      "hist-s224",
+      "hist-s225",
+      "hist-s226",
+      "hist-s227",
+      "hist-s228",
+      "hist-s229",
+      "hist-s230",
+      "hist-s231",
+      "hist-s232",
+      "hist-s233",
+      "hist-s234",
+      "hist-s235",
+      "hist-s236",
+      "hist-s237",
+      "hist-s238",
+      "hist-s239",
+      "hist-s240",
+      "hist-s241",
+      "hist-s242",
+      "hist-s243",
+      "hist-s244",
+      "hist-s245",
+      "hist-s246",
+      "hist-s247",
+      "hist-s248",
+      "hist-s249",
+      "hist-s250",
+      "hist-s251",
+      "hist-s252",
+      "hist-s253",
+      "hist-s254",
+      "hist-s255",
+      "hist-s256",
+      "hist-s257",
+      "hist-s258",
+      "hist-s259",
+      "hist-s260"
     ],
     "provenance": [
       {
@@ -1120,6 +2488,196 @@
         "workbook": "Complex Systems.xlsx",
         "worksheet": "Map Originators",
         "row": 181
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 223
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 224
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 225
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 226
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 227
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 228
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 229
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 230
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 231
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 232
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 233
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 234
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 235
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 236
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 237
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 238
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 239
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 240
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 241
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 242
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 243
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 244
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 245
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 246
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 247
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 248
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 249
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 250
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 251
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 252
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 253
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 254
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 255
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 256
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 257
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 258
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 259
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 260
       }
     ]
   },
@@ -1128,6 +2686,7 @@
     "slug": "5-ai-and-computation",
     "order": 5,
     "name": "AI & Computation",
+    "source": "workbook",
     "sourceLabel": "5 AI & Computation",
     "contributionIds": [
       "hist-r182",
@@ -1182,7 +2741,65 @@
       "hist-r231",
       "hist-r232",
       "hist-r233",
-      "hist-r234"
+      "hist-r234",
+      "hist-s261",
+      "hist-s262",
+      "hist-s263",
+      "hist-s264",
+      "hist-s265",
+      "hist-s266",
+      "hist-s267",
+      "hist-s268",
+      "hist-s269",
+      "hist-s270",
+      "hist-s271",
+      "hist-s272",
+      "hist-s273",
+      "hist-s274",
+      "hist-s275",
+      "hist-s276",
+      "hist-s277",
+      "hist-s278",
+      "hist-s279",
+      "hist-s280",
+      "hist-s281",
+      "hist-s282",
+      "hist-s283",
+      "hist-s284",
+      "hist-s285",
+      "hist-s286",
+      "hist-s287",
+      "hist-s288",
+      "hist-s289",
+      "hist-s290",
+      "hist-s291",
+      "hist-s292",
+      "hist-s293",
+      "hist-s294",
+      "hist-s295",
+      "hist-s296",
+      "hist-s297",
+      "hist-s298",
+      "hist-s299",
+      "hist-s300",
+      "hist-s301",
+      "hist-s302",
+      "hist-s303",
+      "hist-s304",
+      "hist-s305",
+      "hist-s306",
+      "hist-s307",
+      "hist-s308",
+      "hist-s309",
+      "hist-s310",
+      "hist-s311",
+      "hist-s312",
+      "hist-s313",
+      "hist-s314",
+      "hist-s315",
+      "hist-s316",
+      "hist-s317",
+      "hist-s318"
     ],
     "provenance": [
       {
@@ -1449,6 +3066,1208 @@
         "workbook": "Complex Systems.xlsx",
         "worksheet": "Map Originators",
         "row": 234
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 261
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 262
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 263
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 264
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 265
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 266
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 267
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 268
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 269
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 270
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 271
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 272
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 273
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 274
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 275
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 276
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 277
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 278
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 279
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 280
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 281
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 282
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 283
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 284
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 285
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 286
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 287
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 288
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 289
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 290
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 291
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 292
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 293
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 294
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 295
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 296
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 297
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 298
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 299
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 300
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 301
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 302
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 303
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 304
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 305
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 306
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 307
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 308
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 309
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 310
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 311
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 312
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 313
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 314
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 315
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 316
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 317
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 318
+      }
+    ]
+  },
+  {
+    "id": "track-6-biology-and-ecology",
+    "slug": "6-biology-and-ecology",
+    "order": 6,
+    "name": "Biology & Ecology",
+    "source": "supplement",
+    "sourceLabel": "6 Biology & Ecology",
+    "contributionIds": [
+      "hist-s319",
+      "hist-s320",
+      "hist-s321",
+      "hist-s322",
+      "hist-s323",
+      "hist-s324",
+      "hist-s325",
+      "hist-s326",
+      "hist-s327",
+      "hist-s328",
+      "hist-s329",
+      "hist-s330",
+      "hist-s331",
+      "hist-s332",
+      "hist-s333",
+      "hist-s334",
+      "hist-s335",
+      "hist-s336",
+      "hist-s337",
+      "hist-s338",
+      "hist-s339",
+      "hist-s340",
+      "hist-s341",
+      "hist-s342",
+      "hist-s343",
+      "hist-s344",
+      "hist-s345",
+      "hist-s346",
+      "hist-s347",
+      "hist-s348",
+      "hist-s349",
+      "hist-s350",
+      "hist-s351",
+      "hist-s352",
+      "hist-s353",
+      "hist-s354",
+      "hist-s355",
+      "hist-s356",
+      "hist-s357",
+      "hist-s358",
+      "hist-s359",
+      "hist-s360",
+      "hist-s361",
+      "hist-s362",
+      "hist-s363",
+      "hist-s364",
+      "hist-s365",
+      "hist-s366",
+      "hist-s367",
+      "hist-s368",
+      "hist-s369",
+      "hist-s370",
+      "hist-s371",
+      "hist-s372",
+      "hist-s373",
+      "hist-s374",
+      "hist-s375",
+      "hist-s376",
+      "hist-s377",
+      "hist-s378",
+      "hist-s379"
+    ],
+    "provenance": [
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 319
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 320
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 321
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 322
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 323
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 324
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 325
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 326
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 327
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 328
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 329
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 330
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 331
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 332
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 333
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 334
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 335
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 336
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 337
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 338
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 339
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 340
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 341
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 342
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 343
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 344
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 345
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 346
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 347
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 348
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 349
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 350
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 351
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 352
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 353
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 354
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 355
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 356
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 357
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 358
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 359
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 360
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 361
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 362
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 363
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 364
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 365
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 366
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 367
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 368
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 369
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 370
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 371
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 372
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 373
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 374
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 375
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 376
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 377
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 378
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 379
+      }
+    ]
+  },
+  {
+    "id": "track-7-economics-and-society",
+    "slug": "7-economics-and-society",
+    "order": 7,
+    "name": "Economics & Society",
+    "source": "supplement",
+    "sourceLabel": "7 Economics & Society",
+    "contributionIds": [
+      "hist-s380",
+      "hist-s381",
+      "hist-s382",
+      "hist-s383",
+      "hist-s384",
+      "hist-s385",
+      "hist-s386",
+      "hist-s387",
+      "hist-s388",
+      "hist-s389",
+      "hist-s390",
+      "hist-s391",
+      "hist-s392",
+      "hist-s393",
+      "hist-s394",
+      "hist-s395",
+      "hist-s396",
+      "hist-s397",
+      "hist-s398",
+      "hist-s399",
+      "hist-s400",
+      "hist-s401",
+      "hist-s402",
+      "hist-s403",
+      "hist-s404",
+      "hist-s405",
+      "hist-s406",
+      "hist-s407",
+      "hist-s408",
+      "hist-s409",
+      "hist-s410",
+      "hist-s411",
+      "hist-s412",
+      "hist-s413",
+      "hist-s414",
+      "hist-s415",
+      "hist-s416",
+      "hist-s417",
+      "hist-s418",
+      "hist-s419",
+      "hist-s420",
+      "hist-s421",
+      "hist-s422",
+      "hist-s423",
+      "hist-s424",
+      "hist-s425",
+      "hist-s426",
+      "hist-s427",
+      "hist-s428",
+      "hist-s429",
+      "hist-s430",
+      "hist-s431",
+      "hist-s432",
+      "hist-s433",
+      "hist-s434",
+      "hist-s435",
+      "hist-s436",
+      "hist-s437",
+      "hist-s438",
+      "hist-s439",
+      "hist-s440",
+      "hist-s441",
+      "hist-s442",
+      "hist-s443",
+      "hist-s444",
+      "hist-s445",
+      "hist-s446",
+      "hist-s447",
+      "hist-s448",
+      "hist-s449",
+      "hist-s450",
+      "hist-s451",
+      "hist-s452",
+      "hist-s453",
+      "hist-s454",
+      "hist-s455",
+      "hist-s456",
+      "hist-s457",
+      "hist-s458",
+      "hist-s459",
+      "hist-s460",
+      "hist-s461",
+      "hist-s462",
+      "hist-s463",
+      "hist-s464",
+      "hist-s465",
+      "hist-s466"
+    ],
+    "provenance": [
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 380
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 381
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 382
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 383
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 384
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 385
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 386
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 387
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 388
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 389
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 390
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 391
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 392
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 393
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 394
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 395
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 396
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 397
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 398
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 399
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 400
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 401
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 402
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 403
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 404
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 405
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 406
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 407
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 408
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 409
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 410
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 411
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 412
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 413
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 414
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 415
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 416
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 417
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 418
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 419
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 420
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 421
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 422
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 423
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 424
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 425
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 426
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 427
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 428
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 429
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 430
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 431
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 432
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 433
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 434
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 435
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 436
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 437
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 438
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 439
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 440
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 441
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 442
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 443
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 444
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 445
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 446
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 447
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 448
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 449
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 450
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 451
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 452
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 453
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 454
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 455
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 456
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 457
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 458
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 459
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 460
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 461
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 462
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 463
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 464
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 465
+      },
+      {
+        "workbook": "data/supplement",
+        "worksheet": "history.csv",
+        "row": 466
       }
     ]
   }

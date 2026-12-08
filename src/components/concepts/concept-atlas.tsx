@@ -9,6 +9,7 @@ import { ConceptCard, type ConceptCardData } from "./concept-card";
 
 const PAGE_SIZE = 24;
 type Sort = "source" | "az" | "za";
+type Origin = "" | "workbook" | "supplement";
 
 export interface AtlasDomain {
   id: string;
@@ -23,6 +24,7 @@ export function ConceptAtlas({ concepts, domains, workbook }: { concepts: Concep
   const [query, setQuery] = useUrlText("q", { page: null });
   const domainSlug = params.get("domain") ?? "";
   const sort = (["source", "az", "za"].includes(params.get("sort") ?? "") ? params.get("sort") : "source") as Sort;
+  const origin = (["workbook", "supplement"].includes(params.get("source") ?? "") ? params.get("source") : "") as Origin;
   const page = Number(params.get("page") ?? "1");
   const activeDomain = domains.find((d) => d.slug === domainSlug);
 
@@ -30,6 +32,7 @@ export function ConceptAtlas({ concepts, domains, workbook }: { concepts: Concep
     const q = query.trim().toLowerCase();
     const list = concepts.filter((c) => {
       if (activeDomain && !c.domains.some((d) => d.id === activeDomain.id)) return false;
+      if (origin && c.source !== origin) return false;
       if (!q) return true;
       return c.name.toLowerCase().includes(q) || (c.originatorText ?? "").toLowerCase().includes(q) || c.domains.some((d) => d.name.toLowerCase().includes(q));
     });
@@ -37,7 +40,7 @@ export function ConceptAtlas({ concepts, domains, workbook }: { concepts: Concep
     else if (sort === "za") list.sort((a, b) => b.name.localeCompare(a.name));
     else list.sort((a, b) => a.order - b.order);
     return list;
-  }, [concepts, query, activeDomain, sort]);
+  }, [concepts, query, activeDomain, sort, origin]);
 
   const view = paginate(filtered, page, PAGE_SIZE);
   const setPage = (p: number) => {
@@ -90,6 +93,11 @@ export function ConceptAtlas({ concepts, domains, workbook }: { concepts: Concep
             className="flex-1"
             data-testid="atlas-search"
           />
+          <Select label="Source" value={origin} onChange={(e) => setParams({ source: e.target.value || null, page: null })} className="sm:w-44" data-testid="atlas-source">
+            <option value="">Workbook and supplement</option>
+            <option value="workbook">Workbook only</option>
+            <option value="supplement">Supplement only</option>
+          </Select>
           <Select label="Sort" value={sort} onChange={(e) => setParams({ sort: e.target.value === "source" ? null : e.target.value, page: null })} className="sm:w-52" data-testid="atlas-sort">
             <option value="source">Original source order</option>
             <option value="az">Name A–Z</option>
@@ -102,18 +110,19 @@ export function ConceptAtlas({ concepts, domains, workbook }: { concepts: Concep
             ? "No concepts match."
             : `Showing ${view.start + 1}–${view.start + view.items.length} of ${filtered.length.toLocaleString("en-US")} concepts`}
           {activeDomain ? ` in ${activeDomain.name}` : ""}
+          {origin ? ` from the ${origin}` : ""}
           {query.trim() ? ` matching “${query.trim()}”` : ""}
         </p>
 
         {filtered.length === 0 ? (
           <div className="mt-6 rounded-lg border border-dashed border-line p-8 text-center text-sm text-muted">
-            Nothing in the workbook matches these filters.{" "}
+            Nothing matches these filters.{" "}
             <button
               type="button"
               className="text-accent underline underline-offset-4"
               onClick={() => {
                 setQuery("");
-                setParams({ domain: null, q: null, page: null });
+                setParams({ domain: null, source: null, q: null, page: null });
               }}
             >
               Clear filters
@@ -133,7 +142,8 @@ export function ConceptAtlas({ concepts, domains, workbook }: { concepts: Concep
           <Pagination page={view.page} pageCount={view.pageCount} onChange={setPage} label="Concept pages" />
         </div>
         <p className="mt-6 text-center font-mono text-[0.68rem] text-muted">
-          Source: {workbook} · Sheet1 (concepts and domains), Concept Originators (notes), Map Originators (historical contributions)
+          Sources: {workbook} · Sheet1 (concepts and domains), Concept Originators (notes), Map Originators (historical contributions) — and the editorial supplement
+          (data/supplement), whose records carry a “Supplement” label
         </p>
       </div>
     </div>

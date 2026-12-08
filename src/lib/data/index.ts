@@ -65,6 +65,23 @@ export const stats = {
   historicalContributions: history.length,
   originatorRecords: originators.length,
   tracks: tracks.length,
+  /** Records added from data/supplement, counted from the data. */
+  supplement: {
+    concepts: concepts.filter((c) => c.source === "supplement").length,
+    domains: domains.filter((d) => d.source === "supplement").length,
+    researcherProfiles: researchers.filter((r) => r.profileSource === "supplement").length,
+    newPeople: researchers.filter((r) => r.source === "supplement").length,
+    historicalContributions: history.filter((h) => h.source === "supplement").length,
+    originatorRecords: originators.filter((o) => o.source === "supplement").length,
+  },
+  workbook: {
+    concepts: concepts.filter((c) => c.source === "workbook").length,
+    conceptEntries: metadata.workbookCounts.conceptEntries ?? 0,
+    domains: domains.filter((d) => d.source === "workbook").length,
+    researcherProfiles: researchers.filter((r) => r.profileSource === "workbook").length,
+    historicalContributions: history.filter((h) => h.source === "workbook").length,
+    originatorRecords: originators.filter((o) => o.source === "workbook").length,
+  },
 };
 
 /** Concepts that share at least one workbook-linked researcher with `concept`. */

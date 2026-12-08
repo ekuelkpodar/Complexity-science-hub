@@ -24,8 +24,8 @@ There is no runtime server. Everything is prerendered; interactivity runs in the
 
 ## Rendering model
 
-- `next.config.ts` sets `output: "export"` and `trailingSlash: true`. 832 pages are generated (427 concepts, 344 people, 26 domains, 11 learning paths, 5 simulations and the section pages).
-- Two JSON files are prerendered by route handlers and fetched lazily on the client: `/data/search-index.json` (≈1,440 documents for Fuse.js) and `/data/graph.json` (full graph with provenance).
+- `next.config.ts` sets `output: "export"` and `trailingSlash: true`. 1,630 pages are generated (889 concepts, 680 people, 31 domains, 11 learning paths, 5 simulations and the section pages).
+- Two JSON files are prerendered by route handlers and fetched lazily on the client: `/data/search-index.json` (≈3,060 documents for Fuse.js) and `/data/graph.json` (full graph with provenance).
 - List pages (Concept Atlas, Researchers, History, Originators, Search) are client components fed by server-computed props. Their state lives in URL query parameters, so views are shareable.
 - Heavy widgets load on demand: Cytoscape via dynamic `import()` inside an effect; each simulation via `next/dynamic` with `ssr: false`.
 

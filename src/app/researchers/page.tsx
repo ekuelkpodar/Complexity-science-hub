@@ -19,8 +19,9 @@ export default function ResearchersPage() {
         crumbs={[{ label: "Researchers" }]}
         description={
           <>
-            {stats.researcherProfiles} profiles come from the workbook&apos;s People sheet, with group, field and key contribution. A further {stats.mapOnlyFigures} people are named only in
-            the Map Originators sheet; they have pages listing their map contributions but no profile fields. Names are matched across sheets only when identical.
+            {stats.researcherProfiles} profiles with group, field and key contribution: {stats.workbook.researcherProfiles} from the workbook&apos;s People sheet and{" "}
+            {stats.supplement.researcherProfiles} from the editorial supplement, labelled as such. A further {stats.mapOnlyFigures} people are named only in the workbook&apos;s Map
+            Originators sheet; they have pages listing their map contributions but no profile fields. Names are matched across sources only when identical.
           </>
         }
       />
@@ -30,6 +31,7 @@ export default function ResearchersPage() {
             slug: r.slug,
             name: r.name,
             kind: r.kind,
+            profileSource: r.profileSource,
             group: r.group,
             field: r.field,
             contribution: r.contribution,

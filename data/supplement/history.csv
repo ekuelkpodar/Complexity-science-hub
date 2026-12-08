@@ -1,0 +1,466 @@
+track,topic,matching_concept,originator,contribution,era
+1 Mathematics,Dynamical Systems,Three-Body Problem,Henri Poincaré,Qualitative dynamics and the three-body problem,1700-1800s
+1 Mathematics,Stability,Stability Theory,Aleksandr Lyapunov,General problem of the stability of motion,1700-1800s
+1 Mathematics,Graph Theory,Graph Theory Foundations,Leonhard Euler,Königsberg bridges problem,1700-1800s
+1 Mathematics,Probability,Laplace's Demon,Pierre-Simon Laplace,Determinism and probability,1700-1800s
+1 Mathematics,Probability,Markov Chains,Andrey Markov,Chains of dependent events,1900-1930s
+1 Mathematics,Fractals,Hausdorff Dimension,Felix Hausdorff,Fractional dimension,1900-1930s
+1 Mathematics,Stochastic Processes,Brownian Motion,Norbert Wiener,Mathematical theory of Brownian motion,1900-1930s
+1 Mathematics,Ergodic Theory,Ergodic Theory,George Birkhoff,Pointwise ergodic theorem,1900-1930s
+1 Mathematics,Stochastic Processes,Stable Distributions,Paul Lévy,Stable laws and Lévy processes,1900-1930s
+1 Mathematics,Nonlinear Oscillations,Limit Cycles,Balthasar van der Pol,Relaxation oscillations,1900-1930s
+1 Mathematics,Nonlinear Oscillations,Hopf Bifurcation,Aleksandr Andronov,Self-oscillations and limit cycles,1900-1930s
+1 Mathematics,Nonlinear Oscillations,Hopf Bifurcation,Eberhard Hopf,Bifurcation of a periodic solution from a stationary one,1940-1950s
+1 Mathematics,Computability,Turing Machine,Alan Turing,Computable numbers and the universal machine,1900-1930s
+1 Mathematics,Logic,Undecidability,Kurt Gödel,Incompleteness theorems,1900-1930s
+1 Mathematics,Nonlinear Oscillations,Deterministic Chaos,Mary Cartwright,Forced van der Pol equation (with Littlewood),1940-1950s
+1 Mathematics,Hamiltonian Dynamics,KAM Theory,Vladimir Arnold,Persistence of quasi-periodic motion,1960s
+1 Mathematics,Hamiltonian Dynamics,KAM Theory,Jürgen Moser,Twist theorem,1960s
+1 Mathematics,Ergodic Theory,Ergodic Theory,Yakov Sinai,Kolmogorov–Sinai entropy,1940-1950s
+1 Mathematics,Random Graphs,Erdős–Rényi Model,Paul Erdős,Random graph theory,1940-1950s
+1 Mathematics,Random Graphs,Erdős–Rényi Model,Alfréd Rényi,Random graph theory,1940-1950s
+1 Mathematics,Random Matrices,Random Matrix Theory,Eugene Wigner,Statistics of nuclear energy levels,1940-1950s
+1 Mathematics,Chaos Theory,Logistic Map,Robert May,Simple mathematical models with very complicated dynamics,1970s
+1 Mathematics,Chaos Theory,Hénon Map,Michel Hénon,Two-dimensional mapping with a strange attractor,1970s
+1 Mathematics,Chaos Theory,Strange Attractors,David Ruelle,“On the Nature of Turbulence” (with Takens),1970s
+1 Mathematics,Chaos Theory,Delay Embedding,Floris Takens,Embedding theorem,1980s
+1 Mathematics,Chaos Theory,Delay Embedding,Norman Packard,Geometry from a time series,1980s
+1 Mathematics,Chaos Theory,Deterministic Chaos,Robert Shaw,The dripping faucet as a model chaotic system,1980s
+1 Mathematics,Chaos Theory,Chaos Control,Edward Ott,Ott–Grebogi–Yorke method,1990s
+1 Mathematics,Chaos Theory,Chaos Control,Celso Grebogi,Ott–Grebogi–Yorke method,1990s
+1 Mathematics,Chaos Theory,Synchronization,Louis Pecora,Synchronization of chaotic systems,1990s
+1 Mathematics,Chaos Theory,Fractal Dimensions,Peter Grassberger,Correlation dimension of strange attractors,1980s
+1 Mathematics,Catastrophe Theory,Catastrophe Theory,René Thom,Structural Stability and Morphogenesis,1970s
+1 Mathematics,Catastrophe Theory,Catastrophe Theory,Christopher Zeeman,Applications of catastrophe theory,1970s
+1 Mathematics,Fractals,The Fractal Geometry of Nature,Benoit Mandelbrot,The Fractal Geometry of Nature,1980s
+1 Mathematics,Synchronization,Kuramoto Model,Yoshiki Kuramoto,Coupled phase oscillators,1970s
+1 Mathematics,Spatiotemporal Chaos,Coupled Map Lattices,Kunihiko Kaneko,Coupled map lattices,1980s
+1 Mathematics,Nonlinear Circuits,Deterministic Chaos,Leon Chua,Chua's circuit,1980s
+1 Mathematics,Algorithmic Information,Solomonoff Induction,Ray Solomonoff,Algorithmic probability,1960s
+1 Mathematics,Algorithmic Information,Chaitin Complexity,Gregory Chaitin,Algorithmic information theory,1960s
+1 Mathematics,Information Geometry,Information Geometry,Shun'ichi Amari,Differential geometry of statistical models,1980s
+1 Mathematics,Topological Data Analysis,Persistent Homology,Gunnar Carlsson,Topology and data,2000s
+1 Mathematics,Data-Driven Dynamics,Sparse Identification of Nonlinear Dynamics,Steven Brunton,Sparse identification of governing equations,2010s
+1 Mathematics,Data-Driven Dynamics,Sparse Identification of Nonlinear Dynamics,J. Nathan Kutz,Data-driven dynamical systems,2010s
+1 Mathematics,Data-Driven Dynamics,Koopman Operator Theory,Igor Mezić,Spectral analysis of nonlinear flows,2000s
+1 Mathematics,Graph Limits,Graphons,László Lovász,Limits of dense graph sequences,2000s
+2 Systems,Holism,Holism,Jan Smuts,Holism and Evolution,1900-1930s
+2 Systems,Holism,Holarchies,Arthur Koestler,The holon,1960s
+2 Systems,Mathematical Biology,On Growth and Form,D'Arcy Thompson,On Growth and Form,1900-1930s
+2 Systems,Mathematical Biology,Lotka–Volterra Equations,Alfred Lotka,Elements of Physical Biology,1900-1930s
+2 Systems,Mathematical Biology,Lotka–Volterra Equations,Vito Volterra,Predator–prey dynamics,1900-1930s
+2 Systems,Mathematical Biology,Relational Biology,Nicolas Rashevsky,Mathematical biophysics,1900-1930s
+2 Systems,Mathematical Biology,Relational Biology,Robert Rosen,"(M,R) systems",1940-1950s
+2 Systems,Earth System,Biosphere,Vladimir Vernadsky,The Biosphere,1900-1930s
+2 Systems,Earth System,Daisyworld,James Lovelock,Daisyworld model (with Watson),1980s
+2 Systems,Earth System,Anthropocene,Paul Crutzen,Proposal of the Anthropocene,2000s
+2 Systems,Earth System,Anthropocene,Will Steffen,The Great Acceleration,2000s
+2 Systems,Earth System,Planetary Boundaries,Johan Rockström,A safe operating space for humanity,2000s
+2 Systems,Earth System,Tipping Elements,Timothy Lenton,Tipping elements in the Earth's climate system,2000s
+2 Systems,Earth System,Tipping Elements,Hans Joachim Schellnhuber,Tipping elements in the Earth's climate system,2000s
+2 Systems,Climate,Climate Systems,Syukuro Manabe,General circulation models of climate,1960s
+2 Systems,Climate,Climate Systems,Klaus Hasselmann,Stochastic climate models,1970s
+2 Systems,Climate,Ensemble Forecasting,Tim Palmer,Probabilistic weather and climate prediction,1990s
+2 Systems,Systems Ecology,Systems Ecology,Eugene Odum,Fundamentals of Ecology,1940-1950s
+2 Systems,Resilience,Resilience,C. S. Holling,Resilience and stability of ecological systems,1970s
+2 Systems,Resilience,Panarchy,C. S. Holling,Adaptive cycle and panarchy (with Gunderson),2000s
+2 Systems,Resilience,Panarchy,Lance Gunderson,Panarchy (with Holling),2000s
+2 Systems,Resilience,Socio-Ecological Systems,Brian Walker,Resilience thinking,2000s
+2 Systems,System Dynamics,Limits to Growth,Dennis Meadows,World3 model,1970s
+2 Systems,System Dynamics,Systems Dynamics,John Sterman,Business Dynamics,2000s
+2 Systems,Systems Thinking,Learning Organization,Peter Senge,The Fifth Discipline,1990s
+2 Systems,Systems Thinking,Critical Systems Thinking,Werner Ulrich,Critical systems heuristics,1980s
+2 Systems,Systems Thinking,Critical Systems Thinking,Michael C. Jackson,Critical systems thinking,1990s
+2 Systems,Systems Thinking,Critical Systems Thinking,Gerald Midgley,Systemic intervention,2000s
+2 Systems,Systems Thinking,,Russell Ackoff,Interactive planning,1970s
+2 Systems,Systems Thinking,,C. West Churchman,The Systems Approach,1960s
+2 Systems,Systems Thinking,,Gerald Weinberg,An Introduction to General Systems Thinking,1970s
+2 Systems,Systems Thinking,,Geoffrey Vickers,Appreciative systems,1960s
+2 Systems,Systems Thinking,Gall's Law,John Gall,Systemantics,1970s
+2 Systems,Planning,Wicked Problems,Horst Rittel,Dilemmas in a general theory of planning,1970s
+2 Systems,Ecological Economics,Ecosystem Services,Robert Costanza,The value of the world's ecosystem services,1990s
+2 Systems,Ecological Economics,Ecosystem Services,Gretchen Daily,Nature's Services,1990s
+2 Systems,Ecological Economics,,Nicholas Georgescu-Roegen,The Entropy Law and the Economic Process,1970s
+2 Systems,Ecological Economics,Energy Return on Investment,Charles Hall,Energy return on investment,1980s
+2 Systems,Commons,Tragedy of the Commons,Garrett Hardin,The tragedy of the commons,1960s
+2 Systems,Commons,Commons Governance,Elinor Ostrom,Governing the Commons,1990s
+2 Systems,Urban Systems,Central Place Theory,Walter Christaller,Central places in southern Germany,1900-1930s
+2 Systems,Urban Systems,Cities as Complex Systems,Jane Jacobs,Cities as problems of organized complexity,1960s
+2 Systems,Urban Systems,Pattern Language,Christopher Alexander,A Pattern Language,1970s
+2 Systems,Urban Systems,Space Syntax,Bill Hillier,The Social Logic of Space,1980s
+2 Systems,Urban Systems,Spatial Networks,Marc Barthelemy,Spatial networks,2010s
+2 Systems,Health Systems,Healthcare Complexity,Trisha Greenhalgh,The challenge of complexity in health care,2000s
+2 Systems,Physiology,Fractal Physiology,Ary Goldberger,Fractal dynamics in physiology,1990s
+2 Systems,Physiology,Dynamical Diseases,Leon Glass,Dynamical diseases,1970s
+2 Systems,Physiology,Mackey–Glass Equations,Michael Mackey,Oscillation and chaos in physiological control systems,1970s
+2 Systems,Physiology,Allostatic Load,Bruce McEwen,Allostatic load,1990s
+2 Systems,Safety,Normal Accidents,Charles Perrow,Normal Accidents,1980s
+2 Systems,Safety,Swiss Cheese Model,James Reason,Human Error,1990s
+2 Systems,Safety,Normalization of Deviance,Diane Vaughan,The Challenger Launch Decision,1990s
+2 Systems,Safety,Ironies of Automation,Lisanne Bainbridge,Ironies of automation,1980s
+2 Systems,Safety,Practical Drift,Scott Snook,Friendly Fire,2000s
+2 Systems,Safety,STAMP,Nancy Leveson,Engineering a Safer World,2010s
+2 Systems,Safety,Resilience Engineering,Erik Hollnagel,Resilience engineering,2000s
+2 Systems,Safety,Resilience Engineering,David Woods,Resilience engineering,2000s
+2 Systems,Safety,Drift into Failure,Sidney Dekker,Drift into Failure,2010s
+2 Systems,Safety,Migration to the Boundary,Jens Rasmussen,Risk management in a dynamic society,1990s
+2 Systems,Safety,High-Reliability Organizations,Karlene Roberts,High-reliability organization research,1980s
+2 Systems,Safety,High-Reliability Organizations,Todd La Porte,High-reliability organization research,1980s
+2 Systems,Safety,High-Reliability Organizations,Kathleen Sutcliffe,Managing the Unexpected (with Weick),2000s
+2 Systems,Safety,How Complex Systems Fail,Richard Cook,How Complex Systems Fail,1990s
+2 Systems,Safety,,Barry Turner,Man-Made Disasters,1970s
+2 Systems,Safety,,Scott Sagan,The Limits of Safety,1990s
+2 Systems,Safety,,Gary Klein,Naturalistic decision making,1990s
+2 Systems,Safety,Human Factors and Ergonomics,Don Norman,The Design of Everyday Things,1980s
+2 Systems,Safety,Site Reliability Engineering,John Allspaw,Blameless post-incident reviews,2010s
+2 Systems,Organizations,Sensemaking,Karl Weick,Sensemaking in Organizations,1990s
+2 Systems,Organizations,Garbage Can Model,James March,Garbage can model of organizational choice,1970s
+2 Systems,Organizations,Exploration vs Exploitation,James March,Exploration and exploitation in organizational learning,1990s
+2 Systems,Organizations,,Chris Argyris,Double-loop learning,1970s
+2 Systems,Organizations,,Margaret Wheatley,Leadership and the New Science,1990s
+3 Complexity,Foundations,More Is Different,Philip W. Anderson,More Is Different,1970s
+3 Complexity,Institutions,Santa Fe Institute,George Cowan,Founding of the Santa Fe Institute,1980s
+3 Complexity,Institutions,Santa Fe Institute,David Pines,Co-founding of the Santa Fe Institute,1980s
+3 Complexity,Institutions,Santa Fe Institute,Stirling Colgate,Co-founding of the Santa Fe Institute,1980s
+3 Complexity,Institutions,New England Complex Systems Institute,Yaneer Bar-Yam,Founding of the New England Complex Systems Institute,1990s
+3 Complexity,Institutions,Complexity Science Hub Vienna,Stefan Thurner,Complexity Science Hub Vienna,2010s
+3 Complexity,Institutions,Institute for Scientific Interchange,Mario Rasetti,Institute for Scientific Interchange,1980s
+3 Complexity,Statistical Physics,Entropy,Ludwig Boltzmann,Statistical interpretation of entropy,1700-1800s
+3 Complexity,Statistical Physics,Phase Space,Josiah Willard Gibbs,Statistical ensembles,1900-1930s
+3 Complexity,Statistical Physics,Maxwell's Demon,James Clerk Maxwell,Maxwell's demon,1700-1800s
+3 Complexity,Statistical Physics,Maxwell's Demon,Leo Szilard,Entropy cost of the demon's measurement,1900-1930s
+3 Complexity,Statistical Physics,Ising Model,Ernst Ising,Ising model,1900-1930s
+3 Complexity,Statistical Physics,Ising Model,Lars Onsager,Exact solution of the two-dimensional Ising model,1940-1950s
+3 Complexity,Statistical Physics,Order Parameter,Lev Landau,Theory of phase transitions,1900-1930s
+3 Complexity,Statistical Physics,Universality,Leo Kadanoff,Block-spin scaling,1960s
+3 Complexity,Statistical Physics,Renormalization Group,Kenneth Wilson,Renormalization group and critical phenomena,1970s
+3 Complexity,Statistical Physics,Critical Phenomena,Michael Fisher,Critical exponents and scaling,1970s
+3 Complexity,Statistical Physics,Critical Phenomena,H. Eugene Stanley,Introduction to Phase Transitions and Critical Phenomena,1970s
+3 Complexity,Statistical Physics,Spin Glasses,Giorgio Parisi,Replica symmetry breaking,1970s
+3 Complexity,Statistical Physics,Replica Method,Samuel Edwards,Edwards–Anderson model,1970s
+3 Complexity,Statistical Physics,Spin Glasses,Marc Mézard,Spin Glass Theory and Beyond (with Parisi and Virasoro),1980s
+3 Complexity,Statistical Physics,Spin Glasses,Bernard Derrida,Random energy model,1980s
+3 Complexity,Statistical Physics,Maximum Entropy Principle,Edwin Jaynes,Information theory and statistical mechanics,1940-1950s
+3 Complexity,Statistical Physics,Tsallis Entropy,Constantino Tsallis,Nonextensive entropy,1980s
+3 Complexity,Statistical Physics,Jarzynski Equality,Christopher Jarzynski,Nonequilibrium work relation,1990s
+3 Complexity,Thermodynamics,Landauer's Principle,Rolf Landauer,Irreversibility and heat generation in computing,1960s
+3 Complexity,Thermodynamics,What Is Life?,Erwin Schrödinger,What Is Life?,1940-1950s
+3 Complexity,Thermodynamics,Dissipative Adaptation,Jeremy England,Statistical physics of self-replication,2010s
+3 Complexity,Self-Organized Criticality,Sandpile Model,Chao Tang,Self-organized criticality,1980s
+3 Complexity,Self-Organized Criticality,Sandpile Model,Kurt Wiesenfeld,Self-organized criticality,1980s
+3 Complexity,Self-Organized Criticality,Sandpile Model,Deepak Dhar,Abelian sandpile model,1990s
+3 Complexity,Pattern Formation,Turing Patterns,Alan Turing,The chemical basis of morphogenesis,1940-1950s
+3 Complexity,Pattern Formation,Belousov–Zhabotinsky Reaction,Boris Belousov,Oscillating chemical reaction,1940-1950s
+3 Complexity,Pattern Formation,Belousov–Zhabotinsky Reaction,Anatol Zhabotinsky,Mechanism of the oscillating reaction,1960s
+3 Complexity,Pattern Formation,Excitable Media,Arthur Winfree,Spiral waves and biological rhythms,1970s
+3 Complexity,Pattern Formation,Rayleigh–Bénard Convection,Albert Libchaber,Period doubling in convection experiments,1970s
+3 Complexity,Pattern Formation,Turbulence,Harry Swinney,Onset of turbulence in a rotating fluid (with Gollub),1970s
+3 Complexity,Pattern Formation,Intermittency,Yves Pomeau,Intermittent transition to turbulence,1980s
+3 Complexity,Turbulence,Energy Cascade,Lewis Fry Richardson,Cascade picture of turbulence,1900-1930s
+3 Complexity,Turbulence,Energy Cascade,Andrei Kolmogorov,1941 scaling theory of turbulence,1940-1950s
+3 Complexity,Soft Matter,Soft Matter,Pierre-Gilles de Gennes,Soft matter,1990s
+3 Complexity,Collective Motion,Vicsek Model,Tamás Vicsek,Self-propelled particle model,1990s
+3 Complexity,Collective Motion,Bird Flocking,Andrea Cavagna,Scale-free correlations in starling flocks,2010s
+3 Complexity,Collective Behaviour,Collective Animal Behavior,Iain Couzin,Leadership and decision-making in animal groups,2000s
+3 Complexity,Collective Behaviour,Ant Colonies,Deborah Gordon,Task allocation in ant colonies,1990s
+3 Complexity,Collective Behaviour,Bee Colonies,Thomas Seeley,Collective decision-making in honeybee swarms,2010s
+3 Complexity,Collective Behaviour,Stigmergy,Pierre-Paul Grassé,Stigmergy,1940-1950s
+3 Complexity,Collective Behaviour,Superorganism,Bert Hölldobler,The Superorganism (with E. O. Wilson),2000s
+3 Complexity,Network Science,Social Network Analysis,Jacob Moreno,Sociometry,1900-1930s
+3 Complexity,Network Science,Structural Balance,Frank Harary,Structural balance (with Cartwright),1940-1950s
+3 Complexity,Network Science,Small-World Experiment,Stanley Milgram,Small-world experiment,1960s
+3 Complexity,Network Science,Preferential Attachment,Derek de Solla Price,Cumulative advantage in citation networks,1970s
+3 Complexity,Network Science,Social Network Analysis,Harrison White,Blockmodels,1970s
+3 Complexity,Network Science,Centrality,Linton Freeman,Centrality in social networks,1970s
+3 Complexity,Network Science,Structural Holes,Ronald Burt,Structural Holes,1990s
+3 Complexity,Network Science,PageRank,Larry Page,PageRank,1990s
+3 Complexity,Network Science,PageRank,Sergey Brin,PageRank,1990s
+3 Complexity,Network Science,Small-World Routing,Jon Kleinberg,Navigation in a small world,2000s
+3 Complexity,Network Science,Community Detection,Mark Newman,Modularity (with Girvan),2000s
+3 Complexity,Network Science,Community Detection,Santo Fortunato,Community detection in graphs,2010s
+3 Complexity,Network Science,Network Motifs,Uri Alon,Network motifs,2000s
+3 Complexity,Network Science,Epidemic Threshold,Romualdo Pastor-Satorras,Epidemic spreading in scale-free networks,2000s
+3 Complexity,Network Science,Explosive Percolation,Raissa D'Souza,Explosive percolation in random networks,2000s
+3 Complexity,Network Science,Interdependent Networks,Shlomo Havlin,Cascade of failures in interdependent networks,2010s
+3 Complexity,Network Science,Multiplex Networks,Alex Arenas,Multilayer networks,2010s
+3 Complexity,Network Science,Multiplex Networks,Mason Porter,Multilayer networks,2010s
+3 Complexity,Network Science,Higher-Order Networks,Ginestra Bianconi,Higher-order networks,2010s
+3 Complexity,Network Science,Higher-Order Networks,Federico Battiston,Networks beyond pairwise interactions,2020s
+3 Complexity,Network Science,Stochastic Block Models,Tiago Peixoto,Bayesian inference of block models,2010s
+3 Complexity,Network Science,Map Equation,Martin Rosvall,Map equation,2000s
+3 Complexity,Network Science,Temporal Networks,Petter Holme,Temporal networks,2010s
+3 Complexity,Network Science,Hyperbolic Network Geometry,Dmitri Krioukov,Hyperbolic geometry of complex networks,2010s
+3 Complexity,Network Science,Network Embedding,Jure Leskovec,node2vec (with Grover),2010s
+3 Complexity,Network Science,Financial Networks,Guido Caldarelli,Networks of financial dependence,2000s
+3 Complexity,Network Science,Complex Contagion,Damon Centola,Complex contagions,2000s
+3 Complexity,Network Science,Power-Law Fitting,Aaron Clauset,Power-law distributions in empirical data,2000s
+3 Complexity,Brain Networks,Connectome,Olaf Sporns,The human connectome,2000s
+3 Complexity,Brain Networks,Brain Dynamics,Danielle Bassett,Network neuroscience,2010s
+3 Complexity,Brain Networks,Brain Dynamics,Ed Bullmore,Complex brain networks,2000s
+3 Complexity,Brain Networks,Criticality in the Brain,John Beggs,Neuronal avalanches (with Plenz),2000s
+3 Complexity,Brain Networks,Criticality in the Brain,Dietmar Plenz,Neuronal avalanches (with Beggs),2000s
+3 Complexity,Brain Networks,Criticality in the Brain,Dante Chialvo,Emergent complex neural dynamics,2010s
+3 Complexity,Scaling,Pareto Distribution,Vilfredo Pareto,Distribution of wealth,1700-1800s
+3 Complexity,Scaling,Kleiber's Law,Max Kleiber,Body size and metabolism,1900-1930s
+3 Complexity,Scaling,Zipf's Law,George Zipf,Human Behavior and the Principle of Least Effort,1940-1950s
+3 Complexity,Scaling,Hurst Exponent,Harold Edwin Hurst,Long-term storage capacity of reservoirs,1940-1950s
+3 Complexity,Scaling,Metabolic Theory of Ecology,Brian Enquist,Model for the origin of allometric scaling (with West and Brown),1990s
+3 Complexity,Scaling,Metabolic Theory of Ecology,James Brown,Toward a metabolic theory of ecology,2000s
+3 Complexity,Extreme Events,Dragon Kings,Didier Sornette,Dragon kings,2000s
+3 Complexity,Extreme Events,Black Swan Events,Nassim Nicholas Taleb,The Black Swan,2000s
+3 Complexity,Complexity Measures,Logical Depth,Charles Bennett,Logical depth,1980s
+3 Complexity,Complexity Measures,Thermodynamic Depth,Seth Lloyd,Thermodynamic depth (with Pagels),1980s
+3 Complexity,Complexity Measures,Thermodynamic Depth,Heinz Pagels,Thermodynamic depth (with Lloyd),1980s
+3 Complexity,Information,Minimum Description Length,Jorma Rissanen,Minimum description length,1970s
+3 Complexity,Information,Information Bottleneck,Naftali Tishby,Information bottleneck method,1990s
+3 Complexity,Information,Predictive Information,William Bialek,"Predictability, complexity and learning",2000s
+3 Complexity,Information,Transfer Entropy,Thomas Schreiber,Measuring information transfer,2000s
+3 Complexity,Information,Integrated Information Theory,Giulio Tononi,Integrated information theory,2000s
+3 Complexity,Information,Causal Emergence,Erik Hoel,Causal emergence,2010s
+3 Complexity,Information,Free Energy Principle,Karl Friston,Free energy principle,2000s
+3 Complexity,Popular Accounts,Chaos: Making a New Science,James Gleick,Chaos: Making a New Science,1980s
+3 Complexity,Popular Accounts,Complexity: The Emerging Science at the Edge of Order and Chaos,M. Mitchell Waldrop,Complexity,1990s
+4 Cybernetics,Control,Control Theory,James Clerk Maxwell,On Governors,1700-1800s
+4 Cybernetics,Control,Negative Feedback,Harold Black,Negative-feedback amplifier,1900-1930s
+4 Cybernetics,Control,Optimal Control,Richard Bellman,Dynamic programming,1940-1950s
+4 Cybernetics,Control,Optimal Control,Lev Pontryagin,Maximum principle,1940-1950s
+4 Cybernetics,Control,Kalman Filter,Rudolf Kálmán,Linear filtering and prediction,1960s
+4 Cybernetics,Cybernetics,Macy Conferences,Frank Fremont-Smith,Organization of the Macy conferences,1940-1950s
+4 Cybernetics,Cybernetics,"Behavior, Purpose and Teleology",Julian Bigelow,"Behavior, Purpose and Teleology (with Rosenblueth and Wiener)",1940-1950s
+4 Cybernetics,Cybernetics,Homeostat,W. Ross Ashby,The homeostat,1940-1950s
+4 Cybernetics,Cybernetics,Ratio Club,Grey Walter,Autonomous robot tortoises,1940-1950s
+4 Cybernetics,Cybernetics,Channel Capacity,Claude Shannon,A Mathematical Theory of Communication,1940-1950s
+4 Cybernetics,Cybernetics,Double Bind,Gregory Bateson,Toward a theory of schizophrenia,1940-1950s
+4 Cybernetics,Cybernetics,,Qian Xuesen,Engineering Cybernetics,1940-1950s
+4 Cybernetics,Cybernetics,,Viktor Glushkov,OGAS network project,1960s
+4 Cybernetics,Cybernetics,Positive Feedback,Magoroh Maruyama,The second cybernetics,1960s
+4 Cybernetics,Cybernetics,Cybersyn,Stafford Beer,Project Cybersyn,1970s
+4 Cybernetics,Cybernetics,Conversation Theory,Gordon Pask,Conversation theory,1970s
+4 Cybernetics,Cybernetics,Perceptual Control Theory,William T. Powers,Behavior: The Control of Perception,1970s
+4 Cybernetics,Cybernetics,,Valentin Turchin,Metasystem transition,1970s
+4 Cybernetics,Second-Order Cybernetics,Second-Order Cybernetics,Ernst von Glasersfeld,Radical constructivism,1980s
+4 Cybernetics,Philosophy of Complexity,Emergentism,John Stuart Mill,Heteropathic laws,1700-1800s
+4 Cybernetics,Philosophy of Complexity,Emergentism,George Henry Lewes,The term “emergent”,1700-1800s
+4 Cybernetics,Philosophy of Complexity,Emergentism,C. D. Broad,The Mind and Its Place in Nature,1900-1930s
+4 Cybernetics,Philosophy of Complexity,Process Philosophy,Alfred North Whitehead,Process and Reality,1900-1930s
+4 Cybernetics,Philosophy of Complexity,Paradigm Shift,Thomas Kuhn,The Structure of Scientific Revolutions,1960s
+4 Cybernetics,Philosophy of Complexity,,Michael Polanyi,Life's irreducible structure,1960s
+4 Cybernetics,Philosophy of Complexity,Downward Causation,Donald T. Campbell,Downward causation in hierarchically organized systems,1970s
+4 Cybernetics,Philosophy of Complexity,All Models Are Wrong,George Box,Science and statistics,1970s
+4 Cybernetics,Philosophy of Complexity,Order Out of Chaos,Isabelle Stengers,Order Out of Chaos (with Prigogine),1980s
+4 Cybernetics,Philosophy of Complexity,Supervenience,Jaegwon Kim,Supervenience and mind,1980s
+4 Cybernetics,Philosophy of Complexity,Real Patterns,Daniel Dennett,Real Patterns,1990s
+4 Cybernetics,Philosophy of Complexity,Post-Normal Science,Jerome Ravetz,Science for the post-normal age (with Funtowicz),1990s
+4 Cybernetics,Philosophy of Complexity,Weak Emergence,Mark Bedau,Weak emergence,1990s
+4 Cybernetics,Philosophy of Complexity,,Alicia Juarrero,Dynamics in Action,1990s
+4 Cybernetics,Philosophy of Complexity,,William Wimsatt,Re-Engineering Philosophy for Limited Beings,2000s
+4 Cybernetics,Philosophy of Complexity,,Sandra Mitchell,Unsimple Truths,2000s
+4 Cybernetics,Philosophy of Complexity,,Terrence Deacon,Incomplete Nature,2010s
+4 Cybernetics,Philosophy of Complexity,,James Ladyman,What is a complex system?,2010s
+4 Cybernetics,Philosophy of Complexity,,Evelyn Fox Keller,Making Sense of Life,2000s
+5 AI & Computation,Simulation,Monte Carlo Methods,Nicholas Metropolis,Monte Carlo method,1940-1950s
+5 AI & Computation,Simulation,Monte Carlo Methods,Stanislaw Ulam,Monte Carlo method,1940-1950s
+5 AI & Computation,Simulation,Fermi–Pasta–Ulam–Tsingou Problem,Mary Tsingou,Fermi–Pasta–Ulam–Tsingou numerical experiment,1940-1950s
+5 AI & Computation,Simulation,Gillespie Algorithm,Daniel Gillespie,Exact stochastic simulation of coupled chemical reactions,1970s
+5 AI & Computation,Simulation,Simulated Annealing,Scott Kirkpatrick,Optimization by simulated annealing,1980s
+5 AI & Computation,Artificial Intelligence,Dartmouth Workshop,John McCarthy,Dartmouth summer research project,1940-1950s
+5 AI & Computation,Artificial Intelligence,Artificial Intelligence,Allen Newell,Logic Theorist (with Simon and Shaw),1940-1950s
+5 AI & Computation,Artificial Intelligence,Society of Mind,Marvin Minsky,The Society of Mind,1980s
+5 AI & Computation,Artificial Intelligence,"Gödel, Escher, Bach",Douglas Hofstadter,"Gödel, Escher, Bach",1970s
+5 AI & Computation,Artificial Intelligence,,Rodney Brooks,Intelligence without representation,1990s
+5 AI & Computation,Artificial Intelligence,Causal Inference,Judea Pearl,Causality,2000s
+5 AI & Computation,Neural Networks,Hebbian Learning,Donald Hebb,The Organization of Behavior,1940-1950s
+5 AI & Computation,Neural Networks,Hopfield Networks,John Hopfield,Neural networks with emergent collective computational abilities,1980s
+5 AI & Computation,Neural Networks,Backpropagation,David Rumelhart,Learning representations by back-propagating errors,1980s
+5 AI & Computation,Neural Networks,Boltzmann Machines,Geoffrey Hinton,Boltzmann machines,1980s
+5 AI & Computation,Neural Networks,Boltzmann Machines,Terrence Sejnowski,Boltzmann machines,1980s
+5 AI & Computation,Neural Networks,Deep Learning,Yann LeCun,Convolutional networks,1990s
+5 AI & Computation,Neural Networks,Deep Learning,Jürgen Schmidhuber,Long short-term memory (with Hochreiter),1990s
+5 AI & Computation,Neural Networks,Deep Learning,Yoshua Bengio,Neural probabilistic language models,2000s
+5 AI & Computation,Neural Networks,Reservoir Computing,Herbert Jaeger,Echo state networks,2000s
+5 AI & Computation,Neural Networks,Reservoir Computing,Wolfgang Maass,Liquid state machines,2000s
+5 AI & Computation,Neural Networks,Reinforcement Learning,Richard Sutton,Temporal-difference learning,1980s
+5 AI & Computation,Neural Networks,Reinforcement Learning,Andrew Barto,Reinforcement learning,1980s
+5 AI & Computation,Evolutionary Computation,Evolution Strategies,Ingo Rechenberg,Evolution strategies,1970s
+5 AI & Computation,Evolutionary Computation,Genetic Programming,John Koza,Genetic Programming,1990s
+5 AI & Computation,Swarm Intelligence,Ant Colony Optimization,Marco Dorigo,Ant colony optimization,1990s
+5 AI & Computation,Artificial Life,L-Systems,Aristid Lindenmayer,L-systems,1960s
+5 AI & Computation,Artificial Life,Random Boolean Networks,Stuart Kauffman,Random genetic nets,1960s
+5 AI & Computation,Artificial Life,Boids,Craig Reynolds,"Flocks, herds and schools",1980s
+5 AI & Computation,Artificial Life,Tierra,Thomas Ray,Tierra,1990s
+5 AI & Computation,Artificial Life,Avida,Christoph Adami,Avida,1990s
+5 AI & Computation,Artificial Life,Algorithmic Chemistry,Walter Fontana,Algorithmic chemistry,1990s
+5 AI & Computation,Cellular Automata,Von Neumann Universal Constructor,Stanislaw Ulam,Lattice setting for self-reproducing automata,1940-1950s
+5 AI & Computation,Cellular Automata,,Konrad Zuse,Rechnender Raum (Calculating Space),1960s
+5 AI & Computation,Cellular Automata,Reversible Computing,Edward Fredkin,Conservative logic (with Toffoli),1980s
+5 AI & Computation,Cellular Automata,Reversible Computing,Tommaso Toffoli,Conservative logic (with Fredkin),1980s
+5 AI & Computation,Cellular Automata,Rule 110 Universality,Matthew Cook,Universality in elementary cellular automata,2000s
+5 AI & Computation,Agent Based Modeling,Sugarscape,Joshua Epstein,Growing Artificial Societies (with Axtell),1990s
+5 AI & Computation,Agent Based Modeling,Sugarscape,Robert Axtell,Growing Artificial Societies (with Epstein),1990s
+5 AI & Computation,Agent Based Modeling,NetLogo,Uri Wilensky,NetLogo,1990s
+5 AI & Computation,Agent Based Modeling,Nagel–Schreckenberg Model,Kai Nagel,Cellular automaton model for freeway traffic,1990s
+5 AI & Computation,Agent Based Modeling,Social Force Model,Dirk Helbing,Social force model for pedestrian dynamics,1990s
+5 AI & Computation,Agent Based Modeling,ODD Protocol,Volker Grimm,ODD protocol,2000s
+5 AI & Computation,Agent Based Modeling,Agent-Based Economics,Leigh Tesfatsion,Agent-based computational economics,2000s
+5 AI & Computation,Computational Mechanics,Causal States,Cosma Shalizi,Causal-state reconstruction,2000s
+5 AI & Computation,Physics of Computation,Constructor Theory,David Deutsch,Constructor theory,2010s
+5 AI & Computation,Cognitive Science,Affordances,James J. Gibson,The Ecological Approach to Visual Perception,1970s
+5 AI & Computation,Cognitive Science,Heuristics and Biases,Daniel Kahneman,Judgment under uncertainty,1970s
+5 AI & Computation,Cognitive Science,Heuristics and Biases,Amos Tversky,Judgment under uncertainty,1970s
+5 AI & Computation,Cognitive Science,Global Workspace Theory,Bernard Baars,A Cognitive Theory of Consciousness,1980s
+5 AI & Computation,Cognitive Science,Neural Darwinism,Gerald Edelman,Neural Darwinism,1980s
+5 AI & Computation,Cognitive Science,Coordination Dynamics,J. A. Scott Kelso,Haken–Kelso–Bunz model,1980s
+5 AI & Computation,Cognitive Science,Brain Dynamics,Walter Freeman,Nonlinear dynamics of the olfactory system,1980s
+5 AI & Computation,Cognitive Science,Bounded Rationality,Gerd Gigerenzer,Fast and frugal heuristics,1990s
+5 AI & Computation,Cognitive Science,Distributed Cognition,Edwin Hutchins,Cognition in the Wild,1990s
+5 AI & Computation,Cognitive Science,Extended Mind,Andy Clark,The extended mind (with Chalmers),1990s
+5 AI & Computation,Cognitive Science,,Esther Thelen,Dynamic systems approach to development,1990s
+5 AI & Computation,Cognitive Science,Basal Cognition,Michael Levin,Basal cognition,2010s
+6 Biology & Ecology,Evolution,Evolution,Charles Darwin,On the Origin of Species,1700-1800s
+6 Biology & Ecology,Evolution,Fitness Landscapes,Sewall Wright,Adaptive landscapes,1900-1930s
+6 Biology & Ecology,Evolution,,Ronald Fisher,The Genetical Theory of Natural Selection,1900-1930s
+6 Biology & Ecology,Evolution,Kin Selection,William Hamilton,The genetical evolution of social behaviour,1960s
+6 Biology & Ecology,Evolution,,Motoo Kimura,Neutral theory of molecular evolution,1960s
+6 Biology & Ecology,Evolution,Symbiogenesis,Lynn Margulis,On the origin of mitosing cells,1960s
+6 Biology & Ecology,Evolution,Red Queen Hypothesis,Leigh Van Valen,A new evolutionary law,1970s
+6 Biology & Ecology,Evolution,Punctuated Equilibrium,Stephen Jay Gould,Punctuated equilibria (with Eldredge),1970s
+6 Biology & Ecology,Evolution,Punctuated Equilibrium,Niles Eldredge,Punctuated equilibria (with Gould),1970s
+6 Biology & Ecology,Evolution,Evolutionarily Stable Strategy,George Price,The logic of animal conflict (with Maynard Smith),1970s
+6 Biology & Ecology,Evolution,,Robert Trivers,Reciprocal altruism,1970s
+6 Biology & Ecology,Evolution,Meme Dynamics,Richard Dawkins,The Selfish Gene,1970s
+6 Biology & Ecology,Evolution,Quasispecies,Manfred Eigen,Self-organization of matter and the evolution of biological macromolecules,1970s
+6 Biology & Ecology,Evolution,Hypercycles,Peter Schuster,The hypercycle (with Eigen),1970s
+6 Biology & Ecology,Evolution,Major Transitions in Evolution,Eörs Szathmáry,The Major Transitions in Evolution (with Maynard Smith),1990s
+6 Biology & Ecology,Evolution,Evolvability,Andreas Wagner,Robustness and evolvability,2000s
+6 Biology & Ecology,Evolution,Niche Construction,Kevin Laland,Niche construction,2000s
+6 Biology & Ecology,Evolution,Evolutionary Dynamics,Martin Nowak,Evolutionary Dynamics,2000s
+6 Biology & Ecology,Origins of Life,Abiogenesis,Alexander Oparin,The origin of life,1900-1930s
+6 Biology & Ecology,Origins of Life,Abiogenesis,J. B. S. Haldane,The origin of life,1900-1930s
+6 Biology & Ecology,Origins of Life,Miller–Urey Experiment,Stanley Miller,Production of amino acids under possible primitive Earth conditions,1940-1950s
+6 Biology & Ecology,Origins of Life,RNA World,Carl Woese,Early proposal of an RNA world,1960s
+6 Biology & Ecology,Origins of Life,RNA World,Leslie Orgel,Early proposal of an RNA world,1960s
+6 Biology & Ecology,Origins of Life,,Harold Morowitz,Energy Flow in Biology,1960s
+6 Biology & Ecology,Origins of Life,Chemoton,Tibor Gánti,Chemoton,1970s
+6 Biology & Ecology,Origins of Life,Iron–Sulfur World,Günter Wächtershäuser,Iron–sulfur world,1980s
+6 Biology & Ecology,Origins of Life,Assembly Theory,Lee Cronin,Assembly theory,2010s
+6 Biology & Ecology,Origins of Life,Assembly Theory,Sara Walker,Assembly theory,2010s
+6 Biology & Ecology,Development,Canalization,Conrad Waddington,Canalization of development,1940-1950s
+6 Biology & Ecology,Development,Positional Information,Lewis Wolpert,Positional information,1960s
+6 Biology & Ecology,Development,Pattern Formation,Hans Meinhardt,Activator–inhibitor model (with Gierer),1970s
+6 Biology & Ecology,Development,Morphogenesis,Brian Goodwin,How the Leopard Changed Its Spots,1990s
+6 Biology & Ecology,Development,Gene Regulatory Networks,François Jacob,Operon model (with Monod),1960s
+6 Biology & Ecology,Development,Gene Regulatory Networks,Jacques Monod,Operon model (with Jacob),1960s
+6 Biology & Ecology,Development,Gene Regulatory Networks,Eric Davidson,Developmental gene regulatory networks,2000s
+6 Biology & Ecology,Systems Biology,Synthetic Biology,Michael Elowitz,The repressilator,2000s
+6 Biology & Ecology,Systems Biology,Synthetic Biology,James Collins,Genetic toggle switch,2000s
+6 Biology & Ecology,Systems Biology,Systems Biology,Leroy Hood,Institute for Systems Biology,2000s
+6 Biology & Ecology,Systems Biology,Systems Biology,Denis Noble,Cardiac cell model,1960s
+6 Biology & Ecology,Systems Biology,,Ricard Solé,Complex-systems biology,2000s
+6 Biology & Ecology,Systems Biology,,James Murray,Mathematical Biology,1980s
+6 Biology & Ecology,Immunology,Immune Network Theory,Niels Jerne,Network theory of the immune system,1970s
+6 Biology & Ecology,Immunology,Immune Network Theory,Alan Perelson,Theoretical immunology,1980s
+6 Biology & Ecology,Neuroscience,Hodgkin–Huxley Model,Alan Hodgkin,Model of the action potential,1940-1950s
+6 Biology & Ecology,Neuroscience,Hodgkin–Huxley Model,Andrew Huxley,Model of the action potential,1940-1950s
+6 Biology & Ecology,Ecology,Island Biogeography,Robert MacArthur,The Theory of Island Biogeography (with Wilson),1960s
+6 Biology & Ecology,Ecology,Island Biogeography,E. O. Wilson,The Theory of Island Biogeography (with MacArthur),1960s
+6 Biology & Ecology,Ecology,Keystone Species,Robert Paine,Keystone species,1960s
+6 Biology & Ecology,Ecology,Metapopulations,Richard Levins,Metapopulation model,1960s
+6 Biology & Ecology,Ecology,,Ramon Margalef,Information theory in ecology,1960s
+6 Biology & Ecology,Ecology,Food Webs,Joel Cohen,Food Webs and Niche Space,1970s
+6 Biology & Ecology,Ecology,,Robert Ulanowicz,Ascendency,1980s
+6 Biology & Ecology,Ecology,Ecosystem Dynamics,Simon Levin,The problem of pattern and scale in ecology,1990s
+6 Biology & Ecology,Ecology,Empirical Dynamic Modeling,George Sugihara,Nonlinear forecasting of ecological time series,1990s
+6 Biology & Ecology,Ecology,Neutral Theory of Biodiversity,Stephen Hubbell,The Unified Neutral Theory of Biodiversity and Biogeography,2000s
+6 Biology & Ecology,Ecology,Regime Shifts,Stephen Carpenter,Regime shifts in lake ecosystems,2000s
+6 Biology & Ecology,Ecology,Pattern-Oriented Modelling,Volker Grimm,Pattern-oriented modelling,2000s
+6 Biology & Ecology,Epidemiology,,Ronald Ross,Mathematical models of malaria transmission,1900-1930s
+6 Biology & Ecology,Epidemiology,SIR Model,Anderson McKendrick,Kermack–McKendrick model,1900-1930s
+6 Biology & Ecology,Epidemiology,Basic Reproduction Number,Roy Anderson,Infectious Diseases of Humans (with May),1990s
+6 Biology & Ecology,Epidemiology,Disease Spread,Vittoria Colizza,Metapopulation models of epidemic spread,2000s
+7 Economics & Society,Economics,Invisible Hand,Adam Smith,The Wealth of Nations,1700-1800s
+7 Economics & Society,Economics,Evolutionary Economics,Thorstein Veblen,Why is economics not an evolutionary science?,1700-1800s
+7 Economics & Society,Economics,Kondratiev Waves,Nikolai Kondratiev,Long waves in economic life,1900-1930s
+7 Economics & Society,Economics,Creative Destruction,Joseph Schumpeter,"Capitalism, Socialism and Democracy",1940-1950s
+7 Economics & Society,Economics,The Use of Knowledge in Society,Friedrich Hayek,The Use of Knowledge in Society,1940-1950s
+7 Economics & Society,Economics,Granger Causality,Clive Granger,Investigating causal relations by econometric models,1960s
+7 Economics & Society,Economics,Financial Instability Hypothesis,Hyman Minsky,Financial instability hypothesis,1970s
+7 Economics & Society,Economics,Goodhart's Law,Charles Goodhart,Goodhart's law,1970s
+7 Economics & Society,Economics,Evolutionary Economics,Richard Nelson,An Evolutionary Theory of Economic Change (with Winter),1980s
+7 Economics & Society,Economics,Evolutionary Economics,Sidney Winter,An Evolutionary Theory of Economic Change (with Nelson),1980s
+7 Economics & Society,Economics,Path Dependence,Paul David,Clio and the economics of QWERTY,1980s
+7 Economics & Society,Economics,Reflexivity,George Soros,The Alchemy of Finance,1980s
+7 Economics & Society,Economics,Santa Fe Artificial Stock Market,Blake LeBaron,Santa Fe Artificial Stock Market,1990s
+7 Economics & Society,Economics,Econophysics,H. Eugene Stanley,Econophysics,1990s
+7 Economics & Society,Economics,Econophysics,Rosario Mantegna,An Introduction to Econophysics (with Stanley),1990s
+7 Economics & Society,Economics,Econophysics,Jean-Philippe Bouchaud,Theory of Financial Risk (with Potters),2000s
+7 Economics & Society,Economics,Minority Game,Damien Challet,Minority game (with Zhang),1990s
+7 Economics & Society,Economics,Minority Game,Yi-Cheng Zhang,Minority game (with Challet),1990s
+7 Economics & Society,Economics,Herd Behavior,Alan Kirman,"Ants, rationality, and recruitment",1990s
+7 Economics & Society,Economics,Market Dynamics,Thomas Lux,Agent-based models of financial markets,1990s
+7 Economics & Society,Economics,,Paul Krugman,The Self-Organizing Economy,1990s
+7 Economics & Society,Economics,,Robert Shiller,Irrational Exuberance,2000s
+7 Economics & Society,Economics,Adaptive Market Hypothesis,Andrew Lo,Adaptive markets hypothesis,2000s
+7 Economics & Society,Economics,Leverage Cycle,John Geanakoplos,The leverage cycle,2000s
+7 Economics & Society,Economics,Systemic Risk,Andrew Haldane,Rethinking the financial network,2000s
+7 Economics & Society,Economics,Systemic Risk,Stefano Battiston,DebtRank,2010s
+7 Economics & Society,Economics,Economic Complexity Index,Ricardo Hausmann,The Atlas of Economic Complexity (with Hidalgo),2010s
+7 Economics & Society,Economics,Complexity Economics,Eric Beinhocker,The Origin of Wealth,2000s
+7 Economics & Society,Game Theory,Game Theory,Oskar Morgenstern,Theory of Games and Economic Behavior (with von Neumann),1940-1950s
+7 Economics & Society,Game Theory,Game Theory,John von Neumann,Theory of Games and Economic Behavior (with Morgenstern),1940-1950s
+7 Economics & Society,Game Theory,Nash Equilibrium,John Nash,Equilibrium points in n-person games,1940-1950s
+7 Economics & Society,Game Theory,Mechanism Design,Leonid Hurwicz,Mechanism design,1960s
+7 Economics & Society,Game Theory,Evolution of Cooperation,Karl Sigmund,Evolutionary games and indirect reciprocity,1990s
+7 Economics & Society,Game Theory,Evolution of Cooperation,Herbert Gintis,Strong reciprocity,2000s
+7 Economics & Society,Game Theory,Public Goods Game,Ernst Fehr,Altruistic punishment in humans (with Gächter),2000s
+7 Economics & Society,Game Theory,Signaling Games,Brian Skyrms,Evolution of the Social Contract,1990s
+7 Economics & Society,Game Theory,,Peyton Young,The evolution of conventions,1990s
+7 Economics & Society,Game Theory,Zero-Determinant Strategies,Freeman Dyson,Zero-determinant strategies (with Press),2010s
+7 Economics & Society,Society,Condorcet Jury Theorem,Marquis de Condorcet,Jury theorem,1700-1800s
+7 Economics & Society,Society,Diffusion of Innovations,Gabriel Tarde,The Laws of Imitation,1700-1800s
+7 Economics & Society,Society,Triadic Closure,Georg Simmel,Sociology of dyads and triads,1900-1930s
+7 Economics & Society,Society,Wisdom of Crowds,Francis Galton,Vox Populi,1900-1930s
+7 Economics & Society,Society,Diffusion of Innovations,Torsten Hägerstrand,Innovation diffusion as a spatial process,1940-1950s
+7 Economics & Society,Society,Incrementalism,Charles Lindblom,The science of muddling through,1940-1950s
+7 Economics & Society,Society,Statistics of Deadly Quarrels,Lewis Fry Richardson,Statistics of Deadly Quarrels,1940-1950s
+7 Economics & Society,Society,Diffusion of Innovations,Everett Rogers,Diffusion of Innovations,1960s
+7 Economics & Society,Society,Matthew Effect,Robert Merton,The Matthew effect in science,1960s
+7 Economics & Society,Society,Collective Action Problem,Mancur Olson,The Logic of Collective Action,1960s
+7 Economics & Society,Society,Polycentric Governance,Vincent Ostrom,Polycentricity,1960s
+7 Economics & Society,Society,Opinion Dynamics,Morris DeGroot,Reaching a consensus,1970s
+7 Economics & Society,Society,Opinion Dynamics,Serge Galam,Sociophysics,1980s
+7 Economics & Society,Society,Opinion Dynamics,Katarzyna Sznajd-Weron,Sznajd model,2000s
+7 Economics & Society,Society,Opinion Dynamics,Guillaume Deffuant,Bounded-confidence model,2000s
+7 Economics & Society,Society,Opinion Dynamics,Rainer Hegselmann,Bounded-confidence model (with Krause),2000s
+7 Economics & Society,Society,Opinion Dynamics,Claudio Castellano,Statistical physics of social dynamics,2000s
+7 Economics & Society,Society,Social Capital,James Coleman,Social capital in the creation of human capital,1980s
+7 Economics & Society,Society,Cultural Evolution,Robert Boyd,Culture and the Evolutionary Process (with Richerson),1980s
+7 Economics & Society,Society,Cultural Evolution,Peter Richerson,Culture and the Evolutionary Process (with Boyd),1980s
+7 Economics & Society,Society,Dual Inheritance Theory,Luigi Cavalli-Sforza,Cultural Transmission and Evolution (with Feldman),1980s
+7 Economics & Society,Society,Risk Society,Ulrich Beck,Risk Society,1980s
+7 Economics & Society,Society,,Aaron Wildavsky,Searching for Safety,1980s
+7 Economics & Society,Society,Dunbar's Number,Robin Dunbar,Neocortex size as a constraint on group size,1990s
+7 Economics & Society,Society,Preference Falsification,Timur Kuran,"Private Truths, Public Lies",1990s
+7 Economics & Society,Society,Computational Social Science,Kathleen Carley,Computational organization theory,1990s
+7 Economics & Society,Society,,Robert Jervis,System Effects,1990s
+7 Economics & Society,Society,Social Contagion,James Fowler,Spread of behaviours in social networks (with Christakis),2000s
+7 Economics & Society,Society,Computational Social Science,David Lazer,Computational social science,2000s
+7 Economics & Society,Society,Computational Social Science,Michael Macy,From factors to actors,2000s
+7 Economics & Society,Society,Computational Social Science,Matthew Salganik,MusicLab experiment,2000s
+7 Economics & Society,Society,Computational Social Science,Sinan Aral,Distinguishing influence from homophily in networks,2000s
+7 Economics & Society,Society,Computational Social Science,Alex Pentland,Social Physics,2010s
+7 Economics & Society,Society,Wisdom of Crowds,James Surowiecki,The Wisdom of Crowds,2000s
+7 Economics & Society,Society,Collective Intelligence,Thomas Malone,MIT Center for Collective Intelligence,2000s
+7 Economics & Society,Society,Superforecasting,Philip Tetlock,Good Judgment Project,2010s
+7 Economics & Society,Society,Cultural Evolution,Joseph Henrich,The Secret of Our Success,2010s
+7 Economics & Society,History,Collapse of Complex Societies,Joseph Tainter,The Collapse of Complex Societies,1980s
+7 Economics & Society,History,Structural-Demographic Theory,Jack Goldstone,Revolution and Rebellion in the Early Modern World,1990s
+7 Economics & Society,History,Big History,David Christian,Big History,1990s
+7 Economics & Society,History,,Jared Diamond,"Guns, Germs, and Steel",1990s
+7 Economics & Society,History,Cliodynamics,Peter Turchin,Historical Dynamics,2000s
+7 Economics & Society,History,Social Development Index,Ian Morris,The Measure of Civilization,2010s
+7 Economics & Society,History,,Vaclav Smil,Energy and Civilization,2010s
+7 Economics & Society,Institutions,Club of Rome,Aurelio Peccei,Founding of the Club of Rome,1960s
+7 Economics & Society,Institutions,Club of Rome,Alexander King,Founding of the Club of Rome,1960s
+7 Economics & Society,Institutions,International Institute for Applied Systems Analysis,Howard Raiffa,First director of IIASA,1970s
+7 Economics & Society,Geography,,Waldo Tobler,Cellular geography,1970s
+7 Economics & Society,Geography,,Alan Wilson,Entropy in Urban and Regional Modelling,1970s

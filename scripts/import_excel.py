@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
-"""Convert `Complex Systems.xlsx` into normalized JSON datasets.
+"""Convert `Complex Systems.xlsx` and the supplement CSVs into normalized JSON datasets.
 
 The workbook is opened read-only and is never modified. Every output record
 keeps the worksheet name and Excel row number it came from.
+
+`data/supplement/*.csv` holds additional, editorially compiled records that are
+not in the workbook. They are merged after the workbook rows, never replace a
+workbook value, and every record they produce is marked `source: "supplement"`
+with the CSV file and row as provenance.
 
 Usage: python3 scripts/import_excel.py
 """
@@ -26,13 +31,17 @@ from common import (
     SHEET_MAP,
     SHEET_ORIGINATORS,
     SHEET_PEOPLE,
+    SUPPLEMENT_DIR,
+    SUPPLEMENT_NAME,
     WORKBOOK_NAME,
     WORKBOOK_PATH,
     clean,
     prov,
     read_json,
+    read_supplement,
     sha256_of,
     slugify,
+    sprov,
     write_json,
 )
 
@@ -76,6 +85,7 @@ def main() -> int:
         "missing_fields": [],
         "stale_formula_values": [],
         "skipped_rows": [],
+        "supplement_skipped": [],
     }
 
     # ------------------------------------------------------------------ People
@@ -106,6 +116,8 @@ def main() -> int:
             "slug": slugify(name),
             "name": name,
             "kind": "profile",
+            "source": "workbook",
+            "profileSource": "workbook",
             "isGroupLabel": False,
             "group": group,
             "field": field,
@@ -145,6 +157,7 @@ def main() -> int:
                 "slug": slugify(title),
                 "order": int(heading.group(1)),
                 "name": title,
+                "source": "workbook",
                 "sourceLabel": name,
                 "conceptIds": [],
                 "entryCount": 0,
@@ -170,6 +183,7 @@ def main() -> int:
                 "id": cid,
                 "slug": slugify(name),
                 "name": name,
+                "source": "workbook",
                 "sourceOrder": len(concepts),
                 "domainIds": [],
                 "researcherIds": [],
@@ -201,6 +215,79 @@ def main() -> int:
             }
         )
 
+    workbook_counts = {"conceptEntries": concept_entry_count, "distinctConcepts": len(concepts), "domains": len(domains)}
+
+    # ------------------------------------------- Supplement: domains, concepts
+    def skip(filename: str, row: int, reason: str, record: str | None) -> None:
+        issues["supplement_skipped"].append({**sprov(filename, row), "reason": reason, "record": record})
+
+    domain_by_name = {d["name"]: d for d in domains}
+    for row, rec in read_supplement("domains.csv"):
+        title = rec.get("domain")
+        if not title:
+            continue
+        if title in domain_by_name or any(d["slug"] == slugify(title) for d in domains):
+            skip("domains.csv", row, "domain already exists", title)
+            continue
+        order = len(domains) + 1
+        domain = {
+            "id": f"domain-{slugify(title)}",
+            "slug": slugify(title),
+            "order": order,
+            "name": title,
+            "source": "supplement",
+            "sourceLabel": f"{order}. {title}",
+            "conceptIds": [],
+            "entryCount": 0,
+            "provenance": [sprov("domains.csv", row)],
+        }
+        domains.append(domain)
+        domain_by_name[title] = domain
+
+    supplement_originator_rows: list[tuple[int, str, str]] = []
+    for row, rec in read_supplement("concepts.csv"):
+        name, domain_name, url, text = rec.get("concept"), rec.get("domain"), rec.get("wikipedia_url"), rec.get("originators")
+        if not name:
+            continue
+        domain = domain_by_name.get(domain_name or "")
+        if domain is None:
+            skip("concepts.csv", row, f"unknown domain {domain_name!r}", name)
+            continue
+        cid = f"concept-{slugify(name)}"
+        if name in concept_by_name or cid in concepts:
+            skip("concepts.csv", row, "a concept with this name or slug already exists; the existing record is kept", name)
+            continue
+        concept_entry_count += 1
+        concept = {
+            "id": cid,
+            "slug": slugify(name),
+            "name": name,
+            "source": "supplement",
+            "sourceOrder": len(concepts),
+            "domainIds": [domain["id"]],
+            "researcherIds": [],
+            "researcherLinks": [],
+            "historicalContributionIds": [],
+            "originatorRecordIds": [],
+            "references": [{"url": url, "kind": "wikipedia-article", "generatedByFormula": False, "status": "unchecked", "source": "supplement"}] if url else [],
+            "sourceEntries": [
+                {
+                    **sprov("concepts.csv", row),
+                    "domainId": domain["id"],
+                    "wikipediaUrl": url,
+                    "wikipediaUrlGeneratedByFormula": False,
+                    "mapLinkedResearchers": None,
+                    "originatorNotes": text,
+                }
+            ],
+        }
+        concepts[cid] = concept
+        concept_by_name[name] = concept
+        domain["conceptIds"].append(cid)
+        domain["entryCount"] += 1
+        if text:
+            supplement_originator_rows.append((row, name, text))
+
     # --------------------------------------------------------- Map Originators
     ws = wb_values[SHEET_MAP]
     wsf = wb_formulas[SHEET_MAP]
@@ -208,16 +295,10 @@ def main() -> int:
     history: list[dict] = []
     unmatched_history: list[dict] = []
 
-    for r in range(2, ws.max_row + 1):
-        track_label, map_concept, matched, originator, contribution, era = (clean(ws.cell(r, c).value) for c in range(1, 7))
-        if not any((track_label, map_concept, matched, originator, contribution, era)):
-            continue
-        for label, value in (("Track on map", track_label), ("Concept (as on map)", map_concept),
-                             ("Originator / key figure", originator), ("Contribution (as labeled on map)", contribution),
-                             ("Era on map", era)):
-            if value is None:
-                issues["missing_fields"].append({**prov(SHEET_MAP, r), "field": label, "record": map_concept or contribution})
-
+    def add_history(hid: str, p: dict, source: str, track_label, map_concept, matched, originator, contribution, era, url_for) -> None:
+        direct = source == "workbook"
+        method = "map-match-column" if direct else "supplement-history-row"
+        status = "direct" if direct else "supplement"
         track_id = None
         if track_label:
             track_id = f"track-{slugify(track_label)}"
@@ -228,22 +309,21 @@ def main() -> int:
                     "slug": slugify(track_label),
                     "order": int(m.group(1)) if m else len(tracks) + 1,
                     "name": m.group(2) if m else track_label,
+                    "source": source,
                     "sourceLabel": track_label,
                     "contributionIds": [],
                     "provenance": [],
                 }
 
-        hid = f"hist-r{r}"
         concept = concept_by_name.get(matched) if matched else None
         if matched and concept is None:
-            unmatched_history.append({**prov(SHEET_MAP, r), "matchingConcept": matched, "reason": "matching concept not found in Sheet1"})
+            unmatched_history.append({**p, "matchingConcept": matched, "reason": "matching concept not found"})
 
         researcher_id = None
         reference = None
         if originator:
             researcher_id = f"person-{slugify(originator)}"
-            url = search_url(originator, wsf.cell(r, 7))
-            reference = {"url": url, "kind": "wikipedia-search", "generatedByFormula": True, "status": "unchecked"}
+            reference = {"url": url_for(originator), "kind": "wikipedia-search", "generatedByFormula": direct, "status": "unchecked", "source": source}
             person = researchers.get(researcher_id)
             if person is None:
                 person = {
@@ -251,6 +331,8 @@ def main() -> int:
                     "slug": slugify(originator),
                     "name": originator,
                     "kind": "map-figure",
+                    "source": source,
+                    "profileSource": None,
                     "isGroupLabel": bool(GROUP_LABEL_RE.search(originator)),
                     "group": None,
                     "field": None,
@@ -266,24 +348,26 @@ def main() -> int:
                 researchers[researcher_id] = person
             elif person["name"] != originator:
                 raise SystemExit(f"Person slug collision: {originator!r} vs {person['name']!r}")
-            person["provenance"].append(prov(SHEET_MAP, r))
+            if p not in person["provenance"]:
+                person["provenance"].append(p)
             person["historicalContributionIds"].append(hid)
             if concept is not None:
-                link = next((l for l in person["conceptLinks"] if l["conceptId"] == concept["id"] and l["method"] == "map-match-column"), None)
+                link = next((l for l in person["conceptLinks"] if l["conceptId"] == concept["id"] and l["method"] == method), None)
                 if link is None:
-                    link = {"conceptId": concept["id"], "method": "map-match-column", "status": "direct", "provenance": []}
+                    link = {"conceptId": concept["id"], "method": method, "status": status, "provenance": []}
                     person["conceptLinks"].append(link)
-                link["provenance"].append(prov(SHEET_MAP, r))
+                link["provenance"].append(p)
 
         if concept is not None:
             concept["historicalContributionIds"].append(hid)
         if track_id:
             tracks[track_id]["contributionIds"].append(hid)
-            tracks[track_id]["provenance"].append(prov(SHEET_MAP, r))
+            tracks[track_id]["provenance"].append(p)
 
         history.append(
             {
                 "id": hid,
+                "source": source,
                 "trackId": track_id,
                 "trackLabel": track_label,
                 "mapConcept": map_concept,
@@ -296,9 +380,80 @@ def main() -> int:
                 "eraSortKey": era_sort_key(era),
                 "eraIsApproximate": True,
                 "reference": reference,
-                "provenance": [prov(SHEET_MAP, r)],
+                "provenance": [p],
             }
         )
+
+    for r in range(2, ws.max_row + 1):
+        track_label, map_concept, matched, originator, contribution, era = (clean(ws.cell(r, c).value) for c in range(1, 7))
+        if not any((track_label, map_concept, matched, originator, contribution, era)):
+            continue
+        for label, value in (("Track on map", track_label), ("Concept (as on map)", map_concept),
+                             ("Originator / key figure", originator), ("Contribution (as labeled on map)", contribution),
+                             ("Era on map", era)):
+            if value is None:
+                issues["missing_fields"].append({**prov(SHEET_MAP, r), "field": label, "record": map_concept or contribution})
+        add_history(f"hist-r{r}", prov(SHEET_MAP, r), "workbook", track_label, map_concept, matched, originator, contribution, era,
+                    lambda name, cell=wsf.cell(r, 7): search_url(name, cell))
+
+    workbook_counts.update({
+        "historicalContributions": len(history),
+        "tracks": len(tracks),
+        "researcherProfiles": people_count,
+        "mapOnlyFigures": len(researchers) - people_count,
+        "peopleRecordsTotal": len(researchers),
+    })
+    workbook_history = list(history)
+    unmatched_workbook_history = list(unmatched_history)
+
+    # --------------------------------------------- Supplement: people, history
+    supplement_profiles_for_map_figures: list[dict] = []
+    for row, rec in read_supplement("people.csv"):
+        name = rec.get("name")
+        if not name:
+            continue
+        rid = f"person-{slugify(name)}"
+        p = sprov("people.csv", row)
+        person = researchers.get(rid)
+        if person is not None and person["name"] != name:
+            skip("people.csv", row, f"slug collides with a differently spelled name ({person['name']!r}); not merged", name)
+            continue
+        if person is not None and person["profileSource"] is not None:
+            skip("people.csv", row, "this person already has a profile; the existing profile is kept", name)
+            continue
+        fields = {"group": rec.get("group"), "field": rec.get("field"), "contribution": rec.get("key_contribution")}
+        if person is not None:
+            # Identical name to a person the workbook only names on the map: the
+            # workbook record is kept and gains a supplement-sourced profile.
+            person.update({"kind": "profile", "profileSource": "supplement", **fields})
+            person["provenance"].append(p)
+            supplement_profiles_for_map_figures.append({"name": name, "id": rid, "method": "exact-name", "provenance": person["provenance"]})
+            continue
+        researchers[rid] = {
+            "id": rid,
+            "slug": slugify(name),
+            "name": name,
+            "kind": "profile",
+            "source": "supplement",
+            "profileSource": "supplement",
+            "isGroupLabel": False,
+            **fields,
+            "references": [
+                {"url": WIKI_SEARCH_PREFIX + quote(name, safe=""), "kind": "wikipedia-search", "generatedByFormula": False, "status": "unchecked", "source": "supplement"}
+            ],
+            "conceptIds": [],
+            "conceptLinks": [],
+            "historicalContributionIds": [],
+            "originatorRecordIds": [],
+            "possibleSameAs": [],
+            "provenance": [p],
+        }
+
+    for row, rec in read_supplement("history.csv"):
+        if not any(rec.values()):
+            continue
+        add_history(f"hist-s{row}", sprov("history.csv", row), "supplement", rec.get("track"), rec.get("topic"), rec.get("matching_concept"),
+                    rec.get("originator"), rec.get("contribution"), rec.get("era"), lambda name: WIKI_SEARCH_PREFIX + quote(name, safe=""))
 
     # ----------------------------------------------------- Concept Originators
     ws = wb_values[SHEET_ORIGINATORS]
@@ -307,17 +462,10 @@ def main() -> int:
     matchable = [p for p in researchers.values() if not p["isGroupLabel"]]
     name_patterns = [(p, re.compile(r"(?<!\w)" + re.escape(p["name"]) + r"(?!\w)")) for p in matchable]
 
-    for r in range(2, ws.max_row + 1):
-        concept_name = clean(ws.cell(r, 1).value)
-        text = clean(ws.cell(r, 2).value)
-        if not concept_name and not text:
-            continue
-        if not concept_name or not text:
-            issues["missing_fields"].append({**prov(SHEET_ORIGINATORS, r), "field": "Concept" if not concept_name else "Originators", "record": concept_name or text})
-        oid = f"orig-r{r}"
+    def add_originator(oid: str, p: dict, source: str, concept_name, text) -> None:
         concept = concept_by_name.get(concept_name) if concept_name else None
         if concept is None:
-            unmatched_originators.append({**prov(SHEET_ORIGINATORS, r), "concept": concept_name, "reason": "concept not found in Sheet1"})
+            unmatched_originators.append({**p, "concept": concept_name, "reason": "concept not found"})
         else:
             concept["originatorRecordIds"].append(oid)
         mentioned: list[str] = []
@@ -330,18 +478,33 @@ def main() -> int:
                     if link is None:
                         link = {"conceptId": concept["id"], "method": "originator-note-exact-name", "status": "inferred", "provenance": []}
                         person["conceptLinks"].append(link)
-                    link["provenance"].append(prov(SHEET_ORIGINATORS, r))
+                    link["provenance"].append(p)
         originators.append(
             {
                 "id": oid,
+                "source": source,
                 "conceptName": concept_name,
                 "conceptId": concept["id"] if concept else None,
                 "text": text,
                 "attributions": [seg.strip() for seg in (text or "").split(";") if seg.strip()],
                 "mentionedResearcherIds": mentioned,
-                "provenance": [prov(SHEET_ORIGINATORS, r)],
+                "provenance": [p],
             }
         )
+
+    for r in range(2, ws.max_row + 1):
+        concept_name = clean(ws.cell(r, 1).value)
+        text = clean(ws.cell(r, 2).value)
+        if not concept_name and not text:
+            continue
+        if not concept_name or not text:
+            issues["missing_fields"].append({**prov(SHEET_ORIGINATORS, r), "field": "Concept" if not concept_name else "Originators", "record": concept_name or text})
+        add_originator(f"orig-r{r}", prov(SHEET_ORIGINATORS, r), "workbook", concept_name, text)
+    workbook_counts["originatorRecords"] = len(originators)
+    workbook_originators = list(originators)
+
+    for row, concept_name, text in supplement_originator_rows:
+        add_originator(f"orig-s{row}", sprov("concepts.csv", row), "supplement", concept_name, text)
 
     # ------------------------------------------------- Cross-links and checks
     for person in researchers.values():
@@ -379,18 +542,20 @@ def main() -> int:
     exact_merges = [
         {"name": p["name"], "id": p["id"], "method": "exact-name", "provenance": p["provenance"]}
         for p in researchers.values()
-        if p["kind"] == "profile" and p["namedOnMap"]
+        if p["profileSource"] == "workbook" and p["namedOnMap"]
     ]
 
     # Sheet1 column C is a formula over Map Originators; compare its cached value.
     expected_c: dict[str, list[str]] = {}
-    for h in history:
+    for h in workbook_history:
         if h["matchingConceptName"] and h["originatorName"]:
             names = expected_c.setdefault(h["matchingConceptName"], [])
             if h["originatorName"] not in names:
                 names.append(h["originatorName"])
-    originator_text = {o["conceptName"]: o["text"] for o in originators}
+    originator_text = {o["conceptName"]: o["text"] for o in workbook_originators}
     for concept in concepts.values():
+        if concept["source"] != "workbook":
+            continue
         for entry in concept["sourceEntries"]:
             expected = "; ".join(expected_c.get(concept["name"], [])) or None
             if entry["mapLinkedResearchers"] != expected:
@@ -428,7 +593,7 @@ def main() -> int:
         "distinctConcepts": len(concepts),
         "domains": len(domains),
         "historicalContributions": len(history),
-        "researcherProfiles": people_count,
+        "researcherProfiles": sum(1 for p in researchers.values() if p["kind"] == "profile"),
         "mapOnlyFigures": sum(1 for p in researchers.values() if p["kind"] == "map-figure"),
         "peopleRecordsTotal": len(researchers),
         "originatorRecords": len(originators),
@@ -439,6 +604,17 @@ def main() -> int:
         "conceptsWithOriginatorRecords": sum(1 for c in concepts.values() if c["originatorRecordIds"]),
         "historyRowsWithoutMatchingConcept": sum(1 for h in history if h["conceptId"] is None),
         "formulaGeneratedConceptUrls": sum(1 for c in concepts.values() for ref in c["references"] if ref["generatedByFormula"]),
+    }
+    supplement_counts = {
+        "concepts": sum(1 for c in concepts.values() if c["source"] == "supplement"),
+        "domains": sum(1 for d in domains if d["source"] == "supplement"),
+        "researcherProfiles": sum(1 for p in researchers.values() if p["profileSource"] == "supplement"),
+        "newPeople": sum(1 for p in researchers.values() if p["source"] == "supplement"),
+        "profilesForWorkbookMapFigures": len(supplement_profiles_for_map_figures),
+        "historicalContributions": sum(1 for h in history if h["source"] == "supplement"),
+        "originatorRecords": sum(1 for o in originators if o["source"] == "supplement"),
+        "tracks": sum(1 for t in tracks.values() if t["source"] == "supplement"),
+        "skippedRows": len(issues["supplement_skipped"]),
     }
     eras = [
         {"label": label, "sortKey": era_sort_key(label), "count": int(n)}
@@ -451,6 +627,12 @@ def main() -> int:
         "workbookSha256": sha256_of(WORKBOOK_PATH),
         "worksheets": EXPECTED_SHEETS,
         "counts": counts,
+        "workbookCounts": workbook_counts,
+        "supplement": {
+            "directory": SUPPLEMENT_NAME,
+            "files": {path.name: sha256_of(path) for path in sorted(SUPPLEMENT_DIR.glob("*.csv"))},
+            "counts": supplement_counts,
+        },
         "eras": eras,
         "researchGroups": sorted({p["group"] for p in researchers.values() if p["group"]}),
         "researchFields": sorted({p["field"] for p in researchers.values() if p["field"]}),
@@ -459,6 +641,7 @@ def main() -> int:
             "Era labels belong to concept placements on the source map. They are approximate periods, not birth, discovery or publication dates.",
             "Wikipedia links for people are search links produced by a workbook formula, not verified article links.",
             "Some concept Wikipedia URLs are produced by a workbook formula from the concept name and may not correspond to an existing article.",
+            "Records marked source=supplement come from data/supplement/*.csv, an editorial compilation added to the workbook data. Their era labels are approximate decades of the cited work.",
         ],
     }
 
@@ -473,13 +656,18 @@ def main() -> int:
         REPORTS_DIR / "import_report.json",
         {
             "counts": counts,
+            "workbookCounts": workbook_counts,
+            "supplementCounts": supplement_counts,
+            "supplementSkippedRows": issues["supplement_skipped"],
+            "supplementProfilesForWorkbookMapFigures": supplement_profiles_for_map_figures,
             "duplicateConceptNames": duplicates,
             "missingFields": issues["missing_fields"],
             "unmatchedOriginatorRecords": unmatched_originators,
-            "unmatchedHistoricalRecords": unmatched_history,
+            "unmatchedHistoricalRecords": unmatched_workbook_history,
+            "unmatchedSupplementHistoricalRecords": [u for u in unmatched_history if u not in unmatched_workbook_history],
             "historyRowsWithoutMatchingConcept": [
                 {**h["provenance"][0], "mapConcept": h["mapConcept"], "originator": h["originatorName"]}
-                for h in history if h["conceptId"] is None
+                for h in workbook_history if h["conceptId"] is None
             ],
             "ambiguousResearcherMatches": ambiguous,
             "exactNameMergesAcrossSheets": exact_merges,
@@ -488,7 +676,8 @@ def main() -> int:
         },
     )
 
-    print("Imported from", WORKBOOK_NAME)
+    print("Imported from", WORKBOOK_NAME, "+", SUPPLEMENT_NAME)
+    print("  supplement:", supplement_counts)
     for key, value in counts.items():
         print(f"  {key:42s} {value}")
     print(f"  ambiguous researcher name pairs            {len(ambiguous)}")

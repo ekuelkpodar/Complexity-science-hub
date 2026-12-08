@@ -8,6 +8,7 @@ export function toConceptCard(concept: Concept): ConceptCardData {
   return {
     slug: concept.slug,
     name: concept.name,
+    source: concept.source,
     order: concept.sourceOrder,
     domains: pick(domainById, concept.domainIds).map((d) => ({ id: d.id, slug: d.slug, name: d.name })),
     originatorText: conceptOriginatorText(concept),
@@ -22,6 +23,7 @@ export function toHistoryCard(h: HistoricalContribution): HistoryCardData {
   const researcher = h.researcherId ? researcherById.get(h.researcherId) : undefined;
   return {
     id: h.id,
+    source: h.source,
     trackSlug: h.trackId ? (trackById.get(h.trackId)?.slug ?? null) : null,
     trackLabel: h.trackLabel,
     mapConcept: h.mapConcept,

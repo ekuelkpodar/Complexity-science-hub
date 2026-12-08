@@ -123,7 +123,7 @@ export default function HomePage() {
 
         <section aria-labelledby="home-domains">
           <SectionHeading eyebrow="Taxonomy" title="Explore scientific domains" href="/domains" linkLabel="All domains">
-            <span id="home-domains">{stats.domains} domains, in the order the source workbook lists them.</span>
+            <span id="home-domains">{stats.workbook.domains} domains in the order the source workbook lists them, followed by {stats.supplement.domains} added from the supplement.</span>
           </SectionHeading>
           <ol className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
             {domains.map((d) => (
@@ -140,7 +140,7 @@ export default function HomePage() {
 
         <section aria-labelledby="home-researchers">
           <SectionHeading eyebrow="People" title="Featured researchers" href="/researchers" linkLabel="Researcher directory">
-            <span id="home-researchers">The first profile listed under each research group in the workbook.</span>
+            <span id="home-researchers">The first profile listed under each research group.</span>
           </SectionHeading>
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {featuredResearchers.map((r) => (
@@ -160,7 +160,7 @@ export default function HomePage() {
 
         <section aria-labelledby="home-history">
           <SectionHeading eyebrow="History" title="Historical milestones" href="/history" linkLabel="Open the timeline">
-            <span id="home-history">One entry per map era — the first recorded in the workbook. Eras are approximate periods of the source map, not dates of discovery.</span>
+            <span id="home-history">One entry per era — the first recorded. Eras are approximate periods, not dates of discovery.</span>
           </SectionHeading>
           <ol className="relative grid gap-4 border-l border-line pl-6 md:grid-cols-2 md:border-l-0 md:pl-0 lg:grid-cols-4">
             {milestones.map((h) => (
@@ -202,8 +202,8 @@ export default function HomePage() {
                 Follow the connections
               </h2>
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted">
-                Concepts, domains, researchers and historical contributions are linked in a graph built only from workbook rows. Every link records where it came from and whether it is
-                stated directly or inferred from an exact name match. The picture shows the neighbourhood of <strong className="text-ink">{previewConcept.name}</strong>.
+                Concepts, domains, researchers and historical contributions are linked in a graph built only from workbook and supplement rows. Every link records where it came from and whether
+                it is stated by the workbook, stated by the supplement, or inferred from an exact name match. The picture shows the neighbourhood of <strong className="text-ink">{previewConcept.name}</strong>.
               </p>
               <Button asChild variant="secondary" className="mt-6">
                 <Link href={`/graph?focus=${previewConcept.id}`}>

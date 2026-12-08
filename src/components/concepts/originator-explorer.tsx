@@ -5,13 +5,14 @@ import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { SearchInput } from "@/components/ui/input";
 import { Pagination } from "@/components/ui/pagination";
-import { ProvenanceList } from "@/components/ui/provenance";
+import { ProvenanceList, SourceBadge } from "@/components/ui/provenance";
 import { useUrlParams, useUrlText } from "@/lib/use-url-state";
 import { paginate } from "@/lib/utils";
 import type { SourceProvenance } from "@/types";
 
 export interface OriginatorRow {
   id: string;
+  source: "workbook" | "supplement";
   conceptName: string | null;
   conceptSlug: string | null;
   text: string | null;
@@ -73,6 +74,7 @@ export function OriginatorExplorer({ records }: { records: OriginatorRow[] }) {
                   )}
                 </h2>
                 {r.conceptSlug ? null : <Badge variant="warn">No matching concept page</Badge>}
+                <SourceBadge source={r.source} />
               </div>
               <ul className="mt-3 space-y-1.5">
                 {r.attributions.map((a) => (

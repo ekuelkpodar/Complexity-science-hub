@@ -1,18 +1,23 @@
 # Complexity Atlas
 
-**Explore the science of complexity.** An interactive encyclopedia, researcher directory, historical archive, knowledge graph and simulation laboratory for complex systems science, generated entirely from the workbook `Complex Systems.xlsx`.
+**Explore the science of complexity.** An interactive encyclopedia, researcher directory, historical archive, knowledge graph and simulation laboratory for complex systems science, generated from the workbook `Complex Systems.xlsx` and an editorial supplement (`data/supplement/*.csv`) that extends it.
 
-| Dataset | Records |
-|---|---:|
-| Concept entries (Sheet1) | 442 |
-| Distinct concepts (one page each) | 427 |
-| Scientific domains | 26 |
-| Researcher profiles (People) | 115 |
-| Further people named only on the map | 229 |
-| Historical contributions (Map Originators) | 233 |
-| Originator records (Concept Originators) | 326 |
-| Research tracks | 5 |
-| Knowledge graph | 2,132 nodes · 2,529 links |
+| Dataset | Workbook | Supplement | Total |
+|---|---:|---:|---:|
+| Distinct concepts (one page each) | 427 | 462 | 889 |
+| Scientific domains | 26 | 5 | 31 |
+| Researcher profiles | 115 | 467 | 582 |
+| Further people named only on the map | 98 | — | 98 |
+| Historical contributions | 233 | 465 | 698 |
+| Originator records | 326 | 421 | 747 |
+| Research tracks | 5 | 2 | 7 |
+| Knowledge graph | | | 4,561 nodes · 6,151 links |
+
+The workbook has 442 concept entries for its 427 concepts. Of the 467 supplement profiles, 336 are people the workbook does not mention and 131 give a field, group and key contribution to people the workbook names only on its map (which is why "map only" drops from 229 to 98).
+
+### The supplement
+
+`data/supplement/{domains,concepts,people,history}.csv` hold records that are not in the workbook. They were compiled for this site from general knowledge of the field and have **not** been checked line by line against primary sources: treat names, years and attributions as pointers to verify. The pipeline merges them after the workbook rows and never lets them replace a workbook value; a row whose concept or profile already exists is skipped and reported. Every supplement record has `source: "supplement"`, shows a "Supplement" label in the UI and gives its CSV file and row as provenance. Edit the CSVs and run `npm run data` to change them.
 
 These figures are recomputed from the workbook by `npm run data`; see `data/reports/validation_report.md`.
 
@@ -85,9 +90,10 @@ The output is plain static files. Vercel, Cloudflare Pages, GitHub Pages and Doc
 
 ## What is and is not in the atlas
 
-- Everything about concepts, domains, people and history comes from the workbook, with the worksheet and row shown on the page.
-- The workbook has no definitions, equations, applications or literature citations, so concept pages show none. Those fields are labelled as awaiting verified content.
-- Attribution notes, era labels and links are reproduced as recorded. 273 of the 427 concept Wikipedia links did not resolve when checked; they are shown unchanged with a warning and a search link.
+- Everything about concepts, domains, people and history comes from the workbook or the supplement, with the worksheet or CSV file and the row shown on the page.
+- Neither source has definitions, equations, applications or literature citations, so concept pages show none. Those fields are labelled as awaiting verified content.
+- Workbook attribution notes, era labels and links are reproduced as recorded. 273 of the 427 workbook concept Wikipedia links did not resolve when checked; they are shown unchanged with a warning and a search link. Supplement links were checked at build time and the ones that did not resolve were removed.
+- Workbook eras are approximate map periods; supplement eras are the approximate decade of the cited work.
 - Learning paths, simulation write-ups and the resource list are editorial additions and are labelled as such.
 
 ## Project structure

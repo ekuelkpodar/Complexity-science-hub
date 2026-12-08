@@ -10,6 +10,22 @@ interface SourceProvenance { workbook: string; worksheet: string; row: number } 
 
 Every record has at least one. Source values are trimmed of surrounding whitespace and otherwise unchanged.
 
+## Two sources
+
+Every concept, domain, researcher, history row, originator record and track has `source: "workbook" | "supplement"`.
+
+- **Workbook** records come from `Complex Systems.xlsx` as described below.
+- **Supplement** records come from `data/supplement/*.csv` and have provenance `{ workbook: "data/supplement", worksheet: "<file>.csv", row }` (row 1 is the CSV header). IDs: `hist-s<row>` and `orig-s<row>`.
+
+| File | Columns | Produces |
+|---|---|---|
+| `domains.csv` | `order, domain` | Domains numbered after the workbook's |
+| `concepts.csv` | `domain, concept, wikipedia_url, originators` | A concept in an existing domain; an originator record when `originators` is filled |
+| `people.csv` | `name, group, field, key_contribution` | A researcher profile |
+| `history.csv` | `track, topic, matching_concept, originator, contribution, era` | A historical contribution |
+
+Merge rules: supplement rows are processed after workbook rows. A concept whose name or slug already exists, or a profile for someone who already has one, is skipped and reported (`supplementSkippedRows`). A person the workbook names only on its map gains the supplement profile on an identical name and keeps `source: "workbook"` with `profileSource: "supplement"`. `metadata.json` carries totals in `counts`, workbook-only numbers in `workbookCounts` and supplement numbers plus file hashes in `supplement`.
+
 ## Entities
 
 | File | Entity | ID | Source |

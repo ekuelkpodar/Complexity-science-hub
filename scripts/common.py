@@ -13,6 +13,8 @@ WORKBOOK_NAME = "Complex Systems.xlsx"
 WORKBOOK_PATH = ROOT / WORKBOOK_NAME
 PROCESSED_DIR = ROOT / "data" / "processed"
 REPORTS_DIR = ROOT / "data" / "reports"
+SUPPLEMENT_DIR = ROOT / "data" / "supplement"
+SUPPLEMENT_NAME = "data/supplement"
 
 SHEET_CONCEPTS = "Sheet1"
 SHEET_MAP = "Map Originators"
@@ -43,6 +45,22 @@ def clean(value: Any) -> str | None:
 
 def prov(worksheet: str, row: int) -> dict[str, Any]:
     return {"workbook": WORKBOOK_NAME, "worksheet": worksheet, "row": row}
+
+
+def sprov(filename: str, row: int) -> dict[str, Any]:
+    """Provenance of a supplement CSV row (row 1 is the header)."""
+    return {"workbook": SUPPLEMENT_NAME, "worksheet": filename, "row": row}
+
+
+def read_supplement(filename: str) -> list[tuple[int, dict[str, str | None]]]:
+    """Rows of a supplement CSV as (file row number, cleaned record)."""
+    import csv
+
+    path = SUPPLEMENT_DIR / filename
+    if not path.exists():
+        return []
+    with path.open(newline="", encoding="utf-8") as handle:
+        return [(i, {k: clean(v) for k, v in rec.items()}) for i, rec in enumerate(csv.DictReader(handle), start=2)]
 
 
 def sha256_of(path: Path) -> str:

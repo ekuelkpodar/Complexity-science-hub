@@ -20,8 +20,8 @@ export default function ConceptsPage() {
         crumbs={[{ label: "Concept Atlas" }]}
         description={
           <>
-            {stats.distinctConcepts} distinct concepts drawn from {stats.conceptEntries} workbook entries. Concepts listed under more than one domain appear once, with every source entry
-            preserved on their page.
+            {stats.distinctConcepts} distinct concepts: {stats.workbook.concepts} drawn from {stats.workbook.conceptEntries} workbook entries, and {stats.supplement.concepts} added from an
+            editorial supplement and labelled as such. Concepts listed under more than one domain appear once, with every source entry preserved on their page.
           </>
         }
       />

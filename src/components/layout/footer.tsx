@@ -2,7 +2,7 @@ import Link from "next/link";
 import { navigation, site } from "@/lib/site";
 import { Logo } from "./logo";
 
-export function Footer({ workbook, counts }: { workbook: string; counts: { concepts: number; domains: number; researchers: number } }) {
+export function Footer({ workbook, counts }: { workbook: string; counts: { concepts: number; domains: number; researchers: number; supplementConcepts: number } }) {
   return (
     <footer className="mt-16 border-t border-line bg-panel/40">
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:px-6 md:grid-cols-[1.4fr_2fr]">
@@ -13,8 +13,9 @@ export function Footer({ workbook, counts }: { workbook: string; counts: { conce
           </div>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted">{site.tagline}</p>
           <p className="mt-4 max-w-sm text-xs leading-relaxed text-muted">
-            All catalogue content is derived from the workbook <span className="font-mono text-ink">{workbook}</span> ({counts.concepts} concepts, {counts.domains} domains,{" "}
-            {counts.researchers} researcher profiles). Attribution notes are reproduced as recorded and have not been independently verified.
+            Catalogue content ({counts.concepts} concepts, {counts.domains} domains, {counts.researchers} researcher profiles) comes from the workbook{" "}
+            <span className="font-mono text-ink">{workbook}</span> and from an editorial supplement of {counts.supplementConcepts} further concepts and related records, which are labelled
+            “Supplement” wherever they appear. Attribution notes are reproduced as recorded and have not been independently verified.
           </p>
         </div>
         <nav aria-label="Footer">
