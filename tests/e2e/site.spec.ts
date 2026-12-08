@@ -1,0 +1,354 @@
+import { expect, test, type Page } from "@playwright/test";
+
+/** Fails the test if the page logs an error or a same-site request fails. */
+function watchErrors(page: Page): string[] {
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(`pageerror: ${e.message}`));
+  page.on("console", (m) => {
+    if (m.type() === "error") errors.push(`console: ${m.text()}`);
+  });
+  page.on("response", (r) => {
+    if (r.status() >= 400 && r.url().includes("localhost")) errors.push(`http ${r.status()}: ${r.url()}`);
+  });
+  return errors;
+}
+
+const ROUTES = [
+  ["/", "Complexity Atlas"],
+  ["/concepts/", "Concept Atlas"],
+  ["/domains/", "Scientific Domains"],
+  ["/researchers/", "Researchers"],
+  ["/history/", "History"],
+  ["/originators/", "Concept Originators"],
+  ["/graph/", "Knowledge Graph"],
+  ["/simulations/", "Simulation Laboratory"],
+  ["/learning/", "Learning Paths"],
+  ["/resources/", "Research Resources"],
+  ["/about/", "About Complexity Atlas"],
+  ["/search/", "Search"],
+] as const;
+
+test.describe("routes", () => {
+  for (const [path, heading] of ROUTES) {
+    test(`${path} renders without errors`, async ({ page }) => {
+      const errors = watchErrors(page);
+      await page.goto(path);
+      await expect(page.getByRole("heading", { level: 1 })).toHaveText(heading);
+      await expect(page.locator("main")).toBeVisible();
+      await page.waitForLoadState("networkidle");
+      expect(errors).toEqual([]);
+    });
+  }
+
+  test("primary navigation reaches every section", async ({ page }) => {
+    await page.goto("/");
+    const nav = page.getByRole("navigation", { name: "Primary", exact: true });
+    await expect(nav.getByRole("link")).toHaveCount(11);
+    await nav.getByRole("link", { name: "Researchers" }).click();
+    await expect(page).toHaveURL(/\/researchers\/$/);
+    await expect(nav.getByRole("link", { name: "Researchers" })).toHaveAttribute("aria-current", "page");
+  });
+
+  test("unknown routes show the 404 page", async ({ page }) => {
+    const response = await page.goto("/concepts/not-a-real-concept/");
+    expect(response?.status()).toBe(404);
+    await expect(page.getByRole("heading", { level: 1 })).toContainText("not in the atlas");
+  });
+});
+
+test.describe("homepage", () => {
+  test("shows statistics computed from the dataset and only existing featured concepts", async ({ page }) => {
+    await page.goto("/");
+    const stats = page.getByTestId("home-stat");
+    await expect(stats).toHaveCount(5);
+    await expect(stats.nth(0)).toContainText("427");
+    await expect(stats.nth(1)).toContainText("26");
+    await expect(stats.nth(2)).toContainText("115");
+    await expect(stats.nth(3)).toContainText("233");
+    await expect(stats.nth(4)).toContainText("326");
+    await expect(page.getByText("Illustrative network")).toBeVisible();
+    const featured = page.locator("section", { has: page.getByRole("heading", { name: "Featured concepts" }) });
+    await expect(featured.getByRole("link", { name: "Emergence", exact: true })).toBeVisible();
+    await expect(featured.getByRole("link", { name: "Network Science", exact: true })).toHaveCount(0);
+    await page.getByRole("link", { name: "Explore Concepts" }).click();
+    await expect(page).toHaveURL(/\/concepts\/$/);
+  });
+});
+
+test.describe("concept atlas", () => {
+  test("paginates 24 per page, filters by domain, searches and sorts via the URL", async ({ page }) => {
+    await page.goto("/concepts/");
+    const cards = page.getByTestId("atlas-grid").locator("article");
+    await expect(cards).toHaveCount(24);
+    await expect(page.getByTestId("atlas-count")).toContainText("1–24 of 427");
+    await expect(cards.first()).toContainText("Complexity Theory");
+
+    await page.getByRole("button", { name: "Page 2" }).click();
+    await expect(page).toHaveURL(/page=2/);
+    await expect(page.getByTestId("atlas-count")).toContainText("25–48 of 427");
+
+    await page.getByTestId("atlas-sort").selectOption("za");
+    await expect(page).toHaveURL(/sort=za/);
+    await expect(cards.first()).toContainText("Zipf's Law");
+
+    await page.getByRole("button", { name: /Network Science/ }).click();
+    await expect(page).toHaveURL(/domain=network-science/);
+    await expect(page.getByTestId("atlas-count")).toContainText("of 23 concepts in Network Science");
+
+    await page.getByTestId("atlas-search").fill("small world");
+    await expect(cards).toHaveCount(1);
+    await expect(page).toHaveURL(/q=small\+world/);
+  });
+
+  test("restores state from a shared URL", async ({ page }) => {
+    await page.goto("/concepts/?domain=resilience-science&sort=az");
+    await expect(page.getByTestId("atlas-count")).toContainText("of 11 concepts in Resilience Science");
+    await expect(page.getByTestId("atlas-grid").locator("article").first()).toContainText("Adaptability");
+  });
+
+  test("concept page groups repeated entries and shows provenance without invented content", async ({ page }) => {
+    await page.goto("/concepts/coevolution/");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Coevolution");
+    await expect(page.getByRole("list", { name: "Scientific domains" }).first().getByRole("link")).toHaveCount(3);
+    await expect(page.locator("#sources tbody tr")).toHaveCount(3);
+    await expect(page.locator("#definition")).toContainText("Awaiting verified content");
+    await expect(page.locator("#origin")).toContainText("Paul Ehrlich & Peter Raven (1964)");
+    await expect(page.locator('script[type="application/ld+json"]').first()).toBeAttached();
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/concepts\/coevolution\/$/);
+  });
+
+  test("concept page links to researchers, history and simulations", async ({ page }) => {
+    await page.goto("/concepts/chaos-theory/");
+    await expect(page.locator("#researchers")).toContainText("Edward Lorenz");
+    await expect(page.locator("#history").getByTestId("history-card")).toHaveCount(5);
+    await expect(page.locator("#simulations").getByRole("link", { name: /Lorenz attractor/ })).toBeVisible();
+    await page.locator("#researchers").getByRole("link", { name: "Edward Lorenz" }).click();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Edward Lorenz");
+  });
+});
+
+test.describe("domains", () => {
+  test("lists all 26 domains in workbook order and opens a domain page", async ({ page }) => {
+    await page.goto("/domains/");
+    const items = page.locator("main ol.grid > li");
+    await expect(items).toHaveCount(26);
+    await expect(items.first()).toContainText("Foundations of Complex Systems");
+    await expect(items.last()).toContainText("Advanced Networks and Information");
+    await items.nth(2).getByRole("link").click();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Network Science");
+    await expect(page.locator("#concepts article")).toHaveCount(23);
+    await page.getByLabel("Search concepts in this domain").fill("graph");
+    await expect(page.locator("#concepts article").first()).toContainText("Graph");
+  });
+});
+
+test.describe("researchers", () => {
+  test("searches by name and filters by group", async ({ page }) => {
+    await page.goto("/researchers/");
+    await expect(page.getByTestId("researcher-count")).toContainText("of 344 people");
+    await page.getByTestId("researcher-group").selectOption("Safety and socio-technical systems");
+    await expect(page.getByTestId("researcher-count")).toContainText("of 9 people");
+    await expect(page).toHaveURL(/group=Safety/);
+    await page.getByTestId("researcher-search").fill("leveson");
+    await expect(page.locator("main article")).toHaveCount(1);
+    await page.getByRole("link", { name: "Nancy Leveson" }).click();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Nancy Leveson");
+    await expect(page.getByText("People · row")).toBeVisible();
+  });
+
+  test("similar names are flagged, not merged", async ({ page }) => {
+    await page.goto("/researchers/charles-bennett/");
+    await expect(page.getByText("kept separate and not assumed to be the same person")).toBeVisible();
+    await expect(page.getByRole("link", { name: "Charles H. Bennett" })).toBeVisible();
+  });
+});
+
+test.describe("history and originators", () => {
+  test("history filters by track, era and search", async ({ page }) => {
+    await page.goto("/history/");
+    await expect(page.getByTestId("history-count")).toHaveText("233 of 233 historical contributions");
+    await page.getByTestId("history-track").selectOption("1-mathematics");
+    await expect(page.getByTestId("history-count")).toContainText("28 of 233");
+    await page.getByTestId("history-era").selectOption("1980s");
+    await expect(page).toHaveURL(/track=1-mathematics.*era=1980s/);
+    await page.getByTestId("history-search").fill("butterfly");
+    await expect(page.getByTestId("history-card")).toHaveCount(1);
+    await expect(page.getByTestId("history-card")).toContainText("Edward Lorenz");
+    await expect(page.getByTestId("history-card")).toContainText("Map era · 1980s");
+  });
+
+  test("a record link highlights that contribution", async ({ page }) => {
+    await page.goto("/history/?record=hist-r14");
+    await expect(page.locator("#hist-r14")).toBeInViewport();
+    await expect(page.locator("#hist-r14")).toContainText("Lorenz Attractor / Butterfly Effect");
+  });
+
+  test("originators can be searched by concept and by originator", async ({ page }) => {
+    await page.goto("/originators/");
+    await expect(page.getByTestId("originator-count")).toContainText("of 326 originator records");
+    await page.getByTestId("originator-person-search").fill("Poincaré");
+    await expect(page.getByTestId("originator-card").first()).toContainText("Poincaré");
+    await page.getByTestId("originator-concept-search").fill("Chaos Theory");
+    await expect(page.getByTestId("originator-card")).toHaveCount(1);
+    await expect(page.getByTestId("originator-card")).toContainText("Concept Originators · row 36");
+  });
+});
+
+test.describe("global search", () => {
+  test("opens with the keyboard shortcut, groups results and navigates with the keyboard", async ({ page }) => {
+    await page.goto("/");
+    await page.keyboard.press("ControlOrMeta+k");
+    const dialog = page.getByRole("dialog");
+    await expect(dialog).toBeVisible();
+    await dialog.getByRole("combobox").fill("autopoiesis");
+    await expect(dialog.getByRole("option").first()).toContainText("Autopoiesis");
+    await expect(dialog.locator("mark").first()).toBeVisible();
+    await page.keyboard.press("Enter");
+    await expect(page).toHaveURL(/\/concepts\/autopoiesis\/$/);
+  });
+
+  test("search page reads the query and type filter from the URL and tolerates typos", async ({ page }) => {
+    await page.goto("/search/?q=cybernetcs&type=concept");
+    await expect(page.getByTestId("search-result").first()).toContainText("Cybernetics");
+    await expect(page.getByRole("button", { name: "Concepts" })).toHaveAttribute("aria-pressed", "true");
+    await page.getByRole("button", { name: "Researchers" }).click();
+    await expect(page).toHaveURL(/type=concept%2Cresearcher|type=concept,researcher/);
+  });
+});
+
+test.describe("knowledge graph", () => {
+  test("loads a local neighbourhood, expands with depth, resets and exports", async ({ page }) => {
+    await page.goto("/graph/");
+    const status = page.getByTestId("graph-status");
+    await expect(status).toContainText(/\d+ nodes · \d+ links shown/);
+    const canvas = page.getByTestId("graph-canvas");
+    expect((await canvas.boundingBox())?.height ?? 0).toBeGreaterThan(300);
+    await expect(canvas.locator("canvas").first()).toBeAttached();
+    const before = Number((await status.textContent())?.match(/(\d+) nodes/)?.[1]);
+    expect(before).toBeGreaterThan(1);
+    expect(before).toBeLessThan(400);
+
+    await page.getByTestId("graph-depth").fill("2");
+    await expect.poll(async () => Number((await status.textContent())?.match(/(\d+) nodes/)?.[1])).toBeGreaterThan(before);
+    await expect(page.getByTestId("graph-details")).toContainText("Emergence");
+    await expect(page.getByTestId("graph-node-list").getByRole("button").first()).toBeVisible();
+
+    const download = page.waitForEvent("download");
+    await page.getByTestId("graph-export").click();
+    expect((await download).suggestedFilename()).toMatch(/\.json$/);
+
+    await page.getByTestId("graph-reset").click();
+    await expect.poll(async () => Number((await status.textContent())?.match(/(\d+) nodes/)?.[1])).toBe(before);
+  });
+
+  test("focuses a node from the URL and shows provenance for its links", async ({ page }) => {
+    await page.goto("/graph/?focus=person-edward-lorenz");
+    const details = page.getByTestId("graph-details");
+    await expect(details).toContainText("Edward Lorenz");
+    await expect(details).toContainText("Direct from workbook");
+    await expect(details).toContainText("Map Originators · row 14");
+  });
+
+  test("node search refocuses the graph", async ({ page }) => {
+    await page.goto("/graph/");
+    await expect(page.getByTestId("graph-status")).toContainText("nodes");
+    await page.getByTestId("graph-search").fill("Cybernetics");
+    await page.keyboard.press("Enter");
+    await expect(page.getByTestId("graph-details")).toContainText("Cybernetics");
+  });
+});
+
+test.describe("simulation laboratory", () => {
+  test("lists five implemented simulations and marks the rest as planned", async ({ page }) => {
+    await page.goto("/simulations/");
+    await expect(page.getByTestId("simulation-link")).toHaveCount(5);
+    await expect(page.locator("#planned li")).toHaveCount(15);
+    await expect(page.locator("#planned a")).toHaveCount(0);
+  });
+
+  const counterValue = async (page: Page) => Number(((await page.getByTestId("sim-counter").first().textContent()) ?? "").match(/(\d+)\D*$/)?.[1]);
+
+  for (const slug of ["game-of-life", "lorenz-attractor", "boids", "logistic-map", "network-contagion"]) {
+    test(`${slug} runs and advances`, async ({ page }) => {
+      const errors = watchErrors(page);
+      await page.goto(`/simulations/${slug}/`);
+      await expect(page.getByTestId(`simulation-${slug}`)).toBeVisible();
+      const box = await page.getByTestId("sim-canvas").first().boundingBox();
+      expect(box?.width ?? 0).toBeGreaterThan(200);
+      expect(box?.height ?? 0).toBeGreaterThan(100);
+      const start = page.getByTestId("sim-start");
+      if (slug === "game-of-life") await page.getByTestId("sim-random").click();
+      if ((await start.textContent())?.includes("Start")) await start.click();
+      await expect(start).toContainText("Pause");
+      const first = await counterValue(page);
+      await expect.poll(() => counterValue(page), { timeout: 10_000 }).toBeGreaterThan(first);
+      await start.click();
+      await expect(start).toContainText("Start");
+      await expect(page.locator("#assumptions li").first()).toBeVisible();
+      await expect(page.locator("#limitations li").first()).toBeVisible();
+      await expect(page.locator("#parameters tbody tr").first()).toBeVisible();
+      expect(errors).toEqual([]);
+    });
+  }
+
+  test("Game of Life steps one generation at a time and can be edited", async ({ page }) => {
+    await page.goto("/simulations/game-of-life/");
+    const counter = page.getByTestId("sim-counter").first();
+    await page.getByTestId("sim-reset").click();
+    await expect(counter).toContainText("0");
+    const canvas = page.getByTestId("sim-canvas").first();
+    const box = (await canvas.boundingBox())!;
+    for (const dx of [-1, 0, 1]) await page.mouse.click(box.x + box.width / 2 + dx * (box.width / 64), box.y + box.height / 2);
+    await expect(page.getByTestId(`simulation-game-of-life`)).toContainText(/Population\s*3|3\s*live/i);
+    await page.getByTestId("sim-step").click();
+    await expect(counter).toContainText("1");
+    await expect(page.getByTestId(`simulation-game-of-life`)).toContainText(/Population\s*3|3\s*live/i);
+  });
+});
+
+test.describe("learning paths and resources", () => {
+  test("lists 11 paths, labels them editorial and saves progress locally", async ({ page }) => {
+    await page.goto("/learning/");
+    await expect(page.getByTestId("learning-path-link")).toHaveCount(11);
+    await expect(page.getByText("editorial recommendations, not formal academic prerequisites")).toBeVisible();
+    await page.getByTestId("learning-path-link").first().click();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Introduction to Complex Systems");
+    const toggles = page.getByTestId("progress-toggle");
+    await toggles.nth(0).click();
+    await toggles.nth(1).click();
+    await expect(page.getByTestId("progress-text")).toHaveText("2 / 15");
+    await page.reload();
+    await expect(page.getByTestId("progress-text")).toHaveText("2 / 15");
+    await expect(toggles.nth(0)).toHaveAttribute("aria-checked", "true");
+    await page.getByRole("button", { name: "Reset progress" }).click();
+    await expect(page.getByTestId("progress-text")).toHaveText("0 / 15");
+  });
+
+  test("resources are safe external links in six categories", async ({ page }) => {
+    await page.goto("/resources/");
+    await expect(page.locator("main section")).toHaveCount(6);
+    const links = page.getByTestId("resource-link");
+    expect(await links.count()).toBeGreaterThanOrEqual(11);
+    for (const link of await links.all()) {
+      await expect(link).toHaveAttribute("href", /^https:\/\//);
+      await expect(link).toHaveAttribute("rel", "noopener noreferrer");
+    }
+    await expect(page.getByRole("link", { name: /^Santa Fe Institute/ })).toBeVisible();
+  });
+});
+
+test.describe("seo", () => {
+  test("serves a sitemap, robots.txt and unique titles", async ({ page, request }) => {
+    const sitemap = await (await request.get("/sitemap.xml")).text();
+    expect(sitemap).toContain("/concepts/emergence/");
+    expect(sitemap).toContain("/researchers/george-cowan/");
+    expect(sitemap.match(/<url>/g)?.length ?? 0).toBeGreaterThan(800);
+    expect(await (await request.get("/robots.txt")).text()).toContain("sitemap.xml");
+    await page.goto("/concepts/emergence/");
+    await expect(page).toHaveTitle("Emergence · Complexity Atlas");
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /Emergence/);
+    await expect(page.locator('meta[property="og:title"]')).toHaveAttribute("content", /Emergence/);
+    await page.goto("/researchers/george-cowan/");
+    await expect(page).toHaveTitle("George Cowan · Complexity Atlas");
+  });
+});

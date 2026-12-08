@@ -1,0 +1,161 @@
+import { z } from "zod";
+
+/** Zod schemas for the JSON produced by scripts/import_excel.py and scripts/build_graph.py. */
+
+export const provenanceSchema = z.object({
+  workbook: z.string(),
+  worksheet: z.string(),
+  row: z.number().int().positive(),
+});
+
+export const referenceSchema = z.object({
+  url: z.string().regex(/^https?:\/\//),
+  kind: z.enum(["wikipedia-article", "wikipedia-search"]),
+  generatedByFormula: z.boolean(),
+  status: z.enum(["unchecked", "ok", "redirect", "missing", "disambiguation"]),
+  resolvedTitle: z.string().nullish(),
+});
+
+export const matchLinkSchema = z.object({
+  method: z.enum(["map-match-column", "originator-note-exact-name"]),
+  status: z.enum(["direct", "inferred"]),
+  provenance: z.array(provenanceSchema).min(1),
+});
+
+export const conceptSourceEntrySchema = provenanceSchema.extend({
+  domainId: z.string(),
+  wikipediaUrl: z.string().nullable(),
+  wikipediaUrlGeneratedByFormula: z.boolean(),
+  mapLinkedResearchers: z.string().nullable(),
+  originatorNotes: z.string().nullable(),
+});
+
+export const conceptSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  name: z.string(),
+  sourceOrder: z.number().int(),
+  domainIds: z.array(z.string()).min(1),
+  researcherIds: z.array(z.string()),
+  researcherLinks: z.array(matchLinkSchema.extend({ researcherId: z.string() })),
+  historicalContributionIds: z.array(z.string()),
+  originatorRecordIds: z.array(z.string()),
+  references: z.array(referenceSchema),
+  sourceEntries: z.array(conceptSourceEntrySchema).min(1),
+});
+
+export const domainSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  order: z.number().int(),
+  name: z.string(),
+  sourceLabel: z.string(),
+  conceptIds: z.array(z.string()),
+  entryCount: z.number().int(),
+  provenance: z.array(provenanceSchema).min(1),
+});
+
+export const researcherSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  name: z.string(),
+  /** "profile": a row of the People sheet. "map-figure": named only in Map Originators. */
+  kind: z.enum(["profile", "map-figure"]),
+  /** True when the source cell names several people in one string; it is never split. */
+  isGroupLabel: z.boolean(),
+  group: z.string().nullable(),
+  field: z.string().nullable(),
+  contribution: z.string().nullable(),
+  references: z.array(referenceSchema),
+  conceptIds: z.array(z.string()),
+  conceptLinks: z.array(matchLinkSchema.extend({ conceptId: z.string() })),
+  historicalContributionIds: z.array(z.string()),
+  originatorRecordIds: z.array(z.string()),
+  possibleSameAs: z.array(z.string()),
+  namedOnMap: z.boolean(),
+  provenance: z.array(provenanceSchema).min(1),
+});
+
+export const historySchema = z.object({
+  id: z.string(),
+  trackId: z.string().nullable(),
+  trackLabel: z.string().nullable(),
+  mapConcept: z.string().nullable(),
+  matchingConceptName: z.string().nullable(),
+  conceptId: z.string().nullable(),
+  originatorName: z.string().nullable(),
+  researcherId: z.string().nullable(),
+  contribution: z.string().nullable(),
+  era: z.string().nullable(),
+  eraSortKey: z.number().nullable(),
+  eraIsApproximate: z.boolean(),
+  reference: referenceSchema.nullable(),
+  provenance: z.array(provenanceSchema).min(1),
+});
+
+export const originatorSchema = z.object({
+  id: z.string(),
+  conceptName: z.string().nullable(),
+  conceptId: z.string().nullable(),
+  text: z.string().nullable(),
+  attributions: z.array(z.string()),
+  mentionedResearcherIds: z.array(z.string()),
+  provenance: z.array(provenanceSchema).min(1),
+});
+
+export const trackSchema = z.object({
+  id: z.string(),
+  slug: z.string(),
+  order: z.number().int(),
+  name: z.string(),
+  sourceLabel: z.string(),
+  contributionIds: z.array(z.string()),
+  provenance: z.array(provenanceSchema),
+});
+
+export const metadataSchema = z.object({
+  workbook: z.string(),
+  workbookSha256: z.string(),
+  worksheets: z.array(z.string()),
+  counts: z.record(z.string(), z.number()),
+  eras: z.array(z.object({ label: z.string(), sortKey: z.number().nullable(), count: z.number() })),
+  researchGroups: z.array(z.string()),
+  researchFields: z.array(z.string()),
+  urlCheckApplied: z.boolean(),
+  notes: z.array(z.string()),
+});
+
+export const NODE_TYPES = ["concept", "domain", "researcher", "contribution", "track", "originator", "reference"] as const;
+export const EDGE_TYPES = [
+  "BELONGS_TO",
+  "CONTRIBUTED_TO",
+  "ASSOCIATED_WITH",
+  "HAS_HISTORICAL_CONTRIBUTION",
+  "HAS_ORIGINATOR_RECORD",
+  "HAS_REFERENCE",
+  "BELONGS_TO_TRACK",
+] as const;
+
+export const graphNodeSchema = z.looseObject({
+  id: z.string(),
+  type: z.enum(NODE_TYPES),
+  label: z.string(),
+  href: z.string().nullable(),
+  domainIds: z.array(z.string()).optional(),
+});
+
+export const graphEdgeSchema = z.object({
+  id: z.string(),
+  source: z.string(),
+  target: z.string(),
+  type: z.enum(EDGE_TYPES),
+  provenance: z.array(provenanceSchema).min(1),
+  matchingMethod: z.string(),
+  verificationStatus: z.enum(["direct-workbook", "inferred"]),
+});
+
+export const graphSchema = z.looseObject({
+  nodes: z.array(graphNodeSchema),
+  edges: z.array(graphEdgeSchema),
+  stats: z.looseObject({ nodes: z.number(), edges: z.number() }),
+});

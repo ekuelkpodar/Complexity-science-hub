@@ -1,0 +1,1455 @@
+[
+  {
+    "id": "track-1-mathematics",
+    "slug": "1-mathematics",
+    "order": 1,
+    "name": "Mathematics",
+    "sourceLabel": "1 Mathematics",
+    "contributionIds": [
+      "hist-r2",
+      "hist-r3",
+      "hist-r4",
+      "hist-r5",
+      "hist-r6",
+      "hist-r7",
+      "hist-r8",
+      "hist-r9",
+      "hist-r10",
+      "hist-r11",
+      "hist-r12",
+      "hist-r13",
+      "hist-r14",
+      "hist-r15",
+      "hist-r16",
+      "hist-r17",
+      "hist-r18",
+      "hist-r19",
+      "hist-r20",
+      "hist-r21",
+      "hist-r22",
+      "hist-r23",
+      "hist-r24",
+      "hist-r25",
+      "hist-r26",
+      "hist-r27",
+      "hist-r28",
+      "hist-r29"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 2
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 3
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 4
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 5
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 6
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 7
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 8
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 9
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 10
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 11
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 12
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 13
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 14
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 15
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 16
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 17
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 18
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 19
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 20
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 21
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 22
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 23
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 24
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 25
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 26
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 27
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 28
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 29
+      }
+    ]
+  },
+  {
+    "id": "track-2-systems",
+    "slug": "2-systems",
+    "order": 2,
+    "name": "Systems",
+    "sourceLabel": "2 Systems",
+    "contributionIds": [
+      "hist-r30",
+      "hist-r31",
+      "hist-r32",
+      "hist-r33",
+      "hist-r34",
+      "hist-r35",
+      "hist-r36",
+      "hist-r37",
+      "hist-r38",
+      "hist-r39",
+      "hist-r40",
+      "hist-r41",
+      "hist-r42",
+      "hist-r43",
+      "hist-r44",
+      "hist-r45",
+      "hist-r46",
+      "hist-r47",
+      "hist-r48",
+      "hist-r49",
+      "hist-r50",
+      "hist-r51",
+      "hist-r52",
+      "hist-r53",
+      "hist-r54",
+      "hist-r55",
+      "hist-r56",
+      "hist-r57",
+      "hist-r58",
+      "hist-r59",
+      "hist-r60",
+      "hist-r61",
+      "hist-r62",
+      "hist-r63",
+      "hist-r64",
+      "hist-r65",
+      "hist-r66",
+      "hist-r67",
+      "hist-r68",
+      "hist-r69",
+      "hist-r70",
+      "hist-r71",
+      "hist-r72",
+      "hist-r73",
+      "hist-r74",
+      "hist-r75",
+      "hist-r76",
+      "hist-r77",
+      "hist-r78",
+      "hist-r79",
+      "hist-r80",
+      "hist-r81",
+      "hist-r82",
+      "hist-r83",
+      "hist-r84",
+      "hist-r85",
+      "hist-r86"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 30
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 31
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 32
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 33
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 34
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 35
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 36
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 37
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 38
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 39
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 40
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 41
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 42
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 43
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 44
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 45
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 46
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 47
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 48
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 49
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 50
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 51
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 52
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 53
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 54
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 55
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 56
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 57
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 58
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 59
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 60
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 61
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 62
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 63
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 64
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 65
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 66
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 67
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 68
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 69
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 70
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 71
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 72
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 73
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 74
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 75
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 76
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 77
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 78
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 79
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 80
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 81
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 82
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 83
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 84
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 85
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 86
+      }
+    ]
+  },
+  {
+    "id": "track-3-complexity",
+    "slug": "3-complexity",
+    "order": 3,
+    "name": "Complexity",
+    "sourceLabel": "3 Complexity",
+    "contributionIds": [
+      "hist-r87",
+      "hist-r88",
+      "hist-r89",
+      "hist-r90",
+      "hist-r91",
+      "hist-r92",
+      "hist-r93",
+      "hist-r94",
+      "hist-r95",
+      "hist-r96",
+      "hist-r97",
+      "hist-r98",
+      "hist-r99",
+      "hist-r100",
+      "hist-r101",
+      "hist-r102",
+      "hist-r103",
+      "hist-r104",
+      "hist-r105",
+      "hist-r106",
+      "hist-r107",
+      "hist-r108",
+      "hist-r109",
+      "hist-r110",
+      "hist-r111",
+      "hist-r112",
+      "hist-r113",
+      "hist-r114",
+      "hist-r115",
+      "hist-r116",
+      "hist-r117",
+      "hist-r118",
+      "hist-r119",
+      "hist-r120",
+      "hist-r121",
+      "hist-r122",
+      "hist-r123",
+      "hist-r124",
+      "hist-r125",
+      "hist-r126",
+      "hist-r127",
+      "hist-r128",
+      "hist-r129",
+      "hist-r130"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 87
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 88
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 89
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 90
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 91
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 92
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 93
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 94
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 95
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 96
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 97
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 98
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 99
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 100
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 101
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 102
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 103
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 104
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 105
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 106
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 107
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 108
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 109
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 110
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 111
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 112
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 113
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 114
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 115
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 116
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 117
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 118
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 119
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 120
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 121
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 122
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 123
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 124
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 125
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 126
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 127
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 128
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 129
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 130
+      }
+    ]
+  },
+  {
+    "id": "track-4-cybernetics",
+    "slug": "4-cybernetics",
+    "order": 4,
+    "name": "Cybernetics",
+    "sourceLabel": "4 Cybernetics",
+    "contributionIds": [
+      "hist-r131",
+      "hist-r132",
+      "hist-r133",
+      "hist-r134",
+      "hist-r135",
+      "hist-r136",
+      "hist-r137",
+      "hist-r138",
+      "hist-r139",
+      "hist-r140",
+      "hist-r141",
+      "hist-r142",
+      "hist-r143",
+      "hist-r144",
+      "hist-r145",
+      "hist-r146",
+      "hist-r147",
+      "hist-r148",
+      "hist-r149",
+      "hist-r150",
+      "hist-r151",
+      "hist-r152",
+      "hist-r153",
+      "hist-r154",
+      "hist-r155",
+      "hist-r156",
+      "hist-r157",
+      "hist-r158",
+      "hist-r159",
+      "hist-r160",
+      "hist-r161",
+      "hist-r162",
+      "hist-r163",
+      "hist-r164",
+      "hist-r165",
+      "hist-r166",
+      "hist-r167",
+      "hist-r168",
+      "hist-r169",
+      "hist-r170",
+      "hist-r171",
+      "hist-r172",
+      "hist-r173",
+      "hist-r174",
+      "hist-r175",
+      "hist-r176",
+      "hist-r177",
+      "hist-r178",
+      "hist-r179",
+      "hist-r180",
+      "hist-r181"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 131
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 132
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 133
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 134
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 135
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 136
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 137
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 138
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 139
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 140
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 141
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 142
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 143
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 144
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 145
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 146
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 147
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 148
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 149
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 150
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 151
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 152
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 153
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 154
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 155
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 156
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 157
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 158
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 159
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 160
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 161
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 162
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 163
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 164
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 165
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 166
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 167
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 168
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 169
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 170
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 171
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 172
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 173
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 174
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 175
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 176
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 177
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 178
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 179
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 180
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 181
+      }
+    ]
+  },
+  {
+    "id": "track-5-ai-and-computation",
+    "slug": "5-ai-and-computation",
+    "order": 5,
+    "name": "AI & Computation",
+    "sourceLabel": "5 AI & Computation",
+    "contributionIds": [
+      "hist-r182",
+      "hist-r183",
+      "hist-r184",
+      "hist-r185",
+      "hist-r186",
+      "hist-r187",
+      "hist-r188",
+      "hist-r189",
+      "hist-r190",
+      "hist-r191",
+      "hist-r192",
+      "hist-r193",
+      "hist-r194",
+      "hist-r195",
+      "hist-r196",
+      "hist-r197",
+      "hist-r198",
+      "hist-r199",
+      "hist-r200",
+      "hist-r201",
+      "hist-r202",
+      "hist-r203",
+      "hist-r204",
+      "hist-r205",
+      "hist-r206",
+      "hist-r207",
+      "hist-r208",
+      "hist-r209",
+      "hist-r210",
+      "hist-r211",
+      "hist-r212",
+      "hist-r213",
+      "hist-r214",
+      "hist-r215",
+      "hist-r216",
+      "hist-r217",
+      "hist-r218",
+      "hist-r219",
+      "hist-r220",
+      "hist-r221",
+      "hist-r222",
+      "hist-r223",
+      "hist-r224",
+      "hist-r225",
+      "hist-r226",
+      "hist-r227",
+      "hist-r228",
+      "hist-r229",
+      "hist-r230",
+      "hist-r231",
+      "hist-r232",
+      "hist-r233",
+      "hist-r234"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 182
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 183
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 184
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 185
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 186
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 187
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 188
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 189
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 190
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 191
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 192
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 193
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 194
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 195
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 196
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 197
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 198
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 199
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 200
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 201
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 202
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 203
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 204
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 205
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 206
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 207
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 208
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 209
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 210
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 211
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 212
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 213
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 214
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 215
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 216
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 217
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 218
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 219
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 220
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 221
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 222
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 223
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 224
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 225
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 226
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 227
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 228
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 229
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 230
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 231
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 232
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 233
+      },
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 234
+      }
+    ]
+  }
+]

@@ -1,0 +1,42 @@
+# Complexity Atlas — project conventions
+
+Static Next.js (App Router) site generated from `Complex Systems.xlsx`. Read `docs/ARCHITECTURE.md` and `docs/DATA_MODEL.md` before structural changes.
+
+## Commands
+
+```bash
+npm run data        # workbook → data/processed/*.json + data/reports/* (Python 3, pandas, openpyxl)
+npm run dev         # development server
+npm run lint && npm run typecheck && npm test
+npm run build       # static export to ./out
+npm run test:e2e    # Playwright against ./out — run `npm run build` first
+```
+
+## Non-negotiable rules
+
+1. **Never modify `Complex Systems.xlsx`.** The pipeline opens it read-only. Edit data by editing the workbook yourself and re-running `npm run data`.
+2. **Never hand-edit `data/processed/*.json`.** They are build artefacts of `scripts/`.
+3. **Do not invent scientific content.** No generated definitions, equations, citations, dates or relationships for workbook entities. A field with no source is omitted or shown with `AwaitingContent`.
+4. **Do not silently correct the source.** Questionable attributions, era labels and dead links are shown as recorded, with a visible note where a check failed.
+5. **Every record keeps provenance** (`workbook`, `worksheet`, `row`). Every graph edge also has `matchingMethod` and `verificationStatus` (`direct-workbook` | `inferred`).
+6. **People are merged only on identical names.** Near matches go in `possibleSameAs` and the validation report; multi-person cells (`isGroupLabel`) are never split.
+7. **Era labels are approximate map periods**, never birth, discovery or publication dates. `eraSortKey` exists only to order columns.
+8. **Counts in the UI are computed** from the data (`stats`, `metadata.counts`), never typed in.
+9. Editorial content (learning paths, simulation text, resources, featured lists) lives in `src/lib/data/{learning,resources,featured}.ts` and `src/lib/simulations/registry.ts`, must reference only concept names that exist (unit-tested), and is labelled editorial in the UI.
+
+## Architecture decisions
+
+- `output: "export"` with `trailingSlash`. No server, database, auth or external API at runtime. Anything interactive is a client component reading props or the two prerendered JSON routes (`/data/search-index.json`, `/data/graph.json`).
+- `src/lib/data/index.ts` is `server-only`, validates JSON with Zod at build time and is the single seam for a future database. Client components receive slim, serialisable props (`src/lib/data/cards.ts`).
+- Filters, sort and pagination live in the URL through `useUrlParams` / `useUrlText` (`src/lib/use-url-state.ts`). Any component using them must sit inside `<Suspense>`.
+- Fetches of site-served files go through `withBase()` so sub-path hosting works.
+- External links: only via `safeExternalUrl()` and with `rel="noopener noreferrer"`.
+- Styling: Tailwind v4 tokens declared in `src/app/globals.css` (`bg-bg`, `bg-panel`, `border-line`, `text-ink`, `text-muted`, `text-accent`, `text-accent-2`, `text-warn`). Headings use the serif face, data labels the mono face (`.eyebrow`). No gradients beyond the hero grid mask.
+- Grid layouts that can hold wide children need `[&>*]:min-w-0`; Cytoscape's container must be sized with `size-full`, not `absolute inset-0` (Cytoscape forces `position: relative`).
+- `next/dynamic` options must be inline object literals.
+- Simulations: pure engine in `src/lib/simulations/*.ts` (seeded RNG, unit-tested) + canvas component in `src/components/simulations/` + entry in `registry.ts` and `simulation-host.tsx`. Registry text must describe what the code actually does.
+- Accessibility: WCAG 2.2 AA target. Label every control, keep visible focus, honour `prefers-reduced-motion`, give canvases a text alternative.
+
+## Testing expectations
+
+Unit tests (`tests/unit`) cover data integrity, search, graph traversal, utilities and simulation engines. E2E tests (`tests/e2e`) cover every route, filters/sort/pagination, search, graph, the five simulations, learning progress and mobile overflow. Add a test with every behaviour change.

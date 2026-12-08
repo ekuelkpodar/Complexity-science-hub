@@ -1,0 +1,3208 @@
+{
+  "passed": true,
+  "importedRecordCounts": {
+    "conceptEntries": 442,
+    "distinctConcepts": 427,
+    "domains": 26,
+    "historicalContributions": 233,
+    "researcherProfiles": 115,
+    "mapOnlyFigures": 229,
+    "peopleRecordsTotal": 344,
+    "originatorRecords": 326,
+    "tracks": 5,
+    "eras": 7,
+    "conceptsWithMultipleEntries": 14,
+    "conceptsWithHistoricalContributions": 40,
+    "conceptsWithOriginatorRecords": 326,
+    "historyRowsWithoutMatchingConcept": 99,
+    "formulaGeneratedConceptUrls": 304
+  },
+  "workbookRecount": {
+    "conceptEntries": 442,
+    "distinctConcepts": 427,
+    "domains": 26,
+    "historicalContributions": 233,
+    "originatorRecords": 326,
+    "researcherProfiles": 115,
+    "tracks": 5
+  },
+  "checks": [
+    {
+      "check": "count:conceptEntries",
+      "passed": true,
+      "detail": "workbook=442 processed=442"
+    },
+    {
+      "check": "count:distinctConcepts",
+      "passed": true,
+      "detail": "workbook=427 processed=427"
+    },
+    {
+      "check": "count:domains",
+      "passed": true,
+      "detail": "workbook=26 processed=26"
+    },
+    {
+      "check": "count:historicalContributions",
+      "passed": true,
+      "detail": "workbook=233 processed=233"
+    },
+    {
+      "check": "count:originatorRecords",
+      "passed": true,
+      "detail": "workbook=326 processed=326"
+    },
+    {
+      "check": "count:researcherProfiles",
+      "passed": true,
+      "detail": "workbook=115 processed=115"
+    },
+    {
+      "check": "count:tracks",
+      "passed": true,
+      "detail": "workbook=5 processed=5"
+    },
+    {
+      "check": "workbook unchanged since import",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "every concept entry preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "domain order is 1..N",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique concept slugs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique domain slugs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique researcher slugs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique concept ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "concept records carry provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique domain ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "domain records carry provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique researcher ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "researcher records carry provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique history ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "history records carry provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique originator ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "originator records carry provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "unique track ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "track records carry provenance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "no dangling cross-references",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "all reference URLs use http(s)",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "check": "graph integrity",
+      "passed": true,
+      "detail": "0 violations"
+    }
+  ],
+  "duplicateConceptNames": [
+    {
+      "name": "Statistical Complexity",
+      "conceptId": "concept-statistical-complexity",
+      "entries": [
+        {
+          "row": 8,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 100,
+          "worksheet": "Sheet1",
+          "domainId": "domain-information-and-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Self-Organization",
+      "conceptId": "concept-self-organization",
+      "entries": [
+        {
+          "row": 14,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 49,
+          "worksheet": "Sheet1",
+          "domainId": "domain-dynamical-systems-and-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Pattern Formation",
+      "conceptId": "concept-pattern-formation",
+      "entries": [
+        {
+          "row": 16,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 135,
+          "worksheet": "Sheet1",
+          "domainId": "domain-biological-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Adaptation",
+      "conceptId": "concept-adaptation",
+      "entries": [
+        {
+          "row": 19,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 46,
+          "worksheet": "Sheet1",
+          "domainId": "domain-dynamical-systems-and-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Coevolution",
+      "conceptId": "concept-coevolution",
+      "entries": [
+        {
+          "row": 22,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 140,
+          "worksheet": "Sheet1",
+          "domainId": "domain-biological-complexity"
+        },
+        {
+          "row": 342,
+          "worksheet": "Sheet1",
+          "domainId": "domain-grand-unified-complexity-science"
+        }
+      ]
+    },
+    {
+      "name": "Learning Systems",
+      "conceptId": "concept-learning-systems",
+      "entries": [
+        {
+          "row": 23,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 276,
+          "worksheet": "Sheet1",
+          "domainId": "domain-cognitive-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Evolution",
+      "conceptId": "concept-evolution",
+      "entries": [
+        {
+          "row": 47,
+          "worksheet": "Sheet1",
+          "domainId": "domain-dynamical-systems-and-complexity"
+        },
+        {
+          "row": 336,
+          "worksheet": "Sheet1",
+          "domainId": "domain-grand-unified-complexity-science"
+        }
+      ]
+    },
+    {
+      "name": "Learning",
+      "conceptId": "concept-learning",
+      "entries": [
+        {
+          "row": 48,
+          "worksheet": "Sheet1",
+          "domainId": "domain-dynamical-systems-and-complexity"
+        },
+        {
+          "row": 337,
+          "worksheet": "Sheet1",
+          "domainId": "domain-grand-unified-complexity-science"
+        }
+      ]
+    },
+    {
+      "name": "Swarm Intelligence",
+      "conceptId": "concept-swarm-intelligence",
+      "entries": [
+        {
+          "row": 102,
+          "worksheet": "Sheet1",
+          "domainId": "domain-information-and-complexity"
+        },
+        {
+          "row": 214,
+          "worksheet": "Sheet1",
+          "domainId": "domain-collective-intelligence"
+        }
+      ]
+    },
+    {
+      "name": "Collective Behavior",
+      "conceptId": "concept-collective-behavior",
+      "entries": [
+        {
+          "row": 148,
+          "worksheet": "Sheet1",
+          "domainId": "domain-biological-complexity"
+        },
+        {
+          "row": 158,
+          "worksheet": "Sheet1",
+          "domainId": "domain-social-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Governance Systems",
+      "conceptId": "concept-governance-systems",
+      "entries": [
+        {
+          "row": 173,
+          "worksheet": "Sheet1",
+          "domainId": "domain-social-complexity"
+        },
+        {
+          "row": 197,
+          "worksheet": "Sheet1",
+          "domainId": "domain-political-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Transportation Systems",
+      "conceptId": "concept-transportation-systems",
+      "entries": [
+        {
+          "row": 230,
+          "worksheet": "Sheet1",
+          "domainId": "domain-urban-complexity"
+        },
+        {
+          "row": 243,
+          "worksheet": "Sheet1",
+          "domainId": "domain-infrastructure-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Resilience",
+      "conceptId": "concept-resilience",
+      "entries": [
+        {
+          "row": 259,
+          "worksheet": "Sheet1",
+          "domainId": "domain-environmental-complexity"
+        },
+        {
+          "row": 341,
+          "worksheet": "Sheet1",
+          "domainId": "domain-grand-unified-complexity-science"
+        }
+      ]
+    },
+    {
+      "name": "Systemic Risk",
+      "conceptId": "concept-systemic-risk",
+      "entries": [
+        {
+          "row": 269,
+          "worksheet": "Sheet1",
+          "domainId": "domain-resilience-science"
+        },
+        {
+          "row": 328,
+          "worksheet": "Sheet1",
+          "domainId": "domain-complexity-applications"
+        }
+      ]
+    }
+  ],
+  "missingFields": [
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 105,
+      "field": "Originator / key figure",
+      "record": "Systems Dynamics/Evolution"
+    }
+  ],
+  "unmatchedOriginatorRecords": [],
+  "unmatchedHistoricalRecords": [],
+  "historyRowsWithoutMatchingConcept": [
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 2,
+      "mapConcept": "Mathematics of Complexity",
+      "originator": "Henri Poincaré"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 18,
+      "mapConcept": "Fuzzy Logic",
+      "originator": "Lotfi Zadeh"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 19,
+      "mapConcept": "Fuzzy Logic",
+      "originator": "Bart Kosko"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 36,
+      "mapConcept": "Psychology Systems Theory",
+      "originator": "Roger Barker"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 37,
+      "mapConcept": "Psychology Systems Theory",
+      "originator": "Bradford Keeney"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 38,
+      "mapConcept": "Psychology Systems Theory",
+      "originator": "Kurt Lewin"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 39,
+      "mapConcept": "Psychology Systems Theory",
+      "originator": "J. J. Gibson and E. J. Gibson"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 44,
+      "mapConcept": "Complex Living Systems",
+      "originator": "Lynn Margulis"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 45,
+      "mapConcept": "Complex Living Systems",
+      "originator": "Arne Næss"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 46,
+      "mapConcept": "Complex Living Systems",
+      "originator": "James Lovelock"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 47,
+      "mapConcept": "Complex Living Systems",
+      "originator": "James Grier Miller"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 48,
+      "mapConcept": "Complex Living Systems",
+      "originator": "Humberto Maturana"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 56,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Andrzej Nowak"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 57,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Robin Vallacher"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 58,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Denny Borsboom"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 59,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Angélique Cramer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 60,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Han van der Maas"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 61,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Adele Hayes"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 62,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Wolfgang Tschacher"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 64,
+      "mapConcept": "Computational Biology/Chemistry",
+      "originator": "Robert May"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 65,
+      "mapConcept": "Computational Biology/Chemistry",
+      "originator": "Carlos Castillo-Chavez"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 66,
+      "mapConcept": "Computational Biology/Chemistry",
+      "originator": "Yamir Moreno"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 67,
+      "mapConcept": "Computational Biology/Chemistry",
+      "originator": "Uri Alon"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 68,
+      "mapConcept": "Biosystems Engineering",
+      "originator": "Susan Stepney"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 69,
+      "mapConcept": "Biosystems Engineering",
+      "originator": "Roland Bouffanais"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 70,
+      "mapConcept": "Biosystems Engineering",
+      "originator": "Caterina A. M. La Porta"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 71,
+      "mapConcept": "Biosystems Engineering",
+      "originator": "Pier Luigi Luisi"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 72,
+      "mapConcept": "Education",
+      "originator": "Juniper Lovato"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 73,
+      "mapConcept": "Education",
+      "originator": "Matthijs Koopmans"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 74,
+      "mapConcept": "Education",
+      "originator": "Brent Davis"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 75,
+      "mapConcept": "Education",
+      "originator": "Mark Mason"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 76,
+      "mapConcept": "Education",
+      "originator": "Michelle Jordan"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 81,
+      "mapConcept": "Public Health",
+      "originator": "Megan Patterson"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 82,
+      "mapConcept": "Public Health",
+      "originator": "Karien Stronks"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 83,
+      "mapConcept": "Public Health",
+      "originator": "Naja Hulvej Rod"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 84,
+      "mapConcept": "Public Health",
+      "originator": "Corinna Elsenbroich"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 85,
+      "mapConcept": "Public Health",
+      "originator": "Harry Rutter"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 86,
+      "mapConcept": "Public Health",
+      "originator": "Ana V. Diez Roux"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 94,
+      "mapConcept": "Autopoiesis",
+      "originator": "Francisco Varela"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 96,
+      "mapConcept": "Synergetics",
+      "originator": "Buckminster Fuller"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 97,
+      "mapConcept": "Synergetics",
+      "originator": "Sergei Kurdyumov"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 123,
+      "mapConcept": "Intersectionality",
+      "originator": "Sylvia Walby"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 124,
+      "mapConcept": "Intersectionality",
+      "originator": "Patricia Hill Collins"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 125,
+      "mapConcept": "Intersectionality",
+      "originator": "Leslie McCall"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 126,
+      "mapConcept": "Applied Complexity",
+      "originator": "David Snowden"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 127,
+      "mapConcept": "Applied Complexity",
+      "originator": "Alexandra Penn"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 128,
+      "mapConcept": "Applied Complexity",
+      "originator": "Brenda Zimmerman"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 129,
+      "mapConcept": "Applied Complexity",
+      "originator": "Sharon Zivkovic"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 130,
+      "mapConcept": "Applied Complexity",
+      "originator": "Jac Vennix"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 136,
+      "mapConcept": "2nd Order Cybernetics",
+      "originator": "Francis Heylighen"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 137,
+      "mapConcept": "2nd Order Cybernetics",
+      "originator": "Heinz von Foerster"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 138,
+      "mapConcept": "2nd Order Cybernetics",
+      "originator": "Debora Hammond"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 139,
+      "mapConcept": "2nd Order Cybernetics",
+      "originator": "Jay Forrester"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 143,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Niklas Luhmann"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 144,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Walter Buckley"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 145,
+      "mapConcept": "Social Systems Theory",
+      "originator": "J.B. Ruhl"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 146,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Kenneth Bailey"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 147,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Riane Eisler"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 148,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Hans van der Zouwen"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 149,
+      "mapConcept": "Socio-Cybernetics",
+      "originator": "Francisco Parra-Luna"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 150,
+      "mapConcept": "Socio-Cybernetics",
+      "originator": "Felix Geyer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 151,
+      "mapConcept": "Socio-Cybernetics",
+      "originator": "Katherine Hayles"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 152,
+      "mapConcept": "Socio-Cybernetics",
+      "originator": "Margaret Archer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 153,
+      "mapConcept": "Philosophy of Complexity",
+      "originator": "Edgar Morin"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 154,
+      "mapConcept": "Philosophy of Complexity",
+      "originator": "Manuel DeLanda"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 155,
+      "mapConcept": "Philosophy of Complexity",
+      "originator": "Ervin László"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 156,
+      "mapConcept": "Philosophy of Complexity",
+      "originator": "Bruno Latour"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 164,
+      "mapConcept": "E-Science",
+      "originator": "John Taylor"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 168,
+      "mapConcept": "Big Data / Data Science",
+      "originator": "Michael Stonebraker"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 169,
+      "mapConcept": "Big Data / Data Science",
+      "originator": "Anil K. Maheshwari"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 170,
+      "mapConcept": "Visual Complexity",
+      "originator": "Tomás Saraceno"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 171,
+      "mapConcept": "Visual Complexity",
+      "originator": "Chiharu Shiota"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 172,
+      "mapConcept": "Visual Complexity",
+      "originator": "Sarah Sze"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 173,
+      "mapConcept": "Visual Complexity",
+      "originator": "Matthew Ritchie"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 174,
+      "mapConcept": "Complexity Political Science",
+      "originator": "David Easton"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 175,
+      "mapConcept": "Complexity Policy",
+      "originator": "Scott Page"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 176,
+      "mapConcept": "Complexity Policy",
+      "originator": "Robert Geyer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 177,
+      "mapConcept": "Complexity Policy",
+      "originator": "Graham Room"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 178,
+      "mapConcept": "Complexity Policy",
+      "originator": "Michael Wolfson"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 179,
+      "mapConcept": "Complexity Policy",
+      "originator": "Eve Mitleton-Kelly"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 180,
+      "mapConcept": "Complexity Policy",
+      "originator": "Phil Haynes"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 181,
+      "mapConcept": "Complexity Policy",
+      "originator": "Peter Barbrook-Johnson"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 190,
+      "mapConcept": "Semiotics / Linguistics",
+      "originator": "Robert Hodge"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 191,
+      "mapConcept": "Semiotics / Linguistics",
+      "originator": "Noam Chomsky"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 212,
+      "mapConcept": "Data Mining",
+      "originator": "William S. Cleveland"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 213,
+      "mapConcept": "Data Mining",
+      "originator": "Nathalie Vialaneix"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 214,
+      "mapConcept": "Data Mining",
+      "originator": "Valeria Krzhizhanovskaya"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 215,
+      "mapConcept": "Data Mining",
+      "originator": "Gregory Piatetsky-Shapiro"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 216,
+      "mapConcept": "Data Mining",
+      "originator": "Melanie Mitchell"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 225,
+      "mapConcept": "Case-Based Complexity",
+      "originator": "David Byrne"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 226,
+      "mapConcept": "Case-Based Complexity",
+      "originator": "Charles Ragin"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 227,
+      "mapConcept": "Qualitative Complexity",
+      "originator": "Lasse Gerrits"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 228,
+      "mapConcept": "Qualitative Complexity",
+      "originator": "Sofia Pagliarin"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 229,
+      "mapConcept": "Qualitative Complexity",
+      "originator": "Brian Castellani"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 230,
+      "mapConcept": "Qualitative Complexity",
+      "originator": "Wendy Dyer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 231,
+      "mapConcept": "Interdisciplinary Methods",
+      "originator": "Malcolm Williams"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 232,
+      "mapConcept": "Interdisciplinary Methods",
+      "originator": "Rajeev Rajaram"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 233,
+      "mapConcept": "Interdisciplinary Methods",
+      "originator": "Celia Lury"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 234,
+      "mapConcept": "Interdisciplinary Methods",
+      "originator": "Emma Uprichard"
+    }
+  ],
+  "ambiguousResearcherMatches": [
+    {
+      "names": [
+        "Charles Bennett",
+        "Charles H. Bennett"
+      ],
+      "ids": [
+        "person-charles-bennett",
+        "person-charles-h-bennett"
+      ],
+      "reason": "one name's tokens are a subset of the other's (same surname); kept as separate records",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 28
+        },
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 198
+        }
+      ]
+    },
+    {
+      "names": [
+        "J. Doyne Farmer",
+        "Doyne Farmer"
+      ],
+      "ids": [
+        "person-j-doyne-farmer",
+        "person-doyne-farmer"
+      ],
+      "reason": "one name's tokens are a subset of the other's (same surname); kept as separate records",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 86
+        },
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 17
+        }
+      ]
+    }
+  ],
+  "exactNameMergesAcrossSheets": [
+    {
+      "name": "Yaneer Bar-Yam",
+      "id": "person-yaneer-bar-yam",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 13
+        },
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 25
+        }
+      ]
+    },
+    {
+      "name": "Uri Alon",
+      "id": "person-uri-alon",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 50
+        },
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 67
+        }
+      ]
+    }
+  ],
+  "staleFormulaValues": [],
+  "invalidExternalUrls": {
+    "malformed": [],
+    "networkCheck": {
+      "missing": 273,
+      "ok": 41,
+      "redirect": 104,
+      "disambiguation": 9
+    },
+    "unresolvedOnWikipedia": [
+      {
+        "url": "https://en.wikipedia.org/wiki/AI_for_Complexity_Science",
+        "status": "missing",
+        "concepts": [
+          "AI for Complexity Science"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Active_Matter",
+        "status": "missing",
+        "concepts": [
+          "Active Matter"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Adaptive_Cycle",
+        "status": "missing",
+        "concepts": [
+          "Adaptive Cycle"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Adaptive_Governance",
+        "status": "missing",
+        "concepts": [
+          "Adaptive Governance"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Adaptive_Landscapes",
+        "status": "missing",
+        "concepts": [
+          "Adaptive Landscapes"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Adaptive_Markets",
+        "status": "missing",
+        "concepts": [
+          "Adaptive Markets"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Adaptive_Radiation",
+        "status": "missing",
+        "concepts": [
+          "Adaptive Radiation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Agent-Based_Economics",
+        "status": "missing",
+        "concepts": [
+          "Agent-Based Economics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Agent-Based_Modeling",
+        "status": "missing",
+        "concepts": [
+          "Agent-Based Modeling"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Algorithmic_Chemistry",
+        "status": "missing",
+        "concepts": [
+          "Algorithmic Chemistry"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Algorithmic_complexity",
+        "status": "disambiguation",
+        "concepts": [
+          "Algorithmic Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ant_Colonies",
+        "status": "missing",
+        "concepts": [
+          "Ant Colonies"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Assembly_Theory",
+        "status": "missing",
+        "concepts": [
+          "Assembly Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Atmospheric_Systems",
+        "status": "missing",
+        "concepts": [
+          "Atmospheric Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Autocatalytic_Organization",
+        "status": "missing",
+        "concepts": [
+          "Autocatalytic Organization"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Banking_Networks",
+        "status": "missing",
+        "concepts": [
+          "Banking Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Basal_Cognition",
+        "status": "missing",
+        "concepts": [
+          "Basal Cognition"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bee_Colonies",
+        "status": "missing",
+        "concepts": [
+          "Bee Colonies"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Biodiversity_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Biodiversity Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Bird_Flocking",
+        "status": "missing",
+        "concepts": [
+          "Bird Flocking"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Black_Swan_Events",
+        "status": "missing",
+        "concepts": [
+          "Black Swan Events"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Brain_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Brain Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Catastrophe_Theory",
+        "status": "missing",
+        "concepts": [
+          "Catastrophe Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Catastrophic_Risk",
+        "status": "missing",
+        "concepts": [
+          "Catastrophic Risk"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Causal_Emergence",
+        "status": "missing",
+        "concepts": [
+          "Causal Emergence"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Causal_States",
+        "status": "missing",
+        "concepts": [
+          "Causal States"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chaos_Control",
+        "status": "disambiguation",
+        "concepts": [
+          "Chaos Control"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cities_as_Complex_Systems",
+        "status": "missing",
+        "concepts": [
+          "Cities as Complex Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Civil_Wars",
+        "status": "disambiguation",
+        "concepts": [
+          "Civil Wars"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Climate_Systems",
+        "status": "missing",
+        "concepts": [
+          "Climate Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Coalition_Formation",
+        "status": "missing",
+        "concepts": [
+          "Coalition Formation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cognitive_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Cognitive Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Collective_Behavior",
+        "status": "missing",
+        "concepts": [
+          "Collective Behavior"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Collective_Computation",
+        "status": "missing",
+        "concepts": [
+          "Collective Computation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Collective_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Collective Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Collective_Information_Processing",
+        "status": "missing",
+        "concepts": [
+          "Collective Information Processing"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Commons_Governance",
+        "status": "missing",
+        "concepts": [
+          "Commons Governance"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Communications_Networks",
+        "status": "missing",
+        "concepts": [
+          "Communications Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Community_Detection",
+        "status": "missing",
+        "concepts": [
+          "Community Detection"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Complex_Adaptive_AI",
+        "status": "missing",
+        "concepts": [
+          "Complex Adaptive AI"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Complex_Adaptive_Systems",
+        "status": "missing",
+        "concepts": [
+          "Complex Adaptive Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Complex_Contagion",
+        "status": "missing",
+        "concepts": [
+          "Complex Contagion"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Complex_Network_Learning",
+        "status": "missing",
+        "concepts": [
+          "Complex Network Learning"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Complex_Systems_Simulation",
+        "status": "missing",
+        "concepts": [
+          "Complex Systems Simulation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Complexity_Economics",
+        "status": "missing",
+        "concepts": [
+          "Complexity Economics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Complexity_Metrics",
+        "status": "missing",
+        "concepts": [
+          "Complexity Metrics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Complexity_theory",
+        "status": "disambiguation",
+        "concepts": [
+          "Complexity Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Computational_Irreducibility",
+        "status": "missing",
+        "concepts": [
+          "Computational Irreducibility"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Computational_Topology",
+        "status": "missing",
+        "concepts": [
+          "Computational Topology"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Conflict_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Conflict Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Conflict_Networks",
+        "status": "missing",
+        "concepts": [
+          "Conflict Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Conflict_Systems",
+        "status": "missing",
+        "concepts": [
+          "Conflict Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Contagion_Models",
+        "status": "missing",
+        "concepts": [
+          "Contagion Models"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Continuous_Automata",
+        "status": "missing",
+        "concepts": [
+          "Continuous Automata"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Convergent_Cross_Mapping",
+        "status": "missing",
+        "concepts": [
+          "Convergent Cross Mapping"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Coupled_Systems",
+        "status": "missing",
+        "concepts": [
+          "Coupled Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Critical_Infrastructure",
+        "status": "missing",
+        "concepts": [
+          "Critical Infrastructure"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Critical_Phenomena",
+        "status": "missing",
+        "concepts": [
+          "Critical Phenomena"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Critical_Transitions",
+        "status": "missing",
+        "concepts": [
+          "Critical Transitions"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Criticality",
+        "status": "disambiguation",
+        "concepts": [
+          "Criticality"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Criticality_in_the_Brain",
+        "status": "missing",
+        "concepts": [
+          "Criticality in the Brain"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Cross-Sector_Dependencies",
+        "status": "missing",
+        "concepts": [
+          "Cross-Sector Dependencies"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Decision_Systems",
+        "status": "missing",
+        "concepts": [
+          "Decision Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Defense_and_Security_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Defense and Security Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Delay_Embedding",
+        "status": "missing",
+        "concepts": [
+          "Delay Embedding"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Deterministic_Chaos",
+        "status": "missing",
+        "concepts": [
+          "Deterministic Chaos"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Developmental_Systems",
+        "status": "missing",
+        "concepts": [
+          "Developmental Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Diffusion_Processes",
+        "status": "missing",
+        "concepts": [
+          "Diffusion Processes"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Digital_Organisms",
+        "status": "missing",
+        "concepts": [
+          "Digital Organisms"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Digital_Trace_Analysis",
+        "status": "missing",
+        "concepts": [
+          "Digital Trace Analysis"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Directed_Graphs",
+        "status": "missing",
+        "concepts": [
+          "Directed Graphs"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Disaster_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Disaster Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Disease_Spread",
+        "status": "missing",
+        "concepts": [
+          "Disease Spread"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dissipative_Structures",
+        "status": "missing",
+        "concepts": [
+          "Dissipative Structures"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Distributed_Coordination",
+        "status": "missing",
+        "concepts": [
+          "Distributed Coordination"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Distributed_Decision_Systems",
+        "status": "missing",
+        "concepts": [
+          "Distributed Decision Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Downward_Causation",
+        "status": "missing",
+        "concepts": [
+          "Downward Causation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Drift_into_Failure",
+        "status": "missing",
+        "concepts": [
+          "Drift into Failure"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Dynamic_Graph_Learning",
+        "status": "missing",
+        "concepts": [
+          "Dynamic Graph Learning"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Early_Warning_Signals",
+        "status": "missing",
+        "concepts": [
+          "Early Warning Signals"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Economic_Networks",
+        "status": "missing",
+        "concepts": [
+          "Economic Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Economic_Simulations",
+        "status": "missing",
+        "concepts": [
+          "Economic Simulations"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ecosystem_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Ecosystem Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ecosystem_Networks",
+        "status": "missing",
+        "concepts": [
+          "Ecosystem Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/El_Farol_Bar_Problem",
+        "status": "missing",
+        "concepts": [
+          "El Farol Bar Problem"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Elementary_Automata",
+        "status": "missing",
+        "concepts": [
+          "Elementary Automata"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Emergence_Theory",
+        "status": "missing",
+        "concepts": [
+          "Emergence Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Emergence_in_AI",
+        "status": "missing",
+        "concepts": [
+          "Emergence in AI"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Emergent_AI_Systems",
+        "status": "missing",
+        "concepts": [
+          "Emergent AI Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Emergent_Behaviors",
+        "status": "missing",
+        "concepts": [
+          "Emergent Behaviors"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Energy_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Energy Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Energy_Markets",
+        "status": "missing",
+        "concepts": [
+          "Energy Markets"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Energy_Systems",
+        "status": "missing",
+        "concepts": [
+          "Energy Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Entropy_Measures",
+        "status": "missing",
+        "concepts": [
+          "Entropy Measures"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Epidemic_Spreading",
+        "status": "missing",
+        "concepts": [
+          "Epidemic Spreading"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Error_Threshold",
+        "status": "missing",
+        "concepts": [
+          "Error Threshold"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Error_and_Attack_Tolerance",
+        "status": "missing",
+        "concepts": [
+          "Error and Attack Tolerance"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Evolutionary_AI",
+        "status": "missing",
+        "concepts": [
+          "Evolutionary AI"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Evolutionary_Worlds",
+        "status": "missing",
+        "concepts": [
+          "Evolutionary Worlds"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Exploration_vs_Exploitation",
+        "status": "missing",
+        "concepts": [
+          "Exploration vs Exploitation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Feedback_Loops",
+        "status": "missing",
+        "concepts": [
+          "Feedback Loops"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Financial_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Financial Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Financial_Networks",
+        "status": "missing",
+        "concepts": [
+          "Financial Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Financial_Systems",
+        "status": "missing",
+        "concepts": [
+          "Financial Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Food_Webs",
+        "status": "missing",
+        "concepts": [
+          "Food Webs"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fractal_Dimensions",
+        "status": "missing",
+        "concepts": [
+          "Fractal Dimensions"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Fractal_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Fractal Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Free_Energy_Principle",
+        "status": "missing",
+        "concepts": [
+          "Free Energy Principle"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Friendship_Paradox",
+        "status": "missing",
+        "concepts": [
+          "Friendship Paradox"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Gene_Regulatory_Networks",
+        "status": "missing",
+        "concepts": [
+          "Gene Regulatory Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Geopolitical_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Geopolitical Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Global_Systems",
+        "status": "missing",
+        "concepts": [
+          "Global Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Global_Trade_Systems",
+        "status": "missing",
+        "concepts": [
+          "Global Trade Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Good_Regulator_Theorem",
+        "status": "missing",
+        "concepts": [
+          "Good Regulator Theorem"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Governance_Systems",
+        "status": "missing",
+        "concepts": [
+          "Governance Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Graph_Theory_Foundations",
+        "status": "missing",
+        "concepts": [
+          "Graph Theory Foundations"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Health_Networks",
+        "status": "missing",
+        "concepts": [
+          "Health Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Healthcare_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Healthcare Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Heavy-Tailed_Distributions",
+        "status": "missing",
+        "concepts": [
+          "Heavy-Tailed Distributions"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hierarchical_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Hierarchical Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hierarchy_Theory",
+        "status": "missing",
+        "concepts": [
+          "Hierarchy Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/High-Reliability_Organizations",
+        "status": "missing",
+        "concepts": [
+          "High-Reliability Organizations"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Higher-Order_Networks",
+        "status": "missing",
+        "concepts": [
+          "Higher-Order Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Highly_Optimized_Tolerance",
+        "status": "missing",
+        "concepts": [
+          "Highly Optimized Tolerance"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Holarchies",
+        "status": "missing",
+        "concepts": [
+          "Holarchies"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hopfield_Networks",
+        "status": "missing",
+        "concepts": [
+          "Hopfield Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/How_Complex_Systems_Fail",
+        "status": "missing",
+        "concepts": [
+          "How Complex Systems Fail"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Human-AI_Systems",
+        "status": "missing",
+        "concepts": [
+          "Human-AI Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Human_Collective_Intelligence",
+        "status": "missing",
+        "concepts": [
+          "Human Collective Intelligence"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Human_Mobility",
+        "status": "missing",
+        "concepts": [
+          "Human Mobility"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hybrid_Intelligence",
+        "status": "missing",
+        "concepts": [
+          "Hybrid Intelligence"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hybrid_Models",
+        "status": "missing",
+        "concepts": [
+          "Hybrid Models"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Hypercycles",
+        "status": "missing",
+        "concepts": [
+          "Hypercycles"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Increasing_Returns",
+        "status": "missing",
+        "concepts": [
+          "Increasing Returns"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Indirect_Reciprocity",
+        "status": "missing",
+        "concepts": [
+          "Indirect Reciprocity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Individual_Agents",
+        "status": "missing",
+        "concepts": [
+          "Individual Agents"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Information_Bottleneck",
+        "status": "missing",
+        "concepts": [
+          "Information Bottleneck"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Information_Cascades",
+        "status": "missing",
+        "concepts": [
+          "Information Cascades"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Information_Diffusion",
+        "status": "missing",
+        "concepts": [
+          "Information Diffusion"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Information_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Information Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Information_Flow",
+        "status": "missing",
+        "concepts": [
+          "Information Flow"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Information_Networks",
+        "status": "missing",
+        "concepts": [
+          "Information Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Information_Propagation",
+        "status": "missing",
+        "concepts": [
+          "Information Propagation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Infrastructure_Coupling",
+        "status": "missing",
+        "concepts": [
+          "Infrastructure Coupling"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Infrastructure_Networks",
+        "status": "missing",
+        "concepts": [
+          "Infrastructure Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Infrastructure_Resilience",
+        "status": "missing",
+        "concepts": [
+          "Infrastructure Resilience"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Innovation_Networks",
+        "status": "missing",
+        "concepts": [
+          "Innovation Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Innovation_Systems",
+        "status": "missing",
+        "concepts": [
+          "Innovation Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Institutional_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Institutional Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Interdependent_Systems",
+        "status": "missing",
+        "concepts": [
+          "Interdependent Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/International_Conflict",
+        "status": "missing",
+        "concepts": [
+          "International Conflict"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Intervention_Theory",
+        "status": "missing",
+        "concepts": [
+          "Intervention Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Knowledge_Graphs",
+        "status": "missing",
+        "concepts": [
+          "Knowledge Graphs"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Knowledge_Networks",
+        "status": "missing",
+        "concepts": [
+          "Knowledge Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Knowledge_Systems",
+        "status": "missing",
+        "concepts": [
+          "Knowledge Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Koopman_Operator_Theory",
+        "status": "missing",
+        "concepts": [
+          "Koopman Operator Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Language_Evolution",
+        "status": "missing",
+        "concepts": [
+          "Language Evolution"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Large-Scale_Simulation",
+        "status": "missing",
+        "concepts": [
+          "Large-Scale Simulation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Learning_Organization",
+        "status": "missing",
+        "concepts": [
+          "Learning Organization"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Learning_Systems",
+        "status": "missing",
+        "concepts": [
+          "Learning Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Leverage_Points",
+        "status": "missing",
+        "concepts": [
+          "Leverage Points"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Logical_Depth",
+        "status": "missing",
+        "concepts": [
+          "Logical Depth"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Logistics_Networks",
+        "status": "missing",
+        "concepts": [
+          "Logistics Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Logistics_Systems",
+        "status": "missing",
+        "concepts": [
+          "Logistics Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Lyapunov_Exponents",
+        "status": "missing",
+        "concepts": [
+          "Lyapunov Exponents"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Major_Transitions_in_Evolution",
+        "status": "missing",
+        "concepts": [
+          "Major Transitions in Evolution"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Management_Cybernetics",
+        "status": "missing",
+        "concepts": [
+          "Management Cybernetics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Manufacturing_Ecosystems",
+        "status": "missing",
+        "concepts": [
+          "Manufacturing Ecosystems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Market_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Market Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Market_Stability",
+        "status": "missing",
+        "concepts": [
+          "Market Stability"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Maximum_Entropy_Principle",
+        "status": "missing",
+        "concepts": [
+          "Maximum Entropy Principle"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Meme_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Meme Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Memory_Systems",
+        "status": "missing",
+        "concepts": [
+          "Memory Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Metabolic_Networks",
+        "status": "missing",
+        "concepts": [
+          "Metabolic Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Microbial_Systems",
+        "status": "missing",
+        "concepts": [
+          "Microbial Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Migration_to_the_Boundary",
+        "status": "missing",
+        "concepts": [
+          "Migration to the Boundary"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Minimum_Description_Length",
+        "status": "missing",
+        "concepts": [
+          "Minimum Description Length"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Mobility_Networks",
+        "status": "missing",
+        "concepts": [
+          "Mobility Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Multi-Agent_AI",
+        "status": "missing",
+        "concepts": [
+          "Multi-Agent AI"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Multi-Agent_Emergence",
+        "status": "missing",
+        "concepts": [
+          "Multi-Agent Emergence"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Multi-Agent_Systems",
+        "status": "missing",
+        "concepts": [
+          "Multi-Agent Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Multi-Level_Emergence",
+        "status": "missing",
+        "concepts": [
+          "Multi-Level Emergence"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Multi-Scale_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Multi-Scale Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Multi-Scale_Systems",
+        "status": "missing",
+        "concepts": [
+          "Multi-Scale Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Multiplex_Networks",
+        "status": "missing",
+        "concepts": [
+          "Multiplex Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/NK_Fitness_Landscapes",
+        "status": "missing",
+        "concepts": [
+          "NK Fitness Landscapes"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Nested_Systems",
+        "status": "missing",
+        "concepts": [
+          "Nested Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Network_Control",
+        "status": "missing",
+        "concepts": [
+          "Network Control"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Network_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Network Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Network_Formation",
+        "status": "missing",
+        "concepts": [
+          "Network Formation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Network_Mathematics",
+        "status": "missing",
+        "concepts": [
+          "Network Mathematics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Network_Motifs",
+        "status": "missing",
+        "concepts": [
+          "Network Motifs"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Neural_Cellular_Automata",
+        "status": "missing",
+        "concepts": [
+          "Neural Cellular Automata"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Neural_Scaling_Laws",
+        "status": "missing",
+        "concepts": [
+          "Neural Scaling Laws"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Neutral_Networks",
+        "status": "missing",
+        "concepts": [
+          "Neutral Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Neutral_Theory_of_Biodiversity",
+        "status": "missing",
+        "concepts": [
+          "Neutral Theory of Biodiversity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Niche_Construction",
+        "status": "missing",
+        "concepts": [
+          "Niche Construction"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Non-Equilibrium_Thermodynamics",
+        "status": "missing",
+        "concepts": [
+          "Non-Equilibrium Thermodynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Norm_Formation",
+        "status": "missing",
+        "concepts": [
+          "Norm Formation"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ocean_Systems",
+        "status": "missing",
+        "concepts": [
+          "Ocean Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Opinion_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Opinion Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Organizational_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Organizational Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Organizational_Networks",
+        "status": "missing",
+        "concepts": [
+          "Organizational Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Oscillator_Networks",
+        "status": "missing",
+        "concepts": [
+          "Oscillator Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Panarchy",
+        "status": "disambiguation",
+        "concepts": [
+          "Panarchy"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Path_Dependence",
+        "status": "missing",
+        "concepts": [
+          "Path Dependence"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Persistent_Homology",
+        "status": "missing",
+        "concepts": [
+          "Persistent Homology"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Political_Networks",
+        "status": "missing",
+        "concepts": [
+          "Political Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Polycentric_Governance",
+        "status": "missing",
+        "concepts": [
+          "Polycentric Governance"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Population_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Population Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Power_Grids",
+        "status": "missing",
+        "concepts": [
+          "Power Grids"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Power_Laws",
+        "status": "missing",
+        "concepts": [
+          "Power Laws"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Power_Structures",
+        "status": "missing",
+        "concepts": [
+          "Power Structures"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Predictive_Information",
+        "status": "missing",
+        "concepts": [
+          "Predictive Information"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Preferential_Attachment",
+        "status": "missing",
+        "concepts": [
+          "Preferential Attachment"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Probabilistic_Automata",
+        "status": "missing",
+        "concepts": [
+          "Probabilistic Automata"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Product_Space_Analysis",
+        "status": "missing",
+        "concepts": [
+          "Product Space Analysis"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Random_Graphs",
+        "status": "missing",
+        "concepts": [
+          "Random Graphs"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Random_Network_Theory",
+        "status": "missing",
+        "concepts": [
+          "Random Network Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Random_Processes",
+        "status": "missing",
+        "concepts": [
+          "Random Processes"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Recovery_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Recovery Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Recovery_Systems",
+        "status": "missing",
+        "concepts": [
+          "Recovery Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Renewable_Integration",
+        "status": "missing",
+        "concepts": [
+          "Renewable Integration"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Renormalization_Group",
+        "status": "missing",
+        "concepts": [
+          "Renormalization Group"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Reservoir_Computing",
+        "status": "missing",
+        "concepts": [
+          "Reservoir Computing"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Resilience",
+        "status": "disambiguation",
+        "concepts": [
+          "Resilience"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Resilience_Engineering",
+        "status": "missing",
+        "concepts": [
+          "Resilience Engineering"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Reversible_Computing",
+        "status": "missing",
+        "concepts": [
+          "Reversible Computing"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Risk_Systems",
+        "status": "missing",
+        "concepts": [
+          "Risk Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Robust_Yet_Fragile",
+        "status": "missing",
+        "concepts": [
+          "Robust Yet Fragile"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Rule_110_Universality",
+        "status": "missing",
+        "concepts": [
+          "Rule 110 Universality"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/STAMP",
+        "status": "missing",
+        "concepts": [
+          "STAMP"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Safety-II",
+        "status": "missing",
+        "concepts": [
+          "Safety-II"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Scaling_Laws",
+        "status": "missing",
+        "concepts": [
+          "Scaling Laws"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Science_of_Science",
+        "status": "missing",
+        "concepts": [
+          "Science of Science"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Scientific_Collaboration",
+        "status": "missing",
+        "concepts": [
+          "Scientific Collaboration"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Scientific_Discovery",
+        "status": "missing",
+        "concepts": [
+          "Scientific Discovery"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Second-Order_Cybernetics",
+        "status": "missing",
+        "concepts": [
+          "Second-Order Cybernetics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Security_Networks",
+        "status": "missing",
+        "concepts": [
+          "Security Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Self-Improving_Systems",
+        "status": "missing",
+        "concepts": [
+          "Self-Improving Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Self-Organizing_AI",
+        "status": "missing",
+        "concepts": [
+          "Self-Organizing AI"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Shannon_Information",
+        "status": "missing",
+        "concepts": [
+          "Shannon Information"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Small_World_Networks",
+        "status": "missing",
+        "concepts": [
+          "Small World Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Development_Index",
+        "status": "missing",
+        "concepts": [
+          "Social Development Index"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Diffusion",
+        "status": "missing",
+        "concepts": [
+          "Social Diffusion"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Social_Simulations",
+        "status": "missing",
+        "concepts": [
+          "Social Simulations"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Socio-Ecological_Systems",
+        "status": "missing",
+        "concepts": [
+          "Socio-Ecological Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Sparse_Identification_of_Nonlinear_Dynamics",
+        "status": "missing",
+        "concepts": [
+          "Sparse Identification of Nonlinear Dynamics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Spin_Glasses",
+        "status": "missing",
+        "concepts": [
+          "Spin Glasses"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Spontaneous_Order",
+        "status": "missing",
+        "concepts": [
+          "Spontaneous Order"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Stability_Theory",
+        "status": "missing",
+        "concepts": [
+          "Stability Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Statistical_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Statistical Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Statistical_Physics_of_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Statistical Physics of Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Stochastic_Block_Models",
+        "status": "missing",
+        "concepts": [
+          "Stochastic Block Models"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Strategic_Networks",
+        "status": "missing",
+        "concepts": [
+          "Strategic Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Strong_Emergence",
+        "status": "missing",
+        "concepts": [
+          "Strong Emergence"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Structural_Holes",
+        "status": "missing",
+        "concepts": [
+          "Structural Holes"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Supply_Chain_Complexity",
+        "status": "missing",
+        "concepts": [
+          "Supply Chain Complexity"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Supply_Chains",
+        "status": "missing",
+        "concepts": [
+          "Supply Chains"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/System_Resilience",
+        "status": "missing",
+        "concepts": [
+          "System Resilience"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/System_Robustness",
+        "status": "missing",
+        "concepts": [
+          "System Robustness"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Systemic_Risk",
+        "status": "missing",
+        "concepts": [
+          "Systemic Risk"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Team_Cognition",
+        "status": "missing",
+        "concepts": [
+          "Team Cognition"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Temporal_Networks",
+        "status": "missing",
+        "concepts": [
+          "Temporal Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Thermodynamic_Depth",
+        "status": "missing",
+        "concepts": [
+          "Thermodynamic Depth"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Threshold_Models",
+        "status": "missing",
+        "concepts": [
+          "Threshold Models"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Tipping_Elements",
+        "status": "missing",
+        "concepts": [
+          "Tipping Elements"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Trade_Networks",
+        "status": "missing",
+        "concepts": [
+          "Trade Networks"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Traffic_Flow",
+        "status": "missing",
+        "concepts": [
+          "Traffic Flow"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Transformability",
+        "status": "missing",
+        "concepts": [
+          "Transformability"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Transportation_Systems",
+        "status": "missing",
+        "concepts": [
+          "Transportation Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Ultrastability",
+        "status": "missing",
+        "concepts": [
+          "Ultrastability"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Undecidability",
+        "status": "disambiguation",
+        "concepts": [
+          "Undecidability"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Universality",
+        "status": "disambiguation",
+        "concepts": [
+          "Universality"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Urban_Analytics",
+        "status": "missing",
+        "concepts": [
+          "Urban Analytics"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Urban_Growth",
+        "status": "missing",
+        "concepts": [
+          "Urban Growth"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Viable_Systems_Theory",
+        "status": "missing",
+        "concepts": [
+          "Viable Systems Theory"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Water_Systems",
+        "status": "missing",
+        "concepts": [
+          "Water Systems"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Weak_Emergence",
+        "status": "missing",
+        "concepts": [
+          "Weak Emergence"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wealth_Distributions",
+        "status": "missing",
+        "concepts": [
+          "Wealth Distributions"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Weighted_Graphs",
+        "status": "missing",
+        "concepts": [
+          "Weighted Graphs"
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Wicked_Problems",
+        "status": "missing",
+        "concepts": [
+          "Wicked Problems"
+        ]
+      }
+    ]
+  },
+  "graph": {
+    "stats": {
+      "nodes": 2132,
+      "edges": 2529,
+      "nodesByType": {
+        "domain": 26,
+        "track": 5,
+        "concept": 427,
+        "reference": 771,
+        "researcher": 344,
+        "contribution": 233,
+        "originator": 326
+      },
+      "edgesByType": {
+        "BELONGS_TO": 442,
+        "HAS_REFERENCE": 771,
+        "ASSOCIATED_WITH": 391,
+        "BELONGS_TO_TRACK": 233,
+        "CONTRIBUTED_TO": 232,
+        "HAS_HISTORICAL_CONTRIBUTION": 134,
+        "HAS_ORIGINATOR_RECORD": 326
+      },
+      "edgesByVerification": {
+        "direct-workbook": 2271,
+        "inferred": 258
+      },
+      "isolatedNodes": 0
+    },
+    "integrityViolations": []
+  }
+}

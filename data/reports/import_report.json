@@ -1,0 +1,1042 @@
+{
+  "counts": {
+    "conceptEntries": 442,
+    "distinctConcepts": 427,
+    "domains": 26,
+    "historicalContributions": 233,
+    "researcherProfiles": 115,
+    "mapOnlyFigures": 229,
+    "peopleRecordsTotal": 344,
+    "originatorRecords": 326,
+    "tracks": 5,
+    "eras": 7,
+    "conceptsWithMultipleEntries": 14,
+    "conceptsWithHistoricalContributions": 40,
+    "conceptsWithOriginatorRecords": 326,
+    "historyRowsWithoutMatchingConcept": 99,
+    "formulaGeneratedConceptUrls": 304
+  },
+  "duplicateConceptNames": [
+    {
+      "name": "Statistical Complexity",
+      "conceptId": "concept-statistical-complexity",
+      "entries": [
+        {
+          "row": 8,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 100,
+          "worksheet": "Sheet1",
+          "domainId": "domain-information-and-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Self-Organization",
+      "conceptId": "concept-self-organization",
+      "entries": [
+        {
+          "row": 14,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 49,
+          "worksheet": "Sheet1",
+          "domainId": "domain-dynamical-systems-and-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Pattern Formation",
+      "conceptId": "concept-pattern-formation",
+      "entries": [
+        {
+          "row": 16,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 135,
+          "worksheet": "Sheet1",
+          "domainId": "domain-biological-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Adaptation",
+      "conceptId": "concept-adaptation",
+      "entries": [
+        {
+          "row": 19,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 46,
+          "worksheet": "Sheet1",
+          "domainId": "domain-dynamical-systems-and-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Coevolution",
+      "conceptId": "concept-coevolution",
+      "entries": [
+        {
+          "row": 22,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 140,
+          "worksheet": "Sheet1",
+          "domainId": "domain-biological-complexity"
+        },
+        {
+          "row": 342,
+          "worksheet": "Sheet1",
+          "domainId": "domain-grand-unified-complexity-science"
+        }
+      ]
+    },
+    {
+      "name": "Learning Systems",
+      "conceptId": "concept-learning-systems",
+      "entries": [
+        {
+          "row": 23,
+          "worksheet": "Sheet1",
+          "domainId": "domain-foundations-of-complex-systems"
+        },
+        {
+          "row": 276,
+          "worksheet": "Sheet1",
+          "domainId": "domain-cognitive-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Evolution",
+      "conceptId": "concept-evolution",
+      "entries": [
+        {
+          "row": 47,
+          "worksheet": "Sheet1",
+          "domainId": "domain-dynamical-systems-and-complexity"
+        },
+        {
+          "row": 336,
+          "worksheet": "Sheet1",
+          "domainId": "domain-grand-unified-complexity-science"
+        }
+      ]
+    },
+    {
+      "name": "Learning",
+      "conceptId": "concept-learning",
+      "entries": [
+        {
+          "row": 48,
+          "worksheet": "Sheet1",
+          "domainId": "domain-dynamical-systems-and-complexity"
+        },
+        {
+          "row": 337,
+          "worksheet": "Sheet1",
+          "domainId": "domain-grand-unified-complexity-science"
+        }
+      ]
+    },
+    {
+      "name": "Swarm Intelligence",
+      "conceptId": "concept-swarm-intelligence",
+      "entries": [
+        {
+          "row": 102,
+          "worksheet": "Sheet1",
+          "domainId": "domain-information-and-complexity"
+        },
+        {
+          "row": 214,
+          "worksheet": "Sheet1",
+          "domainId": "domain-collective-intelligence"
+        }
+      ]
+    },
+    {
+      "name": "Collective Behavior",
+      "conceptId": "concept-collective-behavior",
+      "entries": [
+        {
+          "row": 148,
+          "worksheet": "Sheet1",
+          "domainId": "domain-biological-complexity"
+        },
+        {
+          "row": 158,
+          "worksheet": "Sheet1",
+          "domainId": "domain-social-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Governance Systems",
+      "conceptId": "concept-governance-systems",
+      "entries": [
+        {
+          "row": 173,
+          "worksheet": "Sheet1",
+          "domainId": "domain-social-complexity"
+        },
+        {
+          "row": 197,
+          "worksheet": "Sheet1",
+          "domainId": "domain-political-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Transportation Systems",
+      "conceptId": "concept-transportation-systems",
+      "entries": [
+        {
+          "row": 230,
+          "worksheet": "Sheet1",
+          "domainId": "domain-urban-complexity"
+        },
+        {
+          "row": 243,
+          "worksheet": "Sheet1",
+          "domainId": "domain-infrastructure-complexity"
+        }
+      ]
+    },
+    {
+      "name": "Resilience",
+      "conceptId": "concept-resilience",
+      "entries": [
+        {
+          "row": 259,
+          "worksheet": "Sheet1",
+          "domainId": "domain-environmental-complexity"
+        },
+        {
+          "row": 341,
+          "worksheet": "Sheet1",
+          "domainId": "domain-grand-unified-complexity-science"
+        }
+      ]
+    },
+    {
+      "name": "Systemic Risk",
+      "conceptId": "concept-systemic-risk",
+      "entries": [
+        {
+          "row": 269,
+          "worksheet": "Sheet1",
+          "domainId": "domain-resilience-science"
+        },
+        {
+          "row": 328,
+          "worksheet": "Sheet1",
+          "domainId": "domain-complexity-applications"
+        }
+      ]
+    }
+  ],
+  "missingFields": [
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 105,
+      "field": "Originator / key figure",
+      "record": "Systems Dynamics/Evolution"
+    }
+  ],
+  "unmatchedOriginatorRecords": [],
+  "unmatchedHistoricalRecords": [],
+  "historyRowsWithoutMatchingConcept": [
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 2,
+      "mapConcept": "Mathematics of Complexity",
+      "originator": "Henri Poincaré"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 18,
+      "mapConcept": "Fuzzy Logic",
+      "originator": "Lotfi Zadeh"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 19,
+      "mapConcept": "Fuzzy Logic",
+      "originator": "Bart Kosko"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 36,
+      "mapConcept": "Psychology Systems Theory",
+      "originator": "Roger Barker"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 37,
+      "mapConcept": "Psychology Systems Theory",
+      "originator": "Bradford Keeney"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 38,
+      "mapConcept": "Psychology Systems Theory",
+      "originator": "Kurt Lewin"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 39,
+      "mapConcept": "Psychology Systems Theory",
+      "originator": "J. J. Gibson and E. J. Gibson"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 44,
+      "mapConcept": "Complex Living Systems",
+      "originator": "Lynn Margulis"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 45,
+      "mapConcept": "Complex Living Systems",
+      "originator": "Arne Næss"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 46,
+      "mapConcept": "Complex Living Systems",
+      "originator": "James Lovelock"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 47,
+      "mapConcept": "Complex Living Systems",
+      "originator": "James Grier Miller"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 48,
+      "mapConcept": "Complex Living Systems",
+      "originator": "Humberto Maturana"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 56,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Andrzej Nowak"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 57,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Robin Vallacher"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 58,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Denny Borsboom"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 59,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Angélique Cramer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 60,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Han van der Maas"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 61,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Adele Hayes"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 62,
+      "mapConcept": "Complexity and Psychology",
+      "originator": "Wolfgang Tschacher"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 64,
+      "mapConcept": "Computational Biology/Chemistry",
+      "originator": "Robert May"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 65,
+      "mapConcept": "Computational Biology/Chemistry",
+      "originator": "Carlos Castillo-Chavez"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 66,
+      "mapConcept": "Computational Biology/Chemistry",
+      "originator": "Yamir Moreno"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 67,
+      "mapConcept": "Computational Biology/Chemistry",
+      "originator": "Uri Alon"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 68,
+      "mapConcept": "Biosystems Engineering",
+      "originator": "Susan Stepney"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 69,
+      "mapConcept": "Biosystems Engineering",
+      "originator": "Roland Bouffanais"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 70,
+      "mapConcept": "Biosystems Engineering",
+      "originator": "Caterina A. M. La Porta"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 71,
+      "mapConcept": "Biosystems Engineering",
+      "originator": "Pier Luigi Luisi"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 72,
+      "mapConcept": "Education",
+      "originator": "Juniper Lovato"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 73,
+      "mapConcept": "Education",
+      "originator": "Matthijs Koopmans"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 74,
+      "mapConcept": "Education",
+      "originator": "Brent Davis"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 75,
+      "mapConcept": "Education",
+      "originator": "Mark Mason"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 76,
+      "mapConcept": "Education",
+      "originator": "Michelle Jordan"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 81,
+      "mapConcept": "Public Health",
+      "originator": "Megan Patterson"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 82,
+      "mapConcept": "Public Health",
+      "originator": "Karien Stronks"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 83,
+      "mapConcept": "Public Health",
+      "originator": "Naja Hulvej Rod"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 84,
+      "mapConcept": "Public Health",
+      "originator": "Corinna Elsenbroich"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 85,
+      "mapConcept": "Public Health",
+      "originator": "Harry Rutter"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 86,
+      "mapConcept": "Public Health",
+      "originator": "Ana V. Diez Roux"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 94,
+      "mapConcept": "Autopoiesis",
+      "originator": "Francisco Varela"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 96,
+      "mapConcept": "Synergetics",
+      "originator": "Buckminster Fuller"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 97,
+      "mapConcept": "Synergetics",
+      "originator": "Sergei Kurdyumov"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 123,
+      "mapConcept": "Intersectionality",
+      "originator": "Sylvia Walby"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 124,
+      "mapConcept": "Intersectionality",
+      "originator": "Patricia Hill Collins"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 125,
+      "mapConcept": "Intersectionality",
+      "originator": "Leslie McCall"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 126,
+      "mapConcept": "Applied Complexity",
+      "originator": "David Snowden"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 127,
+      "mapConcept": "Applied Complexity",
+      "originator": "Alexandra Penn"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 128,
+      "mapConcept": "Applied Complexity",
+      "originator": "Brenda Zimmerman"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 129,
+      "mapConcept": "Applied Complexity",
+      "originator": "Sharon Zivkovic"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 130,
+      "mapConcept": "Applied Complexity",
+      "originator": "Jac Vennix"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 136,
+      "mapConcept": "2nd Order Cybernetics",
+      "originator": "Francis Heylighen"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 137,
+      "mapConcept": "2nd Order Cybernetics",
+      "originator": "Heinz von Foerster"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 138,
+      "mapConcept": "2nd Order Cybernetics",
+      "originator": "Debora Hammond"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 139,
+      "mapConcept": "2nd Order Cybernetics",
+      "originator": "Jay Forrester"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 143,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Niklas Luhmann"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 144,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Walter Buckley"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 145,
+      "mapConcept": "Social Systems Theory",
+      "originator": "J.B. Ruhl"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 146,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Kenneth Bailey"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 147,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Riane Eisler"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 148,
+      "mapConcept": "Social Systems Theory",
+      "originator": "Hans van der Zouwen"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 149,
+      "mapConcept": "Socio-Cybernetics",
+      "originator": "Francisco Parra-Luna"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 150,
+      "mapConcept": "Socio-Cybernetics",
+      "originator": "Felix Geyer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 151,
+      "mapConcept": "Socio-Cybernetics",
+      "originator": "Katherine Hayles"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 152,
+      "mapConcept": "Socio-Cybernetics",
+      "originator": "Margaret Archer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 153,
+      "mapConcept": "Philosophy of Complexity",
+      "originator": "Edgar Morin"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 154,
+      "mapConcept": "Philosophy of Complexity",
+      "originator": "Manuel DeLanda"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 155,
+      "mapConcept": "Philosophy of Complexity",
+      "originator": "Ervin László"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 156,
+      "mapConcept": "Philosophy of Complexity",
+      "originator": "Bruno Latour"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 164,
+      "mapConcept": "E-Science",
+      "originator": "John Taylor"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 168,
+      "mapConcept": "Big Data / Data Science",
+      "originator": "Michael Stonebraker"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 169,
+      "mapConcept": "Big Data / Data Science",
+      "originator": "Anil K. Maheshwari"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 170,
+      "mapConcept": "Visual Complexity",
+      "originator": "Tomás Saraceno"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 171,
+      "mapConcept": "Visual Complexity",
+      "originator": "Chiharu Shiota"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 172,
+      "mapConcept": "Visual Complexity",
+      "originator": "Sarah Sze"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 173,
+      "mapConcept": "Visual Complexity",
+      "originator": "Matthew Ritchie"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 174,
+      "mapConcept": "Complexity Political Science",
+      "originator": "David Easton"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 175,
+      "mapConcept": "Complexity Policy",
+      "originator": "Scott Page"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 176,
+      "mapConcept": "Complexity Policy",
+      "originator": "Robert Geyer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 177,
+      "mapConcept": "Complexity Policy",
+      "originator": "Graham Room"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 178,
+      "mapConcept": "Complexity Policy",
+      "originator": "Michael Wolfson"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 179,
+      "mapConcept": "Complexity Policy",
+      "originator": "Eve Mitleton-Kelly"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 180,
+      "mapConcept": "Complexity Policy",
+      "originator": "Phil Haynes"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 181,
+      "mapConcept": "Complexity Policy",
+      "originator": "Peter Barbrook-Johnson"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 190,
+      "mapConcept": "Semiotics / Linguistics",
+      "originator": "Robert Hodge"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 191,
+      "mapConcept": "Semiotics / Linguistics",
+      "originator": "Noam Chomsky"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 212,
+      "mapConcept": "Data Mining",
+      "originator": "William S. Cleveland"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 213,
+      "mapConcept": "Data Mining",
+      "originator": "Nathalie Vialaneix"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 214,
+      "mapConcept": "Data Mining",
+      "originator": "Valeria Krzhizhanovskaya"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 215,
+      "mapConcept": "Data Mining",
+      "originator": "Gregory Piatetsky-Shapiro"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 216,
+      "mapConcept": "Data Mining",
+      "originator": "Melanie Mitchell"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 225,
+      "mapConcept": "Case-Based Complexity",
+      "originator": "David Byrne"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 226,
+      "mapConcept": "Case-Based Complexity",
+      "originator": "Charles Ragin"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 227,
+      "mapConcept": "Qualitative Complexity",
+      "originator": "Lasse Gerrits"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 228,
+      "mapConcept": "Qualitative Complexity",
+      "originator": "Sofia Pagliarin"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 229,
+      "mapConcept": "Qualitative Complexity",
+      "originator": "Brian Castellani"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 230,
+      "mapConcept": "Qualitative Complexity",
+      "originator": "Wendy Dyer"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 231,
+      "mapConcept": "Interdisciplinary Methods",
+      "originator": "Malcolm Williams"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 232,
+      "mapConcept": "Interdisciplinary Methods",
+      "originator": "Rajeev Rajaram"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 233,
+      "mapConcept": "Interdisciplinary Methods",
+      "originator": "Celia Lury"
+    },
+    {
+      "workbook": "Complex Systems.xlsx",
+      "worksheet": "Map Originators",
+      "row": 234,
+      "mapConcept": "Interdisciplinary Methods",
+      "originator": "Emma Uprichard"
+    }
+  ],
+  "ambiguousResearcherMatches": [
+    {
+      "names": [
+        "Charles Bennett",
+        "Charles H. Bennett"
+      ],
+      "ids": [
+        "person-charles-bennett",
+        "person-charles-h-bennett"
+      ],
+      "reason": "one name's tokens are a subset of the other's (same surname); kept as separate records",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 28
+        },
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 198
+        }
+      ]
+    },
+    {
+      "names": [
+        "J. Doyne Farmer",
+        "Doyne Farmer"
+      ],
+      "ids": [
+        "person-j-doyne-farmer",
+        "person-doyne-farmer"
+      ],
+      "reason": "one name's tokens are a subset of the other's (same surname); kept as separate records",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 86
+        },
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 17
+        }
+      ]
+    }
+  ],
+  "exactNameMergesAcrossSheets": [
+    {
+      "name": "Yaneer Bar-Yam",
+      "id": "person-yaneer-bar-yam",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 13
+        },
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 25
+        }
+      ]
+    },
+    {
+      "name": "Uri Alon",
+      "id": "person-uri-alon",
+      "method": "exact-name",
+      "provenance": [
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "People",
+          "row": 50
+        },
+        {
+          "workbook": "Complex Systems.xlsx",
+          "worksheet": "Map Originators",
+          "row": 67
+        }
+      ]
+    }
+  ],
+  "staleFormulaValues": [],
+  "skippedRows": []
+}

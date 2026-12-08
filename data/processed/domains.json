@@ -1,0 +1,886 @@
+[
+  {
+    "id": "domain-foundations-of-complex-systems",
+    "slug": "foundations-of-complex-systems",
+    "order": 1,
+    "name": "Foundations of Complex Systems",
+    "sourceLabel": "1. Foundations of Complex Systems",
+    "conceptIds": [
+      "concept-complexity-theory",
+      "concept-complexity-measures",
+      "concept-algorithmic-complexity",
+      "concept-computational-complexity",
+      "concept-effective-complexity",
+      "concept-logical-depth",
+      "concept-statistical-complexity",
+      "concept-emergence-theory",
+      "concept-weak-emergence",
+      "concept-strong-emergence",
+      "concept-downward-causation",
+      "concept-multi-level-emergence",
+      "concept-self-organization",
+      "concept-spontaneous-order",
+      "concept-pattern-formation",
+      "concept-distributed-coordination",
+      "concept-autocatalytic-organization",
+      "concept-adaptation",
+      "concept-adaptive-systems",
+      "concept-adaptive-landscapes",
+      "concept-coevolution",
+      "concept-learning-systems",
+      "concept-hierarchy-theory",
+      "concept-nested-systems",
+      "concept-multi-scale-systems",
+      "concept-holarchies",
+      "concept-hierarchical-dynamics",
+      "concept-systems-theory",
+      "concept-general-systems-theory",
+      "concept-cybernetics",
+      "concept-viable-systems-theory",
+      "concept-systems-dynamics"
+    ],
+    "entryCount": 32,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 1
+      }
+    ]
+  },
+  {
+    "id": "domain-dynamical-systems-and-complexity",
+    "slug": "dynamical-systems-and-complexity",
+    "order": 2,
+    "name": "Dynamical Systems and Complexity",
+    "sourceLabel": "2. Dynamical Systems and Complexity",
+    "conceptIds": [
+      "concept-nonlinear-dynamics",
+      "concept-nonlinear-systems",
+      "concept-stability-theory",
+      "concept-bifurcation-theory",
+      "concept-attractors",
+      "concept-chaos-theory",
+      "concept-deterministic-chaos",
+      "concept-strange-attractors",
+      "concept-lyapunov-exponents",
+      "concept-fractal-dynamics",
+      "concept-complex-adaptive-systems",
+      "concept-adaptation",
+      "concept-evolution",
+      "concept-learning",
+      "concept-self-organization",
+      "concept-criticality",
+      "concept-self-organized-criticality",
+      "concept-phase-transitions",
+      "concept-critical-phenomena",
+      "concept-scaling-laws",
+      "concept-synchronization",
+      "concept-oscillator-networks",
+      "concept-coupled-systems",
+      "concept-collective-dynamics"
+    ],
+    "entryCount": 24,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 34
+      }
+    ]
+  },
+  {
+    "id": "domain-network-science",
+    "slug": "network-science",
+    "order": 3,
+    "name": "Network Science",
+    "sourceLabel": "3. Network Science",
+    "conceptIds": [
+      "concept-graph-theory-foundations",
+      "concept-random-graphs",
+      "concept-directed-graphs",
+      "concept-weighted-graphs",
+      "concept-hypergraphs",
+      "concept-complex-networks",
+      "concept-small-world-networks",
+      "concept-scale-free-networks",
+      "concept-multiplex-networks",
+      "concept-temporal-networks",
+      "concept-network-dynamics",
+      "concept-diffusion-processes",
+      "concept-epidemic-spreading",
+      "concept-cascading-failures",
+      "concept-contagion-models",
+      "concept-network-control",
+      "concept-controllability",
+      "concept-observability",
+      "concept-intervention-theory",
+      "concept-information-networks",
+      "concept-internet-topology",
+      "concept-communication-networks",
+      "concept-knowledge-networks"
+    ],
+    "entryCount": 23,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 59
+      }
+    ]
+  },
+  {
+    "id": "domain-information-and-complexity",
+    "slug": "information-and-complexity",
+    "order": 4,
+    "name": "Information and Complexity",
+    "sourceLabel": "4. Information and Complexity",
+    "conceptIds": [
+      "concept-information-theory",
+      "concept-shannon-information",
+      "concept-entropy",
+      "concept-mutual-information",
+      "concept-information-flow",
+      "concept-algorithmic-information-theory",
+      "concept-kolmogorov-complexity",
+      "concept-chaitin-complexity",
+      "concept-compressibility",
+      "concept-information-dynamics",
+      "concept-information-cascades",
+      "concept-information-diffusion",
+      "concept-information-propagation",
+      "concept-computational-mechanics",
+      "concept-causal-states",
+      "concept-predictive-models",
+      "concept-statistical-complexity",
+      "concept-collective-information-processing",
+      "concept-swarm-intelligence",
+      "concept-distributed-cognition",
+      "concept-collective-computation"
+    ],
+    "entryCount": 21,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 83
+      }
+    ]
+  },
+  {
+    "id": "domain-computational-complexity-science",
+    "slug": "computational-complexity-science",
+    "order": 5,
+    "name": "Computational Complexity Science",
+    "sourceLabel": "5. Computational Complexity Science",
+    "conceptIds": [
+      "concept-agent-based-modeling",
+      "concept-individual-agents",
+      "concept-multi-agent-systems",
+      "concept-social-simulations",
+      "concept-economic-simulations",
+      "concept-cellular-automata",
+      "concept-elementary-automata",
+      "concept-probabilistic-automata",
+      "concept-continuous-automata",
+      "concept-artificial-life",
+      "concept-digital-organisms",
+      "concept-evolutionary-worlds",
+      "concept-synthetic-ecosystems",
+      "concept-evolutionary-computation",
+      "concept-genetic-algorithms",
+      "concept-genetic-programming",
+      "concept-evolution-strategies",
+      "concept-neuroevolution",
+      "concept-complex-systems-simulation",
+      "concept-monte-carlo-methods",
+      "concept-large-scale-simulation",
+      "concept-hybrid-models"
+    ],
+    "entryCount": 22,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 105
+      }
+    ]
+  },
+  {
+    "id": "domain-biological-complexity",
+    "slug": "biological-complexity",
+    "order": 6,
+    "name": "Biological Complexity",
+    "sourceLabel": "6. Biological Complexity",
+    "conceptIds": [
+      "concept-systems-biology",
+      "concept-gene-regulatory-networks",
+      "concept-metabolic-networks",
+      "concept-protein-interaction-networks",
+      "concept-developmental-systems",
+      "concept-morphogenesis",
+      "concept-pattern-formation",
+      "concept-developmental-dynamics",
+      "concept-evolutionary-systems",
+      "concept-evolutionary-dynamics",
+      "concept-adaptive-radiation",
+      "concept-coevolution",
+      "concept-ecology",
+      "concept-population-dynamics",
+      "concept-ecosystem-dynamics",
+      "concept-food-webs",
+      "concept-microbial-systems",
+      "concept-biofilms",
+      "concept-microbiomes",
+      "concept-collective-behavior",
+      "concept-neuroscience",
+      "concept-neural-networks",
+      "concept-brain-dynamics",
+      "concept-cognitive-complexity"
+    ],
+    "entryCount": 24,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 128
+      }
+    ]
+  },
+  {
+    "id": "domain-social-complexity",
+    "slug": "social-complexity",
+    "order": 7,
+    "name": "Social Complexity",
+    "sourceLabel": "7. Social Complexity",
+    "conceptIds": [
+      "concept-social-network-analysis",
+      "concept-community-detection",
+      "concept-social-influence",
+      "concept-social-diffusion",
+      "concept-collective-behavior",
+      "concept-crowds",
+      "concept-protests",
+      "concept-social-movements",
+      "concept-group-dynamics",
+      "concept-computational-social-science",
+      "concept-social-media-analytics",
+      "concept-digital-trace-analysis",
+      "concept-human-mobility",
+      "concept-cultural-evolution",
+      "concept-meme-dynamics",
+      "concept-language-evolution",
+      "concept-norm-formation",
+      "concept-organizational-complexity",
+      "concept-institutions",
+      "concept-governance-systems",
+      "concept-organizational-networks"
+    ],
+    "entryCount": 21,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 153
+      }
+    ]
+  },
+  {
+    "id": "domain-economic-complexity",
+    "slug": "economic-complexity",
+    "order": 8,
+    "name": "Economic Complexity",
+    "sourceLabel": "8. Economic Complexity",
+    "conceptIds": [
+      "concept-econophysics",
+      "concept-market-dynamics",
+      "concept-wealth-distributions",
+      "concept-financial-networks",
+      "concept-economic-networks",
+      "concept-trade-networks",
+      "concept-supply-chains",
+      "concept-financial-systems",
+      "concept-complexity-economics",
+      "concept-adaptive-markets",
+      "concept-agent-based-economics",
+      "concept-innovation-systems",
+      "concept-economic-development",
+      "concept-economic-complexity-index",
+      "concept-product-space-analysis",
+      "concept-industrial-evolution"
+    ],
+    "entryCount": 16,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 175
+      }
+    ]
+  },
+  {
+    "id": "domain-political-complexity",
+    "slug": "political-complexity",
+    "order": 9,
+    "name": "Political Complexity",
+    "sourceLabel": "9. Political Complexity",
+    "conceptIds": [
+      "concept-political-networks",
+      "concept-power-structures",
+      "concept-alliances",
+      "concept-coalition-formation",
+      "concept-governance-systems",
+      "concept-polycentric-governance",
+      "concept-adaptive-governance",
+      "concept-institutional-dynamics",
+      "concept-conflict-systems",
+      "concept-civil-wars",
+      "concept-international-conflict",
+      "concept-conflict-networks",
+      "concept-geopolitical-complexity",
+      "concept-global-systems",
+      "concept-strategic-competition",
+      "concept-security-networks"
+    ],
+    "entryCount": 16,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 192
+      }
+    ]
+  },
+  {
+    "id": "domain-collective-intelligence",
+    "slug": "collective-intelligence",
+    "order": 10,
+    "name": "Collective Intelligence",
+    "sourceLabel": "10. Collective Intelligence",
+    "conceptIds": [
+      "concept-human-collective-intelligence",
+      "concept-crowdsourcing",
+      "concept-prediction-markets",
+      "concept-wisdom-of-crowds",
+      "concept-swarm-intelligence",
+      "concept-ant-colonies",
+      "concept-bee-colonies",
+      "concept-bird-flocking",
+      "concept-hybrid-intelligence",
+      "concept-human-ai-systems",
+      "concept-distributed-decision-systems",
+      "concept-knowledge-systems",
+      "concept-scientific-collaboration",
+      "concept-innovation-networks",
+      "concept-knowledge-graphs"
+    ],
+    "entryCount": 15,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 209
+      }
+    ]
+  },
+  {
+    "id": "domain-urban-complexity",
+    "slug": "urban-complexity",
+    "order": 11,
+    "name": "Urban Complexity",
+    "sourceLabel": "11. Urban Complexity",
+    "conceptIds": [
+      "concept-cities-as-complex-systems",
+      "concept-urban-scaling",
+      "concept-urban-growth",
+      "concept-infrastructure-networks",
+      "concept-transportation-systems",
+      "concept-traffic-flow",
+      "concept-mobility-networks",
+      "concept-logistics-systems",
+      "concept-smart-cities",
+      "concept-sensor-networks",
+      "concept-urban-analytics",
+      "concept-digital-twins"
+    ],
+    "entryCount": 12,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 225
+      }
+    ]
+  },
+  {
+    "id": "domain-infrastructure-complexity",
+    "slug": "infrastructure-complexity",
+    "order": 12,
+    "name": "Infrastructure Complexity",
+    "sourceLabel": "12. Infrastructure Complexity",
+    "conceptIds": [
+      "concept-critical-infrastructure",
+      "concept-energy-systems",
+      "concept-water-systems",
+      "concept-communications-networks",
+      "concept-transportation-systems",
+      "concept-infrastructure-resilience",
+      "concept-system-robustness",
+      "concept-recovery-dynamics",
+      "concept-interdependent-systems",
+      "concept-infrastructure-coupling",
+      "concept-cross-sector-dependencies"
+    ],
+    "entryCount": 11,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 238
+      }
+    ]
+  },
+  {
+    "id": "domain-environmental-complexity",
+    "slug": "environmental-complexity",
+    "order": 13,
+    "name": "Environmental Complexity",
+    "sourceLabel": "13. Environmental Complexity",
+    "conceptIds": [
+      "concept-earth-system-science",
+      "concept-climate-systems",
+      "concept-atmospheric-systems",
+      "concept-ocean-systems",
+      "concept-ecological-complexity",
+      "concept-ecosystem-networks",
+      "concept-biodiversity-dynamics",
+      "concept-sustainability-science",
+      "concept-resilience",
+      "concept-adaptive-capacity",
+      "concept-socio-ecological-systems"
+    ],
+    "entryCount": 11,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 250
+      }
+    ]
+  },
+  {
+    "id": "domain-resilience-science",
+    "slug": "resilience-science",
+    "order": 14,
+    "name": "Resilience Science",
+    "sourceLabel": "14. Resilience Science",
+    "conceptIds": [
+      "concept-system-resilience",
+      "concept-robustness",
+      "concept-adaptability",
+      "concept-transformability",
+      "concept-risk-systems",
+      "concept-catastrophic-risk",
+      "concept-systemic-risk",
+      "concept-black-swan-events",
+      "concept-disaster-dynamics",
+      "concept-recovery-systems",
+      "concept-crisis-management"
+    ],
+    "entryCount": 11,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 262
+      }
+    ]
+  },
+  {
+    "id": "domain-cognitive-complexity",
+    "slug": "cognitive-complexity",
+    "order": 15,
+    "name": "Cognitive Complexity",
+    "sourceLabel": "15. Cognitive Complexity",
+    "conceptIds": [
+      "concept-cognitive-systems",
+      "concept-learning-systems",
+      "concept-memory-systems",
+      "concept-decision-systems",
+      "concept-collective-cognition",
+      "concept-team-cognition",
+      "concept-artificial-intelligence",
+      "concept-multi-agent-ai",
+      "concept-emergent-ai-systems",
+      "concept-self-organizing-ai"
+    ],
+    "entryCount": 10,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 274
+      }
+    ]
+  },
+  {
+    "id": "domain-complexity-and-machine-learning",
+    "slug": "complexity-and-machine-learning",
+    "order": 16,
+    "name": "Complexity and Machine Learning",
+    "sourceLabel": "16. Complexity and Machine Learning",
+    "conceptIds": [
+      "concept-complex-network-learning",
+      "concept-graph-neural-networks",
+      "concept-dynamic-graph-learning",
+      "concept-complex-adaptive-ai",
+      "concept-evolutionary-ai",
+      "concept-self-improving-systems",
+      "concept-emergence-in-ai",
+      "concept-emergent-behaviors",
+      "concept-multi-agent-emergence",
+      "concept-ai-for-complexity-science",
+      "concept-scientific-discovery",
+      "concept-system-identification",
+      "concept-forecasting"
+    ],
+    "entryCount": 13,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 285
+      }
+    ]
+  },
+  {
+    "id": "domain-mathematical-complexity-science",
+    "slug": "mathematical-complexity-science",
+    "order": 17,
+    "name": "Mathematical Complexity Science",
+    "sourceLabel": "17. Mathematical Complexity Science",
+    "conceptIds": [
+      "concept-statistical-physics-of-complexity",
+      "concept-spin-glasses",
+      "concept-percolation",
+      "concept-random-processes",
+      "concept-network-mathematics",
+      "concept-spectral-networks",
+      "concept-random-network-theory",
+      "concept-complexity-metrics",
+      "concept-entropy-measures",
+      "concept-fractal-dimensions",
+      "concept-topological-data-analysis",
+      "concept-persistent-homology",
+      "concept-computational-topology"
+    ],
+    "entryCount": 13,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 299
+      }
+    ]
+  },
+  {
+    "id": "domain-complexity-applications",
+    "slug": "complexity-applications",
+    "order": 18,
+    "name": "Complexity Applications",
+    "sourceLabel": "18. Complexity Applications",
+    "conceptIds": [
+      "concept-defense-and-security-complexity",
+      "concept-hybrid-warfare",
+      "concept-conflict-dynamics",
+      "concept-strategic-networks",
+      "concept-healthcare-complexity",
+      "concept-disease-spread",
+      "concept-health-networks",
+      "concept-precision-medicine",
+      "concept-energy-complexity",
+      "concept-power-grids",
+      "concept-renewable-integration",
+      "concept-energy-markets",
+      "concept-financial-complexity",
+      "concept-banking-networks",
+      "concept-systemic-risk",
+      "concept-market-stability",
+      "concept-supply-chain-complexity",
+      "concept-logistics-networks",
+      "concept-global-trade-systems",
+      "concept-manufacturing-ecosystems"
+    ],
+    "entryCount": 20,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 313
+      }
+    ]
+  },
+  {
+    "id": "domain-grand-unified-complexity-science",
+    "slug": "grand-unified-complexity-science",
+    "order": 19,
+    "name": "Grand Unified Complexity Science",
+    "sourceLabel": "19. Grand Unified Complexity Science",
+    "conceptIds": [
+      "concept-emergence",
+      "concept-evolution",
+      "concept-learning",
+      "concept-network-formation",
+      "concept-information-processing",
+      "concept-collective-intelligence",
+      "concept-resilience",
+      "concept-coevolution",
+      "concept-multi-scale-dynamics"
+    ],
+    "entryCount": 9,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 334
+      }
+    ]
+  },
+  {
+    "id": "domain-control-regulation-and-cybernetics",
+    "slug": "control-regulation-and-cybernetics",
+    "order": 20,
+    "name": "Control, Regulation and Cybernetics",
+    "sourceLabel": "20. Control, Regulation and Cybernetics",
+    "conceptIds": [
+      "concept-law-of-requisite-variety",
+      "concept-good-regulator-theorem",
+      "concept-homeostasis",
+      "concept-ultrastability",
+      "concept-feedback-loops",
+      "concept-leverage-points",
+      "concept-autopoiesis",
+      "concept-second-order-cybernetics",
+      "concept-soft-systems-methodology",
+      "concept-conversation-theory",
+      "concept-management-cybernetics"
+    ],
+    "entryCount": 11,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 344
+      }
+    ]
+  },
+  {
+    "id": "domain-physics-of-complexity",
+    "slug": "physics-of-complexity",
+    "order": 21,
+    "name": "Physics of Complexity",
+    "sourceLabel": "21. Physics of Complexity",
+    "conceptIds": [
+      "concept-universality",
+      "concept-renormalization-group",
+      "concept-dissipative-structures",
+      "concept-maximum-entropy-principle",
+      "concept-landauers-principle",
+      "concept-reversible-computing",
+      "concept-stochastic-thermodynamics",
+      "concept-non-equilibrium-thermodynamics",
+      "concept-turbulence",
+      "concept-active-matter",
+      "concept-hopfield-networks",
+      "concept-power-laws",
+      "concept-zipfs-law",
+      "concept-heavy-tailed-distributions"
+    ],
+    "entryCount": 14,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 356
+      }
+    ]
+  },
+  {
+    "id": "domain-prediction-transitions-and-data-driven-dynamics",
+    "slug": "prediction-transitions-and-data-driven-dynamics",
+    "order": 22,
+    "name": "Prediction, Transitions and Data-Driven Dynamics",
+    "sourceLabel": "22. Prediction, Transitions and Data-Driven Dynamics",
+    "conceptIds": [
+      "concept-catastrophe-theory",
+      "concept-edge-of-chaos",
+      "concept-critical-transitions",
+      "concept-early-warning-signals",
+      "concept-tipping-elements",
+      "concept-planetary-boundaries",
+      "concept-panarchy",
+      "concept-adaptive-cycle",
+      "concept-delay-embedding",
+      "concept-chaos-control",
+      "concept-convergent-cross-mapping",
+      "concept-sparse-identification-of-nonlinear-dynamics",
+      "concept-reservoir-computing",
+      "concept-koopman-operator-theory",
+      "concept-computational-irreducibility",
+      "concept-undecidability"
+    ],
+    "entryCount": 16,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 371
+      }
+    ]
+  },
+  {
+    "id": "domain-origins-of-life-and-major-transitions",
+    "slug": "origins-of-life-and-major-transitions",
+    "order": 23,
+    "name": "Origins of Life and Major Transitions",
+    "sourceLabel": "23. Origins of Life and Major Transitions",
+    "conceptIds": [
+      "concept-nk-fitness-landscapes",
+      "concept-hypercycles",
+      "concept-error-threshold",
+      "concept-quasispecies",
+      "concept-major-transitions-in-evolution",
+      "concept-niche-construction",
+      "concept-neutral-networks",
+      "concept-evolvability",
+      "concept-algorithmic-chemistry",
+      "concept-assembly-theory",
+      "concept-basal-cognition",
+      "concept-bioelectricity",
+      "concept-metabolic-theory-of-ecology",
+      "concept-neutral-theory-of-biodiversity",
+      "concept-island-biogeography",
+      "concept-metapopulations",
+      "concept-gaia-hypothesis",
+      "concept-criticality-in-the-brain"
+    ],
+    "entryCount": 18,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 388
+      }
+    ]
+  },
+  {
+    "id": "domain-societies-history-and-institutions",
+    "slug": "societies-history-and-institutions",
+    "order": 24,
+    "name": "Societies, History and Institutions",
+    "sourceLabel": "24. Societies, History and Institutions",
+    "conceptIds": [
+      "concept-bounded-rationality",
+      "concept-increasing-returns",
+      "concept-path-dependence",
+      "concept-el-farol-bar-problem",
+      "concept-minority-game",
+      "concept-evolution-of-cooperation",
+      "concept-indirect-reciprocity",
+      "concept-commons-governance",
+      "concept-financial-instability-hypothesis",
+      "concept-dragon-kings",
+      "concept-opinion-dynamics",
+      "concept-threshold-models",
+      "concept-social-force-model",
+      "concept-matthew-effect",
+      "concept-science-of-science",
+      "concept-cliodynamics",
+      "concept-structural-demographic-theory",
+      "concept-collapse-of-complex-societies",
+      "concept-social-development-index",
+      "concept-wicked-problems",
+      "concept-garbage-can-model",
+      "concept-exploration-vs-exploitation",
+      "concept-sensemaking",
+      "concept-cynefin-framework",
+      "concept-learning-organization",
+      "concept-pattern-language"
+    ],
+    "entryCount": 26,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 407
+      }
+    ]
+  },
+  {
+    "id": "domain-safety-and-socio-technical-systems",
+    "slug": "safety-and-socio-technical-systems",
+    "order": 25,
+    "name": "Safety and Socio-Technical Systems",
+    "sourceLabel": "25. Safety and Socio-Technical Systems",
+    "conceptIds": [
+      "concept-normal-accidents",
+      "concept-how-complex-systems-fail",
+      "concept-stamp",
+      "concept-resilience-engineering",
+      "concept-safety-ii",
+      "concept-drift-into-failure",
+      "concept-migration-to-the-boundary",
+      "concept-high-reliability-organizations",
+      "concept-antifragility",
+      "concept-highly-optimized-tolerance",
+      "concept-robust-yet-fragile"
+    ],
+    "entryCount": 11,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 434
+      }
+    ]
+  },
+  {
+    "id": "domain-advanced-networks-and-information",
+    "slug": "advanced-networks-and-information",
+    "order": 26,
+    "name": "Advanced Networks and Information",
+    "sourceLabel": "26. Advanced Networks and Information",
+    "conceptIds": [
+      "concept-preferential-attachment",
+      "concept-error-and-attack-tolerance",
+      "concept-network-motifs",
+      "concept-modularity",
+      "concept-stochastic-block-models",
+      "concept-structural-holes",
+      "concept-homophily",
+      "concept-friendship-paradox",
+      "concept-higher-order-networks",
+      "concept-complex-contagion",
+      "concept-minimum-description-length",
+      "concept-thermodynamic-depth",
+      "concept-predictive-information",
+      "concept-information-bottleneck",
+      "concept-partial-information-decomposition",
+      "concept-integrated-information-theory",
+      "concept-causal-emergence",
+      "concept-free-energy-principle",
+      "concept-stigmergy",
+      "concept-rule-110-universality",
+      "concept-neural-cellular-automata",
+      "concept-neural-scaling-laws"
+    ],
+    "entryCount": 22,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Sheet1",
+        "row": 446
+      }
+    ]
+  }
+]

@@ -1,0 +1,127 @@
+{
+  "workbook": "Complex Systems.xlsx",
+  "workbookSha256": "ce09f7c7360d4f836bfe2ba31979db8ede0c6e149cb1e5981627d7ad3d895351",
+  "worksheets": [
+    "Sheet1",
+    "Map Originators",
+    "Concept Originators",
+    "People"
+  ],
+  "counts": {
+    "conceptEntries": 442,
+    "distinctConcepts": 427,
+    "domains": 26,
+    "historicalContributions": 233,
+    "researcherProfiles": 115,
+    "mapOnlyFigures": 229,
+    "peopleRecordsTotal": 344,
+    "originatorRecords": 326,
+    "tracks": 5,
+    "eras": 7,
+    "conceptsWithMultipleEntries": 14,
+    "conceptsWithHistoricalContributions": 40,
+    "conceptsWithOriginatorRecords": 326,
+    "historyRowsWithoutMatchingConcept": 99,
+    "formulaGeneratedConceptUrls": 304
+  },
+  "eras": [
+    {
+      "label": "1940-1950s",
+      "sortKey": 1940,
+      "count": 16
+    },
+    {
+      "label": "1960s",
+      "sortKey": 1960,
+      "count": 6
+    },
+    {
+      "label": "1970s",
+      "sortKey": 1970,
+      "count": 38
+    },
+    {
+      "label": "1980s",
+      "sortKey": 1980,
+      "count": 56
+    },
+    {
+      "label": "1990s",
+      "sortKey": 1990,
+      "count": 39
+    },
+    {
+      "label": "2000s",
+      "sortKey": 2000,
+      "count": 33
+    },
+    {
+      "label": "2010s",
+      "sortKey": 2010,
+      "count": 45
+    }
+  ],
+  "researchGroups": [
+    "Biology, ecology and the origin of life",
+    "Economics, society and history",
+    "Founders and institution builders",
+    "Networks and collective behaviour",
+    "Physics, mathematics and computation",
+    "Safety and socio-technical systems"
+  ],
+  "researchFields": [
+    "Anthropology",
+    "Architecture",
+    "Astrobiology",
+    "Biology",
+    "Biology, complexity",
+    "Biophysics",
+    "Chemistry",
+    "Chemistry, physics",
+    "Cognitive engineering",
+    "Computational sociology",
+    "Computer science",
+    "Computing",
+    "Cybernetics",
+    "Design theory",
+    "Earth system science",
+    "Ecology",
+    "Ecology, history",
+    "Economics",
+    "Economics, physics",
+    "Econophysics",
+    "Engineering",
+    "Geophysics, finance",
+    "History",
+    "Information theory",
+    "Management",
+    "Management cybernetics",
+    "Mathematical physics",
+    "Mathematics",
+    "Medicine, safety",
+    "Neuroscience",
+    "Operations research, systems",
+    "Organizations",
+    "Philosophy",
+    "Physical chemistry",
+    "Physics",
+    "Physics of computation",
+    "Physics, neuroscience",
+    "Physics, sociology",
+    "Political science",
+    "Risk",
+    "Safety science",
+    "Sociology",
+    "Statistical physics",
+    "Statistics",
+    "Sustainability",
+    "Systems biology",
+    "Urbanism"
+  ],
+  "urlCheckApplied": true,
+  "notes": [
+    "Era labels belong to concept placements on the source map. They are approximate periods, not birth, discovery or publication dates.",
+    "Wikipedia links for people are search links produced by a workbook formula, not verified article links.",
+    "Some concept Wikipedia URLs are produced by a workbook formula from the concept name and may not correspond to an existing article."
+  ]
+}

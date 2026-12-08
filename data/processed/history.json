@@ -1,0 +1,6288 @@
+[
+  {
+    "id": "hist-r2",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Mathematics of Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Henri Poincaré",
+    "researcherId": "person-henri-poincare",
+    "contribution": "Founder",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Henri%20Poincar%C3%A9",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 2
+      }
+    ]
+  },
+  {
+    "id": "hist-r3",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Dynamical Systems Theory",
+    "matchingConceptName": "Nonlinear Dynamics",
+    "conceptId": "concept-nonlinear-dynamics",
+    "originatorName": "Andrei Kolmogorov",
+    "researcherId": "person-andrei-kolmogorov",
+    "contribution": "Kolmogorov-Arnold-Moser (KAM) Theorem",
+    "era": "1960s",
+    "eraSortKey": 1960,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Andrei%20Kolmogorov",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 3
+      }
+    ]
+  },
+  {
+    "id": "hist-r4",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Dynamical Systems Theory",
+    "matchingConceptName": "Nonlinear Dynamics",
+    "conceptId": "concept-nonlinear-dynamics",
+    "originatorName": "Stephen Smale",
+    "researcherId": "person-stephen-smale",
+    "contribution": "Smale Horseshoe",
+    "era": "1960s",
+    "eraSortKey": 1960,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Stephen%20Smale",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 4
+      }
+    ]
+  },
+  {
+    "id": "hist-r5",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Graph Theory",
+    "matchingConceptName": "Graph Theory Foundations",
+    "conceptId": "concept-graph-theory-foundations",
+    "originatorName": "Paul Erdős & Alfréd Rényi",
+    "researcherId": "person-paul-erdos-and-alfred-renyi",
+    "contribution": "Random Graph Model / Evolution of Random Graphs",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Paul%20Erd%C5%91s%20%26%20Alfr%C3%A9d%20R%C3%A9nyi",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 5
+      }
+    ]
+  },
+  {
+    "id": "hist-r6",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Graph Theory",
+    "matchingConceptName": "Graph Theory Foundations",
+    "conceptId": "concept-graph-theory-foundations",
+    "originatorName": "Chai Wah Wu",
+    "researcherId": "person-chai-wah-wu",
+    "contribution": "Graph Dynamical Systems",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Chai%20Wah%20Wu",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 6
+      }
+    ]
+  },
+  {
+    "id": "hist-r7",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Evolutionary Game Theory",
+    "matchingConceptName": "Evolutionary Dynamics",
+    "conceptId": "concept-evolutionary-dynamics",
+    "originatorName": "Thomas Schelling",
+    "researcherId": "person-thomas-schelling",
+    "contribution": "Micro Motives / Macro Behavior",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Thomas%20Schelling",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 7
+      }
+    ]
+  },
+  {
+    "id": "hist-r8",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Evolutionary Game Theory",
+    "matchingConceptName": "Evolutionary Dynamics",
+    "conceptId": "concept-evolutionary-dynamics",
+    "originatorName": "John Maynard Smith",
+    "researcherId": "person-john-maynard-smith",
+    "contribution": "Evolutionary Biology",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20Maynard%20Smith",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 8
+      }
+    ]
+  },
+  {
+    "id": "hist-r9",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Evolutionary Game Theory",
+    "matchingConceptName": "Evolutionary Dynamics",
+    "conceptId": "concept-evolutionary-dynamics",
+    "originatorName": "Robert Axelrod",
+    "researcherId": "person-robert-axelrod",
+    "contribution": "ABMs & Complexity of Cooperation",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Robert%20Axelrod",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 9
+      }
+    ]
+  },
+  {
+    "id": "hist-r10",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Fractal Geometry",
+    "matchingConceptName": "Fractal Dimensions",
+    "conceptId": "concept-fractal-dimensions",
+    "originatorName": "Benoit Mandelbrot",
+    "researcherId": "person-benoit-mandelbrot",
+    "contribution": "Founder",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Benoit%20Mandelbrot",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 10
+      }
+    ]
+  },
+  {
+    "id": "hist-r11",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Chaos Theory",
+    "matchingConceptName": "Chaos Theory",
+    "conceptId": "concept-chaos-theory",
+    "originatorName": "Tien Yien Li",
+    "researcherId": "person-tien-yien-li",
+    "contribution": "Founder",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Tien%20Yien%20Li",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 11
+      }
+    ]
+  },
+  {
+    "id": "hist-r12",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Chaos Theory",
+    "matchingConceptName": "Chaos Theory",
+    "conceptId": "concept-chaos-theory",
+    "originatorName": "James Yorke",
+    "researcherId": "person-james-yorke",
+    "contribution": "Founder",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=James%20Yorke",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 12
+      }
+    ]
+  },
+  {
+    "id": "hist-r13",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Chaos Theory",
+    "matchingConceptName": "Chaos Theory",
+    "conceptId": "concept-chaos-theory",
+    "originatorName": "Otto Rössler",
+    "researcherId": "person-otto-rossler",
+    "contribution": "Attractors / Chaotic Fractals",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Otto%20R%C3%B6ssler",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 13
+      }
+    ]
+  },
+  {
+    "id": "hist-r14",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Chaos Theory",
+    "matchingConceptName": "Chaos Theory",
+    "conceptId": "concept-chaos-theory",
+    "originatorName": "Edward Lorenz",
+    "researcherId": "person-edward-lorenz",
+    "contribution": "Lorenz Attractor / Butterfly Effect",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Edward%20Lorenz",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 14
+      }
+    ]
+  },
+  {
+    "id": "hist-r15",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Chaos Theory",
+    "matchingConceptName": "Chaos Theory",
+    "conceptId": "concept-chaos-theory",
+    "originatorName": "Mitchell Feigenbaum",
+    "researcherId": "person-mitchell-feigenbaum",
+    "contribution": "Chaos Constant",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Mitchell%20Feigenbaum",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 15
+      }
+    ]
+  },
+  {
+    "id": "hist-r16",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Nonlinear Systems",
+    "matchingConceptName": "Nonlinear Systems",
+    "conceptId": "concept-nonlinear-systems",
+    "originatorName": "Alfred W. Hubler",
+    "researcherId": "person-alfred-w-hubler",
+    "contribution": "Dynamics of Open Dissipative Systems",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Alfred%20W.%20Hubler",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 16
+      }
+    ]
+  },
+  {
+    "id": "hist-r17",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Nonlinear Systems",
+    "matchingConceptName": "Nonlinear Systems",
+    "conceptId": "concept-nonlinear-systems",
+    "originatorName": "Doyne Farmer",
+    "researcherId": "person-doyne-farmer",
+    "contribution": "Dynamical Systems / Economic complexity",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Doyne%20Farmer",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 17
+      }
+    ]
+  },
+  {
+    "id": "hist-r18",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Fuzzy Logic",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Lotfi Zadeh",
+    "researcherId": "person-lotfi-zadeh",
+    "contribution": "Founder",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Lotfi%20Zadeh",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 18
+      }
+    ]
+  },
+  {
+    "id": "hist-r19",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Fuzzy Logic",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Bart Kosko",
+    "researcherId": "person-bart-kosko",
+    "contribution": "Fuzzy Logic",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Bart%20Kosko",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 19
+      }
+    ]
+  },
+  {
+    "id": "hist-r20",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Robustness/Control",
+    "matchingConceptName": "Robustness",
+    "conceptId": "concept-robustness",
+    "originatorName": "John Doyle",
+    "researcherId": "person-john-doyle",
+    "contribution": "Control and Dynamical Systems",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20Doyle",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 20
+      }
+    ]
+  },
+  {
+    "id": "hist-r21",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Robustness/Control",
+    "matchingConceptName": "Robustness",
+    "conceptId": "concept-robustness",
+    "originatorName": "Jean Carlson",
+    "researcherId": "person-jean-carlson",
+    "contribution": "Complexity & Robustness",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jean%20Carlson",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 21
+      }
+    ]
+  },
+  {
+    "id": "hist-r22",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Robustness/Control",
+    "matchingConceptName": "Robustness",
+    "conceptId": "concept-robustness",
+    "originatorName": "Hiroaki Kitano",
+    "researcherId": "person-hiroaki-kitano",
+    "contribution": "Biological robustness",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Hiroaki%20Kitano",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 22
+      }
+    ]
+  },
+  {
+    "id": "hist-r23",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Physics of Complex Systems",
+    "matchingConceptName": "Statistical Physics of Complexity",
+    "conceptId": "concept-statistical-physics-of-complexity",
+    "originatorName": "Peter M.A. Sloot",
+    "researcherId": "person-peter-m-a-sloot",
+    "contribution": "Information Processing / Multi-scale Modeling / Computational Science",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Peter%20M.A.%20Sloot",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 23
+      }
+    ]
+  },
+  {
+    "id": "hist-r24",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Physics of Complex Systems",
+    "matchingConceptName": "Statistical Physics of Complexity",
+    "conceptId": "concept-statistical-physics-of-complexity",
+    "originatorName": "James Crutchfield",
+    "researcherId": "person-james-crutchfield",
+    "contribution": "Computational Mechanics / Nonlinear Dynamics",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=James%20Crutchfield",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 24
+      }
+    ]
+  },
+  {
+    "id": "hist-r25",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Hierarchy in Complex Systems",
+    "matchingConceptName": "Hierarchy Theory",
+    "conceptId": "concept-hierarchy-theory",
+    "originatorName": "Yaneer Bar-Yam",
+    "researcherId": "person-yaneer-bar-yam",
+    "contribution": "Systems Dynamics",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Yaneer%20Bar-Yam",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 25
+      }
+    ]
+  },
+  {
+    "id": "hist-r26",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Hierarchy in Complex Systems",
+    "matchingConceptName": "Hierarchy Theory",
+    "conceptId": "concept-hierarchy-theory",
+    "originatorName": "Stephanie Forrest",
+    "researcherId": "person-stephanie-forrest",
+    "contribution": "Computational Immunology, Biological Modeling",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Stephanie%20Forrest",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 26
+      }
+    ]
+  },
+  {
+    "id": "hist-r27",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Hierarchy in Complex Systems",
+    "matchingConceptName": "Hierarchy Theory",
+    "conceptId": "concept-hierarchy-theory",
+    "originatorName": "Per Lötstedt",
+    "researcherId": "person-per-lotstedt",
+    "contribution": "Computation / Multi-Scale Modeling",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Per%20L%C3%B6tstedt",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 27
+      }
+    ]
+  },
+  {
+    "id": "hist-r28",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Hierarchy in Complex Systems",
+    "matchingConceptName": "Hierarchy Theory",
+    "conceptId": "concept-hierarchy-theory",
+    "originatorName": "Cristina H. Amon",
+    "researcherId": "person-cristina-h-amon",
+    "contribution": "Computational Fluid Dynamics, Multidisciplinary Multi-Scale Hierarchical Modelling",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Cristina%20H.%20Amon",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 28
+      }
+    ]
+  },
+  {
+    "id": "hist-r29",
+    "trackId": "track-1-mathematics",
+    "trackLabel": "1 Mathematics",
+    "mapConcept": "Hierarchy in Complex Systems",
+    "matchingConceptName": "Hierarchy Theory",
+    "conceptId": "concept-hierarchy-theory",
+    "originatorName": "Alfons Hoekstra",
+    "researcherId": "person-alfons-hoekstra",
+    "contribution": "Multiscale modeling and computing",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Alfons%20Hoekstra",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 29
+      }
+    ]
+  },
+  {
+    "id": "hist-r30",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Systems Theory",
+    "matchingConceptName": "Systems Theory",
+    "conceptId": "concept-systems-theory",
+    "originatorName": "Ludwig von Bertalanffy",
+    "researcherId": "person-ludwig-von-bertalanffy",
+    "contribution": "Systems Theory, Systems Biology",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Ludwig%20von%20Bertalanffy",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 30
+      }
+    ]
+  },
+  {
+    "id": "hist-r31",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Systems Theory",
+    "matchingConceptName": "Systems Theory",
+    "conceptId": "concept-systems-theory",
+    "originatorName": "Alexander Bogdanov",
+    "researcherId": "person-alexander-bogdanov",
+    "contribution": "Tektology / Founder of Systems Thinking",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Alexander%20Bogdanov",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 31
+      }
+    ]
+  },
+  {
+    "id": "hist-r32",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Systems Theory",
+    "matchingConceptName": "Systems Theory",
+    "conceptId": "concept-systems-theory",
+    "originatorName": "Margaret Mead",
+    "researcherId": "person-margaret-mead",
+    "contribution": "Anthropology / 2nd Order Cybernetics",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Margaret%20Mead",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 32
+      }
+    ]
+  },
+  {
+    "id": "hist-r33",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Systems Theory",
+    "matchingConceptName": "Systems Theory",
+    "conceptId": "concept-systems-theory",
+    "originatorName": "Kenneth Boulding",
+    "researcherId": "person-kenneth-boulding",
+    "contribution": "Economics, ecology",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Kenneth%20Boulding",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 33
+      }
+    ]
+  },
+  {
+    "id": "hist-r34",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Systems Theory",
+    "matchingConceptName": "Systems Theory",
+    "conceptId": "concept-systems-theory",
+    "originatorName": "Wertheimer, Koffka & Köhler",
+    "researcherId": "person-wertheimer-koffka-and-kohler",
+    "contribution": "Gestalt Psychology",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Wertheimer%2C%20Koffka%20%26%20K%C3%B6hler",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 34
+      }
+    ]
+  },
+  {
+    "id": "hist-r35",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Systems Theory",
+    "matchingConceptName": "Systems Theory",
+    "conceptId": "concept-systems-theory",
+    "originatorName": "Anatol Rapoport",
+    "researcherId": "person-anatol-rapoport",
+    "contribution": "Mathematical psychology / family systems theory",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Anatol%20Rapoport",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 35
+      }
+    ]
+  },
+  {
+    "id": "hist-r36",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Psychology Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Roger Barker",
+    "researcherId": "person-roger-barker",
+    "contribution": "Environmental psychology",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Roger%20Barker",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 36
+      }
+    ]
+  },
+  {
+    "id": "hist-r37",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Psychology Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Bradford Keeney",
+    "researcherId": "person-bradford-keeney",
+    "contribution": "Cybernetics, creativity, systems therapy",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Bradford%20Keeney",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 37
+      }
+    ]
+  },
+  {
+    "id": "hist-r38",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Psychology Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Kurt Lewin",
+    "researcherId": "person-kurt-lewin",
+    "contribution": "Field Theory / Social Psychology",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Kurt%20Lewin",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 38
+      }
+    ]
+  },
+  {
+    "id": "hist-r39",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Psychology Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "J. J. Gibson and E. J. Gibson",
+    "researcherId": "person-j-j-gibson-and-e-j-gibson",
+    "contribution": "Ecological Psychology",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=J.%20J.%20Gibson%20and%20E.%20J.%20Gibson",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 39
+      }
+    ]
+  },
+  {
+    "id": "hist-r40",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Ecological Systems Theory",
+    "matchingConceptName": "Ecological Complexity",
+    "conceptId": "concept-ecological-complexity",
+    "originatorName": "Howard Odum",
+    "researcherId": "person-howard-odum",
+    "contribution": "Ecological Systems Theory",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Howard%20Odum",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 40
+      }
+    ]
+  },
+  {
+    "id": "hist-r41",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Ecological Systems Theory",
+    "matchingConceptName": "Ecological Complexity",
+    "conceptId": "concept-ecological-complexity",
+    "originatorName": "Donella Meadows",
+    "researcherId": "person-donella-meadows",
+    "contribution": "Globalization",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Donella%20Meadows",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 41
+      }
+    ]
+  },
+  {
+    "id": "hist-r42",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Ecological Systems Theory",
+    "matchingConceptName": "Ecological Complexity",
+    "conceptId": "concept-ecological-complexity",
+    "originatorName": "Fritjof Capra",
+    "researcherId": "person-fritjof-capra",
+    "contribution": "Web of life",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Fritjof%20Capra",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 42
+      }
+    ]
+  },
+  {
+    "id": "hist-r43",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Ecological Systems Theory",
+    "matchingConceptName": "Ecological Complexity",
+    "conceptId": "concept-ecological-complexity",
+    "originatorName": "Jennifer Dunne",
+    "researcherId": "person-jennifer-dunne",
+    "contribution": "Ecology & Complexity / Global Sustainability",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jennifer%20Dunne",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 43
+      }
+    ]
+  },
+  {
+    "id": "hist-r44",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complex Living Systems",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Lynn Margulis",
+    "researcherId": "person-lynn-margulis",
+    "contribution": "Symbiogenesis, Gaia Hypothesis",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Lynn%20Margulis",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 44
+      }
+    ]
+  },
+  {
+    "id": "hist-r45",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complex Living Systems",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Arne Næss",
+    "researcherId": "person-arne-naess",
+    "contribution": "Deep Ecology",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Arne%20N%C3%A6ss",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 45
+      }
+    ]
+  },
+  {
+    "id": "hist-r46",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complex Living Systems",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "James Lovelock",
+    "researcherId": "person-james-lovelock",
+    "contribution": "Gaia Hypothesis",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=James%20Lovelock",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 46
+      }
+    ]
+  },
+  {
+    "id": "hist-r47",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complex Living Systems",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "James Grier Miller",
+    "researcherId": "person-james-grier-miller",
+    "contribution": "Living systems theory",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=James%20Grier%20Miller",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 47
+      }
+    ]
+  },
+  {
+    "id": "hist-r48",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complex Living Systems",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Humberto Maturana",
+    "researcherId": "person-humberto-maturana",
+    "contribution": "Autopoiesis",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Humberto%20Maturana",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 48
+      }
+    ]
+  },
+  {
+    "id": "hist-r49",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity in Management & Planning",
+    "matchingConceptName": "Organizational Complexity",
+    "conceptId": "concept-organizational-complexity",
+    "originatorName": "Juval Portugali",
+    "researcherId": "person-juval-portugali",
+    "contribution": "Spatial / Urban Planning",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Juval%20Portugali",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 49
+      }
+    ]
+  },
+  {
+    "id": "hist-r50",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity in Management & Planning",
+    "matchingConceptName": "Organizational Complexity",
+    "conceptId": "concept-organizational-complexity",
+    "originatorName": "Peter Allen",
+    "researcherId": "person-peter-allen",
+    "contribution": "Management Studies",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Peter%20Allen",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 50
+      }
+    ]
+  },
+  {
+    "id": "hist-r51",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity in Management & Planning",
+    "matchingConceptName": "Organizational Complexity",
+    "conceptId": "concept-organizational-complexity",
+    "originatorName": "Michael Batty",
+    "researcherId": "person-michael-batty",
+    "contribution": "Spatial / Urban Planning",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Michael%20Batty",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 51
+      }
+    ]
+  },
+  {
+    "id": "hist-r52",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity in Management & Planning",
+    "matchingConceptName": "Organizational Complexity",
+    "conceptId": "concept-organizational-complexity",
+    "originatorName": "Göktuğ Morçöl",
+    "researcherId": "person-goktug-morcol",
+    "contribution": "Public Admin / Public Policy",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=G%C3%B6ktu%C4%9F%20Mor%C3%A7%C3%B6l",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 52
+      }
+    ]
+  },
+  {
+    "id": "hist-r53",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity in Management & Planning",
+    "matchingConceptName": "Organizational Complexity",
+    "conceptId": "concept-organizational-complexity",
+    "originatorName": "Ralph Stacey",
+    "researcherId": "person-ralph-stacey",
+    "contribution": "Complexity & Management",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Ralph%20Stacey",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 53
+      }
+    ]
+  },
+  {
+    "id": "hist-r54",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity in Management & Planning",
+    "matchingConceptName": "Organizational Complexity",
+    "conceptId": "concept-organizational-complexity",
+    "originatorName": "Mary Lee Rhodes",
+    "researcherId": "person-mary-lee-rhodes",
+    "contribution": "Public Administration / Public Policy",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Mary%20Lee%20Rhodes",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 54
+      }
+    ]
+  },
+  {
+    "id": "hist-r55",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity in Management & Planning",
+    "matchingConceptName": "Organizational Complexity",
+    "conceptId": "concept-organizational-complexity",
+    "originatorName": "Jean Boulton",
+    "researcherId": "person-jean-boulton",
+    "contribution": "Complexity in Management",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jean%20Boulton",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 55
+      }
+    ]
+  },
+  {
+    "id": "hist-r56",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity and Psychology",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Andrzej Nowak",
+    "researcherId": "person-andrzej-nowak",
+    "contribution": "Dynamical Social Psychology",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Andrzej%20Nowak",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 56
+      }
+    ]
+  },
+  {
+    "id": "hist-r57",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity and Psychology",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Robin Vallacher",
+    "researcherId": "person-robin-vallacher",
+    "contribution": "Dynamic Social Psychology",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Robin%20Vallacher",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 57
+      }
+    ]
+  },
+  {
+    "id": "hist-r58",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity and Psychology",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Denny Borsboom",
+    "researcherId": "person-denny-borsboom",
+    "contribution": "Network theory of mental illness",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Denny%20Borsboom",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 58
+      }
+    ]
+  },
+  {
+    "id": "hist-r59",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity and Psychology",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Angélique Cramer",
+    "researcherId": "person-angelique-cramer",
+    "contribution": "Network theory of mental illness",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Ang%C3%A9lique%20Cramer",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 59
+      }
+    ]
+  },
+  {
+    "id": "hist-r60",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity and Psychology",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Han van der Maas",
+    "researcherId": "person-han-van-der-maas",
+    "contribution": "Computational Psychology",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Han%20van%20der%20Maas",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 60
+      }
+    ]
+  },
+  {
+    "id": "hist-r61",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity and Psychology",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Adele Hayes",
+    "researcherId": "person-adele-hayes",
+    "contribution": "Change in therapy",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Adele%20Hayes",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 61
+      }
+    ]
+  },
+  {
+    "id": "hist-r62",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Complexity and Psychology",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Wolfgang Tschacher",
+    "researcherId": "person-wolfgang-tschacher",
+    "contribution": "Synergetics Psychology",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Wolfgang%20Tschacher",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 62
+      }
+    ]
+  },
+  {
+    "id": "hist-r63",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Systems Biology",
+    "matchingConceptName": "Systems Biology",
+    "conceptId": "concept-systems-biology",
+    "originatorName": "Jessica Flack",
+    "researcherId": "person-jessica-flack",
+    "contribution": "Computational Evolution",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jessica%20Flack",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 63
+      }
+    ]
+  },
+  {
+    "id": "hist-r64",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Computational Biology/Chemistry",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Robert May",
+    "researcherId": "person-robert-may",
+    "contribution": "Population Dynamics",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Robert%20May",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 64
+      }
+    ]
+  },
+  {
+    "id": "hist-r65",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Computational Biology/Chemistry",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Carlos Castillo-Chavez",
+    "researcherId": "person-carlos-castillo-chavez",
+    "contribution": "Computational Biology / Multi-level Modeling",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Carlos%20Castillo-Chavez",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 65
+      }
+    ]
+  },
+  {
+    "id": "hist-r66",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Computational Biology/Chemistry",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Yamir Moreno",
+    "researcherId": "person-yamir-moreno",
+    "contribution": "Physics of Complex Systems",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Yamir%20Moreno",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 66
+      }
+    ]
+  },
+  {
+    "id": "hist-r67",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Computational Biology/Chemistry",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Uri Alon",
+    "researcherId": "person-uri-alon",
+    "contribution": "Network Motifs / Gene Expression",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Uri%20Alon",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 67
+      }
+    ]
+  },
+  {
+    "id": "hist-r68",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Biosystems Engineering",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Susan Stepney",
+    "researcherId": "person-susan-stepney",
+    "contribution": "Nonstandard Computation / Bio-inspired Algorithms / ABMs",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Susan%20Stepney",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 68
+      }
+    ]
+  },
+  {
+    "id": "hist-r69",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Biosystems Engineering",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Roland Bouffanais",
+    "researcherId": "person-roland-bouffanais",
+    "contribution": "Engineering Complex Systems",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Roland%20Bouffanais",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 69
+      }
+    ]
+  },
+  {
+    "id": "hist-r70",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Biosystems Engineering",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Caterina A. M. La Porta",
+    "researcherId": "person-caterina-a-m-la-porta",
+    "contribution": "Biosystems & Complexity",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Caterina%20A.%20M.%20La%20Porta",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 70
+      }
+    ]
+  },
+  {
+    "id": "hist-r71",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Biosystems Engineering",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Pier Luigi Luisi",
+    "researcherId": "person-pier-luigi-luisi",
+    "contribution": "Synthetic Life",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Pier%20Luigi%20Luisi",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 71
+      }
+    ]
+  },
+  {
+    "id": "hist-r72",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Education",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Juniper Lovato",
+    "researcherId": "person-juniper-lovato",
+    "contribution": "Santa Fe Institute Complexity Education",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Juniper%20Lovato",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 72
+      }
+    ]
+  },
+  {
+    "id": "hist-r73",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Education",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Matthijs Koopmans",
+    "researcherId": "person-matthijs-koopmans",
+    "contribution": "Educational Leadership, Psychological Complexity",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Matthijs%20Koopmans",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 73
+      }
+    ]
+  },
+  {
+    "id": "hist-r74",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Education",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Brent Davis",
+    "researcherId": "person-brent-davis",
+    "contribution": "Complexity in Education",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Brent%20Davis",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 74
+      }
+    ]
+  },
+  {
+    "id": "hist-r75",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Education",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Mark Mason",
+    "researcherId": "person-mark-mason",
+    "contribution": "International Education",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Mark%20Mason",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 75
+      }
+    ]
+  },
+  {
+    "id": "hist-r76",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Education",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Michelle Jordan",
+    "researcherId": "person-michelle-jordan",
+    "contribution": "Education & Complexity",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Michelle%20Jordan",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 76
+      }
+    ]
+  },
+  {
+    "id": "hist-r77",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Healthcare",
+    "matchingConceptName": "Healthcare Complexity",
+    "conceptId": "concept-healthcare-complexity",
+    "originatorName": "Carmel Martin",
+    "researcherId": "person-carmel-martin",
+    "contribution": "Complexity in Clinical Practice",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Carmel%20Martin",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 77
+      }
+    ]
+  },
+  {
+    "id": "hist-r78",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Healthcare",
+    "matchingConceptName": "Healthcare Complexity",
+    "conceptId": "concept-healthcare-complexity",
+    "originatorName": "Frances Griffiths",
+    "researcherId": "person-frances-griffiths",
+    "contribution": "Complexity in Health",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Frances%20Griffiths",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 78
+      }
+    ]
+  },
+  {
+    "id": "hist-r79",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Healthcare",
+    "matchingConceptName": "Healthcare Complexity",
+    "conceptId": "concept-healthcare-complexity",
+    "originatorName": "Nicholas Christakis",
+    "researcherId": "person-nicholas-christakis",
+    "contribution": "Health Networks (printed 'Cristakis' on the map)",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Nicholas%20Christakis",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 79
+      }
+    ]
+  },
+  {
+    "id": "hist-r80",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Healthcare",
+    "matchingConceptName": "Healthcare Complexity",
+    "conceptId": "concept-healthcare-complexity",
+    "originatorName": "Joachim Sturmberg",
+    "researcherId": "person-joachim-sturmberg",
+    "contribution": "Complexity in Healthcare",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Joachim%20Sturmberg",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 80
+      }
+    ]
+  },
+  {
+    "id": "hist-r81",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Public Health",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Megan Patterson",
+    "researcherId": "person-megan-patterson",
+    "contribution": "Social Networks & Health",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Megan%20Patterson",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 81
+      }
+    ]
+  },
+  {
+    "id": "hist-r82",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Public Health",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Karien Stronks",
+    "researcherId": "person-karien-stronks",
+    "contribution": "Inequalities, System Dynamics",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Karien%20Stronks",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 82
+      }
+    ]
+  },
+  {
+    "id": "hist-r83",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Public Health",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Naja Hulvej Rod",
+    "researcherId": "person-naja-hulvej-rod",
+    "contribution": "Public Health Complexity",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Naja%20Hulvej%20Rod",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 83
+      }
+    ]
+  },
+  {
+    "id": "hist-r84",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Public Health",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Corinna Elsenbroich",
+    "researcherId": "person-corinna-elsenbroich",
+    "contribution": "Computational Modelling / Public Health",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Corinna%20Elsenbroich",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 84
+      }
+    ]
+  },
+  {
+    "id": "hist-r85",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Public Health",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Harry Rutter",
+    "researcherId": "person-harry-rutter",
+    "contribution": "Complex Systems and Public Health",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Harry%20Rutter",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 85
+      }
+    ]
+  },
+  {
+    "id": "hist-r86",
+    "trackId": "track-2-systems",
+    "trackLabel": "2 Systems",
+    "mapConcept": "Public Health",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Ana V. Diez Roux",
+    "researcherId": "person-ana-v-diez-roux",
+    "contribution": "Public Health",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Ana%20V.%20Diez%20Roux",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 86
+      }
+    ]
+  },
+  {
+    "id": "hist-r87",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Complex Systems Theory",
+    "matchingConceptName": "Complexity Theory",
+    "conceptId": "concept-complexity-theory",
+    "originatorName": "Warren Weaver",
+    "researcherId": "person-warren-weaver",
+    "contribution": "Complexity; Machine Translation",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Warren%20Weaver",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 87
+      }
+    ]
+  },
+  {
+    "id": "hist-r88",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Complex Systems Theory",
+    "matchingConceptName": "Complexity Theory",
+    "conceptId": "concept-complexity-theory",
+    "originatorName": "Philip W. Anderson",
+    "researcherId": "person-philip-w-anderson",
+    "contribution": "Complexity Science",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Philip%20W.%20Anderson",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 88
+      }
+    ]
+  },
+  {
+    "id": "hist-r89",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Self-Organization",
+    "matchingConceptName": "Self-Organization",
+    "conceptId": "concept-self-organization",
+    "originatorName": "Ilya Prigogine",
+    "researcherId": "person-ilya-prigogine",
+    "contribution": "Dissipative Structure, time, matter",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Ilya%20Prigogine",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 89
+      }
+    ]
+  },
+  {
+    "id": "hist-r90",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Self-Organization",
+    "matchingConceptName": "Self-Organization",
+    "conceptId": "concept-self-organization",
+    "originatorName": "Erich Jantsch",
+    "researcherId": "person-erich-jantsch",
+    "contribution": "Self-Organizing Universe",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Erich%20Jantsch",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 90
+      }
+    ]
+  },
+  {
+    "id": "hist-r91",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Self-Organization",
+    "matchingConceptName": "Self-Organization",
+    "conceptId": "concept-self-organization",
+    "originatorName": "Per Bak",
+    "researcherId": "person-per-bak",
+    "contribution": "Self-Organized Criticality",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Per%20Bak",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 91
+      }
+    ]
+  },
+  {
+    "id": "hist-r92",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Self-Organization",
+    "matchingConceptName": "Self-Organization",
+    "conceptId": "concept-self-organization",
+    "originatorName": "Hermann Haken",
+    "researcherId": "person-hermann-haken",
+    "contribution": "Self-Organization and Synergetics",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Hermann%20Haken",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 92
+      }
+    ]
+  },
+  {
+    "id": "hist-r93",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Self-Organization",
+    "matchingConceptName": "Self-Organization",
+    "conceptId": "concept-self-organization",
+    "originatorName": "Eshel Ben-Jacob",
+    "researcherId": "person-eshel-ben-jacob",
+    "contribution": "Self-Organization / Bacterial sociality",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Eshel%20Ben-Jacob",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 93
+      }
+    ]
+  },
+  {
+    "id": "hist-r94",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Autopoiesis",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Francisco Varela",
+    "researcherId": "person-francisco-varela",
+    "contribution": "Cognitive Science",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Francisco%20Varela",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 94
+      }
+    ]
+  },
+  {
+    "id": "hist-r95",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Complex Adaptive Systems",
+    "matchingConceptName": "Complex Adaptive Systems",
+    "conceptId": "concept-complex-adaptive-systems",
+    "originatorName": "Stuart Kauffman",
+    "researcherId": "person-stuart-kauffman",
+    "contribution": "Biology / Evolution, Autonomous Agents",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Stuart%20Kauffman",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 95
+      }
+    ]
+  },
+  {
+    "id": "hist-r96",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Synergetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Buckminster Fuller",
+    "researcherId": "person-buckminster-fuller",
+    "contribution": "Synergetics",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Buckminster%20Fuller",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 96
+      }
+    ]
+  },
+  {
+    "id": "hist-r97",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Synergetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Sergei Kurdyumov",
+    "researcherId": "person-sergei-kurdyumov",
+    "contribution": "Synergetics",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Sergei%20Kurdyumov",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 97
+      }
+    ]
+  },
+  {
+    "id": "hist-r98",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Emergence",
+    "matchingConceptName": "Emergence",
+    "conceptId": "concept-emergence",
+    "originatorName": "Murray Gell-Mann",
+    "researcherId": "person-murray-gell-mann",
+    "contribution": "Effective Complexity",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Murray%20Gell-Mann",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 98
+      }
+    ]
+  },
+  {
+    "id": "hist-r99",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Swarm Behavior",
+    "matchingConceptName": "Swarm Intelligence",
+    "conceptId": "concept-swarm-intelligence",
+    "originatorName": "Eric Bonabeau",
+    "researcherId": "person-eric-bonabeau",
+    "contribution": "Distributed / Swarm Intelligence",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Eric%20Bonabeau",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 99
+      }
+    ]
+  },
+  {
+    "id": "hist-r100",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Swarm Behavior",
+    "matchingConceptName": "Swarm Intelligence",
+    "conceptId": "concept-swarm-intelligence",
+    "originatorName": "Jean-Louis Deneubourg",
+    "researcherId": "person-jean-louis-deneubourg",
+    "contribution": "Swarm Intelligence / biological computation",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jean-Louis%20Deneubourg",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 100
+      }
+    ]
+  },
+  {
+    "id": "hist-r101",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Scaling, Hierarchies, Boundaries",
+    "matchingConceptName": "Scaling Laws",
+    "conceptId": "concept-scaling-laws",
+    "originatorName": "Geoffrey West",
+    "researcherId": "person-geoffrey-west",
+    "contribution": "Scaling Laws",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Geoffrey%20West",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 101
+      }
+    ]
+  },
+  {
+    "id": "hist-r102",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Scaling, Hierarchies, Boundaries",
+    "matchingConceptName": "Scaling Laws",
+    "conceptId": "concept-scaling-laws",
+    "originatorName": "Luís M. A. Bettencourt",
+    "researcherId": "person-luis-m-a-bettencourt",
+    "contribution": "Cities & Urbanization",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Lu%C3%ADs%20M.%20A.%20Bettencourt",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 102
+      }
+    ]
+  },
+  {
+    "id": "hist-r103",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Scaling, Hierarchies, Boundaries",
+    "matchingConceptName": "Scaling Laws",
+    "conceptId": "concept-scaling-laws",
+    "originatorName": "Paul Cilliers",
+    "researcherId": "person-paul-cilliers",
+    "contribution": "Philosophy, Boundaries, Hierarchies",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Paul%20Cilliers",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 103
+      }
+    ]
+  },
+  {
+    "id": "hist-r104",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Scaling, Hierarchies, Boundaries",
+    "matchingConceptName": "Scaling Laws",
+    "conceptId": "concept-scaling-laws",
+    "originatorName": "Mirta Galesic",
+    "researcherId": "person-mirta-galesic",
+    "contribution": "Human Social Dynamics",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Mirta%20Galesic",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 104
+      }
+    ]
+  },
+  {
+    "id": "hist-r105",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Systems Dynamics/Evolution",
+    "matchingConceptName": "Systems Dynamics",
+    "conceptId": "concept-systems-dynamics",
+    "originatorName": null,
+    "researcherId": null,
+    "contribution": "No person labeled on the map",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": null,
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 105
+      }
+    ]
+  },
+  {
+    "id": "hist-r106",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Resilience",
+    "matchingConceptName": "Resilience",
+    "conceptId": "concept-resilience",
+    "originatorName": "Liz Varga",
+    "researcherId": "person-liz-varga",
+    "contribution": "Engineering Resilient Complex Systems",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Liz%20Varga",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 106
+      }
+    ]
+  },
+  {
+    "id": "hist-r107",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Resilience",
+    "matchingConceptName": "Resilience",
+    "conceptId": "concept-resilience",
+    "originatorName": "Marten Scheffer",
+    "researcherId": "person-marten-scheffer",
+    "contribution": "Catastrophe theory",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Marten%20Scheffer",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 107
+      }
+    ]
+  },
+  {
+    "id": "hist-r108",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Resilience",
+    "matchingConceptName": "Resilience",
+    "conceptId": "concept-resilience",
+    "originatorName": "Carl Folke",
+    "researcherId": "person-carl-folke",
+    "contribution": "Coupled Ecosystems",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Carl%20Folke",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 108
+      }
+    ]
+  },
+  {
+    "id": "hist-r109",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Network Science",
+    "matchingConceptName": "Complex Networks",
+    "conceptId": "concept-complex-networks",
+    "originatorName": "Steven Strogatz",
+    "researcherId": "person-steven-strogatz",
+    "contribution": "Dynamics / Small World",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Steven%20Strogatz",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 109
+      }
+    ]
+  },
+  {
+    "id": "hist-r110",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Network Science",
+    "matchingConceptName": "Complex Networks",
+    "conceptId": "concept-complex-networks",
+    "originatorName": "Mark Granovetter",
+    "researcherId": "person-mark-granovetter",
+    "contribution": "Strength of Weak Ties",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Mark%20Granovetter",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 110
+      }
+    ]
+  },
+  {
+    "id": "hist-r111",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Network Science",
+    "matchingConceptName": "Complex Networks",
+    "conceptId": "concept-complex-networks",
+    "originatorName": "Duncan Watts",
+    "researcherId": "person-duncan-watts",
+    "contribution": "Small Worlds",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Duncan%20Watts",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 111
+      }
+    ]
+  },
+  {
+    "id": "hist-r112",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Network Science",
+    "matchingConceptName": "Complex Networks",
+    "conceptId": "concept-complex-networks",
+    "originatorName": "Réka Albert",
+    "researcherId": "person-reka-albert",
+    "contribution": "Scale-free networks",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=R%C3%A9ka%20Albert",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 112
+      }
+    ]
+  },
+  {
+    "id": "hist-r113",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Network Science",
+    "matchingConceptName": "Complex Networks",
+    "conceptId": "concept-complex-networks",
+    "originatorName": "Albert-László Barabási",
+    "researcherId": "person-albert-laszlo-barabasi",
+    "contribution": "Scale-free networks",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Albert-L%C3%A1szl%C3%B3%20Barab%C3%A1si",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 113
+      }
+    ]
+  },
+  {
+    "id": "hist-r114",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Network Science",
+    "matchingConceptName": "Complex Networks",
+    "conceptId": "concept-complex-networks",
+    "originatorName": "Roberta Sinatra",
+    "researcherId": "person-roberta-sinatra",
+    "contribution": "Networks & Data Science",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Roberta%20Sinatra",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 114
+      }
+    ]
+  },
+  {
+    "id": "hist-r115",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Network Science",
+    "matchingConceptName": "Complex Networks",
+    "conceptId": "concept-complex-networks",
+    "originatorName": "Alessandro Vespignani",
+    "researcherId": "person-alessandro-vespignani",
+    "contribution": "Complex Networks",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Alessandro%20Vespignani",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 115
+      }
+    ]
+  },
+  {
+    "id": "hist-r116",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Network Science",
+    "matchingConceptName": "Complex Networks",
+    "conceptId": "concept-complex-networks",
+    "originatorName": "Barry Wellman",
+    "researcherId": "person-barry-wellman",
+    "contribution": "Internet, INSNA",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Barry%20Wellman",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 116
+      }
+    ]
+  },
+  {
+    "id": "hist-r117",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Complexity and Globalisation",
+    "matchingConceptName": "Global Systems",
+    "conceptId": "concept-global-systems",
+    "originatorName": "Immanuel Wallerstein",
+    "researcherId": "person-immanuel-wallerstein",
+    "contribution": "World Systems Theory",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Immanuel%20Wallerstein",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 117
+      }
+    ]
+  },
+  {
+    "id": "hist-r118",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Complexity and Globalisation",
+    "matchingConceptName": "Global Systems",
+    "conceptId": "concept-global-systems",
+    "originatorName": "Manuel Castells",
+    "researcherId": "person-manuel-castells",
+    "contribution": "Global Network Society",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Manuel%20Castells",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 118
+      }
+    ]
+  },
+  {
+    "id": "hist-r119",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Complexity and Globalisation",
+    "matchingConceptName": "Global Systems",
+    "conceptId": "concept-global-systems",
+    "originatorName": "John Urry",
+    "researcherId": "person-john-urry",
+    "contribution": "Globalization / Social mobilities",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20Urry",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 119
+      }
+    ]
+  },
+  {
+    "id": "hist-r120",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Spatial/Geographical Complexity",
+    "matchingConceptName": "Cities as Complex Systems",
+    "conceptId": "concept-cities-as-complex-systems",
+    "originatorName": "Nigel Thrift",
+    "researcherId": "person-nigel-thrift",
+    "contribution": "Place & Time",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Nigel%20Thrift",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 120
+      }
+    ]
+  },
+  {
+    "id": "hist-r121",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Spatial/Geographical Complexity",
+    "matchingConceptName": "Cities as Complex Systems",
+    "conceptId": "concept-cities-as-complex-systems",
+    "originatorName": "David O'Sullivan",
+    "researcherId": "person-david-osullivan",
+    "contribution": "GIS, geography & Complexity",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=David%20O%27Sullivan",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 121
+      }
+    ]
+  },
+  {
+    "id": "hist-r122",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Spatial/Geographical Complexity",
+    "matchingConceptName": "Cities as Complex Systems",
+    "conceptId": "concept-cities-as-complex-systems",
+    "originatorName": "Céline Rozenblat",
+    "researcherId": "person-celine-rozenblat",
+    "contribution": "Urban Complexity Networks",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=C%C3%A9line%20Rozenblat",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 122
+      }
+    ]
+  },
+  {
+    "id": "hist-r123",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Intersectionality",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Sylvia Walby",
+    "researcherId": "person-sylvia-walby",
+    "contribution": "Gender / Inequality / Globalization",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Sylvia%20Walby",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 123
+      }
+    ]
+  },
+  {
+    "id": "hist-r124",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Intersectionality",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Patricia Hill Collins",
+    "researcherId": "person-patricia-hill-collins",
+    "contribution": "Race / Class / Gender",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Patricia%20Hill%20Collins",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 124
+      }
+    ]
+  },
+  {
+    "id": "hist-r125",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Intersectionality",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Leslie McCall",
+    "researcherId": "person-leslie-mccall",
+    "contribution": "Complex Inequality",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Leslie%20McCall",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 125
+      }
+    ]
+  },
+  {
+    "id": "hist-r126",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Applied Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "David Snowden",
+    "researcherId": "person-david-snowden",
+    "contribution": "Organizations & Applied Complexity",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=David%20Snowden",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 126
+      }
+    ]
+  },
+  {
+    "id": "hist-r127",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Applied Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Alexandra Penn",
+    "researcherId": "person-alexandra-penn",
+    "contribution": "Participatory Systems Mapping / Environment",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Alexandra%20Penn",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 127
+      }
+    ]
+  },
+  {
+    "id": "hist-r128",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Applied Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Brenda Zimmerman",
+    "researcherId": "person-brenda-zimmerman",
+    "contribution": "Organisational Strategy, Innovation, Change",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Brenda%20Zimmerman",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 128
+      }
+    ]
+  },
+  {
+    "id": "hist-r129",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Applied Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Sharon Zivkovic",
+    "researcherId": "person-sharon-zivkovic",
+    "contribution": "Social Entrepreneurship / Wicked Problems",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Sharon%20Zivkovic",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 129
+      }
+    ]
+  },
+  {
+    "id": "hist-r130",
+    "trackId": "track-3-complexity",
+    "trackLabel": "3 Complexity",
+    "mapConcept": "Applied Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Jac Vennix",
+    "researcherId": "person-jac-vennix",
+    "contribution": "Group Model Building",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jac%20Vennix",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 130
+      }
+    ]
+  },
+  {
+    "id": "hist-r131",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Cybernetics",
+    "matchingConceptName": "Cybernetics",
+    "conceptId": "concept-cybernetics",
+    "originatorName": "Norbert Wiener",
+    "researcherId": "person-norbert-wiener",
+    "contribution": "Cybernetics, Mathematics",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Norbert%20Wiener",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 131
+      }
+    ]
+  },
+  {
+    "id": "hist-r132",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Cybernetics",
+    "matchingConceptName": "Cybernetics",
+    "conceptId": "concept-cybernetics",
+    "originatorName": "W. Ross Ashby",
+    "researcherId": "person-w-ross-ashby",
+    "contribution": "Cybernetics of Mind",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=W.%20Ross%20Ashby",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 132
+      }
+    ]
+  },
+  {
+    "id": "hist-r133",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Cybernetics",
+    "matchingConceptName": "Cybernetics",
+    "conceptId": "concept-cybernetics",
+    "originatorName": "Claude Shannon",
+    "researcherId": "person-claude-shannon",
+    "contribution": "Information theory",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Claude%20Shannon",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 133
+      }
+    ]
+  },
+  {
+    "id": "hist-r134",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Cybernetics",
+    "matchingConceptName": "Cybernetics",
+    "conceptId": "concept-cybernetics",
+    "originatorName": "Gregory Bateson",
+    "researcherId": "person-gregory-bateson",
+    "contribution": "Ecology of mind",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Gregory%20Bateson",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 134
+      }
+    ]
+  },
+  {
+    "id": "hist-r135",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Cybernetics",
+    "matchingConceptName": "Cybernetics",
+    "conceptId": "concept-cybernetics",
+    "originatorName": "Arturo Rosenblueth",
+    "researcherId": "person-arturo-rosenblueth",
+    "contribution": "Physiology & Cybernetics",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Arturo%20Rosenblueth",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 135
+      }
+    ]
+  },
+  {
+    "id": "hist-r136",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "2nd Order Cybernetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Francis Heylighen",
+    "researcherId": "person-francis-heylighen",
+    "contribution": "Principia Cybernetica Project",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Francis%20Heylighen",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 136
+      }
+    ]
+  },
+  {
+    "id": "hist-r137",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "2nd Order Cybernetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Heinz von Foerster",
+    "researcherId": "person-heinz-von-foerster",
+    "contribution": "2nd order cybernetics",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Heinz%20von%20Foerster",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 137
+      }
+    ]
+  },
+  {
+    "id": "hist-r138",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "2nd Order Cybernetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Debora Hammond",
+    "researcherId": "person-debora-hammond",
+    "contribution": "Systems Thinking",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Debora%20Hammond",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 138
+      }
+    ]
+  },
+  {
+    "id": "hist-r139",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "2nd Order Cybernetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Jay Forrester",
+    "researcherId": "person-jay-forrester",
+    "contribution": "System dynamics",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jay%20Forrester",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 139
+      }
+    ]
+  },
+  {
+    "id": "hist-r140",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Systems Science",
+    "matchingConceptName": "General Systems Theory",
+    "conceptId": "concept-general-systems-theory",
+    "originatorName": "Talcott Parsons",
+    "researcherId": "person-talcott-parsons",
+    "contribution": "Sociology",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Talcott%20Parsons",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 140
+      }
+    ]
+  },
+  {
+    "id": "hist-r141",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Systems Science",
+    "matchingConceptName": "General Systems Theory",
+    "conceptId": "concept-general-systems-theory",
+    "originatorName": "George Klir",
+    "researcherId": "person-george-klir",
+    "contribution": "Systems Engineering",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=George%20Klir",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 141
+      }
+    ]
+  },
+  {
+    "id": "hist-r142",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Systems Science",
+    "matchingConceptName": "General Systems Theory",
+    "conceptId": "concept-general-systems-theory",
+    "originatorName": "Peter Checkland",
+    "researcherId": "person-peter-checkland",
+    "contribution": "Soft Systems Methodology",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Peter%20Checkland",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 142
+      }
+    ]
+  },
+  {
+    "id": "hist-r143",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Social Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Niklas Luhmann",
+    "researcherId": "person-niklas-luhmann",
+    "contribution": "Sociology",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Niklas%20Luhmann",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 143
+      }
+    ]
+  },
+  {
+    "id": "hist-r144",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Social Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Walter Buckley",
+    "researcherId": "person-walter-buckley",
+    "contribution": "Complex Adaptive Systems",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Walter%20Buckley",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 144
+      }
+    ]
+  },
+  {
+    "id": "hist-r145",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Social Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "J.B. Ruhl",
+    "researcherId": "person-j-b-ruhl",
+    "contribution": "Law's Complexity",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=J.B.%20Ruhl",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 145
+      }
+    ]
+  },
+  {
+    "id": "hist-r146",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Social Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Kenneth Bailey",
+    "researcherId": "person-kenneth-bailey",
+    "contribution": "Sociology Systems Theory",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Kenneth%20Bailey",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 146
+      }
+    ]
+  },
+  {
+    "id": "hist-r147",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Social Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Riane Eisler",
+    "researcherId": "person-riane-eisler",
+    "contribution": "Cultural Transformation",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Riane%20Eisler",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 147
+      }
+    ]
+  },
+  {
+    "id": "hist-r148",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Social Systems Theory",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Hans van der Zouwen",
+    "researcherId": "person-hans-van-der-zouwen",
+    "contribution": "Methods",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Hans%20van%20der%20Zouwen",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 148
+      }
+    ]
+  },
+  {
+    "id": "hist-r149",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Socio-Cybernetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Francisco Parra-Luna",
+    "researcherId": "person-francisco-parra-luna",
+    "contribution": "Sociocybernetics",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Francisco%20Parra-Luna",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 149
+      }
+    ]
+  },
+  {
+    "id": "hist-r150",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Socio-Cybernetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Felix Geyer",
+    "researcherId": "person-felix-geyer",
+    "contribution": "Alienation",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Felix%20Geyer",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 150
+      }
+    ]
+  },
+  {
+    "id": "hist-r151",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Socio-Cybernetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Katherine Hayles",
+    "researcherId": "person-katherine-hayles",
+    "contribution": "Posthumanism",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Katherine%20Hayles",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 151
+      }
+    ]
+  },
+  {
+    "id": "hist-r152",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Socio-Cybernetics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Margaret Archer",
+    "researcherId": "person-margaret-archer",
+    "contribution": "Morphogenesis",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Margaret%20Archer",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 152
+      }
+    ]
+  },
+  {
+    "id": "hist-r153",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Philosophy of Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Edgar Morin",
+    "researcherId": "person-edgar-morin",
+    "contribution": "Pensée Complexe",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Edgar%20Morin",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 153
+      }
+    ]
+  },
+  {
+    "id": "hist-r154",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Philosophy of Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Manuel DeLanda",
+    "researcherId": "person-manuel-delanda",
+    "contribution": "Assemblage Theory",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Manuel%20DeLanda",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 154
+      }
+    ]
+  },
+  {
+    "id": "hist-r155",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Philosophy of Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Ervin László",
+    "researcherId": "person-ervin-laszlo",
+    "contribution": "Systems Philosophy",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Ervin%20L%C3%A1szl%C3%B3",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 155
+      }
+    ]
+  },
+  {
+    "id": "hist-r156",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Philosophy of Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Bruno Latour",
+    "researcherId": "person-bruno-latour",
+    "contribution": "Actor Network Theory",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Bruno%20Latour",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 156
+      }
+    ]
+  },
+  {
+    "id": "hist-r157",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Economic Complexity",
+    "matchingConceptName": "Complexity Economics",
+    "conceptId": "concept-complexity-economics",
+    "originatorName": "W. Brian Arthur",
+    "researcherId": "person-w-brian-arthur",
+    "contribution": "Economic Complexity",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=W.%20Brian%20Arthur",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 157
+      }
+    ]
+  },
+  {
+    "id": "hist-r158",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Economic Complexity",
+    "matchingConceptName": "Complexity Economics",
+    "conceptId": "concept-complexity-economics",
+    "originatorName": "Samuel Bowles",
+    "researcherId": "person-samuel-bowles",
+    "contribution": "Co-Evolution / Inequality",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Samuel%20Bowles",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 158
+      }
+    ]
+  },
+  {
+    "id": "hist-r159",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Economic Complexity",
+    "matchingConceptName": "Complexity Economics",
+    "conceptId": "concept-complexity-economics",
+    "originatorName": "John Miller",
+    "researcherId": "person-john-miller",
+    "contribution": "Computational economics",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20Miller",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 159
+      }
+    ]
+  },
+  {
+    "id": "hist-r160",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Economic Complexity",
+    "matchingConceptName": "Complexity Economics",
+    "conceptId": "concept-complexity-economics",
+    "originatorName": "César Hidalgo",
+    "researcherId": "person-cesar-hidalgo",
+    "contribution": "Economic Complexity",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=C%C3%A9sar%20Hidalgo",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 160
+      }
+    ]
+  },
+  {
+    "id": "hist-r161",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Economic Complexity",
+    "matchingConceptName": "Complexity Economics",
+    "conceptId": "concept-complexity-economics",
+    "originatorName": "Friedrich Hayek",
+    "researcherId": "person-friedrich-hayek",
+    "contribution": "Economy as Complex System",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Friedrich%20Hayek",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 161
+      }
+    ]
+  },
+  {
+    "id": "hist-r162",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Economic Complexity",
+    "matchingConceptName": "Complexity Economics",
+    "conceptId": "concept-complexity-economics",
+    "originatorName": "C.H. Hommes",
+    "researcherId": "person-c-h-hommes",
+    "contribution": "Computational economics",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=C.H.%20Hommes",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 162
+      }
+    ]
+  },
+  {
+    "id": "hist-r163",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Economic Complexity",
+    "matchingConceptName": "Complexity Economics",
+    "conceptId": "concept-complexity-economics",
+    "originatorName": "Hideki Takayasu",
+    "researcherId": "person-hideki-takayasu",
+    "contribution": "Power Laws, Econophysics",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Hideki%20Takayasu",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 163
+      }
+    ]
+  },
+  {
+    "id": "hist-r164",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "E-Science",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "John Taylor",
+    "researcherId": "person-john-taylor",
+    "contribution": "e-science",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20Taylor",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 164
+      }
+    ]
+  },
+  {
+    "id": "hist-r165",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Digital Social Science",
+    "matchingConceptName": "Digital Trace Analysis",
+    "conceptId": "concept-digital-trace-analysis",
+    "originatorName": "Deborah Lupton",
+    "researcherId": "person-deborah-lupton",
+    "contribution": "Digital Sociology, Digital health",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Deborah%20Lupton",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 165
+      }
+    ]
+  },
+  {
+    "id": "hist-r166",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Digital Social Science",
+    "matchingConceptName": "Digital Trace Analysis",
+    "conceptId": "concept-digital-trace-analysis",
+    "originatorName": "Richard Rogers",
+    "researcherId": "person-richard-rogers",
+    "contribution": "Digital Methods / Digital Cultures",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Richard%20Rogers",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 166
+      }
+    ]
+  },
+  {
+    "id": "hist-r167",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Digital Social Science",
+    "matchingConceptName": "Digital Trace Analysis",
+    "conceptId": "concept-digital-trace-analysis",
+    "originatorName": "Noortje Marres",
+    "researcherId": "person-noortje-marres",
+    "contribution": "Digital Sociology / E-Science Methods",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Noortje%20Marres",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 167
+      }
+    ]
+  },
+  {
+    "id": "hist-r168",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Big Data / Data Science",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Michael Stonebraker",
+    "researcherId": "person-michael-stonebraker",
+    "contribution": "Relational Database Management",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Michael%20Stonebraker",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 168
+      }
+    ]
+  },
+  {
+    "id": "hist-r169",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Big Data / Data Science",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Anil K. Maheshwari",
+    "researcherId": "person-anil-k-maheshwari",
+    "contribution": "Big Data Analytics",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Anil%20K.%20Maheshwari",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 169
+      }
+    ]
+  },
+  {
+    "id": "hist-r170",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Visual Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Tomás Saraceno",
+    "researcherId": "person-tomas-saraceno",
+    "contribution": "Entangled ecological architectures",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Tom%C3%A1s%20Saraceno",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 170
+      }
+    ]
+  },
+  {
+    "id": "hist-r171",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Visual Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Chiharu Shiota",
+    "researcherId": "person-chiharu-shiota",
+    "contribution": "Memory webs and absence",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Chiharu%20Shiota",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 171
+      }
+    ]
+  },
+  {
+    "id": "hist-r172",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Visual Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Sarah Sze",
+    "researcherId": "person-sarah-sze",
+    "contribution": "Accumulated informational systems",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Sarah%20Sze",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 172
+      }
+    ]
+  },
+  {
+    "id": "hist-r173",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Visual Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Matthew Ritchie",
+    "researcherId": "person-matthew-ritchie",
+    "contribution": "Mythic systemic cosmologies",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Matthew%20Ritchie",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 173
+      }
+    ]
+  },
+  {
+    "id": "hist-r174",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Complexity Political Science",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "David Easton",
+    "researcherId": "person-david-easton",
+    "contribution": "Systems Political Science",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=David%20Easton",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 174
+      }
+    ]
+  },
+  {
+    "id": "hist-r175",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Complexity Policy",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Scott Page",
+    "researcherId": "person-scott-page",
+    "contribution": "The Difference",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Scott%20Page",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 175
+      }
+    ]
+  },
+  {
+    "id": "hist-r176",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Complexity Policy",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Robert Geyer",
+    "researcherId": "person-robert-geyer",
+    "contribution": "Public Policy / International Politics",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Robert%20Geyer",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 176
+      }
+    ]
+  },
+  {
+    "id": "hist-r177",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Complexity Policy",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Graham Room",
+    "researcherId": "person-graham-room",
+    "contribution": "Public Policy, Agile Actors",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Graham%20Room",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 177
+      }
+    ]
+  },
+  {
+    "id": "hist-r178",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Complexity Policy",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Michael Wolfson",
+    "researcherId": "person-michael-wolfson",
+    "contribution": "Government / Policy / ABM",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Michael%20Wolfson",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 178
+      }
+    ]
+  },
+  {
+    "id": "hist-r179",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Complexity Policy",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Eve Mitleton-Kelly",
+    "researcherId": "person-eve-mitleton-kelly",
+    "contribution": "Policy / Methods / Organizations",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Eve%20Mitleton-Kelly",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 179
+      }
+    ]
+  },
+  {
+    "id": "hist-r180",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Complexity Policy",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Phil Haynes",
+    "researcherId": "person-phil-haynes",
+    "contribution": "Policy & Dynamics, Pattern Synthesis",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Phil%20Haynes",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 180
+      }
+    ]
+  },
+  {
+    "id": "hist-r181",
+    "trackId": "track-4-cybernetics",
+    "trackLabel": "4 Cybernetics",
+    "mapConcept": "Complexity Policy",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Peter Barbrook-Johnson",
+    "researcherId": "person-peter-barbrook-johnson",
+    "contribution": "Computational Modeling / Public Policy",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Peter%20Barbrook-Johnson",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 181
+      }
+    ]
+  },
+  {
+    "id": "hist-r182",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Artificial Intelligence",
+    "matchingConceptName": "Artificial Intelligence",
+    "conceptId": "concept-artificial-intelligence",
+    "originatorName": "Walter Pitts",
+    "researcherId": "person-walter-pitts",
+    "contribution": "Founder",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Walter%20Pitts",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 182
+      }
+    ]
+  },
+  {
+    "id": "hist-r183",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Artificial Intelligence",
+    "matchingConceptName": "Artificial Intelligence",
+    "conceptId": "concept-artificial-intelligence",
+    "originatorName": "Warren McCulloch",
+    "researcherId": "person-warren-mcculloch",
+    "contribution": "AI Founder",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Warren%20McCulloch",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 183
+      }
+    ]
+  },
+  {
+    "id": "hist-r184",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Artificial Intelligence",
+    "matchingConceptName": "Artificial Intelligence",
+    "conceptId": "concept-artificial-intelligence",
+    "originatorName": "Herbert Simon",
+    "researcherId": "person-herbert-simon",
+    "contribution": "Bounded Rationality / AI",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Herbert%20Simon",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 184
+      }
+    ]
+  },
+  {
+    "id": "hist-r185",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Artificial Intelligence",
+    "matchingConceptName": "Artificial Intelligence",
+    "conceptId": "concept-artificial-intelligence",
+    "originatorName": "Doina Precup",
+    "researcherId": "person-doina-precup",
+    "contribution": "AI and uncertainty",
+    "era": "1940-1950s",
+    "eraSortKey": 1940,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Doina%20Precup",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 185
+      }
+    ]
+  },
+  {
+    "id": "hist-r186",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Cognitive Science",
+    "matchingConceptName": "Cognitive Systems",
+    "conceptId": "concept-cognitive-systems",
+    "originatorName": "Marvin Minsky",
+    "researcherId": "person-marvin-minsky",
+    "contribution": "Cognitive Science",
+    "era": "1960s",
+    "eraSortKey": 1960,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Marvin%20Minsky",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 186
+      }
+    ]
+  },
+  {
+    "id": "hist-r187",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Cognitive Science",
+    "matchingConceptName": "Cognitive Systems",
+    "conceptId": "concept-cognitive-systems",
+    "originatorName": "Péter Érdi",
+    "researcherId": "person-peter-erdi",
+    "contribution": "Computational Neurology / Cognition",
+    "era": "1960s",
+    "eraSortKey": 1960,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=P%C3%A9ter%20%C3%89rdi",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 187
+      }
+    ]
+  },
+  {
+    "id": "hist-r188",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Cognitive Science",
+    "matchingConceptName": "Cognitive Systems",
+    "conceptId": "concept-cognitive-systems",
+    "originatorName": "Evan Thompson",
+    "researcherId": "person-evan-thompson",
+    "contribution": "Embodied Mind",
+    "era": "1960s",
+    "eraSortKey": 1960,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Evan%20Thompson",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 188
+      }
+    ]
+  },
+  {
+    "id": "hist-r189",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Cognitive Science",
+    "matchingConceptName": "Cognitive Systems",
+    "conceptId": "concept-cognitive-systems",
+    "originatorName": "Eleanor Rosch",
+    "researcherId": "person-eleanor-rosch",
+    "contribution": "Embodied Mind",
+    "era": "1960s",
+    "eraSortKey": 1960,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Eleanor%20Rosch",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 189
+      }
+    ]
+  },
+  {
+    "id": "hist-r190",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Semiotics / Linguistics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Robert Hodge",
+    "researcherId": "person-robert-hodge",
+    "contribution": "Semiotics / social complexity",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Robert%20Hodge",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 190
+      }
+    ]
+  },
+  {
+    "id": "hist-r191",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Semiotics / Linguistics",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Noam Chomsky",
+    "researcherId": "person-noam-chomsky",
+    "contribution": "Linguistics",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Noam%20Chomsky",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 191
+      }
+    ]
+  },
+  {
+    "id": "hist-r192",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Cellular Automata",
+    "matchingConceptName": "Cellular Automata",
+    "conceptId": "concept-cellular-automata",
+    "originatorName": "John von Neumann",
+    "researcherId": "person-john-von-neumann",
+    "contribution": "Cellular Automata / Game Theory",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20von%20Neumann",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 192
+      }
+    ]
+  },
+  {
+    "id": "hist-r193",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Cellular Automata",
+    "matchingConceptName": "Cellular Automata",
+    "conceptId": "concept-cellular-automata",
+    "originatorName": "Andrei Kolmogorov",
+    "researcherId": "person-andrei-kolmogorov",
+    "contribution": "Complexity & Information",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Andrei%20Kolmogorov",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 193
+      }
+    ]
+  },
+  {
+    "id": "hist-r194",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Cellular Automata",
+    "matchingConceptName": "Cellular Automata",
+    "conceptId": "concept-cellular-automata",
+    "originatorName": "Stephen Wolfram",
+    "researcherId": "person-stephen-wolfram",
+    "contribution": "Cellular Automata",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Stephen%20Wolfram",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 194
+      }
+    ]
+  },
+  {
+    "id": "hist-r195",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Connectionism",
+    "matchingConceptName": "Neural Networks",
+    "conceptId": "concept-neural-networks",
+    "originatorName": "Frank Rosenblatt",
+    "researcherId": "person-frank-rosenblatt",
+    "contribution": "Connectionism",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Frank%20Rosenblatt",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 195
+      }
+    ]
+  },
+  {
+    "id": "hist-r196",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Connectionism",
+    "matchingConceptName": "Neural Networks",
+    "conceptId": "concept-neural-networks",
+    "originatorName": "Teuvo Kohonen",
+    "researcherId": "person-teuvo-kohonen",
+    "contribution": "Self-Organizing Map (printed 'Kohnen' on the map)",
+    "era": "1970s",
+    "eraSortKey": 1970,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Teuvo%20Kohonen",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 196
+      }
+    ]
+  },
+  {
+    "id": "hist-r197",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Complexity Theory",
+    "matchingConceptName": "Computational Complexity",
+    "conceptId": "concept-computational-complexity",
+    "originatorName": "Stephen Cook",
+    "researcherId": "person-stephen-cook",
+    "contribution": "Computational / Time Complexity",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Stephen%20Cook",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 197
+      }
+    ]
+  },
+  {
+    "id": "hist-r198",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Complexity Theory",
+    "matchingConceptName": "Computational Complexity",
+    "conceptId": "concept-computational-complexity",
+    "originatorName": "Charles H. Bennett",
+    "researcherId": "person-charles-h-bennett",
+    "contribution": "Quantum Computation",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Charles%20H.%20Bennett",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 198
+      }
+    ]
+  },
+  {
+    "id": "hist-r199",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Complexity Theory",
+    "matchingConceptName": "Computational Complexity",
+    "conceptId": "concept-computational-complexity",
+    "originatorName": "Hector Zenil",
+    "researcherId": "person-hector-zenil",
+    "contribution": "Algorithmic Complexity",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Hector%20Zenil",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 199
+      }
+    ]
+  },
+  {
+    "id": "hist-r200",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Genetic Algorithms",
+    "matchingConceptName": "Genetic Algorithms",
+    "conceptId": "concept-genetic-algorithms",
+    "originatorName": "John Holland",
+    "researcherId": "person-john-holland",
+    "contribution": "Genetic Algorithms, Emergence",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20Holland",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 200
+      }
+    ]
+  },
+  {
+    "id": "hist-r201",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Artificial Life",
+    "matchingConceptName": "Artificial Life",
+    "conceptId": "concept-artificial-life",
+    "originatorName": "Christopher Langton",
+    "researcherId": "person-christopher-langton",
+    "contribution": "AI in computers",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Christopher%20Langton",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 201
+      }
+    ]
+  },
+  {
+    "id": "hist-r202",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Artificial Life",
+    "matchingConceptName": "Artificial Life",
+    "conceptId": "concept-artificial-life",
+    "originatorName": "John Conway",
+    "researcherId": "person-john-conway",
+    "contribution": "Game of Life",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=John%20Conway",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 202
+      }
+    ]
+  },
+  {
+    "id": "hist-r203",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Agent Based Modeling",
+    "matchingConceptName": "Agent-Based Modeling",
+    "conceptId": "concept-agent-based-modeling",
+    "originatorName": "Bruce Edmonds",
+    "researcherId": "person-bruce-edmonds",
+    "contribution": "Simulation, Public Policy",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Bruce%20Edmonds",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 203
+      }
+    ]
+  },
+  {
+    "id": "hist-r204",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Agent Based Modeling",
+    "matchingConceptName": "Agent-Based Modeling",
+    "conceptId": "concept-agent-based-modeling",
+    "originatorName": "Joshua Epstein & Robert Axtell",
+    "researcherId": "person-joshua-epstein-and-robert-axtell",
+    "contribution": "Artificial Societies",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Joshua%20Epstein%20%26%20Robert%20Axtell",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 204
+      }
+    ]
+  },
+  {
+    "id": "hist-r205",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Agent Based Modeling",
+    "matchingConceptName": "Agent-Based Modeling",
+    "conceptId": "concept-agent-based-modeling",
+    "originatorName": "Nigel Gilbert",
+    "researcherId": "person-nigel-gilbert",
+    "contribution": "ABMs / public policy",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Nigel%20Gilbert",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 205
+      }
+    ]
+  },
+  {
+    "id": "hist-r206",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Agent Based Modeling",
+    "matchingConceptName": "Agent-Based Modeling",
+    "conceptId": "concept-agent-based-modeling",
+    "originatorName": "Lada Adamic",
+    "researcherId": "person-lada-adamic",
+    "contribution": "Networks / Computational Modeling",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Lada%20Adamic",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 206
+      }
+    ]
+  },
+  {
+    "id": "hist-r207",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Agent Based Modeling",
+    "matchingConceptName": "Agent-Based Modeling",
+    "conceptId": "concept-agent-based-modeling",
+    "originatorName": "Flaminio Squazzoni",
+    "researcherId": "person-flaminio-squazzoni",
+    "contribution": "ABM and Socio-economics",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Flaminio%20Squazzoni",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 207
+      }
+    ]
+  },
+  {
+    "id": "hist-r208",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Agent Based Modeling",
+    "matchingConceptName": "Agent-Based Modeling",
+    "conceptId": "concept-agent-based-modeling",
+    "originatorName": "Elizabeth E. Bruch",
+    "researcherId": "person-elizabeth-e-bruch",
+    "contribution": "Quantitative Sociology",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Elizabeth%20E.%20Bruch",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 208
+      }
+    ]
+  },
+  {
+    "id": "hist-r209",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Agent Based Modeling",
+    "matchingConceptName": "Agent-Based Modeling",
+    "conceptId": "concept-agent-based-modeling",
+    "originatorName": "Loet Leydesdorff",
+    "researcherId": "person-loet-leydesdorff",
+    "contribution": "Complexity of Communication",
+    "era": "1980s",
+    "eraSortKey": 1980,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Loet%20Leydesdorff",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 209
+      }
+    ]
+  },
+  {
+    "id": "hist-r210",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Robotics/Multi-Agent Modeling",
+    "matchingConceptName": "Multi-Agent Systems",
+    "conceptId": "concept-multi-agent-systems",
+    "originatorName": "Michael Wooldridge",
+    "researcherId": "person-michael-wooldridge",
+    "contribution": "Editor, AAMAS",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Michael%20Wooldridge",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 210
+      }
+    ]
+  },
+  {
+    "id": "hist-r211",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Robotics/Multi-Agent Modeling",
+    "matchingConceptName": "Multi-Agent Systems",
+    "conceptId": "concept-multi-agent-systems",
+    "originatorName": "Katia Sycara",
+    "researcherId": "person-katia-sycara",
+    "contribution": "Robotics / Multi-agent Systems",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Katia%20Sycara",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 211
+      }
+    ]
+  },
+  {
+    "id": "hist-r212",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Data Mining",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "William S. Cleveland",
+    "researcherId": "person-william-s-cleveland",
+    "contribution": "Machine Learning / Data Visualization",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=William%20S.%20Cleveland",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 212
+      }
+    ]
+  },
+  {
+    "id": "hist-r213",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Data Mining",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Nathalie Vialaneix",
+    "researcherId": "person-nathalie-vialaneix",
+    "contribution": "SOM / Neural Nets",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Nathalie%20Vialaneix",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 213
+      }
+    ]
+  },
+  {
+    "id": "hist-r214",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Data Mining",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Valeria Krzhizhanovskaya",
+    "researcherId": "person-valeria-krzhizhanovskaya",
+    "contribution": "Computational methods",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Valeria%20Krzhizhanovskaya",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 214
+      }
+    ]
+  },
+  {
+    "id": "hist-r215",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Data Mining",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Gregory Piatetsky-Shapiro",
+    "researcherId": "person-gregory-piatetsky-shapiro",
+    "contribution": "Knowledge Discovery in Databases",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Gregory%20Piatetsky-Shapiro",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 215
+      }
+    ]
+  },
+  {
+    "id": "hist-r216",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Data Mining",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Melanie Mitchell",
+    "researcherId": "person-melanie-mitchell",
+    "contribution": "Computation in complex systems",
+    "era": "1990s",
+    "eraSortKey": 1990,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Melanie%20Mitchell",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 216
+      }
+    ]
+  },
+  {
+    "id": "hist-r217",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Science",
+    "matchingConceptName": "Complex Systems Simulation",
+    "conceptId": "concept-complex-systems-simulation",
+    "originatorName": "Peter Coveney",
+    "researcherId": "person-peter-coveney",
+    "contribution": "Computational Science / Chemistry",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Peter%20Coveney",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 217
+      }
+    ]
+  },
+  {
+    "id": "hist-r218",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Science",
+    "matchingConceptName": "Complex Systems Simulation",
+    "conceptId": "concept-complex-systems-simulation",
+    "originatorName": "Jeannette Wing",
+    "researcherId": "person-jeannette-wing",
+    "contribution": "Computational Thinking",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jeannette%20Wing",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 218
+      }
+    ]
+  },
+  {
+    "id": "hist-r219",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Social Science",
+    "matchingConceptName": "Computational Social Science",
+    "conceptId": "concept-computational-social-science",
+    "originatorName": "Petter Törnberg",
+    "researcherId": "person-petter-tornberg",
+    "contribution": "Heterodox Computational Social Science",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Petter%20T%C3%B6rnberg",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 219
+      }
+    ]
+  },
+  {
+    "id": "hist-r220",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Social Science",
+    "matchingConceptName": "Computational Social Science",
+    "conceptId": "concept-computational-social-science",
+    "originatorName": "Robin Purshouse",
+    "researcherId": "person-robin-purshouse",
+    "contribution": "Decision Modelling, ABM / Policy",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Robin%20Purshouse",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 220
+      }
+    ]
+  },
+  {
+    "id": "hist-r221",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Social Science",
+    "matchingConceptName": "Computational Social Science",
+    "conceptId": "concept-computational-social-science",
+    "originatorName": "Debraj Roy",
+    "researcherId": "person-debraj-roy",
+    "contribution": "Modeling Urban Processes",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Debraj%20Roy",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 221
+      }
+    ]
+  },
+  {
+    "id": "hist-r222",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Social Science",
+    "matchingConceptName": "Computational Social Science",
+    "conceptId": "concept-computational-social-science",
+    "originatorName": "César García-Díaz",
+    "researcherId": "person-cesar-garcia-diaz",
+    "contribution": "Simulation in Social Science",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=C%C3%A9sar%20Garc%C3%ADa-D%C3%ADaz",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 222
+      }
+    ]
+  },
+  {
+    "id": "hist-r223",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Social Science",
+    "matchingConceptName": "Computational Social Science",
+    "conceptId": "concept-computational-social-science",
+    "originatorName": "Philippe Giabbanelli",
+    "researcherId": "person-philippe-giabbanelli",
+    "contribution": "Computational Intelligence / Data Mining / Public Health",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Philippe%20Giabbanelli",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 223
+      }
+    ]
+  },
+  {
+    "id": "hist-r224",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Computational Social Science",
+    "matchingConceptName": "Computational Social Science",
+    "conceptId": "concept-computational-social-science",
+    "originatorName": "Jennifer Badham",
+    "researcherId": "person-jennifer-badham",
+    "contribution": "ABM / Networks",
+    "era": "2000s",
+    "eraSortKey": 2000,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Jennifer%20Badham",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 224
+      }
+    ]
+  },
+  {
+    "id": "hist-r225",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Case-Based Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "David Byrne",
+    "researcherId": "person-david-byrne",
+    "contribution": "Complex Realism / Case-based Modeling",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=David%20Byrne",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 225
+      }
+    ]
+  },
+  {
+    "id": "hist-r226",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Case-Based Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Charles Ragin",
+    "researcherId": "person-charles-ragin",
+    "contribution": "Founder of QCA, Fuzzy Set Social Science",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Charles%20Ragin",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 226
+      }
+    ]
+  },
+  {
+    "id": "hist-r227",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Qualitative Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Lasse Gerrits",
+    "researcherId": "person-lasse-gerrits",
+    "contribution": "QCA / Public Admin / Urban Planning",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Lasse%20Gerrits",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 227
+      }
+    ]
+  },
+  {
+    "id": "hist-r228",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Qualitative Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Sofia Pagliarin",
+    "researcherId": "person-sofia-pagliarin",
+    "contribution": "Qualitative Complexity / Mixed Methods",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Sofia%20Pagliarin",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 228
+      }
+    ]
+  },
+  {
+    "id": "hist-r229",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Qualitative Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Brian Castellani",
+    "researcherId": "person-brian-castellani",
+    "contribution": "Case-Based Modeling / Configurational Theory",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Brian%20Castellani",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 229
+      }
+    ]
+  },
+  {
+    "id": "hist-r230",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Qualitative Complexity",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Wendy Dyer",
+    "researcherId": "person-wendy-dyer",
+    "contribution": "Cluster Analysis / Case-Based Method",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Wendy%20Dyer",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 230
+      }
+    ]
+  },
+  {
+    "id": "hist-r231",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Interdisciplinary Methods",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Malcolm Williams",
+    "researcherId": "person-malcolm-williams",
+    "contribution": "Complex realism in social research",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Malcolm%20Williams",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 231
+      }
+    ]
+  },
+  {
+    "id": "hist-r232",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Interdisciplinary Methods",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Rajeev Rajaram",
+    "researcherId": "person-rajeev-rajaram",
+    "contribution": "Dynamical Systems / Case-Based Entropy",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Rajeev%20Rajaram",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 232
+      }
+    ]
+  },
+  {
+    "id": "hist-r233",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Interdisciplinary Methods",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Celia Lury",
+    "researcherId": "person-celia-lury",
+    "contribution": "Interdisciplinary Methodologies",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Celia%20Lury",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 233
+      }
+    ]
+  },
+  {
+    "id": "hist-r234",
+    "trackId": "track-5-ai-and-computation",
+    "trackLabel": "5 AI & Computation",
+    "mapConcept": "Interdisciplinary Methods",
+    "matchingConceptName": null,
+    "conceptId": null,
+    "originatorName": "Emma Uprichard",
+    "researcherId": "person-emma-uprichard",
+    "contribution": "Time / Big Data / Interdisciplinary Methods",
+    "era": "2010s",
+    "eraSortKey": 2010,
+    "eraIsApproximate": true,
+    "reference": {
+      "url": "https://en.wikipedia.org/w/index.php?search=Emma%20Uprichard",
+      "kind": "wikipedia-search",
+      "generatedByFormula": true,
+      "status": "unchecked"
+    },
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Map Originators",
+        "row": 234
+      }
+    ]
+  }
+]

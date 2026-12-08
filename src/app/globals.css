@@ -1,0 +1,112 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/source-serif-4";
+@import "@fontsource-variable/jetbrains-mono";
+
+@theme {
+  --color-bg: #101c24;
+  --color-panel: #172832;
+  --color-panel-2: #1c303b;
+  --color-line: #2c414a;
+  --color-ink: #edf2ed;
+  --color-muted: #aabfbe;
+  --color-accent: #b8e39b;
+  --color-accent-2: #89c8ce;
+  --color-warn: #e8c27a;
+  --color-node-concept: #b8e39b;
+  --color-node-domain: #89c8ce;
+  --color-node-researcher: #e8c27a;
+  --color-node-contribution: #d9a0cf;
+  --color-node-track: #f0957a;
+  --color-node-originator: #a9b3e8;
+  --color-node-reference: #7f959b;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Source Serif 4 Variable", ui-serif, Georgia, serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+  }
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--color-accent) 35%, transparent);
+  }
+  input[type="range"] {
+    accent-color: var(--color-accent);
+  }
+  mark {
+    background: color-mix(in srgb, var(--color-accent) 28%, transparent);
+    color: inherit;
+    border-radius: 2px;
+    padding: 0 1px;
+  }
+}
+
+@layer components {
+  /* Small uppercase label used above headings and in data panels. */
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-accent-2);
+  }
+  .prose-atlas {
+    color: var(--color-muted);
+    line-height: 1.7;
+    max-width: 68ch;
+  }
+  .prose-atlas strong {
+    color: var(--color-ink);
+    font-weight: 600;
+  }
+  .prose-atlas a {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  /* Faint coordinate grid used behind hero and section headers. */
+  .grid-backdrop {
+    background-image:
+      linear-gradient(to right, color-mix(in srgb, var(--color-line) 45%, transparent) 1px, transparent 1px),
+      linear-gradient(to bottom, color-mix(in srgb, var(--color-line) 45%, transparent) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6184 @@
+[
+  {
+    "id": "orig-r2",
+    "conceptName": "Complexity Theory",
+    "conceptId": "concept-complexity-theory",
+    "text": "Warren Weaver (“Science and Complexity”, 1948); Herbert Simon (“The Architecture of Complexity”, 1962)",
+    "attributions": [
+      "Warren Weaver (“Science and Complexity”, 1948)",
+      "Herbert Simon (“The Architecture of Complexity”, 1962)"
+    ],
+    "mentionedResearcherIds": [
+      "person-warren-weaver",
+      "person-herbert-simon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 2
+      }
+    ]
+  },
+  {
+    "id": "orig-r3",
+    "conceptName": "Complexity Measures",
+    "conceptId": "concept-complexity-measures",
+    "text": "Seth Lloyd (survey of complexity measures, 2001); Maurice Halstead (software metrics, 1977; the subject of the linked page)",
+    "attributions": [
+      "Seth Lloyd (survey of complexity measures, 2001)",
+      "Maurice Halstead (software metrics, 1977",
+      "the subject of the linked page)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 3
+      }
+    ]
+  },
+  {
+    "id": "orig-r4",
+    "conceptName": "Algorithmic Complexity",
+    "conceptId": "concept-algorithmic-complexity",
+    "text": "Ray Solomonoff (1960-64); Andrei Kolmogorov (1965); Gregory Chaitin (1966-69)",
+    "attributions": [
+      "Ray Solomonoff (1960-64)",
+      "Andrei Kolmogorov (1965)",
+      "Gregory Chaitin (1966-69)"
+    ],
+    "mentionedResearcherIds": [
+      "person-andrei-kolmogorov"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 4
+      }
+    ]
+  },
+  {
+    "id": "orig-r5",
+    "conceptName": "Computational Complexity",
+    "conceptId": "concept-computational-complexity",
+    "text": "Juris Hartmanis & Richard Stearns (1965); Stephen Cook (NP-completeness, 1971); Richard Karp (1972); Leonid Levin (1973)",
+    "attributions": [
+      "Juris Hartmanis & Richard Stearns (1965)",
+      "Stephen Cook (NP-completeness, 1971)",
+      "Richard Karp (1972)",
+      "Leonid Levin (1973)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stephen-cook"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 5
+      }
+    ]
+  },
+  {
+    "id": "orig-r6",
+    "conceptName": "Effective Complexity",
+    "conceptId": "concept-effective-complexity",
+    "text": "Murray Gell-Mann & Seth Lloyd (1996)",
+    "attributions": [
+      "Murray Gell-Mann & Seth Lloyd (1996)"
+    ],
+    "mentionedResearcherIds": [
+      "person-murray-gell-mann"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 6
+      }
+    ]
+  },
+  {
+    "id": "orig-r7",
+    "conceptName": "Logical Depth",
+    "conceptId": "concept-logical-depth",
+    "text": "Charles H. Bennett (1988)",
+    "attributions": [
+      "Charles H. Bennett (1988)"
+    ],
+    "mentionedResearcherIds": [
+      "person-charles-h-bennett"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 7
+      }
+    ]
+  },
+  {
+    "id": "orig-r8",
+    "conceptName": "Statistical Complexity",
+    "conceptId": "concept-statistical-complexity",
+    "text": "James Crutchfield & Karl Young (1989)",
+    "attributions": [
+      "James Crutchfield & Karl Young (1989)"
+    ],
+    "mentionedResearcherIds": [
+      "person-james-crutchfield"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 8
+      }
+    ]
+  },
+  {
+    "id": "orig-r9",
+    "conceptName": "Emergence Theory",
+    "conceptId": "concept-emergence-theory",
+    "text": "George Henry Lewes (coined “emergent”, 1875); C. D. Broad (1925); Philip W. Anderson (“More Is Different”, 1972)",
+    "attributions": [
+      "George Henry Lewes (coined “emergent”, 1875)",
+      "C. D. Broad (1925)",
+      "Philip W. Anderson (“More Is Different”, 1972)"
+    ],
+    "mentionedResearcherIds": [
+      "person-philip-w-anderson"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 9
+      }
+    ]
+  },
+  {
+    "id": "orig-r10",
+    "conceptName": "Emergence",
+    "conceptId": "concept-emergence",
+    "text": "George Henry Lewes (coined “emergent”, 1875); C. D. Broad (1925); Philip W. Anderson (“More Is Different”, 1972)",
+    "attributions": [
+      "George Henry Lewes (coined “emergent”, 1875)",
+      "C. D. Broad (1925)",
+      "Philip W. Anderson (“More Is Different”, 1972)"
+    ],
+    "mentionedResearcherIds": [
+      "person-philip-w-anderson"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 10
+      }
+    ]
+  },
+  {
+    "id": "orig-r11",
+    "conceptName": "Weak Emergence",
+    "conceptId": "concept-weak-emergence",
+    "text": "Mark Bedau (1997)",
+    "attributions": [
+      "Mark Bedau (1997)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 11
+      }
+    ]
+  },
+  {
+    "id": "orig-r12",
+    "conceptName": "Strong Emergence",
+    "conceptId": "concept-strong-emergence",
+    "text": "C. D. Broad (1925); David Chalmers (“Strong and Weak Emergence”, 2006)",
+    "attributions": [
+      "C. D. Broad (1925)",
+      "David Chalmers (“Strong and Weak Emergence”, 2006)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 12
+      }
+    ]
+  },
+  {
+    "id": "orig-r13",
+    "conceptName": "Downward Causation",
+    "conceptId": "concept-downward-causation",
+    "text": "Donald T. Campbell (1974); Roger Sperry",
+    "attributions": [
+      "Donald T. Campbell (1974)",
+      "Roger Sperry"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 13
+      }
+    ]
+  },
+  {
+    "id": "orig-r14",
+    "conceptName": "Self-Organization",
+    "conceptId": "concept-self-organization",
+    "text": "W. Ross Ashby (1947); Heinz von Foerster (1960); Ilya Prigogine (dissipative structures); Hermann Haken (synergetics)",
+    "attributions": [
+      "W. Ross Ashby (1947)",
+      "Heinz von Foerster (1960)",
+      "Ilya Prigogine (dissipative structures)",
+      "Hermann Haken (synergetics)"
+    ],
+    "mentionedResearcherIds": [
+      "person-ilya-prigogine",
+      "person-hermann-haken",
+      "person-w-ross-ashby",
+      "person-heinz-von-foerster"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 14
+      }
+    ]
+  },
+  {
+    "id": "orig-r15",
+    "conceptName": "Spontaneous Order",
+    "conceptId": "concept-spontaneous-order",
+    "text": "Michael Polanyi (coined, 1951); Friedrich Hayek; earlier Adam Ferguson (1767)",
+    "attributions": [
+      "Michael Polanyi (coined, 1951)",
+      "Friedrich Hayek",
+      "earlier Adam Ferguson (1767)"
+    ],
+    "mentionedResearcherIds": [
+      "person-friedrich-hayek"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 15
+      }
+    ]
+  },
+  {
+    "id": "orig-r16",
+    "conceptName": "Pattern Formation",
+    "conceptId": "concept-pattern-formation",
+    "text": "Alan Turing (“The Chemical Basis of Morphogenesis”, 1952)",
+    "attributions": [
+      "Alan Turing (“The Chemical Basis of Morphogenesis”, 1952)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 16
+      }
+    ]
+  },
+  {
+    "id": "orig-r17",
+    "conceptName": "Distributed Coordination",
+    "conceptId": "concept-distributed-coordination",
+    "text": "Thomas Malone & Kevin Crowston (coordination theory, 1994)",
+    "attributions": [
+      "Thomas Malone & Kevin Crowston (coordination theory, 1994)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 17
+      }
+    ]
+  },
+  {
+    "id": "orig-r18",
+    "conceptName": "Autocatalytic Organization",
+    "conceptId": "concept-autocatalytic-organization",
+    "text": "Stuart Kauffman (autocatalytic sets, 1971); Manfred Eigen & Peter Schuster (hypercycle, 1977-79)",
+    "attributions": [
+      "Stuart Kauffman (autocatalytic sets, 1971)",
+      "Manfred Eigen & Peter Schuster (hypercycle, 1977-79)"
+    ],
+    "mentionedResearcherIds": [
+      "person-manfred-eigen",
+      "person-peter-schuster",
+      "person-stuart-kauffman"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 18
+      }
+    ]
+  },
+  {
+    "id": "orig-r19",
+    "conceptName": "Adaptation",
+    "conceptId": "concept-adaptation",
+    "text": "Charles Darwin (On the Origin of Species, 1859)",
+    "attributions": [
+      "Charles Darwin (On the Origin of Species, 1859)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 19
+      }
+    ]
+  },
+  {
+    "id": "orig-r20",
+    "conceptName": "Adaptive Systems",
+    "conceptId": "concept-adaptive-systems",
+    "text": "W. Ross Ashby (Design for a Brain, 1952); John Holland (Adaptation in Natural and Artificial Systems, 1975)",
+    "attributions": [
+      "W. Ross Ashby (Design for a Brain, 1952)",
+      "John Holland (Adaptation in Natural and Artificial Systems, 1975)"
+    ],
+    "mentionedResearcherIds": [
+      "person-w-ross-ashby",
+      "person-john-holland"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 20
+      }
+    ]
+  },
+  {
+    "id": "orig-r21",
+    "conceptName": "Adaptive Landscapes",
+    "conceptId": "concept-adaptive-landscapes",
+    "text": "Sewall Wright (fitness landscapes, 1932)",
+    "attributions": [
+      "Sewall Wright (fitness landscapes, 1932)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 21
+      }
+    ]
+  },
+  {
+    "id": "orig-r22",
+    "conceptName": "Coevolution",
+    "conceptId": "concept-coevolution",
+    "text": "Paul Ehrlich & Peter Raven (1964)",
+    "attributions": [
+      "Paul Ehrlich & Peter Raven (1964)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 22
+      }
+    ]
+  },
+  {
+    "id": "orig-r23",
+    "conceptName": "Hierarchy Theory",
+    "conceptId": "concept-hierarchy-theory",
+    "text": "Herbert Simon (1962); Howard Pattee (1973); T. F. H. Allen & Thomas Starr (Hierarchy, 1982)",
+    "attributions": [
+      "Herbert Simon (1962)",
+      "Howard Pattee (1973)",
+      "T. F. H. Allen & Thomas Starr (Hierarchy, 1982)"
+    ],
+    "mentionedResearcherIds": [
+      "person-herbert-simon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 23
+      }
+    ]
+  },
+  {
+    "id": "orig-r24",
+    "conceptName": "Holarchies",
+    "conceptId": "concept-holarchies",
+    "text": "Arthur Koestler (holon/holarchy, The Ghost in the Machine, 1967)",
+    "attributions": [
+      "Arthur Koestler (holon/holarchy, The Ghost in the Machine, 1967)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 24
+      }
+    ]
+  },
+  {
+    "id": "orig-r25",
+    "conceptName": "Systems Theory",
+    "conceptId": "concept-systems-theory",
+    "text": "Alexander Bogdanov (Tektology, 1912-17); Ludwig von Bertalanffy (1930s-1968)",
+    "attributions": [
+      "Alexander Bogdanov (Tektology, 1912-17)",
+      "Ludwig von Bertalanffy (1930s-1968)"
+    ],
+    "mentionedResearcherIds": [
+      "person-ludwig-von-bertalanffy",
+      "person-alexander-bogdanov"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 25
+      }
+    ]
+  },
+  {
+    "id": "orig-r26",
+    "conceptName": "General Systems Theory",
+    "conceptId": "concept-general-systems-theory",
+    "text": "Ludwig von Bertalanffy (General System Theory, 1968); Society for General Systems Research (1954): Bertalanffy, Kenneth Boulding, Anatol Rapoport, Ralph Gerard",
+    "attributions": [
+      "Ludwig von Bertalanffy (General System Theory, 1968)",
+      "Society for General Systems Research (1954): Bertalanffy, Kenneth Boulding, Anatol Rapoport, Ralph Gerard"
+    ],
+    "mentionedResearcherIds": [
+      "person-ralph-gerard",
+      "person-ludwig-von-bertalanffy",
+      "person-kenneth-boulding",
+      "person-anatol-rapoport"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 26
+      }
+    ]
+  },
+  {
+    "id": "orig-r27",
+    "conceptName": "Cybernetics",
+    "conceptId": "concept-cybernetics",
+    "text": "Norbert Wiener (Cybernetics, 1948); Macy Conferences (1946-53): Warren McCulloch, Heinz von Foerster, Gregory Bateson, Margaret Mead",
+    "attributions": [
+      "Norbert Wiener (Cybernetics, 1948)",
+      "Macy Conferences (1946-53): Warren McCulloch, Heinz von Foerster, Gregory Bateson, Margaret Mead"
+    ],
+    "mentionedResearcherIds": [
+      "person-margaret-mead",
+      "person-norbert-wiener",
+      "person-gregory-bateson",
+      "person-heinz-von-foerster",
+      "person-warren-mcculloch"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 27
+      }
+    ]
+  },
+  {
+    "id": "orig-r28",
+    "conceptName": "Viable Systems Theory",
+    "conceptId": "concept-viable-systems-theory",
+    "text": "Stafford Beer (Brain of the Firm, 1972)",
+    "attributions": [
+      "Stafford Beer (Brain of the Firm, 1972)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stafford-beer"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 28
+      }
+    ]
+  },
+  {
+    "id": "orig-r29",
+    "conceptName": "Systems Dynamics",
+    "conceptId": "concept-systems-dynamics",
+    "text": "Jay Forrester (Industrial Dynamics, 1961)",
+    "attributions": [
+      "Jay Forrester (Industrial Dynamics, 1961)"
+    ],
+    "mentionedResearcherIds": [
+      "person-jay-forrester"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 29
+      }
+    ]
+  },
+  {
+    "id": "orig-r30",
+    "conceptName": "Nonlinear Dynamics",
+    "conceptId": "concept-nonlinear-dynamics",
+    "text": "Henri Poincaré (three-body problem, 1890); Aleksandr Lyapunov (1892)",
+    "attributions": [
+      "Henri Poincaré (three-body problem, 1890)",
+      "Aleksandr Lyapunov (1892)"
+    ],
+    "mentionedResearcherIds": [
+      "person-henri-poincare"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 30
+      }
+    ]
+  },
+  {
+    "id": "orig-r31",
+    "conceptName": "Nonlinear Systems",
+    "conceptId": "concept-nonlinear-systems",
+    "text": "Henri Poincaré (1890); Aleksandr Lyapunov (1892)",
+    "attributions": [
+      "Henri Poincaré (1890)",
+      "Aleksandr Lyapunov (1892)"
+    ],
+    "mentionedResearcherIds": [
+      "person-henri-poincare"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 31
+      }
+    ]
+  },
+  {
+    "id": "orig-r32",
+    "conceptName": "Stability Theory",
+    "conceptId": "concept-stability-theory",
+    "text": "Aleksandr Lyapunov (1892)",
+    "attributions": [
+      "Aleksandr Lyapunov (1892)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 32
+      }
+    ]
+  },
+  {
+    "id": "orig-r33",
+    "conceptName": "Bifurcation Theory",
+    "conceptId": "concept-bifurcation-theory",
+    "text": "Henri Poincaré (coined “bifurcation”, 1885); Aleksandr Andronov (1930s)",
+    "attributions": [
+      "Henri Poincaré (coined “bifurcation”, 1885)",
+      "Aleksandr Andronov (1930s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-henri-poincare"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 33
+      }
+    ]
+  },
+  {
+    "id": "orig-r34",
+    "conceptName": "Attractors",
+    "conceptId": "concept-attractors",
+    "text": "Henri Poincaré (limit cycles, 1880s)",
+    "attributions": [
+      "Henri Poincaré (limit cycles, 1880s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-henri-poincare"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 34
+      }
+    ]
+  },
+  {
+    "id": "orig-r35",
+    "conceptName": "Strange Attractors",
+    "conceptId": "concept-strange-attractors",
+    "text": "Edward Lorenz (1963); David Ruelle & Floris Takens (coined, 1971)",
+    "attributions": [
+      "Edward Lorenz (1963)",
+      "David Ruelle & Floris Takens (coined, 1971)"
+    ],
+    "mentionedResearcherIds": [
+      "person-david-ruelle",
+      "person-floris-takens",
+      "person-edward-lorenz"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 35
+      }
+    ]
+  },
+  {
+    "id": "orig-r36",
+    "conceptName": "Chaos Theory",
+    "conceptId": "concept-chaos-theory",
+    "text": "Henri Poincaré (1890); Edward Lorenz (1963); Tien-Yien Li & James Yorke (coined “chaos”, 1975); Robert May (1976)",
+    "attributions": [
+      "Henri Poincaré (1890)",
+      "Edward Lorenz (1963)",
+      "Tien-Yien Li & James Yorke (coined “chaos”, 1975)",
+      "Robert May (1976)"
+    ],
+    "mentionedResearcherIds": [
+      "person-henri-poincare",
+      "person-james-yorke",
+      "person-edward-lorenz",
+      "person-robert-may"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 36
+      }
+    ]
+  },
+  {
+    "id": "orig-r37",
+    "conceptName": "Deterministic Chaos",
+    "conceptId": "concept-deterministic-chaos",
+    "text": "Edward Lorenz (“Deterministic Nonperiodic Flow”, 1963)",
+    "attributions": [
+      "Edward Lorenz (“Deterministic Nonperiodic Flow”, 1963)"
+    ],
+    "mentionedResearcherIds": [
+      "person-edward-lorenz"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 37
+      }
+    ]
+  },
+  {
+    "id": "orig-r38",
+    "conceptName": "Lyapunov Exponents",
+    "conceptId": "concept-lyapunov-exponents",
+    "text": "Aleksandr Lyapunov (1892); Valery Oseledets (1968)",
+    "attributions": [
+      "Aleksandr Lyapunov (1892)",
+      "Valery Oseledets (1968)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 38
+      }
+    ]
+  },
+  {
+    "id": "orig-r39",
+    "conceptName": "Fractal Dynamics",
+    "conceptId": "concept-fractal-dynamics",
+    "text": "Benoit Mandelbrot (The Fractal Geometry of Nature, 1982)",
+    "attributions": [
+      "Benoit Mandelbrot (The Fractal Geometry of Nature, 1982)"
+    ],
+    "mentionedResearcherIds": [
+      "person-benoit-mandelbrot"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 39
+      }
+    ]
+  },
+  {
+    "id": "orig-r40",
+    "conceptName": "Complex Adaptive Systems",
+    "conceptId": "concept-complex-adaptive-systems",
+    "text": "John Holland & Murray Gell-Mann (Santa Fe Institute, late 1980s); Holland (Hidden Order, 1995)",
+    "attributions": [
+      "John Holland & Murray Gell-Mann (Santa Fe Institute, late 1980s)",
+      "Holland (Hidden Order, 1995)"
+    ],
+    "mentionedResearcherIds": [
+      "person-murray-gell-mann",
+      "person-john-holland"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 40
+      }
+    ]
+  },
+  {
+    "id": "orig-r41",
+    "conceptName": "Evolution",
+    "conceptId": "concept-evolution",
+    "text": "Charles Darwin & Alfred Russel Wallace (1858)",
+    "attributions": [
+      "Charles Darwin & Alfred Russel Wallace (1858)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 41
+      }
+    ]
+  },
+  {
+    "id": "orig-r42",
+    "conceptName": "Self-Organized Criticality",
+    "conceptId": "concept-self-organized-criticality",
+    "text": "Per Bak, Chao Tang & Kurt Wiesenfeld (1987)",
+    "attributions": [
+      "Per Bak, Chao Tang & Kurt Wiesenfeld (1987)"
+    ],
+    "mentionedResearcherIds": [
+      "person-per-bak"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 42
+      }
+    ]
+  },
+  {
+    "id": "orig-r43",
+    "conceptName": "Phase Transitions",
+    "conceptId": "concept-phase-transitions",
+    "text": "Paul Ehrenfest (classification, 1933); Lev Landau (1937)",
+    "attributions": [
+      "Paul Ehrenfest (classification, 1933)",
+      "Lev Landau (1937)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 43
+      }
+    ]
+  },
+  {
+    "id": "orig-r44",
+    "conceptName": "Critical Phenomena",
+    "conceptId": "concept-critical-phenomena",
+    "text": "Lev Landau (1937); Kenneth Wilson (renormalization group, 1971)",
+    "attributions": [
+      "Lev Landau (1937)",
+      "Kenneth Wilson (renormalization group, 1971)"
+    ],
+    "mentionedResearcherIds": [
+      "person-kenneth-wilson"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 44
+      }
+    ]
+  },
+  {
+    "id": "orig-r45",
+    "conceptName": "Scaling Laws",
+    "conceptId": "concept-scaling-laws",
+    "text": "Max Kleiber (metabolic scaling, 1932); Geoffrey West, James Brown & Brian Enquist (1997)",
+    "attributions": [
+      "Max Kleiber (metabolic scaling, 1932)",
+      "Geoffrey West, James Brown & Brian Enquist (1997)"
+    ],
+    "mentionedResearcherIds": [
+      "person-james-brown",
+      "person-geoffrey-west"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 45
+      }
+    ]
+  },
+  {
+    "id": "orig-r46",
+    "conceptName": "Synchronization",
+    "conceptId": "concept-synchronization",
+    "text": "Christiaan Huygens (pendulum clocks, 1665); Arthur Winfree (1967); Yoshiki Kuramoto (1975)",
+    "attributions": [
+      "Christiaan Huygens (pendulum clocks, 1665)",
+      "Arthur Winfree (1967)",
+      "Yoshiki Kuramoto (1975)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 46
+      }
+    ]
+  },
+  {
+    "id": "orig-r47",
+    "conceptName": "Oscillator Networks",
+    "conceptId": "concept-oscillator-networks",
+    "text": "Arthur Winfree (1967); Yoshiki Kuramoto (1975)",
+    "attributions": [
+      "Arthur Winfree (1967)",
+      "Yoshiki Kuramoto (1975)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 47
+      }
+    ]
+  },
+  {
+    "id": "orig-r48",
+    "conceptName": "Coupled Systems",
+    "conceptId": "concept-coupled-systems",
+    "text": "Kunihiko Kaneko (coupled map lattices, 1984)",
+    "attributions": [
+      "Kunihiko Kaneko (coupled map lattices, 1984)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 48
+      }
+    ]
+  },
+  {
+    "id": "orig-r49",
+    "conceptName": "Collective Dynamics",
+    "conceptId": "concept-collective-dynamics",
+    "text": "Tamás Vicsek (self-propelled particle model, 1995)",
+    "attributions": [
+      "Tamás Vicsek (self-propelled particle model, 1995)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 49
+      }
+    ]
+  },
+  {
+    "id": "orig-r50",
+    "conceptName": "Graph Theory Foundations",
+    "conceptId": "concept-graph-theory-foundations",
+    "text": "Leonhard Euler (Königsberg bridges, 1736)",
+    "attributions": [
+      "Leonhard Euler (Königsberg bridges, 1736)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 50
+      }
+    ]
+  },
+  {
+    "id": "orig-r51",
+    "conceptName": "Random Graphs",
+    "conceptId": "concept-random-graphs",
+    "text": "Paul Erdős & Alfréd Rényi (1959); Edgar Gilbert (1959)",
+    "attributions": [
+      "Paul Erdős & Alfréd Rényi (1959)",
+      "Edgar Gilbert (1959)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 51
+      }
+    ]
+  },
+  {
+    "id": "orig-r52",
+    "conceptName": "Directed Graphs",
+    "conceptId": "concept-directed-graphs",
+    "text": "Frank Harary, Robert Norman & Dorwin Cartwright (Structural Models, 1965)",
+    "attributions": [
+      "Frank Harary, Robert Norman & Dorwin Cartwright (Structural Models, 1965)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 52
+      }
+    ]
+  },
+  {
+    "id": "orig-r53",
+    "conceptName": "Hypergraphs",
+    "conceptId": "concept-hypergraphs",
+    "text": "Claude Berge (Graphes et hypergraphes, 1970)",
+    "attributions": [
+      "Claude Berge (Graphes et hypergraphes, 1970)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 53
+      }
+    ]
+  },
+  {
+    "id": "orig-r54",
+    "conceptName": "Complex Networks",
+    "conceptId": "concept-complex-networks",
+    "text": "Duncan Watts & Steven Strogatz (1998); Albert-László Barabási & Réka Albert (1999)",
+    "attributions": [
+      "Duncan Watts & Steven Strogatz (1998)",
+      "Albert-László Barabási & Réka Albert (1999)"
+    ],
+    "mentionedResearcherIds": [
+      "person-steven-strogatz",
+      "person-duncan-watts",
+      "person-reka-albert",
+      "person-albert-laszlo-barabasi"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 54
+      }
+    ]
+  },
+  {
+    "id": "orig-r55",
+    "conceptName": "Small World Networks",
+    "conceptId": "concept-small-world-networks",
+    "text": "Stanley Milgram (experiment, 1967); Duncan Watts & Steven Strogatz (model, 1998)",
+    "attributions": [
+      "Stanley Milgram (experiment, 1967)",
+      "Duncan Watts & Steven Strogatz (model, 1998)"
+    ],
+    "mentionedResearcherIds": [
+      "person-steven-strogatz",
+      "person-duncan-watts"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 55
+      }
+    ]
+  },
+  {
+    "id": "orig-r56",
+    "conceptName": "Scale-Free Networks",
+    "conceptId": "concept-scale-free-networks",
+    "text": "Derek de Solla Price (1965, 1976); Albert-László Barabási & Réka Albert (1999)",
+    "attributions": [
+      "Derek de Solla Price (1965, 1976)",
+      "Albert-László Barabási & Réka Albert (1999)"
+    ],
+    "mentionedResearcherIds": [
+      "person-reka-albert",
+      "person-albert-laszlo-barabasi"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 56
+      }
+    ]
+  },
+  {
+    "id": "orig-r57",
+    "conceptName": "Multiplex Networks",
+    "conceptId": "concept-multiplex-networks",
+    "text": "Peter Mucha et al. (2010); Mikko Kivelä et al. (review, 2014)",
+    "attributions": [
+      "Peter Mucha et al. (2010)",
+      "Mikko Kivelä et al. (review, 2014)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 57
+      }
+    ]
+  },
+  {
+    "id": "orig-r58",
+    "conceptName": "Temporal Networks",
+    "conceptId": "concept-temporal-networks",
+    "text": "Petter Holme & Jari Saramäki (review, 2012)",
+    "attributions": [
+      "Petter Holme & Jari Saramäki (review, 2012)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 58
+      }
+    ]
+  },
+  {
+    "id": "orig-r59",
+    "conceptName": "Diffusion Processes",
+    "conceptId": "concept-diffusion-processes",
+    "text": "Adolf Fick (1855); Albert Einstein (Brownian motion, 1905)",
+    "attributions": [
+      "Adolf Fick (1855)",
+      "Albert Einstein (Brownian motion, 1905)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 59
+      }
+    ]
+  },
+  {
+    "id": "orig-r60",
+    "conceptName": "Epidemic Spreading",
+    "conceptId": "concept-epidemic-spreading",
+    "text": "William Kermack & Anderson McKendrick (SIR model, 1927); Romualdo Pastor-Satorras & Alessandro Vespignani (on networks, 2001)",
+    "attributions": [
+      "William Kermack & Anderson McKendrick (SIR model, 1927)",
+      "Romualdo Pastor-Satorras & Alessandro Vespignani (on networks, 2001)"
+    ],
+    "mentionedResearcherIds": [
+      "person-alessandro-vespignani"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 60
+      }
+    ]
+  },
+  {
+    "id": "orig-r61",
+    "conceptName": "Cascading Failures",
+    "conceptId": "concept-cascading-failures",
+    "text": "Adilson Motter & Ying-Cheng Lai (2002); Duncan Watts (2002); Sergey Buldyrev et al. (interdependent networks, 2010)",
+    "attributions": [
+      "Adilson Motter & Ying-Cheng Lai (2002)",
+      "Duncan Watts (2002)",
+      "Sergey Buldyrev et al. (interdependent networks, 2010)"
+    ],
+    "mentionedResearcherIds": [
+      "person-duncan-watts"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 61
+      }
+    ]
+  },
+  {
+    "id": "orig-r62",
+    "conceptName": "Contagion Models",
+    "conceptId": "concept-contagion-models",
+    "text": "William Kermack & Anderson McKendrick (1927); Damon Centola & Michael Macy (complex contagion, 2007)",
+    "attributions": [
+      "William Kermack & Anderson McKendrick (1927)",
+      "Damon Centola & Michael Macy (complex contagion, 2007)"
+    ],
+    "mentionedResearcherIds": [
+      "person-damon-centola"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 62
+      }
+    ]
+  },
+  {
+    "id": "orig-r63",
+    "conceptName": "Network Control",
+    "conceptId": "concept-network-control",
+    "text": "Yang-Yu Liu, Jean-Jacques Slotine & Albert-László Barabási (2011)",
+    "attributions": [
+      "Yang-Yu Liu, Jean-Jacques Slotine & Albert-László Barabási (2011)"
+    ],
+    "mentionedResearcherIds": [
+      "person-albert-laszlo-barabasi"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 63
+      }
+    ]
+  },
+  {
+    "id": "orig-r64",
+    "conceptName": "Controllability",
+    "conceptId": "concept-controllability",
+    "text": "Rudolf Kálmán (1960)",
+    "attributions": [
+      "Rudolf Kálmán (1960)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 64
+      }
+    ]
+  },
+  {
+    "id": "orig-r65",
+    "conceptName": "Observability",
+    "conceptId": "concept-observability",
+    "text": "Rudolf Kálmán (1960)",
+    "attributions": [
+      "Rudolf Kálmán (1960)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 65
+      }
+    ]
+  },
+  {
+    "id": "orig-r66",
+    "conceptName": "Intervention Theory",
+    "conceptId": "concept-intervention-theory",
+    "text": "Chris Argyris (Intervention Theory and Method, 1970)",
+    "attributions": [
+      "Chris Argyris (Intervention Theory and Method, 1970)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 66
+      }
+    ]
+  },
+  {
+    "id": "orig-r67",
+    "conceptName": "Internet Topology",
+    "conceptId": "concept-internet-topology",
+    "text": "Michalis, Petros & Christos Faloutsos (power laws, 1999)",
+    "attributions": [
+      "Michalis, Petros & Christos Faloutsos (power laws, 1999)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 67
+      }
+    ]
+  },
+  {
+    "id": "orig-r68",
+    "conceptName": "Communication Networks",
+    "conceptId": "concept-communication-networks",
+    "text": "Paul Baran (distributed networks, 1964)",
+    "attributions": [
+      "Paul Baran (distributed networks, 1964)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 68
+      }
+    ]
+  },
+  {
+    "id": "orig-r69",
+    "conceptName": "Information Theory",
+    "conceptId": "concept-information-theory",
+    "text": "Claude Shannon (“A Mathematical Theory of Communication”, 1948)",
+    "attributions": [
+      "Claude Shannon (“A Mathematical Theory of Communication”, 1948)"
+    ],
+    "mentionedResearcherIds": [
+      "person-claude-shannon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 69
+      }
+    ]
+  },
+  {
+    "id": "orig-r70",
+    "conceptName": "Shannon Information",
+    "conceptId": "concept-shannon-information",
+    "text": "Claude Shannon (1948)",
+    "attributions": [
+      "Claude Shannon (1948)"
+    ],
+    "mentionedResearcherIds": [
+      "person-claude-shannon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 70
+      }
+    ]
+  },
+  {
+    "id": "orig-r71",
+    "conceptName": "Entropy",
+    "conceptId": "concept-entropy",
+    "text": "Rudolf Clausius (1865); Ludwig Boltzmann (1877); Claude Shannon (information entropy, 1948)",
+    "attributions": [
+      "Rudolf Clausius (1865)",
+      "Ludwig Boltzmann (1877)",
+      "Claude Shannon (information entropy, 1948)"
+    ],
+    "mentionedResearcherIds": [
+      "person-claude-shannon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 71
+      }
+    ]
+  },
+  {
+    "id": "orig-r72",
+    "conceptName": "Mutual Information",
+    "conceptId": "concept-mutual-information",
+    "text": "Claude Shannon (1948)",
+    "attributions": [
+      "Claude Shannon (1948)"
+    ],
+    "mentionedResearcherIds": [
+      "person-claude-shannon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 72
+      }
+    ]
+  },
+  {
+    "id": "orig-r73",
+    "conceptName": "Information Flow",
+    "conceptId": "concept-information-flow",
+    "text": "Thomas Schreiber (transfer entropy, 2000)",
+    "attributions": [
+      "Thomas Schreiber (transfer entropy, 2000)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 73
+      }
+    ]
+  },
+  {
+    "id": "orig-r74",
+    "conceptName": "Algorithmic Information Theory",
+    "conceptId": "concept-algorithmic-information-theory",
+    "text": "Ray Solomonoff, Andrei Kolmogorov & Gregory Chaitin (1960s)",
+    "attributions": [
+      "Ray Solomonoff, Andrei Kolmogorov & Gregory Chaitin (1960s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-andrei-kolmogorov"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 74
+      }
+    ]
+  },
+  {
+    "id": "orig-r75",
+    "conceptName": "Kolmogorov Complexity",
+    "conceptId": "concept-kolmogorov-complexity",
+    "text": "Andrei Kolmogorov (1965)",
+    "attributions": [
+      "Andrei Kolmogorov (1965)"
+    ],
+    "mentionedResearcherIds": [
+      "person-andrei-kolmogorov"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 75
+      }
+    ]
+  },
+  {
+    "id": "orig-r76",
+    "conceptName": "Chaitin Complexity",
+    "conceptId": "concept-chaitin-complexity",
+    "text": "Gregory Chaitin (1966-69; Chaitin's Omega, 1975)",
+    "attributions": [
+      "Gregory Chaitin (1966-69",
+      "Chaitin's Omega, 1975)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 76
+      }
+    ]
+  },
+  {
+    "id": "orig-r77",
+    "conceptName": "Compressibility",
+    "conceptId": "concept-compressibility",
+    "text": "Abraham Lempel & Jacob Ziv (Lempel-Ziv complexity, 1976)",
+    "attributions": [
+      "Abraham Lempel & Jacob Ziv (Lempel-Ziv complexity, 1976)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 77
+      }
+    ]
+  },
+  {
+    "id": "orig-r78",
+    "conceptName": "Information Dynamics",
+    "conceptId": "concept-information-dynamics",
+    "text": "Joseph Lizier, Mikhail Prokopenko & Albert Zomaya (2008)",
+    "attributions": [
+      "Joseph Lizier, Mikhail Prokopenko & Albert Zomaya (2008)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 78
+      }
+    ]
+  },
+  {
+    "id": "orig-r79",
+    "conceptName": "Information Cascades",
+    "conceptId": "concept-information-cascades",
+    "text": "Sushil Bikhchandani, David Hirshleifer & Ivo Welch (1992); Abhijit Banerjee (1992)",
+    "attributions": [
+      "Sushil Bikhchandani, David Hirshleifer & Ivo Welch (1992)",
+      "Abhijit Banerjee (1992)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 79
+      }
+    ]
+  },
+  {
+    "id": "orig-r80",
+    "conceptName": "Information Diffusion",
+    "conceptId": "concept-information-diffusion",
+    "text": "Everett Rogers (Diffusion of Innovations, 1962)",
+    "attributions": [
+      "Everett Rogers (Diffusion of Innovations, 1962)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 80
+      }
+    ]
+  },
+  {
+    "id": "orig-r81",
+    "conceptName": "Computational Mechanics",
+    "conceptId": "concept-computational-mechanics",
+    "text": "James Crutchfield & Karl Young (1989)",
+    "attributions": [
+      "James Crutchfield & Karl Young (1989)"
+    ],
+    "mentionedResearcherIds": [
+      "person-james-crutchfield"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 81
+      }
+    ]
+  },
+  {
+    "id": "orig-r82",
+    "conceptName": "Causal States",
+    "conceptId": "concept-causal-states",
+    "text": "James Crutchfield & Karl Young (1989); Cosma Shalizi & James Crutchfield (2001)",
+    "attributions": [
+      "James Crutchfield & Karl Young (1989)",
+      "Cosma Shalizi & James Crutchfield (2001)"
+    ],
+    "mentionedResearcherIds": [
+      "person-cosma-shalizi",
+      "person-james-crutchfield"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 82
+      }
+    ]
+  },
+  {
+    "id": "orig-r83",
+    "conceptName": "Swarm Intelligence",
+    "conceptId": "concept-swarm-intelligence",
+    "text": "Gerardo Beni & Jing Wang (coined, 1989)",
+    "attributions": [
+      "Gerardo Beni & Jing Wang (coined, 1989)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 83
+      }
+    ]
+  },
+  {
+    "id": "orig-r84",
+    "conceptName": "Distributed Cognition",
+    "conceptId": "concept-distributed-cognition",
+    "text": "Edwin Hutchins (Cognition in the Wild, 1995)",
+    "attributions": [
+      "Edwin Hutchins (Cognition in the Wild, 1995)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 84
+      }
+    ]
+  },
+  {
+    "id": "orig-r85",
+    "conceptName": "Collective Computation",
+    "conceptId": "concept-collective-computation",
+    "text": "Jessica Flack & David Krakauer (Santa Fe Institute, 2010s)",
+    "attributions": [
+      "Jessica Flack & David Krakauer (Santa Fe Institute, 2010s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-david-krakauer",
+      "person-jessica-flack"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 85
+      }
+    ]
+  },
+  {
+    "id": "orig-r86",
+    "conceptName": "Agent-Based Modeling",
+    "conceptId": "concept-agent-based-modeling",
+    "text": "Thomas Schelling (segregation model, 1971); Craig Reynolds (Boids, 1987); Joshua Epstein & Robert Axtell (Sugarscape, 1996)",
+    "attributions": [
+      "Thomas Schelling (segregation model, 1971)",
+      "Craig Reynolds (Boids, 1987)",
+      "Joshua Epstein & Robert Axtell (Sugarscape, 1996)"
+    ],
+    "mentionedResearcherIds": [
+      "person-thomas-schelling"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 86
+      }
+    ]
+  },
+  {
+    "id": "orig-r87",
+    "conceptName": "Multi-Agent Systems",
+    "conceptId": "concept-multi-agent-systems",
+    "text": "Carl Hewitt (actor model, 1973); Michael Wooldridge (An Introduction to MultiAgent Systems, 2002)",
+    "attributions": [
+      "Carl Hewitt (actor model, 1973)",
+      "Michael Wooldridge (An Introduction to MultiAgent Systems, 2002)"
+    ],
+    "mentionedResearcherIds": [
+      "person-michael-wooldridge"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 87
+      }
+    ]
+  },
+  {
+    "id": "orig-r88",
+    "conceptName": "Social Simulations",
+    "conceptId": "concept-social-simulations",
+    "text": "Thomas Schelling (1971); Nigel Gilbert & Klaus Troitzsch (Simulation for the Social Scientist, 1999)",
+    "attributions": [
+      "Thomas Schelling (1971)",
+      "Nigel Gilbert & Klaus Troitzsch (Simulation for the Social Scientist, 1999)"
+    ],
+    "mentionedResearcherIds": [
+      "person-thomas-schelling",
+      "person-nigel-gilbert"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 88
+      }
+    ]
+  },
+  {
+    "id": "orig-r89",
+    "conceptName": "Economic Simulations",
+    "conceptId": "concept-economic-simulations",
+    "text": "W. Brian Arthur, John Holland et al. (Santa Fe Artificial Stock Market, 1990s); Leigh Tesfatsion (agent-based computational economics)",
+    "attributions": [
+      "W. Brian Arthur, John Holland et al. (Santa Fe Artificial Stock Market, 1990s)",
+      "Leigh Tesfatsion (agent-based computational economics)"
+    ],
+    "mentionedResearcherIds": [
+      "person-w-brian-arthur",
+      "person-john-holland"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 89
+      }
+    ]
+  },
+  {
+    "id": "orig-r90",
+    "conceptName": "Cellular Automata",
+    "conceptId": "concept-cellular-automata",
+    "text": "John von Neumann & Stanislaw Ulam (1940s)",
+    "attributions": [
+      "John von Neumann & Stanislaw Ulam (1940s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-john-von-neumann"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 90
+      }
+    ]
+  },
+  {
+    "id": "orig-r91",
+    "conceptName": "Elementary Automata",
+    "conceptId": "concept-elementary-automata",
+    "text": "Stephen Wolfram (1983)",
+    "attributions": [
+      "Stephen Wolfram (1983)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stephen-wolfram"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 91
+      }
+    ]
+  },
+  {
+    "id": "orig-r92",
+    "conceptName": "Probabilistic Automata",
+    "conceptId": "concept-probabilistic-automata",
+    "text": "Michael Rabin (1963)",
+    "attributions": [
+      "Michael Rabin (1963)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 92
+      }
+    ]
+  },
+  {
+    "id": "orig-r93",
+    "conceptName": "Continuous Automata",
+    "conceptId": "concept-continuous-automata",
+    "text": "Bert Wang-Chak Chan (Lenia, 2019)",
+    "attributions": [
+      "Bert Wang-Chak Chan (Lenia, 2019)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 93
+      }
+    ]
+  },
+  {
+    "id": "orig-r94",
+    "conceptName": "Artificial Life",
+    "conceptId": "concept-artificial-life",
+    "text": "Christopher Langton (coined; first ALife workshop, 1987)",
+    "attributions": [
+      "Christopher Langton (coined",
+      "first ALife workshop, 1987)"
+    ],
+    "mentionedResearcherIds": [
+      "person-christopher-langton"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 94
+      }
+    ]
+  },
+  {
+    "id": "orig-r95",
+    "conceptName": "Digital Organisms",
+    "conceptId": "concept-digital-organisms",
+    "text": "Thomas Ray (Tierra, 1991); Charles Ofria, Chris Adami & Titus Brown (Avida, 1993)",
+    "attributions": [
+      "Thomas Ray (Tierra, 1991)",
+      "Charles Ofria, Chris Adami & Titus Brown (Avida, 1993)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 95
+      }
+    ]
+  },
+  {
+    "id": "orig-r96",
+    "conceptName": "Evolutionary Computation",
+    "conceptId": "concept-evolutionary-computation",
+    "text": "Nils Aall Barricelli (1954); Lawrence Fogel (evolutionary programming, 1966)",
+    "attributions": [
+      "Nils Aall Barricelli (1954)",
+      "Lawrence Fogel (evolutionary programming, 1966)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 96
+      }
+    ]
+  },
+  {
+    "id": "orig-r97",
+    "conceptName": "Genetic Algorithms",
+    "conceptId": "concept-genetic-algorithms",
+    "text": "John Holland (1975)",
+    "attributions": [
+      "John Holland (1975)"
+    ],
+    "mentionedResearcherIds": [
+      "person-john-holland"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 97
+      }
+    ]
+  },
+  {
+    "id": "orig-r98",
+    "conceptName": "Genetic Programming",
+    "conceptId": "concept-genetic-programming",
+    "text": "Nichael Cramer (1985); John Koza (1992)",
+    "attributions": [
+      "Nichael Cramer (1985)",
+      "John Koza (1992)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 98
+      }
+    ]
+  },
+  {
+    "id": "orig-r99",
+    "conceptName": "Evolution Strategies",
+    "conceptId": "concept-evolution-strategies",
+    "text": "Ingo Rechenberg & Hans-Paul Schwefel (1960s-70s)",
+    "attributions": [
+      "Ingo Rechenberg & Hans-Paul Schwefel (1960s-70s)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 99
+      }
+    ]
+  },
+  {
+    "id": "orig-r100",
+    "conceptName": "Neuroevolution",
+    "conceptId": "concept-neuroevolution",
+    "text": "Kenneth Stanley & Risto Miikkulainen (NEAT, 2002)",
+    "attributions": [
+      "Kenneth Stanley & Risto Miikkulainen (NEAT, 2002)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 100
+      }
+    ]
+  },
+  {
+    "id": "orig-r101",
+    "conceptName": "Monte Carlo Methods",
+    "conceptId": "concept-monte-carlo-methods",
+    "text": "Stanislaw Ulam, John von Neumann & Nicholas Metropolis (1946-49)",
+    "attributions": [
+      "Stanislaw Ulam, John von Neumann & Nicholas Metropolis (1946-49)"
+    ],
+    "mentionedResearcherIds": [
+      "person-john-von-neumann"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 101
+      }
+    ]
+  },
+  {
+    "id": "orig-r102",
+    "conceptName": "Systems Biology",
+    "conceptId": "concept-systems-biology",
+    "text": "Mihajlo Mesarović (coined, 1968); Hiroaki Kitano (2000s); Leroy Hood (Institute for Systems Biology, 2000)",
+    "attributions": [
+      "Mihajlo Mesarović (coined, 1968)",
+      "Hiroaki Kitano (2000s)",
+      "Leroy Hood (Institute for Systems Biology, 2000)"
+    ],
+    "mentionedResearcherIds": [
+      "person-hiroaki-kitano"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 102
+      }
+    ]
+  },
+  {
+    "id": "orig-r103",
+    "conceptName": "Gene Regulatory Networks",
+    "conceptId": "concept-gene-regulatory-networks",
+    "text": "François Jacob & Jacques Monod (lac operon, 1961); Stuart Kauffman (random Boolean networks, 1969)",
+    "attributions": [
+      "François Jacob & Jacques Monod (lac operon, 1961)",
+      "Stuart Kauffman (random Boolean networks, 1969)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stuart-kauffman"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 103
+      }
+    ]
+  },
+  {
+    "id": "orig-r104",
+    "conceptName": "Metabolic Networks",
+    "conceptId": "concept-metabolic-networks",
+    "text": "Hawoong Jeong, Albert-László Barabási et al. (2000)",
+    "attributions": [
+      "Hawoong Jeong, Albert-László Barabási et al. (2000)"
+    ],
+    "mentionedResearcherIds": [
+      "person-albert-laszlo-barabasi"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 104
+      }
+    ]
+  },
+  {
+    "id": "orig-r105",
+    "conceptName": "Protein Interaction Networks",
+    "conceptId": "concept-protein-interaction-networks",
+    "text": "Stanley Fields (yeast two-hybrid method, 1989)",
+    "attributions": [
+      "Stanley Fields (yeast two-hybrid method, 1989)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 105
+      }
+    ]
+  },
+  {
+    "id": "orig-r106",
+    "conceptName": "Developmental Systems",
+    "conceptId": "concept-developmental-systems",
+    "text": "Susan Oyama (developmental systems theory, 1985)",
+    "attributions": [
+      "Susan Oyama (developmental systems theory, 1985)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 106
+      }
+    ]
+  },
+  {
+    "id": "orig-r107",
+    "conceptName": "Morphogenesis",
+    "conceptId": "concept-morphogenesis",
+    "text": "D'Arcy Thompson (On Growth and Form, 1917); Alan Turing (1952)",
+    "attributions": [
+      "D'Arcy Thompson (On Growth and Form, 1917)",
+      "Alan Turing (1952)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 107
+      }
+    ]
+  },
+  {
+    "id": "orig-r108",
+    "conceptName": "Evolutionary Dynamics",
+    "conceptId": "concept-evolutionary-dynamics",
+    "text": "John Maynard Smith; Martin Nowak (Evolutionary Dynamics, 2006)",
+    "attributions": [
+      "John Maynard Smith",
+      "Martin Nowak (Evolutionary Dynamics, 2006)"
+    ],
+    "mentionedResearcherIds": [
+      "person-john-maynard-smith"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 108
+      }
+    ]
+  },
+  {
+    "id": "orig-r109",
+    "conceptName": "Adaptive Radiation",
+    "conceptId": "concept-adaptive-radiation",
+    "text": "Henry Fairfield Osborn (1902)",
+    "attributions": [
+      "Henry Fairfield Osborn (1902)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 109
+      }
+    ]
+  },
+  {
+    "id": "orig-r110",
+    "conceptName": "Ecology",
+    "conceptId": "concept-ecology",
+    "text": "Ernst Haeckel (coined, 1866)",
+    "attributions": [
+      "Ernst Haeckel (coined, 1866)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 110
+      }
+    ]
+  },
+  {
+    "id": "orig-r111",
+    "conceptName": "Population Dynamics",
+    "conceptId": "concept-population-dynamics",
+    "text": "Thomas Malthus (1798); Pierre Verhulst (logistic growth, 1838); Alfred Lotka & Vito Volterra (1925-26)",
+    "attributions": [
+      "Thomas Malthus (1798)",
+      "Pierre Verhulst (logistic growth, 1838)",
+      "Alfred Lotka & Vito Volterra (1925-26)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 111
+      }
+    ]
+  },
+  {
+    "id": "orig-r112",
+    "conceptName": "Ecosystem Dynamics",
+    "conceptId": "concept-ecosystem-dynamics",
+    "text": "Arthur Tansley (coined “ecosystem”, 1935); Eugene & Howard Odum",
+    "attributions": [
+      "Arthur Tansley (coined “ecosystem”, 1935)",
+      "Eugene & Howard Odum"
+    ],
+    "mentionedResearcherIds": [
+      "person-howard-odum"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 112
+      }
+    ]
+  },
+  {
+    "id": "orig-r113",
+    "conceptName": "Food Webs",
+    "conceptId": "concept-food-webs",
+    "text": "Charles Elton (Animal Ecology, 1927); Robert May (stability, 1972)",
+    "attributions": [
+      "Charles Elton (Animal Ecology, 1927)",
+      "Robert May (stability, 1972)"
+    ],
+    "mentionedResearcherIds": [
+      "person-robert-may"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 113
+      }
+    ]
+  },
+  {
+    "id": "orig-r114",
+    "conceptName": "Biofilms",
+    "conceptId": "concept-biofilms",
+    "text": "J. William Costerton (1978)",
+    "attributions": [
+      "J. William Costerton (1978)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 114
+      }
+    ]
+  },
+  {
+    "id": "orig-r115",
+    "conceptName": "Microbiomes",
+    "conceptId": "concept-microbiomes",
+    "text": "Joshua Lederberg (popularised the term, 2001)",
+    "attributions": [
+      "Joshua Lederberg (popularised the term, 2001)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 115
+      }
+    ]
+  },
+  {
+    "id": "orig-r116",
+    "conceptName": "Collective Behavior",
+    "conceptId": "concept-collective-behavior",
+    "text": "Robert Park & Ernest Burgess (sociology, 1921); Herbert Blumer (1939); Tamás Vicsek and Iain Couzin (animal groups)",
+    "attributions": [
+      "Robert Park & Ernest Burgess (sociology, 1921)",
+      "Herbert Blumer (1939)",
+      "Tamás Vicsek and Iain Couzin (animal groups)"
+    ],
+    "mentionedResearcherIds": [
+      "person-iain-couzin"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 116
+      }
+    ]
+  },
+  {
+    "id": "orig-r117",
+    "conceptName": "Neuroscience",
+    "conceptId": "concept-neuroscience",
+    "text": "Santiago Ramón y Cajal (neuron doctrine, 1890s)",
+    "attributions": [
+      "Santiago Ramón y Cajal (neuron doctrine, 1890s)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 117
+      }
+    ]
+  },
+  {
+    "id": "orig-r118",
+    "conceptName": "Neural Networks",
+    "conceptId": "concept-neural-networks",
+    "text": "Warren McCulloch & Walter Pitts (1943); Frank Rosenblatt (perceptron, 1958)",
+    "attributions": [
+      "Warren McCulloch & Walter Pitts (1943)",
+      "Frank Rosenblatt (perceptron, 1958)"
+    ],
+    "mentionedResearcherIds": [
+      "person-walter-pitts",
+      "person-warren-mcculloch",
+      "person-frank-rosenblatt"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 118
+      }
+    ]
+  },
+  {
+    "id": "orig-r119",
+    "conceptName": "Brain Dynamics",
+    "conceptId": "concept-brain-dynamics",
+    "text": "Walter Freeman (Mass Action in the Nervous System, 1975); Olaf Sporns, Giulio Tononi & Rolf Kötter (connectome, 2005)",
+    "attributions": [
+      "Walter Freeman (Mass Action in the Nervous System, 1975)",
+      "Olaf Sporns, Giulio Tononi & Rolf Kötter (connectome, 2005)"
+    ],
+    "mentionedResearcherIds": [
+      "person-giulio-tononi",
+      "person-olaf-sporns"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 119
+      }
+    ]
+  },
+  {
+    "id": "orig-r120",
+    "conceptName": "Cognitive Complexity",
+    "conceptId": "concept-cognitive-complexity",
+    "text": "James Bieri (1955), building on George Kelly's personal construct theory",
+    "attributions": [
+      "James Bieri (1955), building on George Kelly's personal construct theory"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 120
+      }
+    ]
+  },
+  {
+    "id": "orig-r121",
+    "conceptName": "Social Network Analysis",
+    "conceptId": "concept-social-network-analysis",
+    "text": "Jacob Moreno (sociometry, 1934); J. A. Barnes (coined “social network”, 1954)",
+    "attributions": [
+      "Jacob Moreno (sociometry, 1934)",
+      "J. A. Barnes (coined “social network”, 1954)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 121
+      }
+    ]
+  },
+  {
+    "id": "orig-r122",
+    "conceptName": "Community Detection",
+    "conceptId": "concept-community-detection",
+    "text": "Michelle Girvan & Mark Newman (2002)",
+    "attributions": [
+      "Michelle Girvan & Mark Newman (2002)"
+    ],
+    "mentionedResearcherIds": [
+      "person-mark-newman"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 122
+      }
+    ]
+  },
+  {
+    "id": "orig-r123",
+    "conceptName": "Social Influence",
+    "conceptId": "concept-social-influence",
+    "text": "Muzafer Sherif (1936); Solomon Asch (1951); Herbert Kelman (1958)",
+    "attributions": [
+      "Muzafer Sherif (1936)",
+      "Solomon Asch (1951)",
+      "Herbert Kelman (1958)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 123
+      }
+    ]
+  },
+  {
+    "id": "orig-r124",
+    "conceptName": "Social Diffusion",
+    "conceptId": "concept-social-diffusion",
+    "text": "Gabriel Tarde (The Laws of Imitation, 1890); Everett Rogers (1962)",
+    "attributions": [
+      "Gabriel Tarde (The Laws of Imitation, 1890)",
+      "Everett Rogers (1962)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 124
+      }
+    ]
+  },
+  {
+    "id": "orig-r125",
+    "conceptName": "Crowds",
+    "conceptId": "concept-crowds",
+    "text": "Gustave Le Bon (The Crowd, 1895)",
+    "attributions": [
+      "Gustave Le Bon (The Crowd, 1895)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 125
+      }
+    ]
+  },
+  {
+    "id": "orig-r126",
+    "conceptName": "Social Movements",
+    "conceptId": "concept-social-movements",
+    "text": "Lorenz von Stein (coined, 1850); Charles Tilly",
+    "attributions": [
+      "Lorenz von Stein (coined, 1850)",
+      "Charles Tilly"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 126
+      }
+    ]
+  },
+  {
+    "id": "orig-r127",
+    "conceptName": "Group Dynamics",
+    "conceptId": "concept-group-dynamics",
+    "text": "Kurt Lewin (coined, 1940s)",
+    "attributions": [
+      "Kurt Lewin (coined, 1940s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-kurt-lewin"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 127
+      }
+    ]
+  },
+  {
+    "id": "orig-r128",
+    "conceptName": "Computational Social Science",
+    "conceptId": "concept-computational-social-science",
+    "text": "David Lazer et al. (“Computational Social Science”, Science, 2009)",
+    "attributions": [
+      "David Lazer et al. (“Computational Social Science”, Science, 2009)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 128
+      }
+    ]
+  },
+  {
+    "id": "orig-r129",
+    "conceptName": "Human Mobility",
+    "conceptId": "concept-human-mobility",
+    "text": "Marta González, César Hidalgo & Albert-László Barabási (2008)",
+    "attributions": [
+      "Marta González, César Hidalgo & Albert-László Barabási (2008)"
+    ],
+    "mentionedResearcherIds": [
+      "person-albert-laszlo-barabasi",
+      "person-cesar-hidalgo"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 129
+      }
+    ]
+  },
+  {
+    "id": "orig-r130",
+    "conceptName": "Cultural Evolution",
+    "conceptId": "concept-cultural-evolution",
+    "text": "Luigi Luca Cavalli-Sforza & Marcus Feldman (1981); Robert Boyd & Peter Richerson (1985)",
+    "attributions": [
+      "Luigi Luca Cavalli-Sforza & Marcus Feldman (1981)",
+      "Robert Boyd & Peter Richerson (1985)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 130
+      }
+    ]
+  },
+  {
+    "id": "orig-r131",
+    "conceptName": "Meme Dynamics",
+    "conceptId": "concept-meme-dynamics",
+    "text": "Richard Dawkins (coined “meme”, The Selfish Gene, 1976)",
+    "attributions": [
+      "Richard Dawkins (coined “meme”, The Selfish Gene, 1976)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 131
+      }
+    ]
+  },
+  {
+    "id": "orig-r132",
+    "conceptName": "Language Evolution",
+    "conceptId": "concept-language-evolution",
+    "text": "Steven Pinker & Paul Bloom (1990); Luc Steels (language games, 1990s)",
+    "attributions": [
+      "Steven Pinker & Paul Bloom (1990)",
+      "Luc Steels (language games, 1990s)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 132
+      }
+    ]
+  },
+  {
+    "id": "orig-r133",
+    "conceptName": "Norm Formation",
+    "conceptId": "concept-norm-formation",
+    "text": "Robert Axelrod (“An Evolutionary Approach to Norms”, 1986); Cristina Bicchieri (2006)",
+    "attributions": [
+      "Robert Axelrod (“An Evolutionary Approach to Norms”, 1986)",
+      "Cristina Bicchieri (2006)"
+    ],
+    "mentionedResearcherIds": [
+      "person-robert-axelrod"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 133
+      }
+    ]
+  },
+  {
+    "id": "orig-r134",
+    "conceptName": "Organizational Complexity",
+    "conceptId": "concept-organizational-complexity",
+    "text": "Ralph Stacey (1990s)",
+    "attributions": [
+      "Ralph Stacey (1990s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-ralph-stacey"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 134
+      }
+    ]
+  },
+  {
+    "id": "orig-r135",
+    "conceptName": "Institutions",
+    "conceptId": "concept-institutions",
+    "text": "Douglass North (1990); Elinor Ostrom (1990)",
+    "attributions": [
+      "Douglass North (1990)",
+      "Elinor Ostrom (1990)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 135
+      }
+    ]
+  },
+  {
+    "id": "orig-r136",
+    "conceptName": "Econophysics",
+    "conceptId": "concept-econophysics",
+    "text": "H. Eugene Stanley (coined, 1995); Rosario Mantegna",
+    "attributions": [
+      "H. Eugene Stanley (coined, 1995)",
+      "Rosario Mantegna"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 136
+      }
+    ]
+  },
+  {
+    "id": "orig-r137",
+    "conceptName": "Wealth Distributions",
+    "conceptId": "concept-wealth-distributions",
+    "text": "Vilfredo Pareto (1896)",
+    "attributions": [
+      "Vilfredo Pareto (1896)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 137
+      }
+    ]
+  },
+  {
+    "id": "orig-r138",
+    "conceptName": "Financial Networks",
+    "conceptId": "concept-financial-networks",
+    "text": "Franklin Allen & Douglas Gale (financial contagion, 2000)",
+    "attributions": [
+      "Franklin Allen & Douglas Gale (financial contagion, 2000)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 138
+      }
+    ]
+  },
+  {
+    "id": "orig-r139",
+    "conceptName": "Economic Networks",
+    "conceptId": "concept-economic-networks",
+    "text": "Matthew O. Jackson (Social and Economic Networks, 2008)",
+    "attributions": [
+      "Matthew O. Jackson (Social and Economic Networks, 2008)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 139
+      }
+    ]
+  },
+  {
+    "id": "orig-r140",
+    "conceptName": "Supply Chains",
+    "conceptId": "concept-supply-chains",
+    "text": "Jay Forrester (bullwhip dynamics, 1961); Keith Oliver (coined “supply chain management”, 1982)",
+    "attributions": [
+      "Jay Forrester (bullwhip dynamics, 1961)",
+      "Keith Oliver (coined “supply chain management”, 1982)"
+    ],
+    "mentionedResearcherIds": [
+      "person-jay-forrester"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 140
+      }
+    ]
+  },
+  {
+    "id": "orig-r141",
+    "conceptName": "Complexity Economics",
+    "conceptId": "concept-complexity-economics",
+    "text": "W. Brian Arthur (coined, 1999); Santa Fe Institute economics program (1987)",
+    "attributions": [
+      "W. Brian Arthur (coined, 1999)",
+      "Santa Fe Institute economics program (1987)"
+    ],
+    "mentionedResearcherIds": [
+      "person-w-brian-arthur"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 141
+      }
+    ]
+  },
+  {
+    "id": "orig-r142",
+    "conceptName": "Adaptive Markets",
+    "conceptId": "concept-adaptive-markets",
+    "text": "Andrew Lo (Adaptive Markets Hypothesis, 2004)",
+    "attributions": [
+      "Andrew Lo (Adaptive Markets Hypothesis, 2004)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 142
+      }
+    ]
+  },
+  {
+    "id": "orig-r143",
+    "conceptName": "Agent-Based Economics",
+    "conceptId": "concept-agent-based-economics",
+    "text": "Leigh Tesfatsion (agent-based computational economics, 1990s-2000s)",
+    "attributions": [
+      "Leigh Tesfatsion (agent-based computational economics, 1990s-2000s)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 143
+      }
+    ]
+  },
+  {
+    "id": "orig-r144",
+    "conceptName": "Innovation Systems",
+    "conceptId": "concept-innovation-systems",
+    "text": "Christopher Freeman (1987); Bengt-Åke Lundvall (1992)",
+    "attributions": [
+      "Christopher Freeman (1987)",
+      "Bengt-Åke Lundvall (1992)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 144
+      }
+    ]
+  },
+  {
+    "id": "orig-r145",
+    "conceptName": "Economic Complexity Index",
+    "conceptId": "concept-economic-complexity-index",
+    "text": "César Hidalgo & Ricardo Hausmann (2009)",
+    "attributions": [
+      "César Hidalgo & Ricardo Hausmann (2009)"
+    ],
+    "mentionedResearcherIds": [
+      "person-cesar-hidalgo"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 145
+      }
+    ]
+  },
+  {
+    "id": "orig-r146",
+    "conceptName": "Product Space Analysis",
+    "conceptId": "concept-product-space-analysis",
+    "text": "César Hidalgo, Bailey Klinger, Albert-László Barabási & Ricardo Hausmann (2007)",
+    "attributions": [
+      "César Hidalgo, Bailey Klinger, Albert-László Barabási & Ricardo Hausmann (2007)"
+    ],
+    "mentionedResearcherIds": [
+      "person-albert-laszlo-barabasi",
+      "person-cesar-hidalgo"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 146
+      }
+    ]
+  },
+  {
+    "id": "orig-r147",
+    "conceptName": "Industrial Evolution",
+    "conceptId": "concept-industrial-evolution",
+    "text": "Richard Nelson & Sidney Winter (An Evolutionary Theory of Economic Change, 1982)",
+    "attributions": [
+      "Richard Nelson & Sidney Winter (An Evolutionary Theory of Economic Change, 1982)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 147
+      }
+    ]
+  },
+  {
+    "id": "orig-r148",
+    "conceptName": "Power Structures",
+    "conceptId": "concept-power-structures",
+    "text": "C. Wright Mills (The Power Elite, 1956)",
+    "attributions": [
+      "C. Wright Mills (The Power Elite, 1956)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 148
+      }
+    ]
+  },
+  {
+    "id": "orig-r149",
+    "conceptName": "Coalition Formation",
+    "conceptId": "concept-coalition-formation",
+    "text": "William Riker (The Theory of Political Coalitions, 1962)",
+    "attributions": [
+      "William Riker (The Theory of Political Coalitions, 1962)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 149
+      }
+    ]
+  },
+  {
+    "id": "orig-r150",
+    "conceptName": "Polycentric Governance",
+    "conceptId": "concept-polycentric-governance",
+    "text": "Vincent Ostrom, Charles Tiebout & Robert Warren (1961); Elinor Ostrom",
+    "attributions": [
+      "Vincent Ostrom, Charles Tiebout & Robert Warren (1961)",
+      "Elinor Ostrom"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 150
+      }
+    ]
+  },
+  {
+    "id": "orig-r151",
+    "conceptName": "Adaptive Governance",
+    "conceptId": "concept-adaptive-governance",
+    "text": "Thomas Dietz, Elinor Ostrom & Paul Stern (2003); Carl Folke et al. (2005)",
+    "attributions": [
+      "Thomas Dietz, Elinor Ostrom & Paul Stern (2003)",
+      "Carl Folke et al. (2005)"
+    ],
+    "mentionedResearcherIds": [
+      "person-carl-folke"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 151
+      }
+    ]
+  },
+  {
+    "id": "orig-r152",
+    "conceptName": "Conflict Systems",
+    "conceptId": "concept-conflict-systems",
+    "text": "Lewis Fry Richardson (Statistics of Deadly Quarrels, 1960)",
+    "attributions": [
+      "Lewis Fry Richardson (Statistics of Deadly Quarrels, 1960)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 152
+      }
+    ]
+  },
+  {
+    "id": "orig-r153",
+    "conceptName": "Civil Wars",
+    "conceptId": "concept-civil-wars",
+    "text": "James Fearon & David Laitin (2003)",
+    "attributions": [
+      "James Fearon & David Laitin (2003)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 153
+      }
+    ]
+  },
+  {
+    "id": "orig-r154",
+    "conceptName": "International Conflict",
+    "conceptId": "concept-international-conflict",
+    "text": "Lewis Fry Richardson (arms race models, 1939)",
+    "attributions": [
+      "Lewis Fry Richardson (arms race models, 1939)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 154
+      }
+    ]
+  },
+  {
+    "id": "orig-r155",
+    "conceptName": "Global Systems",
+    "conceptId": "concept-global-systems",
+    "text": "Immanuel Wallerstein (world-systems theory, 1974)",
+    "attributions": [
+      "Immanuel Wallerstein (world-systems theory, 1974)"
+    ],
+    "mentionedResearcherIds": [
+      "person-immanuel-wallerstein"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 155
+      }
+    ]
+  },
+  {
+    "id": "orig-r156",
+    "conceptName": "Human Collective Intelligence",
+    "conceptId": "concept-human-collective-intelligence",
+    "text": "Pierre Lévy (1994); Thomas Malone (MIT Center for Collective Intelligence, 2006); Anita Woolley et al. (c factor, 2010)",
+    "attributions": [
+      "Pierre Lévy (1994)",
+      "Thomas Malone (MIT Center for Collective Intelligence, 2006)",
+      "Anita Woolley et al. (c factor, 2010)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 156
+      }
+    ]
+  },
+  {
+    "id": "orig-r157",
+    "conceptName": "Collective Intelligence",
+    "conceptId": "concept-collective-intelligence",
+    "text": "William Morton Wheeler (superorganism, 1911); Pierre Lévy (1994); Thomas Malone (MIT CCI, 2006)",
+    "attributions": [
+      "William Morton Wheeler (superorganism, 1911)",
+      "Pierre Lévy (1994)",
+      "Thomas Malone (MIT CCI, 2006)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 157
+      }
+    ]
+  },
+  {
+    "id": "orig-r158",
+    "conceptName": "Crowdsourcing",
+    "conceptId": "concept-crowdsourcing",
+    "text": "Jeff Howe (coined, 2006)",
+    "attributions": [
+      "Jeff Howe (coined, 2006)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 158
+      }
+    ]
+  },
+  {
+    "id": "orig-r159",
+    "conceptName": "Prediction Markets",
+    "conceptId": "concept-prediction-markets",
+    "text": "Iowa Electronic Markets (1988); Robin Hanson (idea futures, 1990)",
+    "attributions": [
+      "Iowa Electronic Markets (1988)",
+      "Robin Hanson (idea futures, 1990)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 159
+      }
+    ]
+  },
+  {
+    "id": "orig-r160",
+    "conceptName": "Wisdom of Crowds",
+    "conceptId": "concept-wisdom-of-crowds",
+    "text": "Francis Galton (1907); James Surowiecki (The Wisdom of Crowds, 2004)",
+    "attributions": [
+      "Francis Galton (1907)",
+      "James Surowiecki (The Wisdom of Crowds, 2004)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 160
+      }
+    ]
+  },
+  {
+    "id": "orig-r161",
+    "conceptName": "Ant Colonies",
+    "conceptId": "concept-ant-colonies",
+    "text": "E. O. Wilson; Deborah Gordon; Marco Dorigo (ant colony optimization, 1992)",
+    "attributions": [
+      "E. O. Wilson",
+      "Deborah Gordon",
+      "Marco Dorigo (ant colony optimization, 1992)"
+    ],
+    "mentionedResearcherIds": [
+      "person-deborah-gordon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 161
+      }
+    ]
+  },
+  {
+    "id": "orig-r162",
+    "conceptName": "Bee Colonies",
+    "conceptId": "concept-bee-colonies",
+    "text": "Karl von Frisch (waggle dance); Thomas Seeley (Honeybee Democracy, 2010)",
+    "attributions": [
+      "Karl von Frisch (waggle dance)",
+      "Thomas Seeley (Honeybee Democracy, 2010)"
+    ],
+    "mentionedResearcherIds": [
+      "person-thomas-seeley"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 162
+      }
+    ]
+  },
+  {
+    "id": "orig-r163",
+    "conceptName": "Bird Flocking",
+    "conceptId": "concept-bird-flocking",
+    "text": "Craig Reynolds (Boids, 1987); Tamás Vicsek (1995)",
+    "attributions": [
+      "Craig Reynolds (Boids, 1987)",
+      "Tamás Vicsek (1995)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 163
+      }
+    ]
+  },
+  {
+    "id": "orig-r164",
+    "conceptName": "Human-AI Systems",
+    "conceptId": "concept-human-ai-systems",
+    "text": "J. C. R. Licklider (“Man-Computer Symbiosis”, 1960); Douglas Engelbart (1962)",
+    "attributions": [
+      "J. C. R. Licklider (“Man-Computer Symbiosis”, 1960)",
+      "Douglas Engelbart (1962)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 164
+      }
+    ]
+  },
+  {
+    "id": "orig-r165",
+    "conceptName": "Scientific Collaboration",
+    "conceptId": "concept-scientific-collaboration",
+    "text": "Derek de Solla Price (Little Science, Big Science, 1963); Mark Newman (co-authorship networks, 2001)",
+    "attributions": [
+      "Derek de Solla Price (Little Science, Big Science, 1963)",
+      "Mark Newman (co-authorship networks, 2001)"
+    ],
+    "mentionedResearcherIds": [
+      "person-mark-newman"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 165
+      }
+    ]
+  },
+  {
+    "id": "orig-r166",
+    "conceptName": "Knowledge Graphs",
+    "conceptId": "concept-knowledge-graphs",
+    "text": "Ross Quillian (semantic networks, 1968); Google Knowledge Graph (2012)",
+    "attributions": [
+      "Ross Quillian (semantic networks, 1968)",
+      "Google Knowledge Graph (2012)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 166
+      }
+    ]
+  },
+  {
+    "id": "orig-r167",
+    "conceptName": "Cities as Complex Systems",
+    "conceptId": "concept-cities-as-complex-systems",
+    "text": "Jane Jacobs (The Death and Life of Great American Cities, 1961); Michael Batty; Juval Portugali",
+    "attributions": [
+      "Jane Jacobs (The Death and Life of Great American Cities, 1961)",
+      "Michael Batty",
+      "Juval Portugali"
+    ],
+    "mentionedResearcherIds": [
+      "person-jane-jacobs",
+      "person-juval-portugali",
+      "person-michael-batty"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 167
+      }
+    ]
+  },
+  {
+    "id": "orig-r168",
+    "conceptName": "Urban Scaling",
+    "conceptId": "concept-urban-scaling",
+    "text": "Luís Bettencourt, Geoffrey West et al. (2007)",
+    "attributions": [
+      "Luís Bettencourt, Geoffrey West et al. (2007)"
+    ],
+    "mentionedResearcherIds": [
+      "person-geoffrey-west"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 168
+      }
+    ]
+  },
+  {
+    "id": "orig-r169",
+    "conceptName": "Urban Growth",
+    "conceptId": "concept-urban-growth",
+    "text": "Ernest Burgess (concentric zone model, 1925)",
+    "attributions": [
+      "Ernest Burgess (concentric zone model, 1925)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 169
+      }
+    ]
+  },
+  {
+    "id": "orig-r170",
+    "conceptName": "Traffic Flow",
+    "conceptId": "concept-traffic-flow",
+    "text": "James Lighthill & Gerald Whitham (1955); Kai Nagel & Michael Schreckenberg (1992)",
+    "attributions": [
+      "James Lighthill & Gerald Whitham (1955)",
+      "Kai Nagel & Michael Schreckenberg (1992)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 170
+      }
+    ]
+  },
+  {
+    "id": "orig-r171",
+    "conceptName": "Urban Analytics",
+    "conceptId": "concept-urban-analytics",
+    "text": "Michael Batty",
+    "attributions": [
+      "Michael Batty"
+    ],
+    "mentionedResearcherIds": [
+      "person-michael-batty"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 171
+      }
+    ]
+  },
+  {
+    "id": "orig-r172",
+    "conceptName": "Digital Twins",
+    "conceptId": "concept-digital-twins",
+    "text": "Michael Grieves (2002); John Vickers, NASA (named, 2010)",
+    "attributions": [
+      "Michael Grieves (2002)",
+      "John Vickers, NASA (named, 2010)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 172
+      }
+    ]
+  },
+  {
+    "id": "orig-r173",
+    "conceptName": "Interdependent Systems",
+    "conceptId": "concept-interdependent-systems",
+    "text": "Steven Rinaldi, James Peerenboom & Terrence Kelly (2001); Sergey Buldyrev et al. (2010)",
+    "attributions": [
+      "Steven Rinaldi, James Peerenboom & Terrence Kelly (2001)",
+      "Sergey Buldyrev et al. (2010)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 173
+      }
+    ]
+  },
+  {
+    "id": "orig-r174",
+    "conceptName": "Earth System Science",
+    "conceptId": "concept-earth-system-science",
+    "text": "Francis Bretherton (NASA Bretherton report, 1986-88)",
+    "attributions": [
+      "Francis Bretherton (NASA Bretherton report, 1986-88)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 174
+      }
+    ]
+  },
+  {
+    "id": "orig-r175",
+    "conceptName": "Climate Systems",
+    "conceptId": "concept-climate-systems",
+    "text": "Syukuro Manabe & Klaus Hasselmann (climate modelling, Nobel 2021)",
+    "attributions": [
+      "Syukuro Manabe & Klaus Hasselmann (climate modelling, Nobel 2021)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 175
+      }
+    ]
+  },
+  {
+    "id": "orig-r176",
+    "conceptName": "Ecosystem Networks",
+    "conceptId": "concept-ecosystem-networks",
+    "text": "Bernard Patten; Robert Ulanowicz (ascendency, 1986)",
+    "attributions": [
+      "Bernard Patten",
+      "Robert Ulanowicz (ascendency, 1986)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 176
+      }
+    ]
+  },
+  {
+    "id": "orig-r177",
+    "conceptName": "Sustainability Science",
+    "conceptId": "concept-sustainability-science",
+    "text": "Robert Kates, William Clark et al. (2001)",
+    "attributions": [
+      "Robert Kates, William Clark et al. (2001)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 177
+      }
+    ]
+  },
+  {
+    "id": "orig-r178",
+    "conceptName": "Resilience",
+    "conceptId": "concept-resilience",
+    "text": "C. S. Holling (“Resilience and Stability of Ecological Systems”, 1973)",
+    "attributions": [
+      "C. S. Holling (“Resilience and Stability of Ecological Systems”, 1973)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 178
+      }
+    ]
+  },
+  {
+    "id": "orig-r179",
+    "conceptName": "Socio-Ecological Systems",
+    "conceptId": "concept-socio-ecological-systems",
+    "text": "Fikret Berkes & Carl Folke (1998); Elinor Ostrom (SES framework, 2009)",
+    "attributions": [
+      "Fikret Berkes & Carl Folke (1998)",
+      "Elinor Ostrom (SES framework, 2009)"
+    ],
+    "mentionedResearcherIds": [
+      "person-carl-folke"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 179
+      }
+    ]
+  },
+  {
+    "id": "orig-r180",
+    "conceptName": "System Resilience",
+    "conceptId": "concept-system-resilience",
+    "text": "C. S. Holling (1973); Erik Hollnagel, David Woods & Nancy Leveson (resilience engineering, 2006)",
+    "attributions": [
+      "C. S. Holling (1973)",
+      "Erik Hollnagel, David Woods & Nancy Leveson (resilience engineering, 2006)"
+    ],
+    "mentionedResearcherIds": [
+      "person-nancy-leveson",
+      "person-david-woods",
+      "person-erik-hollnagel"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 180
+      }
+    ]
+  },
+  {
+    "id": "orig-r181",
+    "conceptName": "Robustness",
+    "conceptId": "concept-robustness",
+    "text": "Jean Carlson & John Doyle (highly optimized tolerance, 1999); Hiroaki Kitano (biological robustness, 2004)",
+    "attributions": [
+      "Jean Carlson & John Doyle (highly optimized tolerance, 1999)",
+      "Hiroaki Kitano (biological robustness, 2004)"
+    ],
+    "mentionedResearcherIds": [
+      "person-john-doyle",
+      "person-jean-carlson",
+      "person-hiroaki-kitano"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 181
+      }
+    ]
+  },
+  {
+    "id": "orig-r182",
+    "conceptName": "Adaptability",
+    "conceptId": "concept-adaptability",
+    "text": "Brian Walker, C. S. Holling, Stephen Carpenter & Ann Kinzig (2004)",
+    "attributions": [
+      "Brian Walker, C. S. Holling, Stephen Carpenter & Ann Kinzig (2004)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stephen-carpenter",
+      "person-brian-walker"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 182
+      }
+    ]
+  },
+  {
+    "id": "orig-r183",
+    "conceptName": "Transformability",
+    "conceptId": "concept-transformability",
+    "text": "Brian Walker, C. S. Holling, Stephen Carpenter & Ann Kinzig (2004)",
+    "attributions": [
+      "Brian Walker, C. S. Holling, Stephen Carpenter & Ann Kinzig (2004)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stephen-carpenter",
+      "person-brian-walker"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 183
+      }
+    ]
+  },
+  {
+    "id": "orig-r184",
+    "conceptName": "Catastrophic Risk",
+    "conceptId": "concept-catastrophic-risk",
+    "text": "Nick Bostrom (existential risk, 2002)",
+    "attributions": [
+      "Nick Bostrom (existential risk, 2002)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 184
+      }
+    ]
+  },
+  {
+    "id": "orig-r185",
+    "conceptName": "Systemic Risk",
+    "conceptId": "concept-systemic-risk",
+    "text": "Andrew Haldane & Robert May (2011)",
+    "attributions": [
+      "Andrew Haldane & Robert May (2011)"
+    ],
+    "mentionedResearcherIds": [
+      "person-robert-may"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 185
+      }
+    ]
+  },
+  {
+    "id": "orig-r186",
+    "conceptName": "Black Swan Events",
+    "conceptId": "concept-black-swan-events",
+    "text": "Nassim Nicholas Taleb (The Black Swan, 2007)",
+    "attributions": [
+      "Nassim Nicholas Taleb (The Black Swan, 2007)"
+    ],
+    "mentionedResearcherIds": [
+      "person-nassim-nicholas-taleb"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 186
+      }
+    ]
+  },
+  {
+    "id": "orig-r187",
+    "conceptName": "Memory Systems",
+    "conceptId": "concept-memory-systems",
+    "text": "Endel Tulving (episodic vs semantic memory, 1972); Larry Squire",
+    "attributions": [
+      "Endel Tulving (episodic vs semantic memory, 1972)",
+      "Larry Squire"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 187
+      }
+    ]
+  },
+  {
+    "id": "orig-r188",
+    "conceptName": "Team Cognition",
+    "conceptId": "concept-team-cognition",
+    "text": "Janis Cannon-Bowers, Eduardo Salas & Sharolyn Converse (shared mental models, 1993)",
+    "attributions": [
+      "Janis Cannon-Bowers, Eduardo Salas & Sharolyn Converse (shared mental models, 1993)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 188
+      }
+    ]
+  },
+  {
+    "id": "orig-r189",
+    "conceptName": "Artificial Intelligence",
+    "conceptId": "concept-artificial-intelligence",
+    "text": "Alan Turing (1950); John McCarthy (coined, 1955 Dartmouth proposal), Marvin Minsky, Nathaniel Rochester & Claude Shannon",
+    "attributions": [
+      "Alan Turing (1950)",
+      "John McCarthy (coined, 1955 Dartmouth proposal), Marvin Minsky, Nathaniel Rochester & Claude Shannon"
+    ],
+    "mentionedResearcherIds": [
+      "person-claude-shannon",
+      "person-marvin-minsky"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 189
+      }
+    ]
+  },
+  {
+    "id": "orig-r190",
+    "conceptName": "Self-Organizing AI",
+    "conceptId": "concept-self-organizing-ai",
+    "text": "Teuvo Kohonen (self-organizing map, 1982)",
+    "attributions": [
+      "Teuvo Kohonen (self-organizing map, 1982)"
+    ],
+    "mentionedResearcherIds": [
+      "person-teuvo-kohonen"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 190
+      }
+    ]
+  },
+  {
+    "id": "orig-r191",
+    "conceptName": "Graph Neural Networks",
+    "conceptId": "concept-graph-neural-networks",
+    "text": "Marco Gori, Franco Scarselli et al. (2005-09); Thomas Kipf & Max Welling (GCN, 2017)",
+    "attributions": [
+      "Marco Gori, Franco Scarselli et al. (2005-09)",
+      "Thomas Kipf & Max Welling (GCN, 2017)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 191
+      }
+    ]
+  },
+  {
+    "id": "orig-r192",
+    "conceptName": "Self-Improving Systems",
+    "conceptId": "concept-self-improving-systems",
+    "text": "I. J. Good (intelligence explosion, 1965); Jürgen Schmidhuber (Gödel machine, 2003)",
+    "attributions": [
+      "I. J. Good (intelligence explosion, 1965)",
+      "Jürgen Schmidhuber (Gödel machine, 2003)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 192
+      }
+    ]
+  },
+  {
+    "id": "orig-r193",
+    "conceptName": "Emergence in AI",
+    "conceptId": "concept-emergence-in-ai",
+    "text": "Jason Wei et al. (“Emergent Abilities of Large Language Models”, 2022)",
+    "attributions": [
+      "Jason Wei et al. (“Emergent Abilities of Large Language Models”, 2022)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 193
+      }
+    ]
+  },
+  {
+    "id": "orig-r194",
+    "conceptName": "Multi-Agent Emergence",
+    "conceptId": "concept-multi-agent-emergence",
+    "text": "Bowen Baker et al. (OpenAI hide-and-seek, 2019)",
+    "attributions": [
+      "Bowen Baker et al. (OpenAI hide-and-seek, 2019)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 194
+      }
+    ]
+  },
+  {
+    "id": "orig-r195",
+    "conceptName": "System Identification",
+    "conceptId": "concept-system-identification",
+    "text": "Lotfi Zadeh (coined, 1956); Lennart Ljung (1987)",
+    "attributions": [
+      "Lotfi Zadeh (coined, 1956)",
+      "Lennart Ljung (1987)"
+    ],
+    "mentionedResearcherIds": [
+      "person-lotfi-zadeh"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 195
+      }
+    ]
+  },
+  {
+    "id": "orig-r196",
+    "conceptName": "Statistical Physics of Complexity",
+    "conceptId": "concept-statistical-physics-of-complexity",
+    "text": "Giorgio Parisi (Nobel 2021); Philip W. Anderson",
+    "attributions": [
+      "Giorgio Parisi (Nobel 2021)",
+      "Philip W. Anderson"
+    ],
+    "mentionedResearcherIds": [
+      "person-giorgio-parisi",
+      "person-philip-w-anderson"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 196
+      }
+    ]
+  },
+  {
+    "id": "orig-r197",
+    "conceptName": "Spin Glasses",
+    "conceptId": "concept-spin-glasses",
+    "text": "Sam Edwards & Philip Anderson (1975); David Sherrington & Scott Kirkpatrick (1975); Giorgio Parisi (1979)",
+    "attributions": [
+      "Sam Edwards & Philip Anderson (1975)",
+      "David Sherrington & Scott Kirkpatrick (1975)",
+      "Giorgio Parisi (1979)"
+    ],
+    "mentionedResearcherIds": [
+      "person-giorgio-parisi"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 197
+      }
+    ]
+  },
+  {
+    "id": "orig-r198",
+    "conceptName": "Percolation",
+    "conceptId": "concept-percolation",
+    "text": "Simon Broadbent & John Hammersley (1957)",
+    "attributions": [
+      "Simon Broadbent & John Hammersley (1957)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 198
+      }
+    ]
+  },
+  {
+    "id": "orig-r199",
+    "conceptName": "Random Processes",
+    "conceptId": "concept-random-processes",
+    "text": "Norbert Wiener (Wiener process, 1923); Andrei Kolmogorov (probability axioms, 1933)",
+    "attributions": [
+      "Norbert Wiener (Wiener process, 1923)",
+      "Andrei Kolmogorov (probability axioms, 1933)"
+    ],
+    "mentionedResearcherIds": [
+      "person-andrei-kolmogorov",
+      "person-norbert-wiener"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 199
+      }
+    ]
+  },
+  {
+    "id": "orig-r200",
+    "conceptName": "Spectral Networks",
+    "conceptId": "concept-spectral-networks",
+    "text": "Miroslav Fiedler (algebraic connectivity, 1973)",
+    "attributions": [
+      "Miroslav Fiedler (algebraic connectivity, 1973)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 200
+      }
+    ]
+  },
+  {
+    "id": "orig-r201",
+    "conceptName": "Random Network Theory",
+    "conceptId": "concept-random-network-theory",
+    "text": "Paul Erdős & Alfréd Rényi (1959)",
+    "attributions": [
+      "Paul Erdős & Alfréd Rényi (1959)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 201
+      }
+    ]
+  },
+  {
+    "id": "orig-r202",
+    "conceptName": "Entropy Measures",
+    "conceptId": "concept-entropy-measures",
+    "text": "Alfréd Rényi (Rényi entropy, 1961); Steven Pincus (approximate entropy, 1991)",
+    "attributions": [
+      "Alfréd Rényi (Rényi entropy, 1961)",
+      "Steven Pincus (approximate entropy, 1991)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 202
+      }
+    ]
+  },
+  {
+    "id": "orig-r203",
+    "conceptName": "Fractal Dimensions",
+    "conceptId": "concept-fractal-dimensions",
+    "text": "Felix Hausdorff (1918); Benoit Mandelbrot (1967, 1975)",
+    "attributions": [
+      "Felix Hausdorff (1918)",
+      "Benoit Mandelbrot (1967, 1975)"
+    ],
+    "mentionedResearcherIds": [
+      "person-benoit-mandelbrot"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 203
+      }
+    ]
+  },
+  {
+    "id": "orig-r204",
+    "conceptName": "Topological Data Analysis",
+    "conceptId": "concept-topological-data-analysis",
+    "text": "Herbert Edelsbrunner, David Letscher & Afra Zomorodian (2002); Gunnar Carlsson (2009)",
+    "attributions": [
+      "Herbert Edelsbrunner, David Letscher & Afra Zomorodian (2002)",
+      "Gunnar Carlsson (2009)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 204
+      }
+    ]
+  },
+  {
+    "id": "orig-r205",
+    "conceptName": "Persistent Homology",
+    "conceptId": "concept-persistent-homology",
+    "text": "Herbert Edelsbrunner, David Letscher & Afra Zomorodian (2002)",
+    "attributions": [
+      "Herbert Edelsbrunner, David Letscher & Afra Zomorodian (2002)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 205
+      }
+    ]
+  },
+  {
+    "id": "orig-r206",
+    "conceptName": "Computational Topology",
+    "conceptId": "concept-computational-topology",
+    "text": "Herbert Edelsbrunner & John Harer (Computational Topology, 2010)",
+    "attributions": [
+      "Herbert Edelsbrunner & John Harer (Computational Topology, 2010)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 206
+      }
+    ]
+  },
+  {
+    "id": "orig-r207",
+    "conceptName": "Hybrid Warfare",
+    "conceptId": "concept-hybrid-warfare",
+    "text": "Frank Hoffman (2007)",
+    "attributions": [
+      "Frank Hoffman (2007)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 207
+      }
+    ]
+  },
+  {
+    "id": "orig-r208",
+    "conceptName": "Precision Medicine",
+    "conceptId": "concept-precision-medicine",
+    "text": "US National Research Council report (2011)",
+    "attributions": [
+      "US National Research Council report (2011)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 208
+      }
+    ]
+  },
+  {
+    "id": "orig-r209",
+    "conceptName": "Network Formation",
+    "conceptId": "concept-network-formation",
+    "text": "Matthew Jackson & Asher Wolinsky (strategic network formation, 1996)",
+    "attributions": [
+      "Matthew Jackson & Asher Wolinsky (strategic network formation, 1996)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 209
+      }
+    ]
+  },
+  {
+    "id": "orig-r210",
+    "conceptName": "Law of Requisite Variety",
+    "conceptId": "concept-law-of-requisite-variety",
+    "text": "W. Ross Ashby (An Introduction to Cybernetics, 1956)",
+    "attributions": [
+      "W. Ross Ashby (An Introduction to Cybernetics, 1956)"
+    ],
+    "mentionedResearcherIds": [
+      "person-w-ross-ashby"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 210
+      }
+    ]
+  },
+  {
+    "id": "orig-r211",
+    "conceptName": "Good Regulator Theorem",
+    "conceptId": "concept-good-regulator-theorem",
+    "text": "Roger Conant & W. Ross Ashby (1970)",
+    "attributions": [
+      "Roger Conant & W. Ross Ashby (1970)"
+    ],
+    "mentionedResearcherIds": [
+      "person-w-ross-ashby"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 211
+      }
+    ]
+  },
+  {
+    "id": "orig-r212",
+    "conceptName": "Homeostasis",
+    "conceptId": "concept-homeostasis",
+    "text": "Walter Cannon (coined, 1926)",
+    "attributions": [
+      "Walter Cannon (coined, 1926)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 212
+      }
+    ]
+  },
+  {
+    "id": "orig-r213",
+    "conceptName": "Ultrastability",
+    "conceptId": "concept-ultrastability",
+    "text": "W. Ross Ashby (Design for a Brain, 1952)",
+    "attributions": [
+      "W. Ross Ashby (Design for a Brain, 1952)"
+    ],
+    "mentionedResearcherIds": [
+      "person-w-ross-ashby"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 213
+      }
+    ]
+  },
+  {
+    "id": "orig-r214",
+    "conceptName": "Feedback Loops",
+    "conceptId": "concept-feedback-loops",
+    "text": "Norbert Wiener (1948); Jay Forrester (1961)",
+    "attributions": [
+      "Norbert Wiener (1948)",
+      "Jay Forrester (1961)"
+    ],
+    "mentionedResearcherIds": [
+      "person-norbert-wiener",
+      "person-jay-forrester"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 214
+      }
+    ]
+  },
+  {
+    "id": "orig-r215",
+    "conceptName": "Leverage Points",
+    "conceptId": "concept-leverage-points",
+    "text": "Donella Meadows (1999)",
+    "attributions": [
+      "Donella Meadows (1999)"
+    ],
+    "mentionedResearcherIds": [
+      "person-donella-meadows"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 215
+      }
+    ]
+  },
+  {
+    "id": "orig-r216",
+    "conceptName": "Autopoiesis",
+    "conceptId": "concept-autopoiesis",
+    "text": "Humberto Maturana & Francisco Varela (1972)",
+    "attributions": [
+      "Humberto Maturana & Francisco Varela (1972)"
+    ],
+    "mentionedResearcherIds": [
+      "person-humberto-maturana",
+      "person-francisco-varela"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 216
+      }
+    ]
+  },
+  {
+    "id": "orig-r217",
+    "conceptName": "Second-Order Cybernetics",
+    "conceptId": "concept-second-order-cybernetics",
+    "text": "Heinz von Foerster (Cybernetics of Cybernetics, 1974)",
+    "attributions": [
+      "Heinz von Foerster (Cybernetics of Cybernetics, 1974)"
+    ],
+    "mentionedResearcherIds": [
+      "person-heinz-von-foerster"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 217
+      }
+    ]
+  },
+  {
+    "id": "orig-r218",
+    "conceptName": "Soft Systems Methodology",
+    "conceptId": "concept-soft-systems-methodology",
+    "text": "Peter Checkland (1981)",
+    "attributions": [
+      "Peter Checkland (1981)"
+    ],
+    "mentionedResearcherIds": [
+      "person-peter-checkland"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 218
+      }
+    ]
+  },
+  {
+    "id": "orig-r219",
+    "conceptName": "Conversation Theory",
+    "conceptId": "concept-conversation-theory",
+    "text": "Gordon Pask (1975)",
+    "attributions": [
+      "Gordon Pask (1975)"
+    ],
+    "mentionedResearcherIds": [
+      "person-gordon-pask"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 219
+      }
+    ]
+  },
+  {
+    "id": "orig-r220",
+    "conceptName": "Management Cybernetics",
+    "conceptId": "concept-management-cybernetics",
+    "text": "Stafford Beer (Cybernetics and Management, 1959)",
+    "attributions": [
+      "Stafford Beer (Cybernetics and Management, 1959)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stafford-beer"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 220
+      }
+    ]
+  },
+  {
+    "id": "orig-r221",
+    "conceptName": "Universality",
+    "conceptId": "concept-universality",
+    "text": "Leo Kadanoff (1966); Kenneth Wilson (1971)",
+    "attributions": [
+      "Leo Kadanoff (1966)",
+      "Kenneth Wilson (1971)"
+    ],
+    "mentionedResearcherIds": [
+      "person-leo-kadanoff",
+      "person-kenneth-wilson"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 221
+      }
+    ]
+  },
+  {
+    "id": "orig-r222",
+    "conceptName": "Renormalization Group",
+    "conceptId": "concept-renormalization-group",
+    "text": "Kenneth Wilson (1971)",
+    "attributions": [
+      "Kenneth Wilson (1971)"
+    ],
+    "mentionedResearcherIds": [
+      "person-kenneth-wilson"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 222
+      }
+    ]
+  },
+  {
+    "id": "orig-r223",
+    "conceptName": "Dissipative Structures",
+    "conceptId": "concept-dissipative-structures",
+    "text": "Ilya Prigogine (1967)",
+    "attributions": [
+      "Ilya Prigogine (1967)"
+    ],
+    "mentionedResearcherIds": [
+      "person-ilya-prigogine"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 223
+      }
+    ]
+  },
+  {
+    "id": "orig-r224",
+    "conceptName": "Maximum Entropy Principle",
+    "conceptId": "concept-maximum-entropy-principle",
+    "text": "Edwin Jaynes (1957)",
+    "attributions": [
+      "Edwin Jaynes (1957)"
+    ],
+    "mentionedResearcherIds": [
+      "person-edwin-jaynes"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 224
+      }
+    ]
+  },
+  {
+    "id": "orig-r225",
+    "conceptName": "Landauer's Principle",
+    "conceptId": "concept-landauers-principle",
+    "text": "Rolf Landauer (1961)",
+    "attributions": [
+      "Rolf Landauer (1961)"
+    ],
+    "mentionedResearcherIds": [
+      "person-rolf-landauer"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 225
+      }
+    ]
+  },
+  {
+    "id": "orig-r226",
+    "conceptName": "Reversible Computing",
+    "conceptId": "concept-reversible-computing",
+    "text": "Charles Bennett (1973); Edward Fredkin & Tommaso Toffoli (1982)",
+    "attributions": [
+      "Charles Bennett (1973)",
+      "Edward Fredkin & Tommaso Toffoli (1982)"
+    ],
+    "mentionedResearcherIds": [
+      "person-charles-bennett",
+      "person-edward-fredkin",
+      "person-tommaso-toffoli"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 226
+      }
+    ]
+  },
+  {
+    "id": "orig-r227",
+    "conceptName": "Stochastic Thermodynamics",
+    "conceptId": "concept-stochastic-thermodynamics",
+    "text": "Christopher Jarzynski (1997); Gavin Crooks (1999)",
+    "attributions": [
+      "Christopher Jarzynski (1997)",
+      "Gavin Crooks (1999)"
+    ],
+    "mentionedResearcherIds": [
+      "person-christopher-jarzynski"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 227
+      }
+    ]
+  },
+  {
+    "id": "orig-r228",
+    "conceptName": "Non-Equilibrium Thermodynamics",
+    "conceptId": "concept-non-equilibrium-thermodynamics",
+    "text": "Lars Onsager (1931); Ilya Prigogine",
+    "attributions": [
+      "Lars Onsager (1931)",
+      "Ilya Prigogine"
+    ],
+    "mentionedResearcherIds": [
+      "person-lars-onsager",
+      "person-ilya-prigogine"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 228
+      }
+    ]
+  },
+  {
+    "id": "orig-r229",
+    "conceptName": "Turbulence",
+    "conceptId": "concept-turbulence",
+    "text": "Andrei Kolmogorov (1941)",
+    "attributions": [
+      "Andrei Kolmogorov (1941)"
+    ],
+    "mentionedResearcherIds": [
+      "person-andrei-kolmogorov"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 229
+      }
+    ]
+  },
+  {
+    "id": "orig-r230",
+    "conceptName": "Active Matter",
+    "conceptId": "concept-active-matter",
+    "text": "Tamás Vicsek (1995); M. Cristina Marchetti et al. (review, 2013)",
+    "attributions": [
+      "Tamás Vicsek (1995)",
+      "M. Cristina Marchetti et al. (review, 2013)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 230
+      }
+    ]
+  },
+  {
+    "id": "orig-r231",
+    "conceptName": "Hopfield Networks",
+    "conceptId": "concept-hopfield-networks",
+    "text": "John Hopfield (1982)",
+    "attributions": [
+      "John Hopfield (1982)"
+    ],
+    "mentionedResearcherIds": [
+      "person-john-hopfield"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 231
+      }
+    ]
+  },
+  {
+    "id": "orig-r232",
+    "conceptName": "Power Laws",
+    "conceptId": "concept-power-laws",
+    "text": "Vilfredo Pareto (1896); George Kingsley Zipf (1949); Aaron Clauset, Cosma Shalizi & Mark Newman (testing them, 2009)",
+    "attributions": [
+      "Vilfredo Pareto (1896)",
+      "George Kingsley Zipf (1949)",
+      "Aaron Clauset, Cosma Shalizi & Mark Newman (testing them, 2009)"
+    ],
+    "mentionedResearcherIds": [
+      "person-cosma-shalizi",
+      "person-aaron-clauset",
+      "person-mark-newman"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 232
+      }
+    ]
+  },
+  {
+    "id": "orig-r233",
+    "conceptName": "Zipf's Law",
+    "conceptId": "concept-zipfs-law",
+    "text": "George Kingsley Zipf (1949)",
+    "attributions": [
+      "George Kingsley Zipf (1949)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 233
+      }
+    ]
+  },
+  {
+    "id": "orig-r234",
+    "conceptName": "Heavy-Tailed Distributions",
+    "conceptId": "concept-heavy-tailed-distributions",
+    "text": "Benoit Mandelbrot (cotton prices, 1963)",
+    "attributions": [
+      "Benoit Mandelbrot (cotton prices, 1963)"
+    ],
+    "mentionedResearcherIds": [
+      "person-benoit-mandelbrot"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 234
+      }
+    ]
+  },
+  {
+    "id": "orig-r235",
+    "conceptName": "Catastrophe Theory",
+    "conceptId": "concept-catastrophe-theory",
+    "text": "René Thom (1972); Christopher Zeeman",
+    "attributions": [
+      "René Thom (1972)",
+      "Christopher Zeeman"
+    ],
+    "mentionedResearcherIds": [
+      "person-rene-thom",
+      "person-christopher-zeeman"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 235
+      }
+    ]
+  },
+  {
+    "id": "orig-r236",
+    "conceptName": "Edge of Chaos",
+    "conceptId": "concept-edge-of-chaos",
+    "text": "Norman Packard (1988); Christopher Langton (1990)",
+    "attributions": [
+      "Norman Packard (1988)",
+      "Christopher Langton (1990)"
+    ],
+    "mentionedResearcherIds": [
+      "person-christopher-langton"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 236
+      }
+    ]
+  },
+  {
+    "id": "orig-r237",
+    "conceptName": "Critical Transitions",
+    "conceptId": "concept-critical-transitions",
+    "text": "Marten Scheffer et al. (2009)",
+    "attributions": [
+      "Marten Scheffer et al. (2009)"
+    ],
+    "mentionedResearcherIds": [
+      "person-marten-scheffer"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 237
+      }
+    ]
+  },
+  {
+    "id": "orig-r238",
+    "conceptName": "Early Warning Signals",
+    "conceptId": "concept-early-warning-signals",
+    "text": "Stephen Carpenter & William Brock (2006); Marten Scheffer et al. (2009)",
+    "attributions": [
+      "Stephen Carpenter & William Brock (2006)",
+      "Marten Scheffer et al. (2009)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stephen-carpenter",
+      "person-marten-scheffer"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 238
+      }
+    ]
+  },
+  {
+    "id": "orig-r239",
+    "conceptName": "Tipping Elements",
+    "conceptId": "concept-tipping-elements",
+    "text": "Timothy Lenton et al. (2008)",
+    "attributions": [
+      "Timothy Lenton et al. (2008)"
+    ],
+    "mentionedResearcherIds": [
+      "person-timothy-lenton"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 239
+      }
+    ]
+  },
+  {
+    "id": "orig-r240",
+    "conceptName": "Planetary Boundaries",
+    "conceptId": "concept-planetary-boundaries",
+    "text": "Johan Rockström et al. (2009)",
+    "attributions": [
+      "Johan Rockström et al. (2009)"
+    ],
+    "mentionedResearcherIds": [
+      "person-johan-rockstrom"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 240
+      }
+    ]
+  },
+  {
+    "id": "orig-r241",
+    "conceptName": "Panarchy",
+    "conceptId": "concept-panarchy",
+    "text": "Lance Gunderson & C. S. Holling (2002)",
+    "attributions": [
+      "Lance Gunderson & C. S. Holling (2002)"
+    ],
+    "mentionedResearcherIds": [
+      "person-lance-gunderson"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 241
+      }
+    ]
+  },
+  {
+    "id": "orig-r242",
+    "conceptName": "Adaptive Cycle",
+    "conceptId": "concept-adaptive-cycle",
+    "text": "C. S. Holling (1986)",
+    "attributions": [
+      "C. S. Holling (1986)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 242
+      }
+    ]
+  },
+  {
+    "id": "orig-r243",
+    "conceptName": "Delay Embedding",
+    "conceptId": "concept-delay-embedding",
+    "text": "Floris Takens (1981)",
+    "attributions": [
+      "Floris Takens (1981)"
+    ],
+    "mentionedResearcherIds": [
+      "person-floris-takens"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 243
+      }
+    ]
+  },
+  {
+    "id": "orig-r244",
+    "conceptName": "Chaos Control",
+    "conceptId": "concept-chaos-control",
+    "text": "Edward Ott, Celso Grebogi & James Yorke (1990)",
+    "attributions": [
+      "Edward Ott, Celso Grebogi & James Yorke (1990)"
+    ],
+    "mentionedResearcherIds": [
+      "person-edward-ott",
+      "person-celso-grebogi",
+      "person-james-yorke"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 244
+      }
+    ]
+  },
+  {
+    "id": "orig-r245",
+    "conceptName": "Convergent Cross Mapping",
+    "conceptId": "concept-convergent-cross-mapping",
+    "text": "George Sugihara et al. (2012)",
+    "attributions": [
+      "George Sugihara et al. (2012)"
+    ],
+    "mentionedResearcherIds": [
+      "person-george-sugihara"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 245
+      }
+    ]
+  },
+  {
+    "id": "orig-r246",
+    "conceptName": "Sparse Identification of Nonlinear Dynamics",
+    "conceptId": "concept-sparse-identification-of-nonlinear-dynamics",
+    "text": "Steven Brunton, Joshua Proctor & Nathan Kutz (SINDy, 2016)",
+    "attributions": [
+      "Steven Brunton, Joshua Proctor & Nathan Kutz (SINDy, 2016)"
+    ],
+    "mentionedResearcherIds": [
+      "person-steven-brunton"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 246
+      }
+    ]
+  },
+  {
+    "id": "orig-r247",
+    "conceptName": "Reservoir Computing",
+    "conceptId": "concept-reservoir-computing",
+    "text": "Herbert Jaeger (2001); Wolfgang Maass (2002)",
+    "attributions": [
+      "Herbert Jaeger (2001)",
+      "Wolfgang Maass (2002)"
+    ],
+    "mentionedResearcherIds": [
+      "person-herbert-jaeger"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 247
+      }
+    ]
+  },
+  {
+    "id": "orig-r248",
+    "conceptName": "Koopman Operator Theory",
+    "conceptId": "concept-koopman-operator-theory",
+    "text": "Bernard Koopman (1931); Igor Mezić (2005)",
+    "attributions": [
+      "Bernard Koopman (1931)",
+      "Igor Mezić (2005)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 248
+      }
+    ]
+  },
+  {
+    "id": "orig-r249",
+    "conceptName": "Computational Irreducibility",
+    "conceptId": "concept-computational-irreducibility",
+    "text": "Stephen Wolfram (1985)",
+    "attributions": [
+      "Stephen Wolfram (1985)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stephen-wolfram"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 249
+      }
+    ]
+  },
+  {
+    "id": "orig-r250",
+    "conceptName": "Undecidability",
+    "conceptId": "concept-undecidability",
+    "text": "Kurt Gödel (1931); Alan Turing (1936)",
+    "attributions": [
+      "Kurt Gödel (1931)",
+      "Alan Turing (1936)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 250
+      }
+    ]
+  },
+  {
+    "id": "orig-r251",
+    "conceptName": "NK Fitness Landscapes",
+    "conceptId": "concept-nk-fitness-landscapes",
+    "text": "Stuart Kauffman & Simon Levin (1987)",
+    "attributions": [
+      "Stuart Kauffman & Simon Levin (1987)"
+    ],
+    "mentionedResearcherIds": [
+      "person-simon-levin",
+      "person-stuart-kauffman"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 251
+      }
+    ]
+  },
+  {
+    "id": "orig-r252",
+    "conceptName": "Hypercycles",
+    "conceptId": "concept-hypercycles",
+    "text": "Manfred Eigen & Peter Schuster (1977-79)",
+    "attributions": [
+      "Manfred Eigen & Peter Schuster (1977-79)"
+    ],
+    "mentionedResearcherIds": [
+      "person-manfred-eigen",
+      "person-peter-schuster"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 252
+      }
+    ]
+  },
+  {
+    "id": "orig-r253",
+    "conceptName": "Error Threshold",
+    "conceptId": "concept-error-threshold",
+    "text": "Manfred Eigen (1971)",
+    "attributions": [
+      "Manfred Eigen (1971)"
+    ],
+    "mentionedResearcherIds": [
+      "person-manfred-eigen"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 253
+      }
+    ]
+  },
+  {
+    "id": "orig-r254",
+    "conceptName": "Quasispecies",
+    "conceptId": "concept-quasispecies",
+    "text": "Manfred Eigen & Peter Schuster (1977)",
+    "attributions": [
+      "Manfred Eigen & Peter Schuster (1977)"
+    ],
+    "mentionedResearcherIds": [
+      "person-manfred-eigen",
+      "person-peter-schuster"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 254
+      }
+    ]
+  },
+  {
+    "id": "orig-r255",
+    "conceptName": "Major Transitions in Evolution",
+    "conceptId": "concept-major-transitions-in-evolution",
+    "text": "John Maynard Smith & Eörs Szathmáry (1995)",
+    "attributions": [
+      "John Maynard Smith & Eörs Szathmáry (1995)"
+    ],
+    "mentionedResearcherIds": [
+      "person-eors-szathmary",
+      "person-john-maynard-smith"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 255
+      }
+    ]
+  },
+  {
+    "id": "orig-r256",
+    "conceptName": "Niche Construction",
+    "conceptId": "concept-niche-construction",
+    "text": "John Odling-Smee, Kevin Laland & Marcus Feldman (2003)",
+    "attributions": [
+      "John Odling-Smee, Kevin Laland & Marcus Feldman (2003)"
+    ],
+    "mentionedResearcherIds": [
+      "person-kevin-laland"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 256
+      }
+    ]
+  },
+  {
+    "id": "orig-r257",
+    "conceptName": "Neutral Networks",
+    "conceptId": "concept-neutral-networks",
+    "text": "Peter Schuster, Walter Fontana et al. (1994)",
+    "attributions": [
+      "Peter Schuster, Walter Fontana et al. (1994)"
+    ],
+    "mentionedResearcherIds": [
+      "person-peter-schuster",
+      "person-walter-fontana"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 257
+      }
+    ]
+  },
+  {
+    "id": "orig-r258",
+    "conceptName": "Evolvability",
+    "conceptId": "concept-evolvability",
+    "text": "Marc Kirschner & John Gerhart (1998); Andreas Wagner (2005)",
+    "attributions": [
+      "Marc Kirschner & John Gerhart (1998)",
+      "Andreas Wagner (2005)"
+    ],
+    "mentionedResearcherIds": [
+      "person-andreas-wagner"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 258
+      }
+    ]
+  },
+  {
+    "id": "orig-r259",
+    "conceptName": "Algorithmic Chemistry",
+    "conceptId": "concept-algorithmic-chemistry",
+    "text": "Walter Fontana & Leo Buss (1990s)",
+    "attributions": [
+      "Walter Fontana & Leo Buss (1990s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-walter-fontana"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 259
+      }
+    ]
+  },
+  {
+    "id": "orig-r260",
+    "conceptName": "Assembly Theory",
+    "conceptId": "concept-assembly-theory",
+    "text": "Lee Cronin & Sara Walker (Sharma et al., Nature, 2023)",
+    "attributions": [
+      "Lee Cronin & Sara Walker (Sharma et al., Nature, 2023)"
+    ],
+    "mentionedResearcherIds": [
+      "person-sara-walker",
+      "person-lee-cronin"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 260
+      }
+    ]
+  },
+  {
+    "id": "orig-r261",
+    "conceptName": "Basal Cognition",
+    "conceptId": "concept-basal-cognition",
+    "text": "Michael Levin; Pamela Lyon (2010s)",
+    "attributions": [
+      "Michael Levin",
+      "Pamela Lyon (2010s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-michael-levin"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 261
+      }
+    ]
+  },
+  {
+    "id": "orig-r262",
+    "conceptName": "Bioelectricity",
+    "conceptId": "concept-bioelectricity",
+    "text": "Michael Levin (2010s)",
+    "attributions": [
+      "Michael Levin (2010s)"
+    ],
+    "mentionedResearcherIds": [
+      "person-michael-levin"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 262
+      }
+    ]
+  },
+  {
+    "id": "orig-r263",
+    "conceptName": "Metabolic Theory of Ecology",
+    "conceptId": "concept-metabolic-theory-of-ecology",
+    "text": "James Brown, Geoffrey West et al. (2004)",
+    "attributions": [
+      "James Brown, Geoffrey West et al. (2004)"
+    ],
+    "mentionedResearcherIds": [
+      "person-james-brown",
+      "person-geoffrey-west"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 263
+      }
+    ]
+  },
+  {
+    "id": "orig-r264",
+    "conceptName": "Neutral Theory of Biodiversity",
+    "conceptId": "concept-neutral-theory-of-biodiversity",
+    "text": "Stephen Hubbell (2001)",
+    "attributions": [
+      "Stephen Hubbell (2001)"
+    ],
+    "mentionedResearcherIds": [
+      "person-stephen-hubbell"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 264
+      }
+    ]
+  },
+  {
+    "id": "orig-r265",
+    "conceptName": "Island Biogeography",
+    "conceptId": "concept-island-biogeography",
+    "text": "Robert MacArthur & E. O. Wilson (1967)",
+    "attributions": [
+      "Robert MacArthur & E. O. Wilson (1967)"
+    ],
+    "mentionedResearcherIds": [
+      "person-robert-macarthur"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 265
+      }
+    ]
+  },
+  {
+    "id": "orig-r266",
+    "conceptName": "Metapopulations",
+    "conceptId": "concept-metapopulations",
+    "text": "Richard Levins (1969)",
+    "attributions": [
+      "Richard Levins (1969)"
+    ],
+    "mentionedResearcherIds": [
+      "person-richard-levins"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 266
+      }
+    ]
+  },
+  {
+    "id": "orig-r267",
+    "conceptName": "Gaia Hypothesis",
+    "conceptId": "concept-gaia-hypothesis",
+    "text": "James Lovelock & Lynn Margulis (1972-74)",
+    "attributions": [
+      "James Lovelock & Lynn Margulis (1972-74)"
+    ],
+    "mentionedResearcherIds": [
+      "person-lynn-margulis",
+      "person-james-lovelock"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 267
+      }
+    ]
+  },
+  {
+    "id": "orig-r268",
+    "conceptName": "Criticality in the Brain",
+    "conceptId": "concept-criticality-in-the-brain",
+    "text": "John Beggs & Dietmar Plenz (neuronal avalanches, 2003)",
+    "attributions": [
+      "John Beggs & Dietmar Plenz (neuronal avalanches, 2003)"
+    ],
+    "mentionedResearcherIds": [
+      "person-john-beggs",
+      "person-dietmar-plenz"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 268
+      }
+    ]
+  },
+  {
+    "id": "orig-r269",
+    "conceptName": "Bounded Rationality",
+    "conceptId": "concept-bounded-rationality",
+    "text": "Herbert Simon (1955)",
+    "attributions": [
+      "Herbert Simon (1955)"
+    ],
+    "mentionedResearcherIds": [
+      "person-herbert-simon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 269
+      }
+    ]
+  },
+  {
+    "id": "orig-r270",
+    "conceptName": "Increasing Returns",
+    "conceptId": "concept-increasing-returns",
+    "text": "W. Brian Arthur (1989)",
+    "attributions": [
+      "W. Brian Arthur (1989)"
+    ],
+    "mentionedResearcherIds": [
+      "person-w-brian-arthur"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 270
+      }
+    ]
+  },
+  {
+    "id": "orig-r271",
+    "conceptName": "Path Dependence",
+    "conceptId": "concept-path-dependence",
+    "text": "Paul David (QWERTY, 1985); W. Brian Arthur (1989)",
+    "attributions": [
+      "Paul David (QWERTY, 1985)",
+      "W. Brian Arthur (1989)"
+    ],
+    "mentionedResearcherIds": [
+      "person-paul-david",
+      "person-w-brian-arthur"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 271
+      }
+    ]
+  },
+  {
+    "id": "orig-r272",
+    "conceptName": "El Farol Bar Problem",
+    "conceptId": "concept-el-farol-bar-problem",
+    "text": "W. Brian Arthur (1994)",
+    "attributions": [
+      "W. Brian Arthur (1994)"
+    ],
+    "mentionedResearcherIds": [
+      "person-w-brian-arthur"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 272
+      }
+    ]
+  },
+  {
+    "id": "orig-r273",
+    "conceptName": "Minority Game",
+    "conceptId": "concept-minority-game",
+    "text": "Damien Challet & Yi-Cheng Zhang (1997)",
+    "attributions": [
+      "Damien Challet & Yi-Cheng Zhang (1997)"
+    ],
+    "mentionedResearcherIds": [
+      "person-damien-challet",
+      "person-yi-cheng-zhang"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 273
+      }
+    ]
+  },
+  {
+    "id": "orig-r274",
+    "conceptName": "Evolution of Cooperation",
+    "conceptId": "concept-evolution-of-cooperation",
+    "text": "Robert Axelrod & William Hamilton (1981)",
+    "attributions": [
+      "Robert Axelrod & William Hamilton (1981)"
+    ],
+    "mentionedResearcherIds": [
+      "person-william-hamilton",
+      "person-robert-axelrod"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 274
+      }
+    ]
+  },
+  {
+    "id": "orig-r275",
+    "conceptName": "Indirect Reciprocity",
+    "conceptId": "concept-indirect-reciprocity",
+    "text": "Martin Nowak & Karl Sigmund (1998)",
+    "attributions": [
+      "Martin Nowak & Karl Sigmund (1998)"
+    ],
+    "mentionedResearcherIds": [
+      "person-karl-sigmund"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 275
+      }
+    ]
+  },
+  {
+    "id": "orig-r276",
+    "conceptName": "Commons Governance",
+    "conceptId": "concept-commons-governance",
+    "text": "Elinor Ostrom (Governing the Commons, 1990)",
+    "attributions": [
+      "Elinor Ostrom (Governing the Commons, 1990)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 276
+      }
+    ]
+  },
+  {
+    "id": "orig-r277",
+    "conceptName": "Financial Instability Hypothesis",
+    "conceptId": "concept-financial-instability-hypothesis",
+    "text": "Hyman Minsky (1986)",
+    "attributions": [
+      "Hyman Minsky (1986)"
+    ],
+    "mentionedResearcherIds": [
+      "person-hyman-minsky"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 277
+      }
+    ]
+  },
+  {
+    "id": "orig-r278",
+    "conceptName": "Dragon Kings",
+    "conceptId": "concept-dragon-kings",
+    "text": "Didier Sornette (2009)",
+    "attributions": [
+      "Didier Sornette (2009)"
+    ],
+    "mentionedResearcherIds": [
+      "person-didier-sornette"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 278
+      }
+    ]
+  },
+  {
+    "id": "orig-r279",
+    "conceptName": "Opinion Dynamics",
+    "conceptId": "concept-opinion-dynamics",
+    "text": "Morris DeGroot (1974); Richard Holley & Thomas Liggett (voter model, 1975); Rainer Hegselmann & Ulrich Krause (2002)",
+    "attributions": [
+      "Morris DeGroot (1974)",
+      "Richard Holley & Thomas Liggett (voter model, 1975)",
+      "Rainer Hegselmann & Ulrich Krause (2002)"
+    ],
+    "mentionedResearcherIds": [
+      "person-morris-degroot",
+      "person-rainer-hegselmann"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 279
+      }
+    ]
+  },
+  {
+    "id": "orig-r280",
+    "conceptName": "Threshold Models",
+    "conceptId": "concept-threshold-models",
+    "text": "Mark Granovetter (1978)",
+    "attributions": [
+      "Mark Granovetter (1978)"
+    ],
+    "mentionedResearcherIds": [
+      "person-mark-granovetter"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 280
+      }
+    ]
+  },
+  {
+    "id": "orig-r281",
+    "conceptName": "Social Force Model",
+    "conceptId": "concept-social-force-model",
+    "text": "Dirk Helbing & Péter Molnár (1995)",
+    "attributions": [
+      "Dirk Helbing & Péter Molnár (1995)"
+    ],
+    "mentionedResearcherIds": [
+      "person-dirk-helbing"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 281
+      }
+    ]
+  },
+  {
+    "id": "orig-r282",
+    "conceptName": "Matthew Effect",
+    "conceptId": "concept-matthew-effect",
+    "text": "Robert Merton (1968)",
+    "attributions": [
+      "Robert Merton (1968)"
+    ],
+    "mentionedResearcherIds": [
+      "person-robert-merton"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 282
+      }
+    ]
+  },
+  {
+    "id": "orig-r283",
+    "conceptName": "Science of Science",
+    "conceptId": "concept-science-of-science",
+    "text": "Derek de Solla Price (1963); Santo Fortunato et al. (review, 2018)",
+    "attributions": [
+      "Derek de Solla Price (1963)",
+      "Santo Fortunato et al. (review, 2018)"
+    ],
+    "mentionedResearcherIds": [
+      "person-santo-fortunato"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 283
+      }
+    ]
+  },
+  {
+    "id": "orig-r284",
+    "conceptName": "Cliodynamics",
+    "conceptId": "concept-cliodynamics",
+    "text": "Peter Turchin (Historical Dynamics, 2003)",
+    "attributions": [
+      "Peter Turchin (Historical Dynamics, 2003)"
+    ],
+    "mentionedResearcherIds": [
+      "person-peter-turchin"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 284
+      }
+    ]
+  },
+  {
+    "id": "orig-r285",
+    "conceptName": "Structural-Demographic Theory",
+    "conceptId": "concept-structural-demographic-theory",
+    "text": "Jack Goldstone (1991); Peter Turchin & Sergey Nefedov (Secular Cycles, 2009)",
+    "attributions": [
+      "Jack Goldstone (1991)",
+      "Peter Turchin & Sergey Nefedov (Secular Cycles, 2009)"
+    ],
+    "mentionedResearcherIds": [
+      "person-peter-turchin",
+      "person-jack-goldstone"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 285
+      }
+    ]
+  },
+  {
+    "id": "orig-r286",
+    "conceptName": "Collapse of Complex Societies",
+    "conceptId": "concept-collapse-of-complex-societies",
+    "text": "Joseph Tainter (1988)",
+    "attributions": [
+      "Joseph Tainter (1988)"
+    ],
+    "mentionedResearcherIds": [
+      "person-joseph-tainter"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 286
+      }
+    ]
+  },
+  {
+    "id": "orig-r287",
+    "conceptName": "Social Development Index",
+    "conceptId": "concept-social-development-index",
+    "text": "Ian Morris (2010-13)",
+    "attributions": [
+      "Ian Morris (2010-13)"
+    ],
+    "mentionedResearcherIds": [
+      "person-ian-morris"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 287
+      }
+    ]
+  },
+  {
+    "id": "orig-r288",
+    "conceptName": "Wicked Problems",
+    "conceptId": "concept-wicked-problems",
+    "text": "Horst Rittel & Melvin Webber (1973)",
+    "attributions": [
+      "Horst Rittel & Melvin Webber (1973)"
+    ],
+    "mentionedResearcherIds": [
+      "person-horst-rittel"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 288
+      }
+    ]
+  },
+  {
+    "id": "orig-r289",
+    "conceptName": "Garbage Can Model",
+    "conceptId": "concept-garbage-can-model",
+    "text": "Michael Cohen, James March & Johan Olsen (1972)",
+    "attributions": [
+      "Michael Cohen, James March & Johan Olsen (1972)"
+    ],
+    "mentionedResearcherIds": [
+      "person-james-march"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 289
+      }
+    ]
+  },
+  {
+    "id": "orig-r290",
+    "conceptName": "Exploration vs Exploitation",
+    "conceptId": "concept-exploration-vs-exploitation",
+    "text": "James March (1991)",
+    "attributions": [
+      "James March (1991)"
+    ],
+    "mentionedResearcherIds": [
+      "person-james-march"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 290
+      }
+    ]
+  },
+  {
+    "id": "orig-r291",
+    "conceptName": "Sensemaking",
+    "conceptId": "concept-sensemaking",
+    "text": "Karl Weick (1995)",
+    "attributions": [
+      "Karl Weick (1995)"
+    ],
+    "mentionedResearcherIds": [
+      "person-karl-weick"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 291
+      }
+    ]
+  },
+  {
+    "id": "orig-r292",
+    "conceptName": "Cynefin Framework",
+    "conceptId": "concept-cynefin-framework",
+    "text": "Dave Snowden (1999)",
+    "attributions": [
+      "Dave Snowden (1999)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 292
+      }
+    ]
+  },
+  {
+    "id": "orig-r293",
+    "conceptName": "Learning Organization",
+    "conceptId": "concept-learning-organization",
+    "text": "Peter Senge (The Fifth Discipline, 1990)",
+    "attributions": [
+      "Peter Senge (The Fifth Discipline, 1990)"
+    ],
+    "mentionedResearcherIds": [
+      "person-peter-senge"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 293
+      }
+    ]
+  },
+  {
+    "id": "orig-r294",
+    "conceptName": "Pattern Language",
+    "conceptId": "concept-pattern-language",
+    "text": "Christopher Alexander (A Pattern Language, 1977)",
+    "attributions": [
+      "Christopher Alexander (A Pattern Language, 1977)"
+    ],
+    "mentionedResearcherIds": [
+      "person-christopher-alexander"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 294
+      }
+    ]
+  },
+  {
+    "id": "orig-r295",
+    "conceptName": "Normal Accidents",
+    "conceptId": "concept-normal-accidents",
+    "text": "Charles Perrow (1984)",
+    "attributions": [
+      "Charles Perrow (1984)"
+    ],
+    "mentionedResearcherIds": [
+      "person-charles-perrow"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 295
+      }
+    ]
+  },
+  {
+    "id": "orig-r296",
+    "conceptName": "How Complex Systems Fail",
+    "conceptId": "concept-how-complex-systems-fail",
+    "text": "Richard Cook (1998)",
+    "attributions": [
+      "Richard Cook (1998)"
+    ],
+    "mentionedResearcherIds": [
+      "person-richard-cook"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 296
+      }
+    ]
+  },
+  {
+    "id": "orig-r297",
+    "conceptName": "STAMP",
+    "conceptId": "concept-stamp",
+    "text": "Nancy Leveson (2004)",
+    "attributions": [
+      "Nancy Leveson (2004)"
+    ],
+    "mentionedResearcherIds": [
+      "person-nancy-leveson"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 297
+      }
+    ]
+  },
+  {
+    "id": "orig-r298",
+    "conceptName": "Resilience Engineering",
+    "conceptId": "concept-resilience-engineering",
+    "text": "Erik Hollnagel, David Woods & Nancy Leveson (2006)",
+    "attributions": [
+      "Erik Hollnagel, David Woods & Nancy Leveson (2006)"
+    ],
+    "mentionedResearcherIds": [
+      "person-nancy-leveson",
+      "person-david-woods",
+      "person-erik-hollnagel"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 298
+      }
+    ]
+  },
+  {
+    "id": "orig-r299",
+    "conceptName": "Safety-II",
+    "conceptId": "concept-safety-ii",
+    "text": "Erik Hollnagel (2014)",
+    "attributions": [
+      "Erik Hollnagel (2014)"
+    ],
+    "mentionedResearcherIds": [
+      "person-erik-hollnagel"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 299
+      }
+    ]
+  },
+  {
+    "id": "orig-r300",
+    "conceptName": "Drift into Failure",
+    "conceptId": "concept-drift-into-failure",
+    "text": "Sidney Dekker (2011)",
+    "attributions": [
+      "Sidney Dekker (2011)"
+    ],
+    "mentionedResearcherIds": [
+      "person-sidney-dekker"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 300
+      }
+    ]
+  },
+  {
+    "id": "orig-r301",
+    "conceptName": "Migration to the Boundary",
+    "conceptId": "concept-migration-to-the-boundary",
+    "text": "Jens Rasmussen (1997)",
+    "attributions": [
+      "Jens Rasmussen (1997)"
+    ],
+    "mentionedResearcherIds": [
+      "person-jens-rasmussen"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 301
+      }
+    ]
+  },
+  {
+    "id": "orig-r302",
+    "conceptName": "High-Reliability Organizations",
+    "conceptId": "concept-high-reliability-organizations",
+    "text": "Todd La Porte & Gene Rochlin (1980s); Karl Weick & Kathleen Sutcliffe",
+    "attributions": [
+      "Todd La Porte & Gene Rochlin (1980s)",
+      "Karl Weick & Kathleen Sutcliffe"
+    ],
+    "mentionedResearcherIds": [
+      "person-karl-weick",
+      "person-todd-la-porte"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 302
+      }
+    ]
+  },
+  {
+    "id": "orig-r303",
+    "conceptName": "Antifragility",
+    "conceptId": "concept-antifragility",
+    "text": "Nassim Nicholas Taleb (2012)",
+    "attributions": [
+      "Nassim Nicholas Taleb (2012)"
+    ],
+    "mentionedResearcherIds": [
+      "person-nassim-nicholas-taleb"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 303
+      }
+    ]
+  },
+  {
+    "id": "orig-r304",
+    "conceptName": "Highly Optimized Tolerance",
+    "conceptId": "concept-highly-optimized-tolerance",
+    "text": "Jean Carlson & John Doyle (1999)",
+    "attributions": [
+      "Jean Carlson & John Doyle (1999)"
+    ],
+    "mentionedResearcherIds": [
+      "person-john-doyle",
+      "person-jean-carlson"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 304
+      }
+    ]
+  },
+  {
+    "id": "orig-r305",
+    "conceptName": "Robust Yet Fragile",
+    "conceptId": "concept-robust-yet-fragile",
+    "text": "Réka Albert, Hawoong Jeong & Albert-László Barabási (2000); John Doyle et al. (2005)",
+    "attributions": [
+      "Réka Albert, Hawoong Jeong & Albert-László Barabási (2000)",
+      "John Doyle et al. (2005)"
+    ],
+    "mentionedResearcherIds": [
+      "person-john-doyle",
+      "person-reka-albert",
+      "person-albert-laszlo-barabasi"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 305
+      }
+    ]
+  },
+  {
+    "id": "orig-r306",
+    "conceptName": "Preferential Attachment",
+    "conceptId": "concept-preferential-attachment",
+    "text": "Herbert Simon (1955); Derek de Solla Price (1976); Albert-László Barabási & Réka Albert (1999)",
+    "attributions": [
+      "Herbert Simon (1955)",
+      "Derek de Solla Price (1976)",
+      "Albert-László Barabási & Réka Albert (1999)"
+    ],
+    "mentionedResearcherIds": [
+      "person-reka-albert",
+      "person-albert-laszlo-barabasi",
+      "person-herbert-simon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 306
+      }
+    ]
+  },
+  {
+    "id": "orig-r307",
+    "conceptName": "Error and Attack Tolerance",
+    "conceptId": "concept-error-and-attack-tolerance",
+    "text": "Réka Albert, Hawoong Jeong & Albert-László Barabási (2000)",
+    "attributions": [
+      "Réka Albert, Hawoong Jeong & Albert-László Barabási (2000)"
+    ],
+    "mentionedResearcherIds": [
+      "person-reka-albert",
+      "person-albert-laszlo-barabasi"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 307
+      }
+    ]
+  },
+  {
+    "id": "orig-r308",
+    "conceptName": "Network Motifs",
+    "conceptId": "concept-network-motifs",
+    "text": "Ron Milo, Uri Alon et al. (2002)",
+    "attributions": [
+      "Ron Milo, Uri Alon et al. (2002)"
+    ],
+    "mentionedResearcherIds": [
+      "person-uri-alon"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 308
+      }
+    ]
+  },
+  {
+    "id": "orig-r309",
+    "conceptName": "Modularity",
+    "conceptId": "concept-modularity",
+    "text": "Mark Newman (2006)",
+    "attributions": [
+      "Mark Newman (2006)"
+    ],
+    "mentionedResearcherIds": [
+      "person-mark-newman"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 309
+      }
+    ]
+  },
+  {
+    "id": "orig-r310",
+    "conceptName": "Stochastic Block Models",
+    "conceptId": "concept-stochastic-block-models",
+    "text": "Paul Holland, Kathryn Laskey & Samuel Leinhardt (1983)",
+    "attributions": [
+      "Paul Holland, Kathryn Laskey & Samuel Leinhardt (1983)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 310
+      }
+    ]
+  },
+  {
+    "id": "orig-r311",
+    "conceptName": "Structural Holes",
+    "conceptId": "concept-structural-holes",
+    "text": "Ronald Burt (1992)",
+    "attributions": [
+      "Ronald Burt (1992)"
+    ],
+    "mentionedResearcherIds": [
+      "person-ronald-burt"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 311
+      }
+    ]
+  },
+  {
+    "id": "orig-r312",
+    "conceptName": "Homophily",
+    "conceptId": "concept-homophily",
+    "text": "Paul Lazarsfeld & Robert Merton (1954); Miller McPherson, Lynn Smith-Lovin & James Cook (2001)",
+    "attributions": [
+      "Paul Lazarsfeld & Robert Merton (1954)",
+      "Miller McPherson, Lynn Smith-Lovin & James Cook (2001)"
+    ],
+    "mentionedResearcherIds": [
+      "person-robert-merton"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 312
+      }
+    ]
+  },
+  {
+    "id": "orig-r313",
+    "conceptName": "Friendship Paradox",
+    "conceptId": "concept-friendship-paradox",
+    "text": "Scott Feld (1991)",
+    "attributions": [
+      "Scott Feld (1991)"
+    ],
+    "mentionedResearcherIds": [
+      "person-scott-feld"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 313
+      }
+    ]
+  },
+  {
+    "id": "orig-r314",
+    "conceptName": "Higher-Order Networks",
+    "conceptId": "concept-higher-order-networks",
+    "text": "Federico Battiston et al. (2020)",
+    "attributions": [
+      "Federico Battiston et al. (2020)"
+    ],
+    "mentionedResearcherIds": [
+      "person-federico-battiston"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 314
+      }
+    ]
+  },
+  {
+    "id": "orig-r315",
+    "conceptName": "Complex Contagion",
+    "conceptId": "concept-complex-contagion",
+    "text": "Damon Centola & Michael Macy (2007)",
+    "attributions": [
+      "Damon Centola & Michael Macy (2007)"
+    ],
+    "mentionedResearcherIds": [
+      "person-damon-centola"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 315
+      }
+    ]
+  },
+  {
+    "id": "orig-r316",
+    "conceptName": "Minimum Description Length",
+    "conceptId": "concept-minimum-description-length",
+    "text": "Jorma Rissanen (1978)",
+    "attributions": [
+      "Jorma Rissanen (1978)"
+    ],
+    "mentionedResearcherIds": [
+      "person-jorma-rissanen"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 316
+      }
+    ]
+  },
+  {
+    "id": "orig-r317",
+    "conceptName": "Thermodynamic Depth",
+    "conceptId": "concept-thermodynamic-depth",
+    "text": "Seth Lloyd & Heinz Pagels (1988)",
+    "attributions": [
+      "Seth Lloyd & Heinz Pagels (1988)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 317
+      }
+    ]
+  },
+  {
+    "id": "orig-r318",
+    "conceptName": "Predictive Information",
+    "conceptId": "concept-predictive-information",
+    "text": "James Crutchfield & Norman Packard (1982); William Bialek, Ilya Nemenman & Naftali Tishby (2001)",
+    "attributions": [
+      "James Crutchfield & Norman Packard (1982)",
+      "William Bialek, Ilya Nemenman & Naftali Tishby (2001)"
+    ],
+    "mentionedResearcherIds": [
+      "person-william-bialek",
+      "person-naftali-tishby",
+      "person-james-crutchfield"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 318
+      }
+    ]
+  },
+  {
+    "id": "orig-r319",
+    "conceptName": "Information Bottleneck",
+    "conceptId": "concept-information-bottleneck",
+    "text": "Naftali Tishby, Fernando Pereira & William Bialek (1999)",
+    "attributions": [
+      "Naftali Tishby, Fernando Pereira & William Bialek (1999)"
+    ],
+    "mentionedResearcherIds": [
+      "person-william-bialek",
+      "person-naftali-tishby"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 319
+      }
+    ]
+  },
+  {
+    "id": "orig-r320",
+    "conceptName": "Partial Information Decomposition",
+    "conceptId": "concept-partial-information-decomposition",
+    "text": "Paul Williams & Randall Beer (2010)",
+    "attributions": [
+      "Paul Williams & Randall Beer (2010)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 320
+      }
+    ]
+  },
+  {
+    "id": "orig-r321",
+    "conceptName": "Integrated Information Theory",
+    "conceptId": "concept-integrated-information-theory",
+    "text": "Giulio Tononi (2004)",
+    "attributions": [
+      "Giulio Tononi (2004)"
+    ],
+    "mentionedResearcherIds": [
+      "person-giulio-tononi"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 321
+      }
+    ]
+  },
+  {
+    "id": "orig-r322",
+    "conceptName": "Causal Emergence",
+    "conceptId": "concept-causal-emergence",
+    "text": "Erik Hoel, Larissa Albantakis & Giulio Tononi (2013)",
+    "attributions": [
+      "Erik Hoel, Larissa Albantakis & Giulio Tononi (2013)"
+    ],
+    "mentionedResearcherIds": [
+      "person-giulio-tononi",
+      "person-erik-hoel"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 322
+      }
+    ]
+  },
+  {
+    "id": "orig-r323",
+    "conceptName": "Free Energy Principle",
+    "conceptId": "concept-free-energy-principle",
+    "text": "Karl Friston (2006)",
+    "attributions": [
+      "Karl Friston (2006)"
+    ],
+    "mentionedResearcherIds": [
+      "person-karl-friston"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 323
+      }
+    ]
+  },
+  {
+    "id": "orig-r324",
+    "conceptName": "Stigmergy",
+    "conceptId": "concept-stigmergy",
+    "text": "Pierre-Paul Grassé (1959)",
+    "attributions": [
+      "Pierre-Paul Grassé (1959)"
+    ],
+    "mentionedResearcherIds": [
+      "person-pierre-paul-grasse"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 324
+      }
+    ]
+  },
+  {
+    "id": "orig-r325",
+    "conceptName": "Rule 110 Universality",
+    "conceptId": "concept-rule-110-universality",
+    "text": "Matthew Cook (2004)",
+    "attributions": [
+      "Matthew Cook (2004)"
+    ],
+    "mentionedResearcherIds": [
+      "person-matthew-cook"
+    ],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 325
+      }
+    ]
+  },
+  {
+    "id": "orig-r326",
+    "conceptName": "Neural Cellular Automata",
+    "conceptId": "concept-neural-cellular-automata",
+    "text": "Alexander Mordvintsev et al. (2020)",
+    "attributions": [
+      "Alexander Mordvintsev et al. (2020)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 326
+      }
+    ]
+  },
+  {
+    "id": "orig-r327",
+    "conceptName": "Neural Scaling Laws",
+    "conceptId": "concept-neural-scaling-laws",
+    "text": "Jared Kaplan et al. (2020)",
+    "attributions": [
+      "Jared Kaplan et al. (2020)"
+    ],
+    "mentionedResearcherIds": [],
+    "provenance": [
+      {
+        "workbook": "Complex Systems.xlsx",
+        "worksheet": "Concept Originators",
+        "row": 327
+      }
+    ]
+  }
+]
