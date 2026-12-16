@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 489,
+  "conceptsWithContent": 513,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -430,6 +430,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Evolutionary_computation"
     },
     {
+      "concept": "Feedback Loops",
+      "originalUrl": "https://en.wikipedia.org/wiki/Feedback_Loops",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Feedback"
+    },
+    {
       "concept": "Financial Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Financial_Networks",
       "originalStatus": "missing",
@@ -477,6 +484,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/International_trade"
+    },
+    {
+      "concept": "Good Regulator Theorem",
+      "originalUrl": "https://en.wikipedia.org/wiki/Good_Regulator_Theorem",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Good_regulator_theorem"
     },
     {
       "concept": "Governance Systems",
@@ -626,6 +640,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Learning"
     },
     {
+      "concept": "Leverage Points",
+      "originalUrl": "https://en.wikipedia.org/wiki/Leverage_Points",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Twelve_leverage_points"
+    },
+    {
       "concept": "Logical Depth",
       "originalUrl": "https://en.wikipedia.org/wiki/Logical_Depth",
       "originalStatus": "missing",
@@ -645,6 +666,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Lyapunov_exponent"
+    },
+    {
+      "concept": "Management Cybernetics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Management_Cybernetics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Management_cybernetics"
     },
     {
       "concept": "Market Stability",
@@ -906,6 +934,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Discovery_(observation)"
     },
     {
+      "concept": "Second-Order Cybernetics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Second-Order_Cybernetics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    },
+    {
       "concept": "Self-Improving Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Self-Improving_Systems",
       "originalStatus": "missing",
@@ -1109,7 +1144,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 493,
+  "peopleWithLinks": 511,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1229,7 +1264,7 @@
       "domain": "Control, Regulation and Cybernetics",
       "order": 20,
       "concepts": 25,
-      "withContent": 0
+      "withContent": 24
     },
     {
       "domain": "Physics of Complexity",

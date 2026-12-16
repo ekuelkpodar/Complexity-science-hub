@@ -663,6 +663,30 @@
         "row": 17
       }
     },
+    "concept-autopoiesis": {
+      "conceptId": "concept-autopoiesis",
+      "summary": "Autopoiesis — from the Greek for \"self-creation\" — is one of several current theories of life, referring to a system that produces and maintains itself by creating its own parts. The Chilean biologists Humberto Maturana and Francisco Varela introduced the term in their 1972 Autopoiesis and Cognition to define the self-maintaining chemistry of living cells, and it has since been applied in cognition, neurobiology, systems theory, architecture and sociology.",
+      "wikipedia": {
+        "title": "Autopoiesis",
+        "url": "https://en.wikipedia.org/wiki/Autopoiesis",
+        "description": "System capable of producing itself",
+        "extract": "The term autopoiesis (from Greek αὐτo- (auto) 'self' and ποίησις (poiesis) 'creation, production'), one of several current theories of life, refers to a system capable of producing and maintaining itself by creating its own parts. Chilean biologists Humberto Maturana and Francisco Varela, in the 1972 publication Autopoiesis and Cognition: The Realization of the Living, introduced the term to define the self-maintaining chemistry of living cells.\nThe concept has since been applied to the fields of cognition, neurobiology, systems theory, architecture and sociology. Niklas Luhmann briefly introduced the concept of autopoiesis to organizational theory.",
+        "revisionId": 1390089236,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Humberto Maturana",
+        "Francisco Varela"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 496
+      }
+    },
     "concept-avida": {
       "conceptId": "concept-avida",
       "summary": "Avida is an artificial life software platform for studying the evolutionary biology of self-replicating, evolving computer programs (digital organisms). The first version was designed in 1993 by Charles Ofria, Chris Adami and C. Titus Brown at Caltech, inspired by Tierra, and it is developed by Ofria's Digital Evolution Lab at Michigan State University.",
@@ -976,6 +1000,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 323
+      }
+    },
+    "concept-black-box": {
+      "conceptId": "concept-black-box",
+      "summary": "A black box is a system viewed only in terms of its inputs and outputs, without any knowledge of its internal workings, which are opaque. The term can describe the inner workings of many things — a transistor, an engine, an algorithm, the human brain, an institution — and in artificial intelligence refers to systems whose workings cannot be understood by users and observers.",
+      "wikipedia": {
+        "title": "Black box",
+        "url": "https://en.wikipedia.org/wiki/Black_box",
+        "description": "System where only the inputs and outputs can be viewed, and not its implementation",
+        "extract": "In science, computing, and engineering, a black box is a system which can be viewed in terms of its inputs and outputs (or transfer characteristics), without any knowledge of its internal workings. Its implementation is \"opaque\" (black). The term can be used to refer to many inner workings, such as those of a transistor, an engine, an algorithm, the human brain, or an institution or government. In regard to artificial intelligence, \"a 'black box' refers to an AI system whose internal workings are opaque or not understandable to users and observers.\"\nTo analyze an open system with a typical \"black box approach\", only the behavior of the stimulus/response will be accounted for, to infer the (unknown) box. The usual representation of this \"black box system\" is a data flow diagram centered in the box.\nThe opposite of a black box is a system where the inner components or logic are available for inspection, which is most commonly referred to as a white box (sometimes also known as a \"clear box\" or a \"glass box\").",
+        "revisionId": 1388759264,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "black-box",
+      "people": [
+        "W. Ross Ashby"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 507
       }
     },
     "concept-black-swan-events": {
@@ -2393,6 +2440,29 @@
         "row": 174
       }
     },
+    "concept-control-theory": {
+      "conceptId": "concept-control-theory",
+      "summary": "Control theory is a field of control engineering and applied mathematics dealing with the control of dynamical systems. It aims to develop models or algorithms governing a system's inputs so as to drive it to a desired state while minimising delay, overshoot or steady-state error and ensuring stability, often optimally. This requires a controller that monitors the controlled process variable and compares it with a reference, or set point.",
+      "wikipedia": {
+        "title": "Control theory",
+        "url": "https://en.wikipedia.org/wiki/Control_theory",
+        "description": "Branch of engineering and mathematics",
+        "extract": "Control theory is a field of control engineering and applied mathematics that deals with the control of dynamical systems. The aim is to develop a model or algorithm governing the application of system inputs to drive the system to a desired state, while minimizing any delay, overshoot, or steady-state error and ensuring a level of control stability; often with the aim to achieve a degree of optimality.\nTo do this, a controller with the requisite corrective behavior is required. This controller monitors the controlled process variable (PV), and compares it with the reference or set point (SP). The difference between actual and desired value of the process variable, called the error signal, or SP-PV error, is applied as feedback to generate a control action to bring the controlled process variable to the same value as the set point. Other aspects which are also studied are controllability and observability. Control theory is used in control system engineering to design automation that have revolutionized manufacturing, aircraft, communications and other industries, and created new fields such as robotics.\nExtensive use is usually made of a diagrammatic style known as the block diagram. In it the transfer function, also known as the system function or network function, is a mathematical model of the relation between the input and output based on the differential equations describing the system.\nControl theory dates from the 19th century, when the theoretical basis for the operation of governors was first described by James Clerk Maxwell. Control theory was further advanced by Edward Routh in 1874, Charles Sturm and in 1895, Adolf Hurwitz, who all contributed to the establishment of control stability criteria; and from 1922 onwards, the development of PID control theory by Nicolas Minorsky. Although the most direct application of mathematical control theory is its use in control systems engineering (dealing with process control systems for robotics and industry), control theory is routinely applied to problems both the natural and behavioral sciences. As the general theory of feedback systems, control theory is useful wherever feedback occurs, making it important to fields like economics, operations research, and the life sciences.",
+        "revisionId": 1388230713,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "James Clerk Maxwell"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 503
+      }
+    },
     "concept-controllability": {
       "conceptId": "concept-controllability",
       "summary": "Controllability is the property of a control system that some choice of input can drive it from one state to another — roughly, the ability to steer the system through its configuration space. It underlies problems such as stabilising unstable systems by feedback, tracking and optimal control. Controllability and observability are dual notions: the first is about setting the state through the input, the second about knowing the state from the output.",
@@ -2414,6 +2484,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 109
+      }
+    },
+    "concept-conversation-theory": {
+      "conceptId": "concept-conversation-theory",
+      "summary": "Conversation theory is a pedagogical, dialectical and cybernetic framework that studies conversation, cognition and learning between two participants trying to establish what is meant by a topic, each converging towards a common understanding with the other. It provides a formal dialectical framework for how participants can modulate each other's conceptualisation processes during a conversation.",
+      "wikipedia": {
+        "title": "Conversation theory",
+        "url": "https://en.wikipedia.org/wiki/Conversation_theory",
+        "description": "Cybernetic and dialectic framework",
+        "extract": "Conversation theory is a pedagogical, dialectical, and cybernetic framework that examines conversation, cognition and learning in the context of two conversational participants who attempt to establish what is meant by a topic during a conversation. In effect, each participant attempts to converge towards a common understanding with the other as to the significance of the said topic between themselves. The theory provides a formal dialectical framework that examines how conversational participants may modulate the conceptualisation processes of each participant throughout a conversational interaction.\nA conversational interaction is characterised as a shared learning process: Each participant takes turns within the interaction—switching at intervals between the role of a student or the role of a teacher—to achieve a state of mutual understanding between themselves. In this sense, the theory concerns itself with how two a priori asynchronous cognitive systems—either mechanical or organic in nature—are able to converse and conceptualise about a topic, in such a way that each system achieves the a posteriori synchronization of each cognitive system's particular perspective or attitude towards said topic. This resultant synchronization allows each conversational participant to satisfy some shared task or goal.\nConversation theory provides an experimental framework that heavily utilizes both human-computer interaction frameworks and computer-theoretic models, in order to create a testable framework explaining how conversational interactions may lead to the emergence of shared knowledge between participants. The theory was developed by Gordon Pask, who worked with Bernard Scott, Dionysius Kallikourdis, Robin McKinnon-Wood, and others during its initial development and implementation. Ranulph Glanville and Paul Pangaro also contributed to the application and implementation of the framework in subsequent periods.",
+        "revisionId": 1372051900,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Gordon Pask"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 499
       }
     },
     "concept-conways-game-of-life": {
@@ -2637,6 +2730,31 @@
         "row": 60
       }
     },
+    "concept-critical-systems-thinking": {
+      "conceptId": "concept-critical-systems-thinking",
+      "summary": "Critical systems thinking is a systems-thinking approach that helps decision-makers and other stakeholders improve complex problem situations crossing departmental and organisational boundaries — multidimensional \"messes\" in which technical, economic, organisational, human, cultural and political elements interact. It is critical in a positive sense, building on the strengths of existing systems approaches while drawing attention to their limitations.",
+      "wikipedia": {
+        "title": "Critical systems thinking",
+        "url": "https://en.wikipedia.org/wiki/Critical_systems_thinking",
+        "description": "Systems thinking multimethodology",
+        "extract": "Critical systems thinking (CST) is a systems thinking approach designed to aid decision-makers, and other stakeholders, improve complex problem situations that cross departmental and, often, organizational boundaries. CST sees systems thinking as essential to managing multidimensional 'messes' in which technical, economic, organizational, human, cultural and political elements interact. It is critical in a positive manner because it seeks to capitalize on the strengths of existing approaches while also calling attention to their limitations. CST seeks to allow systems approaches such as systems engineering, system dynamics, organizational cybernetics, soft systems methodology, critical systems heuristics, and others, to be used together, in a responsive and flexible way, to maximize the benefits they can bring.",
+        "revisionId": 1353171774,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Werner Ulrich",
+        "Michael C. Jackson",
+        "Gerald Midgley"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 514
+      }
+    },
     "concept-criticality": {
       "conceptId": "concept-criticality",
       "summary": "In thermodynamics, a critical point is the end point of a phase equilibrium curve, where the boundaries between phases vanish. At the liquid–vapour critical point, defined by a critical temperature and pressure, liquid and vapour become indistinguishable; above it the substance is supercritical and cannot be liquefied by pressure alone. The Curie temperature of a ferromagnet with no external field is another example.",
@@ -2781,6 +2899,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 30
+      }
+    },
+    "concept-cybersyn": {
+      "conceptId": "concept-cybersyn",
+      "summary": "Project Cybersyn was a Chilean project of 1971–1973, during Salvador Allende's presidency, to build a distributed decision-support system for managing the national economy. It had four modules — an economic simulator, software to check factory performance, an operations room, and a national network of telex machines linked to a single mainframe — and was based on the viable system model approach to organisational design.",
+      "wikipedia": {
+        "title": "Project Cybersyn",
+        "url": "https://en.wikipedia.org/wiki/Project_Cybersyn",
+        "description": "Chilean 1971–73 economic management project",
+        "extract": "Project Cybersyn was a Chilean economic project developed from 1971 to 1973 during the socialist presidency of Salvador Allende (1970–1973), with the purpose of constructing a distributed decision-support system to aid in the management of the national economy. The project consisted of four modules: an economic simulator, custom software to check factory performance, an operations room, and a national network of telex machines that linked to a single mainframe computer.\nProject Cybersyn, based on a viable system model (VSM) theory approach to organizational design, featured innovative technology at its time. It included a network of telex machines (Cybernet) in state-run enterprises that would transmit and receive information to and from the government in Santiago.\nInformation from the field would feed into statistical-modeling software (Cyberstride) that would monitor production indicators, such as raw-material supplies or high rates of worker absenteeism. It alerted workers in near-real time. If parameters fell significantly outside acceptable ranges, it notified the central government. The information would also be input into economic simulation software (CHECO, for CHilean ECOnomic simulator). The government could use this to forecast the possible outcome of economic decisions. Finally, a sophisticated operations room (Opsroom) would provide a space where managers could see relevant economic data. They would formulate feasible responses to emergencies and transmit advice and directives to enterprises and factories in alarm situations by using the telex network.\nThe principal architect of the system was British operations research scientist Stafford Beer (1926–2002), and the system embodied his notions of management cybernetics in industrial management. One of its main objectives was to devolve decision-making power within industrial enterprises to their workforce to develop self-regulation of factories.\nProject Cybersyn ended following Allende's removal and death during the coup d'état of 11 September 1973. After the coup, the Chilean military abandoned Cybersyn and destroyed the operations room.",
+        "revisionId": 1391703492,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "Stafford Beer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 511
       }
     },
     "concept-daisyworld": {
@@ -3242,6 +3383,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 153
+      }
+    },
+    "concept-double-bind": {
+      "conceptId": "concept-double-bind",
+      "summary": "A double bind is a communication dilemma in which a person or group receives two or more mutually conflicting messages, so that a successful response to one is a failed response to the other and the responder will be seen as wrong whatever they do — which can be emotionally distressing in families or relationships. Double bind theory was first stated by Gregory Bateson and colleagues in the 1950s as a theory of the origins of schizophrenia.",
+      "wikipedia": {
+        "title": "Double bind",
+        "url": "https://en.wikipedia.org/wiki/Double_bind",
+        "description": "Psychological dilemma",
+        "extract": "A double bind is a dilemma in communication in which an individual (or group) receives two or more mutually conflicting messages. In some scenarios (such as within families or romantic relationships), this can be emotionally distressing, creating a situation in which a successful response to one message results in a failed response to the other (and vice versa), such that the person responding will automatically be perceived as in the wrong, no matter how they respond.\nDouble bind theory was first stated by Gregory Bateson and his colleagues in the 1950s, in a theory on the origins of schizophrenia. It was theorized that schizophrenic responses were a reaction to an individual facing competing demands, leaving them with no clear way of responding.\nDouble binds are often utilized as a form of control without open coercion—the use of confusion makes them difficult both to respond to and to resist. In many of these choice situations or dilemmas, it's not possible to carry out both instructions given at once.\nA double bind generally includes different levels of abstraction in the order of messages and these messages can either be stated explicitly or implicitly within the context of the situation, or they can be conveyed by tone of voice or body language. Further complications arise when frequent double binds are part of an ongoing relationship to which the person or group is committed.\nMore recent theoretical scholarship and empirical research have suggested that double bind communication may be a feature of personality disorder, specifically borderline personality disorder.",
+        "revisionId": 1390886086,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Gregory Bateson",
+        "Don Jackson",
+        "Jay Haley",
+        "John Weakland"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 509
       }
     },
     "concept-double-descent": {
@@ -4310,6 +4477,35 @@
         "row": 469
       }
     },
+    "concept-feedback-loops": {
+      "conceptId": "concept-feedback-loops",
+      "summary": "Feedback occurs when the outputs of a system are routed back as inputs, as part of a chain of cause and effect that forms a circuit or loop, so that the system feeds back into itself. The notion of cause and effect has to be handled carefully when applied to such systems.",
+      "wikipedia": {
+        "title": "Feedback",
+        "url": "https://en.wikipedia.org/wiki/Feedback",
+        "description": "Process where information about current status is used to influence future status",
+        "extract": "Feedback occurs when outputs of a system are routed back as inputs as part of a chain of cause and effect that forms a circuit or loop. The system can then be said to feed back into itself. The notion of cause-and-effect has to be handled carefully when applied to feedback systems:",
+        "revisionId": 1387654775,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Feedback_Loops",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Feedback"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "Norbert Wiener",
+        "Jay Forrester"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 494
+      }
+    },
     "concept-feigenbaum-constants": {
       "conceptId": "concept-feigenbaum-constants",
       "summary": "The Feigenbaum constants δ and α are two mathematical constants from bifurcation theory that express ratios in the bifurcation diagram of a non-linear map — how quickly successive period-doubling bifurcations crowd together and how the branches shrink. They are named after the physicist Mitchell J. Feigenbaum.",
@@ -4892,6 +5088,34 @@
         "row": 410
       }
     },
+    "concept-good-regulator-theorem": {
+      "conceptId": "concept-good-regulator-theorem",
+      "summary": "The good regulator theorem, conceived by Roger C. Conant and W. Ross Ashby, is central to cybernetics. It was originally stated as \"every good regulator of a system must be a model of that system\": any regulator that is maximally simple among optimal regulators must behave as an image of the system under a homomorphism. More precisely, every good regulator must contain or have access to a model of the system it regulates — a model that, being a homomorphism rather than an isomorphism, may lose information.",
+      "wikipedia": {
+        "title": "Good regulator theorem",
+        "url": "https://en.wikipedia.org/wiki/Good_regulator_theorem",
+        "description": "Theorem in cybernetics",
+        "extract": "The good regulator theorem is a theorem conceived by Roger C. Conant and W. Ross Ashby that is central to cybernetics. It was originally stated as \"every good regulator of a system must be a model of that system\". That is, any regulator that is maximally simple among optimal regulators must behave as an image of that system under a homomorphism.\nMore accurately, every good regulator must contain or have access to a model of the system it regulates. And while the authors sometimes say the regulator and regulated are 'isomorphic', the mapping they construct is only a homomorphism, meaning the model can lose information about the entity that is modeled. So, while the system that is regulated is a pattern of behavior in the world, it is not necessarily the only pattern of behavior observable in a regulated entity.",
+        "revisionId": 1388294444,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Good_Regulator_Theorem",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Good_regulator_theorem"
+      },
+      "diagram": "regulation",
+      "people": [
+        "W. Ross Ashby"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 492
+      }
+    },
     "concept-governance-systems": {
       "conceptId": "concept-governance-systems",
       "summary": "Governance is the overall system or framework of processes, functions, structures, rules, laws and norms arising from the relationships, interactions, power dynamics and communication within an organised group. It sets the boundaries of acceptable conduct, controls decision-making through creating and enforcing rules, manages and allocates resources, and sets the group's overall direction. It applies to social, political and economic entities, such as a state and its government.",
@@ -5371,6 +5595,52 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 35
+      }
+    },
+    "concept-homeostasis": {
+      "conceptId": "concept-homeostasis",
+      "summary": "Homeostasis is the process by which living organisms keep their internal physical and chemical conditions relatively stable despite changes inside or outside them. Body temperature, blood glucose, blood pressure, fluid balance, blood oxygen and carbon dioxide, pH and the concentrations of ions such as sodium, potassium and calcium are all homeostatically regulated, generally within physiological ranges rather than at exactly constant values.",
+      "wikipedia": {
+        "title": "Homeostasis",
+        "url": "https://en.wikipedia.org/wiki/Homeostasis",
+        "description": "Stability of internal conditions in living organisms",
+        "extract": "In biology, homeostasis (in British English also homoeostasis) is the process by which living organisms maintain relatively stable internal physical and chemical conditions despite changes in their internal or external environment. Body temperature, blood glucose, blood pressure, fluid balance, levels of oxygen and carbon dioxide in the blood, pH, and the concentrations of ions such as sodium, potassium, and calcium are all homeostatically regulated variables. These variables are generally maintained within physiological ranges rather than at absolutely constant values; set points for some regulated variables may also change, as occurs with circadian variation in body temperature or during fever.\nHomeostatic regulation commonly operates through negative feedback. Sensors detect changes in a regulated variable, control mechanisms coordinate an appropriate response, and effectors act to counter the deviation. Regulation can involve the nervous system, endocrine system, and organs: the kidneys, lungs, liver, and pancreas, as well as cellular mechanisms such as the regulation of gene expression. Predictive homeostasis consists of anticipatory responses to expected changes, but these require feedback mechanisms to correct deviations. Together, homeostatic processes maintain conditions in which metabolism and other physiological functions can occur.\nThe concept of regulation of the internal environment was developed in the 19th century by the French physiologist Claude Bernard, and the term homeostasis was coined by the American physiologist Walter Bradford Cannon in 1926. Failure of homeostatic mechanisms can contribute to disease; examples include type 1 diabetes, disorders of calcium regulation, and disturbances of water balance. The effectiveness of homeostatic control can also decline with aging, and compensatory mechanisms may temporarily mask chronic disease.\nAlthough primarily a biological concept, homeostasis has also been applied to the biosphere and, by analogy, in a range of other fields.",
+        "revisionId": 1390843258,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "Walter Cannon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 493
+      }
+    },
+    "concept-homeostat": {
+      "conceptId": "concept-homeostat",
+      "summary": "The homeostat, built by William Ross Ashby in 1948 at Barnwood House Hospital, was one of the first devices able to adapt itself to its environment. By maintaining homeostasis in a changing environment it exhibited behaviours such as habituation, reinforcement and learning.",
+      "wikipedia": {
+        "title": "Homeostat",
+        "url": "https://en.wikipedia.org/wiki/Homeostat",
+        "description": "Device that was able to maintain homeostasis",
+        "extract": "The homeostat is one of the first devices capable of adapting itself to the environment. It exhibited behaviours such as habituation, reinforcement and learning through its ability to maintain homeostasis in a changing environment. It was built by William Ross Ashby in 1948 at Barnwood House Hospital.",
+        "revisionId": 1364014871,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "W. Ross Ashby"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 508
       }
     },
     "concept-hopf-bifurcation": {
@@ -6048,6 +6318,29 @@
         "row": 125
       }
     },
+    "concept-kalman-filter": {
+      "conceptId": "concept-kalman-filter",
+      "summary": "Kalman filtering, or linear quadratic estimation, is an algorithm that uses a series of measurements over time, containing noise and other inaccuracies, to produce estimates of unknown variables that tend to be more accurate than any single measurement, by estimating a joint probability distribution over the variables at each time step. It is built as a mean-squared-error minimiser and is named after Rudolf E. Kálmán.",
+      "wikipedia": {
+        "title": "Kalman filter",
+        "url": "https://en.wikipedia.org/wiki/Kalman_filter",
+        "description": "Algorithm that estimates unknowns from a series of measurements over time",
+        "extract": "In statistics and control theory, Kalman filtering (also known as linear quadratic estimation) is an algorithm that uses a series of measurements observed over time, including statistical noise and other inaccuracies, to produce estimates of unknown variables that tend to be more accurate than those based on a single measurement, by estimating a joint probability distribution over the variables for each time-step. The filter is constructed as a mean squared error minimizer, but also relates to maximum likelihood statistics. The filter is named after Rudolf E. Kálmán.\nKalman filtering has numerous technological applications. A common application is for guidance, navigation, and control of vehicles, particularly aircraft, spacecraft and ships positioned dynamically. Furthermore, Kalman filtering is much applied in time series analysis tasks such as signal processing and econometrics. Kalman filtering is also important for robotic motion planning and control, and can be used for trajectory optimization. Kalman filtering also works for modeling the central nervous system's control of movement. Due to the time delay between issuing motor commands and receiving sensory feedback, the use of Kalman filters provides a realistic model for making estimates of the current state of a motor system and issuing updated commands.\nThe algorithm works via a two-phase process: a prediction phase and an update phase. In the prediction phase, the Kalman filter produces estimates of the current state variables, including their uncertainties. Once the outcome of the next measurement (necessarily corrupted with some error, including random noise) is observed, these estimates are updated using a weighted average, with more weight given to estimates with greater certainty. The algorithm is recursive. It can operate in real time, using only the present input measurements and the state calculated previously and its uncertainty matrix; no additional past information is required.\nOptimality of Kalman filtering assumes that errors have a zero mean normal (Gaussian) distribution. In the words of Rudolf E. Kálmán, \"The following assumptions are made about random processes: Physical random phenomena may be thought of as due to primary random sources exciting dynamic systems. The primary sources are assumed to be independent gaussian random processes with zero mean; the dynamic systems will be linear.\" Regardless of Gaussianity, however, if the process and measurement covariances are known and mean is zero, then the Kalman filter is the best possible linear estimator in the minimum mean-square-error sense, although there may be better nonlinear estimators. It is a common misconception (perpetuated in the literature) that the Kalman filter cannot be rigorously applied unless all noise processes are assumed to be Gaussian.\nExtensions and generalizations of the method have also been developed, such as the extended Kalman filter and the unscented Kalman filter which work on nonlinear systems. The basis is a hidden Markov model such that the state space of the latent variables is continuous and all latent and observed variables have Gaussian distributions. Kalman filtering has been used successfully in multi-sensor fusion, and distributed sensor networks to develop distributed or consensus Kalman filtering.",
+        "revisionId": 1389837966,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Rudolf Kálmán"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 505
+      }
+    },
     "concept-kam-theory": {
       "conceptId": "concept-kam-theory",
       "summary": "The Kolmogorov–Arnold–Moser (KAM) theorem concerns whether quasiperiodic motions of a conservative dynamical system survive small perturbations, partly resolving the small-divisor problem of classical perturbation theory. Andrey Kolmogorov made the original breakthrough in 1954; Jürgen Moser (1962) and Vladimir Arnold (1963) proved and extended it.",
@@ -6458,6 +6751,29 @@
         "row": 201
       }
     },
+    "concept-law-of-requisite-variety": {
+      "conceptId": "concept-law-of-requisite-variety",
+      "summary": "In cybernetics, variety is the total number of distinguishable elements of a set — most often the states, inputs or outputs of a finite-state machine or transformation — or the binary logarithm of that number. It is used as an information theory easily related to deterministic finite automata and, less formally, as a conceptual tool for thinking about organisation, regulation and stability, and is an early theory of complexity in automata, complex systems and operations research.",
+      "wikipedia": {
+        "title": "Variety (cybernetics)",
+        "url": "https://en.wikipedia.org/wiki/Variety_(cybernetics)",
+        "description": "Number of states of a cybernetic system",
+        "extract": "In cybernetics, the term variety denotes the total number of distinguishable elements of a set, most often the set of states, inputs, or outputs of a finite-state machine or transformation, or the binary logarithm of the same quantity. Variety is used in cybernetics as an information theory that is easily related to deterministic finite automata, and less formally as a conceptual tool for thinking about organization, regulation, and stability. It is an early theory of complexity in automata, complex systems, and operations research.",
+        "revisionId": 1387261064,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "W. Ross Ashby"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 491
+      }
+    },
     "concept-learning": {
       "conceptId": "concept-learning",
       "summary": "Learning is the process of acquiring new understanding, knowledge, behaviour, skills, values, attitudes or preferences. Humans, other animals and some machines can learn, and there is evidence for some kind of learning in certain plants. Some learning follows from a single event, such as being burned by a hot stove, but much skill and knowledge accumulates through repeated experience, and the changes it brings can last a lifetime.",
@@ -6571,6 +6887,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 302
+      }
+    },
+    "concept-leverage-points": {
+      "conceptId": "concept-leverage-points",
+      "summary": "The twelve leverage points at which to intervene in a system were proposed by Donella Meadows, a scientist and systems analyst who studied the environmental limits to economic growth.",
+      "wikipedia": {
+        "title": "Twelve leverage points",
+        "url": "https://en.wikipedia.org/wiki/Twelve_leverage_points",
+        "description": "Systems Dynamics concept",
+        "extract": "The twelve leverage points to intervene in a system were proposed by Donella Meadows, a scientist and system analyst who studied environmental limits to economic growth.",
+        "revisionId": 1391420348,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Leverage_Points",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Twelve_leverage_points"
+      },
+      "diagram": null,
+      "people": [
+        "Donella Meadows"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 495
       }
     },
     "concept-levy-flights": {
@@ -6890,6 +7234,58 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 53
+      }
+    },
+    "concept-macy-conferences": {
+      "conceptId": "concept-macy-conferences",
+      "summary": "The Macy conferences were meetings of scholars from many disciplines held in New York under Frank Fremont-Smith at the Josiah Macy Jr. Foundation from 1941 to 1960, to promote communication across scientific disciplines and restore unity to science. There were 160 conferences in several series over 19 years; the name is often applied specifically to the series on cybernetics.",
+      "wikipedia": {
+        "title": "Macy conferences",
+        "url": "https://en.wikipedia.org/wiki/Macy_conferences",
+        "description": "Interdisciplinary conferences on cybernetics and feedback systems (1941–60)",
+        "extract": "The Macy conferences were a set of meetings of scholars from various academic disciplines held in New York under the direction of Frank Fremont-Smith at the Josiah Macy Jr. Foundation starting in 1941 and ending in 1960. The conferences aimed to promote communication across scientific disciplines and restore unity to science. There were several series of conferences covering specific topics, a total of 160 conferences over 19 years; the phrase \"Macy conferences\" is often applied specifically to the series on cybernetics. Disciplinary isolation within medicine was a particular concern of the Macy Foundation, whose mandate was to aid medical research. Other series covered: aging, adrenal cortex, biological antioxidants, blood clotting, blood pressure, connective tissues, infancy and childhood, liver injury, metabolic interrelations, nerve impulse, problems of consciousness, and renal function.",
+        "revisionId": 1386324926,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Warren McCulloch",
+        "Frank Fremont-Smith"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 512
+      }
+    },
+    "concept-management-cybernetics": {
+      "conceptId": "concept-management-cybernetics",
+      "summary": "Management cybernetics applies cybernetics to management and organisations. Introduced by Stafford Beer in the late 1950s, it describes the mechanisms of self-regulation used by and applied to organisations. Beer developed it through practical applications — in steel production, publishing and operations research across many industries — and a series of influential books.",
+      "wikipedia": {
+        "title": "Management cybernetics",
+        "url": "https://en.wikipedia.org/wiki/Management_cybernetics",
+        "description": "Application of cybernetics to management and organizations",
+        "extract": "Management cybernetics is concerned with the application of cybernetics to management and organizations. \"Management cybernetics\" was first introduced by Stafford Beer in the late 1950s and introduces the various mechanisms of self-regulation applied by and to organizational settings, as seen through a cybernetics perspective. Beer developed the theory through a combination of practical applications and a series of influential books. The practical applications involved steel production, publishing and operations research in a large variety of different industries. Some consider that the full flowering of management cybernetics is represented in Beer's books. However, learning continues (see below).",
+        "revisionId": 1390182741,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Management_Cybernetics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Management_cybernetics"
+      },
+      "diagram": "regulation",
+      "people": [
+        "Stafford Beer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 500
       }
     },
     "concept-mandelbrot-set": {
@@ -7632,6 +8028,30 @@
         "row": 353
       }
     },
+    "concept-negative-feedback": {
+      "conceptId": "concept-negative-feedback",
+      "summary": "Negative, or balancing, feedback occurs when some function of a system's output is fed back in a way that tends to reduce fluctuations in the output, whether caused by changes in input or other disturbances. Whereas positive feedback tends towards instability through exponential growth, oscillation or chaos, negative feedback generally promotes stability, settling to equilibrium and reducing the effects of perturbations.",
+      "wikipedia": {
+        "title": "Negative feedback",
+        "url": "https://en.wikipedia.org/wiki/Negative_feedback",
+        "description": "Control concept",
+        "extract": "Negative feedback (or balancing feedback) occurs when some function of the output of a system, process, or mechanism is fed back in a manner that tends to reduce the fluctuations in the output, whether caused by changes in the input or by other disturbances.\nWhereas positive feedback tends to instability via exponential growth, oscillation or chaotic behavior, negative feedback generally promotes stability. Negative feedback tends to promote a settling to equilibrium, and reduces the effects of perturbations. Negative feedback loops in which just the right amount of correction is applied with optimum timing, can be very stable, accurate, and responsive.\nNegative feedback is widely used in mechanical and electronic engineering, and it is observed in many other fields including biology, chemistry and economics. General negative feedback systems are studied in control systems engineering.\nNegative feedback loops also play an integral role in maintaining the atmospheric balance in various climate systems on Earth. One such feedback system is the interaction between solar radiation, cloud cover, and planet temperature.",
+        "revisionId": 1391623887,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Harold Black",
+        "Norbert Wiener"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 501
+      }
+    },
     "concept-nested-systems": {
       "conceptId": "concept-nested-systems",
       "summary": "A hierarchy arranges items as being above, below or at the same level as one another, and is an important idea in systems theory, biology, computer science, organisation theory and the social sciences. In a nested arrangement, each item contains the items below it, so a system is made of subsystems that are themselves made of smaller parts. Elements are linked vertically to their immediate superior or subordinate, and horizontally through a common superior.",
@@ -8105,6 +8525,30 @@
         "row": 37
       }
     },
+    "concept-optimal-control": {
+      "conceptId": "concept-optimal-control",
+      "summary": "Optimal control theory is a branch of control theory that finds a control for a dynamical system over a period of time such that an objective function is optimised. It has many applications in science, engineering and operations research — for example, steering a spacecraft to the Moon with minimum fuel, or using fiscal and monetary policy to minimise unemployment in an economy.",
+      "wikipedia": {
+        "title": "Optimal control",
+        "url": "https://en.wikipedia.org/wiki/Optimal_control",
+        "description": "Mathematical way of attaining a desired output from a dynamic system",
+        "extract": "Optimal control theory is a branch of control theory that deals with finding a control for a dynamical system over a period of time such that an objective function is optimized. It has numerous applications in science, engineering and operations research. For example, the dynamical system might be a spacecraft with controls corresponding to rocket thrusters, and the objective might be to reach the Moon with minimum fuel expenditure. Or the dynamical system could be a nation's economy, with the objective to minimize unemployment; the controls in this case could be fiscal and monetary policy. A dynamical system may also be introduced to embed operations research problems within the framework of optimal control theory.\nOptimal control is an extension of the calculus of variations, and is a mathematical optimization method for deriving control policies. The method is largely due to the work of Lev Pontryagin and Richard Bellman in the 1950s, after contributions to calculus of variations by Edward J. McShane. Optimal control can be seen as a control strategy in control theory.",
+        "revisionId": 1358728504,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Lev Pontryagin",
+        "Richard Bellman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 506
+      }
+    },
     "concept-organizational-complexity": {
       "conceptId": "concept-organizational-complexity",
       "summary": "Complexity theory and organisations applies the study of complex systems to strategic management and organisational studies. Drawing on natural-science research into uncertainty and non-linearity, it emphasises interactions and the feedback loops that constantly change systems, which are unpredictable yet constrained by order-generating rules. It is used to understand how organisations adapt to their environments and cope with uncertainty, treating them as dynamic networks of interactions.",
@@ -8305,6 +8749,29 @@
         "row": 427
       }
     },
+    "concept-perceptual-control-theory": {
+      "conceptId": "concept-perceptual-control-theory",
+      "summary": "Perceptual control theory is a model of behaviour based on negative feedback control loops, in which a sensed variable is held at or near a reference value by the effects of the system's outputs on it, mediated by the environment. In engineering the reference is set from outside, as with a thermostat; in living organisms the references for controlled perceptual variables are maintained internally, homeostasis and reflexes being simple low-level examples.",
+      "wikipedia": {
+        "title": "Perceptual control theory",
+        "url": "https://en.wikipedia.org/wiki/Perceptual_control_theory",
+        "description": "Psychological theory",
+        "extract": "Perceptual control theory (PCT) is a model of behavior based on the properties of negative feedback control loops. A control loop maintains a sensed variable at or near a reference value by means of the effects of its outputs upon that variable, as mediated by physical properties of the environment. In engineering control theory, reference values are set by a user outside the system. An example is a thermostat. In a living organism, reference values for controlled perceptual variables are endogenously maintained. Biological homeostasis and reflexes are simple, low-level examples. The discovery of mathematical principles of control introduced a way to model a negative feedback loop closed through the environment (circular causation), which spawned perceptual control theory. It differs fundamentally from some models in behavioral and cognitive psychology that model stimuli as causes of behavior (linear causation). PCT research is published in experimental psychology, neuroscience, ethology, anthropology, linguistics, sociology, robotics, developmental psychology, organizational psychology and management, and a number of other fields. PCT has been applied to design and administration of educational systems, and has led to a psychotherapy called the method of levels.",
+        "revisionId": 1374508103,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "William T. Powers"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 513
+      }
+    },
     "concept-percolation": {
       "conceptId": "concept-percolation",
       "summary": "Percolation, in physics, chemistry and materials science, is the movement and filtering of fluids through porous materials; the term comes from the Latin for \"to filter, trickle through\". Broader applications have since been developed covering the connectivity of many systems modelled as lattices or graphs, analogous to the connectivity of lattice components that governs whether a fluid can percolate.",
@@ -8450,6 +8917,29 @@
         "row": 440
       }
     },
+    "concept-pid-control": {
+      "conceptId": "concept-pid-control",
+      "summary": "A proportional–integral–derivative (PID) controller, or three-term controller, is a feedback control-loop mechanism widely used to manage machines and processes that need continuous control and automatic adjustment, as in industrial control systems. It compares the desired set point with the actual value of the process variable; the difference between them is the error value on which the controller acts.",
+      "wikipedia": {
+        "title": "PID controller",
+        "url": "https://en.wikipedia.org/wiki/PID_controller",
+        "description": "Control loop feedback mechanism",
+        "extract": "A proportional–integral–derivative (PID) controller, or three-term controller, is a feedback-based control loop mechanism commonly used to manage machines and processes that require continuous control and automatic adjustment. It is typically used in industrial control systems and various other applications where constant control through modulation is necessary without human intervention. The PID controller automatically compares the desired target value (setpoint or SP) with the actual value of the system (process variable or PV). The difference between these two values is called the error value, denoted as e(t).\nIt then applies corrective actions automatically to bring the PV to the same value as the SP using three methods: The proportional (P) component responds to the current error value by producing an output that is directly proportional to the magnitude of the error. This provides immediate correction based on how far the system is from the desired setpoint. The integral (I) component, in turn, considers the cumulative sum of past errors to address any residual steady-state errors that persist over time, eliminating lingering discrepancies. Lastly, the derivative (D) component predicts the future error trend by assessing the rate of change of the error, which helps to mitigate overshoot and enhance system stability, particularly when the system undergoes rapid changes. The PID output signal can directly control actuators through voltage, current, or other modulation methods, depending on the application. The PID controller reduces the likelihood of human error and improves automation.\nA common example is a vehicle's cruise control system. For instance, when a vehicle encounters a hill, its speed will decrease if the engine power output is kept constant. The PID controller adjusts the engine's power output to restore the vehicle to its desired speed, doing so efficiently with minimal delay and overshoot.\nThe theoretical foundation of PID controllers dates back to the early 1920s with the development of automatic steering systems for ships. This concept was later adopted for automatic process control in manufacturing, first appearing in pneumatic actuators and evolving into electronic controllers. PID controllers are widely used in numerous applications requiring accurate, stable, and optimized automatic control, such as temperature regulation, motor speed control, and industrial process management.",
+        "revisionId": 1385048010,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "Nicolas Minorsky"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 504
+      }
+    },
     "concept-poincare-map": {
       "conceptId": "concept-poincare-map",
       "summary": "A Poincaré (first-recurrence) map follows a trajectory of a continuous dynamical system each time it crosses a chosen lower-dimensional surface, the Poincaré section, transverse to the flow: it maps one crossing point to the next. The result is a discrete dynamical system with one dimension fewer than the original, which makes periodic and other orbits easier to analyse. It is named after Henri Poincaré.",
@@ -8573,6 +9063,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 244
+      }
+    },
+    "concept-positive-feedback": {
+      "conceptId": "concept-positive-feedback",
+      "summary": "Positive, or self-reinforcing, feedback is a process in a feedback loop in which the outcome reinforces the process that caused it, building momentum: A produces more of B, which produces more of A. Such forces can amplify a small disturbance, increasing the magnitude of a perturbation. In contrast, a system whose responses counteract change has negative feedback; both play important roles in science and engineering.",
+      "wikipedia": {
+        "title": "Positive feedback",
+        "url": "https://en.wikipedia.org/wiki/Positive_feedback",
+        "description": "Loop that increases an initial effect",
+        "extract": "Positive feedback (exacerbating feedback, self-reinforcing feedback) is a process that occurs in a feedback loop where the outcome of a process reinforces the inciting process to build momentum. As such, these forces can exacerbate the effects of a small disturbance. That is, the effects of a perturbation on a system include an increase in the magnitude of the perturbation. That is, A produces more of B which in turn produces more of A. In contrast, a system in which the results of a change act to reduce or counteract it has negative feedback. Both concepts play an important role in science and engineering, including biology, chemistry, and cybernetics.\nMathematically, positive feedback is defined as a positive loop gain around a closed loop of cause and effect. That is, positive feedback is in phase with the input, in the sense that it adds to make the input larger. Positive feedback tends to cause system instability. When the loop gain is positive and above 1, there will typically be exponential growth, increasing oscillations, chaotic behavior or other divergences from equilibrium. System parameters will typically accelerate towards extreme values, which may damage or destroy the system, or may end with the system latched into a new stable state. Positive feedback may be controlled by signals in the system being filtered, damped, or limited, or it can be cancelled or reduced by adding negative feedback.\nPositive feedback is used in digital electronics to force voltages away from intermediate voltages into 0 and 1 states. On the other hand, thermal runaway is a type of positive feedback that can destroy semiconductor junctions. Positive feedback in chemical reactions can increase the rate of reactions and can lead to explosions. Positive feedback in mechanical design causes tipping-point, or over-centre, mechanisms to snap into position, for example, in switches and locking pliers. Out of control, it can cause bridges to collapse. Positive feedback in economic systems can cause boom-then-bust cycles. A familiar example of positive feedback is the loud squealing or howling sound produced by audio feedback in public address systems: the microphone picks up sound from its own loudspeakers, amplifies it, and sends it through the speakers again.",
+        "revisionId": 1387817956,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Magoroh Maruyama"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 502
       }
     },
     "concept-power-grids": {
@@ -9650,6 +10163,35 @@
         "row": 423
       }
     },
+    "concept-second-order-cybernetics": {
+      "conceptId": "concept-second-order-cybernetics",
+      "summary": "Second-order cybernetics, or the cybernetics of cybernetics, is the recursive application of cybernetics to itself and the reflexive practice of cybernetics that follows from this critique — a cybernetics in which the role of the observer is acknowledged rather than disguised. It was developed between the late 1960s and mid-1970s by Heinz von Foerster and others, with key inspiration from Margaret Mead; von Foerster called it \"the control of control and the communication of communication\".",
+      "wikipedia": {
+        "title": "Second-order cybernetics",
+        "url": "https://en.wikipedia.org/wiki/Second-order_cybernetics",
+        "description": "Application of cybernetics to itself",
+        "extract": "Second-order cybernetics, also known as the cybernetics of cybernetics, is the recursive application of cybernetics to itself and the reflexive practice of cybernetics according to such a critique. It is cybernetics where \"the role of the observer is appreciated and acknowledged rather than disguised, as had become traditional in western science\". Second-order cybernetics was developed between the late 1960s and mid 1970s by Heinz von Foerster and others, with key inspiration coming from Margaret Mead. Foerster referred to it as \"the control of control and the communication of communication\" and differentiated first-order cybernetics as \"the cybernetics of observed systems\" and second-order cybernetics as \"the cybernetics of observing systems\".\nThe concept of second-order cybernetics is closely allied to radical constructivism, which was developed around the same time by Ernst von Glasersfeld. While it is sometimes considered a break from the earlier concerns of cybernetics, there is much continuity with previous work and it can be thought of as a distinct tradition within cybernetics, with origins in issues evident during the Macy conferences in which cybernetics was initially developed. Its concerns include autonomy, epistemology, ethics, language, reflexivity, self-consistency, self-referentiality, and self-organizing capabilities of complex systems, such as in complexity theory (extenuating to the field of complexity economics). It has been characterised as cybernetics where \"circularity is taken seriously\".",
+        "revisionId": 1383135656,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Second-Order_Cybernetics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "Heinz von Foerster",
+        "Ernst von Glasersfeld"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 497
+      }
+    },
     "concept-security-dilemma": {
       "conceptId": "concept-security-dilemma",
       "summary": "In international relations, the security dilemma, or spiral model, arises when one state's efforts to increase its security, such as building up its military, make other states fear for their own security because they cannot tell whether the build-up is meant for offence. Security-increasing measures can thus lead to tension, escalation or conflict that no party truly wants — a political instance of the prisoner's dilemma.",
@@ -10313,6 +10855,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 375
+      }
+    },
+    "concept-soft-systems-methodology": {
+      "conceptId": "concept-soft-systems-methodology",
+      "summary": "Soft systems methodology is an organised way of thinking about problematic social situations and of managing change through action. It was developed in England by academics at the Lancaster Systems Department on the basis of a ten-year action research programme.",
+      "wikipedia": {
+        "title": "Soft systems methodology",
+        "url": "https://en.wikipedia.org/wiki/Soft_systems_methodology",
+        "description": "Problem-solving method",
+        "extract": "Soft systems methodology (SSM) is an organised way of thinking applicable to problematic social situations and in the management of change by using action. It was developed in England by academics at the Lancaster Systems Department on the basis of a ten-year action research programme.",
+        "revisionId": 1373641625,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Peter Checkland"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 498
       }
     },
     "concept-solomonoff-induction": {
@@ -11074,6 +11639,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 249
+      }
+    },
+    "concept-system-archetypes": {
+      "conceptId": "concept-system-archetypes",
+      "summary": "A system archetype is a recurring pattern of behaviour of a system: systems expressed by similar circles of causality have similar structure. Identifying the archetype and finding its leverage allows efficient changes to be made to the system.",
+      "wikipedia": {
+        "title": "System archetype",
+        "url": "https://en.wikipedia.org/wiki/System_archetype",
+        "description": "Patterns of behavior of a system",
+        "extract": "A system archetype is a pattern of behavior of a system. Systems expressed by circles of causality have therefore similar structure. Identifying a system archetype and finding the leverage enables efficient changes in a system. The basic system archetypes and possible solutions of the problems are mentioned in the Examples section. A fundamental property of nature is that no cause can affect the past. System archetypes do not imply that current causes affect past effects.",
+        "revisionId": 1391298151,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Peter Senge"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 510
       }
     },
     "concept-system-identification": {
@@ -13664,6 +14252,20 @@
         "row": 387
       }
     },
+    "Don Jackson": {
+      "name": "Don Jackson",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Donald deAvila Jackson",
+        "url": "https://en.wikipedia.org/wiki/Donald_deAvila_Jackson",
+        "description": "American physician (1920 – 1968)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 505
+      }
+    },
     "Donald Hebb": {
       "name": "Donald Hebb",
       "researcherId": "person-donald-hebb",
@@ -14028,6 +14630,20 @@
         "row": 224
       }
     },
+    "Ernst von Glasersfeld": {
+      "name": "Ernst von Glasersfeld",
+      "researcherId": "person-ernst-von-glasersfeld",
+      "wikipedia": {
+        "title": "Ernst von Glasersfeld",
+        "url": "https://en.wikipedia.org/wiki/Ernst_von_Glasersfeld",
+        "description": "German philosopher (1917–2010)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 497
+      }
+    },
     "Eshel Ben-Jacob": {
       "name": "Eshel Ben-Jacob",
       "researcherId": "person-eshel-ben-jacob",
@@ -14236,6 +14852,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 351
+      }
+    },
+    "Frank Fremont-Smith": {
+      "name": "Frank Fremont-Smith",
+      "researcherId": "person-frank-fremont-smith",
+      "wikipedia": {
+        "title": "Frank Fremont-Smith",
+        "url": "https://en.wikipedia.org/wiki/Frank_Fremont-Smith",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 509
       }
     },
     "Frank Harary": {
@@ -14518,6 +15148,20 @@
         "row": 56
       }
     },
+    "Gerald Midgley": {
+      "name": "Gerald Midgley",
+      "researcherId": "person-gerald-midgley",
+      "wikipedia": {
+        "title": "Gerald Midgley",
+        "url": "https://en.wikipedia.org/wiki/Gerald_Midgley",
+        "description": "British organizational theorist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 512
+      }
+    },
     "Gerald Whitham": {
       "name": "Gerald Whitham",
       "researcherId": null,
@@ -14572,6 +15216,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 241
+      }
+    },
+    "Gordon Pask": {
+      "name": "Gordon Pask",
+      "researcherId": "person-gordon-pask",
+      "wikipedia": {
+        "title": "Gordon Pask",
+        "url": "https://en.wikipedia.org/wiki/Gordon_Pask",
+        "description": "British psychologist and computer scientist (1928–1996)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 499
       }
     },
     "Gregory Bateson": {
@@ -14740,6 +15398,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 481
+      }
+    },
+    "Harold Black": {
+      "name": "Harold Black",
+      "researcherId": "person-harold-black",
+      "wikipedia": {
+        "title": "Harold Stephen Black",
+        "url": "https://en.wikipedia.org/wiki/Harold_Stephen_Black",
+        "description": "American electrical engineer"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 500
       }
     },
     "Harrison White": {
@@ -14922,6 +15594,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 40
+      }
+    },
+    "Humberto Maturana": {
+      "name": "Humberto Maturana",
+      "researcherId": "person-humberto-maturana",
+      "wikipedia": {
+        "title": "Humberto Maturana",
+        "url": "https://en.wikipedia.org/wiki/Humberto_Maturana",
+        "description": "Chilean biologist and philosopher (1928–2021)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 496
       }
     },
     "I. J. Good": {
@@ -15428,6 +16114,20 @@
         "row": 52
       }
     },
+    "Jay Haley": {
+      "name": "Jay Haley",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jay Haley",
+        "url": "https://en.wikipedia.org/wiki/Jay_Haley",
+        "description": "American family therapist and author (1923 – 2007)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 506
+      }
+    },
     "Jean Carlson": {
       "name": "Jean Carlson",
       "researcherId": "person-jean-carlson",
@@ -15650,6 +16350,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 349
+      }
+    },
+    "John Weakland": {
+      "name": "John Weakland",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "John Weakland",
+        "url": "https://en.wikipedia.org/wiki/John_Weakland",
+        "description": "American family therapist (1919 – 1995)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 507
       }
     },
     "John von Neumann": {
@@ -16128,6 +16842,20 @@
         "row": 75
       }
     },
+    "Lev Pontryagin": {
+      "name": "Lev Pontryagin",
+      "researcherId": "person-lev-pontryagin",
+      "wikipedia": {
+        "title": "Lev Pontryagin",
+        "url": "https://en.wikipedia.org/wiki/Lev_Pontryagin",
+        "description": "Soviet mathematician (1908–1988)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 503
+      }
+    },
     "Lewis Fry Richardson": {
       "name": "Lewis Fry Richardson",
       "researcherId": "person-lewis-fry-richardson",
@@ -16308,6 +17036,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 486
+      }
+    },
+    "Magoroh Maruyama": {
+      "name": "Magoroh Maruyama",
+      "researcherId": "person-magoroh-maruyama",
+      "wikipedia": {
+        "title": "Magoroh Maruyama",
+        "url": "https://en.wikipedia.org/wiki/Magoroh_Maruyama",
+        "description": "Japanese-American educator and researcher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 501
       }
     },
     "Mancur Olson": {
@@ -16674,6 +17416,20 @@
         "row": 377
       }
     },
+    "Michael C. Jackson": {
+      "name": "Michael C. Jackson",
+      "researcherId": "person-michael-c-jackson",
+      "wikipedia": {
+        "title": "Mike Jackson (systems scientist)",
+        "url": "https://en.wikipedia.org/wiki/Mike_Jackson_(systems_scientist)",
+        "description": "British systems scientist, consultant and Emeritus Professor"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 511
+      }
+    },
     "Michael Elowitz": {
       "name": "Michael Elowitz",
       "researcherId": "person-michael-elowitz",
@@ -17010,6 +17766,20 @@
         "row": 420
       }
     },
+    "Nicolas Minorsky": {
+      "name": "Nicolas Minorsky",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Nicolas Minorsky",
+        "url": "https://en.wikipedia.org/wiki/Nicolas_Minorsky",
+        "description": "Russian-American engineer and scientist (1885–1970)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 502
+      }
+    },
     "Niels Jerne": {
       "name": "Niels Jerne",
       "researcherId": "person-niels-jerne",
@@ -17290,6 +18060,20 @@
         "row": 71
       }
     },
+    "Peter Checkland": {
+      "name": "Peter Checkland",
+      "researcherId": "person-peter-checkland",
+      "wikipedia": {
+        "title": "Peter Checkland",
+        "url": "https://en.wikipedia.org/wiki/Peter_Checkland",
+        "description": "British management scientist and systems theorist (1930–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 498
+      }
+    },
     "Peter Grassberger": {
       "name": "Peter Grassberger",
       "researcherId": "person-peter-grassberger",
@@ -17344,6 +18128,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 34
+      }
+    },
+    "Peter Senge": {
+      "name": "Peter Senge",
+      "researcherId": "person-peter-senge",
+      "wikipedia": {
+        "title": "Peter Senge",
+        "url": "https://en.wikipedia.org/wiki/Peter_Senge",
+        "description": "American systems scientist (born 1947)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 508
       }
     },
     "Philip Tetlock": {
@@ -17540,6 +18338,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 328
+      }
+    },
+    "Richard Bellman": {
+      "name": "Richard Bellman",
+      "researcherId": "person-richard-bellman",
+      "wikipedia": {
+        "title": "Richard Bellman",
+        "url": "https://en.wikipedia.org/wiki/Richard_Bellman",
+        "description": "American mathematician (1920–1984)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 504
       }
     },
     "Richard Dawkins": {
@@ -18760,6 +19572,20 @@
         "row": 23
       }
     },
+    "Walter Cannon": {
+      "name": "Walter Cannon",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Walter Bradford Cannon",
+        "url": "https://en.wikipedia.org/wiki/Walter_Bradford_Cannon",
+        "description": "American physiologist (1871–1945)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 495
+      }
+    },
     "Walter Christaller": {
       "name": "Walter Christaller",
       "researcherId": "person-walter-christaller",
@@ -18828,6 +19654,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 2
+      }
+    },
+    "Werner Ulrich": {
+      "name": "Werner Ulrich",
+      "researcherId": "person-werner-ulrich",
+      "wikipedia": {
+        "title": "Werner Ulrich",
+        "url": "https://en.wikipedia.org/wiki/Werner_Ulrich",
+        "description": "Swiss systems scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 510
       }
     },
     "Will Steffen": {
