@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 483,
+  "conceptsWithContent": 489,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -703,6 +703,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     },
     {
+      "concept": "Multi-Scale Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multi-Scale_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Multiscale_modeling"
+    },
+    {
       "concept": "Multi-Scale Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Multi-Scale_Systems",
       "originalStatus": "missing",
@@ -736,6 +743,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Network_dynamics"
+    },
+    {
+      "concept": "Network Formation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Formation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_formation"
     },
     {
       "concept": "Network Mathematics",
@@ -1095,7 +1109,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 489,
+  "peopleWithLinks": 493,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1209,7 +1223,7 @@
       "domain": "Grand Unified Complexity Science",
       "order": 19,
       "concepts": 12,
-      "withContent": 4
+      "withContent": 10
     },
     {
       "domain": "Control, Regulation and Cybernetics",

@@ -1788,6 +1788,31 @@
         "row": 151
       }
     },
+    "concept-collective-intelligence": {
+      "conceptId": "concept-collective-intelligence",
+      "summary": "Collective intelligence is the emergent ability of groups — of humans, animals, or networks of humans and artificial agents — to solve problems, make decisions or generate knowledge more effectively than individuals alone, by cooperating or by aggregating diverse information, perspectives and behaviours. Swarm intelligence is one instance of it. It covers self-organising complex adaptive systems and the creative and cognitive processes of social groups often called the wisdom of crowds, in which collective judgements can beat expert predictions.",
+      "wikipedia": {
+        "title": "Collective intelligence",
+        "url": "https://en.wikipedia.org/wiki/Collective_intelligence",
+        "description": "Group intelligence that emerges from collective efforts",
+        "extract": "Collective intelligence (CI) or group intelligence (GI) is the emergent ability of groups, whether composed of humans alone, animals, or networks of humans and artificial agents, to solve problems, make decisions, or generate knowledge more effectively than individuals alone, through either cooperation or by aggregation of diverse information, perspectives, and behaviors. The term swarm intelligence (SI) is sometimes used interchangeably with collective intelligence but is simply one instance of it.\nCollective intelligence encompasses not only complex adaptive systems, which self-organize and adapt in dynamic environments, but also creative and cognitive processes observed in social groups, which are often referred to as the wisdom of crowds. In this context, collective judgments, sometimes from non-experts, often exceed the accuracy of expert predictions, as illustrated by Francis Galton's famous experiment on estimating the weight of an ox. Contemporary theorists have posited that intelligence can be interpreted as an emergent collective process that manifests across various biological and social scales, including neural, organismal, and group levels.\nThe term appears in sociobiology, political science and in the context of mass peer review and crowdsourcing applications. It may involve consensus decision-making, social capital and formalisms such as voting systems, social media and other means of quantifying mass activity. Collective intelligence should not be conflated with metaphysical theories of panpsychism or with claims about group consciousness. These concern the fundamental nature of the mind, and the possibility that consciousness is a ubiquitous or emergent property. The empirical study of collective intelligence, however, focuses on observable mechanisms by which groups coordinate information, tasks or problem-solving.\nThe term group intelligence is sometimes used interchangeably with the term collective intelligence. Anita Woolley presents collective intelligence as a measure of group intelligence and group creativity. The idea is that a measure of collective intelligence covers a broad range of features of the group, mainly group composition and group interaction. The features of composition that lead to increased levels of collective intelligence in groups include criteria such as higher numbers of women in the group as well as increased diversity of the group.\nCollective intelligence is attributed to bacteria and animals, but also algorithmic governance. It can be understood as an emergent property from the synergies among:\nOr it can be more narrowly understood as an emergent property between people and ways of processing information. This notion of collective intelligence is referred to as \"symbiotic intelligence\" by Norman Lee Johnson. The concept is used in sociology, business, computer science and mass communications: it also appears in science fiction.\nPierre Lévy defines collective intelligence as \"a form of universally distributed intelligence, constantly enhanced, coordinated in real time, and resulting in the effective mobilization of skills. (...) The basis and goal of collective intelligence is mutual recognition and enrichment of individuals rather than the cult of fetishized or hypostatized communities.\"\nAccording to Lévy and Derrick de Kerckhove, it refers to capacity of networked ICTs (Information communication technologies) to enhance the collective pool of social knowledge by simultaneously expanding the extent of human interactions.\nA broader definition was provided by Geoff Mulgan in a series of lectures and reports from 2006 onwards and in the book Big Mind, which proposed a framework for analysing any thinking system, including both human and machine intelligence, in terms of functional elements (observation, prediction, creativity, judgement etc.), learning loops and forms of organisation. The aim was to provide a way to diagnose, and improve, the collective intelligence of a city, business, NGO or parliament.\nCollective intelligence strongly contributes to the shift of knowledge and power from the individual to the collective. According to Eric S. Raymond in 1998 and JC Herz in 2005, open-source intelligence will eventually generate superior outcomes to knowledge generated by proprietary software developed within corporations. Media theorist Henry Jenkins sees collective intelligence as an 'alternative source of media power', related to convergence culture. He draws attention to education and the way people are learning to participate in knowledge cultures outside formal learning settings. Henry Jenkins criticizes schools which promote 'autonomous problem solvers and self-contained learners' while remaining hostile to learning through the means of collective intelligence. Both Pierre Lévy and Henry Jenkins support the claim that collective intelligence is important for democratization, as it is interlinked with knowledge-based culture and sustained by collective idea sharing, and thus contributes to a better understanding of diverse society.\nSimilar to the g factor (g) for general individual intelligence, a new scientific understanding of collective intelligence aims to extract a general collective intelligence factor c factor for groups indicating a group's ability to perform a wide range of tasks, although the score is not a quotient per se.\nCollective intelligence is often facilitated by digital communication platforms and collaborative technologies.",
+        "revisionId": 1388222636,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "emergence",
+      "people": [
+        "William Morton Wheeler",
+        "Pierre Lévy",
+        "Thomas Malone"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 487
+      }
+    },
     "concept-commons-based-peer-production": {
       "conceptId": "concept-commons-based-peer-production",
       "summary": "Commons-based peer production is a term coined by the Harvard Law School professor Yochai Benkler for a model of socio-economic production in which large numbers of people work cooperatively, usually over the Internet. Such projects generally have less rigid hierarchies than traditional businesses, and participation is often not driven by direct financial incentives — sharing designs for 3D-printable objects freely online is one example.",
@@ -2261,6 +2286,54 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 237
+      }
+    },
+    "concept-consilience": {
+      "conceptId": "concept-consilience",
+      "summary": "Consilience, or convergence of evidence, is the principle that evidence from independent, unrelated sources can converge on strong conclusions: when several lines of evidence agree, the conclusion can be very strong even if no single line is. Most established scientific knowledge rests on such convergence. The principle is based on the unity of knowledge — measuring the same thing by different methods should give the same answer.",
+      "wikipedia": {
+        "title": "Consilience",
+        "url": "https://en.wikipedia.org/wiki/Consilience",
+        "description": "Principle about evidence",
+        "extract": "In science and history, consilience (also convergence of evidence or concordance of evidence) is the principle that evidence from independent, unrelated sources can \"converge\" on strong conclusions. That is, when multiple sources of evidence are in agreement, the conclusion can be very strong even when none of the individual sources of evidence is significantly so on its own. Most established scientific knowledge is supported by a convergence of evidence: if not, the evidence is comparatively weak, and there will probably not be a strong scientific consensus.\nThe principle is based on unity of knowledge; measuring the same result by several different methods should lead to the same answer. For example, it should not matter whether one measures distances within the Giza pyramid complex by laser rangefinding, by satellite imaging, or with a metre-stick – in all three cases, the answer should be approximately the same. For the same reason, different dating methods in geochronology should concur, a result in chemistry should not contradict a result in geology, etc.\nThe word consilience was originally coined as the phrase \"consilience of inductions\" by William Whewell (consilience refers to a \"jumping together\" of knowledge). The word comes from Latin com- \"together\" and -siliens \"jumping\" (as in resilience).",
+        "revisionId": 1357197317,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "William Whewell",
+        "E. O. Wilson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 489
+      }
+    },
+    "concept-constructor-theory": {
+      "conceptId": "concept-constructor-theory",
+      "summary": "Constructor theory is a proposed approach to fundamental physics that David Deutsch outlined as \"quantum constructor theory\" in 2000, set out in a 2012 preprint and developed further with Chiara Marletto at Oxford. It expresses physical laws exclusively in terms of which physical transformations, or tasks, are possible and which impossible, and why; admitting such counterfactual statements lets new laws be expressed, such as the constructor theory of information.",
+      "wikipedia": {
+        "title": "Constructor theory",
+        "url": "https://en.wikipedia.org/wiki/Constructor_theory",
+        "description": "Theory in fundamental physics",
+        "extract": "Constructor theory is a proposed approach to fundamental physics that David Deutsch outlined as \"quantum constructor theory\" in 2000, presented at MIT in July 2002, set out in a 2012 preprint, and developed further with Chiara Marletto at the University of Oxford.\nConstructor theory expresses physical laws exclusively in terms of which physical transformations, or tasks, are possible versus which are impossible, and why. By allowing such counterfactual statements into fundamental physics, it allows new physical laws to be expressed, such as the constructor theory of information.",
+        "revisionId": 1389190778,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "David Deutsch",
+        "Chiara Marletto"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 490
       }
     },
     "concept-contagion-models": {
@@ -3612,6 +3685,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 406
+      }
+    },
+    "concept-emergence": {
+      "conceptId": "concept-emergence",
+      "summary": "Emergence occurs when a complex entity has properties or behaviours that its components do not have on their own and that appear only when they interact in a wider whole. It is discussed in philosophy, systems theory, science and art, and plays a central role in theories of integrative levels and of complex systems — life, for example, is arguably an emergent property of chemistry and physics.",
+      "wikipedia": {
+        "title": "Emergence",
+        "url": "https://en.wikipedia.org/wiki/Emergence",
+        "description": "Unpredictable phenomenon in complex systems",
+        "extract": "In philosophy, systems theory, science, and art, emergence occurs when a complex entity has properties or behaviors that its components do not have on their own, and emerge only when they interact in a wider whole.\nEmergence plays a central role in theories of integrative levels and of complex systems. For instance, the phenomenon of life as studied in biology is arguably an emergent property of chemistry and physics.",
+        "revisionId": 1391741742,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "emergence",
+      "people": [
+        "George Henry Lewes",
+        "C. D. Broad",
+        "Philip W. Anderson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 485
       }
     },
     "concept-emergence-theory": {
@@ -7342,6 +7440,32 @@
         "row": 13
       }
     },
+    "concept-multi-scale-dynamics": {
+      "conceptId": "concept-multi-scale-dynamics",
+      "summary": "Multiscale modelling, or multiscale mathematics, tackles problems with important features at several scales of time or space — fluids, solids, polymers, proteins, nucleic acids, and phenomena such as adsorption, chemical reactions and diffusion. Statistical techniques are increasingly built into multiscale frameworks to pass information between scales and quantify uncertainty, combining atomistic, mesoscale and continuum data to improve predictions in complex systems.",
+      "wikipedia": {
+        "title": "Multiscale modeling",
+        "url": "https://en.wikipedia.org/wiki/Multiscale_modeling",
+        "description": "Mathematical field",
+        "extract": "Multiscale modeling or multiscale mathematics is the field of solving problems that have important features at multiple scales of time and/or space. Important problems include multiscale modeling of fluids, solids, polymers, proteins, nucleic acids as well as various physical and chemical phenomena (like adsorption, chemical reactions, diffusion). Statistical modeling techniques are increasingly integrated into multiscale modeling frameworks to bridge information between scales and quantify uncertainty. These approaches allow researchers to combine atomistic, mesoscale, and continuum data using probabilistic methods, improving predictive accuracy in complex systems.\nAn example of such problems involve the Navier–Stokes equations for incompressible fluid flow.\nρ0(∂t𝐮+(𝐮⋅∇)𝐮)=∇⋅τ,∇⋅𝐮=0.\nIn a wide variety of applications, the stress tensor τ is given as a linear function of the gradient ∇u. Such a choice for τ has been proven to be sufficient for describing the dynamics of a broad range of fluids. However, its use for more complex fluids such as polymers is dubious. In such a case, it may be necessary to use multiscale modeling to accurately model the system such that the stress tensor can be extracted without requiring the computational cost of a full microscale simulation.",
+        "revisionId": 1367481833,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Multi-Scale_Dynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Multiscale_modeling"
+      },
+      "diagram": "hierarchy",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 488
+      }
+    },
     "concept-multi-scale-systems": {
       "conceptId": "concept-multi-scale-systems",
       "summary": "Multi-scale systems have important features at several scales of time or space at once. Multiscale modelling is the field that solves such problems — for example in fluids, solids, polymers, proteins and chemical reactions — and increasingly uses statistical methods to pass information between atomistic, mesoscale and continuum descriptions and to quantify uncertainty in complex systems.",
@@ -7632,6 +7756,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 300
+      }
+    },
+    "concept-network-formation": {
+      "conceptId": "concept-network-formation",
+      "summary": "Network formation is the part of network science that models how a network evolves, identifying which factors shape its structure and how those mechanisms work. Its hypotheses are tested either with dynamic models in which the network grows, or with agent-based models that find which structure is the equilibrium for a network of fixed size.",
+      "wikipedia": {
+        "title": "Network formation",
+        "url": "https://en.wikipedia.org/wiki/Network_formation",
+        "description": null,
+        "extract": "Network formation is an aspect of network science that seeks to model how a network evolves by identifying which factors affect its structure and how these mechanisms operate. Network formation hypotheses are tested by using either a dynamic model with an increasing network size or by making an agent-based model to determine which network structure is the equilibrium in a fixed-size network.",
+        "revisionId": 1388499639,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Network_Formation",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Network_formation"
+      },
+      "diagram": "network",
+      "people": [
+        "Matthew Jackson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 486
       }
     },
     "concept-network-mathematics": {
@@ -12980,6 +13132,20 @@
         "row": 282
       }
     },
+    "Chiara Marletto": {
+      "name": "Chiara Marletto",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Chiara Marletto",
+        "url": "https://en.wikipedia.org/wiki/Chiara_Marletto",
+        "description": "Italian theoretical physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 494
+      }
+    },
     "Chris Argyris": {
       "name": "Chris Argyris",
       "researcherId": "person-chris-argyris",
@@ -13314,6 +13480,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 20
+      }
+    },
+    "David Deutsch": {
+      "name": "David Deutsch",
+      "researcherId": "person-david-deutsch",
+      "wikipedia": {
+        "title": "David Deutsch",
+        "url": "https://en.wikipedia.org/wiki/David_Deutsch",
+        "description": "British theoretical physicist (born 1953)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 493
       }
     },
     "David Hirshleifer": {
@@ -16410,6 +16590,20 @@
         "row": 410
       }
     },
+    "Matthew Jackson": {
+      "name": "Matthew Jackson",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Matthew O. Jackson",
+        "url": "https://en.wikipedia.org/wiki/Matthew_O._Jackson",
+        "description": "Economist, Stanford University"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 491
+      }
+    },
     "Matthew O. Jackson": {
       "name": "Matthew O. Jackson",
       "researcherId": null,
@@ -18760,6 +18954,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 61
+      }
+    },
+    "William Whewell": {
+      "name": "William Whewell",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "William Whewell",
+        "url": "https://en.wikipedia.org/wiki/William_Whewell",
+        "description": "English polymath (1794–1866)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 492
       }
     },
     "Yann LeCun": {
