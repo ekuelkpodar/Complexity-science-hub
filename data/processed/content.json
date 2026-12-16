@@ -1386,6 +1386,32 @@
         "row": 112
       }
     },
+    "concept-communications-networks": {
+      "conceptId": "concept-communications-networks",
+      "summary": "A telecommunications network is a group of nodes connected by telecommunication links and used to exchange messages between them. The links may use circuit, message or packet switching to pass messages and signals, and several nodes may cooperate to carry a message from its origin to its destination over multiple hops; for this routing, each node is given a network address, and the set of addresses forms the network's address space.",
+      "wikipedia": {
+        "title": "Telecommunications network",
+        "url": "https://en.wikipedia.org/wiki/Telecommunications_network",
+        "description": "Network for communications over distance",
+        "extract": "A telecommunications network is a group of nodes interconnected by telecommunications links that are used to exchange messages between the nodes. The links may use a variety of technologies based on the methodologies of circuit switching, message switching, or packet switching to pass messages and signals.\nMultiple nodes may cooperate to pass a message from an originating node to a destination node via multiple network hops. For this routing function, each node in the network is assigned a network address for identification and locating it on the network. The collection of addresses in the network is called the address space of the network.\nExamples of telecommunications networks include computer networks, the Internet, the public switched telephone network (PSTN), the global Telex network, the aeronautical ACARS network, and the wireless radio networks of cell phone telecommunication providers.",
+        "revisionId": 1391321627,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Communications_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Telecommunications_network"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 358
+      }
+    },
     "concept-community-detection": {
       "conceptId": "concept-community-detection",
       "summary": "A network has community structure when its nodes can easily be grouped into (possibly overlapping) sets that are densely connected internally. For non-overlapping communities this means the network divides naturally into groups with dense connections inside and sparser connections between them. More generally, two nodes are more likely to be connected if they share a community. Community search, a related problem, seeks the community a given node belongs to.",
@@ -1934,6 +1960,32 @@
         "row": 296
       }
     },
+    "concept-critical-infrastructure": {
+      "conceptId": "concept-critical-infrastructure",
+      "summary": "Critical infrastructure — critical national infrastructure in the UK — is infrastructure that governments consider essential for the functioning of society and the economy, and that deserves special protection for national security. Because of its strategic importance it has traditionally been seen as a government responsibility, but there is a trend towards its privatisation, raising the question of how the private sector can contribute to these essential services.",
+      "wikipedia": {
+        "title": "Critical infrastructure",
+        "url": "https://en.wikipedia.org/wiki/Critical_infrastructure",
+        "description": "Infrastructure important to national security",
+        "extract": "Critical infrastructure, or critical national infrastructure (CNI) in the UK, describes infrastructure considered essential by governments for the functioning of a society and economy and deserving of special protection for national security. Critical infrastructure has traditionally been viewed as under the scope of government due to its strategic importance, yet there is an observable trend towards its privatization, raising discussions about how the private sector can contribute to these essential services. It is important to distinct between critical maritime infrastructure (CMI) and critical terrestrial infrastructure (CTI) because CMI reflects the maritime dimension of critical infrastructure while CTI reflects the land-based dimension.",
+        "revisionId": 1386689803,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Critical_Infrastructure",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Critical_infrastructure"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 355
+      }
+    },
     "concept-critical-phenomena": {
       "conceptId": "concept-critical-phenomena",
       "summary": "Critical phenomena are the physics of critical points. Most stem from the divergence of the correlation length near the critical point, together with slowing dynamics. They include scaling relations between quantities, power-law divergences described by critical exponents, universality and fractal behaviour, and occur mainly in second-order phase transitions. Near the critical point, behaviour departs from mean-field theory because correlations become important.",
@@ -2059,6 +2111,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 260
+      }
+    },
+    "concept-cyber-physical-systems": {
+      "conceptId": "concept-cyber-physical-systems",
+      "summary": "Cyber-physical systems are mechanisms controlled and monitored by computer algorithms and tightly integrated with the internet and its users. Their physical and software components are deeply intertwined, operate on different spatial and temporal scales, show multiple distinct modes of behaviour and interact in context-dependent ways. The field merges cybernetics, mechatronics, design and process science; related embedded systems put more emphasis on the computational elements.",
+      "wikipedia": {
+        "title": "Cyber-physical system",
+        "url": "https://en.wikipedia.org/wiki/Cyber-physical_system",
+        "description": "Computer system",
+        "extract": "Cyber-physical systems (CPS) are mechanisms controlled and monitored by computer algorithms, tightly integrated with the internet and its users. In cyber-physical systems, physical and software components are deeply intertwined, able to operate on different spatial and temporal scales, exhibit multiple and distinct behavioral modalities, and interact with each other in ways that change with context.\nCPS involves transdisciplinary approaches, merging theory of cybernetics, mechatronics, design and process science. The process control is often referred to as embedded systems. In embedded systems, the emphasis tends to be more on the computational elements, and less on an intense link between the computational and physical elements. CPS is also similar to the Internet of Things (IoT), sharing the same basic architecture; nevertheless, CPS presents a higher combination and coordination between physical and computational elements.\nExamples of CPS include smart grid, autonomous automobile systems, medical monitoring, industrial control systems, robotics systems, recycling and automatic pilot avionics. Precursors of cyber-physical systems can be found in areas as diverse as aerospace, automotive, chemical processes, civil infrastructure, energy, healthcare, manufacturing, transportation, entertainment, and consumer appliances.",
+        "revisionId": 1390353555,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 363
       }
     },
     "concept-cybernetics": {
@@ -2701,6 +2774,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 9
+      }
+    },
+    "concept-energy-systems": {
+      "conceptId": "concept-energy-systems",
+      "summary": "An energy system is a system designed mainly to supply energy services to end users, with the aim of keeping energy losses negligible and using energy efficiently. The IPCC Fifth Assessment Report defines it as all components related to the production, conversion, delivery and use of energy. Broader definitions also cover demand-side measures, such as daylighting, building insulation and passive solar design, and socio-economic factors such as energy demand management.",
+      "wikipedia": {
+        "title": "Energy system",
+        "url": "https://en.wikipedia.org/wiki/Energy_system",
+        "description": "All components related to production, conversion, delivery, and use of energy",
+        "extract": "An energy system is a system primarily designed to supply energy-services to end-users. The intent behind energy systems is to minimise energy losses to a negligible level, as well as to ensure the efficient use of energy. The IPCC Fifth Assessment Report defines an energy system as \"all components related to the production, conversion, delivery, and use of energy\".\nThe first two definitions allow for demand-side measures, including daylighting, retrofitted building insulation, and passive solar building design, as well as socio-economic factors, such as aspects of energy demand management and remote work, while the third does not. Neither does the third account for the informal economy in traditional biomass that is significant in many developing countries.\nThe analysis of energy systems thus spans the disciplines of engineering and economics. Merging ideas from both areas to form a coherent description, particularly where macroeconomic dynamics are involved, is challenging.\nThe concept of an energy system is evolving as new regulations, technologies, and practices enter into service – for example, emissions trading, the development of smart grids, and the greater use of energy demand management, respectively.",
+        "revisionId": 1389528770,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Energy_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Energy_system"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 356
       }
     },
     "concept-entropy": {
@@ -4204,6 +4303,32 @@
         "row": 340
       }
     },
+    "concept-infrastructure-resilience": {
+      "conceptId": "concept-infrastructure-resilience",
+      "summary": "In engineering and construction, resilience is the ability to absorb or avoid damage without complete failure, and is a goal in the design, maintenance and restoration of buildings, infrastructure and communities. More fully, it is the ability to respond to, absorb, adapt to and recover from a disruptive event: a resilient system should withstand an extreme event with minimal damage and disruption, then rapidly recover its functionality to the previous level or better.",
+      "wikipedia": {
+        "title": "Resilience (engineering and construction)",
+        "url": "https://en.wikipedia.org/wiki/Resilience_(engineering_and_construction)",
+        "description": "Infrastructure design able to absorb damage without suffering complete failure",
+        "extract": "In the fields of engineering and construction, resilience is the ability to absorb or avoid damage without suffering complete failure and is an objective of design, maintenance and restoration for buildings and infrastructure, as well as communities. A more comprehensive definition is that it is the ability to respond, absorb, and adapt to, as well as recover in a disruptive event. A resilient structure/system/community is expected to be able to resist to an extreme event with minimal damages and functionality disruptions during the event; after the event, it should be able to rapidly recovery its functionality similar to or even better than the pre-event level.\nThe concept of resilience originated from engineering and then gradually applied to other fields. It is related to that of vulnerability. Both terms are specific to the event perturbation, meaning that a system/infrastructure/community may be more vulnerable or less resilient to one event than another one. However, they are not the same. One obvious difference is that vulnerability focuses on the evaluation of system susceptibility in the pre-event phase; resilience emphasizes the dynamic features in the pre-event, during-event, and post-event phases.\nResilience is a multi-facet property, covering four dimensions: technical, organization, social and economic. Therefore, using one metric may not be representative to describe and quantify resilience. In engineering, resilience is characterized by four Rs: robustness, redundancy, resourcefulness, and rapidity. Current research studies have developed various ways to quantify resilience from multiple aspects, such as functionality- and socioeconomic- related aspects.\nThe built environment need resilience to existing and emerging threats such as severe wind storms or earthquakes and creating robustness and redundancy in building design. New implications of changing conditions on the efficiency of different approaches to design and planning can be addressed in the following term.\nEngineering resilience has inspired other fields and influenced the way how they interpret resilience, e.g. supply chain resilience.",
+        "revisionId": 1380195322,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Infrastructure_Resilience",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Resilience_(engineering_and_construction)"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 359
+      }
+    },
     "concept-innovation-systems": {
       "conceptId": "concept-innovation-systems",
       "summary": "The concept of the innovation system stresses that the flow of technology and information among people, enterprises and institutions is key to innovation. An innovation system comprises the interactions between the actors needed to turn an idea into a process, product or service on the market.",
@@ -4304,6 +4429,32 @@
         "row": 137
       }
     },
+    "concept-interdependent-systems": {
+      "conceptId": "concept-interdependent-systems",
+      "summary": "The study of interdependent networks is a subfield of network science concerned with phenomena caused by interactions between complex networks. Of the many possible interactions, dependency describes the case in which nodes in one network require support from nodes in another.",
+      "wikipedia": {
+        "title": "Interdependent networks",
+        "url": "https://en.wikipedia.org/wiki/Interdependent_networks",
+        "description": "Subfield of network science",
+        "extract": "The study of interdependent networks is a subfield of network science dealing with phenomena caused by the interactions between complex networks. Though there may be a wide variety of interactions between networks, dependency focuses on the scenario in which the nodes in one network require support from nodes in another network.",
+        "revisionId": 1314300091,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Interdependent_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Interdependent_networks"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 361
+      }
+    },
     "concept-intermittency": {
       "conceptId": "concept-intermittency",
       "summary": "Intermittency is the irregular alternation of apparently periodic and chaotic phases of a dynamical system, or between different kinds of chaos. Experimentally it appears as long, nearly periodic stretches interrupted by bursts of chaos that become more frequent as a control parameter changes, until the system is fully chaotic — the intermittency route to chaos. Pomeau and Manneville described three types, tied to different kinds of bifurcation.",
@@ -4325,6 +4476,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 84
+      }
+    },
+    "concept-internet-of-things": {
+      "conceptId": "concept-internet-of-things",
+      "summary": "The Internet of things describes physical objects embedded with sensors, processing ability and software that connect and exchange data with other devices and systems over the Internet or other networks. It spans electronics, communication and computer engineering. The name has been called a misnomer, since most devices need only be connected to a network and be individually addressable, not to the public Internet. The field grew from the convergence of ubiquitous computing, sensors, embedded systems and machine learning.",
+      "wikipedia": {
+        "title": "Internet of things",
+        "url": "https://en.wikipedia.org/wiki/Internet_of_things",
+        "description": "Internet-like structure connecting everyday physical objects",
+        "extract": "Internet of things (IoT) describes physical objects that are embedded with sensors, processing ability, software, and other technologies that connect and exchange data with other devices and systems over the Internet or other communication networks. The field of IoT encompasses electronics, communication, and computer science engineering. \"Internet of things\" has been considered a misnomer because most devices do not need to be connected to the public Internet; they only need to be connected to a network and be individually addressable.\nThe field has evolved due to the convergence of multiple technologies, including ubiquitous computing, sensors, embedded systems, and machine learning. Traditional fields of embedded systems, wireless sensor networks, control systems, and automation independently and collectively enable the Internet of things.\nWhile in the consumer market, IoT technology is most commonly known as smart home products—including devices and appliances like thermostats and smart speakers—the technology's largest applications are in the business and industrial sectors. Commercial asset tracking and fleet management represent the largest single application of IoT, accounting for 22% of the total market, driven by the need to monitor mobile assets like vehicles and shipping containers. The largest asset tracking sub-segments in transport & logistics are trailer and intermodal container tracking, reaching 5.8 million and 5.3 million active devices globally at the end of 2024 respectively. Other major applications include industrial monitoring, smart metering in utilities, and connected healthcare.\nThere are a number of concerns about the risks in the growth of IoT technologies and products, especially in the areas of privacy and security, and consequently there have been industry and government moves to address these concerns adequately and minimize safety risks, including the development and implementation of international and local standards, guidelines, and regulatory frameworks. Due to their interconnected nature, IoT devices are vulnerable to security breaches and privacy concerns. At the same time, the way these devices communicate wirelessly creates regulatory ambiguities, complicating jurisdictional boundaries of the data transfer.",
+        "revisionId": 1391269213,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Kevin Ashton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 365
       }
     },
     "concept-intervention-theory": {
@@ -7201,6 +7375,27 @@
         "row": 344
       }
     },
+    "concept-smart-grid": {
+      "conceptId": "concept-smart-grid",
+      "summary": "The smart grid enhances the 20th-century electrical grid with two-way communication and distributed \"intelligent\" devices, so that two-way flows of electricity and information can improve the delivery network. Research focuses on three of its systems — infrastructure, management and protection — and electronic power conditioning and the control of electricity production and distribution are important aspects of it.",
+      "wikipedia": {
+        "title": "Smart grid",
+        "url": "https://en.wikipedia.org/wiki/Smart_grid",
+        "description": "Type of electrical grid",
+        "extract": "The smart grid is an enhancement of the 20th century electrical grid, using two-way communications and distributed so-called intelligent devices. Two-way flows of electricity and information could improve the delivery network. Research is mainly focused on three systems of a smart grid: the infrastructure system, the management system, and the protection system. Electronic power conditioning and control of the production and distribution of electricity are important aspects of the smart grid.\nThe smart grid represents the full suite of current and proposed responses to the challenges of electricity supply. Numerous contributions to the overall improvement of energy infrastructure efficiency are anticipated from the deployment of smart grid technology, in particular including demand-side management. The improved flexibility of the smart grid permits greater penetration of highly variable renewable energy sources, such as solar power and wind power, even without the addition of energy storage. Smart grids could also monitor/control residential devices that are noncritical during periods of peak power consumption, and return their function during nonpeak hours.\nA smart grid includes a variety of operation and energy measures:\nConcerns with smart grid technology mostly focus on smart meters, items enabled by them, and general security issues. Roll-out of smart grid technology also implies a fundamental re-engineering of the electricity services industry, although typical usage of the term is focused on the technical infrastructure.\nSmart grid policy is organized in Europe as Smart Grid European Technology Platform. Policy in the United States is described in Title 42 of the United States Code.\nSmart grids are not to be confused with sector coupled smart energy systems, as smart grids primarily refers to the power sector, while smart energy systems use an integrated holistic focus which also includes other sectors of the energy system with the intent to create synergies between them.",
+        "revisionId": 1391335494,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 362
+      }
+    },
     "concept-social-capital": {
       "conceptId": "concept-social-capital",
       "summary": "Social capital is a concept in sociology and economics for the networks of relationships that help individuals and groups achieve their goals. It involves the effective functioning of social groups through interpersonal relationships, a shared sense of identity and understanding, shared norms and values, trust, cooperation and reciprocity, and it has been used to explain business performance, strategic alliances and the production of public goods by communities.",
@@ -7979,6 +8174,53 @@
         "row": 249
       }
     },
+    "concept-system-of-systems": {
+      "conceptId": "concept-system-of-systems",
+      "summary": "A system of systems is a collection of task-oriented or dedicated systems that pool their resources and capabilities to create a new, more complex system offering more functionality and performance than the sum of its constituents. It is a critical research discipline, system of systems engineering, whose frames of reference, quantitative analysis, tools and design methods are still incomplete.",
+      "wikipedia": {
+        "title": "System of systems",
+        "url": "https://en.wikipedia.org/wiki/System_of_systems",
+        "description": "Collection of co-operating systems",
+        "extract": "The term system of systems refers to a collection of task-oriented or dedicated systems that pool their resources and capabilities together to create a new, more complex system which offers more functionality and performance than simply the sum of the constituent systems. Currently, systems of systems is a critical research discipline for which frames of reference, thought processes, quantitative analysis, tools, and design methods are incomplete. referred to system of systems engineering.",
+        "revisionId": 1389051129,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 364
+      }
+    },
+    "concept-system-robustness": {
+      "conceptId": "concept-system-robustness",
+      "summary": "Robustness, applied to a system, is its ability to tolerate perturbations that might affect its functioning — \"the ability of a system to resist change without adapting its initial stable configuration\". When the probability distributions of uncertain parameters are known, the probability of instability can be estimated, leading to the concept of stochastic robustness. \"Robustness in the small\" refers to perturbations of small magnitude.",
+      "wikipedia": {
+        "title": "Robustness",
+        "url": "https://en.wikipedia.org/wiki/Robustness",
+        "description": "Ability of a system to resist change without adapting its initial stable configuration",
+        "extract": "Robustness is the property of being strong and healthy in constitution. When it is transposed into a system, it refers to the ability of tolerating perturbations that might affect the system's functional body. In the same line robustness can be defined as \"the ability of a system to resist change without adapting its initial stable configuration\". If the probability distributions of uncertain parameters are known, the probability of instability can be estimated, leading to the concept of stochastic robustness.\n\"Robustness in the small\" refers to situations wherein perturbations are small in magnitude, which considers that the \"small\" magnitude hypothesis can be difficult to verify because \"small\" or \"large\" depends on the specific problem. Conversely, \"Robustness in the large problem\" refers to situations wherein no assumptions can be made about the magnitude of perturbations, which can either be small or large. It has been discussed that robustness has two dimensions: resistance and avoidance.",
+        "revisionId": 1351593737,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/System_Robustness",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Robustness"
+      },
+      "diagram": "attractor",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 360
+      }
+    },
     "concept-systems-biology": {
       "conceptId": "concept-systems-biology",
       "summary": "Systems biology is the computational and mathematical analysis and modelling of complex biological systems. It is an interdisciplinary field that studies the complex interactions within biological systems with a holistic rather than a reductionist approach, bringing together chemists, biologists, mathematicians, physicists and engineers to combine quantitative molecular measurements with mathematical models of living systems.",
@@ -8659,6 +8901,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 280
+      }
+    },
+    "concept-water-systems": {
+      "conceptId": "concept-water-systems",
+      "summary": "A water supply network, or water supply system, is a system of engineered hydrologic and hydraulic components that provides a water supply. Such networks are often run by the public utilities of the water industry.",
+      "wikipedia": {
+        "title": "Water supply network",
+        "url": "https://en.wikipedia.org/wiki/Water_supply_network",
+        "description": "System of engineered hydrologic and hydraulic components providing water",
+        "extract": "A water supply network or water supply system is a system of engineered hydrologic and hydraulic components that provide water supply. A water supply system typically includes the following:\nWater supply networks are often run by public utilities of the water industry.",
+        "revisionId": 1381084056,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Water_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Water_supply_network"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 357
       }
     },
     "concept-watts-strogatz-model": {
@@ -11761,6 +12029,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 76
+      }
+    },
+    "Kevin Ashton": {
+      "name": "Kevin Ashton",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Kevin Ashton",
+        "url": "https://en.wikipedia.org/wiki/Kevin_Ashton",
+        "description": "British technology pioneer"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 388
       }
     },
     "Konstantin Mereschkowski": {

@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 353,
+  "conceptsWithContent": 364,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -129,6 +129,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Collective_intelligence"
     },
     {
+      "concept": "Communications Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Communications_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Telecommunications_network"
+    },
+    {
       "concept": "Community Detection",
       "originalUrl": "https://en.wikipedia.org/wiki/Community_Detection",
       "originalStatus": "missing",
@@ -204,6 +211,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Coupled_map_lattice"
+    },
+    {
+      "concept": "Critical Infrastructure",
+      "originalUrl": "https://en.wikipedia.org/wiki/Critical_Infrastructure",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_infrastructure"
     },
     {
       "concept": "Critical Phenomena",
@@ -295,6 +309,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Energy Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Energy_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Energy_system"
     },
     {
       "concept": "Epidemic Spreading",
@@ -430,11 +451,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Infrastructure"
     },
     {
+      "concept": "Infrastructure Resilience",
+      "originalUrl": "https://en.wikipedia.org/wiki/Infrastructure_Resilience",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Resilience_(engineering_and_construction)"
+    },
+    {
       "concept": "Innovation Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Innovation_Systems",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Innovation_system"
+    },
+    {
+      "concept": "Interdependent Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Interdependent_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Interdependent_networks"
     },
     {
       "concept": "Intervention Theory",
@@ -724,6 +759,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Supply_chain"
     },
     {
+      "concept": "System Robustness",
+      "originalUrl": "https://en.wikipedia.org/wiki/System_Robustness",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Robustness"
+    },
+    {
       "concept": "Temporal Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Temporal_Networks",
       "originalStatus": "missing",
@@ -766,6 +808,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Viable_system_model"
     },
     {
+      "concept": "Water Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Water_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Water_supply_network"
+    },
+    {
       "concept": "Weak Emergence",
       "originalUrl": "https://en.wikipedia.org/wiki/Weak_Emergence",
       "originalStatus": "missing",
@@ -787,7 +836,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 386,
+  "peopleWithLinks": 387,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -859,7 +908,7 @@
       "domain": "Infrastructure Complexity",
       "order": 12,
       "concepts": 15,
-      "withContent": 1
+      "withContent": 12
     },
     {
       "domain": "Environmental Complexity",

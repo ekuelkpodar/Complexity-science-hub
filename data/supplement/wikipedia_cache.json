@@ -1556,6 +1556,10 @@
       "url": "https://en.wikipedia.org/wiki/Telecommunications_network",
       "fetched": "2026-12-16"
     },
+    "Communications Networks": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Community Detection": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -1900,6 +1904,16 @@
       "url": "https://en.wikipedia.org/wiki/Coupled_map_lattice",
       "fetched": "2026-12-16"
     },
+    "Coupling (physics)": {
+      "status": "ok",
+      "title": "Coupling (physics)",
+      "pageId": 950012,
+      "revisionId": 1342098332,
+      "description": "Two systems are coupled if they are interacting with each other",
+      "extract": "In physics, coupling is when two objects are interacting with each other, that is they are not independent. In classical mechanics, coupling is a connection between two oscillating systems, such as pendulums connected by a spring. The connection affects the oscillatory pattern of both objects. In particle physics, two particles are coupled if they are connected by one of the four fundamental forces.",
+      "url": "https://en.wikipedia.org/wiki/Coupling_(physics)",
+      "fetched": "2026-12-16"
+    },
     "Craig Reynolds (computer graphics)": {
       "status": "ok",
       "title": "Craig Reynolds (computer graphics)",
@@ -1930,8 +1944,32 @@
       "url": "https://en.wikipedia.org/wiki/Cristina_Bicchieri",
       "fetched": "2026-12-16"
     },
+    "Critical Infrastructure": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Critical Phenomena": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Critical infrastructure": {
+      "status": "ok",
+      "title": "Critical infrastructure",
+      "pageId": 521286,
+      "revisionId": 1386689803,
+      "description": "Infrastructure important to national security",
+      "extract": "Critical infrastructure, or critical national infrastructure (CNI) in the UK, describes infrastructure considered essential by governments for the functioning of a society and economy and deserving of special protection for national security. Critical infrastructure has traditionally been viewed as under the scope of government due to its strategic importance, yet there is an observable trend towards its privatization, raising discussions about how the private sector can contribute to these essential services. It is important to distinct between critical maritime infrastructure (CMI) and critical terrestrial infrastructure (CTI) because CMI reflects the maritime dimension of critical infrastructure while CTI reflects the land-based dimension.",
+      "url": "https://en.wikipedia.org/wiki/Critical_infrastructure",
+      "fetched": "2026-12-16"
+    },
+    "Critical infrastructure protection": {
+      "status": "redirect",
+      "title": "U.S. critical infrastructure protection",
+      "pageId": 3698136,
+      "revisionId": 1389466122,
+      "description": "National security institution",
+      "extract": "In the U.S., critical infrastructure protection (CIP) is a concept that relates to the preparedness and response to serious incidents that involve the critical infrastructure of a region or the nation. The American Presidential directive PDD-63 of May 1998 set up a national program of \"Critical Infrastructure Protection\". In 2014 the NIST Cybersecurity Framework was published after further presidential directives.",
+      "url": "https://en.wikipedia.org/wiki/U.S._critical_infrastructure_protection",
       "fetched": "2026-12-16"
     },
     "Critical phenomena": {
@@ -2022,6 +2060,16 @@
       "description": "Evolutionary theory of social change",
       "extract": "Cultural evolution is an evolutionary theory of social change. It follows from the definition of culture as the \"information capable of affecting individuals' behavior that they acquire from other members of their species through teaching, imitation and other forms of social transmission\". Cultural evolution is the change of this information over time. This theoretical framework uses concepts like cultural variants, transmission mechanisms, and selective pressures to model how ideas, behaviors, and technologies spread and change over time, enabling rapid adaptation beyond purely genetic means.\nAnthropologists originally developed the idea of cultural evolution, historically also known as sociocultural evolution, in the 19th century, stemming from Charles Darwin's research on evolution. Today, cultural evolution has become the basis for a growing field of scientific research in the social sciences, including anthropology, economics, psychology, and organizational studies. Previously, theorists believed that social change resulted from biological adaptations. However, anthropologists now commonly accept that social changes arise from a combination of social, environmental, and biological influences, as viewed from a nature vs nurture framework.\nJoseph Henrich credits cultural evolution with vast and sweeping influence:\nThere have been a number of different approaches to the study of cultural evolution, including dual inheritance theory, sociocultural evolution, memetics, and other variants on cultural selection theory. The approaches differ not just in the history of their development and discipline of origin but in how they conceptualize the process of cultural evolution and the assumptions, theories, and methods that they apply to its study. There has been a convergence of the cluster of related theories towards seeing cultural evolution as a unified discipline in its own right. The evolutionary origins of human cultural evolution remain debated, including when cumulative forms of culture first emerged in the hominin lineage and how early archaeological evidence should be interpreted. The evolution of the human capacity for cultural evolution is therefore a distinct research question that can be investigated through archaeology together with comparative approaches to humans and other primates.",
       "url": "https://en.wikipedia.org/wiki/Cultural_evolution",
+      "fetched": "2026-12-16"
+    },
+    "Cyber-physical system": {
+      "status": "ok",
+      "title": "Cyber-physical system",
+      "pageId": 17787148,
+      "revisionId": 1390353555,
+      "description": "Computer system",
+      "extract": "Cyber-physical systems (CPS) are mechanisms controlled and monitored by computer algorithms, tightly integrated with the internet and its users. In cyber-physical systems, physical and software components are deeply intertwined, able to operate on different spatial and temporal scales, exhibit multiple and distinct behavioral modalities, and interact with each other in ways that change with context.\nCPS involves transdisciplinary approaches, merging theory of cybernetics, mechatronics, design and process science. The process control is often referred to as embedded systems. In embedded systems, the emphasis tends to be more on the computational elements, and less on an intense link between the computational and physical elements. CPS is also similar to the Internet of Things (IoT), sharing the same basic architecture; nevertheless, CPS presents a higher combination and coordination between physical and computational elements.\nExamples of CPS include smart grid, autonomous automobile systems, medical monitoring, industrial control systems, robotics systems, recycling and automatic pilot avionics. Precursors of cyber-physical systems can be found in areas as diverse as aerospace, automotive, chemical processes, civil infrastructure, energy, healthcare, manufacturing, transportation, entertainment, and consumer appliances.",
+      "url": "https://en.wikipedia.org/wiki/Cyber-physical_system",
       "fetched": "2026-12-16"
     },
     "Cybernetics": {
@@ -2394,6 +2442,16 @@
       "description": "Graph with oriented edges",
       "extract": "In mathematics, and more specifically in graph theory, a directed graph (or digraph) is a graph that is made up of a set of vertices connected by directed edges, often called arcs.",
       "url": "https://en.wikipedia.org/wiki/Directed_graph",
+      "fetched": "2026-12-16"
+    },
+    "Disaster recovery": {
+      "status": "disambiguation",
+      "title": "Disaster recovery",
+      "pageId": 78091402,
+      "revisionId": 1286358618,
+      "description": "Topics referred to by the same term",
+      "extract": "Disaster recovery may refer to:",
+      "url": "https://en.wikipedia.org/wiki/Disaster_recovery",
       "fetched": "2026-12-16"
     },
     "Distributed Cognition": {
@@ -2790,6 +2848,30 @@
     },
     "Emergence Theory": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Energy Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Energy system": {
+      "status": "ok",
+      "title": "Energy system",
+      "pageId": 52058583,
+      "revisionId": 1389528770,
+      "description": "All components related to production, conversion, delivery, and use of energy",
+      "extract": "An energy system is a system primarily designed to supply energy-services to end-users. The intent behind energy systems is to minimise energy losses to a negligible level, as well as to ensure the efficient use of energy. The IPCC Fifth Assessment Report defines an energy system as \"all components related to the production, conversion, delivery, and use of energy\".\nThe first two definitions allow for demand-side measures, including daylighting, retrofitted building insulation, and passive solar building design, as well as socio-economic factors, such as aspects of energy demand management and remote work, while the third does not. Neither does the third account for the informal economy in traditional biomass that is significant in many developing countries.\nThe analysis of energy systems thus spans the disciplines of engineering and economics. Merging ideas from both areas to form a coherent description, particularly where macroeconomic dynamics are involved, is challenging.\nThe concept of an energy system is evolving as new regulations, technologies, and practices enter into service – for example, emissions trading, the development of smart grids, and the greater use of energy demand management, respectively.",
+      "url": "https://en.wikipedia.org/wiki/Energy_system",
+      "fetched": "2026-12-16"
+    },
+    "Energy systems": {
+      "status": "disambiguation",
+      "title": "Energy system (disambiguation)",
+      "pageId": 44622862,
+      "revisionId": 979915108,
+      "description": "Topics referred to by the same term",
+      "extract": "Energy system may refer to:",
+      "url": "https://en.wikipedia.org/wiki/Energy_system_(disambiguation)",
       "fetched": "2026-12-16"
     },
     "Entropy": {
@@ -3870,6 +3952,10 @@
       "url": "https://en.wikipedia.org/wiki/Heinz_von_Foerster",
       "fetched": "2026-12-16"
     },
+    "Helen Gill": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Henri Poincaré": {
       "status": "ok",
       "title": "Henri Poincaré",
@@ -4358,6 +4444,14 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Infrastructure Resilience": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Infrastructure resilience": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Ingo Rechenberg": {
       "status": "ok",
       "title": "Ingo Rechenberg",
@@ -4446,6 +4540,20 @@
       "url": "https://en.wikipedia.org/wiki/Interactome",
       "fetched": "2026-12-16"
     },
+    "Interdependence": {
+      "status": "redirect",
+      "title": "Systems theory",
+      "pageId": 29238,
+      "revisionId": 1391536122,
+      "description": "Interdisciplinary study of systems",
+      "extract": "Systems theory is the transdisciplinary study of systems, i.e., cohesive groups of interrelated, interdependent components that can be natural or artificial. Every system has causal boundaries, is influenced by its context, defined by its structure, function and role, and expressed through its relations with other systems. A system is \"more than the sum of its parts\" when it expresses synergy or emergent behavior.\nChanging one component of a system may affect other components or the whole system. It may be possible to predict these changes in patterns of behavior. For systems that learn and adapt, the growth and the degree of adaptation depend upon how well the system is engaged with its environment and other contexts influencing its organization. Some systems support other systems, maintaining the other system to prevent failure. The goals of systems theory are to model a system's dynamics, constraints, conditions, and relations; and to elucidate principles (such as purpose, measure, methods, tools) that can be discerned and applied to other systems at every level of nesting, and in a wide range of fields for achieving optimized equifinality.\nGeneral systems theory is about developing broadly applicable concepts and principles, as opposed to concepts and principles specific to one domain of knowledge. It distinguishes dynamic or active systems from static or passive systems. Active systems are activity structures or components that interact in behaviours and processes or interrelate through formal contextual boundary conditions (attractors). Passive systems are structures and components that are being processed. For example, a computer program is passive when it is a file stored on the hard drive and active when it runs in memory. The field is related to systems thinking, machine logic, and systems engineering.",
+      "url": "https://en.wikipedia.org/wiki/Systems_theory",
+      "fetched": "2026-12-16"
+    },
+    "Interdependent Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Interdependent networks": {
       "status": "ok",
       "title": "Interdependent networks",
@@ -4494,6 +4602,16 @@
       "description": null,
       "extract": "World Wide Web topology is distinct from Internet topology. While the former focuses on how web pages are interconnected through hyperlinks, the latter refers to the layout of network infrastructure like routers, ISPs, and backbone connections.\nThe Jellyfish model of the World Wide Web topology represents the web as a core of highly connected nodes (web pages) surrounded by layers of less connected nodes. The Bow Tie model, on the other hand, divides the web into distinct zones: a strongly connected core, an 'IN' group leading into the core, an 'OUT' group leading out, and disconnected components. This model emphasizes the flow of hyperlinks between different parts of the web..",
       "url": "https://en.wikipedia.org/wiki/Topology_of_the_World_Wide_Web",
+      "fetched": "2026-12-16"
+    },
+    "Internet of things": {
+      "status": "ok",
+      "title": "Internet of things",
+      "pageId": 12057519,
+      "revisionId": 1391269213,
+      "description": "Internet-like structure connecting everyday physical objects",
+      "extract": "Internet of things (IoT) describes physical objects that are embedded with sensors, processing ability, software, and other technologies that connect and exchange data with other devices and systems over the Internet or other communication networks. The field of IoT encompasses electronics, communication, and computer science engineering. \"Internet of things\" has been considered a misnomer because most devices do not need to be connected to the public Internet; they only need to be connected to a network and be individually addressable.\nThe field has evolved due to the convergence of multiple technologies, including ubiquitous computing, sensors, embedded systems, and machine learning. Traditional fields of embedded systems, wireless sensor networks, control systems, and automation independently and collectively enable the Internet of things.\nWhile in the consumer market, IoT technology is most commonly known as smart home products—including devices and appliances like thermostats and smart speakers—the technology's largest applications are in the business and industrial sectors. Commercial asset tracking and fleet management represent the largest single application of IoT, accounting for 22% of the total market, driven by the need to monitor mobile assets like vehicles and shipping containers. The largest asset tracking sub-segments in transport & logistics are trailer and intermodal container tracking, reaching 5.8 million and 5.3 million active devices globally at the end of 2024 respectively. Other major applications include industrial monitoring, smart metering in utilities, and connected healthcare.\nThere are a number of concerns about the risks in the growth of IoT technologies and products, especially in the areas of privacy and security, and consequently there have been industry and government moves to address these concerns adequately and minimize safety risks, including the development and implementation of international and local standards, guidelines, and regulatory frameworks. Due to their interconnected nature, IoT devices are vulnerable to security breaches and privacy concerns. At the same time, the way these devices communicate wirelessly creates regulatory ambiguities, complicating jurisdictional boundaries of the data transfer.",
+      "url": "https://en.wikipedia.org/wiki/Internet_of_things",
       "fetched": "2026-12-16"
     },
     "Internet topology": {
@@ -5090,6 +5208,16 @@
       "description": "Artificial intelligence researcher, author",
       "extract": "Kenneth Owen Stanley is an artificial intelligence researcher, author, and former professor of computer science at the University of Central Florida known for creating the Neuroevolution of augmenting topologies (NEAT) algorithm. He coauthored Why Greatness Cannot Be Planned: The Myth of the Objective with Joel Lehman which argues for the existence of the \"objective paradox\", a paradox which states that \"soon as you create an objective, you ruin your ability to reach it\". While a professor at the University of Central Florida, he was the director of the Evolutionary Complexity Research Group (EPlex) which led the development of Galactic Arms Race. He also developed the HyperNEAT, CPPNs, and novelty search algorithms. He also co-founded Geometric Intelligence, an AI research firm, in 2015.",
       "url": "https://en.wikipedia.org/wiki/Kenneth_Stanley",
+      "fetched": "2026-12-16"
+    },
+    "Kevin Ashton": {
+      "status": "ok",
+      "title": "Kevin Ashton",
+      "pageId": 3791927,
+      "revisionId": 1385638789,
+      "description": "British technology pioneer",
+      "extract": "Kevin Ashton (born 1968) is a British technology pioneer who cofounded the Auto-ID Center at the Massachusetts Institute of Technology (MIT), which created a global standard system for RFID and other sensors. He is known for coining the term \"the Internet of Things\" to describe a system where the Internet is connected to the physical world via ubiquitous sensors.",
+      "url": "https://en.wikipedia.org/wiki/Kevin_Ashton",
       "fetched": "2026-12-16"
     },
     "Keystone species": {
@@ -5788,6 +5916,10 @@
       "description": "British physicist",
       "extract": "Mark Newman FRS is a British physicist and Anatol Rapoport Distinguished University Professor of Physics at the University of Michigan, as well as an external faculty member of the Santa Fe Institute. He is known for his fundamental contributions to the fields of complex systems and complex networks, for which he was awarded the APS Kadanoff Prize in 2024 and the SIAM John von Neumann Prize in 2026.",
       "url": "https://en.wikipedia.org/wiki/Mark_Newman",
+      "fetched": "2026-12-16"
+    },
+    "Mark W. Maier": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Market (economics)": {
@@ -7326,6 +7458,26 @@
       "url": "https://en.wikipedia.org/wiki/Renaud_Lambiotte",
       "fetched": "2026-12-16"
     },
+    "Resilience (engineering and construction)": {
+      "status": "ok",
+      "title": "Resilience (engineering and construction)",
+      "pageId": 40050529,
+      "revisionId": 1380195322,
+      "description": "Infrastructure design able to absorb damage without suffering complete failure",
+      "extract": "In the fields of engineering and construction, resilience is the ability to absorb or avoid damage without suffering complete failure and is an objective of design, maintenance and restoration for buildings and infrastructure, as well as communities. A more comprehensive definition is that it is the ability to respond, absorb, and adapt to, as well as recover in a disruptive event. A resilient structure/system/community is expected to be able to resist to an extreme event with minimal damages and functionality disruptions during the event; after the event, it should be able to rapidly recovery its functionality similar to or even better than the pre-event level.\nThe concept of resilience originated from engineering and then gradually applied to other fields. It is related to that of vulnerability. Both terms are specific to the event perturbation, meaning that a system/infrastructure/community may be more vulnerable or less resilient to one event than another one. However, they are not the same. One obvious difference is that vulnerability focuses on the evaluation of system susceptibility in the pre-event phase; resilience emphasizes the dynamic features in the pre-event, during-event, and post-event phases.\nResilience is a multi-facet property, covering four dimensions: technical, organization, social and economic. Therefore, using one metric may not be representative to describe and quantify resilience. In engineering, resilience is characterized by four Rs: robustness, redundancy, resourcefulness, and rapidity. Current research studies have developed various ways to quantify resilience from multiple aspects, such as functionality- and socioeconomic- related aspects.\nThe built environment need resilience to existing and emerging threats such as severe wind storms or earthquakes and creating robustness and redundancy in building design. New implications of changing conditions on the efficiency of different approaches to design and planning can be addressed in the following term.\nEngineering resilience has inspired other fields and influenced the way how they interpret resilience, e.g. supply chain resilience.",
+      "url": "https://en.wikipedia.org/wiki/Resilience_(engineering_and_construction)",
+      "fetched": "2026-12-16"
+    },
+    "Resilience engineering": {
+      "status": "ok",
+      "title": "Resilience engineering",
+      "pageId": 71775593,
+      "revisionId": 1381104216,
+      "description": "Subfield of safety science research",
+      "extract": "Resilience engineering is a subfield of safety science research that focuses on understanding how complex adaptive systems cope when encountering a surprise. The term resilience in this context refers to the capabilities that a system must possess in order to deal effectively with unanticipated events. Resilience engineering examines how systems build, sustain, degrade, and lose these capabilities.\nResilience engineering researchers have studied multiple safety-critical domains, including aviation, anesthesia, fire safety, space mission control, military operations, power plants, air traffic control, rail engineering, health care, and emergency response to both natural and industrial disasters. Resilience engineering researchers have also studied the non-safety-critical domain of software operations.\nWhereas other approaches to safety (e.g., behavior-based safety, probabilistic risk assessment) focus on designing controls to prevent or mitigate specific known hazards (e.g., hazard analysis), or on assuring that a particular system is safe (e.g., safety cases), resilience engineering looks at a more general capability of systems to deal with hazards that were not previously known before they were encountered.\nIn particular, resilience engineering researchers study how people are able to cope effectively with complexity to ensure safe system operation, especially when they are experiencing time pressure. Under the resilience engineering paradigm, accidents are not attributable to human error. Instead, the assumption is that humans working in a system are always faced with goal conflicts and limited resources, requiring them to constantly make trade-offs while under time pressure. When failures happen, they are understood as being due to the system temporarily being unable to cope with complexity. Hence, resilience engineering is related to other perspectives in safety that have reassessed the nature of human error, such as the \"new look\", the \"new view\", \"safety differently\", and Safety-II.\nResilience engineering researchers ask questions such as:\nBecause incidents often involve unforeseen challenges, resilience engineering researchers often use incident analysis as a research method.",
+      "url": "https://en.wikipedia.org/wiki/Resilience_engineering",
+      "fetched": "2026-12-16"
+    },
     "Ricardo Hausmann": {
       "status": "ok",
       "title": "Ricardo Hausmann",
@@ -7536,6 +7688,26 @@
       "description": "American economist and author (born 1959)",
       "extract": "Robin Dale Hanson (born August 28, 1959) is an American economist and author. He is an associate professor of economics at George Mason University and a former research associate at the Future of Humanity Institute of Oxford University. Hanson is known for his work on idea futures and markets, and he was involved in the creation of the Foresight Institute's Foresight Exchange and DARPA's FutureMAP project. He invented market scoring rules like LMSR (Logarithmic Market Scoring Rule) used by prediction markets such as Consensus Point (where Hanson was Chief Scientist), and has conducted research on signalling. He also proposed the Great Filter hypothesis.",
       "url": "https://en.wikipedia.org/wiki/Robin_Hanson",
+      "fetched": "2026-12-16"
+    },
+    "Robustness": {
+      "status": "ok",
+      "title": "Robustness",
+      "pageId": 926849,
+      "revisionId": 1351593737,
+      "description": "Ability of a system to resist change without adapting its initial stable configuration",
+      "extract": "Robustness is the property of being strong and healthy in constitution. When it is transposed into a system, it refers to the ability of tolerating perturbations that might affect the system's functional body. In the same line robustness can be defined as \"the ability of a system to resist change without adapting its initial stable configuration\". If the probability distributions of uncertain parameters are known, the probability of instability can be estimated, leading to the concept of stochastic robustness.\n\"Robustness in the small\" refers to situations wherein perturbations are small in magnitude, which considers that the \"small\" magnitude hypothesis can be difficult to verify because \"small\" or \"large\" depends on the specific problem. Conversely, \"Robustness in the large problem\" refers to situations wherein no assumptions can be made about the magnitude of perturbations, which can either be small or large. It has been discussed that robustness has two dimensions: resistance and avoidance.",
+      "url": "https://en.wikipedia.org/wiki/Robustness",
+      "fetched": "2026-12-16"
+    },
+    "Robustness (computer science)": {
+      "status": "ok",
+      "title": "Robustness (computer science)",
+      "pageId": 27206541,
+      "revisionId": 1358346510,
+      "description": "Ability of a computer system to cope with errors during execution",
+      "extract": "In computer science, robustness is the ability of a computer system to cope with errors during execution and cope with erroneous input. Robustness can encompass many areas of computer science, such as robust programming, robust machine learning, and Robust Security Network. Formal techniques, such as fuzz testing, are essential to showing robustness since this type of testing involves invalid or unexpected inputs. Alternatively, deliberate fault injection can be used to test robustness. Various commercial products perform robustness testing of software analysis.",
+      "url": "https://en.wikipedia.org/wiki/Robustness_(computer_science)",
       "fetched": "2026-12-16"
     },
     "Roger Wolcott Sperry": {
@@ -7842,6 +8014,10 @@
       "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
       "fetched": "2026-12-16"
     },
+    "Sergey Buldyrev": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Seth Lloyd": {
       "status": "ok",
       "title": "Seth Lloyd",
@@ -7988,6 +8164,16 @@
       "description": "City using integrated information and communication technology",
       "extract": "A smart city is an urban model that leverages technology, human capital, and governance to improve sustainability, efficiency, and social inclusion, which are considered goals for cities of the future. Smart cities use digital technology to collect data and operate services. Data is collected from citizens, devices, buildings, or cameras. Smart city applications are diverse and include, but are not limited to, traffic and transportation systems, power plants, utilities, urban forestry, water supply networks, waste disposal, criminal investigations, information systems, schools, libraries, hospitals, and other community services. The foundation of a smart city is built on the integration of people, technology, and processes, which connect and interact across sectors such as healthcare, transportation, education, infrastructure, etc. Smart cities are characterized by the ways in which their local governments monitor, analyze, plan, and govern the city. In a smart city, data sharing extends to businesses, citizens, and other third parties who can derive benefit from using that data. The three largest sources of spending associated with smart cities as of 2022 were visual surveillance, public transit, and outdoor lighting.\nSmart cities integrate Information and Communication Technologies (ICT), and devices connected to the Internet of things (IOT) network to optimize city services and connect to citizens. ICT can enhance the quality, performance, and interactivity of urban services, reduce costs and resource consumption, and to increase contact between citizens and government. Smart city applications manage urban flows and allow for real-time responses. A smart city may be more prepared to respond to challenges than one with a conventional \"transactional\" relationship with its citizens. Yet, the term is open to many interpretations. Many cities have already adopted some sort of smart city technology.\nSmart city initiatives have been criticized as driven by corporations, poorly adapted to residents' needs, as largely unsuccessful, and as a move toward totalitarian surveillance.",
       "url": "https://en.wikipedia.org/wiki/Smart_city",
+      "fetched": "2026-12-16"
+    },
+    "Smart grid": {
+      "status": "ok",
+      "title": "Smart grid",
+      "pageId": 13201685,
+      "revisionId": 1391335494,
+      "description": "Type of electrical grid",
+      "extract": "The smart grid is an enhancement of the 20th century electrical grid, using two-way communications and distributed so-called intelligent devices. Two-way flows of electricity and information could improve the delivery network. Research is mainly focused on three systems of a smart grid: the infrastructure system, the management system, and the protection system. Electronic power conditioning and control of the production and distribution of electricity are important aspects of the smart grid.\nThe smart grid represents the full suite of current and proposed responses to the challenges of electricity supply. Numerous contributions to the overall improvement of energy infrastructure efficiency are anticipated from the deployment of smart grid technology, in particular including demand-side management. The improved flexibility of the smart grid permits greater penetration of highly variable renewable energy sources, such as solar power and wind power, even without the addition of energy storage. Smart grids could also monitor/control residential devices that are noncritical during periods of peak power consumption, and return their function during nonpeak hours.\nA smart grid includes a variety of operation and energy measures:\nConcerns with smart grid technology mostly focus on smart meters, items enabled by them, and general security issues. Roll-out of smart grid technology also implies a fundamental re-engineering of the electricity services industry, although typical usage of the term is focused on the technical infrastructure.\nSmart grid policy is organized in Europe as Smart Grid European Technology Platform. Policy in the United States is described in Title 42 of the United States Code.\nSmart grids are not to be confused with sector coupled smart energy systems, as smart grids primarily refers to the power sector, while smart energy systems use an integrated holistic focus which also includes other sectors of the energy system with the intent to create synergies between them.",
+      "url": "https://en.wikipedia.org/wiki/Smart_grid",
       "fetched": "2026-12-16"
     },
     "Social Influence": {
@@ -8578,6 +8764,10 @@
       "url": "https://en.wikipedia.org/wiki/Synthetic_biology",
       "fetched": "2026-12-16"
     },
+    "System Robustness": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "System dynamics": {
       "status": "ok",
       "title": "System dynamics",
@@ -8586,6 +8776,16 @@
       "description": "Study of non-linear complex systems",
       "extract": "System dynamics (SD) is an approach to understanding the nonlinear behaviour of complex systems over time using stocks, flows, internal feedback loops, table functions and time delays.",
       "url": "https://en.wikipedia.org/wiki/System_dynamics",
+      "fetched": "2026-12-16"
+    },
+    "System of systems": {
+      "status": "ok",
+      "title": "System of systems",
+      "pageId": 842569,
+      "revisionId": 1389051129,
+      "description": "Collection of co-operating systems",
+      "extract": "The term system of systems refers to a collection of task-oriented or dedicated systems that pool their resources and capabilities together to create a new, more complex system which offers more functionality and performance than simply the sum of the constituent systems. Currently, systems of systems is a critical research discipline for which frames of reference, thought processes, quantitative analysis, tools, and design methods are incomplete. referred to system of systems engineering.",
+      "url": "https://en.wikipedia.org/wiki/System_of_systems",
       "fetched": "2026-12-16"
     },
     "Systems Biology": {
@@ -8666,6 +8866,16 @@
       "description": "Precursor of systems theory",
       "extract": "Tektology (sometimes transliterated as tectology) is a term used by Alexander Bogdanov to describe a new universal science that consisted of unifying all social, biological and physical sciences by considering them as systems of relationships and by seeking the organizational principles that underlie all systems. Tektology is now regarded as a precursor of systems theory and related aspects of synergetics. The word \"tectology\" was introduced by Ernst Haeckel, but Bogdanov used it for a different purpose.",
       "url": "https://en.wikipedia.org/wiki/Tektology",
+      "fetched": "2026-12-16"
+    },
+    "Telecommunication": {
+      "status": "redirect",
+      "title": "Telecommunications",
+      "pageId": 33094374,
+      "revisionId": 1391452800,
+      "description": "Transmission of information electromagnetically",
+      "extract": "Telecommunication, often used in its plural form or abbreviated as telecom, is the transmission of information over a distance using electrical or electronic means, typically through cables, radio waves, or other communication technologies. These means of transmission may be divided into communication channels for multiplexing, allowing for a single medium to transmit several concurrent communication sessions. Long-distance technologies invented during the 19th, 20th and 21st centuries generally use electric power, and include the electrical telegraph, telephone, television, and radio.\nEarly telecommunication networks used metal wires as the medium for transmitting signals. These networks were used for telegraphy and telephony for many decades. In the first decade of the 20th century, a revolution in wireless communication began with breakthroughs including those made in radio communications by Guglielmo Marconi, who won the 1909 Nobel Prize in Physics. Other early pioneers in electrical and electronic telecommunications include co-inventors of the telegraph Charles Wheatstone and Samuel Morse, numerous inventors and developers of the telephone including Antonio Meucci, Philipp Reis, Elisha Gray and Alexander Graham Bell, inventors of radio Edwin Armstrong and Lee de Forest, as well as inventors of television like Vladimir K. Zworykin, John Logie Baird and Philo Farnsworth.\nSince the 1960s, the proliferation of digital technologies has meant that voice communications have gradually been supplemented by data. The physical limitations of metallic media prompted the development of optical fibre. The Internet, a technology independent of any given medium, has provided global access to services for individual users and further reduced location and time limitations on communications.",
+      "url": "https://en.wikipedia.org/wiki/Telecommunications",
       "fetched": "2026-12-16"
     },
     "Telecommunications network": {
@@ -9332,6 +9542,30 @@
       "description": "American mathematician (1894–1978)",
       "extract": "Warren Weaver (July 17, 1894 – November 24, 1978) was an American scientist, mathematician, and science administrator. He is widely recognized as one of the pioneers of machine translation and as an important figure in creating support for science in the United States.",
       "url": "https://en.wikipedia.org/wiki/Warren_Weaver",
+      "fetched": "2026-12-16"
+    },
+    "Water Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Water supply": {
+      "status": "ok",
+      "title": "Water supply",
+      "pageId": 684928,
+      "revisionId": 1388729557,
+      "description": "Provision of water by public utilities, commercial organisations or others",
+      "extract": "Water supply is the provision of water by public utilities, commercial organisations, community endeavors or by individuals, usually via a system of pumps and pipes. Public water supply systems are crucial to properly functioning societies. These systems are what supply drinking water to populations around the globe. Aspects of service quality include continuity of supply, water quality and water pressure. The institutional responsibility for water supply is arranged differently in different countries and regions (urban versus rural). It usually includes issues surrounding policy and regulation, service provision and standardization.\nThe cost of supplying water consists, to a very large extent, of fixed costs (capital costs and personnel costs) and only to a small extent of variable costs that depend on the amount of water consumed (mainly energy and chemicals). Almost all service providers in the world charge tariffs to recover part of their costs.\nWater supply is a separate topic from irrigation, the practice and systems of water supply on a larger scale, for a wider variety of purposes, primarily agriculture.",
+      "url": "https://en.wikipedia.org/wiki/Water_supply",
+      "fetched": "2026-12-16"
+    },
+    "Water supply network": {
+      "status": "ok",
+      "title": "Water supply network",
+      "pageId": 1249122,
+      "revisionId": 1381084056,
+      "description": "System of engineered hydrologic and hydraulic components providing water",
+      "extract": "A water supply network or water supply system is a system of engineered hydrologic and hydraulic components that provide water supply. A water supply system typically includes the following:\nWater supply networks are often run by public utilities of the water industry.",
+      "url": "https://en.wikipedia.org/wiki/Water_supply_network",
       "fetched": "2026-12-16"
     },
     "Watts–Strogatz model": {
