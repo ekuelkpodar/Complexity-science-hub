@@ -49,6 +49,11 @@ describe("concept content (data/supplement/concept_content.csv)", () => {
     }
   });
 
+  it("marks display equations dropped from a cached lead instead of leaving a dangling sentence", () => {
+    const logistic = rows.find((r) => r.wikipedia.title === "Logistic map");
+    expect(logistic?.wikipedia.extract).toContain("difference equation [equation omitted — see the article]");
+  });
+
   it("draws every diagram key the data can name", () => {
     expect([...diagramKeys].sort()).toEqual([...DIAGRAM_KEYS].sort());
     for (const row of rows) if (row.diagram) expect(diagramKeys).toContain(row.diagram);

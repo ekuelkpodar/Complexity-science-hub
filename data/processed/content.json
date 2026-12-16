@@ -107,6 +107,29 @@
         "row": 4
       }
     },
+    "concept-attractors": {
+      "conceptId": "concept-attractors",
+      "summary": "An attractor is a set of states toward which a dynamical system tends to evolve from a wide variety of starting conditions; states that come close enough stay close even when slightly disturbed. For a system described by n variables, the attractor is a region of n-dimensional state space — for example positions of physical bodies, or economic variables such as inflation and unemployment — and in two or three dimensions it can be drawn geometrically.",
+      "wikipedia": {
+        "title": "Attractor",
+        "url": "https://en.wikipedia.org/wiki/Attractor",
+        "description": "Limiting set in dynamical systems",
+        "extract": "In the mathematical field of dynamical systems, an attractor is a set of states toward which a system tends to evolve, for a wide variety of starting conditions of the system. System values that get close enough to the attractor values remain close even if slightly disturbed.\nIn finite-dimensional systems, the evolving variable may be represented algebraically as an n-dimensional vector. The attractor is a region in n-dimensional space. In physical systems, the n dimensions may be, for example, two or three positional coordinates for each of one or more physical entities; in economic systems, they may be separate variables such as the inflation rate and the unemployment rate.\nIf the evolving variable is two- or three-dimensional, the attractor of the dynamic process can be represented geometrically in two or three dimensions, (as for example in the three-dimensional case depicted to the right). An attractor can be a point, a finite set of points, a curve, a manifold, or even a complicated set with a fractal structure known as a strange attractor (see strange attractor below). If the variable is a scalar, the attractor is a subset of the real number line. Describing the attractors of chaotic dynamical systems has been one of the achievements of chaos theory.\nA trajectory of the dynamical system in the attractor does not have to satisfy any special constraints except for remaining on the attractor, forward in time. The trajectory may be periodic or chaotic. If a set of points is periodic or chaotic, but the flow in the neighborhood is away from the set, the set is not an attractor, but instead is called a repeller (or repellor).",
+        "revisionId": 1375073514,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "attractor",
+      "people": [
+        "Henri Poincaré"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 49
+      }
+    },
     "concept-autocatalytic-organization": {
       "conceptId": "concept-autocatalytic-organization",
       "summary": "An autocatalytic set is a collection of entities each of which can be produced catalytically by other members of the set, so that the set as a whole catalyses its own production. First defined for molecules, the idea has been extended metaphorically to sociology, ecology and economics. Computer models show that such sets can reproduce when split, which makes autocatalysis a candidate foundational mechanism for the origin of complex evolution.",
@@ -137,6 +160,104 @@
         "row": 17
       }
     },
+    "concept-belousov-zhabotinsky-reaction": {
+      "conceptId": "concept-belousov-zhabotinsky-reaction",
+      "summary": "The Belousov–Zhabotinsky (BZ) reaction belongs to a class of reactions that act as nonlinear chemical oscillators and are a classical example of non-equilibrium thermodynamics. They show that chemical reactions need not be dominated by equilibrium behaviour: they stay far from equilibrium for a long time and can evolve chaotically, which makes them a chemical model of non-equilibrium biological phenomena. A key feature is their excitability.",
+      "wikipedia": {
+        "title": "Belousov–Zhabotinsky reaction",
+        "url": "https://en.wikipedia.org/wiki/Belousov%E2%80%93Zhabotinsky_reaction",
+        "description": "Non-equilibrium thermodynamic reaction",
+        "extract": "A Belousov–Zhabotinsky reaction, or BZ reaction, is one of a class of reactions that serve as a classical example of non-equilibrium thermodynamics, resulting in the establishment of a nonlinear chemical oscillator. The only common element in these oscillators is the inclusion of bromine and an acid. The reactions are important to theoretical chemistry in that they show that chemical reactions do not have to be dominated by equilibrium thermodynamic behavior. These reactions are far from equilibrium and remain so for a significant length of time and evolve chaotically. In this sense, they provide an interesting chemical model of nonequilibrium biological phenomena; as such, mathematical models and simulations of the BZ reactions themselves are of theoretical interest, showing phenomenon as noise-induced order.\nAn essential aspect of the BZ reaction is its so called \"excitability\"; under the influence of stimuli, patterns develop in what would otherwise be a perfectly quiescent medium. Some clock reactions such as Briggs–Rauscher and BZ using tris(bipyridine)ruthenium(II) chloride as a catalyst can be excited into self-organising activity through the influence of light.",
+        "revisionId": 1379426437,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Boris Belousov",
+        "Anatol Zhabotinsky"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 80
+      }
+    },
+    "concept-bifurcation-theory": {
+      "conceptId": "concept-bifurcation-theory",
+      "summary": "Bifurcation theory is the mathematical study of sudden qualitative or topological changes in the behaviour of a family of systems. A bifurcation occurs when a small, smooth change in a parameter causes such a sudden change — for instance a steady state giving way to oscillation. Bifurcations occur both in continuous systems described by differential equations and in discrete systems described by maps. Henri Poincaré introduced the name in 1885.",
+      "wikipedia": {
+        "title": "Bifurcation theory",
+        "url": "https://en.wikipedia.org/wiki/Bifurcation_theory",
+        "description": "Study of sudden qualitative behavior changes caused by small parameter changes",
+        "extract": "Bifurcation theory is the mathematical study of changes in the qualitative or topological structure of a given family of curves, such as the integral curves of a family of vector fields, and the solutions of a family of differential equations. Most commonly applied to the mathematical study of dynamical systems, a bifurcation occurs when a small smooth change made to the parameter values (the bifurcation parameters) of a system causes a sudden \"qualitative\" or topological change in its behavior. Bifurcations occur in both continuous systems (described by ordinary, delay or partial differential equations) and discrete systems (described by maps).\nThe name \"bifurcation\" was first introduced by Henri Poincaré in 1885 in the first paper in mathematics showing such a behavior.",
+        "revisionId": 1390457857,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "bifurcation",
+      "people": [
+        "Henri Poincaré",
+        "Aleksandr Andronov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 48
+      }
+    },
+    "concept-butterfly-effect": {
+      "conceptId": "concept-butterfly-effect",
+      "summary": "The butterfly effect is the sensitive dependence on initial conditions in chaos theory: a small change in one state of a deterministic nonlinear system can lead to large differences in a later state. The term is associated with Edward Lorenz, who discovered the effect when runs of his weather model diverged after initial data had been rounded slightly, and who used the image of a distant butterfly influencing a tornado weeks later.",
+      "wikipedia": {
+        "title": "Butterfly effect",
+        "url": "https://en.wikipedia.org/wiki/Butterfly_effect",
+        "description": "Idea that small causes can have large effects",
+        "extract": "In chaos theory, the butterfly effect is the sensitive dependence on initial conditions in which a small change in one state of a deterministic nonlinear system can result in large differences in a later state.\nThe term is closely associated with the work of the mathematician and meteorologist Edward Norton Lorenz. He said the butterfly effect is derived from the example of the details of a tornado (the exact time of formation, the exact path taken) being influenced by minor perturbations such as a distant butterfly flapping its wings several weeks earlier. Lorenz originally used a seagull causing a storm but was persuaded to make it more poetic with the use of a butterfly and tornado by 1972. He discovered the effect when he observed runs of his weather model with initial condition data that were rounded in a seemingly inconsequential manner. He said the weather model would fail to reproduce the results of runs with the unrounded initial condition data. A very small change in initial conditions had created a significantly different outcome.\nThe idea that small causes may have large effects in weather was previously acknowledged by the French mathematician and physicist Henri Poincaré. The American mathematician and philosopher Norbert Wiener also contributed to this theory. Lorenz's work placed the concept of instability of the Earth's atmosphere onto a quantitative base and linked the concept of instability to the properties of large classes of dynamic systems which are undergoing nonlinear dynamics and deterministic chaos.\nThe concept of the butterfly effect has since been used outside the context of weather science as a broad term for any situation where a small change is supposed to be the cause of larger consequences.",
+        "revisionId": 1386267789,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "attractor",
+      "people": [
+        "Edward Lorenz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 68
+      }
+    },
+    "concept-chaos-theory": {
+      "conceptId": "concept-chaos-theory",
+      "summary": "Chaos theory studies deterministic dynamical systems that are highly sensitive to initial conditions and were once thought to behave randomly. It holds that within apparent randomness lie underlying patterns, feedback loops, repetition, self-similarity, fractals and self-organisation. Its emblem is the butterfly effect: a small change in the state of a deterministic nonlinear system can lead to large differences later, as in the metaphor of a butterfly in Brazil setting off a tornado in Texas.",
+      "wikipedia": {
+        "title": "Chaos theory",
+        "url": "https://en.wikipedia.org/wiki/Chaos_theory",
+        "description": "Field of mathematics and science based on non-linear systems and initial conditions",
+        "extract": "Chaos theory is a branch of mathematics and an interdisciplinary area of scientific study. It focuses on underlying patterns and deterministic laws of dynamical systems that are highly sensitive to initial conditions. These were once thought to have completely random states of disorder and irregularities. The theory states that within the apparent randomness of chaotic complex systems, there are underlying patterns, interconnection, constant feedback loops, repetition, self-similarity, fractals and self-organization. The butterfly effect, an underlying principle of chaos, describes how a small change in one state of a deterministic nonlinear system can result in large differences in a later state (meaning there is sensitive dependence on initial conditions). A metaphor for this behavior is that a butterfly flapping its wings in Brazil can cause or prevent a tornado in Texas.\nSmall differences in initial conditions, such as those due to errors in measurements or due to rounding errors in numerical computation, can yield widely diverging outcomes for such dynamic systems, rendering long-term prediction of their behavior impossible in general. This can happen even though these systems are deterministic, meaning that their future behavior follows a unique evolution and is fully determined by their initial conditions, with no random elements involved. In other words, despite the deterministic nature of these systems, this does not make them predictable. This behavior is known as deterministic chaos, or simply chaos. The theory was summarized by Edward Lorenz as:\nChaotic behavior exists in many natural systems, including fluid flow, heartbeat irregularities, weather and climate. It also occurs spontaneously in some systems with artificial components, such as road traffic. This behavior can be studied through the analysis of a chaotic mathematical model or through analytical techniques such as recurrence plots and Poincaré maps. Chaos theory has applications in a variety of disciplines, including meteorology, anthropology, sociology, environmental science, computer science, engineering, economics, ecology, and pandemic crisis management. The theory formed the basis for such fields of study as complex dynamical systems, edge of chaos theory and self-assembly processes.",
+        "revisionId": 1388784644,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "attractor",
+      "people": [
+        "Henri Poincaré",
+        "Edward Lorenz",
+        "Tien Yien Li",
+        "James Yorke",
+        "Robert May"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 50
+      }
+    },
     "concept-coevolution": {
       "conceptId": "concept-coevolution",
       "summary": "Coevolution occurs when two or more species reciprocally affect each other's evolution through natural selection; the term is also used for traits within one species, and for gene–culture coevolution. Darwin described evolutionary interactions between flowering plants and insects in On the Origin of Species (1859). Crop breeding offers a human-driven example: resistant plant varieties favour fast-evolving pathogens, which in turn require new resistant varieties.",
@@ -160,6 +281,63 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 21
+      }
+    },
+    "concept-collective-dynamics": {
+      "conceptId": "concept-collective-dynamics",
+      "summary": "Collective motion is the spontaneous emergence of ordered movement in a system of many self-propelled agents. It is seen in flocks of birds, schools of fish, herds, crowds and traffic, and at the microscopic level in bacterial colonies and artificial self-propelled particles. Researchers seek to understand how universal the phenomenon is across these systems.",
+      "wikipedia": {
+        "title": "Collective motion",
+        "url": "https://en.wikipedia.org/wiki/Collective_motion",
+        "description": "Spontaneous ordered movement of independent agents",
+        "extract": "Collective motion is defined as the spontaneous emergence of ordered movement in a system consisting of many self-propelled agents. It can be observed in everyday life, for example in flocks of birds, schools of fish, herds of animals and also in crowds and car traffic. It also appears at the microscopic level: in colonies of bacteria, motility assays and artificial self-propelled particles.. The scientific community is trying to understand the universality of this phenomenon. In particular it is intensively investigated in statistical physics and in the field of active matter. Experiments on animals, biological and synthesized self-propelled particles, simulations and theories are conducted in parallel to study these phenomena. One of the most famous models that describes such behavior is the Vicsek model introduced by Tamás Vicsek et al. in 1995.",
+        "revisionId": 1384664037,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Collective_Dynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Collective_motion"
+      },
+      "diagram": "self-organization",
+      "people": [
+        "Tamás Vicsek"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 65
+      }
+    },
+    "concept-complex-adaptive-systems": {
+      "conceptId": "concept-complex-adaptive-systems",
+      "summary": "A complex adaptive system is a dynamic network of interactions whose collective behaviour may not be predictable from the behaviour of its components, and whose individual and collective behaviour changes and self-organises in response to events. It is a large collection of similar, partially connected micro-structures that adapt to a changing environment and improve their survival as a whole. The study of such systems is interdisciplinary, blending natural and social sciences into system-level models.",
+      "wikipedia": {
+        "title": "Complex adaptive system",
+        "url": "https://en.wikipedia.org/wiki/Complex_adaptive_system",
+        "description": "System whose behavior is not automatically predictable from its parts",
+        "extract": "A complex adaptive system (CAS) is a system that is complex in that it is a dynamic network of interactions, but the behavior of the ensemble may not be predictable according to the behavior of the components. It is adaptive in that the individual and collective behavior mutate and self-organize corresponding to the change-initiating micro-event or collection of events. It is a \"complex macroscopic collection\" of relatively \"similar and partially connected micro-structures\" formed in order to adapt to the changing environment and increase their survivability as a macro-structure. The Complex Adaptive Systems approach builds on replicator dynamics.\nThe study of complex adaptive systems, a subset of nonlinear dynamical systems, is an interdisciplinary matter that attempts to blend insights from the natural and social sciences to develop system-level models and insights that allow for heterogeneous agents, phase transition, and emergent behavior. CAS is increasingly applied to analyze political-economic development and institutional change, where outcomes emerge from interactions among adaptive agents, and may be influenced but not precisely controlled.",
+        "revisionId": 1389253744,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Complex_Adaptive_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Complex_adaptive_system"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "John Holland",
+        "Murray Gell-Mann"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 55
       }
     },
     "concept-complexity-measures": {
@@ -246,6 +424,108 @@
         "row": 5
       }
     },
+    "concept-coupled-map-lattices": {
+      "conceptId": "concept-coupled-map-lattices",
+      "summary": "A coupled map lattice is a dynamical system made of a lattice or network of sites evolving in discrete time, each with a continuous local state coupled to its neighbours. It is used mainly to study spatiotemporal chaos in spatially extended nonlinear systems, where the number of effective degrees of freedom grows with system size, and has been applied to populations, chemical reactions, convection, fluid flow and network cascading failures. It resembles a cellular automaton, but with continuous rather than discrete states.",
+      "wikipedia": {
+        "title": "Coupled map lattice",
+        "url": "https://en.wikipedia.org/wiki/Coupled_map_lattice",
+        "description": "Dynamical system",
+        "extract": "A coupled map lattice (CML) is a dynamical system that models the behavior of nonlinear systems (especially partial differential equations). They are predominantly used to qualitatively study the chaotic dynamics of spatially extended systems. This includes the dynamics of spatiotemporal chaos where the number of effective degrees of freedom diverges as the size of the system increases.\nFeatures of the CML are discrete time dynamics, discrete underlying spaces (lattices or networks), and real (number or vector), local, continuous state variables. Studied systems include populations, chemical reactions, convection, fluid flow and biological networks. More recently, CMLs have been applied to computational networks identifying detrimental attack methods and cascading failures.\nCMLs are comparable to cellular automata models in terms of their discrete features. However, the value of each site in a cellular automata network is strictly dependent on its neighbor(s) from the previous time step. Each site of the CML is only dependent upon its neighbors relative to the coupling term in the recurrence equation. However, the similarities can be compounded when considering multi-component dynamical systems.",
+        "revisionId": 1391434937,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 78
+      }
+    },
+    "concept-coupled-systems": {
+      "conceptId": "concept-coupled-systems",
+      "summary": "Coupled systems are made of interacting dynamical units. The coupled map lattice, the model cited here, represents a spatially extended nonlinear system as a lattice or network of sites in discrete time, each with a continuous local state, and is used mainly to study spatiotemporal chaos. It has been applied to populations, chemical reactions, convection, fluid flow and biological networks, and more recently to cascading failures in computer networks.",
+      "wikipedia": {
+        "title": "Coupled map lattice",
+        "url": "https://en.wikipedia.org/wiki/Coupled_map_lattice",
+        "description": "Dynamical system",
+        "extract": "A coupled map lattice (CML) is a dynamical system that models the behavior of nonlinear systems (especially partial differential equations). They are predominantly used to qualitatively study the chaotic dynamics of spatially extended systems. This includes the dynamics of spatiotemporal chaos where the number of effective degrees of freedom diverges as the size of the system increases.\nFeatures of the CML are discrete time dynamics, discrete underlying spaces (lattices or networks), and real (number or vector), local, continuous state variables. Studied systems include populations, chemical reactions, convection, fluid flow and biological networks. More recently, CMLs have been applied to computational networks identifying detrimental attack methods and cascading failures.\nCMLs are comparable to cellular automata models in terms of their discrete features. However, the value of each site in a cellular automata network is strictly dependent on its neighbor(s) from the previous time step. Each site of the CML is only dependent upon its neighbors relative to the coupling term in the recurrence equation. However, the similarities can be compounded when considering multi-component dynamical systems.",
+        "revisionId": 1391434937,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Coupled_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Coupled_map_lattice"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 64
+      }
+    },
+    "concept-critical-phenomena": {
+      "conceptId": "concept-critical-phenomena",
+      "summary": "Critical phenomena are the physics of critical points. Most stem from the divergence of the correlation length near the critical point, together with slowing dynamics. They include scaling relations between quantities, power-law divergences described by critical exponents, universality and fractal behaviour, and occur mainly in second-order phase transitions. Near the critical point, behaviour departs from mean-field theory because correlations become important.",
+      "wikipedia": {
+        "title": "Critical phenomena",
+        "url": "https://en.wikipedia.org/wiki/Critical_phenomena",
+        "description": "Physics associated with critical points",
+        "extract": "In physics, critical phenomena is the collective name associated with the physics of critical points. Most of them stem from the divergence of the correlation length, but also the dynamics slows down. Critical phenomena include scaling relations among different quantities, power-law divergences of some quantities (such as the magnetic susceptibility in the ferromagnetic phase transition) described by critical exponents, universality, fractal behaviour, and ergodicity breaking. Critical phenomena take place in second order phase transitions, although not exclusively.\nThe critical behavior is usually different from the mean-field approximation which is valid away from the phase transition, since the latter neglects correlations, which become increasingly important as the system approaches the critical point where the correlation length diverges. Many properties of the critical behavior of a system can be derived in the framework of the renormalization group.\nIn order to explain the physical origin of these phenomena, we shall use the Ising model as a pedagogical example.",
+        "revisionId": 1365149002,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Critical_Phenomena",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Critical_phenomena"
+      },
+      "diagram": "phase-transition",
+      "people": [
+        "Lev Landau",
+        "Kenneth Wilson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 60
+      }
+    },
+    "concept-criticality": {
+      "conceptId": "concept-criticality",
+      "summary": "In thermodynamics, a critical point is the end point of a phase equilibrium curve, where the boundaries between phases vanish. At the liquid–vapour critical point, defined by a critical temperature and pressure, liquid and vapour become indistinguishable; above it the substance is supercritical and cannot be liquefied by pressure alone. The Curie temperature of a ferromagnet with no external field is another example.",
+      "wikipedia": {
+        "title": "Critical point (thermodynamics)",
+        "url": "https://en.wikipedia.org/wiki/Critical_point_(thermodynamics)",
+        "description": "Temperature and pressure point where phase boundaries disappear",
+        "extract": "In thermodynamics, a critical point (or critical state) is the end point of a phase equilibrium curve. One example is the liquid–vapor critical point, the end point of the pressure–temperature curve that designates conditions under which a liquid and its vapor can coexist. At higher temperatures, the gas comes into a supercritical phase, and so cannot be liquefied by pressure alone. At the critical point, defined by a critical temperature Tc and a critical pressure pc, phase boundaries vanish. Other examples include the liquid–liquid critical points in mixtures, and the ferromagnet–paramagnet transition (Curie temperature) in the absence of an external magnetic field.",
+        "revisionId": 1387003757,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Criticality",
+        "originalStatus": "disambiguation",
+        "originalResolvedTitle": "Criticality",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Critical_point_(thermodynamics)"
+      },
+      "diagram": "phase-transition",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 57
+      }
+    },
     "concept-cybernetics": {
       "conceptId": "concept-cybernetics",
       "summary": "Cybernetics is the transdisciplinary study of circular causal processes such as feedback and recursion, in which the outcomes of actions return as inputs for further actions. It looks for general principles that apply across engineering, ecological, economic, biological, cognitive and social systems, and in designing, learning and managing. Its name refers to steering a ship, where the rudder is continually adjusted in response to its observed effect, keeping a steady course despite wind and tide.",
@@ -294,6 +574,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 39
+      }
+    },
+    "concept-deterministic-chaos": {
+      "conceptId": "concept-deterministic-chaos",
+      "summary": "Deterministic chaos is apparently random behaviour produced by systems that follow fixed, deterministic laws but are highly sensitive to initial conditions. Chaos theory, the field that studies it, holds that such apparent randomness contains underlying patterns, feedback loops, self-similarity and fractals. A tiny change in the starting state of a deterministic nonlinear system can lead to large differences later — the butterfly effect.",
+      "wikipedia": {
+        "title": "Chaos theory",
+        "url": "https://en.wikipedia.org/wiki/Chaos_theory",
+        "description": "Field of mathematics and science based on non-linear systems and initial conditions",
+        "extract": "Chaos theory is a branch of mathematics and an interdisciplinary area of scientific study. It focuses on underlying patterns and deterministic laws of dynamical systems that are highly sensitive to initial conditions. These were once thought to have completely random states of disorder and irregularities. The theory states that within the apparent randomness of chaotic complex systems, there are underlying patterns, interconnection, constant feedback loops, repetition, self-similarity, fractals and self-organization. The butterfly effect, an underlying principle of chaos, describes how a small change in one state of a deterministic nonlinear system can result in large differences in a later state (meaning there is sensitive dependence on initial conditions). A metaphor for this behavior is that a butterfly flapping its wings in Brazil can cause or prevent a tornado in Texas.\nSmall differences in initial conditions, such as those due to errors in measurements or due to rounding errors in numerical computation, can yield widely diverging outcomes for such dynamic systems, rendering long-term prediction of their behavior impossible in general. This can happen even though these systems are deterministic, meaning that their future behavior follows a unique evolution and is fully determined by their initial conditions, with no random elements involved. In other words, despite the deterministic nature of these systems, this does not make them predictable. This behavior is known as deterministic chaos, or simply chaos. The theory was summarized by Edward Lorenz as:\nChaotic behavior exists in many natural systems, including fluid flow, heartbeat irregularities, weather and climate. It also occurs spontaneously in some systems with artificial components, such as road traffic. This behavior can be studied through the analysis of a chaotic mathematical model or through analytical techniques such as recurrence plots and Poincaré maps. Chaos theory has applications in a variety of disciplines, including meteorology, anthropology, sociology, environmental science, computer science, engineering, economics, ecology, and pandemic crisis management. The theory formed the basis for such fields of study as complex dynamical systems, edge of chaos theory and self-assembly processes.",
+        "revisionId": 1388784644,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Deterministic_Chaos",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Chaos_theory"
+      },
+      "diagram": "attractor",
+      "people": [
+        "Edward Lorenz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 51
       }
     },
     "concept-downward-causation": {
@@ -404,6 +712,130 @@
         "row": 36
       }
     },
+    "concept-ergodic-theory": {
+      "conceptId": "concept-ergodic-theory",
+      "summary": "Ergodic theory is the branch of mathematics that studies the statistical properties of deterministic dynamical systems — the behaviour of time averages of quantities along trajectories, for systems with no random noise in their equations. Built, like probability theory, on measure theory and motivated by statistical physics, it is centrally concerned with how a system behaves when run for a long time; the first result in this direction is the Poincaré recurrence theorem.",
+      "wikipedia": {
+        "title": "Ergodic theory",
+        "url": "https://en.wikipedia.org/wiki/Ergodic_theory",
+        "description": "Branch of mathematics that studies dynamical systems",
+        "extract": "Ergodic theory is a branch of mathematics that studies statistical properties of deterministic dynamical systems; it is the study of ergodicity. In this context, \"statistical properties\" refers to properties which are expressed through the behavior of time averages of various functions along trajectories of dynamical systems. The notion of deterministic dynamical systems assumes that the equations determining the dynamics do not contain any random perturbations, noise, etc. Thus, the statistics with which we are concerned are properties of the dynamics.\nErgodic theory, like probability theory, is based on general notions of measure theory. Its initial development was motivated by problems of statistical physics.\nA central concern of ergodic theory is the behavior of a dynamical system when it is allowed to run for a long time. The first result in this direction is the Poincaré recurrence theorem, which claims that almost all points in any subset of the phase space eventually revisit the set. Systems for which the Poincaré recurrence theorem holds are conservative systems; thus all ergodic systems are conservative.\nMore precise information is provided by various ergodic theorems which assert that, under certain conditions, the time average of a function along the trajectories exists almost everywhere and is related to the space average. Two of the most important theorems are those of Birkhoff (1931) and von Neumann which assert the existence of a time average along each trajectory. For the special class of ergodic systems, this time average is the same for almost all initial points: statistically speaking, the system that evolves for a long time \"forgets\" its initial state. Stronger properties, such as mixing and equidistribution, have also been extensively studied.\nThe problem of metric classification of systems is another important part of the abstract ergodic theory. An outstanding role in ergodic theory and its applications to stochastic processes is played by the various notions of entropy for dynamical systems.\nThe concepts of ergodicity and the ergodic hypothesis are central to applications of ergodic theory. The underlying idea is that for certain systems the time average of their properties is equal to the average over the entire space. Applications of ergodic theory to other parts of mathematics usually involve establishing ergodicity properties for systems of special kind. In geometry, methods of ergodic theory have been used to study the geodesic flow on Riemannian manifolds, starting with the results of Eberhard Hopf for Riemann surfaces of negative curvature. Markov chains form a common context for applications in probability theory. Ergodic theory has fruitful connections with harmonic analysis, Lie theory (representation theory, lattices in algebraic groups), and number theory (the theory of diophantine approximations, L-functions).",
+        "revisionId": 1361674532,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ludwig Boltzmann",
+        "John von Neumann",
+        "George Birkhoff"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 76
+      }
+    },
+    "concept-evolution": {
+      "conceptId": "concept-evolution",
+      "summary": "Evolution is the change in the heritable characteristics of biological populations over successive generations. It happens when individuals vary genetically and in the number of their surviving offspring: mutation introduces new variation, and genetic drift, gene flow and natural selection make some variants more or less common. It is often defined as a change in allele frequencies in a population, and can occur even when the visible phenotype is unchanged.",
+      "wikipedia": {
+        "title": "Evolution",
+        "url": "https://en.wikipedia.org/wiki/Evolution",
+        "description": "Change in the heritable characteristics of populations",
+        "extract": "Evolution is the change in the heritable characteristics of biological populations over successive generations. It happens when individuals in a population vary in their genetic characteristics and in the numbers of their surviving offspring. Mutation introduces new genetic variation, and processes such as genetic drift, gene flow, and natural selection result in some genetic variants becoming more or less common over time. Evolution is often defined as a change in the frequency of alleles (the variants of a gene found at a specific locus) in a population.\nIn common parlance, evolution is often understood to involve a change in an organism's external appearance or behavior (phenotype). However, because alleles do not necessarily have a visible effect, in a strict biological sense evolution can occur even when the phenotype is unchanged.\nThe process of evolution has given rise to biodiversity at every level of biological organisation.\nThe scientific theory of evolution by natural selection was conceived independently by two British naturalists, Charles Darwin and Alfred Russel Wallace, in the mid-19th century as an explanation for why organisms are adapted to their physical and biological environments. The theory was first set out in detail in Darwin's book On the Origin of Species. Evolution by natural selection is established by observable facts about living organisms: (1) more offspring are often produced than can possibly survive; (2) traits vary among individuals with respect to their morphology, physiology, and behaviour; (3) different traits confer different rates of survival and reproduction (differential fitness); and (4) traits can be passed from generation to generation (heritability of fitness). In successive generations, members of a population are therefore more likely to be replaced by the offspring of parents with favourable characteristics for that environment.\nIn the early 20th century, competing ideas of evolution were refuted and evolution was combined with Mendelian inheritance and population genetics to give rise to modern evolutionary theory. In this synthesis the basis for heredity is in DNA molecules that pass information from generation to generation. The processes that change DNA in a population include natural selection, genetic drift, mutation, and gene flow.\nAll life on Earth—including humanity—shares a last universal common ancestor (LUCA), which lived approximately 3.5–3.8 billion years ago. The fossil record includes a progression from early biogenic graphite to microbial mat fossils to fossilised multicellular organisms. Existing patterns of biodiversity have been shaped by repeated formations of new species (speciation), changes within species (anagenesis), and loss of species (extinction) throughout the evolutionary history of life on Earth. Morphological and biochemical traits tend to be more similar among species that share a more recent common ancestor, which historically was used to reconstruct phylogenetic trees, although direct comparison of genetic sequences is a more common method today.\nEvolutionary biologists have continued to study various aspects of evolution by forming and testing hypotheses as well as constructing theories based on evidence from the field or laboratory and on data generated by the methods of mathematical and theoretical biology. Their discoveries have influenced not just the development of biology but also other fields including agriculture, medicine, and computer science.",
+        "revisionId": 1391609904,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Charles Darwin",
+        "Alfred Russel Wallace"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 56
+      }
+    },
+    "concept-excitable-media": {
+      "conceptId": "concept-excitable-media",
+      "summary": "An excitable medium is a nonlinear dynamical system that can propagate a wave but cannot support another until a refractory time has passed. A forest is an example: after a wildfire, fire cannot return until vegetation regrows. Oscillating chemical reactions such as the Belousov–Zhabotinsky reaction are excitable media, and excitability of cells underlies normal and pathological activity in the heart and brain.",
+      "wikipedia": {
+        "title": "Excitable medium",
+        "url": "https://en.wikipedia.org/wiki/Excitable_medium",
+        "description": "Nonlinear dynamical system",
+        "extract": "An excitable medium is a nonlinear dynamical system which has the capacity to propagate a wave of some description, and which cannot support the passing of another wave until a certain amount of time has passed (known as the refractory time).\nA forest is an example of an excitable medium: if a wildfire burns through the forest, no fire can return to a burnt spot until the vegetation has gone through its refractory period and regrown. In chemistry, oscillating reactions are excitable media, for example the Belousov–Zhabotinsky reaction and the Briggs–Rauscher reaction. Cell excitability is the change in membrane potential that is necessary for cellular responses in various tissues. The resting potential forms the basis of cell excitability and these processes are fundamental for the generation of graded and action potentials. Normal and pathological activities in the heart and brain can be modelled as excitable media. A group of spectators at a sporting event are an excitable medium, as can be observed in a Mexican wave (so-called from its initial appearance in the 1986 World Cup in Mexico).",
+        "revisionId": 1341463770,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Norbert Wiener",
+        "Arturo Rosenblueth"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 79
+      }
+    },
+    "concept-feigenbaum-constants": {
+      "conceptId": "concept-feigenbaum-constants",
+      "summary": "The Feigenbaum constants δ and α are two mathematical constants from bifurcation theory that express ratios in the bifurcation diagram of a non-linear map — how quickly successive period-doubling bifurcations crowd together and how the branches shrink. They are named after the physicist Mitchell J. Feigenbaum.",
+      "wikipedia": {
+        "title": "Feigenbaum constants",
+        "url": "https://en.wikipedia.org/wiki/Feigenbaum_constants",
+        "description": "Mathematical constants related to chaotic behavior",
+        "extract": "In mathematics, specifically bifurcation theory, the Feigenbaum constants /ˈfaɪɡənbaʊm/ δ and α are two mathematical constants which both express ratios in a bifurcation diagram for a non-linear map. They are named after the physicist Mitchell J. Feigenbaum.",
+        "revisionId": 1379432938,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "bifurcation",
+      "people": [
+        "Mitchell Feigenbaum"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 70
+      }
+    },
+    "concept-fractal-dynamics": {
+      "conceptId": "concept-fractal-dynamics",
+      "summary": "A fractal is a geometric shape with detailed structure at arbitrarily small scales, usually with a fractal dimension larger than its topological dimension. Many fractals look similar at different magnifications — self-similarity — as in successive zooms of the Mandelbrot set. Fractals scale differently from ordinary shapes, and fractal geometry is linked to measure theory through the Hausdorff dimension.",
+      "wikipedia": {
+        "title": "Fractal",
+        "url": "https://en.wikipedia.org/wiki/Fractal",
+        "description": "Infinitely detailed mathematical structure",
+        "extract": "In mathematics, a fractal is a geometric shape containing detailed structure at arbitrarily small scales, usually having a fractal dimension strictly exceeding the topological dimension. Many fractals appear similar at various scales, as illustrated in successive magnifications of the Mandelbrot set. This exhibition of similar patterns at increasingly smaller scales is called self-similarity, also known as expanding symmetry or unfolding symmetry; if this replication is exactly the same at every scale, as in the Menger sponge, the shape is called affine self-similar. Fractal geometry relates to the mathematical branch of measure theory by their Hausdorff dimension.\nOne way that fractals are different from other geometric figures is how they scale. Doubling the edge lengths of a filled polygon multiplies its area by four, which is two (the ratio of the new to the old side length) raised to the power of two (the conventional dimension of the filled polygon). Likewise, if the radius of a filled sphere (or ball) is doubled, its volume scales by eight, which is two (the ratio of the new to the old radius) to the power of three (the conventional dimension of the filled sphere). However, if a fractal's one-dimensional lengths are all doubled, the spatial content of the fractal scales by a power that is not necessarily an integer and is in general greater than its conventional dimension. This power is called the fractal dimension of the geometric object, to distinguish it from the conventional dimension (which is formally called the topological dimension).\nAnalytically, many fractals are nowhere differentiable. An infinite fractal curve can be conceived of as winding through space differently from an ordinary line – although it is still topologically 1-dimensional, its fractal dimension indicates that it locally fills space more efficiently than an ordinary line.\nStarting in the 17th century with notions of recursion, fractals have moved through increasingly rigorous mathematical treatment to the study of continuous but not differentiable functions in the 19th century by the seminal work of Bernard Bolzano, Bernhard Riemann, and Karl Weierstrass, and on to the coining of the word fractal in the 20th century with a subsequent burgeoning of interest in fractals and computer-based modelling in the 20th century.\nThere is some disagreement among mathematicians about how the concept of a fractal should be formally defined. Mandelbrot himself summarized it as \"beautiful, damn hard, increasingly useful. That's fractals.\" More formally, in 1982 Mandelbrot defined fractal as follows: \"A fractal is by definition a set for which the Hausdorff–Besicovitch dimension strictly exceeds the topological dimension.\" Later, seeing this as too restrictive, he simplified and expanded the definition to this: \"A fractal is a rough or fragmented geometric shape that can be split into parts, each of which is (at least approximately) a reduced-size copy of the whole.\" Still later, Mandelbrot proposed \"to use fractal without a pedantic definition, to use fractal dimension as a generic term applicable to all the variants\".\nThe consensus among mathematicians is that theoretical fractals are infinitely self-similar iterated and detailed mathematical constructs, of which many examples have been formulated and studied. Fractals are not limited to geometric patterns, but can also describe processes in time. Fractal patterns with various degrees of self-similarity have been rendered or studied in visual, physical, and aural media and found in nature, technology, art, and architecture. Fractals are of particular relevance in the field of chaos theory because they show up in the geometric depictions of most chaotic processes (typically either as attractors or as boundaries between basins of attraction).",
+        "revisionId": 1383882391,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Fractal_Dynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Fractal"
+      },
+      "diagram": "fractal",
+      "people": [
+        "Benoit Mandelbrot"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 54
+      }
+    },
     "concept-general-systems-theory": {
       "conceptId": "concept-general-systems-theory",
       "summary": "General systems theory sought principles common to systems of every kind. The cited article on systems theory describes this transdisciplinary study of cohesive groups of interrelated, interdependent components, natural or artificial: how a system is bounded, shaped by its context and structure, related to other systems, and \"more than the sum of its parts\" when it shows synergy or emergent behaviour, with the aim of finding principles that apply at every level of nesting.",
@@ -428,6 +860,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 29
+      }
+    },
+    "concept-henon-map": {
+      "conceptId": "concept-henon-map",
+      "summary": "The Hénon map is a discrete-time dynamical system that sends a point (x, y) of the plane to (1 − a·x² + y, b·x). With the classical values a = 1.4 and b = 0.3 it is chaotic, and points either approach the Hénon strange attractor or escape to infinity; other values give chaotic, intermittent or periodic behaviour. Michel Hénon introduced it as a simplified model of the Poincaré section of the Lorenz system.",
+      "wikipedia": {
+        "title": "Hénon map",
+        "url": "https://en.wikipedia.org/wiki/H%C3%A9non_map",
+        "description": "Discrete-time dynamical system",
+        "extract": "In mathematics, the Hénon map is a discrete-time dynamical system. It is one of the most studied examples of dynamical systems that exhibit chaotic behavior. The Hénon map takes a point (xn, yn) in the plane and maps it to a new point:{xn+1=1−axn2+ynyn+1=bxnThe map depends on two parameters, a and b, which for the classical Hénon map have values of a = 1.4 and b = 0.3. For the classical values, the Hénon map is chaotic. For other values of a and b, the map may be chaotic, intermittent, or converge to a periodic orbit. An overview of the map's behavior at different parameter values can be seen in its orbit diagram.\nThe map was introduced by Michel Hénon as a simplified model for the Poincaré section of the Lorenz system. For the classical map, an initial point in the plane will either approach a set of points known as the Hénon strange attractor, or it will diverge to infinity. The Hénon attractor is a fractal, smooth in one direction and a Cantor set in another. Numerical estimates for the fractal dimension of the strange attractor for the classical map yield a correlation dimension of 1.21 ± 0.01 and a box-counting dimension of 1.261 ± 0.003.",
+        "revisionId": 1374982287,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "attractor",
+      "people": [
+        "Michel Hénon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 89
       }
     },
     "concept-heterarchy": {
@@ -559,6 +1014,146 @@
         "row": 35
       }
     },
+    "concept-hopf-bifurcation": {
+      "conceptId": "concept-hopf-bifurcation",
+      "summary": "A Hopf bifurcation occurs when varying a parameter makes a system's trajectories switch from being attracted to (or repelled by) a fixed point to being attracted to (or repelled by) a periodic oscillation. It is seen in systems from radio oscillators to railway bogies and badly loaded trailers, where steady motion becomes oscillatory as a parameter changes, and in fluid flows that turn from steady to unsteady.",
+      "wikipedia": {
+        "title": "Hopf bifurcation",
+        "url": "https://en.wikipedia.org/wiki/Hopf_bifurcation",
+        "description": "Critical point where a periodic solution arises",
+        "extract": "In the mathematics of dynamical systems and differential equations, a Hopf bifurcation is said to occur when varying a parameter of the system causes the set of solutions (trajectories) to change from being attracted to (or repelled by) a fixed point, and instead become attracted to (or repelled by) an oscillatory, periodic solution. The Hopf bifurcation is a two-dimensional analog of the pitchfork bifurcation.\nMany different kinds of systems exhibit Hopf bifurcations, from radio oscillators to railroad bogies. Trailers towed behind automobiles become infamously unstable if loaded incorrectly, or if designed with the wrong geometry. This offers an intuitive example of a Hopf bifurcation in the ordinary world, where stable motion becomes unstable and oscillatory as a parameter is varied. Fluid flows also exhibit Hopf bifurcation behavior when the transition from steady to unsteady laminar flow occurs.\nThe general theory of how the solution sets of dynamical systems change in response to changes of parameters is called bifurcation theory; the term bifurcation arises, as the set of solutions typically split into several classes. Stability theory pursues the general theory of stability in mechanical, electronic and biological systems.\nThe conventional approach to locating Hopf bifurcations is to work with the Jacobian matrix associated with the system of differential equations. When this matrix has a pair of complex-conjugate eigenvalues that cross the imaginary axis as a parameter is varied, that point is the bifurcation. That crossing is associated with a stable fixed point \"bifurcating\" into a limit cycle.\nA Hopf bifurcation is also known as a Poincaré–Andronov–Hopf bifurcation, named after Henri Poincaré, Aleksandr Andronov and Eberhard Hopf.",
+        "revisionId": 1386014692,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Henri Poincaré",
+        "Aleksandr Andronov",
+        "Eberhard Hopf"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 71
+      }
+    },
+    "concept-hysteresis": {
+      "conceptId": "concept-hysteresis",
+      "summary": "Hysteresis is the dependence of a system's state on its history. A magnet, for example, can have different magnetic moments in the same field depending on how the field changed before, so plots of the moment form a loop. History dependence underlies memory in hard disks and the record of past geomagnetic fields in rocks, and hysteresis appears in ferromagnets, rubber bands, shape-memory alloys and many natural systems, often linked to phase transitions and internal friction.",
+      "wikipedia": {
+        "title": "Hysteresis",
+        "url": "https://en.wikipedia.org/wiki/Hysteresis",
+        "description": "Dependence of the state of a system on its history",
+        "extract": "Hysteresis is the dependence of the state of a system on its history. For example, a magnet may have more than one possible magnetic moment in a given magnetic field, depending on how the field changed in the past. Such a system is called hysteretic. Plots of a single component of the moment often form a loop or hysteresis curve, where there are different values of one variable depending on the direction of change of another variable. This history dependence is the basis of memory in a hard disk drive and the remanence that retains a record of the Earth's magnetic field magnitude in the past. Hysteresis occurs in ferromagnetic and ferroelectric materials, as well as in the deformation of rubber bands and shape-memory alloys and many other natural phenomena. In natural systems, it is often associated with irreversible thermodynamic change such as phase transitions and with internal friction; and dissipation is a common side effect.\nHysteresis can be found in physics, chemistry, engineering, biology, economics, and atmospheric science. It is incorporated in many artificial systems: for example, in thermostats and Schmitt triggers, it prevents unwanted frequent switching.\nHysteresis can be a dynamic lag between an input and an output that disappears if the input is varied more slowly; this is known as rate-dependent hysteresis. However, phenomena such as the magnetic hysteresis loops are mainly rate-independent, which makes a durable memory possible.\nSystems with hysteresis are nonlinear, and can be mathematically challenging to model. Some hysteretic models, such as the Preisach model (originally applied to ferromagnetism) and the Bouc–Wen model, attempt to capture general features of hysteresis; and there are also phenomenological models for particular phenomena such as the Jiles–Atherton model for ferromagnetism.\nIt is difficult to define hysteresis precisely. Isaak D. Mayergoyz wrote \"...the very meaning of hysteresis varies from one area to another, from paper to paper and from author to author. As a result, a stringent mathematical definition of hysteresis is needed in order to avoid confusion and ambiguity.\".",
+        "revisionId": 1385980789,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "tipping-point",
+      "people": [
+        "James Alfred Ewing"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 86
+      }
+    },
+    "concept-intermittency": {
+      "conceptId": "concept-intermittency",
+      "summary": "Intermittency is the irregular alternation of apparently periodic and chaotic phases of a dynamical system, or between different kinds of chaos. Experimentally it appears as long, nearly periodic stretches interrupted by bursts of chaos that become more frequent as a control parameter changes, until the system is fully chaotic — the intermittency route to chaos. Pomeau and Manneville described three types, tied to different kinds of bifurcation.",
+      "wikipedia": {
+        "title": "Intermittency",
+        "url": "https://en.wikipedia.org/wiki/Intermittency",
+        "description": "Irregular alternation different types of dynamics",
+        "extract": "In dynamical systems, intermittency is the irregular alternation of phases of apparently periodic and chaotic dynamics (Pomeau–Manneville dynamics), or different forms of chaotic dynamics (crisis-induced intermittency).\nExperimentally, intermittency appears as long periods of almost periodic behavior interrupted by chaotic behavior. As control variables change, the chaotic behavior become more frequent until the system is fully chaotic. This progression is known as the intermittency route to chaos.\nPomeau and Manneville described three routes to intermittency where a nearly periodic system shows irregularly spaced bursts of chaos. These (type I, II and III) correspond to the approach to a saddle-node bifurcation, a subcritical Hopf bifurcation, or an inverse period-doubling bifurcation. In the apparently periodic phases the behaviour is only nearly periodic, slowly drifting away from an unstable periodic orbit. Eventually the system gets far enough away from the periodic orbit to be affected by chaotic dynamics in the rest of the state space, until it gets close to the orbit again and returns to the nearly periodic behaviour. Since the time spent near the periodic orbit depends sensitively on how closely the system entered its vicinity (in turn determined by what happened during the chaotic period) the length of each phase is unpredictable.\nAnother kind, on-off intermittency, occurs when a previously transversally stable chaotic attractor with dimension less than the embedding space begins to lose stability. Near unstable orbits within the attractor orbits can escape into the surrounding space, producing a temporary burst before returning to the attractor.\nIn crisis-induced intermittency a chaotic attractor suffers a crisis, where two or more attractors cross the boundaries of each other's basin of attraction. As an orbit moves through the first attractor it can cross over the boundary and become attracted to the second attractor, where it will stay until its dynamics moves it across the boundary again.\nIntermittent behaviour is commonly observed in fluid flows that are turbulent or near the transition to turbulence. In highly turbulent flows, intermittency is seen in the irregular dissipation of kinetic energy and the anomalous scaling of velocity increments. Understanding and modeling atmospheric flow and turbulence under such conditions are further complicated by “turbulence intermittency,” which manifests as periods of strong turbulent activity interspersed in a more quiescent airflow. It is also seen in the irregular alternation between turbulent and non-turbulent fluid that appear in turbulent jets and other turbulent free shear flows. In pipe flow and other wall bounded shear flows, there are intermittent puffs that are central to the process of transition from laminar to turbulent flow. Intermittent behavior has also been experimentally demonstrated in circuit oscillators and chemical reactions.",
+        "revisionId": 1380619393,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Yves Pomeau"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 84
+      }
+    },
+    "concept-kam-theory": {
+      "conceptId": "concept-kam-theory",
+      "summary": "The Kolmogorov–Arnold–Moser (KAM) theorem concerns whether quasiperiodic motions of a conservative dynamical system survive small perturbations, partly resolving the small-divisor problem of classical perturbation theory. Andrey Kolmogorov made the original breakthrough in 1954; Jürgen Moser (1962) and Vladimir Arnold (1963) proved and extended it.",
+      "wikipedia": {
+        "title": "Kolmogorov–Arnold–Moser theorem",
+        "url": "https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Arnold%E2%80%93Moser_theorem",
+        "description": "Result in dynamical systems",
+        "extract": "The Kolmogorov–Arnold–Moser (KAM) theorem is a result in dynamical systems about the persistence of quasiperiodic motions under small perturbations. The theorem partly resolves the small-divisor problem that arises in the perturbation theory of classical mechanics.\nThe problem is whether or not a small perturbation of a conservative dynamical system results in a lasting quasiperiodic orbit. The original breakthrough to this problem was given by Andrey Kolmogorov in 1954. This was proved and extended by Jürgen Moser in 1962 (for smooth twist maps) and Vladimir Arnold in 1963 (for analytic Hamiltonian systems), and the general result is known as the KAM theorem.\nArnold originally thought that this theorem could apply to the motions of the Solar System or other instances of the n-body problem, but it turned out to work only for the three-body problem because of a degeneracy in his formulation of the problem for larger numbers of bodies. Later, Gabriella Pinzari showed how to eliminate this degeneracy by developing a rotation-invariant version of the theorem.",
+        "revisionId": 1384579457,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Andrei Kolmogorov",
+        "Jürgen Moser",
+        "Vladimir Arnold"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 75
+      }
+    },
+    "concept-kuramoto-model": {
+      "conceptId": "concept-kuramoto-model",
+      "summary": "The Kuramoto model, first proposed by Yoshiki Kuramoto, is a mathematical model of synchronisation in a large set of coupled oscillators. It assumes weak coupling, identical or nearly identical oscillators, and interactions that depend sinusoidally on the phase difference between each pair. Motivated by chemical and biological oscillators, it is used widely, for example in neuroscience and flame dynamics.",
+      "wikipedia": {
+        "title": "Kuramoto model",
+        "url": "https://en.wikipedia.org/wiki/Kuramoto_model",
+        "description": "Exactly solvable model of coupled oscillators",
+        "extract": "The Kuramoto model (or Kuramoto–Daido model), first proposed by Yoshiki Kuramoto (蔵本 由紀, Kuramoto Yoshiki), is a mathematical model used in describing synchronization. More specifically, it is a model for the behavior of a large set of coupled oscillators. Its formulation was motivated by the behavior of systems of chemical and biological oscillators, and it has found widespread applications in areas such as neuroscience and oscillating flame dynamics. Kuramoto was quite surprised when the behavior of some physical systems, namely coupled arrays of Josephson junctions, followed his model.\nThe model makes several assumptions, including that there is weak coupling, that the oscillators are identical or nearly identical, and that interactions depend sinusoidally on the phase difference between each pair of objects.",
+        "revisionId": 1388423476,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Yoshiki Kuramoto"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 77
+      }
+    },
+    "concept-learning": {
+      "conceptId": "concept-learning",
+      "summary": "Learning is the process of acquiring new understanding, knowledge, behaviour, skills, values, attitudes or preferences. Humans, other animals and some machines can learn, and there is evidence for some kind of learning in certain plants. Some learning follows from a single event, such as being burned by a hot stove, but much skill and knowledge accumulates through repeated experience, and the changes it brings can last a lifetime.",
+      "wikipedia": {
+        "title": "Learning",
+        "url": "https://en.wikipedia.org/wiki/Learning",
+        "description": "Process of acquiring new knowledge",
+        "extract": "Learning is the process of acquiring new understanding, knowledge, behavior, skills, values, attitudes, and preferences. The ability to learn is possessed by humans, other animals, and some machines. There is also evidence for some kind of learning in certain plants. Some learning is immediate, induced by a single event (e.g. being burned by a hot stove), but much skill and knowledge accumulate from repeated experiences. The changes induced by learning often last a lifetime, and it is hard to distinguish learned material that seems to be \"lost\" from that which cannot be retrieved.\nHuman learning begins at birth and may even start before birth and continues until death as a consequence of ongoing interactions between people and their environment. The nature and processes involved in learning are studied in many established fields (including educational psychology, neuropsychology, experimental psychology, Cognitive science, and pedagogy), as well as emerging fields of knowledge (e.g. with a shared interest in the topic of learning from safety events such as incidents or accidents, or in collaborative learning health systems). Research in such fields has led to the significant identification of various sorts of learning. For example, learning may occur as a result of habituation, or classical conditioning, operant conditioning or as a result of more complex activities such as play, seen only in more cognitively complex animals. Learning may occur consciously or without conscious awareness. Learning that an aversive event cannot be avoided or escaped may result in a condition called learned helplessness. There is evidence for human behavioral learning prenatally, in which habituation has been observed as early as 32 weeks into gestation, indicating that the central nervous system is sufficiently developed and primed for learning and memory to occur very early on in development.\nPlay has been approached by several theorists as a form of learning. Children experiment with the world, learn the rules, and learn to interact through play. Lev Vygotsky agrees that play is pivotal for children's development, since they make meaning of their environment through playing educational games. For Vygotsky, however, play is the first form of learning language and communication, and the stage where a child begins to understand rules and symbols. This has led to a view that learning in organisms is always related to semiosis, and is often associated with representational systems/activity.",
+        "revisionId": 1386100354,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 93
+      }
+    },
     "concept-learning-systems": {
       "conceptId": "concept-learning-systems",
       "summary": "Learning is the process of acquiring new understanding, knowledge, behaviour, skills, values or preferences. Humans, other animals and some machines can learn, and there is evidence for some kind of learning in certain plants. Some learning happens from a single event, but much accumulates through repeated experience, and its effects can last a lifetime.",
@@ -583,6 +1178,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 22
+      }
+    },
+    "concept-limit-cycles": {
+      "conceptId": "concept-limit-cycles",
+      "summary": "A limit cycle is a closed trajectory in a two-dimensional phase space that at least one other trajectory spirals into as time runs forward or backward. Such behaviour appears in some nonlinear systems, and limit cycles are used to model many real oscillating systems. Their study was begun by Henri Poincaré.",
+      "wikipedia": {
+        "title": "Limit cycle",
+        "url": "https://en.wikipedia.org/wiki/Limit_cycle",
+        "description": "Behavior in a nonlinear system",
+        "extract": "In mathematics, in the study of dynamical systems with two-dimensional phase space, a limit cycle is a closed trajectory in phase space having the property that at least one other trajectory spirals into it either as time approaches infinity or as time approaches negative infinity. Such behavior is exhibited in some nonlinear systems. Limit cycles have been used to model the behavior of many real-world oscillatory systems. The study of limit cycles was initiated by Henri Poincaré (1854–1912).",
+        "revisionId": 1353668353,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Henri Poincaré",
+        "Balthasar van der Pol"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 72
       }
     },
     "concept-living-systems-theory": {
@@ -634,6 +1253,107 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 7
+      }
+    },
+    "concept-logistic-map": {
+      "conceptId": "concept-logistic-map",
+      "summary": "The logistic map is a discrete dynamical system defined by a quadratic difference equation, xₙ₊₁ = r·xₙ(1 − xₙ), and is an archetypal example of how complex, chaotic behaviour can arise from very simple nonlinear equations. Edward Lorenz used it in the 1960s to study irregular solutions in climate systems, and Robert May popularised it in 1976 as a discrete-time population model analogous to Verhulst's logistic equation. Mitchell Feigenbaum was among those who studied it further.",
+      "wikipedia": {
+        "title": "Logistic map",
+        "url": "https://en.wikipedia.org/wiki/Logistic_map",
+        "description": "Simple polynomial map exhibiting chaotic behavior",
+        "extract": "The logistic map is a discrete dynamical system defined by the quadratic difference equation [equation omitted — see the article]\nIt is a recurrence relation and a polynomial mapping of degree 2. It is often referred to as an archetypal example of how complex, chaotic behaviour can arise from very simple nonlinear dynamical equations.\nThe map was initially used by Edward Lorenz in the 1960s to showcase properties of irregular solutions in climate systems. It was popularized in a 1976 paper by the biologist Robert May, in part as a discrete-time demographic model analogous to the logistic equation written down by Pierre François Verhulst. Other researchers who have contributed to the study of the logistic map include Stanisław Ulam, John von Neumann, Pekka Myrberg, Oleksandr Sharkovsky, Nicholas Metropolis, and Mitchell Feigenbaum.",
+        "revisionId": 1385697172,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "bifurcation",
+      "people": [
+        "Pierre-François Verhulst",
+        "Robert May",
+        "Edward Lorenz",
+        "Mitchell Feigenbaum"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 66
+      }
+    },
+    "concept-lorenz-system": {
+      "conceptId": "concept-lorenz-system",
+      "summary": "The Lorenz system is a set of three ordinary differential equations developed by the meteorologist Edward Lorenz while studying atmospheric convection. It is a classic example of chaos: its output is highly sensitive to small changes in its starting conditions. For certain parameter values its solutions trace the butterfly-shaped Lorenz attractor. Although the system is deterministic, its chaotic nature makes long-term prediction practically impossible, which gave rise to the idea of the butterfly effect.",
+      "wikipedia": {
+        "title": "Lorenz system",
+        "url": "https://en.wikipedia.org/wiki/Lorenz_system",
+        "description": "Chaotic model of atmospheric convection",
+        "extract": "The Lorenz system is a set of three ordinary differential equations, first developed by the meteorologist Edward Lorenz while studying atmospheric convection. It is a classic example of a system that can exhibit chaotic behavior, meaning that its output can be highly sensitive to small changes in its starting conditions.\nFor certain values of its parameters, the system's solutions form a complex, looping pattern known as the Lorenz attractor. The shape of this attractor, when graphed, is famously said to resemble a butterfly. The system's extreme sensitivity to initial conditions gave rise to the popular concept of the butterfly effect—the idea that a small event, like the flap of a butterfly's wings, could ultimately alter large-scale weather patterns. While the system is deterministic—its future behavior is fully determined by its initial conditions—its chaotic nature makes long-term prediction practically impossible.\nThe behavior of the system depends on the choice of parameters. For some ranges of parameters, the system is predictable: trajectories settle into fixed points or simple periodic orbits, making the long-term behavior easy to describe. For example, when ρ < 1, all solutions converge to the origin, and for certain moderate values of ρ, σ, and β, solutions converge to symmetric steady states.\nIn contrast, for other parameter ranges, the system becomes chaotic. With the well-known parameters σ = 10, ρ = 28, and β = 8/3, the solutions never settle down but instead trace out the butterfly-shaped Lorenz attractor. In this regime, small differences in initial conditions grow exponentially.",
+        "revisionId": 1391367289,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "attractor",
+      "people": [
+        "Edward Lorenz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 67
+      }
+    },
+    "concept-lotka-volterra-equations": {
+      "conceptId": "concept-lotka-volterra-equations",
+      "summary": "The Lotka–Volterra equations are a pair of first-order nonlinear differential equations describing two interacting species, a predator and its prey: prey grow at rate αx and are eaten at rate βxy, while predators die at rate γy and grow at rate δxy. Their solutions are deterministic and continuous, and the model is an example of a broader class of population models covering predation, competition, disease and mutualism.",
+      "wikipedia": {
+        "title": "Lotka–Volterra equations",
+        "url": "https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations",
+        "description": "Equations modelling predator–prey cycles",
+        "extract": "The Lotka–Volterra equations, also known as the Lotka–Volterra predator–prey model, are a pair of first-order nonlinear differential equations, frequently used to describe the dynamics of biological systems in which two species interact, one as a predator and the other as prey. The populations change through time according to the pair of equations: dxdt=αx−βxy,dydt=−γy+δxy,\nwhere [equation omitted — see the article]\nThe solution of the differential equations is deterministic and continuous. This, in turn, implies that the generations of both the predator and prey are continually overlapping.\nThe Lotka–Volterra system of equations is an example of a Kolmogorov population model (not to be confused with the better known Kolmogorov equations), which is a more general framework that can model the dynamics of ecological systems with predator–prey interactions, competition, disease, and mutualism.",
+        "revisionId": 1389193044,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alfred Lotka",
+        "Vito Volterra"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 83
+      }
+    },
+    "concept-lyapunov-exponents": {
+      "conceptId": "concept-lyapunov-exponents",
+      "summary": "A Lyapunov exponent measures the exponential rate at which two infinitesimally close trajectories of a dynamical system separate: an initial separation δ₀ grows roughly as e^(λt)|δ₀|. There is a spectrum of exponents, one per dimension of the phase space; the largest, the maximal Lyapunov exponent, sets how predictable the system is. A positive maximal exponent is usually taken as a sign that the system is chaotic.",
+      "wikipedia": {
+        "title": "Lyapunov exponent",
+        "url": "https://en.wikipedia.org/wiki/Lyapunov_exponent",
+        "description": "Rate of separation of infinitesimally close trajectories",
+        "extract": "In mathematics, the Lyapunov exponent or Lyapunov characteristic exponent of a dynamical system is a quantity that characterizes the exponential rate of separation of infinitesimally close trajectories. Quantitatively, two trajectories in phase space with initial separation vector 𝜹0 diverge (provided that the divergence can be treated within the linearized approximation) at a rate given by\n|𝜹(t)|≈eλt|𝜹0|\nwhere λ is the Lyapunov exponent.\nThe rate of separation can be different for different orientations of initial separation vector. Thus, there is a spectrum of Lyapunov exponents—equal in number to the dimensionality of the phase space. It is common to refer to the largest one as the maximal Lyapunov exponent (MLE), because it determines a notion of predictability for a dynamical system. A positive MLE is usually taken as an indication that the system is chaotic (provided some other conditions are met, e.g., phase space compactness). This is because for the MLE to be more than 0, the average derivative needs to be more than 1, since we find its logarithms. If the average derivatives are above 1, it means that the function grows exponentially, which makes it so that any small change between initial values increase from their original value, so the function is divergent. If it is less than 0, it means that the average derivative is less than 1, which means that the function is decreasing, which would make any changes in the initial values decrease over time, making the function convergent. Note that an arbitrary initial separation vector will typically contain some component in the direction associated with the MLE, and because of the exponential growth rate, the effect of the other exponents will diminish over time.\nThe exponent is named after Aleksandr Lyapunov.",
+        "revisionId": 1388457047,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Lyapunov_Exponents",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Lyapunov_exponent"
+      },
+      "diagram": null,
+      "people": [
+        "Aleksandr Lyapunov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 53
       }
     },
     "concept-multi-level-emergence": {
@@ -688,6 +1408,27 @@
         "row": 25
       }
     },
+    "concept-multistability": {
+      "conceptId": "concept-multistability",
+      "summary": "Multistability is the property of a dynamical system having several stable equilibrium points. Mathematically there must also be unstable equilibria between the stable ones, so which stable state the system settles into depends on where it starts and what pushes it.",
+      "wikipedia": {
+        "title": "Multistability",
+        "url": "https://en.wikipedia.org/wiki/Multistability",
+        "description": "Property of having multiple stable equilibrium points",
+        "extract": "In a dynamical system, multistability is the property of having multiple stable equilibrium points in the vector space spanned by the states in the system. By mathematical necessity, there must also be unstable equilibrium points between the stable points. Points that are stable in some dimensions and unstable in others are termed unstable, as is the case with the first three Lagrangian points.",
+        "revisionId": 1159416436,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "tipping-point",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 85
+      }
+    },
     "concept-nested-systems": {
       "conceptId": "concept-nested-systems",
       "summary": "A hierarchy arranges items as being above, below or at the same level as one another, and is an important idea in systems theory, biology, computer science, organisation theory and the social sciences. In a nested arrangement, each item contains the items below it, so a system is made of subsystems that are themselves made of smaller parts. Elements are linked vertically to their immediate superior or subordinate, and horizontally through a common superior.",
@@ -714,6 +1455,54 @@
         "row": 24
       }
     },
+    "concept-nonlinear-dynamics": {
+      "conceptId": "concept-nonlinear-dynamics",
+      "summary": "Nonlinear dynamics studies systems whose output does not change in proportion to their input, as they evolve over time. Because most real systems are inherently nonlinear, such problems concern engineers, biologists, physicists and mathematicians alike. Nonlinear dynamical systems can appear chaotic, unpredictable or counterintuitive, in contrast with the much simpler behaviour of linear systems.",
+      "wikipedia": {
+        "title": "Nonlinear system",
+        "url": "https://en.wikipedia.org/wiki/Nonlinear_system",
+        "description": "System where changes of output are not proportional to changes of input",
+        "extract": "In mathematics and science, a nonlinear system (or a non-linear system) is a system in which the change of the output is not directly proportional to the change of the input. Nonlinear problems are of interest to engineers, biologists, physicists, mathematicians, and many other scientists since most systems are inherently nonlinear in nature. Nonlinear dynamical systems, describing changes in variables over time, may appear chaotic, unpredictable, or counterintuitive, contrasting with much simpler linear systems.\nTypically, the behavior of a nonlinear system is described in mathematics by a nonlinear system of equations, which is a set of simultaneous equations in which the unknowns (or the unknown functions in the case of differential equations) appear as variables of a polynomial of degree higher than one or in the argument of a function which is not a polynomial of degree one. In other words, in a nonlinear system of equations, the equation(s) to be solved cannot be written as a linear combination of the unknown variables or functions that appear in them. Systems can be defined as nonlinear, regardless of whether known linear functions appear in the equations. In particular, a differential equation is linear if it is linear in terms of the unknown function and its derivatives, even if nonlinear in terms of the other variables appearing in it.\nAs nonlinear dynamical equations are difficult to solve, nonlinear systems are commonly approximated by linear equations (linearization). This works well up to some accuracy and some range for the input values, but some interesting phenomena such as solitons, chaos, and singularities are hidden by linearization. It follows that some aspects of the dynamic behavior of a nonlinear system can appear to be counterintuitive, unpredictable or even chaotic. Although such chaotic behavior may resemble random behavior, it is in fact not random. For example, some aspects of the weather are seen to be chaotic, where simple changes in one part of the system produce complex effects throughout. This nonlinearity is one of the reasons why accurate long-term forecasts are impossible with current technology.\nSome authors use the term nonlinear science for the study of nonlinear systems. This term is disputed by others:",
+        "revisionId": 1390469322,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Henri Poincaré",
+        "Aleksandr Lyapunov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 45
+      }
+    },
+    "concept-nonlinear-systems": {
+      "conceptId": "concept-nonlinear-systems",
+      "summary": "A nonlinear system is one in which the change of the output is not directly proportional to the change of the input. Mathematically it is described by equations in which the unknowns appear in polynomials of degree higher than one or inside other non-linear functions. Most systems in nature are inherently nonlinear, and their dynamics can be chaotic, unpredictable or counterintuitive compared with linear systems.",
+      "wikipedia": {
+        "title": "Nonlinear system",
+        "url": "https://en.wikipedia.org/wiki/Nonlinear_system",
+        "description": "System where changes of output are not proportional to changes of input",
+        "extract": "In mathematics and science, a nonlinear system (or a non-linear system) is a system in which the change of the output is not directly proportional to the change of the input. Nonlinear problems are of interest to engineers, biologists, physicists, mathematicians, and many other scientists since most systems are inherently nonlinear in nature. Nonlinear dynamical systems, describing changes in variables over time, may appear chaotic, unpredictable, or counterintuitive, contrasting with much simpler linear systems.\nTypically, the behavior of a nonlinear system is described in mathematics by a nonlinear system of equations, which is a set of simultaneous equations in which the unknowns (or the unknown functions in the case of differential equations) appear as variables of a polynomial of degree higher than one or in the argument of a function which is not a polynomial of degree one. In other words, in a nonlinear system of equations, the equation(s) to be solved cannot be written as a linear combination of the unknown variables or functions that appear in them. Systems can be defined as nonlinear, regardless of whether known linear functions appear in the equations. In particular, a differential equation is linear if it is linear in terms of the unknown function and its derivatives, even if nonlinear in terms of the other variables appearing in it.\nAs nonlinear dynamical equations are difficult to solve, nonlinear systems are commonly approximated by linear equations (linearization). This works well up to some accuracy and some range for the input values, but some interesting phenomena such as solitons, chaos, and singularities are hidden by linearization. It follows that some aspects of the dynamic behavior of a nonlinear system can appear to be counterintuitive, unpredictable or even chaotic. Although such chaotic behavior may resemble random behavior, it is in fact not random. For example, some aspects of the weather are seen to be chaotic, where simple changes in one part of the system produce complex effects throughout. This nonlinearity is one of the reasons why accurate long-term forecasts are impossible with current technology.\nSome authors use the term nonlinear science for the study of nonlinear systems. This term is disputed by others:",
+        "revisionId": 1390469322,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Henri Poincaré",
+        "Aleksandr Lyapunov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 46
+      }
+    },
     "concept-open-systems": {
       "conceptId": "concept-open-systems",
       "summary": "An open system is a system that interacts with its environment by exchanging information, energy or matter across its boundary; it contrasts with an isolated system, which exchanges none of these. A viable open system keeps its identity through regulated, semi-permeable boundaries while allowing adaptive flows. The concept was formalised to connect the theory of the organism with thermodynamics and evolutionary theory, and was later extended by information theory and systems theory.",
@@ -735,6 +1524,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 37
+      }
+    },
+    "concept-oscillator-networks": {
+      "conceptId": "concept-oscillator-networks",
+      "summary": "Oscillator networks are large sets of coupled oscillators, and the Kuramoto model, proposed by Yoshiki Kuramoto, is the standard mathematical model of how they synchronise. It assumes weak coupling, nearly identical oscillators, and interactions that depend sinusoidally on the phase difference between each pair. Motivated by chemical and biological oscillators, it is applied in neuroscience and flame dynamics, and was found to describe coupled arrays of Josephson junctions.",
+      "wikipedia": {
+        "title": "Kuramoto model",
+        "url": "https://en.wikipedia.org/wiki/Kuramoto_model",
+        "description": "Exactly solvable model of coupled oscillators",
+        "extract": "The Kuramoto model (or Kuramoto–Daido model), first proposed by Yoshiki Kuramoto (蔵本 由紀, Kuramoto Yoshiki), is a mathematical model used in describing synchronization. More specifically, it is a model for the behavior of a large set of coupled oscillators. Its formulation was motivated by the behavior of systems of chemical and biological oscillators, and it has found widespread applications in areas such as neuroscience and oscillating flame dynamics. Kuramoto was quite surprised when the behavior of some physical systems, namely coupled arrays of Josephson junctions, followed his model.\nThe model makes several assumptions, including that there is weak coupling, that the oscillators are identical or nearly identical, and that interactions depend sinusoidally on the phase difference between each pair of objects.",
+        "revisionId": 1388423476,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Oscillator_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Kuramoto_model"
+      },
+      "diagram": null,
+      "people": [
+        "Arthur Winfree",
+        "Yoshiki Kuramoto"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 63
       }
     },
     "concept-pattern-formation": {
@@ -760,6 +1578,147 @@
         "row": 16
       }
     },
+    "concept-period-doubling-bifurcation": {
+      "conceptId": "concept-period-doubling-bifurcation",
+      "summary": "A period-doubling bifurcation occurs when a slight change in a system's parameters makes a new periodic trajectory emerge with twice the period of the original, so values take twice as long to repeat. An infinite sequence of such bifurcations, a period-doubling cascade, is one route by which dynamical systems become chaotic, and in hydrodynamics one route to turbulence.",
+      "wikipedia": {
+        "title": "Period-doubling bifurcation",
+        "url": "https://en.wikipedia.org/wiki/Period-doubling_bifurcation",
+        "description": "Event in dynamical systems theory",
+        "extract": "In dynamical systems theory, a period-doubling bifurcation occurs when a slight change in a system's parameters causes a new periodic trajectory to emerge from an existing periodic trajectory—the new one having double the period of the original. With the doubled period, it takes twice as long (or, in a discrete dynamical system, twice as many iterations) for the numerical values visited by the system to repeat themselves.\nA period-halving bifurcation occurs when a system switches to a new behavior with half the period of the original system.\nA period-doubling cascade is an infinite sequence of period-doubling bifurcations. Such cascades are one route by which dynamical systems can develop chaos. In hydrodynamics, they are one of the possible routes to turbulence.",
+        "revisionId": 1315027005,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "bifurcation",
+      "people": [
+        "Mitchell Feigenbaum"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 69
+      }
+    },
+    "concept-phase-space": {
+      "conceptId": "concept-phase-space",
+      "summary": "The phase space of a physical system is the set of all its possible states under a chosen description, with each state corresponding to exactly one point. For mechanical systems it usually consists of all possible values of position and momentum. The concept was developed in the late 19th century by Ludwig Boltzmann, Henri Poincaré and Josiah Willard Gibbs.",
+      "wikipedia": {
+        "title": "Phase space",
+        "url": "https://en.wikipedia.org/wiki/Phase_space",
+        "description": "Space of all possible states that a system can take",
+        "extract": "The phase space of a physical system is the set of all possible physical states of the system when described by a given parameterization. Each possible state corresponds uniquely to a point in the phase space. For mechanical systems, the phase space usually consists of all possible values of the position and momentum parameters. It is the direct product of direct space and reciprocal space. The concept of phase space was developed in the late 19th century by Ludwig Boltzmann, Henri Poincaré, and Josiah Willard Gibbs.",
+        "revisionId": 1391748866,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ludwig Boltzmann",
+        "Henri Poincaré",
+        "Josiah Willard Gibbs"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 74
+      }
+    },
+    "concept-phase-transitions": {
+      "conceptId": "concept-phase-transitions",
+      "summary": "A phase transition is the physical process by which a medium passes from one state to another, most familiarly between solid, liquid and gas. Within a phase the properties are uniform; at a transition, some properties change as external conditions such as temperature or pressure change, sometimes discontinuously — a liquid boiling into gas changes volume abruptly. The conditions at which the change occurs define the transition point.",
+      "wikipedia": {
+        "title": "Phase transition",
+        "url": "https://en.wikipedia.org/wiki/Phase_transition",
+        "description": "Physical process of transition between basic states of matter",
+        "extract": "In physics, chemistry and biology, a phase transition (or phase change) is the physical process of transition between one state of a medium and another. Commonly the term is used to refer to changes among the basic states of matter: solid, liquid, and gas, and in rare cases, plasma. A phase of a thermodynamic system and the states of matter have uniform physical properties. During a phase transition of a given medium, certain properties of the medium change as a result of the change of external conditions, such as temperature or pressure. This can be a discontinuous change; for example, a liquid may become gas upon heating to its boiling point, resulting in an abrupt change in volume. The identification of the external conditions at which a transformation occurs defines the phase transition point.",
+        "revisionId": 1389592728,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [
+        "Paul Ehrenfest",
+        "Lev Landau"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 59
+      }
+    },
+    "concept-poincare-map": {
+      "conceptId": "concept-poincare-map",
+      "summary": "A Poincaré (first-recurrence) map follows a trajectory of a continuous dynamical system each time it crosses a chosen lower-dimensional surface, the Poincaré section, transverse to the flow: it maps one crossing point to the next. The result is a discrete dynamical system with one dimension fewer than the original, which makes periodic and other orbits easier to analyse. It is named after Henri Poincaré.",
+      "wikipedia": {
+        "title": "Poincaré map",
+        "url": "https://en.wikipedia.org/wiki/Poincar%C3%A9_map",
+        "description": "Type of map used in mathematics, particularly dynamical systems",
+        "extract": "In mathematics, particularly in dynamical systems, a first recurrence map or Poincaré map, named after Henri Poincaré, is the intersection of a periodic orbit in the state space of a continuous dynamical system with a certain lower-dimensional subspace, called the Poincaré section, transversal to the flow of the system. More precisely, one considers a periodic orbit with initial conditions within a section of the space, which leaves that section afterwards, and observes the point at which this orbit first returns to the section. One then creates a map to send the first point to the second, hence the name first recurrence map. The transversality of the Poincaré section means that periodic orbits starting on the subspace flow through it and not parallel to it.\nA Poincaré map can be interpreted as a discrete dynamical system with a state space that is one dimension smaller than the original continuous dynamical system. Because it preserves many properties of periodic and quasiperiodic orbits of the original system and has a lower-dimensional state space, it is often used for analyzing the original system in a simpler way. In practice this is not always possible as there is no general method to construct a Poincaré map.\nA Poincaré map differs from a recurrence plot in that space, not time, determines when to plot a point. For instance, the locus of the Moon when the Earth is at perihelion is a recurrence plot; the locus of the Moon when it passes through the plane perpendicular to the Earth's orbit and passing through the Sun and the Earth at perihelion is a Poincaré map. It was used by Michel Hénon to study the motion of stars in a galaxy, because the path of a star projected onto a plane looks like a tangled mess, while the Poincaré map shows the structure more clearly.",
+        "revisionId": 1278287736,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Henri Poincaré"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 73
+      }
+    },
+    "concept-reaction-diffusion-systems": {
+      "conceptId": "concept-reaction-diffusion-systems",
+      "summary": "Reaction–diffusion systems are mathematical models of quantities that change through local reactions and spread through diffusion — most commonly the concentrations of chemicals that transform into one another and diffuse across space. They also describe non-chemical processes in biology, geology, physics and ecology. Mathematically they are semi-linear parabolic partial differential equations.",
+      "wikipedia": {
+        "title": "Reaction–diffusion system",
+        "url": "https://en.wikipedia.org/wiki/Reaction%E2%80%93diffusion_system",
+        "description": "Type of mathematical model",
+        "extract": "Reaction–diffusion systems are mathematical models that correspond to several physical phenomena. The most common is the change in space and time of the concentration of one or more chemical substances: local chemical reactions in which the substances are transformed into each other, and diffusion which causes the substances to spread out over a surface in space. Reaction–diffusion dynamics is the specialization of dynamical systems theory that studies reaction–diffusion systems.\nReaction–diffusion systems are naturally applied in chemistry. However, the system can also describe dynamical processes of non-chemical nature. Examples are found in biology, geology and physics (neutron diffusion theory) and ecology. Mathematically, reaction–diffusion systems take the form of semi-linear parabolic partial differential equations. They can be represented in the general form [equation omitted — see the article]\nwhere q(x, t) represents the unknown vector function, D is a diagonal matrix of diffusion coefficients, and R accounts for all local reactions. The solutions of reaction–diffusion equations display a wide range of behaviours, including the formation of travelling waves and wave-like phenomena as well as other self-organized patterns like stripes, hexagons or more intricate structure like dissipative solitons. Such patterns have been dubbed \"Turing patterns\". Each function, for which a reaction diffusion differential equation holds, represents in fact a concentration variable.",
+        "revisionId": 1391214674,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alan Turing"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 81
+      }
+    },
+    "concept-rossler-attractor": {
+      "conceptId": "concept-rossler-attractor",
+      "summary": "The Rössler attractor is the attractor of the Rössler system, three non-linear ordinary differential equations studied by Otto Rössler in the 1970s that show chaotic dynamics tied to the fractal structure of the attractor. Rössler intended it to behave like the Lorenz attractor while being easier to analyse; orbits spiral outward around an unstable fixed point before being reinjected. He likened it to a taffy-pulling machine.",
+      "wikipedia": {
+        "title": "Rössler attractor",
+        "url": "https://en.wikipedia.org/wiki/R%C3%B6ssler_attractor",
+        "description": "Attractor for chaotic Rössler system",
+        "extract": "The Rössler attractor (/ˈrɒslər/) is the attractor for the Rössler system, a system of three non-linear ordinary differential equations originally studied by Otto Rössler in the 1970s. These differential equations define a continuous-time dynamical system that exhibits chaotic dynamics associated with the fractal properties of the attractor. Rössler interpreted it as a formalization of a taffy-pulling machine.\nSome properties of the Rössler system can be deduced via linear methods such as eigenvectors, but the main features of the system require non-linear methods such as Poincaré maps and bifurcation diagrams. The original Rössler paper states the Rössler attractor was intended to behave similarly to the Lorenz attractor, but also be easier to analyze qualitatively. An orbit within the attractor follows an outward spiral close to the x,y plane around an unstable fixed point. Once the graph spirals out enough, a second fixed point influences the graph, causing a rise and twist in the z-dimension. In the time domain, it becomes apparent that although each variable is oscillating within a fixed range of values, the oscillations are chaotic. This attractor has some similarities to the Lorenz attractor, but is simpler and has only one manifold. Otto Rössler designed the Rössler attractor in 1976, but the originally theoretical equations were later found to be useful in modeling equilibrium in chemical reactions.",
+        "revisionId": 1390060294,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "attractor",
+      "people": [
+        "Otto Rössler"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 90
+      }
+    },
     "concept-scale-invariance": {
       "conceptId": "concept-scale-invariance",
       "summary": "Scale invariance is a feature of objects or laws that do not change when scales of length, energy or other variables are multiplied by a common factor, and so represent a universality. The transformation involved is called a dilatation, and it can form part of a larger conformal symmetry.",
@@ -779,6 +1738,36 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 44
+      }
+    },
+    "concept-scaling-laws": {
+      "conceptId": "concept-scaling-laws",
+      "summary": "A scaling law relates two quantities by a power law: one varies as a fixed power of the other. Many laws of physics, such as Newton's law of gravitation, are power laws, and power laws also describe the statistics of many random events, such as volcanic eruptions. Their key property is scale invariance — changing the scale of one quantity rescales the other by a constant factor — and scale-invariant relationships take the form of power laws.",
+      "wikipedia": {
+        "title": "Power law",
+        "url": "https://en.wikipedia.org/wiki/Power_law",
+        "description": "Functional relationship between two quantities",
+        "extract": "In mathematics and science, a power law is a functional relationship between two quantities, where one quantity is proportional to the other quantity raised to a constant exponent: one quantity varies as a power of another.\nMany of the laws of physics are power laws, for example Newton's law of gravitation. Power laws are also often observed in the statistical distribution of random events, such as volcanic eruptions.\nA key property of power laws is that they have scale invariance. Conversely, scale-invariant relationships have the form of power laws.",
+        "revisionId": 1382051214,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Scaling_Laws",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Power_law"
+      },
+      "diagram": "scaling",
+      "people": [
+        "Max Kleiber",
+        "Geoffrey West",
+        "Brian Enquist"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 61
       }
     },
     "concept-self-organization": {
@@ -807,6 +1796,31 @@
         "row": 14
       }
     },
+    "concept-self-organized-criticality": {
+      "conceptId": "concept-self-organized-criticality",
+      "summary": "Self-organised criticality is a property of dynamical systems that have a critical point as an attractor. They show the scale invariance typical of a phase transition's critical point without any parameter being tuned, because the system drives itself toward criticality as it evolves. The concept was put forward by Per Bak, Chao Tang and Kurt Wiesenfeld in 1987 and is considered one of the mechanisms by which complexity arises in nature, with applications from geophysics to economics.",
+      "wikipedia": {
+        "title": "Self-organized criticality",
+        "url": "https://en.wikipedia.org/wiki/Self-organized_criticality",
+        "description": "Concept in physics",
+        "extract": "Self-organized criticality (SOC) is a property of dynamical systems that have a critical point as an attractor. Their macroscopic behavior thus displays the spatial or temporal scale-invariance characteristic of the critical point of a phase transition, but without the need to tune control parameters to a precise value, because the system, effectively, tunes itself as it evolves towards criticality.\nThe concept was put forward by Per Bak, Chao Tang and Kurt Wiesenfeld (\"BTW\") in a paper following an earlier paper by Jonathan I. Katz published in 1987 in Physical Review Letters, and is considered to be one of the mechanisms by which complexity arises in nature. Its concepts have been applied across fields as diverse as geophysics, physical cosmology, evolutionary biology and ecology, bio-inspired computing and optimization (mathematics), economics, quantum gravity, sociology, solar physics, plasma physics, neurobiology and others.\nSOC is typically observed in slowly driven non-equilibrium systems with many degrees of freedom and strongly nonlinear dynamics. Many individual examples have been identified since BTW's original paper, but to date there is no known set of general characteristics that guarantee a system will display SOC.",
+        "revisionId": 1378914939,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [
+        "Per Bak",
+        "Chao Tang",
+        "Kurt Wiesenfeld"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 58
+      }
+    },
     "concept-self-similarity": {
       "conceptId": "concept-self-similarity",
       "summary": "A self-similar object is exactly or approximately similar to a part of itself: the whole has the same shape as one or more of its parts. Many real objects, such as coastlines, are statistically self-similar, showing the same statistical properties at many scales. Self-similarity is a typical property of fractals; the terminology was introduced by Benoit Mandelbrot.",
@@ -828,6 +1842,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 43
+      }
+    },
+    "concept-smale-horseshoe": {
+      "conceptId": "concept-smale-horseshoe",
+      "summary": "The horseshoe map is a class of chaotic maps of a square into itself, introduced by Stephen Smale while studying orbits of the van der Pol oscillator. The square is squeezed, stretched into a long strip and folded into a horseshoe. Most points eventually leave the square, but those that remain under repeated iteration form a fractal invariant set. Stretching and folding of this kind are typical of chaotic systems.",
+      "wikipedia": {
+        "title": "Horseshoe map",
+        "url": "https://en.wikipedia.org/wiki/Horseshoe_map",
+        "description": "Class of chaotic maps",
+        "extract": "In the mathematics of chaos theory, a horseshoe map is any member of a class of chaotic maps of the square into itself. It is a core example in the study of dynamical systems. The map was introduced by Stephen Smale while studying the behavior of the orbits of the van der Pol oscillator. The action of the map is defined geometrically by squishing the square, then stretching the result into a long strip, and finally folding the strip into the shape of a horseshoe.\nMost points eventually leave the square under the action of the map. They go to the side caps where they will, under iteration, converge to a fixed point in one of the caps. The points that remain in the square under repeated iteration form a fractal set and are part of the invariant set of the map.\nThe squishing, stretching and folding of the horseshoe map are typical of chaotic systems, but not necessary or even sufficient.\nIn the horseshoe map, the squeezing and stretching are uniform. They compensate each other so that the area of the square does not change. The folding is done neatly, so that the orbits that remain forever in the square can be simply described.\nFor a horseshoe map:",
+        "revisionId": 1371817732,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Stephen Smale"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 91
       }
     },
     "concept-spontaneous-order": {
@@ -860,6 +1897,34 @@
         "row": 15
       }
     },
+    "concept-stability-theory": {
+      "conceptId": "concept-stability-theory",
+      "summary": "Stability theory studies whether solutions of differential equations and trajectories of dynamical systems stay close to their original course when the initial conditions are slightly perturbed. The heat equation, for example, is stable: small changes in the initial data lead only to small changes in temperature later. In dynamical systems an orbit is called Lyapunov stable if nearby points stay in a small neighbourhood of it, and various criteria exist to prove stability or instability.",
+      "wikipedia": {
+        "title": "Stability theory",
+        "url": "https://en.wikipedia.org/wiki/Stability_theory",
+        "description": "Part of mathematics that addresses the stability of solutions",
+        "extract": "In mathematics, stability theory addresses the stability of solutions of differential equations and of trajectories of dynamical systems under small perturbations of initial conditions. The heat equation, for example, is a stable partial differential equation because small perturbations of initial data lead to small variations in temperature at a later time as a result of the maximum principle. In partial differential equations one may measure the distances between functions using Lp norms or the sup norm, while in differential geometry one may measure the distance between spaces using the Gromov–Hausdorff distance.\nIn dynamical systems, an orbit is called Lyapunov stable if the forward orbit of any point is in a small enough neighborhood or it stays in a small (but perhaps, larger) neighborhood. Various criteria have been developed to prove stability or instability of an orbit. Under favorable circumstances, the question may be reduced to a well-studied problem involving eigenvalues of matrices. A more general method involves Lyapunov functions. In practice, any one of a number of different stability criteria are applied.",
+        "revisionId": 1385051050,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Stability_Theory",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Stability_theory"
+      },
+      "diagram": null,
+      "people": [
+        "Aleksandr Lyapunov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 47
+      }
+    },
     "concept-statistical-complexity": {
       "conceptId": "concept-statistical-complexity",
       "summary": "Statistical complexity is a measure of complexity first proposed by the physicist Peter Grassberger under the name forecasting complexity, and later renamed statistical complexity by James P. Crutchfield and Karl Young.",
@@ -887,6 +1952,59 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 8
+      }
+    },
+    "concept-stochastic-resonance": {
+      "conceptId": "concept-stochastic-resonance",
+      "summary": "Stochastic resonance is a behaviour of nonlinear systems in which random fluctuations produce deterministic changes at the macroscopic level. The system's nonlinearity amplifies certain resonant parts of background noise, so that, immersed in the right amount of noise, the system becomes sensitive to external signals too weak to affect it on their own. It was first proposed in the context of climate.",
+      "wikipedia": {
+        "title": "Stochastic resonance",
+        "url": "https://en.wikipedia.org/wiki/Stochastic_resonance",
+        "description": "Signal boosting phenomenon using white noise",
+        "extract": "Stochastic resonance (SR) is a mathematical mechanism and behavior of nonlinear systems (that is, systems in which the change of the output is not proportional to the change of the input) where random (stochastic) fluctuations in the microstate of a system (that is, its specific configuration, including the precise positions and momenta of all its individual particles or components) cause deterministic (that is, non-random) changes in a macrostate (that is, a subset of the system's microstates).\nThis occurs when the nonlinear nature of the system amplifies certain (resonant) portions of the fluctuations, while not amplifying other portions of the noise. The nonlinear system, immersed in a certain level of stochastic background noise, becomes sensitive to external perturbations that would be too weak to influence it in the absence of such noise.\nOriginally proposed in the context of climate dynamics, over time it has become important in numerous fields that study a wide variety of systems, particularly in information theory and in neuroscience. Phenomena attributable to stochastic resonance have also been observed in other types of physical systems, such as chemical reactions, quantum systems, and industrial processes. Stochastic resonance is also closely related to the concept of dithering in signal analysis, although how similar or how different the two concepts are depends on the particular definition considered.\nStochastic resonance was discovered and proposed for the first time in 1981 to explain the periodic recurrence of ice ages. Nowadays stochastic resonance is commonly invoked when noise and nonlinearity concur to determine an increase of order in a system's response.\nSee the Review of Modern Physics article \"Stochastic resonance\" for a comprehensive overview of stochastic resonance.",
+        "revisionId": 1385989093,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Roberto Benzi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 87
+      }
+    },
+    "concept-strange-attractors": {
+      "conceptId": "concept-strange-attractors",
+      "summary": "A strange attractor is an attractor of a chaotic system: a set of states toward which the system evolves from many starting points, but on which its motion never settles into a fixed point or simple cycle. The cited article covers attractors in general — sets of states that nearby states approach and stay close to even when disturbed, drawn as regions of the system's state space.",
+      "wikipedia": {
+        "title": "Attractor",
+        "url": "https://en.wikipedia.org/wiki/Attractor",
+        "description": "Limiting set in dynamical systems",
+        "extract": "In the mathematical field of dynamical systems, an attractor is a set of states toward which a system tends to evolve, for a wide variety of starting conditions of the system. System values that get close enough to the attractor values remain close even if slightly disturbed.\nIn finite-dimensional systems, the evolving variable may be represented algebraically as an n-dimensional vector. The attractor is a region in n-dimensional space. In physical systems, the n dimensions may be, for example, two or three positional coordinates for each of one or more physical entities; in economic systems, they may be separate variables such as the inflation rate and the unemployment rate.\nIf the evolving variable is two- or three-dimensional, the attractor of the dynamic process can be represented geometrically in two or three dimensions, (as for example in the three-dimensional case depicted to the right). An attractor can be a point, a finite set of points, a curve, a manifold, or even a complicated set with a fractal structure known as a strange attractor (see strange attractor below). If the variable is a scalar, the attractor is a subset of the real number line. Describing the attractors of chaotic dynamical systems has been one of the achievements of chaos theory.\nA trajectory of the dynamical system in the attractor does not have to satisfy any special constraints except for remaining on the attractor, forward in time. The trajectory may be periodic or chaotic. If a set of points is periodic or chaotic, but the flow in the neighborhood is away from the set, the set is not an attractor, but instead is called a repeller (or repellor).",
+        "revisionId": 1375073514,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Strange_Attractors",
+        "originalStatus": "ok",
+        "originalResolvedTitle": "Strange Attractors",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Attractor"
+      },
+      "diagram": "attractor",
+      "people": [
+        "Edward Lorenz",
+        "David Ruelle",
+        "Floris Takens"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 52
       }
     },
     "concept-strong-emergence": {
@@ -918,6 +2036,31 @@
         "row": 11
       }
     },
+    "concept-symbolic-dynamics": {
+      "conceptId": "concept-symbolic-dynamics",
+      "summary": "Symbolic dynamics studies dynamical systems whose states are infinite sequences of abstract symbols, evolving by a simple shift of the sequence. Such systems are relatively easy to analyse, and they are a key tool for studying more general dynamical systems: dividing the state space into a finite set of regions (a Markov partition) turns a trajectory into the sequence of regions it visits.",
+      "wikipedia": {
+        "title": "Symbolic dynamics",
+        "url": "https://en.wikipedia.org/wiki/Symbolic_dynamics",
+        "description": "Modeling a dynamical system's states as infinite sequences of symbols",
+        "extract": "In mathematics, symbolic dynamics is the study of dynamical systems defined on a discrete space consisting of infinite sequences of abstract symbols. The evolution of the dynamical system is defined as a simple shift of the sequence.\nBecause of their explicit, discrete nature, such systems are often relatively easy to characterize and understand. They form a key tool for studying topological or smooth dynamical systems, because in many important cases it is possible to reduce the dynamics of a more general dynamical system to a symbolic system. To do so, a Markov partition is used to provide a finite cover for the smooth system; each set of the cover is associated with a single symbol, and the sequences of symbols result as a trajectory of the system moves from one covering set to another.",
+        "revisionId": 1379766739,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Jacques Hadamard",
+        "Marston Morse",
+        "Gustav Hedlund"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 92
+      }
+    },
     "concept-symmetry-breaking": {
       "conceptId": "concept-symmetry-breaking",
       "summary": "In physics, symmetry breaking is a phenomenon in which a disordered but symmetric state collapses into an ordered but less symmetric one, often as a system moves to a lower energy state; which of the possible outcomes occurs can appear arbitrary. It is fundamental to modern physics, including the electroweak part of the Standard Model, and is divided into explicit and spontaneous symmetry breaking.",
@@ -925,7 +2068,7 @@
         "title": "Symmetry breaking",
         "url": "https://en.wikipedia.org/wiki/Symmetry_breaking",
         "description": "Physical process transitioning a system from a symmetric state to a more ordered state",
-        "extract": "In physics, symmetry breaking is a phenomenon where a disordered but symmetric state collapses into an ordered, but less symmetric state. This collapse is often one of many possible bifurcations that a particle can take as it approaches a lower energy state. Due to the many possibilities, an observer may assume the result of the collapse to be arbitrary. This phenomenon is fundamental to quantum field theory (QFT), and further, contemporary understandings of physics. Specifically, it plays a central role in the Glashow–Weinberg–Salam model which forms part of the Standard Model modelling the electroweak sector.\nIn an infinite system (Minkowski spacetime) symmetry breaking occurs, however in a finite system (that is, any real super-condensed system), the system is less predictable, but in many cases quantum tunneling occurs. Symmetry breaking and tunneling relate through the collapse of a particle into non-symmetric state as it seeks a lower energy.\nSymmetry breaking can be distinguished into two types, explicit and spontaneous. They are characterized by whether the equations of motion fail to be invariant, or the ground state fails to be invariant.",
+        "extract": "In physics, symmetry breaking is a phenomenon where a disordered but symmetric state collapses into an ordered, but less symmetric state. This collapse is often one of many possible bifurcations that a particle can take as it approaches a lower energy state. Due to the many possibilities, an observer may assume the result of the collapse to be arbitrary. This phenomenon is fundamental to quantum field theory (QFT), and further, contemporary understandings of physics. Specifically, it plays a central role in the Glashow–Weinberg–Salam model which forms part of the Standard Model modelling the electroweak sector. [equation omitted — see the article]\nIn an infinite system (Minkowski spacetime) symmetry breaking occurs, however in a finite system (that is, any real super-condensed system), the system is less predictable, but in many cases quantum tunneling occurs. Symmetry breaking and tunneling relate through the collapse of a particle into non-symmetric state as it seeks a lower energy.\nSymmetry breaking can be distinguished into two types, explicit and spontaneous. They are characterized by whether the equations of motion fail to be invariant, or the ground state fails to be invariant.",
         "revisionId": 1387461013,
         "fetched": "2026-12-16"
       },
@@ -939,6 +2082,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 42
+      }
+    },
+    "concept-synchronization": {
+      "conceptId": "concept-synchronization",
+      "summary": "Synchronisation is the coordination of events so that a system operates in unison, as an orchestra keeps time with its conductor. Systems whose parts operate together are synchronous; those that do not are asynchronous. Today systems around the world can be synchronised in time through satellite navigation signals and other time-transfer techniques.",
+      "wikipedia": {
+        "title": "Synchronization",
+        "url": "https://en.wikipedia.org/wiki/Synchronization",
+        "description": "Coordination of events to operate a system in unison",
+        "extract": "Synchronization is the coordination of events to operate a system in unison. For example, the conductor of an orchestra keeps the orchestra synchronized or in time. Systems that operate with all parts in synchrony are said to be synchronous or in sync—and those that are not are asynchronous.\nToday, time synchronization can occur between systems around the world through satellite navigation signals and other time and frequency transfer techniques.",
+        "revisionId": 1385662463,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Christiaan Huygens",
+        "Arthur Winfree",
+        "Yoshiki Kuramoto"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 62
       }
     },
     "concept-synergetics": {
@@ -1057,6 +2225,53 @@
         "row": 41
       }
     },
+    "concept-three-body-problem": {
+      "conceptId": "concept-three-body-problem",
+      "summary": "The three-body problem is to compute the trajectories of three point masses orbiting one another from their initial positions and velocities, using Newton's laws of motion and gravitation. Unlike the two-body problem it has no general closed-form solution: the equations are not integrable, and for most initial conditions the motion is chaotic, so it can only be predicted numerically.",
+      "wikipedia": {
+        "title": "Three-body problem",
+        "url": "https://en.wikipedia.org/wiki/Three-body_problem",
+        "description": "Physics problem related to laws of motion and gravity",
+        "extract": "In physics, specifically classical mechanics, the three-body problem is to take the initial positions and velocities (or momenta) of three point masses orbiting each other in space and then to calculate their subsequent trajectories using Newton's laws of motion and Newton's law of universal gravitation.\nUnlike the two-body problem, the three-body problem has been proven to have no general closed-form analytic solution. The differential equations that govern the motions of three gravitating bodies are not integrable and cannot be solved to give explicit formulas for the positions of the bodies as a function of time. For most initial conditions, the dynamical system for three orbiting bodies is chaotic, and the only way to predict their motions is to estimate them using numerical methods.\nThe three-body problem is a special case of the n-body problem. Historically, the first specific three-body problem to receive extended study was the one involving the Earth, the Moon, and the Sun. In an extended modern sense, a three-body problem is any problem in classical mechanics or quantum mechanics that models the motion of three particles.",
+        "revisionId": 1390115842,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Isaac Newton",
+        "Henri Poincaré"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 88
+      }
+    },
+    "concept-turing-patterns": {
+      "conceptId": "concept-turing-patterns",
+      "summary": "A Turing pattern is a pattern such as stripes or spots that arises spontaneously from a uniform state, as described by Alan Turing in his 1952 paper \"The Chemical Basis of Morphogenesis\". It results from a Turing instability, produced by the interplay of chemical reaction with different diffusion rates of the chemical species. The mechanism is surprising because diffusion alone would be expected to smooth differences out.",
+      "wikipedia": {
+        "title": "Turing pattern",
+        "url": "https://en.wikipedia.org/wiki/Turing_pattern",
+        "description": "Concept from evolutionary biology",
+        "extract": "The Turing pattern is a concept introduced by English mathematician Alan Turing in a 1952 paper titled \"The Chemical Basis of Morphogenesis\", which describes how patterns in nature, such as stripes and spots, can arise naturally and autonomously from a homogeneous, uniform state. The pattern arises due to Turing instability, which in turn arises due to the interplay between differential diffusion of chemical species and chemical reaction. The instability mechanism is surprising because a pure diffusion, such as molecular diffusion, would be expected to have a stabilizing influence on the system (i.e., complete mixing).",
+        "revisionId": 1389769397,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alan Turing"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 82
+      }
+    },
     "concept-viable-systems-theory": {
       "conceptId": "concept-viable-systems-theory",
       "summary": "The viable system model is a model of the organisational structure of any autonomous system capable of producing itself; at the biological level it corresponds to autopoiesis. A viable system is organised to survive in a changing environment, and adaptability is one of its prime features. The model gives an abstract cybernetic (regulation-theory) description claimed to apply to any organisation that is viable and capable of autonomy.",
@@ -1143,6 +2358,34 @@
         "row": 30
       }
     },
+    "Aleksandr Andronov": {
+      "name": "Aleksandr Andronov",
+      "researcherId": "person-aleksandr-andronov",
+      "wikipedia": {
+        "title": "Aleksandr Andronov",
+        "url": "https://en.wikipedia.org/wiki/Aleksandr_Andronov",
+        "description": "Soviet Russian physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 64
+      }
+    },
+    "Aleksandr Lyapunov": {
+      "name": "Aleksandr Lyapunov",
+      "researcherId": "person-aleksandr-lyapunov",
+      "wikipedia": {
+        "title": "Aleksandr Lyapunov",
+        "url": "https://en.wikipedia.org/wiki/Aleksandr_Lyapunov",
+        "description": "Russian mathematician (1857–1918)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 63
+      }
+    },
     "Alexander Bogdanov": {
       "name": "Alexander Bogdanov",
       "researcherId": "person-alexander-bogdanov",
@@ -1155,6 +2398,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 42
+      }
+    },
+    "Alfred Lotka": {
+      "name": "Alfred Lotka",
+      "researcherId": "person-alfred-lotka",
+      "wikipedia": {
+        "title": "Alfred J. Lotka",
+        "url": "https://en.wikipedia.org/wiki/Alfred_J._Lotka",
+        "description": "American mathematician (1880–1949)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 99
       }
     },
     "Alfred Russel Wallace": {
@@ -1185,6 +2442,20 @@
         "row": 45
       }
     },
+    "Anatol Zhabotinsky": {
+      "name": "Anatol Zhabotinsky",
+      "researcherId": "person-anatol-zhabotinsky",
+      "wikipedia": {
+        "title": "Anatol Zhabotinsky",
+        "url": "https://en.wikipedia.org/wiki/Anatol_Zhabotinsky",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 98
+      }
+    },
     "Andrei Kolmogorov": {
       "name": "Andrei Kolmogorov",
       "researcherId": "person-andrei-kolmogorov",
@@ -1213,6 +2484,48 @@
         "row": 41
       }
     },
+    "Arthur Winfree": {
+      "name": "Arthur Winfree",
+      "researcherId": "person-arthur-winfree",
+      "wikipedia": {
+        "title": "Arthur Winfree",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Winfree",
+        "description": "American theoretical biologist (1942–2002)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 81
+      }
+    },
+    "Arturo Rosenblueth": {
+      "name": "Arturo Rosenblueth",
+      "researcherId": "person-arturo-rosenblueth",
+      "wikipedia": {
+        "title": "Arturo Rosenblueth",
+        "url": "https://en.wikipedia.org/wiki/Arturo_Rosenblueth",
+        "description": "Mexican researcher, physician and physiologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 96
+      }
+    },
+    "Balthasar van der Pol": {
+      "name": "Balthasar van der Pol",
+      "researcherId": "person-balthasar-van-der-pol",
+      "wikipedia": {
+        "title": "Balthasar van der Pol",
+        "url": "https://en.wikipedia.org/wiki/Balthasar_van_der_Pol",
+        "description": "Dutch physicist (1889–1959)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 87
+      }
+    },
     "Benoit Mandelbrot": {
       "name": "Benoit Mandelbrot",
       "researcherId": "person-benoit-mandelbrot",
@@ -1227,6 +2540,34 @@
         "row": 58
       }
     },
+    "Boris Belousov": {
+      "name": "Boris Belousov",
+      "researcherId": "person-boris-belousov",
+      "wikipedia": {
+        "title": "Boris Belousov (chemist)",
+        "url": "https://en.wikipedia.org/wiki/Boris_Belousov_(chemist)",
+        "description": "Soviet scientist (1893–1970)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 97
+      }
+    },
+    "Brian Enquist": {
+      "name": "Brian Enquist",
+      "researcherId": "person-brian-enquist",
+      "wikipedia": {
+        "title": "Brian J. Enquist",
+        "url": "https://en.wikipedia.org/wiki/Brian_J._Enquist",
+        "description": "American biologist and academic"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 79
+      }
+    },
     "C. D. Broad": {
       "name": "C. D. Broad",
       "researcherId": "person-c-d-broad",
@@ -1239,6 +2580,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 18
+      }
+    },
+    "Chao Tang": {
+      "name": "Chao Tang",
+      "researcherId": "person-chao-tang",
+      "wikipedia": {
+        "title": "Tang Chao (physicist)",
+        "url": "https://en.wikipedia.org/wiki/Tang_Chao_(physicist)",
+        "description": "Chinese physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 72
       }
     },
     "Charles Darwin": {
@@ -1269,6 +2624,20 @@
         "row": 15
       }
     },
+    "Christiaan Huygens": {
+      "name": "Christiaan Huygens",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Christiaan Huygens",
+        "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens",
+        "description": "Dutch mathematician and physicist (1629–1695)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 80
+      }
+    },
     "Colin Pittendrigh": {
       "name": "Colin Pittendrigh",
       "researcherId": null,
@@ -1281,6 +2650,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 57
+      }
+    },
+    "Daniel Abrams": {
+      "name": "Daniel Abrams",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "S. Daniel Abraham",
+        "url": "https://en.wikipedia.org/wiki/S._Daniel_Abraham",
+        "description": "American businessman (1924–2025)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 95
       }
     },
     "David Chalmers": {
@@ -1297,6 +2680,20 @@
         "row": 20
       }
     },
+    "David Ruelle": {
+      "name": "David Ruelle",
+      "researcherId": "person-david-ruelle",
+      "wikipedia": {
+        "title": "David Ruelle",
+        "url": "https://en.wikipedia.org/wiki/David_Ruelle",
+        "description": "Belgian-French mathematical physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 69
+      }
+    },
     "Donald T. Campbell": {
       "name": "Donald T. Campbell",
       "researcherId": "person-donald-t-campbell",
@@ -1311,6 +2708,48 @@
         "row": 21
       }
     },
+    "Eberhard Hopf": {
+      "name": "Eberhard Hopf",
+      "researcherId": "person-eberhard-hopf",
+      "wikipedia": {
+        "title": "Eberhard Hopf",
+        "url": "https://en.wikipedia.org/wiki/Eberhard_Hopf",
+        "description": "German mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 86
+      }
+    },
+    "Edward Lorenz": {
+      "name": "Edward Lorenz",
+      "researcherId": "person-edward-lorenz",
+      "wikipedia": {
+        "title": "Edward Norton Lorenz",
+        "url": "https://en.wikipedia.org/wiki/Edward_Norton_Lorenz",
+        "description": "American mathematician (1917–2008)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 65
+      }
+    },
+    "Floris Takens": {
+      "name": "Floris Takens",
+      "researcherId": "person-floris-takens",
+      "wikipedia": {
+        "title": "Floris Takens",
+        "url": "https://en.wikipedia.org/wiki/Floris_Takens",
+        "description": "Dutch mathematician (1940–2010)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 70
+      }
+    },
     "Friedrich Hayek": {
       "name": "Friedrich Hayek",
       "researcherId": "person-friedrich-hayek",
@@ -1323,6 +2762,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 28
+      }
+    },
+    "Geoffrey West": {
+      "name": "Geoffrey West",
+      "researcherId": "person-geoffrey-west",
+      "wikipedia": {
+        "title": "Geoffrey West",
+        "url": "https://en.wikipedia.org/wiki/Geoffrey_West",
+        "description": "British theoretical physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 78
+      }
+    },
+    "George Birkhoff": {
+      "name": "George Birkhoff",
+      "researcherId": "person-george-birkhoff",
+      "wikipedia": {
+        "title": "George David Birkhoff",
+        "url": "https://en.wikipedia.org/wiki/George_David_Birkhoff",
+        "description": "American mathematician (1884–1944)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 93
       }
     },
     "George Henry Lewes": {
@@ -1381,6 +2848,20 @@
         "row": 8
       }
     },
+    "Gustav Hedlund": {
+      "name": "Gustav Hedlund",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Gustav A. Hedlund",
+        "url": "https://en.wikipedia.org/wiki/Gustav_A._Hedlund",
+        "description": "American mathematician (1904–1993)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 110
+      }
+    },
     "Hans Driesch": {
       "name": "Hans Driesch",
       "researcherId": null,
@@ -1407,6 +2888,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 24
+      }
+    },
+    "Henri Poincaré": {
+      "name": "Henri Poincaré",
+      "researcherId": "person-henri-poincare",
+      "wikipedia": {
+        "title": "Henri Poincaré",
+        "url": "https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9",
+        "description": "French mathematician, physicist and engineer (1854–1912)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 62
       }
     },
     "Herbert Simon": {
@@ -1465,6 +2960,48 @@
         "row": 25
       }
     },
+    "Isaac Newton": {
+      "name": "Isaac Newton",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Isaac Newton",
+        "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
+        "description": "English physicist and polymath (1642–1727)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 104
+      }
+    },
+    "Jacques Hadamard": {
+      "name": "Jacques Hadamard",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jacques Hadamard",
+        "url": "https://en.wikipedia.org/wiki/Jacques_Hadamard",
+        "description": "French mathematician (1865–1963)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 108
+      }
+    },
+    "James Alfred Ewing": {
+      "name": "James Alfred Ewing",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Alfred Ewing",
+        "url": "https://en.wikipedia.org/wiki/Alfred_Ewing",
+        "description": "British physicist and engineer (1855–1935)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 102
+      }
+    },
     "James Crutchfield": {
       "name": "James Crutchfield",
       "researcherId": "person-james-crutchfield",
@@ -1491,6 +3028,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 55
+      }
+    },
+    "James Yorke": {
+      "name": "James Yorke",
+      "researcherId": "person-james-yorke",
+      "wikipedia": {
+        "title": "James A. Yorke",
+        "url": "https://en.wikipedia.org/wiki/James_A._Yorke",
+        "description": "Mathematician and physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 67
       }
     },
     "Jan Smuts": {
@@ -1535,6 +3086,34 @@
         "row": 36
       }
     },
+    "John von Neumann": {
+      "name": "John von Neumann",
+      "researcherId": "person-john-von-neumann",
+      "wikipedia": {
+        "title": "John von Neumann",
+        "url": "https://en.wikipedia.org/wiki/John_von_Neumann",
+        "description": "Hungarian and American mathematician and physicist (1903–1957)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 92
+      }
+    },
+    "Josiah Willard Gibbs": {
+      "name": "Josiah Willard Gibbs",
+      "researcherId": "person-josiah-willard-gibbs",
+      "wikipedia": {
+        "title": "Josiah Willard Gibbs",
+        "url": "https://en.wikipedia.org/wiki/Josiah_Willard_Gibbs",
+        "description": "American scientist (1839–1903)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 89
+      }
+    },
     "Juris Hartmanis": {
       "name": "Juris Hartmanis",
       "researcherId": null,
@@ -1547,6 +3126,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 9
+      }
+    },
+    "Jürgen Moser": {
+      "name": "Jürgen Moser",
+      "researcherId": "person-jurgen-moser",
+      "wikipedia": {
+        "title": "Jürgen Moser",
+        "url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Moser",
+        "description": "German-American mathematician (1928–1999)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 91
       }
     },
     "Kenneth Boulding": {
@@ -1563,6 +3156,34 @@
         "row": 44
       }
     },
+    "Kenneth Wilson": {
+      "name": "Kenneth Wilson",
+      "researcherId": "person-kenneth-wilson",
+      "wikipedia": {
+        "title": "Kenneth G. Wilson",
+        "url": "https://en.wikipedia.org/wiki/Kenneth_G._Wilson",
+        "description": "American theoretical physicist (1936–2013)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 76
+      }
+    },
+    "Kurt Wiesenfeld": {
+      "name": "Kurt Wiesenfeld",
+      "researcherId": "person-kurt-wiesenfeld",
+      "wikipedia": {
+        "title": "Kurt Wiesenfeld",
+        "url": "https://en.wikipedia.org/wiki/Kurt_Wiesenfeld",
+        "description": "American physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 73
+      }
+    },
     "Leonid Levin": {
       "name": "Leonid Levin",
       "researcherId": null,
@@ -1575,6 +3196,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 13
+      }
+    },
+    "Lev Landau": {
+      "name": "Lev Landau",
+      "researcherId": "person-lev-landau",
+      "wikipedia": {
+        "title": "Lev Landau",
+        "url": "https://en.wikipedia.org/wiki/Lev_Landau",
+        "description": "Soviet theoretical physicist (1908–1968)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 75
+      }
+    },
+    "Ludwig Boltzmann": {
+      "name": "Ludwig Boltzmann",
+      "researcherId": "person-ludwig-boltzmann",
+      "wikipedia": {
+        "title": "Ludwig Boltzmann",
+        "url": "https://en.wikipedia.org/wiki/Ludwig_Boltzmann",
+        "description": "Austrian mathematician and theoretical physicist (1844–1906)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 88
       }
     },
     "Ludwig von Bertalanffy": {
@@ -1633,6 +3282,34 @@
         "row": 19
       }
     },
+    "Marston Morse": {
+      "name": "Marston Morse",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Marston Morse",
+        "url": "https://en.wikipedia.org/wiki/Marston_Morse",
+        "description": "American mathematician (1892–1977)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 109
+      }
+    },
+    "Max Kleiber": {
+      "name": "Max Kleiber",
+      "researcherId": "person-max-kleiber",
+      "wikipedia": {
+        "title": "Max Kleiber",
+        "url": "https://en.wikipedia.org/wiki/Max_Kleiber",
+        "description": "Swiss biologist (1893–1976)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 77
+      }
+    },
     "Michael Polanyi": {
       "name": "Michael Polanyi",
       "researcherId": "person-michael-polanyi",
@@ -1645,6 +3322,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 27
+      }
+    },
+    "Michel Hénon": {
+      "name": "Michel Hénon",
+      "researcherId": "person-michel-henon",
+      "wikipedia": {
+        "title": "Michel Hénon",
+        "url": "https://en.wikipedia.org/wiki/Michel_H%C3%A9non",
+        "description": "French mathematician and astronomer (1931–2013)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 105
+      }
+    },
+    "Mitchell Feigenbaum": {
+      "name": "Mitchell Feigenbaum",
+      "researcherId": "person-mitchell-feigenbaum",
+      "wikipedia": {
+        "title": "Mitchell Feigenbaum",
+        "url": "https://en.wikipedia.org/wiki/Mitchell_Feigenbaum",
+        "description": "American mathematical physicist (1944–2019)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 85
       }
     },
     "Murray Gell-Mann": {
@@ -1675,6 +3380,34 @@
         "row": 47
       }
     },
+    "Otto Rössler": {
+      "name": "Otto Rössler",
+      "researcherId": "person-otto-rossler",
+      "wikipedia": {
+        "title": "Otto Rössler",
+        "url": "https://en.wikipedia.org/wiki/Otto_R%C3%B6ssler",
+        "description": "German biochemist (1940–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 106
+      }
+    },
+    "Paul Ehrenfest": {
+      "name": "Paul Ehrenfest",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Paul Ehrenfest",
+        "url": "https://en.wikipedia.org/wiki/Paul_Ehrenfest",
+        "description": "Austrian theoretical physicist (1880–1933)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 74
+      }
+    },
     "Paul Ehrlich": {
       "name": "Paul Ehrlich",
       "researcherId": null,
@@ -1687,6 +3420,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 38
+      }
+    },
+    "Per Bak": {
+      "name": "Per Bak",
+      "researcherId": "person-per-bak",
+      "wikipedia": {
+        "title": "Per Bak",
+        "url": "https://en.wikipedia.org/wiki/Per_Bak",
+        "description": "Danish physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 71
       }
     },
     "Peter Grassberger": {
@@ -1745,6 +3492,20 @@
         "row": 4
       }
     },
+    "Pierre-François Verhulst": {
+      "name": "Pierre-François Verhulst",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Pierre François Verhulst",
+        "url": "https://en.wikipedia.org/wiki/Pierre_Fran%C3%A7ois_Verhulst",
+        "description": "Belgian mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 84
+      }
+    },
     "Ralph Gerard": {
       "name": "Ralph Gerard",
       "researcherId": "person-ralph-gerard",
@@ -1799,6 +3560,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 10
+      }
+    },
+    "Robert May": {
+      "name": "Robert May",
+      "researcherId": "person-robert-may",
+      "wikipedia": {
+        "title": "Robert May, Baron May of Oxford",
+        "url": "https://en.wikipedia.org/wiki/Robert_May,_Baron_May_of_Oxford",
+        "description": "Australian scientist, president of the Royal Society (1936–2020)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 68
+      }
+    },
+    "Roberto Benzi": {
+      "name": "Roberto Benzi",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Roberto Benzi",
+        "url": "https://en.wikipedia.org/wiki/Roberto_Benzi",
+        "description": "French conductor and former child actor (born 1937)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 103
       }
     },
     "Roger Sperry": {
@@ -1871,6 +3660,34 @@
         "row": 11
       }
     },
+    "Stephen Smale": {
+      "name": "Stephen Smale",
+      "researcherId": "person-stephen-smale",
+      "wikipedia": {
+        "title": "Stephen Smale",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Smale",
+        "description": "American mathematician (born 1930)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 107
+      }
+    },
+    "Steven Strogatz": {
+      "name": "Steven Strogatz",
+      "researcherId": "person-steven-strogatz",
+      "wikipedia": {
+        "title": "Steven Strogatz",
+        "url": "https://en.wikipedia.org/wiki/Steven_Strogatz",
+        "description": "American mathematician (born 1959)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 94
+      }
+    },
     "Stuart Kauffman": {
       "name": "Stuart Kauffman",
       "researcherId": "person-stuart-kauffman",
@@ -1885,6 +3702,20 @@
         "row": 32
       }
     },
+    "Tamás Vicsek": {
+      "name": "Tamás Vicsek",
+      "researcherId": "person-tamas-vicsek",
+      "wikipedia": {
+        "title": "Tamás Vicsek",
+        "url": "https://en.wikipedia.org/wiki/Tam%C3%A1s_Vicsek",
+        "description": "Hungarian scientist, physicist (born 1948)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 83
+      }
+    },
     "Thomas Malone": {
       "name": "Thomas Malone",
       "researcherId": "person-thomas-malone",
@@ -1897,6 +3728,48 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 31
+      }
+    },
+    "Tien Yien Li": {
+      "name": "Tien Yien Li",
+      "researcherId": "person-tien-yien-li",
+      "wikipedia": {
+        "title": "Tien-Yien Li",
+        "url": "https://en.wikipedia.org/wiki/Tien-Yien_Li",
+        "description": "American mathematician (1945-2020)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 66
+      }
+    },
+    "Vito Volterra": {
+      "name": "Vito Volterra",
+      "researcherId": "person-vito-volterra",
+      "wikipedia": {
+        "title": "Vito Volterra",
+        "url": "https://en.wikipedia.org/wiki/Vito_Volterra",
+        "description": "Italian mathematician and physicist (1860–1940)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 100
+      }
+    },
+    "Vladimir Arnold": {
+      "name": "Vladimir Arnold",
+      "researcherId": "person-vladimir-arnold",
+      "wikipedia": {
+        "title": "Vladimir Arnold",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Arnold",
+        "description": "Russian mathematician (1937–2010)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 90
       }
     },
     "W. Ross Ashby": {
@@ -1953,6 +3826,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 61
+      }
+    },
+    "Yoshiki Kuramoto": {
+      "name": "Yoshiki Kuramoto",
+      "researcherId": "person-yoshiki-kuramoto",
+      "wikipedia": {
+        "title": "Yoshiki Kuramoto",
+        "url": "https://en.wikipedia.org/wiki/Yoshiki_Kuramoto",
+        "description": "Japanese physicist (born 1940)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 82
+      }
+    },
+    "Yves Pomeau": {
+      "name": "Yves Pomeau",
+      "researcherId": "person-yves-pomeau",
+      "wikipedia": {
+        "title": "Yves Pomeau",
+        "url": "https://en.wikipedia.org/wiki/Yves_Pomeau",
+        "description": "French physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 101
       }
     }
   }

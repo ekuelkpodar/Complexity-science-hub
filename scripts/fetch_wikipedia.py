@@ -83,6 +83,9 @@ def lead(soup: BeautifulSoup) -> str:
         classes = child.get("class") or []
         if name in ("h2", "h3") or "mw-heading" in classes or child.find(["h2"], recursive=False):
             break
+        if name != "p" and paragraphs and child.select_one(".mwe-math-element, math"):
+            paragraphs[-1] += " [equation omitted — see the article]"
+            continue
         if name != "p" or "mw-empty-elt" in classes:
             continue
         for junk in child.select("sup.reference, sup.noprint, span.noprint, style, .mw-ref, .Inline-Template"):

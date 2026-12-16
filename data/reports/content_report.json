@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 43,
+  "conceptsWithContent": 92,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -24,6 +24,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Autocatalytic_set"
     },
     {
+      "concept": "Collective Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Collective_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Collective_motion"
+    },
+    {
+      "concept": "Complex Adaptive Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complex_Adaptive_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_adaptive_system"
+    },
+    {
       "concept": "Complexity Measures",
       "originalUrl": "https://en.wikipedia.org/wiki/Halstead_complexity_measures",
       "originalStatus": "ok",
@@ -38,6 +52,34 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Complex_system"
     },
     {
+      "concept": "Coupled Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Coupled_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Coupled_map_lattice"
+    },
+    {
+      "concept": "Critical Phenomena",
+      "originalUrl": "https://en.wikipedia.org/wiki/Critical_Phenomena",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_phenomena"
+    },
+    {
+      "concept": "Criticality",
+      "originalUrl": "https://en.wikipedia.org/wiki/Criticality",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Criticality",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_point_(thermodynamics)"
+    },
+    {
+      "concept": "Deterministic Chaos",
+      "originalUrl": "https://en.wikipedia.org/wiki/Deterministic_Chaos",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Chaos_theory"
+    },
+    {
       "concept": "Downward Causation",
       "originalUrl": "https://en.wikipedia.org/wiki/Downward_Causation",
       "originalStatus": "missing",
@@ -50,6 +92,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Fractal Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Fractal_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Fractal"
     },
     {
       "concept": "Hierarchical Dynamics",
@@ -87,6 +136,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Logical_depth"
     },
     {
+      "concept": "Lyapunov Exponents",
+      "originalUrl": "https://en.wikipedia.org/wiki/Lyapunov_Exponents",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Lyapunov_exponent"
+    },
+    {
       "concept": "Multi-Level Emergence",
       "originalUrl": "https://en.wikipedia.org/wiki/Multi-Level_Emergence",
       "originalStatus": "missing",
@@ -108,6 +164,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy"
     },
     {
+      "concept": "Oscillator Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Oscillator_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Kuramoto_model"
+    },
+    {
+      "concept": "Scaling Laws",
+      "originalUrl": "https://en.wikipedia.org/wiki/Scaling_Laws",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Power_law"
+    },
+    {
       "concept": "Spontaneous Order",
       "originalUrl": "https://en.wikipedia.org/wiki/Spontaneous_Order",
       "originalStatus": "missing",
@@ -115,11 +185,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Spontaneous_order"
     },
     {
+      "concept": "Stability Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Stability_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Stability_theory"
+    },
+    {
       "concept": "Statistical Complexity",
       "originalUrl": "https://en.wikipedia.org/wiki/Statistical_Complexity",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Forecasting_complexity"
+    },
+    {
+      "concept": "Strange Attractors",
+      "originalUrl": "https://en.wikipedia.org/wiki/Strange_Attractors",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Strange Attractors",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Attractor"
     },
     {
       "concept": "Strong Emergence",
@@ -143,7 +227,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     }
   ],
-  "peopleWithLinks": 60,
+  "peopleWithLinks": 109,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -155,7 +239,7 @@
       "domain": "Dynamical Systems and Complexity",
       "order": 2,
       "concepts": 52,
-      "withContent": 2
+      "withContent": 51
     },
     {
       "domain": "Network Science",
@@ -257,7 +341,7 @@
       "domain": "Grand Unified Complexity Science",
       "order": 19,
       "concepts": 12,
-      "withContent": 1
+      "withContent": 3
     },
     {
       "domain": "Control, Regulation and Cybernetics",
