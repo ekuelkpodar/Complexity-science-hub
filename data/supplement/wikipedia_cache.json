@@ -72,6 +72,16 @@
       "url": "https://en.wikipedia.org/wiki/Adaptation",
       "fetched": "2026-12-16"
     },
+    "Adaptive Capacity": {
+      "status": "redirect",
+      "title": "Adaptive capacity",
+      "pageId": 7343746,
+      "revisionId": 1381561721,
+      "description": "Social and ecological concept",
+      "extract": "Adaptive capacity relates to the capacity of systems, institutions, humans and other organisms to adjust to potential damage, to take advantage of opportunities, or to respond to consequences. In the context of ecosystems, adaptive capacity is the ability to maintain, recover, or adapt performance and function as climate conditions change. Species' adaptive capacity is generally characterized by phenotypic plasticity, dispersal ability, and genetic diversity, which are foundational to the species' ability to acclimate in situ or track suitable climate across the landscape. In the context of coupled socio-ecological social systems, adaptive capacity is commonly associated with the following characteristics: Firstly, the ability of institutions and networks to learn, and store knowledge and experience. Secondly, the creative flexibility in decision making, transitioning and problem solving. And thirdly, the existence of power structures that are responsive and consider the needs of all stakeholders.\nIn the context of climate change adaptation, adaptive capacity depends on the inter-relationship of social, political, economic, technological and institutional factors operating at a variety of scales. Some of these are generic, and others are exposure-specific.",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_capacity",
+      "fetched": "2026-12-16"
+    },
     "Adaptive Landscapes": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -92,6 +102,16 @@
       "description": "System that can adapt to the environment",
       "extract": "An adaptive system is a set of interacting or interdependent entities, real or abstract, forming an integrated whole that together are able to respond to environmental changes or changes in the interacting parts, in a way analogous to either continuous physiological homeostasis or evolutionary adaptation in biology. Feedback loops represent a key feature of adaptive systems, such as ecosystems and individual organisms; or in the human world, communities, organizations, and families. Adaptive systems can be organized into a hierarchy.\nArtificial adaptive systems include robots with control systems that utilize negative feedback to maintain desired states.",
       "url": "https://en.wikipedia.org/wiki/Adaptive_system",
+      "fetched": "2026-12-16"
+    },
+    "Adaptive capacity": {
+      "status": "ok",
+      "title": "Adaptive capacity",
+      "pageId": 7343746,
+      "revisionId": 1381561721,
+      "description": "Social and ecological concept",
+      "extract": "Adaptive capacity relates to the capacity of systems, institutions, humans and other organisms to adjust to potential damage, to take advantage of opportunities, or to respond to consequences. In the context of ecosystems, adaptive capacity is the ability to maintain, recover, or adapt performance and function as climate conditions change. Species' adaptive capacity is generally characterized by phenotypic plasticity, dispersal ability, and genetic diversity, which are foundational to the species' ability to acclimate in situ or track suitable climate across the landscape. In the context of coupled socio-ecological social systems, adaptive capacity is commonly associated with the following characteristics: Firstly, the ability of institutions and networks to learn, and store knowledge and experience. Secondly, the creative flexibility in decision making, transitioning and problem solving. And thirdly, the existence of power structures that are responsive and consider the needs of all stakeholders.\nIn the context of climate change adaptation, adaptive capacity depends on the inter-relationship of social, political, economic, technological and institutional factors operating at a variety of scales. Some of these are generic, and others are exposure-specific.",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_capacity",
       "fetched": "2026-12-16"
     },
     "Adaptive governance": {
@@ -380,6 +400,16 @@
       "url": "https://en.wikipedia.org/wiki/Allometry",
       "fetched": "2026-12-16"
     },
+    "Alternative stable state": {
+      "status": "ok",
+      "title": "Alternative stable state",
+      "pageId": 23737622,
+      "revisionId": 1376563265,
+      "description": "Ecological concept",
+      "extract": "In ecology, the theory of alternative stable states (sometimes termed alternate stable states or alternative stable equilibria) predicts that ecosystems can exist under multiple \"states\" (sets of unique biotic and abiotic conditions). These alternative states are non-transitory and therefore considered stable over ecologically-relevant timescales. Ecosystems may transition from one stable state to another, in what is known as a state shift (sometimes termed a phase shift or regime shift), when perturbed. Due to ecological feedbacks, ecosystems display resistance to state shifts and therefore tend to remain in one state unless perturbations are large enough. Multiple states may persist under equal environmental conditions, a phenomenon known as hysteresis. Alternative stable state theory suggests that discrete states are separated by ecological thresholds, in contrast to ecosystems which change smoothly and continuously along an environmental gradient.",
+      "url": "https://en.wikipedia.org/wiki/Alternative_stable_state",
+      "fetched": "2026-12-16"
+    },
     "Anatol Rapoport": {
       "status": "ok",
       "title": "Anatol Rapoport",
@@ -434,6 +464,16 @@
       "url": "https://en.wikipedia.org/wiki/Andrew_Lo",
       "fetched": "2026-12-16"
     },
+    "Andrew Watson (scientist)": {
+      "status": "redirect",
+      "title": "Andy Watson (scientist)",
+      "pageId": 15046175,
+      "revisionId": 1371971171,
+      "description": "British scientist",
+      "extract": "Andrew James Watson FRS (born 1952) is a British marine and atmospheric scientist and an expert in processes affecting atmospheric carbon dioxide and oxygen concentrations. He was formerly a Professor of biogeochemistry in the School of Environmental Sciences at the University of East Anglia, in 2013 he moved to a position as Professor at the College of Life and Environmental Sciences at the University of Exeter.",
+      "url": "https://en.wikipedia.org/wiki/Andy_Watson_(scientist)",
+      "fetched": "2026-12-16"
+    },
     "Andrey Kolmogorov": {
       "status": "ok",
       "title": "Andrey Kolmogorov",
@@ -470,6 +510,16 @@
       "description": "Optimization algorithm",
       "extract": "In computer science and operations research, the ant colony optimization algorithm (ACO) is a probabilistic technique for solving computational problems that can be reduced to finding good paths through graphs. Artificial ants represent multi-agent methods inspired by the behavior of real ants. The pheromone-based communication of biological ants is often the predominant paradigm used. Combinations of artificial ants and local search algorithms have become a preferred method for numerous optimization tasks involving some sort of graph, e.g., vehicle routing and internet routing.\nAs an example, ant colony optimization is a class of optimization algorithms modeled on the actions of an ant colony. Artificial 'ants' (e.g. simulation agents) locate optimal solutions by moving through a parameter space representing all possible solutions. Real ants lay down pheromones to direct each other to resources while exploring their environment. The simulated 'ants' similarly, record their positions and the quality of their solutions so that in later simulation iterations more ants locate better solutions. One variation on this approach is the bees algorithm, which is more analogous to the foraging patterns of the honey bee, another social insect.\nThis algorithm is a member of the ant colony algorithms family, in swarm intelligence methods, and it constitutes some metaheuristic optimizations. Initially proposed by Marco Dorigo in 1992 in his PhD thesis, the first algorithm was aiming to search for an optimal path in a graph, based on the behavior of ants seeking a path between their colony and a source of food. The original idea has since diversified to solve a wider class of numerical problems, and as a result, several problems have emerged, drawing on various aspects of the behavior of ants. From a broader perspective, ACO performs a model-based search and shares some similarities with estimation of distribution algorithms.",
       "url": "https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms",
+      "fetched": "2026-12-16"
+    },
+    "Anthropocene": {
+      "status": "ok",
+      "title": "Anthropocene",
+      "pageId": 374390,
+      "revisionId": 1390408504,
+      "description": "Proposed geologic epoch",
+      "extract": "Anthropocene is a term that has been used to refer to the period of time during which humanity has become a planetary force of change. It appears in scientific social discourse, especially with respect to accelerating geophysical and biochemical changes that characterize the 20th and 21st centuries on Earth. Originally a proposal for a new geological epoch following the Holocene, it was rejected as such in 2024 by the International Commission on Stratigraphy (ICS) and the International Union of Geological Sciences (IUGS).\nThe term has been used in sophisticated research relating to Earth's water and salt, geology, geomorphology, landscape, limnology, hydrology, ecosystems and climate. The effects of human activities on Earth can be seen, for example, in regards to biodiversity loss, and climate change. Various start dates for the Anthropocene have been proposed, ranging from the beginning of the Neolithic Revolution (12,000–15,000 years ago), to as recently as the 1960s. The biologist Eugene F. Stoermer is credited with first coining and using the term anthropocene informally in the 1980s; Paul J. Crutzen re-invented and popularized the term.\nThe Anthropocene Working Group (AWG) of the Subcommission on Quaternary Stratigraphy (SQS) of the ICS voted in 2016 to proceed towards a formal golden spike (GSSP) proposal to define an Anthropocene epoch in the geologic time scale. Later that year, the group presented the proposal to the International Geological Congress.\nIn 2019, the AWG voted in favour of submitting a formal proposal to the ICS by 2021. The proposal located potential stratigraphic markers to the mid-20th century, a post-World War II time period during which global population growth, economic growth, pollution and exploitation of natural resources have all increased at a dramatic rate. The Atomic Age also started around the mid-20th century, when the risks of nuclear wars, nuclear terrorism, and nuclear accidents increased.\nTwelve candidate sites were selected for the GSSP; the sediments of Crawford Lake (Halton Region), Canada were finally proposed, in 2023, to mark the lower boundary of the Anthropocene, starting with the Crawfordian stage/age in 1950.\nIn 2024, after 15 years of deliberation, the Anthropocene Epoch proposal of the AWG was voted down by a wide margin by the SQS, owing largely to its shallow sedimentary record and extremely recent proposed start date. The ICS and the IUGS later formally confirmed, by a near unanimous vote, the rejection of the AWG's Anthropocene Epoch proposal for inclusion in the Geologic Time Scale. The IUGS statement on the rejection concluded: \"Despite its rejection as a formal unit of the Geologic Time Scale, Anthropocene will nevertheless continue to be used not only by Earth and environmental scientists, but also by social scientists, politicians and economists, as well as by the public at large. It will remain an invaluable descriptor of human impact on the Earth system.\"",
+      "url": "https://en.wikipedia.org/wiki/Anthropocene",
       "fetched": "2026-12-16"
     },
     "Arianna W. Rosenbluth": {
@@ -570,6 +620,30 @@
       "description": "Tendency for similar nodes to be connected",
       "extract": "Assortativity, or assortative mixing, is a preference for a network's nodes to attach to others that are similar in some way. Though the specific measure of similarity may vary, network theorists often examine assortativity in terms of a node's degree. The addition of this characteristic to network models more closely approximates the behaviors of many real world networks.\nCorrelations between nodes of similar degree are often found in the mixing patterns of many observable networks. For instance, in social networks, nodes tend to be connected with other nodes with similar degree values. This tendency is referred to as assortative mixing, or assortativity. On the other hand, technological and biological networks typically show disassortative mixing, or disassortativity, as high degree nodes tend to attach to low degree nodes.",
       "url": "https://en.wikipedia.org/wiki/Assortativity",
+      "fetched": "2026-12-16"
+    },
+    "Atmosphere": {
+      "status": "ok",
+      "title": "Atmosphere",
+      "pageId": 202899,
+      "revisionId": 1390224995,
+      "description": "Layer of gases surrounding an astronomical body held by gravity",
+      "extract": "An atmosphere is a layer of gases that envelop an astronomical object, held in place by the gravity of the object. The name originates from Ancient Greek ἀτμός (atmós) 'vapour, steam' and σφαῖρα (sphaîra) 'sphere'. An object acquires most of its atmosphere during its primordial epoch, either by accretion of matter or by outgassing of volatiles. The chemical interaction of the atmosphere with a solid surface can change its fundamental composition, as can photochemical interaction with the host star. A body retains an atmosphere for longer durations when the gravity is high and the temperature is low. The stellar wind works to strip away a body's outer atmosphere, although this process is slowed by a magnetosphere. The further a body is from its star, the lower the rate of atmospheric stripping.\nAside from Mercury, all Solar System planets have substantial atmospheres, as does the dwarf planet Pluto and the moon Titan. The high gravity and low temperature of Jupiter and the other gas giant planets allow them to retain massive atmospheres of mostly hydrogen and helium. Lower mass terrestrial planets orbit closer to the Sun, so they retain mainly higher molar mass atmospheres made of carbon, nitrogen, and oxygen, with trace amounts of inert gas, as in the atmosphere of Earth. Atmospheres have been detected around exoplanets such as HD 209458 b and Kepler-7b.\nA stellar atmosphere is the outer region of a star, which includes the layers above the opaque photosphere; stars of low temperature might have outer atmospheres containing compound molecules. Other objects with atmospheres are brown dwarfs, white dwarfs, and active comets.",
+      "url": "https://en.wikipedia.org/wiki/Atmosphere",
+      "fetched": "2026-12-16"
+    },
+    "Atmosphere of Earth": {
+      "status": "ok",
+      "title": "Atmosphere of Earth",
+      "pageId": 202898,
+      "revisionId": 1391890605,
+      "description": "Gas layer surrounding Earth",
+      "extract": "The atmosphere of Earth consists of a multi-layered gas mixture (commonly referred to as air) surrounding the Earth's planetary surface, which is retained by gravity. Like the atmospheres of other planets, Earth's atmosphere also contains variable quantities of suspended aerosols and particulates that create weather features such as clouds and hazes. The atmosphere serves as a protective buffer between the Earth's crust and the outer space, shielding the surface from most meteoroids and ultraviolet solar radiation. It also reduces diurnal temperature variation (i.e. the temperature extremes between day and night), keeps the Earth's surface warm through heat retention via the greenhouse effect, redistributes heat and moisture convectively among different regions via air currents, and provides the chemical and climate conditions that allow life to exist and evolve.\nBy mole fraction (i.e., by quantity of molecules), dry air contains 78.08% nitrogen, 20.95% oxygen, 0.93% argon, 0.04% carbon dioxide, and small amounts of other trace gases (see Composition below for more detail). Air also contains a variable amount of water vapor, on average around 1% at sea level, and 0.4% over the entire atmosphere.\nEarth's primordial atmosphere consisted of mainly hydrogen and helium gases accreted from the solar nebula, but the composition changed significantly over time, affected by many factors such as atmospheric escape (primarily of the more volatile hydrogen and helium), volcanism and outgassing, impact events and weathering. By the Archean eon, the Earth's atmosphere transitioned into a secondary atmosphere dominated by nitrogen and methane with other mixtures such as water vapor, carbon dioxide, hydrogen sulfide and sulfur dioxide. This prebiotic atmosphere, however, further changed with the evolution of life, particularly the rise of cyanobacteria — chlorophyll-bearing photoautotrophs capable of oxygenic photosynthesis, i.e. using (red and blue spectrum) sunlight to split water and fix carbon while releasing highly reactive dioxygen as the chemical byproduct. This continuous biotic oxygen release eventually depleted all reductants available on the Earth's surface, initially in the hydrosphere and later in the lithosphere and the atmosphere, permanently converting the once-reducing atmosphere into an oxidative atmosphere in a geological event at the end of the Archean known as the Great Oxygenation Event. During the subsequent Proterozoic and Phanerozoic eons, the Earth's atmosphere — which is actually its tertiary atmosphere — experienced several further rounds of oxygenation, resulting in the nitrogen/oxygen-dominated atmosphere of today. In the present day, human activity has contributed to atmospheric changes, such as climate change (mainly through deforestation and fossil-fuel–related global warming), ozone depletion and acid deposition.\nThe atmosphere has a mass of about 5.15×1018 kg, three-quarters of which is within about 11 km (6.8 mi; 36,000 ft) of the surface. The atmosphere becomes thinner with increasing altitude, with no definite boundary between the atmosphere and outer space. The Kármán line at 100 km (62 mi) is often used as a conventional definition of the edge of space. Several layers can be distinguished in the atmosphere based on characteristics such as temperature and composition, namely the troposphere, stratosphere, mesosphere, thermosphere (formally the ionosphere), and exosphere. Air composition, temperature and atmospheric pressure vary with altitude. Air suitable for use in photosynthesis by terrestrial plants and respiration of terrestrial animals is found within the troposphere.\nThe study of Earth's atmosphere and its processes is called atmospheric science (aerology), and includes multiple subfields, such as climatology and atmospheric physics. Early pioneers in the field include Léon Teisserenc de Bort and Richard Assmann. The study of the historic atmosphere is called paleoclimatology.",
+      "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+      "fetched": "2026-12-16"
+    },
+    "Atmospheric Systems": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Attractor": {
@@ -728,6 +802,10 @@
       "url": "https://en.wikipedia.org/wiki/Benoit_Mandelbrot",
       "fetched": "2026-12-16"
     },
+    "Bernard C. Patten": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Bert Hölldobler": {
       "status": "ok",
       "title": "Bert Hölldobler",
@@ -776,6 +854,30 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Biodiversity": {
+      "status": "ok",
+      "title": "Biodiversity",
+      "pageId": 45086,
+      "revisionId": 1390481963,
+      "description": "Variety and variability of life forms",
+      "extract": "Biodiversity is the variability of life on Earth. It can be measured on various levels, for example, genetic variability, species diversity, ecosystem diversity, and phylogenetic diversity. Diversity is not distributed evenly on Earth — it is greater in the tropics as a result of the warm climate and high primary productivity in the region near the equator. Tropical forest ecosystems cover less than one-fifth of Earth's terrestrial area and contain about 50% of the world's species. There are latitudinal gradients in species diversity for both marine and terrestrial taxa.\nSince life began on Earth, five major mass extinctions and several minor events have led to large and sudden drops in biodiversity. The Phanerozoic aeon (the last 540 million years) marked a rapid growth in biodiversity via the Cambrian explosion. In this period, the majority of multicellular phyla first appeared. The next 400 million years included repeated, massive biodiversity losses. Those events have been classified as mass extinction events. In the Carboniferous, rainforest collapse may have led to a great loss of plant and animal life. The Permian–Triassic extinction event, 251 million years ago, was the worst; vertebrate recovery took 30 million years.\nHuman activities have led to an ongoing biodiversity loss and an accompanying loss of genetic diversity. This process is often referred to as Holocene extinction, or the sixth mass extinction. For example, it was estimated in 2007 that up to 30% of all species will be extinct by 2050. Destroying habitats for farming is a key reason why biodiversity is decreasing today. Climate change also plays a role. This can be seen for example in the effects of climate change on biomes. This anthropogenic extinction may have started toward the end of the Pleistocene, as some studies suggest that the megafaunal extinction event that took place around the end of the last ice age partly resulted from overhunting.",
+      "url": "https://en.wikipedia.org/wiki/Biodiversity",
+      "fetched": "2026-12-16"
+    },
+    "Biodiversity Dynamics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Biodiversity loss": {
+      "status": "ok",
+      "title": "Biodiversity loss",
+      "pageId": 52968860,
+      "revisionId": 1390614437,
+      "description": "Extinction of species or loss of species in a given habitat",
+      "extract": "Biodiversity loss happens when species disappear completely from Earth (extinction) or when there is a decrease or disappearance of species in a specific area. Biodiversity loss means that there is a reduction in biological diversity in a given area. The decrease can be temporary or permanent. It is temporary if the damage that led to the loss is reversible in time, for example through ecological restoration.If this is not possible, then the decrease is permanent. The cause of most of the biodiversity loss is, generally speaking, human activities that push the planetary boundaries too far. These activities include habitat destruction (for example deforestation) and land use intensification (for example monoculture farming). Further problem areas are air and water pollution (including nutrient pollution), over-exploitation, invasive species and climate change.\nMany scientists, along with the Global Assessment Report on Biodiversity and Ecosystem Services, say that the main reason for biodiversity loss is a growing human population because this leads to human overpopulation and excessive consumption. Others disagree, saying that loss of habitat is caused mainly by \"the growth of commodities for export\" and that population has little to do with overall consumption. More important are wealth disparities between and within countries. In any case, all contemporary biodiversity loss has been attributed to human activities.\nClimate change is another threat to global biodiversity. For example, coral reefs—which are biodiversity hotspots—will be lost by the year 2100 if global warming continues at the current rate. Additionally, the change of temperatures are likely to increase fire activity driving events such as forest fires. Still, it is the general habitat destruction (often for expansion of agriculture), not climate change, that is currently the bigger driver of biodiversity loss. Invasive species and other disturbances have become more common in forests in the last several decades. These tend to be directly or indirectly connected to climate change and can cause a deterioration of forest ecosystems.\nGroups that care about the environment have been working for many years to stop the decrease in biodiversity. Nowadays, many global policies include activities to stop biodiversity loss. For example, the UN Convention on Biological Diversity aims to prevent biodiversity loss and to conserve wilderness areas. However, a 2020 United Nations Environment Programme report found that most of these efforts had failed to meet their goals. For example, of the 20 biodiversity goals laid out by the Aichi Biodiversity Targets in 2010, only six were \"partially achieved\" by 2020.\nThis ongoing global extinction is also called the holocene extinction or sixth mass extinction.",
+      "url": "https://en.wikipedia.org/wiki/Biodiversity_loss",
+      "fetched": "2026-12-16"
+    },
     "Biofilm": {
       "status": "ok",
       "title": "Biofilm",
@@ -804,6 +906,16 @@
       "description": "Structure in nervous systems",
       "extract": "A neural network, also called a neuronal network, is an interconnected population of neurons typically containing multiple neural circuits. Biological neural networks are studied to understand the organization and functioning of nervous systems.\nArtificial neural networks, which are defined as machine learning models, are loosely inspired by biological neural networks. They consist of artificial neurons, which are created through mathematical functions that are designed to be mimic to the mechanisms used by neural circuits.",
       "url": "https://en.wikipedia.org/wiki/Neural_network_(biology)",
+      "fetched": "2026-12-16"
+    },
+    "Biosphere": {
+      "status": "ok",
+      "title": "Biosphere",
+      "pageId": 4816,
+      "revisionId": 1389836214,
+      "description": "Global sum of all ecosystems on Earth",
+      "extract": "The biosphere (from Ancient Greek βίος (bíos) 'life' and σφαῖρα (sphaîra) 'sphere'), also called the ecosphere (from Ancient Greek οἶκος (oîkos) 'settlement, house' and σφαῖρα (sphaîra) 'sphere'), is the worldwide sum of all ecosystems. It can also be termed the zone of life on the Earth. The biosphere (which is technically a spherical shell) is virtually a closed system with regard to matter, with minimal inputs and outputs. Regarding energy, it is an open system, with photosynthesis capturing solar energy at a rate of around 100 terawatts. By the most general biophysiological definition, the biosphere is the global ecological system integrating all living beings and their relationships, including their interaction with the elements of the lithosphere, cryosphere, hydrosphere, and atmosphere. The biosphere is postulated to have evolved, beginning with a process of biopoiesis (life created naturally from non-living matter, such as simple organic compounds) or biogenesis (life created from living matter), at least some 3.5 billion years ago.\nIn a general sense, biospheres are any closed, self-regulating systems containing ecosystems. This includes artificial biospheres such as Biosphere 2 and BIOS-3, and potentially ones on other planets or moons.",
+      "url": "https://en.wikipedia.org/wiki/Biosphere",
       "fetched": "2026-12-16"
     },
     "Bipartite graph": {
@@ -992,6 +1104,16 @@
       "url": "https://en.wikipedia.org/wiki/C._R._Rao",
       "fetched": "2026-12-16"
     },
+    "C. S. Holling": {
+      "status": "ok",
+      "title": "C. S. Holling",
+      "pageId": 1411849,
+      "revisionId": 1371977406,
+      "description": "Canadian ecologist (1930–2019)",
+      "extract": "Crawford Stanley \"Buzz\" Holling OC FRSC (December 6, 1930 – August 16, 2019) was a Canadian ecologist and emeritus eminent scholar and professor in ecological sciences at the University of Florida. Holling was one of the conceptual founders of ecological economics.",
+      "url": "https://en.wikipedia.org/wiki/C._S._Holling",
+      "fetched": "2026-12-16"
+    },
     "C. Wright Mills": {
       "status": "ok",
       "title": "C. Wright Mills",
@@ -1040,6 +1162,16 @@
       "description": "American economist",
       "extract": "Carl Shapiro (born March 20, 1955) is an American economist and professor at the University of California, Berkeley, Haas School of Business. He is the co-author, along with Hal Varian of Information Rules: A Strategic Guide to the Network Economy, published by the Harvard Business School Press. He served on former US president Barack Obama's Council of Economic Advisers from 2011 to 2012.\nShapiro served as Deputy Assistant Attorney General for Economics in the Antitrust Division of the U.S. Department of Justice (1995–1996). He is a Senior Consultant with Charles River Associates and has consulted extensively for a wide range of private clients as well as for the U.S. Department of Justice and the Federal Trade Commission.\nShapiro was again the Deputy Assistant Attorney General for Economics of the Antitrust division of the Justice Department from 2009 to 2011.\nShapiro holds a BS in mathematics and a BS in economics from the Massachusetts Institute of Technology, an MA in mathematics from the University of California, Berkeley and a PhD in economics from the Massachusetts Institute of Technology.\nShapiro has written multiple scholarly articles on standard-essential patents (SEPs).",
       "url": "https://en.wikipedia.org/wiki/Carl_Shapiro",
+      "fetched": "2026-12-16"
+    },
+    "Carrying capacity": {
+      "status": "ok",
+      "title": "Carrying capacity",
+      "pageId": 47544,
+      "revisionId": 1391876865,
+      "description": "Maximum population size of a species that an ecosystem can support",
+      "extract": "The carrying capacity of an ecosystem is the maximum population size of a living biological species that can be sustained by that specific environment, given the food, habitat, water, and other resources available, over a fixed amount of time. The carrying capacity is defined as the environment's maximal load, which in population ecology corresponds to the population equilibrium, when the number of deaths in a population equals the number of births (as well as immigration and emigration). Carrying capacity of the environment implies that the resources extraction is not above the rate of regeneration of the resources and the wastes generated are within the assimilating capacity of the environment. The effect of carrying capacity on population dynamics is modelled with a logistic function. Carrying capacity is applied to the maximum population an environment can support in ecology, agriculture and fisheries. The term carrying capacity had been applied to a few different processes in the past before finally being applied to human population limits in the 1950s. The notion of carrying capacity for humans is covered by the notion of sustainable population.\nAn early detailed examination of global limits on human population was published in the 1972 book Limits to Growth, which has prompted follow-up commentary and analysis, including much criticism. A 2012 review in the journal Nature by 22 international researchers expressed concerns that the Earth may be \"approaching a state shift\" in which the biosphere may become less hospitable to human life, and in which the human carrying capacity may diminish. This concern that humanity may be passing beyond \"tipping points\" for safe use of the biosphere has increased in subsequent years. Although the global population has now passed 8 billion, recent estimates of Earth's carrying capacity run from two to four billion people, depending on how optimistic researchers are about the prospects for international cooperation to solve problems requiring collective action.",
+      "url": "https://en.wikipedia.org/wiki/Carrying_capacity",
       "fetched": "2026-12-16"
     },
     "Cascading Failures": {
@@ -1378,6 +1510,40 @@
       "description": "American mathematician (1916–2001)",
       "extract": "Claude Elwood Shannon (April 30, 1916 – February 24, 2001) was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\" and is generally credited with laying the foundations of the Information Age.\nShannon was among the first to describe the use of Boolean algebra—essential to all digital electronic circuits—and helped found the field of artificial intelligence. The roboticist Rodney Brooks declared Shannon the 20th century engineer who contributed the most to 21st century technologies, and the mathematician Solomon W. Golomb described his intellectual achievement as \"one of the greatest of the twentieth century\".\nAt the University of Michigan, Shannon graduated with Bachelor of Science degrees in electrical engineering and mathematics, both in 1936. The following year, in his MIT electrical engineering master's thesis \"A Symbolic Analysis of Relay and Switching Circuits\", he demonstrated that electrical applications of Boolean algebra could construct any logical numerical relationship, thereby establishing the theory behind digital computing and digital circuits. Called by some the most important master's thesis of all time, it is the \"birth certificate of the digital revolution\", and started him in a lifetime of work that led him to win a Kyoto Prize in 1985. He graduated from MIT in 1940 with a PhD in mathematics; his thesis, which focused on genetics, contained important results though it remained unpublished and relatively unknown until recently.\nShannon contributed to the field of cryptanalysis for national defense of the United States during World War II, including his fundamental work on codebreaking and secure telecommunications, writing a paper which is considered one of the foundational pieces of modern cryptography, with his work described as \"a turning point, and marked the closure of classical cryptography and the beginning of modern cryptography\". His work was foundational for symmetric-key cryptography, including the work of Horst Feistel, the Data Encryption Standard (DES), and the Advanced Encryption Standard (AES). As a result, Shannon has been called the \"founding father of modern cryptography\".\nHis 1948 paper \"A Mathematical Theory of Communication\" laid the foundations for the field of information theory, referred to as a \"blueprint for the digital era\" by electrical engineer Robert G. Gallager and \"the Magna Carta of the Information Age\" by Scientific American. Golomb compared Shannon's influence on the digital age to that which \"the inventor of the alphabet has had on literature\". Shannon is also regarded as the most important post-1948 contributor to the theory. Advancements across multiple scientific disciplines utilized Shannon's theory—including the invention of the compact disc, the development of the Internet, the commercialization of mobile telephony, and the understanding of black holes. He formally introduced the term \"bit\", and was a co-inventor of both pulse-code modulation and the first wearable computer. He also invented the concept of a signal-flow graph and evaluation of the graph determinant.\nShannon joined the Central Intelligence Agency's Special Cryptologic Advisory Group in 1951. From 1956 to 1978, he was a professor at MIT. He also made numerous contributions to the field of artificial intelligence, including co-organizing the 1956 Dartmouth workshop, considered to be the discipline's founding event, and papers on the programming of chess computers. His Theseus machine was the first electrical device to learn by trial and error, being one of the first examples of artificial intelligence.",
       "url": "https://en.wikipedia.org/wiki/Claude_Shannon",
+      "fetched": "2026-12-16"
+    },
+    "Climate": {
+      "status": "ok",
+      "title": "Climate",
+      "pageId": 5999,
+      "revisionId": 1390416808,
+      "description": "Long-term weather pattern of a region",
+      "extract": "Climate is the long-term weather pattern in a region, typically averaged over 30 years. More rigorously, it is the mean and variability of meteorological variables over a time spanning from months to millions of years. Some of the meteorological variables that are commonly measured are temperature, humidity, atmospheric pressure, wind, and precipitation. In a broader sense, climate is the state of the components of the climate system, including the atmosphere, hydrosphere, cryosphere, lithosphere and biosphere and the interactions between them. The climate of a location is affected by its latitude, longitude, terrain, altitude, land use and nearby water bodies and their currents.\nClimates can be classified according to the average and typical variables, most commonly temperature and precipitation. The most widely used classification scheme is the Köppen climate classification. The Thornthwaite system, in use since 1948, incorporates evapotranspiration along with temperature and precipitation information and is used in studying biological diversity and how climate change affects it. The major classifications in Thornthwaite's climate classification are microthermal, mesothermal, and megathermal. Finally, the Bergeron and Spatial Synoptic Classification systems focus on the origin of air masses that define the climate of a region.\nPaleoclimatology is the study of ancient climates. Paleoclimatologists seek to explain climate variations for all parts of the Earth during any given geologic period, beginning with the time of the Earth's formation. Since very few direct observations of climate were available before the 19th century, paleoclimates are inferred from proxy variables. They include non-biotic evidence—such as sediments found in lake beds and ice cores—and biotic evidence—such as tree rings and coral. Climate models are mathematical models of past, present, and future climates. Climate change may occur over long and short timescales due to various factors. Recent warming is discussed in terms of global warming, which results in redistributions of biota. For example, as climate scientist Lesley Ann Hughes has written: \"a 3 °C [5 °F] change in mean annual temperature corresponds to a shift in isotherms of approximately 300–400 km [190–250 mi] in latitude (in the temperate zone) or 500 m [1,600 ft] in elevation. Therefore, species are expected to move upwards in elevation or towards the poles in latitude in response to shifting climate zones.\"",
+      "url": "https://en.wikipedia.org/wiki/Climate",
+      "fetched": "2026-12-16"
+    },
+    "Climate Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Climate resilience": {
+      "status": "ok",
+      "title": "Climate resilience",
+      "pageId": 42673705,
+      "revisionId": 1387817835,
+      "description": "Form of adaptive capacity for a socio-ecological system",
+      "extract": "Climate resilience is a concept to describe how well people or ecosystems are prepared to bounce back from certain climate hazard events. The formal definition of the term is the \"capacity of social, economic and ecosystems to cope with a hazardous event or trend or disturbance\". For example, climate resilience can be the ability to recover from climate-related shocks such as floods and droughts. Different actions can increase climate resilience of communities and ecosystems to help them cope. They can help to keep systems working in the face of external forces. For example, building a seawall to protect a coastal community from flooding might help maintain existing ways of life there.\nTo increase climate resilience means one has to reduce the climate vulnerability of people, communities and countries. This can be done in many different ways. They can be technological and infrastructural changes (including buildings and roads) or policy (e.g. laws and regulation). There are also social and community approaches, as well as nature-based ones, for example by restoring ecosystems like forests to act as natural barriers against climate impacts. These types of approaches are also known as climate change adaptation. Climate resilience is a broader concept that includes adaptation but also emphasizes a system-wide approach to managing risks. The changes have to be implemented at all scales of society, from local community action all the way to global treaties. It also emphasizes the need to transform systems and societies and to better cope with a changed climate.\nTo make societies more resilient, climate policies and plans should be shaped by choices that support sustainability. This kind of development has come to be known as climate resilient development. It has become a new paradigm for sustainable development. It influences theory and practice across all sectors globally. Two approaches that fall under this kind of development are climate resilient infrastructure and climate-smart agriculture. Another example are climate-resilient water services. These are services that provide access to high quality drinking water during all seasons and even during extreme weather events. On every continent, governments are now adopting policies for climate resilient economies. International frameworks such as the Paris Agreement and the Sustainable Development Goals are drivers for such initiatives.\nTools exist to measure climate resilience. They allow for comparisons of different groups of people through standardized metrics. Objective tools use fixed and transparent definitions of resilience. Two examples for objective tools are the Resilience Index Measurement and Analysis (RIMA) and the Livelihoods Change Over Time (LCOT). Subjective approaches on the other hand use people's feelings of what constitutes resilience. People then make their own assessment of their resilience.",
+      "url": "https://en.wikipedia.org/wiki/Climate_resilience",
+      "fetched": "2026-12-16"
+    },
+    "Climate system": {
+      "status": "ok",
+      "title": "Climate system",
+      "pageId": 5565588,
+      "revisionId": 1390416894,
+      "description": "Interactions that create Earth's climate",
+      "extract": "Earth's climate system is a complex system with five interacting components: the atmosphere (air), the hydrosphere (water), the cryosphere (ice and permafrost), the lithosphere (earth's upper rocky layer) and the biosphere (living things). Climate is the statistical characterization of the climate system. It represents the average weather, typically over a period of 30 years, and is determined by a combination of processes, such as ocean currents and wind patterns. Circulation in the atmosphere and oceans transports heat from the tropical regions to regions that receive less energy from the Sun. Solar radiation is the main driving force for this circulation. The water cycle also moves energy throughout the climate system. In addition, certain chemical elements are constantly moving between the components of the climate system. Two examples for these biochemical cycles are the carbon and nitrogen cycles.\nThe climate system can change due to internal variability and external forcings. These external forcings can be natural, such as variations in solar intensity and volcanic eruptions, or caused by humans. Accumulation of greenhouse gases in the atmosphere, mainly being emitted by people burning fossil fuels, is causing climate change. Human activity also releases cooling aerosols, but their net effect is far less than that of greenhouse gases. Changes can be amplified by feedback processes in the different climate system components.",
+      "url": "https://en.wikipedia.org/wiki/Climate_system",
       "fetched": "2026-12-16"
     },
     "Clive Granger": {
@@ -1894,6 +2060,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Coupled human–environment system": {
+      "status": "ok",
+      "title": "Coupled human–environment system",
+      "pageId": 3412018,
+      "revisionId": 1335654779,
+      "description": "Concept in ecology",
+      "extract": "A coupled human–environment system (known also as a coupled human and natural system, or CHANS) characterizes the dynamical two-way interactions between human systems (e.g., economic, social, cultural) and natural (e.g., hydrologic, atmospheric, biological, geological) systems. This coupling expresses the idea that human and environmental systems may no longer be treated as individual isolated systems. The complexity that CHANS research reveals is useful to inform policy decisions regarding environmental sustainability.\nCHANS research is a broad field. Some research programs draw from, and build on, the perspectives developed in interdisciplinary fields such as human ecology, ecological anthropology, environmental geography, economics, as well as others. In contrast, other research programs, such as Critical Zone science, aim to develop a more quantitative theoretic framework focusing on the development of analytical and numerical models, by building on theoretical advances in complex adaptive systems, complexity economics, dynamical systems theory, and the earth sciences. To some extent, all CHANS programs recognize the need to move beyond traditional research methods developed in the social and natural sciences, as these are not sufficient to quantify the highly nonlinear dynamics often present in CHANS. Some research into CHANS emulates the more traditional research programs that tended to separate the social from the ecological sciences.",
+      "url": "https://en.wikipedia.org/wiki/Coupled_human%E2%80%93environment_system",
+      "fetched": "2026-12-16"
+    },
     "Coupled map lattice": {
       "status": "ok",
       "title": "Coupled map lattice",
@@ -2102,6 +2278,16 @@
       "url": "https://en.wikipedia.org/wiki/D'Arcy_Wentworth_Thompson",
       "fetched": "2026-12-16"
     },
+    "Daisyworld": {
+      "status": "ok",
+      "title": "Daisyworld",
+      "pageId": 216410,
+      "revisionId": 1386607671,
+      "description": "1983 simulation of a simple planetary ecosystem",
+      "extract": "Daisyworld is a hypothetical planet and computer model developed by James Lovelock and Andrew Watson to illustrate how physically realistic feedback between life and its environment can give rise to planetary self-regulation without foresight or planning by the organisms themselves. The model was originally developed in response to early criticism of the Gaia hypothesis and has become a widely used conceptual model in ecology, Earth system science, and studies of geosphere–biosphere interactions.\nIn its original form, Daisyworld consists of a fictional planet populated only by black and white daisies, whose contrasting albedos respectively warm and cool the planet. As the luminosity of the planet's star changes, competition between the two daisy populations alters the planet's overall reflectivity, producing negative feedback that maintains surface temperatures near an optimum for daisy growth over a broad range of solar luminosities.\nDaisyworld has been used extensively as a simplified model for investigating the biological regulation of planetary environments and the emergence of ecological feedbacks. Later versions introduced additional species, trophic interactions, habitat fragmentation, and biogeochemical processes to explore the robustness of self-regulation under more complex conditions. The model has also attracted criticism because its self-regulating behaviour depends in part on simplifying assumptions of the original model and because it omits many features of the Earth system.",
+      "url": "https://en.wikipedia.org/wiki/Daisyworld",
+      "fetched": "2026-12-16"
+    },
     "Damon Centola": {
       "status": "ok",
       "title": "Damon Centola",
@@ -2264,6 +2450,16 @@
       "description": "Interactive forecasting method",
       "extract": "The Delphi method, or Delphi technique (/ˈdɛlfaɪ/ DEL-fy; also known as Estimate–Talk–Estimate, or ETE), is a structured communication technique, or method, originally developed as a systematic, interactive forecasting method that relies on a panel of experts. Delphi has been widely used for business forecasting and has certain advantages over another structured forecasting approach, prediction markets.\nDelphi can also be used to help reach expert consensus and develop professional guidelines. It is used for such purposes in many health-related fields, including clinical medicine, public health, and research.\nDelphi is based on the principle that forecasts (or decisions) from a structured group of individuals are more accurate than those from unstructured groups. In classic applications, experts answer questionnaires in two or more discrete rounds. However, modern Real-Time Delphi formats often utilize a continuous, roundless interaction. After each round, a facilitator, or change agent, provides an anonymised summary of the experts' forecasts from the previous round as well as the reasons they provided for their judgments. Thus, experts are encouraged to revise their earlier answers in light of the replies of other members of their panel. It is believed that during this process the range of the answers will decrease and the group will converge towards the \"correct\" answer. Finally, the process is stopped after a predefined stopping criterion (e.g., number of rounds, achievement of consensus, stability of results), while traditional stopping criteria aimed for statistical convergence (e.g., mean or median scores), contemporary methodology prioritizes mapping the landscape of expert opinion, exploring qualitative reasoning, and identifying valid minority views rather than forcing an artificial consensus.\nIn a Delphi consensus and in research, reaching consensus does not necessarily show that the correct answer has been found but only that agreement has been reached among the experts. The method has been critiqued for emphasizing consensus in ways that may limit participant discussion and explanations. Alternative methods, such as focus groups, prioritize discussion and elaboration. In face-to-face discussions, there is always the disadvantage that strong personalities may influence or dictate the direction of the conversation. The Delphi method is often presented as a way to reduce individual control by collecting responses independently.\nSpecial attention has to be paid to the formulation of the Delphi theses and the definition and selection of the experts in order to avoid methodological weaknesses that severely threaten the validity and reliability of the results. For example, care must be taken to ensure that the panelists have the requisite subject-matter expertise and that the more domineering participants do not overwhelm weaker-willed participants—the former may be less inclined to change their minds, or the latter more motivated to fit in, and either case could inhibit reaching true consensus.",
       "url": "https://en.wikipedia.org/wiki/Delphi_method",
+      "fetched": "2026-12-16"
+    },
+    "Dennis Meadows": {
+      "status": "ok",
+      "title": "Dennis Meadows",
+      "pageId": 1887824,
+      "revisionId": 1389435488,
+      "description": "American scientist (born 1942)",
+      "extract": "Dennis Lynn Meadows (born June 7, 1942) is an American scientist and Emeritus Professor of Systems Management, and former director of the Institute for Policy and Social Science Research at the University of New Hampshire. He is President of the Laboratory for Interactive Learning and widely known as a co-author of The Limits to Growth.",
+      "url": "https://en.wikipedia.org/wiki/Dennis_Meadows",
       "fetched": "2026-12-16"
     },
     "Derek J. de Solla Price": {
@@ -2526,6 +2722,16 @@
       "url": "https://en.wikipedia.org/wiki/Donald_T._Campbell",
       "fetched": "2026-12-16"
     },
+    "Donella Meadows": {
+      "status": "ok",
+      "title": "Donella Meadows",
+      "pageId": 207840,
+      "revisionId": 1389435387,
+      "description": "American environmental scientist, teacher, and writer",
+      "extract": "Donella Hager \"Dana\" Meadows (March 13, 1941 – February 20, 2001) was an American environmental scientist, educator, and writer. She is best known as lead author of the books The Limits to Growth and Thinking In Systems: A Primer.",
+      "url": "https://en.wikipedia.org/wiki/Donella_Meadows",
+      "fetched": "2026-12-16"
+    },
     "Dorwin Cartwright": {
       "status": "ok",
       "title": "Dorwin Cartwright",
@@ -2620,6 +2826,26 @@
       "url": "https://en.wikipedia.org/wiki/E._O._Wilson",
       "fetched": "2026-12-16"
     },
+    "Earth System Science": {
+      "status": "redirect",
+      "title": "Earth system science",
+      "pageId": 21902683,
+      "revisionId": 1388918435,
+      "description": "Scientific study of the Earth's spheres and their natural integrated systems",
+      "extract": "Earth system science (ESS) is the application of systems science to the Earth. In particular, it considers interactions and 'feedbacks', through material and energy fluxes, between the Earth's sub-systems' cycles, processes and \"spheres\"—atmosphere, hydrosphere, cryosphere, geosphere, pedosphere, lithosphere, biosphere, and even the magnetosphere—as well as the impact of human societies on these components. At its broadest scale, Earth system science brings together researchers across both the natural and social sciences, from fields including ecology, economics, geography, geology, glaciology, meteorology, oceanography, climatology, paleontology, sociology, and space science. Like the broader subject of systems science, Earth system science assumes a holistic view of the dynamic interaction between the Earth's spheres and their many constituent subsystems fluxes and processes, the resulting spatial organization and time evolution of these systems, and their variability, stability and instability. Subsets of Earth System science include systems geology and systems ecology, and many aspects of Earth System science are fundamental to the subjects of physical geography and climate science.",
+      "url": "https://en.wikipedia.org/wiki/Earth_system_science",
+      "fetched": "2026-12-16"
+    },
+    "Earth system science": {
+      "status": "ok",
+      "title": "Earth system science",
+      "pageId": 21902683,
+      "revisionId": 1388918435,
+      "description": "Scientific study of the Earth's spheres and their natural integrated systems",
+      "extract": "Earth system science (ESS) is the application of systems science to the Earth. In particular, it considers interactions and 'feedbacks', through material and energy fluxes, between the Earth's sub-systems' cycles, processes and \"spheres\"—atmosphere, hydrosphere, cryosphere, geosphere, pedosphere, lithosphere, biosphere, and even the magnetosphere—as well as the impact of human societies on these components. At its broadest scale, Earth system science brings together researchers across both the natural and social sciences, from fields including ecology, economics, geography, geology, glaciology, meteorology, oceanography, climatology, paleontology, sociology, and space science. Like the broader subject of systems science, Earth system science assumes a holistic view of the dynamic interaction between the Earth's spheres and their many constituent subsystems fluxes and processes, the resulting spatial organization and time evolution of these systems, and their variability, stability and instability. Subsets of Earth System science include systems geology and systems ecology, and many aspects of Earth System science are fundamental to the subjects of physical geography and climate science.",
+      "url": "https://en.wikipedia.org/wiki/Earth_system_science",
+      "fetched": "2026-12-16"
+    },
     "Eberhard Hopf": {
       "status": "ok",
       "title": "Eberhard Hopf",
@@ -2638,6 +2864,50 @@
       "description": "Situation that reinforces beliefs by repetition inside a closed system",
       "extract": "In the context of news media and social media, an echo chamber is defined as an environment or ecosystem in which participants encounter beliefs that amplify or reinforce their preexisting beliefs, by communication and repetition inside a closed system and insulated from rebuttal. The echo chambers function by circulating existing views without encountering opposing views, potentially leading to three cognitive biases: correlation neglect, selection bias and confirmation bias. Echo chambers may increase social and political polarization and extremism. On social media, it is thought that echo chambers limit exposure to diverse perspectives, and also favor and reinforce presupposed narratives and ideologies.\nThe term “echo chamber” originally comes from acoustics, where it describes a space in which sound waves bounce around and repeat, amplifying the original noise. In media and communication studies, the term has been adapted to describe environments where ideas and beliefs are repeated and reinforced within a closed system.\nWhile the concept existed before the internet, it became much more widely used with the rise of online communication and social media in the early 21st century. Large-scale studies of online behavior show that digital platforms make it easier for people with similar views to group together and interact mostly with each other. This increases the likelihood that users will mainly see information that supports what they already believe. For example, research across multiple platforms shows how interactions among like-minded users help reinforce and spread shared viewpoints (Cinelli et al., 2020). Due to this, the term has become an important part of discussions about political communication, misinformation, and polarization in online spaces.\nThe term is a metaphor based on an acoustic echo chamber, in which sounds reverberate in a hollow enclosure. Another emerging term for this echoing and homogenizing effect within social-media communities on the Internet is neotribalism.\nMany scholars note the effects that echo chambers can have on citizens' stances and viewpoints, and particularly their implications for political attitudes and civic engagement. Concerns have also been raised that reduced exposure to opposing viewpoints influences democratic participation. However, some studies have suggested that the effects of echo chambers are weaker than often assumed.",
       "url": "https://en.wikipedia.org/wiki/Echo_chamber_(media)",
+      "fetched": "2026-12-16"
+    },
+    "Ecological complexity": {
+      "status": "redirect",
+      "title": "Ecology",
+      "pageId": 9630,
+      "revisionId": 1391633448,
+      "description": "Study of organisms and their environment",
+      "extract": "Ecology (from Ancient Greek οἶκος (oîkos) 'house' and -λογία (-logía) 'study of') is the natural science which studies the interactions between organisms and their environments. Ecology considers organisms at the community, ecosystem, and biosphere levels. Ecology overlaps with the sciences of biogeography, evolutionary biology, genetics, and ethology.\nEcology is a branch of biology, and involves the study of abundance, biomass, and distribution of organisms in the context of the environment. It encompasses life processes, interactions, and adaptations; movement of materials and energy through living communities; successional development of ecosystems; cooperation, competition, and predation within and between species; and patterns of biodiversity and its effect on ecosystem processes.\nEcology has practical applications in fields such as conservation biology, wetland management, natural resource management, and human ecology.\nThe term ecology (German: Ökologie) was coined in 1866 by the German scientist Ernst Haeckel. The science of ecology as it is known today began with a group of American botanists in the 1890s. Evolutionary concepts relating to adaptation and natural selection are cornerstones of modern ecological theory.\nEcosystems are dynamically interacting systems of organisms, the communities they make up, and the non-living (abiotic) components of their environment. Ecosystem processes, such as primary production, nutrient cycling, and niche construction, regulate the flux of energy and matter through an environment. Ecosystems have biophysical feedback mechanisms that moderate processes acting on living (biotic) and abiotic components of the planet. Ecosystems sustain life-supporting functions and provide ecosystem services such as biomass production (food, fuel, fiber, and medicine), the regulation of climate, global biogeochemical cycles, water filtration, soil formation, erosion control, flood protection, and many other natural features of scientific, historical, economic, or intrinsic value.",
+      "url": "https://en.wikipedia.org/wiki/Ecology",
+      "fetched": "2026-12-16"
+    },
+    "Ecological footprint": {
+      "status": "ok",
+      "title": "Ecological footprint",
+      "pageId": 301500,
+      "revisionId": 1368839661,
+      "description": "Individual's or a group's human demand on nature",
+      "extract": "The ecological footprint measures human demand on natural capital, i.e. the quantity of nature it takes to support people and their economies. It tracks human demand on nature through an ecological accounting system. The accounts contrast the biologically productive area people use to satisfy their consumption to the biologically productive area available within a region, nation, or the world (biocapacity). Biocapacity is the productive area that can regenerate what people demand from nature. Therefore, the metric is a measure of human impact on the environment. As Ecological Footprint accounts measure to what extent human activities operate within the means of our planet, they are a central metric for sustainability.\nThe metric is promoted by the Global Footprint Network which has developed standards to make results comparable. FoDaFo, supported by Global Footprint Network and York University are now providing the national assessments of Footprints and biocapacity.\nFootprint and biocapacity can be compared at the individual, regional, national or global scale. Both footprint and demands on biocapacity change every year with number of people, per person consumption, efficiency of production, and productivity of ecosystems. At a global scale, footprint assessments show how big humanity's demand is compared to what Earth can renew. Global Footprint Network estimates that, as of 2022, humanity has been using natural capital 71% faster than Earth can renew it, which they describe as meaning humanity's ecological footprint corresponds to 1.71 planet Earths. This overuse is called ecological overshoot.\nEcological footprint analysis is widely used around the world in support of sustainability assessments. It enables people to measure and manage the use of resources throughout the economy and explore the sustainability of individual lifestyles, goods and services, organizations, industry sectors, neighborhoods, cities, regions, and nations.",
+      "url": "https://en.wikipedia.org/wiki/Ecological_footprint",
+      "fetched": "2026-12-16"
+    },
+    "Ecological network": {
+      "status": "ok",
+      "title": "Ecological network",
+      "pageId": 17303574,
+      "revisionId": 1384630302,
+      "description": "Representation of the biotic interactions in an ecosystem",
+      "extract": "An ecological network is a representation of the biotic interactions in an ecosystem, in which species (nodes) are connected by pairwise interactions (links). These interactions can be trophic or symbiotic. Ecological networks are used to describe and compare the structures of real ecosystems, while network models are used to investigate the effects of network structure on properties such as ecosystem stability.",
+      "url": "https://en.wikipedia.org/wiki/Ecological_network",
+      "fetched": "2026-12-16"
+    },
+    "Ecological network analysis": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Ecological resilience": {
+      "status": "ok",
+      "title": "Ecological resilience",
+      "pageId": 13224331,
+      "revisionId": 1388258719,
+      "description": "Capacity of ecosystems to resist and recover from change",
+      "extract": "In ecology, resilience is the capacity of an ecosystem to respond to a perturbation or disturbance by resisting damage and subsequently recovering. Such perturbations and disturbances can include stochastic events such as fires, flooding, windstorms, insect population explosions, and human activities such as deforestation, fracking of the ground for oil extraction, pesticide sprayed in soil, and the introduction of exotic plant or animal species. Disturbances of sufficient magnitude or duration can profoundly affect an ecosystem and may force an ecosystem to reach a threshold beyond which a different regime of processes and structures predominates. When such thresholds are associated with a critical or bifurcation point, these regime shifts may also be referred to as critical transitions.\nHuman activities that adversely affect ecological resilience such as reduction of biodiversity, exploitation of natural resources, pollution, land use, and anthropogenic climate change are increasingly causing regime shifts in ecosystems, often to less desirable and degraded conditions. Interdisciplinary discourse on resilience now includes consideration of the interactions of humans and ecosystems via socio-ecological systems, and the need for shift from the maximum sustainable yield paradigm to environmental resource management and ecosystem management, which aim to build ecological resilience through \"resilience analysis, adaptive resource management, and adaptive governance\". Ecological resilience has inspired other fields and continues to challenge the way they interpret resilience, e.g. supply chain resilience.",
+      "url": "https://en.wikipedia.org/wiki/Ecological_resilience",
       "fetched": "2026-12-16"
     },
     "Ecology": {
@@ -2722,6 +2992,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Ecosystem Networks": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Ecosystem ecology": {
       "status": "ok",
       "title": "Ecosystem ecology",
@@ -2732,6 +3006,16 @@
       "url": "https://en.wikipedia.org/wiki/Ecosystem_ecology",
       "fetched": "2026-12-16"
     },
+    "Ecosystem service": {
+      "status": "ok",
+      "title": "Ecosystem service",
+      "pageId": 1855357,
+      "revisionId": 1390206018,
+      "description": "Benefits provided by intact ecosystems",
+      "extract": "Ecosystem services are the various benefits that humans derive from ecosystems. The interconnected living and non-living components of the natural environment offer benefits such as pollination of crops, clean air and water, decomposition of wastes, and flood control. Ecosystem services are vital for human well-being. They provide direct and indirect benefits from nature, such as clean water, food, and climate regulation.\nEcosystem services are grouped into categories of services, which was popularized in the early 2000s by the Millennium Ecosystem Assessment (MA) initiative by the United Nations. How these groups are defined varies dependent on classification system. The MA groups the services into four broad categories of services. These are provisioning services, such as the production of food and water; regulating services, such as the control of climate and disease; supporting services, such as nutrient cycles and oxygen production; and cultural services, such as recreation, tourism, and spiritual gratification.\nFor example, estuarine and coastal ecosystems are marine ecosystems that perform the four categories of ecosystem services in several ways. Firstly, their provisioning services include marine resources and genetic resources. Secondly, their supporting services include nutrient cycling and primary production. Thirdly, their regulating services include carbon sequestration (which helps with climate change mitigation) and flood control. Lastly, their cultural services include recreation and tourism. Evaluations of ecosystem services may include assigning an economic value to them.",
+      "url": "https://en.wikipedia.org/wiki/Ecosystem_service",
+      "fetched": "2026-12-16"
+    },
     "Edgar Gilbert": {
       "status": "ok",
       "title": "Edgar Gilbert",
@@ -2740,6 +3024,16 @@
       "description": "American mathematician (1923–2013)",
       "extract": "Edgar Nelson Gilbert (July 25, 1923 – June 15, 2013) was an American mathematician and coding theorist, a longtime researcher at Bell Laboratories. His accomplishments include the Gilbert–Varshamov bound in coding theory, the Gilbert–Elliott model of bursty errors in signal transmission, the Erdős–Rényi–Gilbert model for random graphs, the Gilbert disk model of random geometric graphs, the Gilbert–Shannon–Reeds model of card shuffling, Gilbert tessellations, and the formulation of the Gilbert–Pollak conjecture on the Steiner ratio.",
       "url": "https://en.wikipedia.org/wiki/Edgar_Gilbert",
+      "fetched": "2026-12-16"
+    },
+    "Eduard Suess": {
+      "status": "ok",
+      "title": "Eduard Suess",
+      "pageId": 146191,
+      "revisionId": 1380518082,
+      "description": "Austrian geologist (1831–1914)",
+      "extract": "Eduard Suess (Austrian German: [ˈeːdu.ard ˈsyːs]; 20 August 1831 – 26 April 1914) was an Austrian geologist and a specialist on the geography of the Alps. He is responsible for hypothesising two major former geographical features, the supercontinent Gondwana (proposed in 1861) and the Tethys Ocean. He also introduced the concepts of eustasy. As a professor of geology at the University of Vienna, he was a founding figure in geology in Austria, influencing numerous geologists across Europe. He was considered the \"dean of geology\" at the beginning of the twentieth century. He was also an Austrian parliament representative for the liberal party.",
+      "url": "https://en.wikipedia.org/wiki/Eduard_Suess",
       "fetched": "2026-12-16"
     },
     "Edward Norton Lorenz": {
@@ -2848,6 +3142,16 @@
     },
     "Emergence Theory": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Emergy": {
+      "status": "ok",
+      "title": "Emergy",
+      "pageId": 1800265,
+      "revisionId": 1385261272,
+      "description": "Total energy consumed, directly and indirectly, to make a product or service",
+      "extract": "Emergy is the amount of energy consumed in direct and indirect transformations to make a product or service. Emergy is a measure of quality differences between different forms of energy. Emergy is an expression of all the energy used in the work processes that generate a product or service in units of one type of energy. Emergy is measured in units of emjoules, a unit referring to the available energy consumed in transformations. Emergy accounts for different forms of energy and resources (e.g. sunlight, water, fossil fuels, minerals, etc.) Each form is generated by transformation processes in nature and each has a different ability to support work in natural and in human systems. The recognition of these quality differences is a key concept.",
+      "url": "https://en.wikipedia.org/wiki/Emergy",
       "fetched": "2026-12-16"
     },
     "Energy Systems": {
@@ -2982,6 +3286,16 @@
       "description": "Israeli physicist (1952–2015)",
       "extract": "Eshel Ben-Jacob (full name Eshel Refael Ben-Jacob Breslav; Hebrew: אשל רפאל בן-יעקב; 13 April 1952 – 5 June 2015), was a theoretical and experimental physicist at Tel Aviv University, holder of the Maguy-Glass Chair in Physics of Complex Systems, and Fellow of the Center for Theoretical Biological Physics (CTBP) at Rice University. During the 1980s he became a leader in the theory of self-organization and pattern formation in open systems, later extending this work to adaptive complex systems and biocomplexity. In the late 1980s, he turned to study of bacterial self-organization, He developed new pattern forming bacteria species, becoming a pioneer in the study of bacterial intelligence and social behaviors of bacteria.",
       "url": "https://en.wikipedia.org/wiki/Eshel_Ben-Jacob",
+      "fetched": "2026-12-16"
+    },
+    "Eugene F. Stoermer": {
+      "status": "ok",
+      "title": "Eugene F. Stoermer",
+      "pageId": 34810180,
+      "revisionId": 1372634985,
+      "description": null,
+      "extract": "Eugene F. Stoermer (March 7, 1934 – February 17, 2012) was a leading researcher in diatoms, with a special emphasis on freshwater species of the North American Great Lakes. He was a professor of biology at the University of Michigan School of Natural Resources and Environment.",
+      "url": "https://en.wikipedia.org/wiki/Eugene_F._Stoermer",
       "fetched": "2026-12-16"
     },
     "Eugene Odum": {
@@ -3182,6 +3496,16 @@
       "url": "https://en.wikipedia.org/wiki/Felix_Auerbach",
       "fetched": "2026-12-16"
     },
+    "Fikret Berkes": {
+      "status": "ok",
+      "title": "Fikret Berkes",
+      "pageId": 66479323,
+      "revisionId": 1315357626,
+      "description": "Canadian ecologist",
+      "extract": "Fikret Berkes (born 1945) is a Turkish-Canadian ecologist. He is a Distinguished Professor Emeritus at the University of Manitoba's Natural Resources Institute. Berkes studies community-based natural resources management in societies around the world.",
+      "url": "https://en.wikipedia.org/wiki/Fikret_Berkes",
+      "fetched": "2026-12-16"
+    },
     "Filter bubble": {
       "status": "ok",
       "title": "Filter bubble",
@@ -3330,6 +3654,16 @@
       "description": "Mathematical technique in data science",
       "extract": "Fractal analysis is assessing fractal characteristics of data. It consists of several methods to assign a fractal dimension and other fractal characteristics to a dataset which may be a theoretical dataset, or a pattern or signal extracted from phenomena including topography, natural geometric objects, ecology and aquatic sciences, sound, market fluctuations, heart rates, frequency domain in electroencephalography signals, digital images, molecular motion, and data science. Fractal analysis is now widely used in all areas of science. An important limitation of fractal analysis is that arriving at an empirically determined fractal dimension does not necessarily prove that a pattern is fractal; rather, other essential characteristics have to be considered. Fractal analysis is valuable in expanding our knowledge of the structure and function of various systems, and as a potential tool to mathematically assess novel areas of study. Fractal calculus was formulated which is a generalization of ordinary calculus.",
       "url": "https://en.wikipedia.org/wiki/Fractal_analysis",
+      "fetched": "2026-12-16"
+    },
+    "Francis Bretherton": {
+      "status": "ok",
+      "title": "Francis Bretherton",
+      "pageId": 48499421,
+      "revisionId": 1372237027,
+      "description": "American mathematician, oceanographer and engineer (1935–2021)",
+      "extract": "Francis Patton Bretherton (July 6, 1935 – June 27, 2021) was an English-born American applied mathematician and a professor emeritus of the Department of Atmospheric and Oceanic Sciences at the University of Wisconsin, Madison.",
+      "url": "https://en.wikipedia.org/wiki/Francis_Bretherton",
       "fetched": "2026-12-16"
     },
     "Francis Galton": {
@@ -3806,6 +4140,16 @@
       "description": "Argentine-American mathematician",
       "extract": "Gregory John Chaitin (/ˈtʃaɪtɪn/ CHY-tin; born 25 June 1947) is an Argentine-American mathematician and computer scientist. His work was foundational to the development of algorithmic information theory, and has been influential on metamathematics. He independently discovered what is today known as algorithmic (or Kolmogorov, or Solomonoff–Kolmogorov–Chaitin) complexity simultaneously with Andrei Kolmogorov and Ray Solomonoff.",
       "url": "https://en.wikipedia.org/wiki/Gregory_Chaitin",
+      "fetched": "2026-12-16"
+    },
+    "Gretchen Daily": {
+      "status": "ok",
+      "title": "Gretchen Daily",
+      "pageId": 40693068,
+      "revisionId": 1390814719,
+      "description": "American biologist (born 1964)",
+      "extract": "Gretchen C. Daily (born October 19, 1964) is an American environmental scientist and tropical ecologist. She has contributed to understanding humanity's dependence and impacts on nature, and to advancing a systematic approach for valuing nature in policy, finance, management, and practice around the world. Daily is co-founder and faculty director of the Natural Capital Project, a global partnership that aims to mainstream the values of nature into decision-making of people, governments, investors, corporations, NGOs, and other institutions. Together with more than 300 partners worldwide, the Project is pioneering science, technology, and scalable demonstrations of inclusive, sustainable development.\nBased at Stanford University, Daily is the Bing Professor of Environmental Science in the Department of Biology at Stanford University, the director of the Center for Conservation Biology at Stanford, and a senior fellow at the Stanford Woods Institute for the Environment. Daily is an elected fellow of the U.S. National Academy of Sciences, the American Academy of Arts and Sciences and the American Philosophical Society. Daily is a former board member of the Beijer Institute for Ecological Economics at the Royal Swedish Academy of Sciences and of The Nature Conservancy.",
+      "url": "https://en.wikipedia.org/wiki/Gretchen_Daily",
       "fetched": "2026-12-16"
     },
     "Group Dynamics": {
@@ -4852,6 +5196,16 @@
       "url": "https://en.wikipedia.org/wiki/James_Lighthill",
       "fetched": "2026-12-16"
     },
+    "James Lovelock": {
+      "status": "ok",
+      "title": "James Lovelock",
+      "pageId": 16545,
+      "revisionId": 1390816390,
+      "description": "English scientist (1919–2022)",
+      "extract": "James Ephraim Lovelock (26 July 1919 – 26 July 2022) was an English independent scientist, environmentalist and futurist. He is best known for proposing the Gaia hypothesis, which postulates that the Earth functions as a self-regulating system.\nWith a PhD in the chemistry of disinfection, Lovelock began his career performing cryopreservation experiments on rodents, including successfully thawing and reviving frozen specimens. His methods were influential in the theories of cryonics (the cryopreservation of humans). He invented the electron capture detector and, using it, became the first to detect the widespread presence of chlorofluorocarbons in the atmosphere. While designing scientific instruments for NASA, he developed the Gaia hypothesis.\nIn the 2000s, he proposed a method of climate engineering to restore carbon dioxide–consuming algae. He was an outspoken member of Environmentalists for Nuclear Energy, asserting that fossil fuel interests have been behind opposition to nuclear energy, citing the effects of carbon dioxide as being harmful to the environment and warning of global warming due to the greenhouse effect. He wrote several environmental science books based upon the Gaia hypothesis from the late 1970s.\nHe also worked for MI5, the British security service, for decades. Bryan Appleyard, writing in The Sunday Times, described him as \"basically Q in the James Bond films\".",
+      "url": "https://en.wikipedia.org/wiki/James_Lovelock",
+      "fetched": "2026-12-16"
+    },
     "James P. Crutchfield": {
       "status": "ok",
       "title": "James P. Crutchfield",
@@ -4958,6 +5312,16 @@
       "description": "Data scientist",
       "extract": "Jessica C. Flack is a data scientist, evolutionary biologist, and former professor at the Santa Fe Institute.",
       "url": "https://en.wikipedia.org/wiki/Jessica_Flack",
+      "fetched": "2026-12-16"
+    },
+    "Jianguo Liu": {
+      "status": "ok",
+      "title": "Jianguo Liu",
+      "pageId": 71307426,
+      "revisionId": 1363051919,
+      "description": "Sustainability scientist",
+      "extract": "Jianguo Liu (Chinese: 刘建国; born 1963) is a Chinese American ecologist and sustainability scientist specializing in the human-environment and sustainability studies. He is University Distinguished Professor at Michigan State University.",
+      "url": "https://en.wikipedia.org/wiki/Jianguo_Liu",
       "fetched": "2026-12-16"
     },
     "John Arundel Barnes": {
@@ -5152,6 +5516,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Jørgen Randers": {
+      "status": "ok",
+      "title": "Jørgen Randers",
+      "pageId": 20793689,
+      "revisionId": 1391618788,
+      "description": "Norwegian professor of climate strategy (born 1945)",
+      "extract": "Jørgen Randers (born 22 May 1945) is a Norwegian academic, professor emeritus of climate strategy at the BI Norwegian Business School, and practitioner in the field of future studies. His professional field encompasses model-based future studies, scenario analysis, system dynamics, sustainability, climate, energy and ecological economics. He is also a full member of the Club of Rome, a company director, a member of various not-for-profit boards, a business consultant on global sustainability matters and an author. His publications include the seminal work The Limits to Growth (co-author), and Reinventing Prosperity. He served, between 1994 and 1999, as deputy director general of the World Wildlife Fund International.",
+      "url": "https://en.wikipedia.org/wiki/J%C3%B8rgen_Randers",
+      "fetched": "2026-12-16"
+    },
     "Jürgen Moser": {
       "status": "ok",
       "title": "Jürgen Moser",
@@ -5238,6 +5612,16 @@
       "description": "Evolutionary strategy favoring relatives",
       "extract": "Kin selection is a process whereby natural selection favours a trait due to its positive effects on the reproductive success of an organism's relatives, even when at a cost to the organism's own survival and reproduction. Kin selection can lead to the evolution of altruistic behaviour. It is related to inclusive fitness, which combines the number of offspring produced with the number an individual can ensure the production of by supporting others (weighted by the relatedness between individuals). A broader definition of kin selection includes selection acting on interactions between individuals who share a gene of interest even if the gene is not shared due to common ancestry.\nCharles Darwin discussed the concept of kin selection in his 1859 book, On the Origin of Species, where he reflected on the puzzle of sterile social insects, such as honey bees, which leave reproduction to their mothers, arguing that a selection benefit to related organisms (the same \"stock\") would allow the evolution of a trait that confers the benefit but destroys an individual at the same time. J.B.S. Haldane in 1955 briefly alluded to the principle in limited circumstances (Haldane famously joked that he would willingly die for two brothers or eight cousins), and R.A. Fisher mentioned a similar principle even more briefly in 1930. However, it was not until 1964 that W.D. Hamilton generalised the concept and developed it mathematically (resulting in Hamilton's rule) that it began to be widely accepted. The mathematical treatment was made more elegant in 1970 due to advances made by George R. Price. The term \"kin selection\" was first used by John Maynard Smith in 1964.\nAccording to Hamilton's rule, kin selection causes genes to increase in frequency when the genetic relatedness of a recipient to an actor multiplied by the benefit to the recipient is greater than the reproductive cost to the actor. Hamilton proposed two mechanisms for kin selection. First, kin recognition allows individuals to be able to identify their relatives. Second, in viscous populations, populations in which the movement of organisms from their place of birth is relatively slow, local interactions tend to be among relatives by default. The viscous population mechanism makes kin selection and social cooperation possible in the absence of kin recognition. In this case, nurture kinship, the interaction between related individuals, simply as a result of living in each other's proximity, is sufficient for kin selection, given reasonable assumptions about population dispersal rates. Kin selection is not the same thing as group selection, where natural selection is believed to act on the group as a whole.\nIn humans, altruism is both more likely and on a larger scale with kin than with unrelated individuals; for example, humans give presents according to how closely related they are to the recipient. In other species, vervet monkeys use allomothering, where related females such as older sisters or grandmothers often care for young, according to their relatedness. The social shrimp Synalpheus regalis protects juveniles within highly related colonies.",
       "url": "https://en.wikipedia.org/wiki/Kin_selection",
+      "fetched": "2026-12-16"
+    },
+    "Klaus Hasselmann": {
+      "status": "ok",
+      "title": "Klaus Hasselmann",
+      "pageId": 1809685,
+      "revisionId": 1387191218,
+      "description": "German oceanographer and climate modeller",
+      "extract": "Klaus Ferdinand Hasselmann (German pronunciation: [klaʊs ˈhasl̩man] ⓘ; born 25 October 1931) is a German oceanographer and climate modeller. He is Professor Emeritus at the University of Hamburg and former Director of the Max Planck Institute for Meteorology. He was awarded the 2021 Nobel Prize in Physics jointly with Syukuro Manabe and Giorgio Parisi.\nHasselmann grew up in Welwyn Garden City, England and returned to Hamburg in 1949 to attend university. Throughout his career he has mainly been affiliated with the University of Hamburg and the Max Planck Institute for Meteorology, which he founded. He also spent five years in the United States as a professor at the Scripps Institution of Oceanography and the Woods Hole Oceanographic Institution, and a year as a visiting professor at the University of Cambridge.\nHe is best known for developing the Hasselmann model of climate variability, where a system with a long memory (the ocean) integrates stochastic forcing, thereby transforming a white-noise signal into a red-noise one, thus explaining (without special assumptions) the ubiquitous red-noise signals seen in the climate (see, for example, the development of swell waves).",
+      "url": "https://en.wikipedia.org/wiki/Klaus_Hasselmann",
       "fetched": "2026-12-16"
     },
     "Kleiber's law": {
@@ -5970,6 +6354,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Marten Scheffer": {
+      "status": "ok",
+      "title": "Marten Scheffer",
+      "pageId": 47409116,
+      "revisionId": 1372599184,
+      "description": "Dutch ecologist and mathematical biologist",
+      "extract": "Marten Scheffer (born 13 September 1958) is a Dutch ecologist, mathematical biologist and professor of Aquatic Ecology and Water Quality Management at Wageningen University and Research Centre. He was a winner of the 2009 Spinoza Prize. His research focuses on complex systems and their adaptability.",
+      "url": "https://en.wikipedia.org/wiki/Marten_Scheffer",
+      "fetched": "2026-12-16"
+    },
     "Martin Nowak": {
       "status": "ok",
       "title": "Martin Nowak",
@@ -6004,6 +6398,16 @@
       "url": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases",
       "fetched": "2026-12-16"
     },
+    "Mathis Wackernagel": {
+      "status": "ok",
+      "title": "Mathis Wackernagel",
+      "pageId": 12775757,
+      "revisionId": 1380695760,
+      "description": "Swiss-born sustainability advocate (born 1962)",
+      "extract": "Mathis Wackernagel is a Swiss-born sustainability advocate. He is President of Global Footprint Network, an international sustainability think tank with offices in Oakland, California, and Geneva, Switzerland. The think-tank is a non-profit that focuses on developing and promoting metrics for sustainability.\nAfter earning a degree in mechanical engineering from the Swiss Federal Institute of Technology, he completed his Ph.D. in community and regional planning at the University of British Columbia in Vancouver, Canada in 1994. There, in his doctoral dissertation under Professor William Rees, he worked with Rees in creating the ecological footprint concept and developed the accounting methodology for it. He has worked on sustainability issues for organizations in Europe, Latin America, North America, Asia and Australia. Wackernagel previously served as the director of the Sustainability Program at Redefining Progress in Oakland, California (1999 - 2003), and directed the Centre for Sustainability Studies / Centro de Estudios para la Sustentabilidad in Mexico (1995-2001). In 2004, he was also adjunct faculty at SAGE of the University of Wisconsin–Madison. In 2010, he was appointed Frank H. T. Rhodes Class of 1956 Visiting Professor at Cornell University (1 July 2011 – 30 June 2013). Wackernagel was a member of the Global Business Network.\nWackernagel has said that \"Overshoot will ultimately liquidate the planet's ecological assets.\" He also noted that \"We look at all the problems in separate ways – climate change or biodiversity loss or food shortage – as if they were occurring independently. But they're all symptoms of the same underlying theme: that our collective metabolism, the amount of things that humanity uses, has become very big compared to what Earth can renew.\"",
+      "url": "https://en.wikipedia.org/wiki/Mathis_Wackernagel",
+      "fetched": "2026-12-16"
+    },
     "Matthew O. Jackson": {
       "status": "ok",
       "title": "Matthew O. Jackson",
@@ -6026,6 +6430,16 @@
       "description": "Swiss biologist (1893–1976)",
       "extract": "Max Kleiber (4 January 1893–5 January 1976) was a Swiss agricultural biologist, born and educated in Zürich, Switzerland.\nKleiber graduated from the Swiss Federal Institute of Technology as an Agricultural Chemist in 1920, earned the ScD degree in 1924, and became a Privatdozent after publishing his thesis, The Energy Concept in the Science of Nutrition.\nKleiber joined the Animal Husbandry Department of the University of California, Davis (UC Davis) in 1929 to construct respiration chambers and conduct research on energy metabolism in animals. Among his many important achievements, two are especially noteworthy. In 1932, he came to the conclusion that the ¾ power of body weight was the most reliable basis for predicting the basal metabolic rate (BMR) of animals and for comparing nutrient requirements among animals of different sizes. He also provided the basis for the conclusion that total efficiency of energy utilization is independent of body size. These concepts and several others fundamental for understanding energy metabolism are discussed in Kleiber's book, The Fire of Life, published in 1961 and subsequently translated into German, Polish, Spanish, and Japanese.\nHe is credited with the description of the ratio of metabolism to body mass, which became Kleiber's law. Kleiber's law is the observation that, for the vast majority of animals, an animal's metabolic rate scales to the 3⁄4 power of the animal's mass. More recently, Kleiber's law has also been shown to apply in plants, suggesting that Kleiber's observation is much more general.",
       "url": "https://en.wikipedia.org/wiki/Max_Kleiber",
+      "fetched": "2026-12-16"
+    },
+    "Maximum power principle": {
+      "status": "ok",
+      "title": "Maximum power principle",
+      "pageId": 3595285,
+      "revisionId": 1352075495,
+      "description": "Tendency of self-developing systems to maximize energy intake and efficiency",
+      "extract": "The maximum power principle or Lotka's principle has been proposed as the fourth principle of energetics in open system thermodynamics, where an example of an open system is a biological cell. According to Howard T. Odum, \"The maximum power principle can be stated: During self-organization, system designs develop and prevail that maximize power intake, energy transformation, and those uses that reinforce production and efficiency.\"",
+      "url": "https://en.wikipedia.org/wiki/Maximum_power_principle",
       "fetched": "2026-12-16"
     },
     "Maxwell's demon": {
@@ -6714,6 +7128,20 @@
       "url": "https://en.wikipedia.org/wiki/Observability",
       "fetched": "2026-12-16"
     },
+    "Ocean": {
+      "status": "ok",
+      "title": "Ocean",
+      "pageId": 18842359,
+      "revisionId": 1390221718,
+      "description": "Body of salt water covering most of Earth",
+      "extract": "The ocean is the body of salt water that covers approximately 70.8% of Earth. The ocean is conventionally divided into large bodies of water, which are also referred to as oceans (in descending order by area: the Pacific Ocean, the Atlantic Ocean, the Indian Ocean, the Antarctic/Southern Ocean, and the Arctic Ocean), and are themselves mostly divided into seas, gulfs, and subsequent bodies of water. The ocean contains 97% of Earth's water and is the primary component of Earth's hydrosphere, acting as a huge reservoir of heat for Earth's energy budget, as well as for its carbon cycle and water cycle, forming the basis for climate and weather patterns worldwide. The ocean is essential to life on Earth, harboring most of Earth's animals and protist life. It originated photosynthesis and therefore Earth's atmospheric oxygen, and still supplies half of it.\nOcean scientists split the ocean into vertical and horizontal zones based on physical and biological conditions. Horizontally, the ocean covers the oceanic crust, which it shapes. Where the ocean meets dry land, it covers relatively shallow continental shelves, which are part of Earth's continental crust. Human activity is mostly coastal, with high negative impacts on marine life. Vertically, the pelagic zone is the open ocean's water column from the surface to the ocean floor. The water column is further divided into zones based on depth and the amount of daytime sunlight present. The photic zone starts at the surface and is defined as \"the depth at which light intensity is only 1% of the surface value\" (approximately 200 m in the open ocean). This is the zone where photosynthesis can occur. In this process, plants and microscopic algae (free-floating phytoplankton) use light, water, carbon dioxide, and nutrients to produce organic matter. As a result, the photic zone is the most biodiverse and the source of the food supply that sustains most of the ocean ecosystem. Light can penetrate only a few hundred more meters; the rest of the deeper ocean is cold and dark (these zones are called mesopelagic and aphotic zones).\nOcean temperatures depend on the amount of solar radiation reaching the ocean surface. In the tropics, surface temperatures can rise to over 30 °C (86 °F). Near the poles where sea ice forms, the temperature in equilibrium is about −2 °C (28 °F). In all parts of the ocean, deep ocean temperatures range between −2 °C (28 °F) and 5 °C (41 °F). Constant circulation of water in the ocean creates ocean currents. Those currents are caused by forces operating on the water, such as temperature and salinity differences, atmospheric circulation (wind), and the Coriolis effect. Tides create tidal currents, while wind and waves cause surface currents. The Gulf Stream, Kuroshio Current, Agulhas Current, and Antarctic Circumpolar Current are all major ocean currents. Such currents transport massive amounts of water, gases, pollutants, and heat to different parts of the world, and from the surface into the deep ocean. All this affects the global climate system.\nOcean water contains dissolved gases, including oxygen, carbon dioxide and nitrogen. An exchange of these gases occurs at the ocean's surface. The solubility of these gases depends on the temperature and salinity of the water. The carbon dioxide concentration in the atmosphere is rising owing to CO2 emissions, mainly from fossil fuel combustion. As the oceans absorb CO2 from the atmosphere, a higher concentration leads to ocean acidification (a drop in pH value).\nThe ocean provides many benefits to humans such as ecosystem services, access to seafood and other marine resources, and a means of transport. The ocean is known to be the habitat of over 230,000 species, but may hold considerably more—perhaps over two million species. Yet, the ocean faces many environmental threats, such as marine pollution, overfishing, and the effects of climate change. Those effects include ocean warming, ocean acidification, and sea level rise. The continental shelf and coastal waters are most affected by human activity.",
+      "url": "https://en.wikipedia.org/wiki/Ocean",
+      "fetched": "2026-12-16"
+    },
+    "Ocean Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Olaf Helmer": {
       "status": "ok",
       "title": "Olaf Helmer",
@@ -6892,6 +7320,16 @@
       "url": "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s",
       "fetched": "2026-12-16"
     },
+    "Paul J. Crutzen": {
+      "status": "ok",
+      "title": "Paul J. Crutzen",
+      "pageId": 1077414,
+      "revisionId": 1387705007,
+      "description": "Dutch climatologist (1933–2021)",
+      "extract": "Paul Jozef Crutzen (Dutch pronunciation: [pʌul ˈjoːzəf ˈkrʏtsə(n)]; 3 December 1933 – 28 January 2021) was a Dutch meteorologist and atmospheric chemist. In 1995, he was awarded the Nobel Prize in Chemistry alongside Mario Molina and Frank Sherwood Rowland for their work on atmospheric chemistry and specifically for his efforts in studying the formation and decomposition of atmospheric ozone. In addition to studying the ozone layer and climate change, he popularized the term Anthropocene to describe a proposed new epoch in the Quaternary period when human actions have a drastic effect on the Earth. He was also amongst the first few scientists to introduce the idea of a nuclear winter to describe the potential climatic effects stemming from large-scale atmospheric pollution including smoke from forest fires, industrial exhausts, and other sources like oil fires.\nHe was a member of the Royal Swedish Academy of Sciences and an elected foreign member of the Royal Society in the United Kingdom.",
+      "url": "https://en.wikipedia.org/wiki/Paul_J._Crutzen",
+      "fetched": "2026-12-16"
+    },
     "Paul Longley": {
       "status": "ok",
       "title": "Paul Longley",
@@ -7064,6 +7502,16 @@
       "description": "American theoretical physicist (1923–2020)",
       "extract": "Philip Warren Anderson (December 13, 1923 – March 29, 2020) was an American theoretical physicist who shared the 1977 Nobel Prize in Physics with Nevill Mott and John Van Vleck \"for their fundamental theoretical investigations of the electronic structure of magnetic and disordered systems.\"\nAnderson made contributions to the theories of localization, antiferromagnetism, symmetry breaking (including a paper in 1962 discussing symmetry breaking in particle physics, leading to the development of the Standard Model around 10 years later), and high-temperature superconductivity, and to the philosophy of science through his writings on emergent phenomena. He is also responsible for naming the field of physics that is now known as condensed matter physics.",
       "url": "https://en.wikipedia.org/wiki/Philip_W._Anderson",
+      "fetched": "2026-12-16"
+    },
+    "Physical oceanography": {
+      "status": "ok",
+      "title": "Physical oceanography",
+      "pageId": 387440,
+      "revisionId": 1390658770,
+      "description": "Study of physical conditions and processes within the ocean",
+      "extract": "Physical oceanography is the study of physical conditions and physical processes within the ocean, especially the motions and physical properties of ocean waters.\nPhysical oceanography is one of several sub-domains into which oceanography is divided. Others include biological, chemical and geological oceanography. Like the study of atmospheric physics, physical oceanography is founded upon principles of thermodynamics and fluid mechanics.\nPhysical oceanography may be subdivided into descriptive and dynamical physical oceanography.\nDescriptive physical oceanography seeks to research the ocean through observations and complex numerical models that describe temperature, salinity, density, currents and other ocean features as accurately and completely as possible.\nDynamical physical oceanography focuses primarily upon the processes that govern the motion of fluids with emphasis upon theoretical research and numerical models. These are part of the large field of Geophysical Fluid Dynamics (GFD) that is shared together with meteorology. GFD is a sub field of fluid dynamics describing flows occurring on spatial and temporal scales that are greatly influenced by the Coriolis force.",
+      "url": "https://en.wikipedia.org/wiki/Physical_oceanography",
       "fetched": "2026-12-16"
     },
     "Pierre Bourdieu": {
@@ -7438,6 +7886,16 @@
       "url": "https://en.wikipedia.org/wiki/Reflexivity_(social_theory)",
       "fetched": "2026-12-16"
     },
+    "Regime shift": {
+      "status": "ok",
+      "title": "Regime shift",
+      "pageId": 2515784,
+      "revisionId": 1341394050,
+      "description": "Abrupt changes in structure and function of systems",
+      "extract": "Regime shifts are large, abrupt, persistent changes in the structure and function of ecosystems, the climate, financial systems or other complex systems. A regime is a characteristic behaviour of a system which is maintained by mutually reinforced processes or feedbacks. Regimes are considered persistent relative to the time period over which the shift occurs. The change of regimes, or the shift, usually occurs when a smooth change in an internal process (feedback) or a single disturbance (external shocks) triggers a completely different system behavior. Although such non-linear changes have been widely studied in different disciplines ranging from atoms to climate dynamics, regime shifts have gained importance in ecology because they can substantially affect the flow of ecosystem services that societies rely upon, such as provision of food, clean water or climate regulation. Moreover, regime shift occurrence is expected to increase as human influence on the planet increases – the Anthropocene – including current trends on human induced climate change and biodiversity loss. When regime shifts are associated with a critical or bifurcation point, they may also be referred to as critical transitions.",
+      "url": "https://en.wikipedia.org/wiki/Regime_shift",
+      "fetched": "2026-12-16"
+    },
     "Reinhart Heinrich": {
       "status": "ok",
       "title": "Reinhart Heinrich",
@@ -7456,6 +7914,26 @@
       "description": "Belgian mathematician",
       "extract": "Renaud Lambiotte is a Belgian mathematician and physicist who is currently the Professor of Networks and Nonlinear Systems at the Mathematical Institute, University of Oxford, and a tutorial fellow at Somerville College, University of Oxford. He has contributed to the field of complex networks. He became a fellow of the Network Science Society in 2025.",
       "url": "https://en.wikipedia.org/wiki/Renaud_Lambiotte",
+      "fetched": "2026-12-16"
+    },
+    "Resilience": {
+      "status": "disambiguation",
+      "title": "Resilience",
+      "pageId": 16290253,
+      "revisionId": 1374822461,
+      "description": "Topics referred to by the same term",
+      "extract": "Resilience, resilient, or resiliency may refer to:",
+      "url": "https://en.wikipedia.org/wiki/Resilience",
+      "fetched": "2026-12-16"
+    },
+    "Resilience (ecology)": {
+      "status": "redirect",
+      "title": "Ecological resilience",
+      "pageId": 13224331,
+      "revisionId": 1388258719,
+      "description": "Capacity of ecosystems to resist and recover from change",
+      "extract": "In ecology, resilience is the capacity of an ecosystem to respond to a perturbation or disturbance by resisting damage and subsequently recovering. Such perturbations and disturbances can include stochastic events such as fires, flooding, windstorms, insect population explosions, and human activities such as deforestation, fracking of the ground for oil extraction, pesticide sprayed in soil, and the introduction of exotic plant or animal species. Disturbances of sufficient magnitude or duration can profoundly affect an ecosystem and may force an ecosystem to reach a threshold beyond which a different regime of processes and structures predominates. When such thresholds are associated with a critical or bifurcation point, these regime shifts may also be referred to as critical transitions.\nHuman activities that adversely affect ecological resilience such as reduction of biodiversity, exploitation of natural resources, pollution, land use, and anthropogenic climate change are increasingly causing regime shifts in ecosystems, often to less desirable and degraded conditions. Interdisciplinary discourse on resilience now includes consideration of the interactions of humans and ecosystems via socio-ecological systems, and the need for shift from the maximum sustainable yield paradigm to environmental resource management and ecosystem management, which aim to build ecological resilience through \"resilience analysis, adaptive resource management, and adaptive governance\". Ecological resilience has inspired other fields and continues to challenge the way they interpret resilience, e.g. supply chain resilience.",
+      "url": "https://en.wikipedia.org/wiki/Ecological_resilience",
       "fetched": "2026-12-16"
     },
     "Resilience (engineering and construction)": {
@@ -7532,6 +8010,16 @@
       "url": "https://en.wikipedia.org/wiki/Richard_Leibler",
       "fetched": "2026-12-16"
     },
+    "Richard Lewontin": {
+      "status": "ok",
+      "title": "Richard Lewontin",
+      "pageId": 363405,
+      "revisionId": 1391890364,
+      "description": "American evolutionary biologist and mathematician (1929–2021)",
+      "extract": "Richard Charles Lewontin (March 29, 1929 – July 4, 2021) was an American evolutionary biologist, mathematician, geneticist, and social commentator. A leader in developing the mathematical basis of population genetics and evolutionary theory, he applied techniques from molecular biology, such as gel electrophoresis, to questions of genetic variation and evolution. He was a self-described Marxist.\nIn a pair of seminal 1966 papers co-authored with J. L. Hubby in the journal Genetics, Lewontin helped set the stage for the modern field of molecular evolution. In 1979, he and Stephen Jay Gould introduced the term \"spandrel\" into evolutionary theory. From 1973 to 1998, he held an endowed chair in zoology and biology at Harvard University, and from 2003 until his death in 2021 he was a research professor there.\nFrom a sociological perspective, Lewontin strongly opposed genetic determinism.",
+      "url": "https://en.wikipedia.org/wiki/Richard_Lewontin",
+      "fetched": "2026-12-16"
+    },
     "Richard M. Karp": {
       "status": "ok",
       "title": "Richard M. Karp",
@@ -7596,6 +8084,16 @@
       "url": "https://en.wikipedia.org/wiki/Robert_Boyd_(anthropologist)",
       "fetched": "2026-12-16"
     },
+    "Robert Costanza": {
+      "status": "ok",
+      "title": "Robert Costanza",
+      "pageId": 4220136,
+      "revisionId": 1383549926,
+      "description": "American economist (born 1950)",
+      "extract": "Robert Costanza (born September 14, 1950) is an American/Australian ecological economist and Professor at the UCL Institute for Global Prosperity, University College London. He is a Fellow of the Academy of the Social Sciences in Australia and a Full Member of the Club of Rome.",
+      "url": "https://en.wikipedia.org/wiki/Robert_Costanza",
+      "fetched": "2026-12-16"
+    },
     "Robert D. Putnam": {
       "status": "ok",
       "title": "Robert D. Putnam",
@@ -7618,6 +8116,16 @@
     },
     "Robert Gibrat": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Robert Kates": {
+      "status": "ok",
+      "title": "Robert Kates",
+      "pageId": 12140507,
+      "revisionId": 1366961761,
+      "description": "American geographer and independent scholar",
+      "extract": "Robert W. Kates (January 31, 1929 – April 21, 2018) was an American geographer and independent scholar in Trenton, Maine, and University Professor (Emeritus) at Brown University.",
+      "url": "https://en.wikipedia.org/wiki/Robert_Kates",
       "fetched": "2026-12-16"
     },
     "Robert Keohane": {
@@ -7658,6 +8166,16 @@
       "description": "American zoologist",
       "extract": "Robert Treat Paine III (April 13, 1933 – June 13, 2016) was an American ecologist who spent most of his career at the University of Washington. Paine coined the keystone species concept to explain the relationship between Pisaster ochraceus, a species of starfish, and Mytilus californianus, a species of mussel.",
       "url": "https://en.wikipedia.org/wiki/Robert_T._Paine_(zoologist)",
+      "fetched": "2026-12-16"
+    },
+    "Robert Ulanowicz": {
+      "status": "ok",
+      "title": "Robert Ulanowicz",
+      "pageId": 2616884,
+      "revisionId": 1372665657,
+      "description": "American theoretical ecologist",
+      "extract": "Robert Edward Ulanowicz (/jəˈlænəwɪts/ yə-LAN-ə-wits; born 17 September 1943) is an American theoretical ecologist and philosopher of Polish descent who in his search for a unified theory of ecology has formulated a paradigm he calls Process Ecology. He was born September 17, 1943, in Baltimore, Maryland.\nHe served as professor of theoretical ecology at the University of Maryland Center for Environmental Science's Chesapeake Biological Laboratory in Solomons, Maryland, until his retirement in 2008. Ulanowicz received both his BS and PhD in chemical engineering from Johns Hopkins University in 1964 and 1968, respectively.\nUlanowicz currently resides in Gainesville, Florida, where he holds a courtesy professorship in the Department of Biology at the University of Florida. Since relocating to Florida, Ulanowicz has served as a scientific advisor to the Howard T. Odum Florida Springs Institute, an organization dedicated to the preservation and welfare of Florida's natural springs.",
+      "url": "https://en.wikipedia.org/wiki/Robert_Ulanowicz",
       "fetched": "2026-12-16"
     },
     "Roberto Benzi": {
@@ -8300,6 +8818,30 @@
       "url": "https://en.wikipedia.org/wiki/Social_simulation",
       "fetched": "2026-12-16"
     },
+    "Social-ecological system": {
+      "status": "redirect",
+      "title": "Socio-ecological system",
+      "pageId": 31837733,
+      "revisionId": 1385231597,
+      "description": "Biogeophysical unit and associated social actors",
+      "extract": "A social-ecological system consists of 'a bio-geo-physical' unit and its associated social actors and institutions. Social-ecological systems are complex and adaptive and delimited by spatial or functional boundaries surrounding particular ecosystems and their context problems. The socio-ecological system consists of a bio-geophysical (the built and natural environment) unit and the social actors (the individual people, the organization, the governance) and institutions.",
+      "url": "https://en.wikipedia.org/wiki/Socio-ecological_system",
+      "fetched": "2026-12-16"
+    },
+    "Socio-Ecological Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Socio-ecological system": {
+      "status": "ok",
+      "title": "Socio-ecological system",
+      "pageId": 31837733,
+      "revisionId": 1385231597,
+      "description": "Biogeophysical unit and associated social actors",
+      "extract": "A social-ecological system consists of 'a bio-geo-physical' unit and its associated social actors and institutions. Social-ecological systems are complex and adaptive and delimited by spatial or functional boundaries surrounding particular ecosystems and their context problems. The socio-ecological system consists of a bio-geophysical (the built and natural environment) unit and the social actors (the individual people, the organization, the governance) and institutions.",
+      "url": "https://en.wikipedia.org/wiki/Socio-ecological_system",
+      "fetched": "2026-12-16"
+    },
     "Solomon Asch": {
       "status": "ok",
       "title": "Solomon Asch",
@@ -8482,6 +9024,16 @@
       "url": "https://en.wikipedia.org/wiki/Stephen_Jay_Gould",
       "fetched": "2026-12-16"
     },
+    "Stephen R. Carpenter": {
+      "status": "ok",
+      "title": "Stephen R. Carpenter",
+      "pageId": 30746677,
+      "revisionId": 1388625348,
+      "description": "American lake ecologist",
+      "extract": "Stephen Russell Carpenter (born July 5, 1952) is an American lake ecologist who focuses on lake eutrophication which is the over-enrichment of lake ecosystems leading to toxic blooms of micro-organisms and fish kills.",
+      "url": "https://en.wikipedia.org/wiki/Stephen_R._Carpenter",
+      "fetched": "2026-12-16"
+    },
     "Stephen Smale": {
       "status": "ok",
       "title": "Stephen Smale",
@@ -8662,6 +9214,26 @@
     },
     "Sushil Bikhchandani": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Sustainability Science": {
+      "status": "redirect",
+      "title": "Sustainability science",
+      "pageId": 17945609,
+      "revisionId": 1382058252,
+      "description": "Research field studying sustainability aspects of human society",
+      "extract": "Sustainability science first emerged in the 1980s and has become a distinct academic discipline. Sustainability science focuses on issues relating to sustainability and sustainable development as core parts of its subject matter. Similar to agricultural science and health science, it is largely an applied science. Ecologist William C. Clark proposes that it can be usefully thought of as a field \"defined by the problems it addresses rather than by the disciplines it employs\", and that \"serves the need for advancing both knowledge and action by creating a dynamic bridge between the two\".\nSustainability science draws upon a broad range of contributory fields in social science and environmental science. Sustainability science provides conceptual and analytical frameworks for understanding and responding to sustainability challenges.\nRecent years have seen a growing emphasis on sustainability governance. Sustainability measurement provides the evidence-based quantitative data needed to guide decision-making towards agreed sustainability goals and targets.",
+      "url": "https://en.wikipedia.org/wiki/Sustainability_science",
+      "fetched": "2026-12-16"
+    },
+    "Sustainability science": {
+      "status": "ok",
+      "title": "Sustainability science",
+      "pageId": 17945609,
+      "revisionId": 1382058252,
+      "description": "Research field studying sustainability aspects of human society",
+      "extract": "Sustainability science first emerged in the 1980s and has become a distinct academic discipline. Sustainability science focuses on issues relating to sustainability and sustainable development as core parts of its subject matter. Similar to agricultural science and health science, it is largely an applied science. Ecologist William C. Clark proposes that it can be usefully thought of as a field \"defined by the problems it addresses rather than by the disciplines it employs\", and that \"serves the need for advancing both knowledge and action by creating a dynamic bridge between the two\".\nSustainability science draws upon a broad range of contributory fields in social science and environmental science. Sustainability science provides conceptual and analytical frameworks for understanding and responding to sustainability challenges.\nRecent years have seen a growing emphasis on sustainability governance. Sustainability measurement provides the evidence-based quantitative data needed to guide decision-making towards agreed sustainability goals and targets.",
+      "url": "https://en.wikipedia.org/wiki/Sustainability_science",
       "fetched": "2026-12-16"
     },
     "Swarm Intelligence": {
@@ -8848,6 +9420,16 @@
       "url": "https://en.wikipedia.org/wiki/Systems_theory",
       "fetched": "2026-12-16"
     },
+    "Syukuro Manabe": {
+      "status": "ok",
+      "title": "Syukuro Manabe",
+      "pageId": 7994952,
+      "revisionId": 1391201470,
+      "description": "Japanese–American meteorologist and climatologist",
+      "extract": "Syukuro \"Suki\" Manabe (真鍋 淑郎, Manabe Shukurō; born 21 September 1931) is a Japanese–American physicist, meteorologist, and climatologist, who pioneered the use of computers to simulate global climate change and natural climate variations. He was awarded the 2021 Nobel Prize in Physics jointly with Klaus Hasselmann and Giorgio Parisi, for his contributions to the physical modeling of Earth's climate, quantifying its variability, and predictions of climate change.",
+      "url": "https://en.wikipedia.org/wiki/Syukuro_Manabe",
+      "fetched": "2026-12-16"
+    },
     "Tamás Vicsek": {
       "status": "ok",
       "title": "Tamás Vicsek",
@@ -8910,6 +9492,16 @@
       "description": "Network whose links change over time",
       "extract": "A temporal network, also known as a time-varying network, is a network whose links are active only at certain points in time. Each link carries information on when it is active, along with other possible characteristics such as a weight. Time-varying networks are of particular relevance to spreading processes, like the spread of information and disease, since each link is a contact opportunity and the time ordering of contacts is included.\nExamples include communication networks with short-lived links, such as phone calls or emails. Information and some computer viruses spread over such networks. Networks of physical proximity, encoding who encounters whom and when, can be represented as time-varying networks. Some diseases, such as airborne pathogens, spread through physical proximity. Real-world data on time resolved physical proximity networks has been used to improve epidemic modeling. Neural networks and brain networks can be represented as time-varying networks since the activation of neurons are time-correlated.\nTime-varying networks are characterized by intermittent activation at the scale of individual links. This is in contrast to various models of network evolution, which may include an overall time dependence at the scale of the network as a whole.",
       "url": "https://en.wikipedia.org/wiki/Temporal_network",
+      "fetched": "2026-12-16"
+    },
+    "The Limits to Growth": {
+      "status": "ok",
+      "title": "The Limits to Growth",
+      "pageId": 66618,
+      "revisionId": 1389435555,
+      "description": "1972 book on economic and population growth",
+      "extract": "The Limits to Growth (LTG) is a 1972 report that discussed the possibility of exponential economic and population growth with a finite supply of resources, studied by computer simulation. The study used the World3 computer model to simulate the consequence of interactions between the Earth and human systems.\nCommissioned by the Club of Rome, the study saw its findings first presented at international gatherings in Moscow and Rio de Janeiro in the summer of 1971. The report's authors are Donella H. Meadows, Dennis L. Meadows, Jørgen Randers, and William W. Behrens III, representing a team of 17 researchers. The model was based on the work of Jay Forrester of MIT, as described in his book World Dynamics.\nThe report's findings suggest that, in the absence of significant alterations in resource utilization and environmental destruction, it is highly likely that there will be an abrupt and unmanageable decrease in both population and industrial capacity. Although it faced severe criticism and scrutiny upon its release, the report influenced environmental reforms for decades. Subsequent analysis notes that global use of natural resources has been inadequately reformed to alter its expected outcome. Yet price predictions based on resource scarcity failed to materialize in the years since publication.\nSince its publication, some 30 million copies of the book in 30 languages have been purchased. It continues to generate debate and has been the subject of several subsequent publications.\nBeyond the Limits and The Limits to Growth: The 30-Year Update were published in 1992 and 2004 respectively; in 2012, a 40-year forecast from Jørgen Randers, one of the book's original authors, was published as 2052: A Global Forecast for the Next Forty Years; and in 2022, two of the original Limits to Growth authors, Dennis Meadows and Jørgen Randers, joined 19 other contributors to produce Limits and Beyond.",
+      "url": "https://en.wikipedia.org/wiki/The_Limits_to_Growth",
       "fetched": "2026-12-16"
     },
     "Thomas D. Seeley": {
@@ -9424,6 +10016,16 @@
       "url": "https://en.wikipedia.org/wiki/Vladimir_Arnold",
       "fetched": "2026-12-16"
     },
+    "Vladimir Vernadsky": {
+      "status": "ok",
+      "title": "Vladimir Vernadsky",
+      "pageId": 32516,
+      "revisionId": 1389721151,
+      "description": "Soviet geochemist (1863–1945)",
+      "extract": "Vladimir Ivanovich Vernadsky (Russian: Владимир Иванович Вернадский), known in Ukraine as Volodymyr Ivanovych Vernadsky (Ukrainian: Володимир Іванович Вернадський; 12 March [O.S. 28 February] 1863 – 6 January 1945), was a Russian, Ukrainian, and Soviet mineralogist and geochemist who is considered one of the founders of geochemistry, biogeochemistry, and radiogeology. He was one of the founders and the first president of the Ukrainian Academy of Sciences (now National Academy of Sciences of Ukraine). Vladimir Vernadsky is most noted for his 1926 book The Biosphere in which he inadvertently worked to popularize Eduard Suess's 1875 term biosphere, by hypothesizing that life is the geological force that shapes the earth. In 1943 he was awarded the Stalin Prize. Vernadsky's portrait is depicted on the Ukrainian ₴1,000 hryvnia banknote.",
+      "url": "https://en.wikipedia.org/wiki/Vladimir_Vernadsky",
+      "fetched": "2026-12-16"
+    },
     "Von Neumann universal constructor": {
       "status": "ok",
       "title": "Von Neumann universal constructor",
@@ -9610,6 +10212,36 @@
       "url": "https://en.wikipedia.org/wiki/Glossary_of_graph_theory",
       "fetched": "2026-12-16"
     },
+    "Will Steffen": {
+      "status": "ok",
+      "title": "Will Steffen",
+      "pageId": 32372943,
+      "revisionId": 1388423054,
+      "description": "Climate scientist (1947–2023)",
+      "extract": "William Lee Steffen (25 June 1947 – 29 January 2023) was an American-born Australian chemist. He was the executive director of the Australian National University (ANU) Climate Change Institute and a member of the Australian Climate Commission until its dissolution in September 2013. From 1998 to 2004, he was the executive director of the International Geosphere-Biosphere Programme, a coordinating body of national environmental change organisations based in Stockholm. Steffen was one of the founding climate councillors of the Climate Council, with whom he frequently co-authored reports, and spoke in the media on issues relating to climate change and renewable energy.",
+      "url": "https://en.wikipedia.org/wiki/Will_Steffen",
+      "fetched": "2026-12-16"
+    },
+    "William C. Clark": {
+      "status": "ok",
+      "title": "William C. Clark",
+      "pageId": 26348976,
+      "revisionId": 1127154250,
+      "description": null,
+      "extract": "William Cummin Clark is the Harvey Brooks Professor of International Science, Public Policy and Human Development at the John F. Kennedy School of Government, Harvard University.\nWilliam Clark known for his long-term efforts to promote sustainability science. He co-chaired the US National Research Council report on Sustainability ‘Our Common Journey,” and in 2016 co-authored a textbook on Sustainability Science. He is also established and is now co-editor of its sustainability science section of the scientific journal Proceedings of the National Academy of Sciences. He co-leads the Sustainability Science Program at Harvard, and he is also on the board of directors of the Julie Ann Wrigley Global Institute of Sustainability at Arizona State University.",
+      "url": "https://en.wikipedia.org/wiki/William_C._Clark",
+      "fetched": "2026-12-16"
+    },
+    "William E. Rees": {
+      "status": "ok",
+      "title": "William E. Rees",
+      "pageId": 2747542,
+      "revisionId": 1377218755,
+      "description": "Canadian ecologist (born 1943)",
+      "extract": "William E. (Bill) Rees, PhD, FRSC, is a Canadian human ecologist,[1] ecological economist[2] and Professor Emeritus at the University of British Columbia in Vancouver, Canada, where he taught and conducted interdisciplinary research for more than four decades. He is perhaps best known for co-developing the ecological footprint concept and method of analysis with his graduate students. This quantitative tool estimates humanity's demand on nature, through measurable flows of energy and materials to and from ecosystems; it thus reinforces associated concepts such as ecological limits and biocapacity, and shows clearly that the human enterprise is in a state of advanced ecological overshoot.\nRees' work has long focused on the relationship between the human enterprise and the ecosphere, sustainability, human carrying capacity, over-exploitation, ecological overshoot, and urban systems and on cognitive barriers to understanding the depth of our eco-predicament. He has authored or co-authored hundreds of peer-reviewed papers and popular articles on these issues. His work is taken up by governments, nongovernmental organizations, educators, and scholars internationally. Rees has been a member of various sustainability-oriented organizations, including the Canadian Society for Ecological Economics (co-founder and past-president), OneEarth Living (co-founder), the Post Carbon Institute, and the Club of Rome.\nRees' contributions are widely recognized. He was elected a Fellow of the Royal Society of Canada and received a Pierre Elliott Trudeau Foundation Fellowship. Honours include the Blue Planet Prize (shared with his former student Mathis Wackernagel), the ISEE Kenneth Boulding Award for Ecological Economics, the Herman Daly Award, and an honorary doctorate from Université Laval.\nHe also held senior administrative roles at UBC, including Director of the School of Community and Regional Planning (SCARP).",
+      "url": "https://en.wikipedia.org/wiki/William_E._Rees",
+      "fetched": "2026-12-16"
+    },
     "William Forster Lloyd": {
       "status": "ok",
       "title": "William Forster Lloyd",
@@ -9648,6 +10280,16 @@
       "description": "Scottish biochemist (1898–1970)",
       "extract": "William Ogilvy Kermack FRS FRSE FRIC (26 April 1898 – 20 July 1970) was a Scottish biochemist. He made mathematical studies of epidemic spread and established links between environmental factors and specified diseases. He is noteworthy for being blind for the majority of his academic career. Together with Anderson Gray McKendrick he created the Kermack-McKendrick theory of infectious diseases.",
       "url": "https://en.wikipedia.org/wiki/William_Ogilvy_Kermack",
+      "fetched": "2026-12-16"
+    },
+    "William Rees": {
+      "status": "disambiguation",
+      "title": "William Rees",
+      "pageId": 11206636,
+      "revisionId": 1336295911,
+      "description": "Topics referred to by the same term",
+      "extract": "William Rees may refer to:",
+      "url": "https://en.wikipedia.org/wiki/William_Rees",
       "fetched": "2026-12-16"
     },
     "William T. Powers": {

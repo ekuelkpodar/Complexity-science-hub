@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 364,
+  "conceptsWithContent": 386,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -52,11 +52,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Ant_colony"
     },
     {
+      "concept": "Atmospheric Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Atmospheric_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+    },
+    {
       "concept": "Autocatalytic Organization",
       "originalUrl": "https://en.wikipedia.org/wiki/Autocatalytic_Organization",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Autocatalytic_set"
+    },
+    {
+      "concept": "Biodiversity Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Biodiversity_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Biodiversity"
     },
     {
       "concept": "Bird Flocking",
@@ -92,6 +106,13 @@
       "originalStatus": "disambiguation",
       "originalResolvedTitle": "Civil War",
       "correctedUrl": "https://en.wikipedia.org/wiki/Civil_war"
+    },
+    {
+      "concept": "Climate Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Climate_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Climate_system"
     },
     {
       "concept": "Coalition Formation",
@@ -295,6 +316,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Ecosystem"
+    },
+    {
+      "concept": "Ecosystem Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Ecosystem_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ecological_network"
     },
     {
       "concept": "Elementary Automata",
@@ -612,6 +640,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Social_norm"
     },
     {
+      "concept": "Ocean Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Ocean_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ocean"
+    },
+    {
       "concept": "Organizational Complexity",
       "originalUrl": "https://en.wikipedia.org/wiki/Organizational_Complexity",
       "originalStatus": "missing",
@@ -675,6 +710,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Random_graph"
     },
     {
+      "concept": "Resilience",
+      "originalUrl": "https://en.wikipedia.org/wiki/Resilience",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Resilience",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ecological_resilience"
+    },
+    {
       "concept": "Scaling Laws",
       "originalUrl": "https://en.wikipedia.org/wiki/Scaling_Laws",
       "originalStatus": "missing",
@@ -708,6 +750,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Social_simulation"
+    },
+    {
+      "concept": "Socio-Ecological Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Socio-Ecological_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Socio-ecological_system"
     },
     {
       "concept": "Spontaneous Order",
@@ -836,7 +885,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 387,
+  "peopleWithLinks": 413,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -914,7 +963,7 @@
       "domain": "Environmental Complexity",
       "order": 13,
       "concepts": 23,
-      "withContent": 0
+      "withContent": 22
     },
     {
       "domain": "Resilience Science",
@@ -950,7 +999,7 @@
       "domain": "Grand Unified Complexity Science",
       "order": 19,
       "concepts": 12,
-      "withContent": 3
+      "withContent": 4
     },
     {
       "domain": "Control, Regulation and Cybernetics",

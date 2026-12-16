@@ -50,6 +50,27 @@
         "row": 18
       }
     },
+    "concept-adaptive-capacity": {
+      "conceptId": "concept-adaptive-capacity",
+      "summary": "Adaptive capacity is the capacity of systems, institutions, humans and other organisms to adjust to potential damage, take advantage of opportunities or respond to consequences. For ecosystems it is the ability to maintain, recover or adapt their performance and function as the climate changes; for species it is generally characterised by phenotypic plasticity, dispersal ability and genetic diversity, which let them acclimatise in place or track suitable climate across the landscape.",
+      "wikipedia": {
+        "title": "Adaptive capacity",
+        "url": "https://en.wikipedia.org/wiki/Adaptive_capacity",
+        "description": "Social and ecological concept",
+        "extract": "Adaptive capacity relates to the capacity of systems, institutions, humans and other organisms to adjust to potential damage, to take advantage of opportunities, or to respond to consequences. In the context of ecosystems, adaptive capacity is the ability to maintain, recover, or adapt performance and function as climate conditions change. Species' adaptive capacity is generally characterized by phenotypic plasticity, dispersal ability, and genetic diversity, which are foundational to the species' ability to acclimate in situ or track suitable climate across the landscape. In the context of coupled socio-ecological social systems, adaptive capacity is commonly associated with the following characteristics: Firstly, the ability of institutions and networks to learn, and store knowledge and experience. Secondly, the creative flexibility in decision making, transitioning and problem solving. And thirdly, the existence of power structures that are responsive and consider the needs of all stakeholders.\nIn the context of climate change adaptation, adaptive capacity depends on the inter-relationship of social, political, economic, technological and institutional factors operating at a variety of scales. Some of these are generic, and others are exposure-specific.",
+        "revisionId": 1381561721,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 374
+      }
+    },
     "concept-adaptive-landscapes": {
       "conceptId": "concept-adaptive-landscapes",
       "summary": "Fitness (or adaptive) landscapes visualise the relationship between genotypes and reproductive success. Each genotype is given a fitness — its replication rate — as a height, and similar genotypes are placed close together, so evolution can be pictured as movement over hills and valleys. The idea was introduced by Sewall Wright in 1932, and the same picture is used in optimisation, where the landscape is the fitness function evaluated over all candidate solutions.",
@@ -340,6 +361,30 @@
         "row": 228
       }
     },
+    "concept-alternative-stable-states": {
+      "conceptId": "concept-alternative-stable-states",
+      "summary": "The theory of alternative stable states predicts that ecosystems can exist in multiple states — sets of distinct biotic and abiotic conditions — each stable over ecologically relevant timescales. When perturbed, an ecosystem may move from one state to another in a state shift, also called a phase or regime shift. Because of ecological feedbacks, ecosystems resist such shifts and tend to stay in one state unless the perturbation is large enough.",
+      "wikipedia": {
+        "title": "Alternative stable state",
+        "url": "https://en.wikipedia.org/wiki/Alternative_stable_state",
+        "description": "Ecological concept",
+        "extract": "In ecology, the theory of alternative stable states (sometimes termed alternate stable states or alternative stable equilibria) predicts that ecosystems can exist under multiple \"states\" (sets of unique biotic and abiotic conditions). These alternative states are non-transitory and therefore considered stable over ecologically-relevant timescales. Ecosystems may transition from one stable state to another, in what is known as a state shift (sometimes termed a phase shift or regime shift), when perturbed. Due to ecological feedbacks, ecosystems display resistance to state shifts and therefore tend to remain in one state unless perturbations are large enough. Multiple states may persist under equal environmental conditions, a phenomenon known as hysteresis. Alternative stable state theory suggests that discrete states are separated by ecological thresholds, in contrast to ecosystems which change smoothly and continuously along an environmental gradient.",
+        "revisionId": 1376563265,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "attractor",
+      "people": [
+        "Richard Lewontin",
+        "Robert May"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 380
+      }
+    },
     "concept-ant-colonies": {
       "conceptId": "concept-ant-colonies",
       "summary": "An ant colony is a population of ants, typically of a single species, able to maintain its complete life cycle. Ant colonies are eusocial, communal and efficiently organised, much like those of other social Hymenoptera, though sociality evolved independently in these groups. A typical colony has one or more egg-laying queens, many sterile female workers and soldiers and, seasonally, winged males and females that leave the nest in mating flights to found new colonies.",
@@ -393,6 +438,31 @@
         "row": 199
       }
     },
+    "concept-anthropocene": {
+      "conceptId": "concept-anthropocene",
+      "summary": "The Anthropocene is a term for the period in which humanity has become a planetary force of change, used especially in connection with the accelerating geophysical and biochemical changes of the 20th and 21st centuries. Originally proposed as a new geological epoch following the Holocene, it was rejected as such in 2024 by the International Commission on Stratigraphy and the International Union of Geological Sciences.",
+      "wikipedia": {
+        "title": "Anthropocene",
+        "url": "https://en.wikipedia.org/wiki/Anthropocene",
+        "description": "Proposed geologic epoch",
+        "extract": "Anthropocene is a term that has been used to refer to the period of time during which humanity has become a planetary force of change. It appears in scientific social discourse, especially with respect to accelerating geophysical and biochemical changes that characterize the 20th and 21st centuries on Earth. Originally a proposal for a new geological epoch following the Holocene, it was rejected as such in 2024 by the International Commission on Stratigraphy (ICS) and the International Union of Geological Sciences (IUGS).\nThe term has been used in sophisticated research relating to Earth's water and salt, geology, geomorphology, landscape, limnology, hydrology, ecosystems and climate. The effects of human activities on Earth can be seen, for example, in regards to biodiversity loss, and climate change. Various start dates for the Anthropocene have been proposed, ranging from the beginning of the Neolithic Revolution (12,000–15,000 years ago), to as recently as the 1960s. The biologist Eugene F. Stoermer is credited with first coining and using the term anthropocene informally in the 1980s; Paul J. Crutzen re-invented and popularized the term.\nThe Anthropocene Working Group (AWG) of the Subcommission on Quaternary Stratigraphy (SQS) of the ICS voted in 2016 to proceed towards a formal golden spike (GSSP) proposal to define an Anthropocene epoch in the geologic time scale. Later that year, the group presented the proposal to the International Geological Congress.\nIn 2019, the AWG voted in favour of submitting a formal proposal to the ICS by 2021. The proposal located potential stratigraphic markers to the mid-20th century, a post-World War II time period during which global population growth, economic growth, pollution and exploitation of natural resources have all increased at a dramatic rate. The Atomic Age also started around the mid-20th century, when the risks of nuclear wars, nuclear terrorism, and nuclear accidents increased.\nTwelve candidate sites were selected for the GSSP; the sediments of Crawford Lake (Halton Region), Canada were finally proposed, in 2023, to mark the lower boundary of the Anthropocene, starting with the Crawfordian stage/age in 1950.\nIn 2024, after 15 years of deliberation, the Anthropocene Epoch proposal of the AWG was voted down by a wide margin by the SQS, owing largely to its shallow sedimentary record and extremely recent proposed start date. The ICS and the IUGS later formally confirmed, by a near unanimous vote, the rejection of the AWG's Anthropocene Epoch proposal for inclusion in the Geologic Time Scale. The IUGS statement on the rejection concluded: \"Despite its rejection as a formal unit of the Geologic Time Scale, Anthropocene will nevertheless continue to be used not only by Earth and environmental scientists, but also by social scientists, politicians and economists, as well as by the public at large. It will remain an invaluable descriptor of human impact on the Earth system.\"",
+        "revisionId": 1390408504,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Paul Crutzen",
+        "Eugene Stoermer",
+        "Will Steffen"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 378
+      }
+    },
     "concept-artificial-life": {
       "conceptId": "concept-artificial-life",
       "summary": "Artificial life (ALife) studies systems related to natural life, its processes and its evolution, using computer simulations, robotics and biochemistry. The field was named by the computer scientist Christopher Langton in 1986, and he organised its first conference, at Los Alamos, in 1987. Its three main kinds are soft (software), hard (hardware) and wet (biochemistry) artificial life.",
@@ -437,6 +507,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 123
+      }
+    },
+    "concept-atmospheric-systems": {
+      "conceptId": "concept-atmospheric-systems",
+      "summary": "Earth's atmosphere is a multi-layered mixture of gases — air — held around the planet by gravity, together with variable amounts of suspended aerosols and particles that create weather features such as clouds and haze. It protects the surface from most meteoroids and ultraviolet solar radiation, reduces the temperature difference between day and night, and keeps the surface warm.",
+      "wikipedia": {
+        "title": "Atmosphere of Earth",
+        "url": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+        "description": "Gas layer surrounding Earth",
+        "extract": "The atmosphere of Earth consists of a multi-layered gas mixture (commonly referred to as air) surrounding the Earth's planetary surface, which is retained by gravity. Like the atmospheres of other planets, Earth's atmosphere also contains variable quantities of suspended aerosols and particulates that create weather features such as clouds and hazes. The atmosphere serves as a protective buffer between the Earth's crust and the outer space, shielding the surface from most meteoroids and ultraviolet solar radiation. It also reduces diurnal temperature variation (i.e. the temperature extremes between day and night), keeps the Earth's surface warm through heat retention via the greenhouse effect, redistributes heat and moisture convectively among different regions via air currents, and provides the chemical and climate conditions that allow life to exist and evolve.\nBy mole fraction (i.e., by quantity of molecules), dry air contains 78.08% nitrogen, 20.95% oxygen, 0.93% argon, 0.04% carbon dioxide, and small amounts of other trace gases (see Composition below for more detail). Air also contains a variable amount of water vapor, on average around 1% at sea level, and 0.4% over the entire atmosphere.\nEarth's primordial atmosphere consisted of mainly hydrogen and helium gases accreted from the solar nebula, but the composition changed significantly over time, affected by many factors such as atmospheric escape (primarily of the more volatile hydrogen and helium), volcanism and outgassing, impact events and weathering. By the Archean eon, the Earth's atmosphere transitioned into a secondary atmosphere dominated by nitrogen and methane with other mixtures such as water vapor, carbon dioxide, hydrogen sulfide and sulfur dioxide. This prebiotic atmosphere, however, further changed with the evolution of life, particularly the rise of cyanobacteria — chlorophyll-bearing photoautotrophs capable of oxygenic photosynthesis, i.e. using (red and blue spectrum) sunlight to split water and fix carbon while releasing highly reactive dioxygen as the chemical byproduct. This continuous biotic oxygen release eventually depleted all reductants available on the Earth's surface, initially in the hydrosphere and later in the lithosphere and the atmosphere, permanently converting the once-reducing atmosphere into an oxidative atmosphere in a geological event at the end of the Archean known as the Great Oxygenation Event. During the subsequent Proterozoic and Phanerozoic eons, the Earth's atmosphere — which is actually its tertiary atmosphere — experienced several further rounds of oxygenation, resulting in the nitrogen/oxygen-dominated atmosphere of today. In the present day, human activity has contributed to atmospheric changes, such as climate change (mainly through deforestation and fossil-fuel–related global warming), ozone depletion and acid deposition.\nThe atmosphere has a mass of about 5.15×1018 kg, three-quarters of which is within about 11 km (6.8 mi; 36,000 ft) of the surface. The atmosphere becomes thinner with increasing altitude, with no definite boundary between the atmosphere and outer space. The Kármán line at 100 km (62 mi) is often used as a conventional definition of the edge of space. Several layers can be distinguished in the atmosphere based on characteristics such as temperature and composition, namely the troposphere, stratosphere, mesosphere, thermosphere (formally the ionosphere), and exosphere. Air composition, temperature and atmospheric pressure vary with altitude. Air suitable for use in photosynthesis by terrestrial plants and respiration of terrestrial animals is found within the troposphere.\nThe study of Earth's atmosphere and its processes is called atmospheric science (aerology), and includes multiple subfields, such as climatology and atmospheric physics. Early pioneers in the field include Léon Teisserenc de Bort and Richard Assmann. The study of the historic atmosphere is called paleoclimatology.",
+        "revisionId": 1391890605,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Atmospheric_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 368
       }
     },
     "concept-attractors": {
@@ -634,6 +730,32 @@
         "row": 48
       }
     },
+    "concept-biodiversity-dynamics": {
+      "conceptId": "concept-biodiversity-dynamics",
+      "summary": "Biodiversity is the variability of life on Earth, measurable at several levels — genetic variability, species diversity, ecosystem diversity and phylogenetic diversity. It is unevenly distributed, being greatest in the tropics because of the warm climate and high primary productivity: tropical forests cover less than a fifth of Earth's land but hold about half of its species. Both marine and terrestrial taxa show latitudinal gradients in species diversity.",
+      "wikipedia": {
+        "title": "Biodiversity",
+        "url": "https://en.wikipedia.org/wiki/Biodiversity",
+        "description": "Variety and variability of life forms",
+        "extract": "Biodiversity is the variability of life on Earth. It can be measured on various levels, for example, genetic variability, species diversity, ecosystem diversity, and phylogenetic diversity. Diversity is not distributed evenly on Earth — it is greater in the tropics as a result of the warm climate and high primary productivity in the region near the equator. Tropical forest ecosystems cover less than one-fifth of Earth's terrestrial area and contain about 50% of the world's species. There are latitudinal gradients in species diversity for both marine and terrestrial taxa.\nSince life began on Earth, five major mass extinctions and several minor events have led to large and sudden drops in biodiversity. The Phanerozoic aeon (the last 540 million years) marked a rapid growth in biodiversity via the Cambrian explosion. In this period, the majority of multicellular phyla first appeared. The next 400 million years included repeated, massive biodiversity losses. Those events have been classified as mass extinction events. In the Carboniferous, rainforest collapse may have led to a great loss of plant and animal life. The Permian–Triassic extinction event, 251 million years ago, was the worst; vertebrate recovery took 30 million years.\nHuman activities have led to an ongoing biodiversity loss and an accompanying loss of genetic diversity. This process is often referred to as Holocene extinction, or the sixth mass extinction. For example, it was estimated in 2007 that up to 30% of all species will be extinct by 2050. Destroying habitats for farming is a key reason why biodiversity is decreasing today. Climate change also plays a role. This can be seen for example in the effects of climate change on biomes. This anthropogenic extinction may have started toward the end of the Pleistocene, as some studies suggest that the megafaunal extinction event that took place around the end of the last ice age partly resulted from overhunting.",
+        "revisionId": 1390481963,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Biodiversity_Dynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Biodiversity"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 371
+      }
+    },
     "concept-biofilms": {
       "conceptId": "concept-biofilms",
       "summary": "A biofilm is a community of microorganisms whose cells stick to each other and often to a surface, embedded in a slimy extracellular matrix of polymeric substances — polysaccharides, proteins, lipids and DNA — that the cells themselves produce. Because of this three-dimensional structure and communal lifestyle biofilms have been called \"cities for microbes\", and they allow nutrients to be shared among their residents.",
@@ -655,6 +777,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 220
+      }
+    },
+    "concept-biosphere": {
+      "conceptId": "concept-biosphere",
+      "summary": "The biosphere, also called the ecosphere, is the worldwide sum of all ecosystems — the zone of life on Earth. It is virtually closed with regard to matter, with minimal inputs and outputs, but open with regard to energy, photosynthesis capturing solar energy at a rate of around 100 terawatts. In its most general biophysiological definition it is the global ecological system integrating all living beings and their relationships.",
+      "wikipedia": {
+        "title": "Biosphere",
+        "url": "https://en.wikipedia.org/wiki/Biosphere",
+        "description": "Global sum of all ecosystems on Earth",
+        "extract": "The biosphere (from Ancient Greek βίος (bíos) 'life' and σφαῖρα (sphaîra) 'sphere'), also called the ecosphere (from Ancient Greek οἶκος (oîkos) 'settlement, house' and σφαῖρα (sphaîra) 'sphere'), is the worldwide sum of all ecosystems. It can also be termed the zone of life on the Earth. The biosphere (which is technically a spherical shell) is virtually a closed system with regard to matter, with minimal inputs and outputs. Regarding energy, it is an open system, with photosynthesis capturing solar energy at a rate of around 100 terawatts. By the most general biophysiological definition, the biosphere is the global ecological system integrating all living beings and their relationships, including their interaction with the elements of the lithosphere, cryosphere, hydrosphere, and atmosphere. The biosphere is postulated to have evolved, beginning with a process of biopoiesis (life created naturally from non-living matter, such as simple organic compounds) or biogenesis (life created from living matter), at least some 3.5 billion years ago.\nIn a general sense, biospheres are any closed, self-regulating systems containing ecosystems. This includes artificial biospheres such as Biosphere 2 and BIOS-3, and potentially ones on other planets or moons.",
+        "revisionId": 1389836214,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Eduard Suess",
+        "Vladimir Vernadsky"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 386
       }
     },
     "concept-bipartite-networks": {
@@ -850,6 +996,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 230
+      }
+    },
+    "concept-carrying-capacity": {
+      "conceptId": "concept-carrying-capacity",
+      "summary": "The carrying capacity of an ecosystem is the maximum population of a species that the environment can sustain over a given time with the food, habitat, water and other resources available. It is the environment's maximal load, corresponding in population ecology to the equilibrium at which deaths equal births (with migration). It implies that resources are not extracted faster than they regenerate.",
+      "wikipedia": {
+        "title": "Carrying capacity",
+        "url": "https://en.wikipedia.org/wiki/Carrying_capacity",
+        "description": "Maximum population size of a species that an ecosystem can support",
+        "extract": "The carrying capacity of an ecosystem is the maximum population size of a living biological species that can be sustained by that specific environment, given the food, habitat, water, and other resources available, over a fixed amount of time. The carrying capacity is defined as the environment's maximal load, which in population ecology corresponds to the population equilibrium, when the number of deaths in a population equals the number of births (as well as immigration and emigration). Carrying capacity of the environment implies that the resources extraction is not above the rate of regeneration of the resources and the wastes generated are within the assimilating capacity of the environment. The effect of carrying capacity on population dynamics is modelled with a logistic function. Carrying capacity is applied to the maximum population an environment can support in ecology, agriculture and fisheries. The term carrying capacity had been applied to a few different processes in the past before finally being applied to human population limits in the 1950s. The notion of carrying capacity for humans is covered by the notion of sustainable population.\nAn early detailed examination of global limits on human population was published in the 1972 book Limits to Growth, which has prompted follow-up commentary and analysis, including much criticism. A 2012 review in the journal Nature by 22 international researchers expressed concerns that the Earth may be \"approaching a state shift\" in which the biosphere may become less hospitable to human life, and in which the human carrying capacity may diminish. This concern that humanity may be passing beyond \"tipping points\" for safe use of the biosphere has increased in subsequent years. Although the global population has now passed 8 billion, recent estimates of Earth's carrying capacity run from two to four billion people, depending on how optimistic researchers are about the prospects for international cooperation to solve problems requiring collective action.",
+        "revisionId": 1391876865,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Pierre-François Verhulst"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 381
       }
     },
     "concept-cascading-failures": {
@@ -1103,6 +1272,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 312
+      }
+    },
+    "concept-climate-systems": {
+      "conceptId": "concept-climate-systems",
+      "summary": "Earth's climate system is a complex system with five interacting components: the atmosphere, the hydrosphere, the cryosphere (ice and permafrost), the lithosphere and the biosphere. Climate is its statistical characterisation — the average weather, typically over 30 years — shaped by processes such as ocean currents and wind patterns. Circulation in the atmosphere and oceans carries heat from the tropics to regions that receive less energy from the Sun, and solar radiation is the main driving force.",
+      "wikipedia": {
+        "title": "Climate system",
+        "url": "https://en.wikipedia.org/wiki/Climate_system",
+        "description": "Interactions that create Earth's climate",
+        "extract": "Earth's climate system is a complex system with five interacting components: the atmosphere (air), the hydrosphere (water), the cryosphere (ice and permafrost), the lithosphere (earth's upper rocky layer) and the biosphere (living things). Climate is the statistical characterization of the climate system. It represents the average weather, typically over a period of 30 years, and is determined by a combination of processes, such as ocean currents and wind patterns. Circulation in the atmosphere and oceans transports heat from the tropical regions to regions that receive less energy from the Sun. Solar radiation is the main driving force for this circulation. The water cycle also moves energy throughout the climate system. In addition, certain chemical elements are constantly moving between the components of the climate system. Two examples for these biochemical cycles are the carbon and nitrogen cycles.\nThe climate system can change due to internal variability and external forcings. These external forcings can be natural, such as variations in solar intensity and volcanic eruptions, or caused by humans. Accumulation of greenhouse gases in the atmosphere, mainly being emitted by people burning fossil fuels, is causing climate change. Human activity also releases cooling aerosols, but their net effect is far less than that of greenhouse gases. Changes can be amplified by feedback processes in the different climate system components.",
+        "revisionId": 1390416894,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Climate_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Climate_system"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "Syukuro Manabe",
+        "Klaus Hasselmann"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 367
       }
     },
     "concept-clustering-coefficient": {
@@ -1890,6 +2088,29 @@
         "row": 187
       }
     },
+    "concept-coupled-human-and-natural-systems": {
+      "conceptId": "concept-coupled-human-and-natural-systems",
+      "summary": "A coupled human–environment system, also called a coupled human and natural system, describes the dynamic two-way interactions between human systems — economic, social, cultural — and natural systems — hydrological, atmospheric, biological, geological. The idea is that human and environmental systems can no longer be treated as isolated from each other, and the complexity this research reveals can inform policy on environmental sustainability.",
+      "wikipedia": {
+        "title": "Coupled human–environment system",
+        "url": "https://en.wikipedia.org/wiki/Coupled_human%E2%80%93environment_system",
+        "description": "Concept in ecology",
+        "extract": "A coupled human–environment system (known also as a coupled human and natural system, or CHANS) characterizes the dynamical two-way interactions between human systems (e.g., economic, social, cultural) and natural (e.g., hydrologic, atmospheric, biological, geological) systems. This coupling expresses the idea that human and environmental systems may no longer be treated as individual isolated systems. The complexity that CHANS research reveals is useful to inform policy decisions regarding environmental sustainability.\nCHANS research is a broad field. Some research programs draw from, and build on, the perspectives developed in interdisciplinary fields such as human ecology, ecological anthropology, environmental geography, economics, as well as others. In contrast, other research programs, such as Critical Zone science, aim to develop a more quantitative theoretic framework focusing on the development of analytical and numerical models, by building on theoretical advances in complex adaptive systems, complexity economics, dynamical systems theory, and the earth sciences. To some extent, all CHANS programs recognize the need to move beyond traditional research methods developed in the social and natural sciences, as these are not sufficient to quantify the highly nonlinear dynamics often present in CHANS. Some research into CHANS emulates the more traditional research programs that tended to separate the social from the ecological sciences.",
+        "revisionId": 1335654779,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Jianguo Liu"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 382
+      }
+    },
     "concept-coupled-map-lattices": {
       "conceptId": "concept-coupled-map-lattices",
       "summary": "A coupled map lattice is a dynamical system made of a lattice or network of sites evolving in discrete time, each with a continuous local state coupled to its neighbours. It is used mainly to study spatiotemporal chaos in spatially extended nonlinear systems, where the number of effective degrees of freedom grows with system size, and has been applied to populations, chemical reactions, convection, fluid flow and network cascading failures. It resembles a cellular automaton, but with continuous rather than discrete states.",
@@ -2159,6 +2380,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 30
+      }
+    },
+    "concept-daisyworld": {
+      "conceptId": "concept-daisyworld",
+      "summary": "Daisyworld is a hypothetical planet and computer model developed by James Lovelock and Andrew Watson to show how physically realistic feedback between life and its environment can produce planetary self-regulation without any foresight or planning by the organisms. Developed in response to early criticism of the Gaia hypothesis, it has become a widely used conceptual model in ecology and Earth system science. In its original form the planet is populated only by black and white daisies with contrasting albedos.",
+      "wikipedia": {
+        "title": "Daisyworld",
+        "url": "https://en.wikipedia.org/wiki/Daisyworld",
+        "description": "1983 simulation of a simple planetary ecosystem",
+        "extract": "Daisyworld is a hypothetical planet and computer model developed by James Lovelock and Andrew Watson to illustrate how physically realistic feedback between life and its environment can give rise to planetary self-regulation without foresight or planning by the organisms themselves. The model was originally developed in response to early criticism of the Gaia hypothesis and has become a widely used conceptual model in ecology, Earth system science, and studies of geosphere–biosphere interactions.\nIn its original form, Daisyworld consists of a fictional planet populated only by black and white daisies, whose contrasting albedos respectively warm and cool the planet. As the luminosity of the planet's star changes, competition between the two daisy populations alters the planet's overall reflectivity, producing negative feedback that maintains surface temperatures near an optimum for daisy growth over a broad range of solar luminosities.\nDaisyworld has been used extensively as a simplified model for investigating the biological regulation of planetary environments and the emergence of ecological feedbacks. Later versions introduced additional species, trophic interactions, habitat fragmentation, and biogeochemical processes to explore the robustness of self-regulation under more complex conditions. The model has also attracted criticism because its self-regulating behaviour depends in part on simplifying assumptions of the original model and because it omits many features of the Earth system.",
+        "revisionId": 1386607671,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "James Lovelock",
+        "Andrew Watson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 376
       }
     },
     "concept-degeneracy": {
@@ -2521,6 +2766,29 @@
         "row": 268
       }
     },
+    "concept-earth-system-science": {
+      "conceptId": "concept-earth-system-science",
+      "summary": "Earth system science applies systems science to the Earth. It studies the interactions and feedbacks, through flows of material and energy, between the cycles, processes and \"spheres\" of the Earth's subsystems — atmosphere, hydrosphere, cryosphere, geosphere, pedosphere, lithosphere, biosphere and even magnetosphere — as well as the impact of human societies on them. At its broadest it brings together researchers from the natural and social sciences.",
+      "wikipedia": {
+        "title": "Earth system science",
+        "url": "https://en.wikipedia.org/wiki/Earth_system_science",
+        "description": "Scientific study of the Earth's spheres and their natural integrated systems",
+        "extract": "Earth system science (ESS) is the application of systems science to the Earth. In particular, it considers interactions and 'feedbacks', through material and energy fluxes, between the Earth's sub-systems' cycles, processes and \"spheres\"—atmosphere, hydrosphere, cryosphere, geosphere, pedosphere, lithosphere, biosphere, and even the magnetosphere—as well as the impact of human societies on these components. At its broadest scale, Earth system science brings together researchers across both the natural and social sciences, from fields including ecology, economics, geography, geology, glaciology, meteorology, oceanography, climatology, paleontology, sociology, and space science. Like the broader subject of systems science, Earth system science assumes a holistic view of the dynamic interaction between the Earth's spheres and their many constituent subsystems fluxes and processes, the resulting spatial organization and time evolution of these systems, and their variability, stability and instability. Subsets of Earth System science include systems geology and systems ecology, and many aspects of Earth System science are fundamental to the subjects of physical geography and climate science.",
+        "revisionId": 1388918435,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Francis Bretherton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 366
+      }
+    },
     "concept-echo-chambers": {
       "conceptId": "concept-echo-chambers",
       "summary": "In news and social media, an echo chamber is an environment in which participants encounter beliefs that amplify or reinforce their existing ones through communication and repetition inside a closed system insulated from rebuttal. By circulating existing views without opposing ones, echo chambers can feed correlation neglect, selection bias and confirmation bias, and may increase social and political polarisation and extremism.",
@@ -2540,6 +2808,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 278
+      }
+    },
+    "concept-ecological-footprint": {
+      "conceptId": "concept-ecological-footprint",
+      "summary": "The ecological footprint measures human demand on natural capital — the amount of nature needed to support people and their economies — through an ecological accounting system. It compares the biologically productive area people use for their consumption with the productive area available in a region, nation or the world, its biocapacity, which can regenerate what people demand; it is therefore a measure of human impact on the environment.",
+      "wikipedia": {
+        "title": "Ecological footprint",
+        "url": "https://en.wikipedia.org/wiki/Ecological_footprint",
+        "description": "Individual's or a group's human demand on nature",
+        "extract": "The ecological footprint measures human demand on natural capital, i.e. the quantity of nature it takes to support people and their economies. It tracks human demand on nature through an ecological accounting system. The accounts contrast the biologically productive area people use to satisfy their consumption to the biologically productive area available within a region, nation, or the world (biocapacity). Biocapacity is the productive area that can regenerate what people demand from nature. Therefore, the metric is a measure of human impact on the environment. As Ecological Footprint accounts measure to what extent human activities operate within the means of our planet, they are a central metric for sustainability.\nThe metric is promoted by the Global Footprint Network which has developed standards to make results comparable. FoDaFo, supported by Global Footprint Network and York University are now providing the national assessments of Footprints and biocapacity.\nFootprint and biocapacity can be compared at the individual, regional, national or global scale. Both footprint and demands on biocapacity change every year with number of people, per person consumption, efficiency of production, and productivity of ecosystems. At a global scale, footprint assessments show how big humanity's demand is compared to what Earth can renew. Global Footprint Network estimates that, as of 2022, humanity has been using natural capital 71% faster than Earth can renew it, which they describe as meaning humanity's ecological footprint corresponds to 1.71 planet Earths. This overuse is called ecological overshoot.\nEcological footprint analysis is widely used around the world in support of sustainability assessments. It enables people to measure and manage the use of resources throughout the economy and explore the sustainability of individual lifestyles, goods and services, organizations, industry sectors, neighborhoods, cities, regions, and nations.",
+        "revisionId": 1368839661,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Mathis Wackernagel",
+        "William Rees"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 387
       }
     },
     "concept-ecology": {
@@ -2694,6 +2986,58 @@
         "row": 217
       }
     },
+    "concept-ecosystem-networks": {
+      "conceptId": "concept-ecosystem-networks",
+      "summary": "An ecological network represents the biotic interactions in an ecosystem: species are nodes connected by pairwise interactions, which can be trophic or symbiotic. Ecological networks are used to describe and compare the structure of real ecosystems, and network models are used to study how network structure affects properties such as ecosystem stability.",
+      "wikipedia": {
+        "title": "Ecological network",
+        "url": "https://en.wikipedia.org/wiki/Ecological_network",
+        "description": "Representation of the biotic interactions in an ecosystem",
+        "extract": "An ecological network is a representation of the biotic interactions in an ecosystem, in which species (nodes) are connected by pairwise interactions (links). These interactions can be trophic or symbiotic. Ecological networks are used to describe and compare the structures of real ecosystems, while network models are used to investigate the effects of network structure on properties such as ecosystem stability.",
+        "revisionId": 1384630302,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Ecosystem_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Ecological_network"
+      },
+      "diagram": "network",
+      "people": [
+        "Robert Ulanowicz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 370
+      }
+    },
+    "concept-ecosystem-services": {
+      "conceptId": "concept-ecosystem-services",
+      "summary": "Ecosystem services are the many benefits that humans derive from ecosystems, such as crop pollination, clean air and water, waste decomposition, flood control, food and climate regulation. They are vital for human well-being. Grouping them into categories was popularised in the early 2000s by the United Nations' Millennium Ecosystem Assessment.",
+      "wikipedia": {
+        "title": "Ecosystem service",
+        "url": "https://en.wikipedia.org/wiki/Ecosystem_service",
+        "description": "Benefits provided by intact ecosystems",
+        "extract": "Ecosystem services are the various benefits that humans derive from ecosystems. The interconnected living and non-living components of the natural environment offer benefits such as pollination of crops, clean air and water, decomposition of wastes, and flood control. Ecosystem services are vital for human well-being. They provide direct and indirect benefits from nature, such as clean water, food, and climate regulation.\nEcosystem services are grouped into categories of services, which was popularized in the early 2000s by the Millennium Ecosystem Assessment (MA) initiative by the United Nations. How these groups are defined varies dependent on classification system. The MA groups the services into four broad categories of services. These are provisioning services, such as the production of food and water; regulating services, such as the control of climate and disease; supporting services, such as nutrient cycles and oxygen production; and cultural services, such as recreation, tourism, and spiritual gratification.\nFor example, estuarine and coastal ecosystems are marine ecosystems that perform the four categories of ecosystem services in several ways. Firstly, their provisioning services include marine resources and genetic resources. Secondly, their supporting services include nutrient cycling and primary production. Thirdly, their regulating services include carbon sequestration (which helps with climate change mitigation) and flood control. Lastly, their cultural services include recreation and tourism. Evaluations of ecosystem services may include assigning an economic value to them.",
+        "revisionId": 1390206018,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Gretchen Daily",
+        "Robert Costanza"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 383
+      }
+    },
     "concept-effective-complexity": {
       "conceptId": "concept-effective-complexity",
       "summary": "Effective complexity is a measure introduced by Murray Gell-Mann and Seth Lloyd in 1996 that tries to quantify the amount of non-random information in a system — its regularities rather than its randomness. It has been criticised because the result depends on subjective decisions about which parts of a system's information are set aside as random.",
@@ -2774,6 +3118,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 9
+      }
+    },
+    "concept-emergy": {
+      "conceptId": "concept-emergy",
+      "summary": "Emergy is the amount of energy consumed in the direct and indirect transformations that make a product or service, expressed in units of a single type of energy, the emjoule. It measures differences in quality between forms of energy and resources — sunlight, water, fossil fuels, minerals — each of which is generated by natural transformation processes and has a different ability to support work.",
+      "wikipedia": {
+        "title": "Emergy",
+        "url": "https://en.wikipedia.org/wiki/Emergy",
+        "description": "Total energy consumed, directly and indirectly, to make a product or service",
+        "extract": "Emergy is the amount of energy consumed in direct and indirect transformations to make a product or service. Emergy is a measure of quality differences between different forms of energy. Emergy is an expression of all the energy used in the work processes that generate a product or service in units of one type of energy. Emergy is measured in units of emjoules, a unit referring to the available energy consumed in transformations. Emergy accounts for different forms of energy and resources (e.g. sunlight, water, fossil fuels, minerals, etc.) Each form is generated by transformation processes in nature and each has a different ability to support work in natural and in human systems. The recognition of these quality differences is a key concept.",
+        "revisionId": 1385261272,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "Howard Odum"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 385
       }
     },
     "concept-energy-systems": {
@@ -5054,6 +5421,31 @@
         "row": 72
       }
     },
+    "concept-limits-to-growth": {
+      "conceptId": "concept-limits-to-growth",
+      "summary": "The Limits to Growth is a 1972 report, commissioned by the Club of Rome, that used computer simulation to examine the possibility of exponential economic and population growth with a finite supply of resources. Its World3 model simulated the consequences of interactions between the Earth and human systems. The authors were Donella H. Meadows, Dennis L. Meadows, Jørgen Randers and William W. Behrens III, representing a team of 17 researchers.",
+      "wikipedia": {
+        "title": "The Limits to Growth",
+        "url": "https://en.wikipedia.org/wiki/The_Limits_to_Growth",
+        "description": "1972 book on economic and population growth",
+        "extract": "The Limits to Growth (LTG) is a 1972 report that discussed the possibility of exponential economic and population growth with a finite supply of resources, studied by computer simulation. The study used the World3 computer model to simulate the consequence of interactions between the Earth and human systems.\nCommissioned by the Club of Rome, the study saw its findings first presented at international gatherings in Moscow and Rio de Janeiro in the summer of 1971. The report's authors are Donella H. Meadows, Dennis L. Meadows, Jørgen Randers, and William W. Behrens III, representing a team of 17 researchers. The model was based on the work of Jay Forrester of MIT, as described in his book World Dynamics.\nThe report's findings suggest that, in the absence of significant alterations in resource utilization and environmental destruction, it is highly likely that there will be an abrupt and unmanageable decrease in both population and industrial capacity. Although it faced severe criticism and scrutiny upon its release, the report influenced environmental reforms for decades. Subsequent analysis notes that global use of natural resources has been inadequately reformed to alter its expected outcome. Yet price predictions based on resource scarcity failed to materialize in the years since publication.\nSince its publication, some 30 million copies of the book in 30 languages have been purchased. It continues to generate debate and has been the subject of several subsequent publications.\nBeyond the Limits and The Limits to Growth: The 30-Year Update were published in 1992 and 2004 respectively; in 2012, a 40-year forecast from Jørgen Randers, one of the book's original authors, was published as 2052: A Global Forecast for the Next Forty Years; and in 2022, two of the original Limits to Growth authors, Dennis Meadows and Jørgen Randers, joined 19 other contributors to produce Limits and Beyond.",
+        "revisionId": 1389435555,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Donella Meadows",
+        "Dennis Meadows",
+        "Jørgen Randers"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 377
+      }
+    },
     "concept-link-prediction": {
       "conceptId": "concept-link-prediction",
       "summary": "Link prediction is the problem of predicting whether a link exists between two entities in a network, such as friendships in a social network, co-authorships in a citation network or interactions between genes and proteins. It can also be temporal, predicting the links at a future time from a snapshot. It is widely used, for example in recommending items in e-commerce and deduplicating records.",
@@ -5277,6 +5669,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 53
+      }
+    },
+    "concept-maximum-power-principle": {
+      "conceptId": "concept-maximum-power-principle",
+      "summary": "The maximum power principle, or Lotka's principle, has been proposed as the fourth principle of energetics in open-system thermodynamics, a biological cell being an example of an open system. In Howard T. Odum's words, during self-organisation, system designs develop and prevail that maximise power intake, energy transformation and the uses that reinforce production and efficiency.",
+      "wikipedia": {
+        "title": "Maximum power principle",
+        "url": "https://en.wikipedia.org/wiki/Maximum_power_principle",
+        "description": "Tendency of self-developing systems to maximize energy intake and efficiency",
+        "extract": "The maximum power principle or Lotka's principle has been proposed as the fourth principle of energetics in open system thermodynamics, where an example of an open system is a biological cell. According to Howard T. Odum, \"The maximum power principle can be stated: During self-organization, system designs develop and prevail that maximize power intake, energy transformation, and those uses that reinforce production and efficiency.\"",
+        "revisionId": 1352075495,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Alfred Lotka",
+        "Howard Odum"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 384
       }
     },
     "concept-maxwells-demon": {
@@ -6032,6 +6448,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 110
+      }
+    },
+    "concept-ocean-systems": {
+      "conceptId": "concept-ocean-systems",
+      "summary": "The ocean is the body of salt water covering about 70.8% of Earth, conventionally divided into the Pacific, Atlantic, Indian, Southern and Arctic oceans and further into seas and gulfs. It holds 97% of Earth's water and is the main component of the hydrosphere, acting as a huge reservoir of heat for Earth's energy budget and for its carbon and water cycles, and so forming the basis of climate and weather patterns.",
+      "wikipedia": {
+        "title": "Ocean",
+        "url": "https://en.wikipedia.org/wiki/Ocean",
+        "description": "Body of salt water covering most of Earth",
+        "extract": "The ocean is the body of salt water that covers approximately 70.8% of Earth. The ocean is conventionally divided into large bodies of water, which are also referred to as oceans (in descending order by area: the Pacific Ocean, the Atlantic Ocean, the Indian Ocean, the Antarctic/Southern Ocean, and the Arctic Ocean), and are themselves mostly divided into seas, gulfs, and subsequent bodies of water. The ocean contains 97% of Earth's water and is the primary component of Earth's hydrosphere, acting as a huge reservoir of heat for Earth's energy budget, as well as for its carbon cycle and water cycle, forming the basis for climate and weather patterns worldwide. The ocean is essential to life on Earth, harboring most of Earth's animals and protist life. It originated photosynthesis and therefore Earth's atmospheric oxygen, and still supplies half of it.\nOcean scientists split the ocean into vertical and horizontal zones based on physical and biological conditions. Horizontally, the ocean covers the oceanic crust, which it shapes. Where the ocean meets dry land, it covers relatively shallow continental shelves, which are part of Earth's continental crust. Human activity is mostly coastal, with high negative impacts on marine life. Vertically, the pelagic zone is the open ocean's water column from the surface to the ocean floor. The water column is further divided into zones based on depth and the amount of daytime sunlight present. The photic zone starts at the surface and is defined as \"the depth at which light intensity is only 1% of the surface value\" (approximately 200 m in the open ocean). This is the zone where photosynthesis can occur. In this process, plants and microscopic algae (free-floating phytoplankton) use light, water, carbon dioxide, and nutrients to produce organic matter. As a result, the photic zone is the most biodiverse and the source of the food supply that sustains most of the ocean ecosystem. Light can penetrate only a few hundred more meters; the rest of the deeper ocean is cold and dark (these zones are called mesopelagic and aphotic zones).\nOcean temperatures depend on the amount of solar radiation reaching the ocean surface. In the tropics, surface temperatures can rise to over 30 °C (86 °F). Near the poles where sea ice forms, the temperature in equilibrium is about −2 °C (28 °F). In all parts of the ocean, deep ocean temperatures range between −2 °C (28 °F) and 5 °C (41 °F). Constant circulation of water in the ocean creates ocean currents. Those currents are caused by forces operating on the water, such as temperature and salinity differences, atmospheric circulation (wind), and the Coriolis effect. Tides create tidal currents, while wind and waves cause surface currents. The Gulf Stream, Kuroshio Current, Agulhas Current, and Antarctic Circumpolar Current are all major ocean currents. Such currents transport massive amounts of water, gases, pollutants, and heat to different parts of the world, and from the surface into the deep ocean. All this affects the global climate system.\nOcean water contains dissolved gases, including oxygen, carbon dioxide and nitrogen. An exchange of these gases occurs at the ocean's surface. The solubility of these gases depends on the temperature and salinity of the water. The carbon dioxide concentration in the atmosphere is rising owing to CO2 emissions, mainly from fossil fuel combustion. As the oceans absorb CO2 from the atmosphere, a higher concentration leads to ocean acidification (a drop in pH value).\nThe ocean provides many benefits to humans such as ecosystem services, access to seafood and other marine resources, and a means of transport. The ocean is known to be the habitat of over 230,000 species, but may hold considerably more—perhaps over two million species. Yet, the ocean faces many environmental threats, such as marine pollution, overfishing, and the effects of climate change. Those effects include ocean warming, ocean acidification, and sea level rise. The continental shelf and coastal waters are most affected by human activity.",
+        "revisionId": 1390221718,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Ocean_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Ocean"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 369
       }
     },
     "concept-open-systems": {
@@ -6820,6 +7262,30 @@
         "row": 301
       }
     },
+    "concept-regime-shifts": {
+      "conceptId": "concept-regime-shifts",
+      "summary": "Regime shifts are large, abrupt, persistent changes in the structure and function of ecosystems, the climate, financial systems or other complex systems. A regime is a characteristic behaviour maintained by mutually reinforcing processes or feedbacks, persistent relative to the time the shift takes. A shift usually happens when a smooth change in an internal process or a single external shock triggers completely different behaviour.",
+      "wikipedia": {
+        "title": "Regime shift",
+        "url": "https://en.wikipedia.org/wiki/Regime_shift",
+        "description": "Abrupt changes in structure and function of systems",
+        "extract": "Regime shifts are large, abrupt, persistent changes in the structure and function of ecosystems, the climate, financial systems or other complex systems. A regime is a characteristic behaviour of a system which is maintained by mutually reinforced processes or feedbacks. Regimes are considered persistent relative to the time period over which the shift occurs. The change of regimes, or the shift, usually occurs when a smooth change in an internal process (feedback) or a single disturbance (external shocks) triggers a completely different system behavior. Although such non-linear changes have been widely studied in different disciplines ranging from atoms to climate dynamics, regime shifts have gained importance in ecology because they can substantially affect the flow of ecosystem services that societies rely upon, such as provision of food, clean water or climate regulation. Moreover, regime shift occurrence is expected to increase as human influence on the planet increases – the Anthropocene – including current trends on human induced climate change and biodiversity loss. When regime shifts are associated with a critical or bifurcation point, they may also be referred to as critical transitions.",
+        "revisionId": 1341394050,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "tipping-point",
+      "people": [
+        "Stephen Carpenter",
+        "Marten Scheffer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 379
+      }
+    },
     "concept-renyi-entropy": {
       "conceptId": "concept-renyi-entropy",
       "summary": "The Rényi entropy generalises several notions of entropy, including Hartley, Shannon, collision and min-entropy, in a single family. It is named after Alfréd Rényi, who sought the most general way to quantify information while keeping additivity for independent events. It underlies the generalised dimensions used to estimate fractal dimension, serves as a diversity index in ecology and statistics, and measures entanglement in quantum information.",
@@ -6841,6 +7307,36 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 163
+      }
+    },
+    "concept-resilience": {
+      "conceptId": "concept-resilience",
+      "summary": "In ecology, resilience is the capacity of an ecosystem to respond to a perturbation or disturbance by resisting damage and then recovering. Disturbances include stochastic events such as fires, floods, windstorms and insect outbreaks, and human activities such as deforestation or introducing exotic species. Disturbances large or long enough can push an ecosystem past a threshold beyond which a different regime of processes and structures predominates.",
+      "wikipedia": {
+        "title": "Ecological resilience",
+        "url": "https://en.wikipedia.org/wiki/Ecological_resilience",
+        "description": "Capacity of ecosystems to resist and recover from change",
+        "extract": "In ecology, resilience is the capacity of an ecosystem to respond to a perturbation or disturbance by resisting damage and subsequently recovering. Such perturbations and disturbances can include stochastic events such as fires, flooding, windstorms, insect population explosions, and human activities such as deforestation, fracking of the ground for oil extraction, pesticide sprayed in soil, and the introduction of exotic plant or animal species. Disturbances of sufficient magnitude or duration can profoundly affect an ecosystem and may force an ecosystem to reach a threshold beyond which a different regime of processes and structures predominates. When such thresholds are associated with a critical or bifurcation point, these regime shifts may also be referred to as critical transitions.\nHuman activities that adversely affect ecological resilience such as reduction of biodiversity, exploitation of natural resources, pollution, land use, and anthropogenic climate change are increasingly causing regime shifts in ecosystems, often to less desirable and degraded conditions. Interdisciplinary discourse on resilience now includes consideration of the interactions of humans and ecosystems via socio-ecological systems, and the need for shift from the maximum sustainable yield paradigm to environmental resource management and ecosystem management, which aim to build ecological resilience through \"resilience analysis, adaptive resource management, and adaptive governance\". Ecological resilience has inspired other fields and continues to challenge the way they interpret resilience, e.g. supply chain resilience.",
+        "revisionId": 1388258719,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Resilience",
+        "originalStatus": "disambiguation",
+        "originalResolvedTitle": "Resilience",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Ecological_resilience"
+      },
+      "diagram": "attractor",
+      "people": [
+        "C. S. Holling",
+        "Carl Folke",
+        "Marten Scheffer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 373
       }
     },
     "concept-rich-club-phenomenon": {
@@ -7570,6 +8066,36 @@
         "row": 169
       }
     },
+    "concept-socio-ecological-systems": {
+      "conceptId": "concept-socio-ecological-systems",
+      "summary": "A social-ecological system consists of a bio-geo-physical unit — the built and natural environment — together with its associated social actors, such as individuals, organisations and governance, and institutions. Such systems are complex and adaptive, and are delimited by spatial or functional boundaries around particular ecosystems and the problems connected with them.",
+      "wikipedia": {
+        "title": "Socio-ecological system",
+        "url": "https://en.wikipedia.org/wiki/Socio-ecological_system",
+        "description": "Biogeophysical unit and associated social actors",
+        "extract": "A social-ecological system consists of 'a bio-geo-physical' unit and its associated social actors and institutions. Social-ecological systems are complex and adaptive and delimited by spatial or functional boundaries surrounding particular ecosystems and their context problems. The socio-ecological system consists of a bio-geophysical (the built and natural environment) unit and the social actors (the individual people, the organization, the governance) and institutions.",
+        "revisionId": 1385231597,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Socio-Ecological_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Socio-ecological_system"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "Fikret Berkes",
+        "Carl Folke",
+        "Elinor Ostrom"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 375
+      }
+    },
     "concept-solomonoff-induction": {
       "conceptId": "concept-solomonoff-induction",
       "summary": "Solomonoff's theory of inductive inference evaluates scientific models by their description length: the best possible model is the shortest algorithm that generates the observed data. It assumes that the programming language is chosen before seeing the data, to avoid post-hoc reasoning, and that the observed environment is produced by an unknown algorithm. It is grounded in algorithmic information theory.",
@@ -8003,6 +8529,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 287
+      }
+    },
+    "concept-sustainability-science": {
+      "conceptId": "concept-sustainability-science",
+      "summary": "Sustainability science emerged in the 1980s and has become a distinct academic discipline centred on sustainability and sustainable development. Like agricultural or health science it is largely applied. The ecologist William C. Clark suggests thinking of it as a field defined by the problems it addresses rather than the disciplines it uses, one that bridges the advancement of knowledge and of action.",
+      "wikipedia": {
+        "title": "Sustainability science",
+        "url": "https://en.wikipedia.org/wiki/Sustainability_science",
+        "description": "Research field studying sustainability aspects of human society",
+        "extract": "Sustainability science first emerged in the 1980s and has become a distinct academic discipline. Sustainability science focuses on issues relating to sustainability and sustainable development as core parts of its subject matter. Similar to agricultural science and health science, it is largely an applied science. Ecologist William C. Clark proposes that it can be usefully thought of as a field \"defined by the problems it addresses rather than by the disciplines it employs\", and that \"serves the need for advancing both knowledge and action by creating a dynamic bridge between the two\".\nSustainability science draws upon a broad range of contributory fields in social science and environmental science. Sustainability science provides conceptual and analytical frameworks for understanding and responding to sustainability challenges.\nRecent years have seen a growing emphasis on sustainability governance. Sustainability measurement provides the evidence-based quantitative data needed to guide decision-making towards agreed sustainability goals and targets.",
+        "revisionId": 1382058252,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Robert Kates",
+        "William Clark"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 372
       }
     },
     "concept-swarm-intelligence": {
@@ -9427,6 +9977,20 @@
         "row": 325
       }
     },
+    "Andrew Watson": {
+      "name": "Andrew Watson",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Andy Watson (scientist)",
+        "url": "https://en.wikipedia.org/wiki/Andy_Watson_(scientist)",
+        "description": "British scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 398
+      }
+    },
     "Arianna Rosenbluth": {
       "name": "Arianna Rosenbluth",
       "researcherId": null,
@@ -9705,6 +10269,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 173
+      }
+    },
+    "C. S. Holling": {
+      "name": "C. S. Holling",
+      "researcherId": "person-c-s-holling",
+      "wikipedia": {
+        "title": "C. S. Holling",
+        "url": "https://en.wikipedia.org/wiki/C._S._Holling",
+        "description": "Canadian ecologist (1930–2019)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 395
       }
     },
     "C. Wright Mills": {
@@ -10267,6 +10845,20 @@
         "row": 361
       }
     },
+    "Dennis Meadows": {
+      "name": "Dennis Meadows",
+      "researcherId": "person-dennis-meadows",
+      "wikipedia": {
+        "title": "Dennis Meadows",
+        "url": "https://en.wikipedia.org/wiki/Dennis_Meadows",
+        "description": "American scientist (born 1942)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 400
+      }
+    },
     "Derek de Solla Price": {
       "name": "Derek de Solla Price",
       "researcherId": "person-derek-de-solla-price",
@@ -10321,6 +10913,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 21
+      }
+    },
+    "Donella Meadows": {
+      "name": "Donella Meadows",
+      "researcherId": "person-donella-meadows",
+      "wikipedia": {
+        "title": "Donella Meadows",
+        "url": "https://en.wikipedia.org/wiki/Donella_Meadows",
+        "description": "American environmental scientist, teacher, and writer"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 399
       }
     },
     "Dorwin Cartwright": {
@@ -10433,6 +11039,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 114
+      }
+    },
+    "Eduard Suess": {
+      "name": "Eduard Suess",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Eduard Suess",
+        "url": "https://en.wikipedia.org/wiki/Eduard_Suess",
+        "description": "Austrian geologist (1831–1914)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 408
       }
     },
     "Edward Lorenz": {
@@ -10575,6 +11195,20 @@
         "row": 227
       }
     },
+    "Eugene Stoermer": {
+      "name": "Eugene Stoermer",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Eugene F. Stoermer",
+        "url": "https://en.wikipedia.org/wiki/Eugene_F._Stoermer",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 403
+      }
+    },
     "Everett Rogers": {
       "name": "Everett Rogers",
       "researcherId": "person-everett-rogers",
@@ -10603,6 +11237,20 @@
         "row": 383
       }
     },
+    "Fikret Berkes": {
+      "name": "Fikret Berkes",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Fikret Berkes",
+        "url": "https://en.wikipedia.org/wiki/Fikret_Berkes",
+        "description": "Canadian ecologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 396
+      }
+    },
     "Floris Takens": {
       "name": "Floris Takens",
       "researcherId": "person-floris-takens",
@@ -10615,6 +11263,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 70
+      }
+    },
+    "Francis Bretherton": {
+      "name": "Francis Bretherton",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Francis Bretherton",
+        "url": "https://en.wikipedia.org/wiki/Francis_Bretherton",
+        "description": "American mathematician, oceanographer and engineer (1935–2021)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 389
       }
     },
     "Francis Galton": {
@@ -10979,6 +11641,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 8
+      }
+    },
+    "Gretchen Daily": {
+      "name": "Gretchen Daily",
+      "researcherId": "person-gretchen-daily",
+      "wikipedia": {
+        "title": "Gretchen Daily",
+        "url": "https://en.wikipedia.org/wiki/Gretchen_Daily",
+        "description": "American biologist (born 1964)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 406
       }
     },
     "Guido Caldarelli": {
@@ -11597,6 +12273,20 @@
         "row": 379
       }
     },
+    "James Lovelock": {
+      "name": "James Lovelock",
+      "researcherId": "person-james-lovelock",
+      "wikipedia": {
+        "title": "James Lovelock",
+        "url": "https://en.wikipedia.org/wiki/James_Lovelock",
+        "description": "English scientist (1919–2022)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 397
+      }
+    },
     "James Surowiecki": {
       "name": "James Surowiecki",
       "researcherId": "person-james-surowiecki",
@@ -11721,6 +12411,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 164
+      }
+    },
+    "Jianguo Liu": {
+      "name": "Jianguo Liu",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jianguo Liu",
+        "url": "https://en.wikipedia.org/wiki/Jianguo_Liu",
+        "description": "Sustainability scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 405
       }
     },
     "John Conway": {
@@ -11961,6 +12665,20 @@
         "row": 9
       }
     },
+    "Jørgen Randers": {
+      "name": "Jørgen Randers",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jørgen Randers",
+        "url": "https://en.wikipedia.org/wiki/J%C3%B8rgen_Randers",
+        "description": "Norwegian professor of climate strategy (born 1945)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 401
+      }
+    },
     "Jürgen Moser": {
       "name": "Jürgen Moser",
       "researcherId": "person-jurgen-moser",
@@ -12043,6 +12761,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 388
+      }
+    },
+    "Klaus Hasselmann": {
+      "name": "Klaus Hasselmann",
+      "researcherId": "person-klaus-hasselmann",
+      "wikipedia": {
+        "title": "Klaus Hasselmann",
+        "url": "https://en.wikipedia.org/wiki/Klaus_Hasselmann",
+        "description": "German oceanographer and climate modeller"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 391
       }
     },
     "Konstantin Mereschkowski": {
@@ -12563,6 +13295,20 @@
         "row": 109
       }
     },
+    "Marten Scheffer": {
+      "name": "Marten Scheffer",
+      "researcherId": "person-marten-scheffer",
+      "wikipedia": {
+        "title": "Marten Scheffer",
+        "url": "https://en.wikipedia.org/wiki/Marten_Scheffer",
+        "description": "Dutch ecologist and mathematical biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 412
+      }
+    },
     "Martin Nowak": {
       "name": "Martin Nowak",
       "researcherId": "person-martin-nowak",
@@ -12589,6 +13335,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 123
+      }
+    },
+    "Mathis Wackernagel": {
+      "name": "Mathis Wackernagel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Mathis Wackernagel",
+        "url": "https://en.wikipedia.org/wiki/Mathis_Wackernagel",
+        "description": "Swiss-born sustainability advocate (born 1962)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 410
       }
     },
     "Matthew O. Jackson": {
@@ -13039,6 +13799,20 @@
         "row": 292
       }
     },
+    "Paul Crutzen": {
+      "name": "Paul Crutzen",
+      "researcherId": "person-paul-crutzen",
+      "wikipedia": {
+        "title": "Paul J. Crutzen",
+        "url": "https://en.wikipedia.org/wiki/Paul_J._Crutzen",
+        "description": "Dutch climatologist (1933–2021)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 402
+      }
+    },
     "Paul Ehrenfest": {
       "name": "Paul Ehrenfest",
       "researcherId": null,
@@ -13361,6 +14135,20 @@
         "row": 167
       }
     },
+    "Richard Lewontin": {
+      "name": "Richard Lewontin",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Richard Lewontin",
+        "url": "https://en.wikipedia.org/wiki/Richard_Lewontin",
+        "description": "American evolutionary biologist and mathematician (1929–2021)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 404
+      }
+    },
     "Richard Nelson": {
       "name": "Richard Nelson",
       "researcherId": "person-richard-nelson",
@@ -13445,6 +14233,34 @@
         "row": 288
       }
     },
+    "Robert Costanza": {
+      "name": "Robert Costanza",
+      "researcherId": "person-robert-costanza",
+      "wikipedia": {
+        "title": "Robert Costanza",
+        "url": "https://en.wikipedia.org/wiki/Robert_Costanza",
+        "description": "American economist (born 1950)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 407
+      }
+    },
+    "Robert Kates": {
+      "name": "Robert Kates",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Robert Kates",
+        "url": "https://en.wikipedia.org/wiki/Robert_Kates",
+        "description": "American geographer and independent scholar"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 393
+      }
+    },
     "Robert Keohane": {
       "name": "Robert Keohane",
       "researcherId": null,
@@ -13513,6 +14329,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 305
+      }
+    },
+    "Robert Ulanowicz": {
+      "name": "Robert Ulanowicz",
+      "researcherId": "person-robert-ulanowicz",
+      "wikipedia": {
+        "title": "Robert Ulanowicz",
+        "url": "https://en.wikipedia.org/wiki/Robert_Ulanowicz",
+        "description": "American theoretical ecologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 392
       }
     },
     "Roberto Benzi": {
@@ -13865,6 +14695,20 @@
         "row": 121
       }
     },
+    "Stephen Carpenter": {
+      "name": "Stephen Carpenter",
+      "researcherId": "person-stephen-carpenter",
+      "wikipedia": {
+        "title": "Stephen R. Carpenter",
+        "url": "https://en.wikipedia.org/wiki/Stephen_R._Carpenter",
+        "description": "American lake ecologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 413
+      }
+    },
     "Stephen Cook": {
       "name": "Stephen Cook",
       "researcherId": "person-stephen-cook",
@@ -13975,6 +14819,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 219
+      }
+    },
+    "Syukuro Manabe": {
+      "name": "Syukuro Manabe",
+      "researcherId": "person-syukuro-manabe",
+      "wikipedia": {
+        "title": "Syukuro Manabe",
+        "url": "https://en.wikipedia.org/wiki/Syukuro_Manabe",
+        "description": "Japanese–American meteorologist and climatologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 390
       }
     },
     "Tamás Vicsek": {
@@ -14243,6 +15101,20 @@
         "row": 90
       }
     },
+    "Vladimir Vernadsky": {
+      "name": "Vladimir Vernadsky",
+      "researcherId": "person-vladimir-vernadsky",
+      "wikipedia": {
+        "title": "Vladimir Vernadsky",
+        "url": "https://en.wikipedia.org/wiki/Vladimir_Vernadsky",
+        "description": "Soviet geochemist (1863–1945)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 409
+      }
+    },
     "W. Brian Arthur": {
       "name": "W. Brian Arthur",
       "researcherId": "person-w-brian-arthur",
@@ -14355,6 +15227,34 @@
         "row": 2
       }
     },
+    "Will Steffen": {
+      "name": "Will Steffen",
+      "researcherId": "person-will-steffen",
+      "wikipedia": {
+        "title": "Will Steffen",
+        "url": "https://en.wikipedia.org/wiki/Will_Steffen",
+        "description": "Climate scientist (1947–2023)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 414
+      }
+    },
+    "William Clark": {
+      "name": "William Clark",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "William C. Clark",
+        "url": "https://en.wikipedia.org/wiki/William_C._Clark",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 394
+      }
+    },
     "William Forster Lloyd": {
       "name": "William Forster Lloyd",
       "researcherId": null,
@@ -14409,6 +15309,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 371
+      }
+    },
+    "William Rees": {
+      "name": "William Rees",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "William E. Rees",
+        "url": "https://en.wikipedia.org/wiki/William_E._Rees",
+        "description": "Canadian ecologist (born 1943)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 411
       }
     },
     "William Riker": {
