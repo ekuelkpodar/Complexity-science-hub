@@ -176,7 +176,8 @@ test.describe("supplement", () => {
     await expect(page.getByText("This concept is not in the source workbook")).toBeVisible();
     await expect(page.locator("#origin")).toContainText("John von Neumann (1928)");
     await expect(page.locator("#sources tbody tr").first()).toContainText("Supplement · concepts.csv · row");
-    await expect(page.locator("#definition")).toContainText("Awaiting verified content");
+    await expect(page.locator("#definition").getByTestId("editorial-summary")).toContainText("Editorial summary · unverified");
+    await expect(page.locator("#definition").getByTestId("wikipedia-excerpt")).toContainText("Game theory");
     await expect(page.locator("#researchers")).toContainText("Oskar Morgenstern");
   });
 

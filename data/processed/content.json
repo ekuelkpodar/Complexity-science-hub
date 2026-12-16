@@ -490,6 +490,51 @@
         "row": 228
       }
     },
+    "concept-allostasis": {
+      "conceptId": "concept-allostasis",
+      "summary": "Allostasis is a physiological mechanism of regulation in which an organism anticipates and adjusts its energy use according to environmental demands. First proposed by Peter Sterling and Joseph Eyer in 1988, it shifts the focus away from the body maintaining a rigid internal set point, as in homeostasis, to the brain's role in interpreting environmental stress and coordinating bodily changes through neurotransmitters, hormones and other signals. It is thought to be involved in the stress response, adaptation to chronic stress and the regulation of the immune system.",
+      "wikipedia": {
+        "title": "Allostasis",
+        "url": "https://en.wikipedia.org/wiki/Allostasis",
+        "description": "Biological concept",
+        "extract": "Allostasis (/ˌɑːloʊˈsteɪsɪs/) is a physiological mechanism of regulation in which an organism anticipates and adjusts its energy use according to environmental demands. First proposed by Peter Sterling and Joseph Eyer in 1988, the concept of allostasis shifts the focus away from the body maintaining a rigid internal set-point, as in homeostasis, to the brain's ability and role to interpret environmental stress and coordinate changes in the body using neurotransmitters, hormones, and other signaling mechanisms.\nAllostasis is believed to be involved not only in the body's stress response and adaptation to chronic stress but also in the regulation of the immune system and the development of chronic diseases such as hypertension and diabetes.",
+        "revisionId": 1391096759,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 676
+      }
+    },
+    "concept-allostatic-load": {
+      "conceptId": "concept-allostatic-load",
+      "summary": "Allostatic load is \"the wear and tear on the body\" that accumulates as a person is exposed to repeated or chronic stress. Bruce McEwen and Eliot Stellar coined the term in 1993. It represents the physiological consequences of chronic exposure to fluctuating or heightened neural or neuroendocrine responses resulting from repeated or prolonged stress.",
+      "wikipedia": {
+        "title": "Allostatic load",
+        "url": "https://en.wikipedia.org/wiki/Allostatic_load",
+        "description": "Wear and tear on the body due to stress",
+        "extract": "Allostatic load is \"the wear and tear on the body\" which accumulates as an individual is exposed to repeated or chronic stress. The term was coined by Bruce McEwen and Eliot Stellar in 1993. It represents the physiological consequences of chronic exposure to fluctuating or heightened neural or neuroendocrine response which results from repeated or prolonged chronic stress.",
+        "revisionId": 1391096361,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Bruce McEwen",
+        "Eliot Stellar"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 677
+      }
+    },
     "concept-alternative-stable-states": {
       "conceptId": "concept-alternative-stable-states",
       "summary": "The theory of alternative stable states predicts that ecosystems can exist in multiple states — sets of distinct biotic and abiotic conditions — each stable over ecologically relevant timescales. When perturbed, an ecosystem may move from one state to another in a state shift, also called a phase or regime shift. Because of ecological feedbacks, ecosystems resist such shifts and tend to stay in one state unless the perturbation is large enough.",
@@ -613,6 +658,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 624
+      }
+    },
+    "concept-approximate-entropy": {
+      "conceptId": "concept-approximate-entropy",
+      "summary": "Approximate entropy (ApEn) is a statistical technique for quantifying the regularity and unpredictability of fluctuations in time-series data. Moment statistics such as mean and variance, and rank-order statistics, cannot tell apart a perfectly regular series — where knowing one value predicts the next with certainty — from a random one where it gives no insight; approximate entropy is designed to capture that difference.",
+      "wikipedia": {
+        "title": "Approximate entropy",
+        "url": "https://en.wikipedia.org/wiki/Approximate_entropy",
+        "description": "Concept in statistics",
+        "extract": "In statistics, an approximate entropy (ApEn) is a technique used to quantify the amount of regularity and the unpredictability of fluctuations over time-series data. For example, consider two series of data:\nMoment statistics, such as mean and variance, will not distinguish between these two series. Nor will rank order statistics distinguish between these series. Yet series A is perfectly regular: knowing a term has the value of 1 enables one to predict with certainty that the next term will have the value of 0. In contrast, series B is randomly valued: knowing a term has the value of 1 gives no insight into what value the next term will have.\nRegularity was originally measured by exact regularity statistics, which has mainly centered on various entropy measures. However, accurate entropy calculation requires vast amounts of data, and the results will be greatly influenced by system noise, therefore it is not practical to apply these methods to experimental data. ApEn was first proposed (under a different name) by Aviad Cohen and Itamar Procaccia, as an approximate algorithm to compute an exact regularity statistic, Kolmogorov–Sinai entropy, and later popularized by Steve M. Pincus. ApEn was initially used to analyze chaotic dynamics and medical data, such as heart rate, and later spread its applications in finance, physiology, human factors engineering, and climate sciences.",
+        "revisionId": 1357198942,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "complexity-measure",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 679
       }
     },
     "concept-arrows-impossibility-theorem": {
@@ -6059,6 +6125,34 @@
         "row": 54
       }
     },
+    "concept-fractal-physiology": {
+      "conceptId": "concept-fractal-physiology",
+      "summary": "Fractal physiology is the study of physiological systems with complexity-science methods such as chaos measures, entropy and fractal dimensions. It assumes that biological systems are complex and show nonlinear patterns of activity, and that characterising this complexity with dedicated mathematical approaches helps to understand, make inferences about and predict the system.",
+      "wikipedia": {
+        "title": "Fractal physiology",
+        "url": "https://en.wikipedia.org/wiki/Fractal_physiology",
+        "description": "Type of physiology",
+        "extract": "Fractal physiology refers to the study of physiological systems using complexity science methods, such as chaos measure, entropy, and fractal dimensions. The underlying assumption is that biological systems are complex and exhibit non-linear patterns of activity, and that characterizing that complexity (using dedicated mathematical approaches) is useful to understand, and make inferences and predictions about the system.",
+        "revisionId": 1313931278,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": null,
+        "originalStatus": "none",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Fractal_physiology"
+      },
+      "diagram": "fractal",
+      "people": [
+        "Ary Goldberger"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 674
+      }
+    },
     "concept-free-energy-principle": {
       "conceptId": "concept-free-energy-principle",
       "summary": "The free energy principle is a variational principle of self-organisation from information physics. Applied to neurobiology, it suggests that the brain reduces surprise or uncertainty by making predictions from generative models and using sensory input to minimise variational free energy — equivalently, to maximise model evidence. This casts perception as Bayesian inference and action–perception cycles as active inference, in which sensory feedback refines prediction-guided action.",
@@ -6822,6 +6916,27 @@
         "row": 665
       }
     },
+    "concept-heart-rate-variability": {
+      "conceptId": "concept-heart-rate-variability",
+      "summary": "Heart rate variability (HRV) is the physiological phenomenon of variation in the time interval between heartbeats, measured as the variation in the beat-to-beat interval. It is also called cycle-length, R–R or heart-period variability, after the interval between successive R peaks of the ECG. Beats can be detected by ECG, blood pressure, ballistocardiograms or the pulse wave from a photoplethysmograph.",
+      "wikipedia": {
+        "title": "Heart rate variability",
+        "url": "https://en.wikipedia.org/wiki/Heart_rate_variability",
+        "description": "Variation in the time intervals between heartbeats",
+        "extract": "Heart rate variability (HRV) is the physiological phenomenon of variation in the time interval between heartbeats. It is measured by the variation in the beat-to-beat interval.\nOther terms used include cycle length variability, R–R variability (where R is a point corresponding to the peak of the QRS complex of the ECG wave; and R–R is the interval between successive Rs), and heart period variability. Measurement of the R–R interval (often termed normal-to-normal or N–N interval when additional filtering is used) is used to derive heart rate variability.\nMethods used to detect beats include ECG, blood pressure, ballistocardiograms, and the pulse wave signal derived from a photoplethysmograph (PPG). ECG is considered the gold standard for HRV measurement because it provides a direct reflection of cardiac electric activity.",
+        "revisionId": 1390241971,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 675
+      }
+    },
     "concept-heavy-tailed-distributions": {
       "conceptId": "concept-heavy-tailed-distributions",
       "summary": "Heavy-tailed distributions are probability distributions whose tails are not exponentially bounded: they decrease more slowly than the exponential distribution, so extreme values are more likely. The right tail is often the one of interest, but a distribution can have a heavy left tail or two heavy tails. Three important subclasses are fat-tailed, long-tailed and subexponential distributions.",
@@ -7399,6 +7514,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 333
+      }
+    },
+    "concept-human-disease-network": {
+      "conceptId": "concept-human-disease-network",
+      "summary": "A human disease network is a network of human disorders and diseases linked by their genetic origins or other features — mostly a map of disease associations through disease genes, in which two diseases are linked if they share at least one associated gene. It usually derives from a bipartite network of diseases and genes, and some versions use other features such as symptoms and proteins to associate diseases.",
+      "wikipedia": {
+        "title": "Human disease network",
+        "url": "https://en.wikipedia.org/wiki/Human_disease_network",
+        "description": null,
+        "extract": "A human disease network is a network of human disorders and diseases with reference to their genetic origins or other features. More specifically, it is the map of human disease associations referring mostly to disease genes. For example, in a human disease network, two diseases are linked if they share at least one associated gene. A typical human disease network usually derives from bipartite networks which consist of both diseases and genes information. Additionally, some human disease networks use other features such as symptoms and proteins to associate diseases.",
+        "revisionId": 1372765069,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 683
       }
     },
     "concept-human-factors-and-ergonomics": {
@@ -9348,6 +9484,30 @@
         "row": 563
       }
     },
+    "concept-mackey-glass-equations": {
+      "conceptId": "concept-mackey-glass-equations",
+      "summary": "The Mackey–Glass equations, named after Michael Mackey and Leon Glass, are a family of delay differential equations whose behaviour can mimic both healthy and pathological behaviour in certain biological contexts, depending on their parameters. They were originally used to model variation in the relative quantity of mature cells in the blood.",
+      "wikipedia": {
+        "title": "Mackey–Glass equations",
+        "url": "https://en.wikipedia.org/wiki/Mackey%E2%80%93Glass_equations",
+        "description": "Nonlinear time delay differential equation",
+        "extract": "In mathematics and mathematical biology, the Mackey–Glass equations, named after Michael Mackey and Leon Glass, refer to a family of delay differential equations whose behaviour manages to mimic both healthy and pathological behaviour in certain biological contexts, controlled by the equation's parameters. Originally, they were used to model the variation in the relative quantity of mature cells in the blood. The equations are defined as: [equation omitted — see the article]\nand [equation omitted — see the article]\nwhere P(t) represents the density of cells over time, and β0,θ,n,τ,γ are parameters of the equations.\nEquation (2), in particular, is notable in dynamical systems since it can result in chaotic attractors with various dimensions.",
+        "revisionId": 1314617822,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "order-chaos",
+      "people": [
+        "Michael Mackey",
+        "Leon Glass"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 678
+      }
+    },
     "concept-macy-conferences": {
       "conceptId": "concept-macy-conferences",
       "summary": "The Macy conferences were meetings of scholars from many disciplines held in New York under Frank Fremont-Smith at the Josiah Macy Jr. Foundation from 1941 to 1960, to promote communication across scientific disciplines and restore unity to science. There were 160 conferences in several series over 19 years; the name is often applied specifically to the series on cybernetics.",
@@ -10620,6 +10780,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 448
+      }
+    },
+    "concept-network-medicine": {
+      "conceptId": "concept-network-medicine",
+      "summary": "Network medicine is the application of network science to identifying, preventing and treating diseases, using network topology and dynamics to identify diseases and develop drugs. It draws on biological networks such as protein–protein interactions and metabolic pathways, and on disease networks that map relationships between diseases and biological factors. Epidemiology also uses network science, modelling disease spread through social and transport networks.",
+      "wikipedia": {
+        "title": "Network medicine",
+        "url": "https://en.wikipedia.org/wiki/Network_medicine",
+        "description": null,
+        "extract": "Network medicine is the application of network science towards identifying, preventing, and treating diseases. This field focuses on using network topology and network dynamics towards identifying diseases and developing medical drugs. Biological networks, such as protein-protein interactions and metabolic pathways, are utilized by network medicine. Disease networks, which map relationships between diseases and biological factors, also play an important role in the field. Epidemiology is extensively studied using network science as well; social networks and transportation networks are used to model the spreading of disease across populations. Network medicine is a medically focused area of systems biology.",
+        "revisionId": 1390233070,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Albert-László Barabási"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 673
       }
     },
     "concept-network-motifs": {
@@ -13240,6 +13423,27 @@
         "row": 634
       }
     },
+    "concept-sample-entropy": {
+      "conceptId": "concept-sample-entropy",
+      "summary": "Sample entropy (SampEn) is a modification of approximate entropy used to assess the complexity of physiological and other time-series signals, for example in diagnosing diseased states. It has two advantages over approximate entropy: independence from data length and a relatively trouble-free implementation. It also differs slightly in computation, since approximate entropy compares each template vector with itself as well as with the others.",
+      "wikipedia": {
+        "title": "Sample entropy",
+        "url": "https://en.wikipedia.org/wiki/Sample_entropy",
+        "description": "Modification of approximate entropy",
+        "extract": "Sample entropy (SampEn; more appropriately K_2 entropy or Takens–Grassberger–Procaccia correlation entropy ) is a modification of approximate entropy (ApEn; more appropriately \"Procaccia–Cohen entropy\"), used for assessing the complexity of physiological and other time-series signals, diagnosing e.g. diseased states. SampEn has two advantages over ApEn: data length independence and a relatively trouble-free implementation. Also, there is a small computational difference: In ApEn, the comparison between the template vector (see below) and the rest of the vectors also includes comparison with itself. This guarantees that probabilities Ci'm(r) are never zero. Consequently, it is always possible to take a logarithm of probabilities. Because template comparisons with itself lower ApEn values, the signals are interpreted to be more regular than they actually are. These self-matches are not included in SampEn. However, since SampEn makes direct use of the correlation integrals, it is not a real measure of information but an approximation. The foundations and differences with ApEn, as well as a step-by-step tutorial for its application is available at.\nSampEn is indeed identical to the \"correlation entropy\" K_2 of Grassberger & Procaccia, except that it is suggested in the latter that certain limits should be taken in order to achieve a result invariant under changes of variables. No such limits and no invariance properties are considered in SampEn.\nThere is a multiscale version of SampEn as well, suggested by Costa and others. SampEn can be used in biomedical and biomechanical research, for example to evaluate postural control.",
+        "revisionId": 1315362166,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "complexity-measure",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 680
+      }
+    },
     "concept-sandpile-model": {
       "conceptId": "concept-sandpile-model",
       "summary": "The Abelian sandpile model is the more common name of the original Bak–Tang–Wiesenfeld model, the first dynamical system found to display self-organised criticality. Per Bak, Chao Tang and Kurt Wiesenfeld introduced it in a 1987 paper; three years later Deepak Dhar showed that it follows abelian dynamics, which gave it its name. It is a cellular automaton in which each site of a finite grid carries a value corresponding to the slope of the pile.",
@@ -14371,6 +14575,29 @@
         "row": 161
       }
     },
+    "concept-somatic-evolution-in-cancer": {
+      "conceptId": "concept-somatic-evolution-in-cancer",
+      "summary": "Somatic evolution is the accumulation of mutations and epimutations in somatic cells — the cells of a body, as opposed to germ plasm and stem cells — during a lifetime, together with their effects on those cells' fitness. The process was first shown in Bert Vogelstein's studies of colon cancer. It is important in ageing and in the development of some diseases, including cancer.",
+      "wikipedia": {
+        "title": "Somatic evolution in cancer",
+        "url": "https://en.wikipedia.org/wiki/Somatic_evolution_in_cancer",
+        "description": "Accumulation of mutations",
+        "extract": "Somatic evolution is the accumulation of mutations and epimutations in somatic cells (the cells of a body, as opposed to germ plasm and stem cells) during a lifetime, and the effects of those mutations and epimutations on the fitness of those cells. This evolutionary process has first been shown by the studies of Bert Vogelstein in colon cancer. Somatic evolution is important in the process of aging as well as the development of some diseases, including cancer.",
+        "revisionId": 1388617712,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fitness-landscape",
+      "people": [
+        "Peter Nowell"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 681
+      }
+    },
     "concept-space-syntax": {
       "conceptId": "concept-space-syntax",
       "summary": "Space syntax is a set of theories and techniques for analysing spatial configurations, conceived by Bill Hillier, Julienne Hanson and colleagues at The Bartlett, University College London, in the late 1970s and early 1980s to understand the mutually constructive relation between society and space. Some of its measures have been found to correlate with human spatial behaviour, so it is used to forecast the likely effects of architectural and urban spaces on their users.",
@@ -15283,6 +15510,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 62
+      }
+    },
+    "concept-syndemics": {
+      "conceptId": "concept-syndemics",
+      "summary": "Syndemics — a blend of \"synergy\" and \"epidemics\" — is the evaluation of how social and health conditions arise, how they interact and what upstream drivers produce those interactions. Its premise is that no disease exists in isolation: population health can often be understood through a confluence of factors, such as climate change or social inequality, that produces multiple conditions afflicting some populations and not others. Unlike pandemics, syndemics reflect population-level trends within particular states, regions, cities or towns.",
+      "wikipedia": {
+        "title": "Syndemic",
+        "url": "https://en.wikipedia.org/wiki/Syndemic",
+        "description": "Concept in epidemiology",
+        "extract": "Syndemics is the evaluation of how social and health conditions arise, in what ways they interact, and what upstream drivers may produce their interactions. The word is a blend of \"synergy\" and \"epidemics\". The idea of syndemics is that no disease exists in isolation and that often population health can be understood through a confluence of factors (such as climate change or social inequality) that produces multiple health conditions that afflict some populations and not others. Syndemics are not like pandemics (where the same social forces produce clustered conditions equally around the world); instead, syndemics reflect population-level trends within certain states, regions, cities, or towns.\nA syndemic or synergistic epidemic is generally understood to be the aggregation of two or more concurrent or sequential epidemics or disease clusters in a population with biological interactions, which exacerbate the prognosis and burden of disease. The term was developed by Merrill Singer in the early 1990s to call attention to the synergistic nature of the health and social problems facing the poor and underserved. Syndemics develop under health disparity, caused by poverty, stress, climate, or structural violence and are studied by epidemiologists and medical anthropologists concerned with public health, community health and the effects of social conditions on health. The concept was translated from anthropology to a larger audience in 2017, with the publication of a Series on Syndemics in The Lancet, led by Emily Mendenhall.\nThe syndemic approach departs from the biomedical approach to diseases to diagnostically isolate, study, and treat diseases as distinct entities separate from other diseases and independent of social contexts.",
+        "revisionId": 1388786995,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Merrill Singer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 682
       }
     },
     "concept-synergetics": {
@@ -17304,6 +17554,20 @@
         "row": 96
       }
     },
+    "Ary Goldberger": {
+      "name": "Ary Goldberger",
+      "researcherId": "person-ary-goldberger",
+      "wikipedia": {
+        "title": "Ary L. Goldberger",
+        "url": "https://en.wikipedia.org/wiki/Ary_L._Goldberger",
+        "description": "American scientist (born 1949)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 646
+      }
+    },
     "Ashish Vaswani": {
       "name": "Ashish Vaswani",
       "researcherId": null,
@@ -17526,6 +17790,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 206
+      }
+    },
+    "Bruce McEwen": {
+      "name": "Bruce McEwen",
+      "researcherId": "person-bruce-mcewen",
+      "wikipedia": {
+        "title": "Bruce McEwen",
+        "url": "https://en.wikipedia.org/wiki/Bruce_McEwen",
+        "description": "American neuroscientist (1938–2020)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 647
       }
     },
     "Bruce Reed": {
@@ -18982,6 +19260,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 298
+      }
+    },
+    "Eliot Stellar": {
+      "name": "Eliot Stellar",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Eliot Stellar",
+        "url": "https://en.wikipedia.org/wiki/Eliot_Stellar",
+        "description": "American physiological psychologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 648
       }
     },
     "Elliott Sober": {
@@ -21826,6 +22118,20 @@
         "row": 170
       }
     },
+    "Leon Glass": {
+      "name": "Leon Glass",
+      "researcherId": "person-leon-glass",
+      "wikipedia": {
+        "title": "Leon Glass",
+        "url": "https://en.wikipedia.org/wiki/Leon_Glass",
+        "description": "American scientist (born 1943)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 649
+      }
+    },
     "Leonard Sander": {
       "name": "Leonard Sander",
       "researcherId": null,
@@ -22624,6 +22930,20 @@
         "row": 630
       }
     },
+    "Merrill Singer": {
+      "name": "Merrill Singer",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Merrill Singer",
+        "url": "https://en.wikipedia.org/wiki/Merrill_Singer",
+        "description": "Medical anthropologist (1950–2025)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 652
+      }
+    },
     "Michael Batty": {
       "name": "Michael Batty",
       "researcherId": "person-michael-batty",
@@ -22720,6 +23040,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 461
+      }
+    },
+    "Michael Mackey": {
+      "name": "Michael Mackey",
+      "researcherId": "person-michael-mackey",
+      "wikipedia": {
+        "title": "Michael Mackey",
+        "url": "https://en.wikipedia.org/wiki/Michael_Mackey",
+        "description": "Canadian-American scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 650
       }
     },
     "Michael Macy": {
@@ -23448,6 +23782,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 59
+      }
+    },
+    "Peter Nowell": {
+      "name": "Peter Nowell",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Peter Nowell",
+        "url": "https://en.wikipedia.org/wiki/Peter_Nowell",
+        "description": "American cancer researcher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 651
       }
     },
     "Peter Raven": {

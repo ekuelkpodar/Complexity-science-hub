@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 671,
+  "conceptsWithContent": 682,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -596,6 +596,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Fractal"
+    },
+    {
+      "concept": "Fractal Physiology",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Fractal_physiology"
     },
     {
       "concept": "Free Energy Principle",
@@ -1522,7 +1529,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 644,
+  "peopleWithLinks": 651,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1690,7 +1697,7 @@
       "domain": "Complexity in Medicine and Physiology",
       "order": 28,
       "concepts": 15,
-      "withContent": 0
+      "withContent": 11
     },
     {
       "domain": "Philosophy of Complexity",

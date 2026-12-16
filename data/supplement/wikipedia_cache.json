@@ -516,6 +516,26 @@
       "url": "https://en.wikipedia.org/wiki/Allometry",
       "fetched": "2026-12-16"
     },
+    "Allostasis": {
+      "status": "ok",
+      "title": "Allostasis",
+      "pageId": 4948308,
+      "revisionId": 1391096759,
+      "description": "Biological concept",
+      "extract": "Allostasis (/ˌɑːloʊˈsteɪsɪs/) is a physiological mechanism of regulation in which an organism anticipates and adjusts its energy use according to environmental demands. First proposed by Peter Sterling and Joseph Eyer in 1988, the concept of allostasis shifts the focus away from the body maintaining a rigid internal set-point, as in homeostasis, to the brain's ability and role to interpret environmental stress and coordinate changes in the body using neurotransmitters, hormones, and other signaling mechanisms.\nAllostasis is believed to be involved not only in the body's stress response and adaptation to chronic stress but also in the regulation of the immune system and the development of chronic diseases such as hypertension and diabetes.",
+      "url": "https://en.wikipedia.org/wiki/Allostasis",
+      "fetched": "2026-12-16"
+    },
+    "Allostatic load": {
+      "status": "ok",
+      "title": "Allostatic load",
+      "pageId": 5245841,
+      "revisionId": 1391096361,
+      "description": "Wear and tear on the body due to stress",
+      "extract": "Allostatic load is \"the wear and tear on the body\" which accumulates as an individual is exposed to repeated or chronic stress. The term was coined by Bruce McEwen and Eliot Stellar in 1993. It represents the physiological consequences of chronic exposure to fluctuating or heightened neural or neuroendocrine response which results from repeated or prolonged chronic stress.",
+      "url": "https://en.wikipedia.org/wiki/Allostatic_load",
+      "fetched": "2026-12-16"
+    },
     "Alternative stable state": {
       "status": "ok",
       "title": "Alternative stable state",
@@ -874,6 +894,16 @@
       "description": "Mexican researcher, physician and physiologist",
       "extract": "Arturo Rosenblueth Stearns (October 2, 1900 Chihuahua – September 20, 1970 Mexico City) was a Mexican researcher, physician and physiologist, who is known as one of the pioneers of cybernetics.",
       "url": "https://en.wikipedia.org/wiki/Arturo_Rosenblueth",
+      "fetched": "2026-12-16"
+    },
+    "Ary L. Goldberger": {
+      "status": "ok",
+      "title": "Ary L. Goldberger",
+      "pageId": 42230240,
+      "revisionId": 1390917261,
+      "description": "American scientist (born 1949)",
+      "extract": "Ary Louis Goldberger (b. Bronx, New York City, May 29, 1949) is a physician-educator, whose collaborative research work is at the interface of biomedicine and complexity science (nonlinear dynamics). He holds a BA from Harvard College and an MD from Yale Medical School. He did his clinical training in internal medicine and cardiovascular disease at Yale–New Haven Hospital and at the University of California, San Diego, respectively. He currently serves as Professor of Medicine at Harvard Medical School and was one of the Core Founding Faculty (2010–2015) of the Wyss Institute for Biologically Inspired Engineering at Harvard University.",
+      "url": "https://en.wikipedia.org/wiki/Ary_L._Goldberger",
       "fetched": "2026-12-16"
     },
     "Asher Wolinsky": {
@@ -1502,6 +1532,16 @@
     },
     "Bruce Greenshields": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Bruce McEwen": {
+      "status": "ok",
+      "title": "Bruce McEwen",
+      "pageId": 10531828,
+      "revisionId": 1341299153,
+      "description": "American neuroscientist (1938–2020)",
+      "extract": "Bruce Sherman McEwen (January 17, 1938 – January 2, 2020) was an American neuroendocrinologist and head of the Harold and Margaret Milliken Hatch Laboratory of Neuroendocrinology at Rockefeller University. He was known for his work on the effects of environmental and psychological stress, having coined the term allostatic load.",
+      "url": "https://en.wikipedia.org/wiki/Bruce_McEwen",
       "fetched": "2026-12-16"
     },
     "Bruce Reed (mathematician)": {
@@ -4552,6 +4592,16 @@
       "url": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
       "fetched": "2026-12-16"
     },
+    "Eliot Stellar": {
+      "status": "ok",
+      "title": "Eliot Stellar",
+      "pageId": 34343019,
+      "revisionId": 1383234934,
+      "description": "American physiological psychologist",
+      "extract": "Eliot Stellar (November 1, 1919 – October 12, 1993) was an American physiological psychologist who did research of the physiological processes of the brain and how they affect motivation and behavior. The National Academy of Sciences called him \"one of the founders of... behavioral neuroscience\". Stellar was a provost at the University of Pennsylvania, a member of the National Academy of Sciences and the president of the Academy's the Human Rights Committee, president of the Eastern Psychological Association, president of the American Philosophical Society, a recipient of the Warren Medal of the Society of Experimental Physiologists and of the American Psychological Foundation's Gold Medal for Lifetime Achievement.",
+      "url": "https://en.wikipedia.org/wiki/Eliot_Stellar",
+      "fetched": "2026-12-16"
+    },
     "Elite theory": {
       "status": "ok",
       "title": "Elite theory",
@@ -5574,6 +5624,16 @@
       "description": "Real-valued number of spatial dimensions",
       "extract": "In geometric measure theory, fractal dimensions enable consistent statistical indexes of complexity in patterns. Since fractal patterns can be scale-variant, measuring space-filling capacity should be possible in non-integer (fractal) dimensions.\nThe main idea of \"fractured\" dimensions has a long history in mathematics, but the term itself was brought to the fore by Benoit Mandelbrot based on his 1967 paper on self-similarity, where he discusses fractional dimensions. In that paper, Mandelbrot cited previous work by Lewis Fry Richardson describing the counter-intuitive notion that a coastline's measured length changes with the length of the measuring stick used (see Fig. 1). In terms of that notion, the fractal dimension of a coastline quantifies how the number of scaled measuring sticks required to measure the coastline changes with the scale applied to the stick. There are several formal mathematical definitions of fractal dimension that build on this basic concept of change in detail with change in scale, see § Examples below.\nUltimately, the term fractal dimension became the phrase with which Mandelbrot himself became most comfortable with respect to encapsulating the meaning of the word fractal, a term he created. After several iterations over years, Mandelbrot settled on this use of the language: \"to use fractal without a pedantic definition, to use fractal dimension as a generic term applicable to all the variants\".\nOne non-trivial example is the fractal dimension of a Koch snowflake. It has a topological dimension of 1, but it is by no means rectifiable: the length of the curve between any two points on the Koch snowflake is infinite. No small piece of it is line-like, but rather it is composed of an infinite number of segments joined at different angles. The fractal dimension of a curve can be explained intuitively by thinking of a fractal line as an object too detailed to be one-dimensional, but too simple to be two-dimensional. Therefore, its dimension might best be described not by its usual topological dimension of 1 but by its fractal dimension, which is often a number between one and two; in the case of the Koch snowflake, it is approximately 1.2619.",
       "url": "https://en.wikipedia.org/wiki/Fractal_dimension",
+      "fetched": "2026-12-16"
+    },
+    "Fractal physiology": {
+      "status": "ok",
+      "title": "Fractal physiology",
+      "pageId": 70367723,
+      "revisionId": 1313931278,
+      "description": "Type of physiology",
+      "extract": "Fractal physiology refers to the study of physiological systems using complexity science methods, such as chaos measure, entropy, and fractal dimensions. The underlying assumption is that biological systems are complex and exhibit non-linear patterns of activity, and that characterizing that complexity (using dedicated mathematical approaches) is useful to understand, and make inferences and predictions about the system.",
+      "url": "https://en.wikipedia.org/wiki/Fractal_physiology",
       "fetched": "2026-12-16"
     },
     "Francis Bretherton": {
@@ -6656,6 +6716,16 @@
       "url": "https://en.wikipedia.org/wiki/Health_system",
       "fetched": "2026-12-16"
     },
+    "Heart rate variability": {
+      "status": "ok",
+      "title": "Heart rate variability",
+      "pageId": 1789188,
+      "revisionId": 1390241971,
+      "description": "Variation in the time intervals between heartbeats",
+      "extract": "Heart rate variability (HRV) is the physiological phenomenon of variation in the time interval between heartbeats. It is measured by the variation in the beat-to-beat interval.\nOther terms used include cycle length variability, R–R variability (where R is a point corresponding to the peak of the QRS complex of the ECG wave; and R–R is the interval between successive Rs), and heart period variability. Measurement of the R–R interval (often termed normal-to-normal or N–N interval when additional filtering is used) is used to derive heart rate variability.\nMethods used to detect beats include ECG, blood pressure, ballistocardiograms, and the pulse wave signal derived from a photoplethysmograph (PPG). ECG is considered the gold standard for HRV measurement because it provides a direct reflection of cardiac electric activity.",
+      "url": "https://en.wikipedia.org/wiki/Heart_rate_variability",
+      "fetched": "2026-12-16"
+    },
     "Heavy-Tailed Distributions": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -7058,6 +7128,16 @@
     },
     "Human Collective Intelligence": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Human disease network": {
+      "status": "ok",
+      "title": "Human disease network",
+      "pageId": 44408374,
+      "revisionId": 1372765069,
+      "description": null,
+      "extract": "A human disease network is a network of human disorders and diseases with reference to their genetic origins or other features. More specifically, it is the map of human disease associations referring mostly to disease genes. For example, in a human disease network, two diseases are linked if they share at least one associated gene. A typical human disease network usually derives from bipartite networks which consist of both diseases and genes information. Additionally, some human disease networks use other features such as symptoms and proteins to associate diseases.",
+      "url": "https://en.wikipedia.org/wiki/Human_disease_network",
       "fetched": "2026-12-16"
     },
     "Human factors and ergonomics": {
@@ -9244,6 +9324,16 @@
       "url": "https://en.wikipedia.org/wiki/Leo_Szilard",
       "fetched": "2026-12-16"
     },
+    "Leon Glass": {
+      "status": "ok",
+      "title": "Leon Glass",
+      "pageId": 38916472,
+      "revisionId": 1391613519,
+      "description": "American scientist (born 1943)",
+      "extract": "Leon Glass (born 1943) is an American scientist who has studied various aspects of the application of mathematical and physical methods to biology, with special interest in vision, cardiac arrhythmia, and genetic networks.",
+      "url": "https://en.wikipedia.org/wiki/Leon_Glass",
+      "fetched": "2026-12-16"
+    },
     "Leonard Sander": {
       "status": "ok",
       "title": "Leonard Sander",
@@ -9652,6 +9742,16 @@
       "description": "Subset of artificial intelligence",
       "extract": "Machine learning (ML) is a process in the field of artificial intelligence where a computer system uses statistical algorithms, often neural networks, to encode underlying patterns from data and becomes able to generalize to unseen data, thus able to perform tasks without explicit programming or instructions.\nStatistics and mathematical optimisation methods compose the foundations of machine learning. Data mining is a related field of study, focusing on exploratory data analysis (EDA) through unsupervised learning.\nFrom a theoretical viewpoint, probably approximately correct learning provides a mathematical and statistical framework for describing machine learning. Most traditional machine learning and deep learning algorithms can be described as empirical risk minimisation under this framework.\nAdvances in the field of deep learning have allowed neural networks, a class of statistical algorithms, to surpass many previous machine learning approaches in performance. The resulting dominance of machine learning within the field of AI from the late 2000s and early 2010s onwards was such that the terms \"machine learning\" and \"artificial intelligence\" are now often used interchangeably, even though they are not synonymous.",
       "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "fetched": "2026-12-16"
+    },
+    "Mackey–Glass equations": {
+      "status": "ok",
+      "title": "Mackey–Glass equations",
+      "pageId": 64799753,
+      "revisionId": 1314617822,
+      "description": "Nonlinear time delay differential equation",
+      "extract": "In mathematics and mathematical biology, the Mackey–Glass equations, named after Michael Mackey and Leon Glass, refer to a family of delay differential equations whose behaviour manages to mimic both healthy and pathological behaviour in certain biological contexts, controlled by the equation's parameters. Originally, they were used to model the variation in the relative quantity of mature cells in the blood. The equations are defined as: [equation omitted — see the article]\nand [equation omitted — see the article]\nwhere P(t) represents the density of cells over time, and β0,θ,n,τ,γ are parameters of the equations.\nEquation (2), in particular, is notable in dynamical systems since it can result in chaotic attractors with various dimensions.",
+      "url": "https://en.wikipedia.org/wiki/Mackey%E2%80%93Glass_equations",
       "fetched": "2026-12-16"
     },
     "Macy conferences": {
@@ -10182,6 +10282,16 @@
       "url": "https://en.wikipedia.org/wiki/Merrill_M._Flood",
       "fetched": "2026-12-16"
     },
+    "Merrill Singer": {
+      "status": "ok",
+      "title": "Merrill Singer",
+      "pageId": 3087084,
+      "revisionId": 1385920989,
+      "description": "Medical anthropologist (1950–2025)",
+      "extract": "Merrill Singer (October 6, 1950 – May 3, 2025) was an American medical anthropologist and professor emeritus in Anthropology at the University of Connecticut and in Community Medicine at the University of Connecticut Health Center. He was best known for his research on substance abuse, HIV/AIDS, syndemics, health disparities, and minority health.",
+      "url": "https://en.wikipedia.org/wiki/Merrill_Singer",
+      "fetched": "2026-12-16"
+    },
     "Metabolic Networks": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -10338,6 +10448,16 @@
       "description": "American developmental and synthetic biologist",
       "extract": "Michael Levin is an American developmental and synthetic biologist. He is a professor of biomedical engineering and the Vannevar Bush Distinguished Professor of Biology at Tufts University, where he is the director of the Allen Discovery Center and the Tufts Center for Regenerative and Developmental Biology. He is also co-director of the Institute for Computationally Designed Organisms with Josh Bongard.",
       "url": "https://en.wikipedia.org/wiki/Michael_Levin_(biologist)",
+      "fetched": "2026-12-16"
+    },
+    "Michael Mackey": {
+      "status": "ok",
+      "title": "Michael Mackey",
+      "pageId": 59878786,
+      "revisionId": 1391614963,
+      "description": "Canadian-American scientist",
+      "extract": "Michael C. Mackey FRSC is a Canadian biophysicist and applied mathematician whose research combines mathematics, physics, and physiology. He is Professor Emeritus in the Department of Physiology at McGill University, where he has also held appointments in physics and mathematics. His research focuses on nonlinear dynamics, mathematical biology, biophysics, physiological systems, stochastic processes, and delay differential equations. He is particularly known for mathematical studies of biological oscillations, chaos, dynamical diseases, hematopoiesis, and gene-regulatory systems.",
+      "url": "https://en.wikipedia.org/wiki/Michael_Mackey",
       "fetched": "2026-12-16"
     },
     "Michael Macy": {
@@ -10932,6 +11052,16 @@
       "description": null,
       "extract": "Network formation is an aspect of network science that seeks to model how a network evolves by identifying which factors affect its structure and how these mechanisms operate. Network formation hypotheses are tested by using either a dynamic model with an increasing network size or by making an agent-based model to determine which network structure is the equilibrium in a fixed-size network.",
       "url": "https://en.wikipedia.org/wiki/Network_formation",
+      "fetched": "2026-12-16"
+    },
+    "Network medicine": {
+      "status": "ok",
+      "title": "Network medicine",
+      "pageId": 44450362,
+      "revisionId": 1390233070,
+      "description": null,
+      "extract": "Network medicine is the application of network science towards identifying, preventing, and treating diseases. This field focuses on using network topology and network dynamics towards identifying diseases and developing medical drugs. Biological networks, such as protein-protein interactions and metabolic pathways, are utilized by network medicine. Disease networks, which map relationships between diseases and biological factors, also play an important role in the field. Epidemiology is extensively studied using network science as well; social networks and transportation networks are used to model the spreading of disease across populations. Network medicine is a medically focused area of systems biology.",
+      "url": "https://en.wikipedia.org/wiki/Network_medicine",
       "fetched": "2026-12-16"
     },
     "Network motif": {
@@ -11780,6 +11910,16 @@
     },
     "Peter J. Mucha": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Peter Nowell": {
+      "status": "ok",
+      "title": "Peter Nowell",
+      "pageId": 38976549,
+      "revisionId": 1372542152,
+      "description": "American cancer researcher",
+      "extract": "Peter Carey Nowell (February 8, 1928 – December 26, 2016) was a cancer researcher and co-discoverer of the Philadelphia chromosome. At the time of his death, he was the Gaylord P. and Mary Louise Harnwell Emeritus Professor of Pathology and Laboratory Medicine at the University of Pennsylvania.",
+      "url": "https://en.wikipedia.org/wiki/Peter_Nowell",
       "fetched": "2026-12-16"
     },
     "Peter Richerson": {
@@ -13412,6 +13552,16 @@
       "url": "https://en.wikipedia.org/wiki/Sam_Edwards_(physicist)",
       "fetched": "2026-12-16"
     },
+    "Sample entropy": {
+      "status": "ok",
+      "title": "Sample entropy",
+      "pageId": 39507630,
+      "revisionId": 1315362166,
+      "description": "Modification of approximate entropy",
+      "extract": "Sample entropy (SampEn; more appropriately K_2 entropy or Takens–Grassberger–Procaccia correlation entropy ) is a modification of approximate entropy (ApEn; more appropriately \"Procaccia–Cohen entropy\"), used for assessing the complexity of physiological and other time-series signals, diagnosing e.g. diseased states. SampEn has two advantages over ApEn: data length independence and a relatively trouble-free implementation. Also, there is a small computational difference: In ApEn, the comparison between the template vector (see below) and the rest of the vectors also includes comparison with itself. This guarantees that probabilities Ci'm(r) are never zero. Consequently, it is always possible to take a logarithm of probabilities. Because template comparisons with itself lower ApEn values, the signals are interpreted to be more regular than they actually are. These self-matches are not included in SampEn. However, since SampEn makes direct use of the correlation integrals, it is not a real measure of information but an approximation. The foundations and differences with ApEn, as well as a step-by-step tutorial for its application is available at.\nSampEn is indeed identical to the \"correlation entropy\" K_2 of Grassberger & Procaccia, except that it is suggested in the latter that certain limits should be taken in order to achieve a result invariant under changes of variables. No such limits and no invariance properties are considered in SampEn.\nThere is a multiscale version of SampEn as well, suggested by Costa and others. SampEn can be used in biomedical and biomechanical research, for example to evaluate postural control.",
+      "url": "https://en.wikipedia.org/wiki/Sample_entropy",
+      "fetched": "2026-12-16"
+    },
     "Santa Fe Artificial Stock Market": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -14172,6 +14322,16 @@
       "url": "https://en.wikipedia.org/wiki/Solomonoff's_theory_of_inductive_inference",
       "fetched": "2026-12-16"
     },
+    "Somatic evolution in cancer": {
+      "status": "ok",
+      "title": "Somatic evolution in cancer",
+      "pageId": 18398577,
+      "revisionId": 1388617712,
+      "description": "Accumulation of mutations",
+      "extract": "Somatic evolution is the accumulation of mutations and epimutations in somatic cells (the cells of a body, as opposed to germ plasm and stem cells) during a lifetime, and the effects of those mutations and epimutations on the fitness of those cells. This evolutionary process has first been shown by the studies of Bert Vogelstein in colon cancer. Somatic evolution is important in the process of aging as well as the development of some diseases, including cancer.",
+      "url": "https://en.wikipedia.org/wiki/Somatic_evolution_in_cancer",
+      "fetched": "2026-12-16"
+    },
     "Space syntax": {
       "status": "ok",
       "title": "Space syntax",
@@ -14848,6 +15008,16 @@
       "description": "Coordination of events to operate a system in unison",
       "extract": "Synchronization is the coordination of events to operate a system in unison. For example, the conductor of an orchestra keeps the orchestra synchronized or in time. Systems that operate with all parts in synchrony are said to be synchronous or in sync—and those that are not are asynchronous.\nToday, time synchronization can occur between systems around the world through satellite navigation signals and other time and frequency transfer techniques.",
       "url": "https://en.wikipedia.org/wiki/Synchronization",
+      "fetched": "2026-12-16"
+    },
+    "Syndemic": {
+      "status": "ok",
+      "title": "Syndemic",
+      "pageId": 2697292,
+      "revisionId": 1388786995,
+      "description": "Concept in epidemiology",
+      "extract": "Syndemics is the evaluation of how social and health conditions arise, in what ways they interact, and what upstream drivers may produce their interactions. The word is a blend of \"synergy\" and \"epidemics\". The idea of syndemics is that no disease exists in isolation and that often population health can be understood through a confluence of factors (such as climate change or social inequality) that produces multiple health conditions that afflict some populations and not others. Syndemics are not like pandemics (where the same social forces produce clustered conditions equally around the world); instead, syndemics reflect population-level trends within certain states, regions, cities, or towns.\nA syndemic or synergistic epidemic is generally understood to be the aggregation of two or more concurrent or sequential epidemics or disease clusters in a population with biological interactions, which exacerbate the prognosis and burden of disease. The term was developed by Merrill Singer in the early 1990s to call attention to the synergistic nature of the health and social problems facing the poor and underserved. Syndemics develop under health disparity, caused by poverty, stress, climate, or structural violence and are studied by epidemiologists and medical anthropologists concerned with public health, community health and the effects of social conditions on health. The concept was translated from anthropology to a larger audience in 2017, with the publication of a Series on Syndemics in The Lancet, led by Emily Mendenhall.\nThe syndemic approach departs from the biomedical approach to diseases to diagnostically isolate, study, and treat diseases as distinct entities separate from other diseases and independent of social contexts.",
+      "url": "https://en.wikipedia.org/wiki/Syndemic",
       "fetched": "2026-12-16"
     },
     "Synergetics (Haken)": {
