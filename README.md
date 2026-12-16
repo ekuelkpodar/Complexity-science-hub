@@ -31,7 +31,7 @@ These figures are recomputed from the workbook by `npm run data`; see `data/repo
 | History | `/history` | Track × era timeline with filters over the 233 map contributions |
 | Originators | `/originators` | Attribution notes searchable by concept and by originator |
 | Knowledge Graph | `/graph` | Cytoscape explorer with search, filters, depth, expand, fullscreen and JSON export |
-| Simulation Laboratory | `/simulations` | Game of Life, Lorenz attractor, boids, logistic map, SIR network contagion |
+| Simulation Laboratory | `/simulations` | 20 models: Game of Life, Lorenz attractor, boids, logistic map, SIR network contagion, Kuramoto synchronization, Lotka–Volterra, Schelling segregation, Gray–Scott reaction–diffusion, Ising model, BTW sandpile, Watts–Strogatz and Barabási–Albert networks, Motter–Lai cascading failures, spatial Prisoner's Dilemma, NK landscapes, percolation, threshold adoption, evolving foragers, minority game |
 | Learning Paths | `/learning` | 11 editorial reading orders with progress saved in the browser |
 | Research Resources | `/resources` | Curated outbound links to institutions, archives, tools and datasets |
 | Search | `/search`, Cmd/Ctrl+K | Fuzzy client-side search across every entity type |

@@ -8,7 +8,7 @@ import { plannedSimulations, simulations } from "@/lib/simulations/registry";
 
 export const metadata = pageMetadata({
   title: "Simulation Laboratory",
-  description: "Interactive simulations of complex systems that run in your browser: Conway's Game of Life, the Lorenz attractor, boids flocking, the logistic map and network contagion.",
+  description: `${simulations.length} interactive simulations of complex systems that run in your browser, from cellular automata and chaos to networks, criticality, evolution and agent-based markets.`,
   path: "/simulations",
 });
 
@@ -37,21 +37,23 @@ export default function SimulationsPage() {
           ))}
         </ul>
       </Section>
-      <Section id="planned" title={`Planned (${plannedSimulations.length})`} description="Registered for future implementation. These are not available yet and have no pages." className="mt-12">
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {plannedSimulations.map((s) => (
-            <li key={s.title} className="rounded-lg border border-dashed border-line p-4">
-              <div className="flex items-start justify-between gap-2">
-                <h3 className="font-sans text-sm font-semibold text-ink">{s.title}</h3>
-                <Badge>
-                  <Clock aria-hidden className="size-3" /> Planned
-                </Badge>
-              </div>
-              <p className="mt-1.5 text-sm text-muted">{s.summary}</p>
-            </li>
-          ))}
-        </ul>
-      </Section>
+      {plannedSimulations.length > 0 ? (
+        <Section id="planned" title={`Planned (${plannedSimulations.length})`} description="Registered for future implementation. These are not available yet and have no pages." className="mt-12">
+          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {plannedSimulations.map((s) => (
+              <li key={s.title} className="rounded-lg border border-dashed border-line p-4">
+                <div className="flex items-start justify-between gap-2">
+                  <h3 className="font-sans text-sm font-semibold text-ink">{s.title}</h3>
+                  <Badge>
+                    <Clock aria-hidden className="size-3" /> Planned
+                  </Badge>
+                </div>
+                <p className="mt-1.5 text-sm text-muted">{s.summary}</p>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      ) : null}
     </PageShell>
   );
 }

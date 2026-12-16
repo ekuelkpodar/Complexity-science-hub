@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   conceptById,
@@ -185,10 +187,17 @@ describe("editorial content", () => {
     }
   });
 
-  it("simulations reference only concepts that exist, and planned ones are not listed as implemented", () => {
-    expect(simulations.length).toBe(5);
-    for (const sim of simulations) expect(conceptsByNames(sim.relatedConceptNames).length, sim.title).toBe(sim.relatedConceptNames.length);
-    expect(plannedSimulations.length).toBe(15);
+  it("simulations reference only concepts that exist, every registry entry has a component, and none remain planned", () => {
+    expect(simulations.length).toBe(20);
+    expect(new Set(simulations.map((s) => s.slug)).size).toBe(simulations.length);
+    for (const sim of simulations) {
+      expect(conceptsByNames(sim.relatedConceptNames).length, sim.title).toBe(sim.relatedConceptNames.length);
+      expect(sim.assumptions.length * sim.parameters.length * sim.limitations.length * sim.explanation.length, sim.title).toBeGreaterThan(0);
+    }
+    const host = readFileSync(resolve(__dirname, "../../src/components/simulations/simulation-host.tsx"), "utf8");
+    const hostSlugs = [...host.matchAll(/^\s+"?([a-z-]+)"?: dynamic\(/gm)].map((m) => m[1]);
+    expect(hostSlugs.sort()).toEqual(simulations.map((s) => s.slug).sort());
+    expect(plannedSimulations).toEqual([]);
     expect(plannedSimulations.every((p) => p.status === "planned")).toBe(true);
   });
 

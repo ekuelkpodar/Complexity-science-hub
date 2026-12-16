@@ -24,7 +24,7 @@ There is no runtime server. Everything is prerendered; interactivity runs in the
 
 ## Rendering model
 
-- `next.config.ts` sets `output: "export"` and `trailingSlash: true`. 1,630 pages are generated (889 concepts, 680 people, 31 domains, 11 learning paths, 5 simulations and the section pages).
+- `next.config.ts` sets `output: "export"` and `trailingSlash: true`. 1,645 pages are generated (889 concepts, 680 people, 31 domains, 11 learning paths, 20 simulations and the section pages).
 - Two JSON files are prerendered by route handlers and fetched lazily on the client: `/data/search-index.json` (≈3,060 documents for Fuse.js) and `/data/graph.json` (full graph with provenance).
 - List pages (Concept Atlas, Researchers, History, Originators, Search) are client components fed by server-computed props. Their state lives in URL query parameters, so views are shareable.
 - Heavy widgets load on demand: Cytoscape via dynamic `import()` inside an effect; each simulation via `next/dynamic` with `ssr: false`.
@@ -37,7 +37,7 @@ There is no runtime server. Everything is prerendered; interactivity runs in the
 | Cytoscape.js | Knowledge graph explorer |
 | D3 (`d3-force`) | Homepage decorative network |
 | Recharts | Domain bar chart; population charts in Life and Contagion |
-| Canvas API | All five simulations |
+| Canvas API | All twenty simulations |
 | KaTeX | Equations on simulation pages, rendered at build time |
 | Radix Dialog, CVA, tailwind-merge | shadcn-style UI primitives in `src/components/ui` |
 | Framer Motion | Scroll-in reveal on the homepage (disabled under reduced motion) |

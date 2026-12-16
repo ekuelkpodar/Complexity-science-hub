@@ -179,10 +179,10 @@ export default function HomePage() {
 
         <section aria-labelledby="home-simulations">
           <SectionHeading eyebrow="Laboratory" title="Interactive simulations" href="/simulations" linkLabel="Simulation Laboratory">
-            <span id="home-simulations">Run classic models in the browser and change their parameters to see how collective behaviour depends on simple rules.</span>
+            <span id="home-simulations">Run {simulations.length} classic models in the browser and change their parameters to see how collective behaviour depends on simple rules.</span>
           </SectionHeading>
           <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-            {simulations.map((s) => (
+            {simulations.slice(0, 5).map((s) => (
               <li key={s.slug}>
                 <Link href={`/simulations/${s.slug}`} className="flex h-full flex-col rounded-lg border border-line bg-panel p-4 transition-colors hover:border-accent/60">
                   <FlaskConical aria-hidden className="size-5 text-accent-2" />

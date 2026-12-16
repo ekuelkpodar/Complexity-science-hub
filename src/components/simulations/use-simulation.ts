@@ -109,3 +109,91 @@ export function context2d(canvas: HTMLCanvasElement | null): CanvasRenderingCont
   ctx.setTransform(scale, 0, 0, scale, 0, 0);
   return ctx;
 }
+
+/**
+ * Calls `tick()` at a fixed rate while `running` (at most `maxPerFrame` calls per frame,
+ * so a slow device falls behind rather than freezing).
+ */
+export function useFixedRateLoop(tick: () => void, ratePerSecond: number, running: boolean, maxPerFrame = 4): void {
+  const accumulator = useRef(0);
+  useAnimationLoop((dt) => {
+    accumulator.current += dt;
+    const interval = 1000 / ratePerSecond;
+    let calls = 0;
+    while (accumulator.current >= interval && calls < maxPerFrame) {
+      accumulator.current -= interval;
+      tick();
+      calls++;
+    }
+    if (calls === maxPerFrame) accumulator.current = 0;
+  }, running);
+}
+
+/** Random 31-bit seed for user-requested reshuffles. */
+export const randomSeed = () => (Math.random() * 2 ** 31) | 0;
+
+export type RGB = readonly [number, number, number];
+
+/** "#RRGGBB" → [r, g, b]. */
+export function rgb(hex: string): RGB {
+  const v = parseInt(hex.slice(1), 16);
+  return [(v >> 16) & 255, (v >> 8) & 255, v & 255];
+}
+
+/** Linear blend of two colours, t in [0, 1]. */
+export function mix(a: RGB, b: RGB, t: number): RGB {
+  const u = Math.min(1, Math.max(0, t));
+  return [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u];
+}
+
+/**
+ * Paints a cols × rows cell grid scaled to the whole canvas without smoothing.
+ * `fill` writes RGBA bytes (row-major, alpha is preset to 255). `scratch` caches the
+ * small off-screen canvas between frames.
+ */
+export function paintGrid(
+  ctx: CanvasRenderingContext2D,
+  size: CanvasSize,
+  cols: number,
+  rows: number,
+  scratch: { current: HTMLCanvasElement | null },
+  fill: (data: Uint8ClampedArray) => void,
+): void {
+  let off = scratch.current;
+  if (!off || off.width !== cols || off.height !== rows) {
+    off = document.createElement("canvas");
+    off.width = cols;
+    off.height = rows;
+    scratch.current = off;
+  }
+  const octx = off.getContext("2d");
+  if (!octx) return;
+  const image = octx.createImageData(cols, rows);
+  for (let i = 3; i < image.data.length; i += 4) image.data[i] = 255;
+  fill(image.data);
+  octx.putImageData(image, 0, 0);
+  ctx.imageSmoothingEnabled = false;
+  ctx.drawImage(off, 0, 0, size.width, size.height);
+}
+
+export function setPixel(data: Uint8ClampedArray, i: number, c: RGB): void {
+  data[i * 4] = c[0];
+  data[i * 4 + 1] = c[1];
+  data[i * 4 + 2] = c[2];
+}
+
+/**
+ * Mutable simulation state kept outside React (in a ref) plus a render snapshot.
+ * `get()` lazily creates the state; `publish()` recomputes the snapshot after a change.
+ */
+export function useMutableSim<S, V>(create: () => S, snapshot: (sim: S) => V) {
+  const ref = useRef<S | null>(null);
+  const [view, setView] = useState<V>(() => snapshot(create()));
+  const get = (): S => (ref.current ??= create());
+  const publish = () => setView(snapshot(get()));
+  const replace = (next: S) => {
+    ref.current = next;
+    setView(snapshot(next));
+  };
+  return { get, view, publish, replace };
+}

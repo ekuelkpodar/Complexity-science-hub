@@ -20,6 +20,21 @@ const COMPONENTS: Record<string, ComponentType> = {
   boids: dynamic(() => import("./boids"), { ssr: false, loading: Loading }),
   "logistic-map": dynamic(() => import("./logistic-map"), { ssr: false, loading: Loading }),
   "network-contagion": dynamic(() => import("./network-contagion"), { ssr: false, loading: Loading }),
+  "kuramoto-synchronization": dynamic(() => import("./kuramoto"), { ssr: false, loading: Loading }),
+  "predator-prey": dynamic(() => import("./predator-prey"), { ssr: false, loading: Loading }),
+  "schelling-segregation": dynamic(() => import("./schelling"), { ssr: false, loading: Loading }),
+  "reaction-diffusion": dynamic(() => import("./reaction-diffusion"), { ssr: false, loading: Loading }),
+  "ising-model": dynamic(() => import("./ising"), { ssr: false, loading: Loading }),
+  sandpile: dynamic(() => import("./sandpile"), { ssr: false, loading: Loading }),
+  "watts-strogatz": dynamic(() => import("./watts-strogatz"), { ssr: false, loading: Loading }),
+  "barabasi-albert": dynamic(() => import("./barabasi-albert"), { ssr: false, loading: Loading }),
+  "cascading-failures": dynamic(() => import("./cascading-failures"), { ssr: false, loading: Loading }),
+  "evolutionary-games": dynamic(() => import("./evolutionary-games"), { ssr: false, loading: Loading }),
+  "nk-landscapes": dynamic(() => import("./nk-landscapes"), { ssr: false, loading: Loading }),
+  percolation: dynamic(() => import("./percolation"), { ssr: false, loading: Loading }),
+  "innovation-diffusion": dynamic(() => import("./innovation-diffusion"), { ssr: false, loading: Loading }),
+  "artificial-life": dynamic(() => import("./artificial-life"), { ssr: false, loading: Loading }),
+  "minority-game": dynamic(() => import("./minority-game"), { ssr: false, loading: Loading }),
 };
 
 export const implementedSimulationSlugs = Object.keys(COMPONENTS);
