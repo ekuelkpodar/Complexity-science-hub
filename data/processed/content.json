@@ -295,6 +295,27 @@
         "row": 143
       }
     },
+    "concept-alliances": {
+      "conceptId": "concept-alliances",
+      "summary": "An alliance is a relationship among people, groups or states that have joined together for mutual benefit or to achieve a common purpose, whether or not an explicit agreement has been worked out between them. Its members are called allies, and alliances form in many settings, including politics, the military and business.",
+      "wikipedia": {
+        "title": "Alliance",
+        "url": "https://en.wikipedia.org/wiki/Alliance",
+        "description": "Coalition of individuals to secure common interests",
+        "extract": "An alliance is a relationship among people, groups, or states that have joined together for mutual benefit or to achieve some common purpose, whether an explicit agreement has been worked out among them. Members of an alliance are called allies. Alliances form in many settings, including political alliances, military alliances, and business alliances.",
+        "revisionId": 1380857806,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 310
+      }
+    },
     "concept-allometry": {
       "conceptId": "concept-allometry",
       "summary": "Allometry is the study of how body size relates to shape, anatomy, physiology and behaviour. It was first outlined by Otto Snell in 1892, by D'Arcy Thompson in On Growth and Form in 1917, and by Julian Huxley in 1932.",
@@ -900,6 +921,35 @@
         "row": 50
       }
     },
+    "concept-civil-wars": {
+      "conceptId": "concept-civil-wars",
+      "summary": "A civil war is a war between organised groups within the same state, in which one side may aim to take control of the country or a region, win a region's independence, or change government policies. Most modern civil wars involve intervention by outside powers. They are often sustained, organised, large-scale and high-intensity conflicts, and since the Second World War they have lasted on average just over four years, much longer than in 1900–1944, so that more are ongoing at any one time.",
+      "wikipedia": {
+        "title": "Civil war",
+        "url": "https://en.wikipedia.org/wiki/Civil_war",
+        "description": "War within a country",
+        "extract": "A civil war is a war between organized groups within the same state (or country). The aim of one side may be to take control of the country or a region, to achieve independence for a region, or to change government policies. The term is a calque of Latin bellum civile which was used to refer to the various civil wars of the Roman Republic in the 1st century BC. Civil here means \"of/related to citizens\", a civil war being a war between the citizenry, rather than with an outsider.\nMost modern civil wars involve intervention by outside powers. According to Patrick M. Regan in his book Civil Wars and Foreign Powers (2000) about two thirds of the 138 intrastate conflicts between the end of World War II and 2000 saw international intervention.\nA civil war is often a high-intensity conflict, often involving regular armed forces, that is sustained, organized and large-scale. Civil wars may result in large numbers of casualties and the consumption of significant resources.\nCivil wars since the end of World War II have lasted on average just over four years, a dramatic rise from the one-and-a-half-year average of the 1900–1944 period. While the rate of emergence of new civil wars has been relatively steady since the mid-19th century, the increasing length of those wars has resulted in increasing numbers of wars ongoing at any one time. For example, there were no more than five civil wars underway simultaneously in the first half of the 20th century while there were over 20 concurrent civil wars close to the end of the Cold War. Since 1945, civil wars have resulted in the deaths of over 25 million people, as well as the forced displacement of millions more. Civil wars have further resulted in economic collapse; Somalia, Burma (Myanmar), Uganda and Angola are examples of nations that were considered to have had promising futures before being engulfed in civil wars.",
+        "revisionId": 1386059653,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Civil_Wars",
+        "originalStatus": "disambiguation",
+        "originalResolvedTitle": "Civil War",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Civil_war"
+      },
+      "diagram": null,
+      "people": [
+        "James Fearon",
+        "David Laitin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 312
+      }
+    },
     "concept-clustering-coefficient": {
       "conceptId": "concept-clustering-coefficient",
       "summary": "The clustering coefficient measures how much the nodes of a graph cluster together. In most real networks, especially social ones, nodes form tightly knit groups with a density of ties higher than random linking would give. There is a global version, describing clustering across the whole network, and a local version, describing how embedded a single node is among its neighbours.",
@@ -922,6 +972,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 114
+      }
+    },
+    "concept-coalition-formation": {
+      "conceptId": "concept-coalition-formation",
+      "summary": "A coalition forms when two or more people or groups temporarily work together to achieve a common goal. The term is most often used for a formation of power in political, military or economic settings.",
+      "wikipedia": {
+        "title": "Coalition",
+        "url": "https://en.wikipedia.org/wiki/Coalition",
+        "description": "Group that agrees to work together to achieve a common goal",
+        "extract": "A coalition is formed when two or more people or groups temporarily work together to achieve a common goal. The term is most frequently used to denote a formation of power in political, military, or economic spaces.",
+        "revisionId": 1383301464,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Coalition_Formation",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Coalition"
+      },
+      "diagram": null,
+      "people": [
+        "William Riker"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 311
       }
     },
     "concept-coevolution": {
@@ -1163,6 +1241,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 55
+      }
+    },
+    "concept-complex-interdependence": {
+      "conceptId": "concept-complex-interdependence",
+      "summary": "Complex interdependence is a concept in international relations and international political economy put forward by Robert Keohane and Joseph Nye in the 1970s to describe the emerging global political economy. It holds that relations between states are becoming ever deeper and more complex, and that these webs of economic interdependence undermine state power and raise the influence of transnational non-state actors. It can be examined through both liberal and realist lenses.",
+      "wikipedia": {
+        "title": "Complex interdependence",
+        "url": "https://en.wikipedia.org/wiki/Complex_interdependence",
+        "description": "Concept in international relations",
+        "extract": "Complex interdependence in international relations and international political economy is a concept put forth by Robert Keohane and Joseph Nye in the 1970s to describe the emerging nature of the global political economy. The concept entails that relations between states are becoming increasingly deep and complex. These increasingly complex webs of economic interdependence undermine state power and elevate the influence of transnational non-state actors. These complex relationships can be explored through both the liberalism and realism lenses and can later explain the debate of power from complex interdependence.",
+        "revisionId": 1387204747,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Robert Keohane",
+        "Joseph Nye"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 315
       }
     },
     "concept-complex-networks": {
@@ -3689,6 +3791,29 @@
         "row": 292
       }
     },
+    "concept-institutional-analysis-and-development-framework": {
+      "conceptId": "concept-institutional-analysis-and-development-framework",
+      "summary": "The Institutional Analysis and Development framework is a theoretical framework for investigating how people — \"actors\" — interact with common-pool resources: goods that are rivalrous, since one person's use reduces what others can use, and non-excludable, since it is impractical to keep people out, such as forests or pastures. It was developed by Elinor Ostrom, who studied which institutional structures helped such actors use their resources sustainably.",
+      "wikipedia": {
+        "title": "Institutional analysis and development framework",
+        "url": "https://en.wikipedia.org/wiki/Institutional_analysis_and_development_framework",
+        "description": "Systematic method in policy analysis",
+        "extract": "The Institutional Analysis and Development framework (IAD) is a theoretical framework for investigating how people (\"actors\") interact with common-pool resources (CPRs). CPRs are economic goods which are rivalrous (i.e. one person's use reduces the ability of others to use) and non-excludable (i.e. it'is impractical to prevent people accessing it) - examples include forests as a source of timber, or fields as a source of pasture.\nIt was developed by Elinor Ostrom, an American political scientist and the first woman to receive the Nobel Memorial Prize in Economic Sciences in 2009. Ostrom researched which institutional structures supported CPR actors to sustainably use their resources, balancing individuals' use with the interests of a wider public. Under rational choice assumptions, the IAD was devised in an attempt to explain and predict outcomes by formally exploring and documenting governance structures, actors' positions, and informal and formal rules. Thus, the IAD is a systematic method to document policy analysis functions similar to analytic technique commonly used in physical and social sciences to understand how institutions operate and change over time.",
+        "revisionId": 1378773830,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "Elinor Ostrom"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 317
+      }
+    },
     "concept-institutions": {
       "conceptId": "concept-institutions",
       "summary": "An institution is a humanly devised structure of rules and norms that shapes and constrains social behaviour, with some persistence and continuity; laws, rules, social conventions and norms are all examples, varying in formality. Institutions embody much of a society's knowledge of how to do things and are a principal object of study in political science, anthropology, economics and sociology. Broad primary institutions, such as the family or money, encompass sets of related institutions.",
@@ -5515,6 +5640,32 @@
         "row": 73
       }
     },
+    "concept-political-networks": {
+      "conceptId": "concept-political-networks",
+      "summary": "Policy network analysis is a field of political science research that studies the links and interdependence between parts of government and other actors in society, in order to understand how policy is made and what public policy outcomes result.",
+      "wikipedia": {
+        "title": "Policy network analysis",
+        "url": "https://en.wikipedia.org/wiki/Policy_network_analysis",
+        "description": "Research method in political science",
+        "extract": "Policy network analysis is a field of research in political science focusing on the links and interdependence between government's sections and other societal actors, aiming to understand the policy-making process and public policy outcomes.",
+        "revisionId": 1382356906,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Political_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Policy_network_analysis"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 308
+      }
+    },
     "concept-population-dynamics": {
       "conceptId": "concept-population-dynamics",
       "summary": "Population dynamics is the mathematics used to model and study the size and age composition of populations as dynamical systems. A branch of mathematical biology, it uses techniques such as differential equations, and is closely related to other fields of mathematical biology such as epidemiology; it also uses techniques from evolutionary game theory.",
@@ -5566,6 +5717,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 244
+      }
+    },
+    "concept-power-structures": {
+      "conceptId": "concept-power-structures",
+      "summary": "Elite theory is a theory of the state that seeks to describe and explain power relations in society. In its contemporary form it holds that power in large societies, especially nation-states, is concentrated in relatively small elites, flows mainly from the top down, and that elites' characteristics and actions are crucial to major political and social outcomes. Elites exert this power through positions in corporations, policymaking networks, foundations, think tanks and universities; the theory opposes pluralism.",
+      "wikipedia": {
+        "title": "Elite theory",
+        "url": "https://en.wikipedia.org/wiki/Elite_theory",
+        "description": "Theory of the state",
+        "extract": "In philosophy, political science and sociology, elite theory is a theory of the state that seeks to describe and explain power relations in society. In its contemporary form in the 21st century, elite theory posits that power in larger societies, especially nation-states, is concentrated at the top in relatively small elites; that power \"flows predominantly in a top-down direction from elites to non-elites\"; and that \"the characteristics and actions of elites are crucial determinants of major political and social outcomes\".\nThe concept of the \"elite\" in this context goes beyond politicians or other leaders who wield the formal power of the state. Through positions in corporations, influence over policymaking networks, control over the financial support of foundations, and positions with think tanks, universities, or other policy-discussion groups, members of the elite exert significant power over corporate, government, and societal decisions. The basic characteristics of this theory are that power is concentrated, the elites are unified, the non-elites are diverse and powerless, elites' interests are unified due to common backgrounds and positions, and the defining characteristic of power is institutional position. Elite theory opposes pluralism, a tradition that emphasizes how multiple major social groups and interests contribute to representative political outcomes that reflect the collective needs of society.\nEven when entire groups are ostensibly completely excluded from the state's traditional networks of power (on the basis of criteria such as gender, nobility, race, religion or poverty), elite theory recognizes that \"counter-elites\" frequently develop within such excluded groups. Negotiations between such disenfranchised groups and the state can be analyzed as negotiations between elites and counter-elites. A major problem, in turn, is the ability of elites to co-opt counter-elites.\nDemocratic systems function on the premise that voting behaviour has a direct and noticeable effect on policy outcomes, and that these outcomes are preferred by the largest portion of voters. However, a study in 2014 correlated preferences of voters in the United States to policy outcomes and found that the statistical correlation between the two is heavily dependent on the income brackets of the voting groups. At the lowest income bracket sampled, the correlation coefficient reached zero, whereas the highest income bracket returned a correlation above 0.6. The conclusion was that there is a strong, linear correlation between the income of United States voters and how often their policy preferences become reality. The causation for this correlation has not yet been proven in subsequent studies, but it is an area ripe for further research.",
+        "revisionId": 1391634958,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Power_Structures",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Elite_theory"
+      },
+      "diagram": "hierarchy",
+      "people": [
+        "C. Wright Mills"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 309
       }
     },
     "concept-predictive-models": {
@@ -5711,6 +5890,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 232
+      }
+    },
+    "concept-punctuated-equilibrium-in-policy": {
+      "conceptId": "concept-punctuated-equilibrium-in-policy",
+      "summary": "Punctuated equilibrium in social theory is a framework for understanding change in complex social systems, applied to the evolution of policy and of conflicts. It holds that most social systems remain in long periods of stasis that may be punctuated by sudden shifts leading to radical change. The theory was largely inspired by the punctuated equilibrium theory of the palaeontologists Niles Eldredge and Stephen Jay Gould.",
+      "wikipedia": {
+        "title": "Punctuated equilibrium in social theory",
+        "url": "https://en.wikipedia.org/wiki/Punctuated_equilibrium_in_social_theory",
+        "description": "Conceptual framework for understanding the process of change in complex social systems",
+        "extract": "Punctuated equilibrium in social theory is a conceptual framework for understanding the process of change in complex social systems. The approach studies the evolution of policy change, including the evolution of conflicts. The theory posits that most social systems exist in an extended period of stasis, which may be punctuated by sudden shifts leading to radical change. The theory was largely inspired by the evolutionary biology theory of punctuated equilibrium developed by paleontologists Niles Eldredge and Stephen Jay Gould.",
+        "revisionId": 1345737410,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "tipping-point",
+      "people": [
+        "Frank Baumgartner",
+        "Bryan Jones"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 314
       }
     },
     "concept-quorum-sensing": {
@@ -6068,6 +6271,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 191
+      }
+    },
+    "concept-security-dilemma": {
+      "conceptId": "concept-security-dilemma",
+      "summary": "In international relations, the security dilemma, or spiral model, arises when one state's efforts to increase its security, such as building up its military, make other states fear for their own security because they cannot tell whether the build-up is meant for offence. Security-increasing measures can thus lead to tension, escalation or conflict that no party truly wants — a political instance of the prisoner's dilemma.",
+      "wikipedia": {
+        "title": "Security dilemma",
+        "url": "https://en.wikipedia.org/wiki/Security_dilemma",
+        "description": "Unwanted escalation of interstate tensions",
+        "extract": "In international relations, the security dilemma, also referred to as the spiral model, is when the increase in one state's security (such as increasing its military strength) leads other states to fear for their own security (because they do not know whether or not the security-increasing state intends to use its growing military for offensive purposes). Consequently, security-increasing measures can lead to tensions, escalation or conflict with one or more other parties, producing an outcome which no party truly desires; a political instance of the prisoner's dilemma.\nThe security dilemma is particularly intense in situations when (1) it is hard to distinguish offensive weapons from defensive weapons, and (2) offense has the advantage in any conflict over defense. Military technology and geography strongly affect the offense-defense balance.\nThe term was coined by the German scholar John H. Herz in a 1950 study. At the same time British historian Herbert Butterfield described the same situation in his History and Human Relations, but referred to it as the \"absolute predicament and irreducible dilemma\". The security dilemma is a key concept in international relations theory, in particular among realist scholars to explain how security-seeking states can end up in conflict.",
+        "revisionId": 1390458939,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "John Herz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 313
       }
     },
     "concept-self-organization": {
@@ -6647,6 +6873,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 8
+      }
+    },
+    "concept-statistics-of-deadly-quarrels": {
+      "conceptId": "concept-statistics-of-deadly-quarrels",
+      "summary": "Statistics of Deadly Quarrels is a 1960 book by the English mathematician and physicist Lewis Fry Richardson (1881–1953), published after his death. It is a mathematical and social-science study of the origins of war, a subject that informed much of Richardson's research. Reviews were mixed, but the overall critical consensus is that its work was an important pioneering endeavour.",
+      "wikipedia": {
+        "title": "Statistics of Deadly Quarrels",
+        "url": "https://en.wikipedia.org/wiki/Statistics_of_Deadly_Quarrels",
+        "description": "1960 book by Lewis Fry Richardson",
+        "extract": "Statistics of Deadly Quarrels is a 1960 book by English mathematician and physicist Lewis Fry Richardson (1881–1953) published posthumously by Boxwood Press. The book is a mathematical and social science study on the origins of war; topics that informed much of Richardson's research throughout his life.\nThe book received mixed reviews in academia, with overall critical consensus that the works therein are important pioneering endeavors.",
+        "revisionId": 1384486710,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": null,
+        "originalStatus": "none",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Statistics_of_Deadly_Quarrels"
+      },
+      "diagram": "power-law",
+      "people": [
+        "Lewis Fry Richardson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 316
       }
     },
     "concept-stochastic-resonance": {
@@ -8174,6 +8428,20 @@
         "row": 311
       }
     },
+    "Bryan Jones": {
+      "name": "Bryan Jones",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Bryan D. Jones",
+        "url": "https://en.wikipedia.org/wiki/Bryan_D._Jones",
+        "description": "American political scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 352
+      }
+    },
     "Béla Bollobás": {
       "name": "Béla Bollobás",
       "researcherId": null,
@@ -8214,6 +8482,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 173
+      }
+    },
+    "C. Wright Mills": {
+      "name": "C. Wright Mills",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "C. Wright Mills",
+        "url": "https://en.wikipedia.org/wiki/C._Wright_Mills",
+        "description": "American sociologist (1916–1962)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 340
+      }
+    },
+    "Carl Folke": {
+      "name": "Carl Folke",
+      "researcherId": "person-carl-folke",
+      "wikipedia": {
+        "title": "Carl Folke",
+        "url": "https://en.wikipedia.org/wiki/Carl_Folke",
+        "description": "Swedish environmental scientist (born 1955)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 344
       }
     },
     "Carl Hewitt": {
@@ -8326,6 +8622,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 190
+      }
+    },
+    "Charles Tiebout": {
+      "name": "Charles Tiebout",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Charles Tiebout",
+        "url": "https://en.wikipedia.org/wiki/Charles_Tiebout",
+        "description": "American economist and geographer"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 343
       }
     },
     "Charles Tilly": {
@@ -8648,6 +8958,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 165
+      }
+    },
+    "David Laitin": {
+      "name": "David Laitin",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "David D. Laitin",
+        "url": "https://en.wikipedia.org/wiki/David_D._Laitin",
+        "description": "American political scientist (1945-)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 347
       }
     },
     "David Lazer": {
@@ -8984,6 +9308,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 306
+      }
+    },
+    "Frank Baumgartner": {
+      "name": "Frank Baumgartner",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Frank Baumgartner",
+        "url": "https://en.wikipedia.org/wiki/Frank_Baumgartner",
+        "description": "American political scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 351
       }
     },
     "Frank Harary": {
@@ -9812,6 +10150,20 @@
         "row": 16
       }
     },
+    "James Fearon": {
+      "name": "James Fearon",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "James Fearon",
+        "url": "https://en.wikipedia.org/wiki/James_Fearon",
+        "description": "American political scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 346
+      }
+    },
     "James Fowler": {
       "name": "James Fowler",
       "researcherId": "person-james-fowler",
@@ -9966,6 +10318,20 @@
         "row": 336
       }
     },
+    "John Herz": {
+      "name": "John Herz",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "John H. Herz",
+        "url": "https://en.wikipedia.org/wiki/John_H._Herz",
+        "description": "American legal academic (1908–2005)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 350
+      }
+    },
     "John Holland": {
       "name": "John Holland",
       "researcherId": "person-john-holland",
@@ -10022,6 +10388,20 @@
         "row": 221
       }
     },
+    "John Urry": {
+      "name": "John Urry",
+      "researcherId": "person-john-urry",
+      "wikipedia": {
+        "title": "John Urry (sociologist)",
+        "url": "https://en.wikipedia.org/wiki/John_Urry_(sociologist)",
+        "description": "British sociologist (1946–2016)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 349
+      }
+    },
     "John von Neumann": {
       "name": "John von Neumann",
       "researcherId": "person-john-von-neumann",
@@ -10048,6 +10428,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 146
+      }
+    },
+    "Joseph Nye": {
+      "name": "Joseph Nye",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Joseph Nye",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Nye",
+        "description": "American political scientist (1937–2025)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 354
       }
     },
     "Joseph Schumpeter": {
@@ -10372,6 +10766,20 @@
         "row": 75
       }
     },
+    "Lewis Fry Richardson": {
+      "name": "Lewis Fry Richardson",
+      "researcherId": "person-lewis-fry-richardson",
+      "wikipedia": {
+        "title": "Lewis Fry Richardson",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Fry_Richardson",
+        "description": "English meteorologist and mathematician (1881–1953)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 345
+      }
+    },
     "Lewis Wolpert": {
       "name": "Lewis Wolpert",
       "researcherId": "person-lewis-wolpert",
@@ -10510,6 +10918,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 33
+      }
+    },
+    "Manuel Castells": {
+      "name": "Manuel Castells",
+      "researcherId": "person-manuel-castells",
+      "wikipedia": {
+        "title": "Manuel Castells",
+        "url": "https://en.wikipedia.org/wiki/Manuel_Castells",
+        "description": "Spanish sociologist and politician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 348
       }
     },
     "Marc Barthelemy": {
@@ -11436,6 +11858,20 @@
         "row": 288
       }
     },
+    "Robert Keohane": {
+      "name": "Robert Keohane",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Robert Keohane",
+        "url": "https://en.wikipedia.org/wiki/Robert_Keohane",
+        "description": "American academic"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 353
+      }
+    },
     "Robert May": {
       "name": "Robert May",
       "researcherId": "person-robert-may",
@@ -12150,6 +12586,20 @@
         "row": 147
       }
     },
+    "Vincent Ostrom": {
+      "name": "Vincent Ostrom",
+      "researcherId": "person-vincent-ostrom",
+      "wikipedia": {
+        "title": "Vincent Ostrom",
+        "url": "https://en.wikipedia.org/wiki/Vincent_Ostrom",
+        "description": "American academic, educator and political scientist (1919–2012)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 342
+      }
+    },
     "Vito Volterra": {
       "name": "Vito Volterra",
       "researcherId": "person-vito-volterra",
@@ -12316,6 +12766,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 126
+      }
+    },
+    "William Riker": {
+      "name": "William Riker",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "William H. Riker",
+        "url": "https://en.wikipedia.org/wiki/William_H._Riker",
+        "description": "American political scientist (1920–1993)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 341
       }
     },
     "William T. Powers": {

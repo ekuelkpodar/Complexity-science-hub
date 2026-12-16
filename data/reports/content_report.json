@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 306,
+  "conceptsWithContent": 316,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -64,6 +64,20 @@
       "originalStatus": "ok",
       "originalResolvedTitle": "Cascading Failures",
       "correctedUrl": "https://en.wikipedia.org/wiki/Cascading_failure"
+    },
+    {
+      "concept": "Civil Wars",
+      "originalUrl": "https://en.wikipedia.org/wiki/Civil_Wars",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Civil War",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Civil_war"
+    },
+    {
+      "concept": "Coalition Formation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Coalition_Formation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Coalition"
     },
     {
       "concept": "Cognitive Complexity",
@@ -528,11 +542,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Kuramoto_model"
     },
     {
+      "concept": "Political Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Political_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Policy_network_analysis"
+    },
+    {
       "concept": "Population Dynamics",
       "originalUrl": "https://en.wikipedia.org/wiki/Population_Dynamics",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Population_dynamics"
+    },
+    {
+      "concept": "Power Structures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Power_Structures",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Elite_theory"
     },
     {
       "concept": "Probabilistic Automata",
@@ -605,6 +633,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Forecasting_complexity"
     },
     {
+      "concept": "Statistics of Deadly Quarrels",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Statistics_of_Deadly_Quarrels"
+    },
+    {
       "concept": "Strange Attractors",
       "originalUrl": "https://en.wikipedia.org/wiki/Strange_Attractors",
       "originalStatus": "ok",
@@ -654,7 +689,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Distribution_of_wealth"
     }
   ],
-  "peopleWithLinks": 338,
+  "peopleWithLinks": 353,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -708,7 +743,7 @@
       "domain": "Political Complexity",
       "order": 9,
       "concepts": 22,
-      "withContent": 1
+      "withContent": 11
     },
     {
       "domain": "Collective Intelligence",
