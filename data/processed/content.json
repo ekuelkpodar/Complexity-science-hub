@@ -77,6 +77,37 @@
         "row": 19
       }
     },
+    "concept-agent-based-modeling": {
+      "conceptId": "concept-agent-based-modeling",
+      "summary": "An agent-based model is a computational model that simulates the actions and interactions of autonomous agents — individuals or collective entities such as organisations — to understand how a system behaves and what governs its outcomes. It draws on game theory, complex systems, emergence, computational sociology, multi-agent systems and evolutionary programming, and uses Monte Carlo methods to deal with randomness. In ecology such models are called individual-based models.",
+      "wikipedia": {
+        "title": "Agent-based model",
+        "url": "https://en.wikipedia.org/wiki/Agent-based_model",
+        "description": "Type of computational models",
+        "extract": "An agent-based model (ABM) is a computational model for simulating the actions and interactions of an autonomous agent (both individual or collective entities such as organizations or groups) to understand the behavior of a system and what governs its outcomes. It combines elements of game theory, complex systems, emergence, computational sociology, multi-agent systems, and evolutionary programming. Monte Carlo methods are used to understand the stochasticity of these models. Particularly within ecology, an ABM is also called an individual-based model (IBM). A review of literature on individual-based models, agent-based models, and multiagent systems shows that ABMs are used in many scientific domains including biology, ecology, and social science. Agent-based modeling is related to, but distinct from, the concept of a multi-agent system.\nAn agent-based model is a type of microscale model that simulates the simultaneous operations and interactions of multiple agents in an attempt to re-create and predict the appearance of complex phenomena. The process is one of emergence, which some express as \"the whole is greater than the sum of its parts\". In other words, higher-level system properties emerge from the interactions of lower-level subsystems. Or, macro-scale state changes emerge from micro-scale agent behaviors. Or, simple behaviors (meaning rules followed by agents) generate complex behaviors (meaning state changes at the whole system level).\nAn individual agent is typically characterized as boundedly rational, presumed to be acting in what it perceives as its their own interests, such as reproduction, economic benefit, or social status, using heuristics or simple decision-making rules. An ABM agent may experience \"learning\", adaptation, and reproduction.\nAn agent-based model is usually composed of (1) numerous agents specified at various scales (typically referred to as agent-granularity), (2) decision-making heuristics, (3) learning rules or adaptive processes,(4) an interaction topology, and (5) an environment. An ABM is typically implemented as a computer simulation, either as custom software or using an ABM toolkit. This software can be then used to test how changes in individual behavior will affect the system's overall behavior.",
+        "revisionId": 1384575998,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Agent-Based_Modeling",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_model"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "Thomas Schelling",
+        "Craig Reynolds",
+        "Joshua Epstein",
+        "Robert Axtell"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 166
+      }
+    },
     "concept-algorithmic-complexity": {
       "conceptId": "concept-algorithmic-complexity",
       "summary": "The algorithmic (Kolmogorov) complexity of an object, such as a string of text, is the length of the shortest computer program that produces it as output. It measures how much information is needed to specify the object and is also called Solomonoff–Kolmogorov–Chaitin complexity, program-size complexity or algorithmic entropy. A central result is that it cannot in general be computed: no program can certify large lower bounds on it, an impossibility result akin to Gödel's incompleteness theorem and Turing's halting problem.",
@@ -130,6 +161,52 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 143
+      }
+    },
+    "concept-ant-colony-optimization": {
+      "conceptId": "concept-ant-colony-optimization",
+      "summary": "Ant colony optimisation is a probabilistic technique for problems that reduce to finding good paths through graphs. Artificial ants, inspired by real ants that lay pheromone trails to guide one another, record their positions and the quality of their solutions so that later ants find better ones. Combined with local search, it is used for tasks such as vehicle routing and internet routing.",
+      "wikipedia": {
+        "title": "Ant colony optimization algorithms",
+        "url": "https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms",
+        "description": "Optimization algorithm",
+        "extract": "In computer science and operations research, the ant colony optimization algorithm (ACO) is a probabilistic technique for solving computational problems that can be reduced to finding good paths through graphs. Artificial ants represent multi-agent methods inspired by the behavior of real ants. The pheromone-based communication of biological ants is often the predominant paradigm used. Combinations of artificial ants and local search algorithms have become a preferred method for numerous optimization tasks involving some sort of graph, e.g., vehicle routing and internet routing.\nAs an example, ant colony optimization is a class of optimization algorithms modeled on the actions of an ant colony. Artificial 'ants' (e.g. simulation agents) locate optimal solutions by moving through a parameter space representing all possible solutions. Real ants lay down pheromones to direct each other to resources while exploring their environment. The simulated 'ants' similarly, record their positions and the quality of their solutions so that in later simulation iterations more ants locate better solutions. One variation on this approach is the bees algorithm, which is more analogous to the foraging patterns of the honey bee, another social insect.\nThis algorithm is a member of the ant colony algorithms family, in swarm intelligence methods, and it constitutes some metaheuristic optimizations. Initially proposed by Marco Dorigo in 1992 in his PhD thesis, the first algorithm was aiming to search for an optimal path in a graph, based on the behavior of ants seeking a path between their colony and a source of food. The original idea has since diversified to solve a wider class of numerical problems, and as a result, several problems have emerged, drawing on various aspects of the behavior of ants. From a broader perspective, ACO performs a model-based search and shares some similarities with estimation of distribution algorithms.",
+        "revisionId": 1388182805,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Marco Dorigo"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 199
+      }
+    },
+    "concept-artificial-life": {
+      "conceptId": "concept-artificial-life",
+      "summary": "Artificial life (ALife) studies systems related to natural life, its processes and its evolution, using computer simulations, robotics and biochemistry. The field was named by the computer scientist Christopher Langton in 1986, and he organised its first conference, at Los Alamos, in 1987. Its three main kinds are soft (software), hard (hardware) and wet (biochemistry) artificial life.",
+      "wikipedia": {
+        "title": "Artificial life",
+        "url": "https://en.wikipedia.org/wiki/Artificial_life",
+        "description": "Field of study",
+        "extract": "Artificial life, also referred to as ALife, is a field of study wherein researchers examine systems related to natural life, its processes, and its evolution, through the use of simulations with computer models, robotics, and biochemistry. The discipline was named by Christopher Langton, an American computer scientist, in 1986. In 1987, Langton organized the first conference on the field, in Los Alamos, New Mexico. There are three main kinds of artificial life, named for their approaches: soft, from software; hard, from hardware; and wet, from biochemistry. Artificial life researchers study traditional biology by trying to replicate aspects of biological phenomena.",
+        "revisionId": 1389991410,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Christopher Langton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 175
       }
     },
     "concept-assortativity": {
@@ -206,6 +283,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 17
+      }
+    },
+    "concept-avida": {
+      "conceptId": "concept-avida",
+      "summary": "Avida is an artificial life software platform for studying the evolutionary biology of self-replicating, evolving computer programs (digital organisms). The first version was designed in 1993 by Charles Ofria, Chris Adami and C. Titus Brown at Caltech, inspired by Tierra, and it is developed by Ofria's Digital Evolution Lab at Michigan State University.",
+      "wikipedia": {
+        "title": "Avida (software)",
+        "url": "https://en.wikipedia.org/wiki/Avida_(software)",
+        "description": "Artificial life software platform",
+        "extract": "Avida is an artificial life software platform to study the evolutionary biology of self-replicating and evolving computer programs (digital organisms). Avida is under active development by Charles Ofria's Digital Evolution Lab at Michigan State University; the first version of Avida was designed in 1993 by Ofria, Chris Adami and C. Titus Brown at Caltech, and has been fully reengineered by Ofria on multiple occasions since then. The software was originally inspired by the Tierra system.",
+        "revisionId": 1388533917,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Charles Ofria",
+        "Christoph Adami"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 194
       }
     },
     "concept-barabasi-albert-model": {
@@ -324,6 +425,29 @@
         "row": 128
       }
     },
+    "concept-boids": {
+      "conceptId": "concept-boids",
+      "summary": "Boids is an artificial life algorithm developed by Craig Reynolds in 1986 that simulates the flocking of birds and similar group motion; his paper was published at SIGGRAPH in 1987. The name is short for \"bird-oid object\". Many variations of the model have been developed since.",
+      "wikipedia": {
+        "title": "Boids",
+        "url": "https://en.wikipedia.org/wiki/Boids",
+        "description": "Artificial life algorithm",
+        "extract": "Boids is an artificial life algorithm, developed by Craig Reynolds in 1986, which simulates the flocking behaviour of birds, and related group motion. His paper on this topic was published in 1987 in the proceedings of the ACM SIGGRAPH conference. The name \"boid\" corresponds to a shortened version of \"bird-oid object\", which refers to a bird-like object, as well as referencing the stereotypical New York pronunciation of 'bird' as /ˈbəɪd/. Reynolds' boid model is one example of a larger general concept, for which many other variations have been developed since. The closely related work of Ichiro Aoki is noteworthy because it was published in 1982 – five years before Reynolds' boids paper.",
+        "revisionId": 1382465991,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Craig Reynolds"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 190
+      }
+    },
     "concept-butterfly-effect": {
       "conceptId": "concept-butterfly-effect",
       "summary": "The butterfly effect is the sensitive dependence on initial conditions in chaos theory: a small change in one state of a deterministic nonlinear system can lead to large differences in a later state. The term is associated with Edward Lorenz, who discovered the effect when runs of his weather model diverged after initial data had been rounded slightly, and who used the image of a distant butterfly influencing a tornado weeks later.",
@@ -374,6 +498,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 106
+      }
+    },
+    "concept-cellular-automata": {
+      "conceptId": "concept-cellular-automata",
+      "summary": "A cellular automaton is a discrete model of computation: a regular grid of cells, each in one of a finite number of states such as on or off. Each cell has a defined neighbourhood, and at each step every cell's new state is set by a fixed rule from its current state and those of its neighbours. Cellular automata are applied in physics, theoretical biology and microstructure modelling.",
+      "wikipedia": {
+        "title": "Cellular automaton",
+        "url": "https://en.wikipedia.org/wiki/Cellular_automaton",
+        "description": "Discrete model of computation",
+        "extract": "A cellular automaton (pl. cellular automata, abbrev. CA) is a discrete model of computation studied in automata theory. Cellular automata are also called cellular spaces, tessellation automata, homogeneous structures, cellular structures, tessellation structures, and iterative arrays. Cellular automata have found application in various areas, including physics, theoretical biology, and microstructure modeling.\nA cellular automaton consists of a regular grid of cells, each in one of a finite number of states, such as on and off (in contrast to a coupled map lattice). The grid can be in any finite number of dimensions. For each cell, a set of cells called its neighborhood is defined relative to the specified cell. An initial state (time t = 0) is selected by assigning a state for each cell. A new generation is created (advancing t by 1), according to some fixed rule (generally, a mathematical function) that determines the new state of each cell in terms of the current state of the cell and the states of the cells in its neighborhood. Typically, the rule for updating the state of cells is the same for each cell and does not change over time, and is applied to the whole grid simultaneously, though exceptions are known, such as the stochastic cellular automaton and asynchronous cellular automaton.\nThe concept was originally conceived in the 1940s by Stanislaw Ulam and John von Neumann while they were contemporaries at Los Alamos National Laboratory. While studied by some throughout the 1950s and 1960s, it was not until the 1970s and Conway's Game of Life, a two-dimensional cellular automaton, that interest in the subject expanded beyond academia. In the 1980s, Stephen Wolfram engaged in a systematic study of one-dimensional cellular automata, or what he calls elementary cellular automata; his research assistant Matthew Cook showed that one of these rules is Turing-complete.\nThe primary classifications of cellular automata, as outlined by Wolfram, are numbered one to four. They are, in order, automata in which patterns generally stabilize into homogeneity, automata in which patterns evolve into mostly stable or oscillating structures, automata in which patterns evolve in a seemingly chaotic fashion, and automata in which patterns become extremely complex and may last for a long time, with stable local structures. This last class is thought to be computationally universal, or capable of simulating a Turing machine. Special types of cellular automata are reversible, where only a single configuration leads directly to a subsequent one, and totalistic, in which the future value of individual cells only depends on the total value of a group of neighboring cells. Cellular automata can simulate a variety of real-world systems, including biological and chemical ones.",
+        "revisionId": 1386201381,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [
+        "John von Neumann",
+        "Stanislaw Ulam",
+        "Stephen Wolfram"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 171
       }
     },
     "concept-centrality": {
@@ -659,6 +808,32 @@
         "row": 98
       }
     },
+    "concept-complex-systems-simulation": {
+      "conceptId": "concept-complex-systems-simulation",
+      "summary": "Computer simulation runs a mathematical model on a computer to represent the behaviour or outcome of a real-world or physical system. It is used to explore systems too complex for analytical solutions, in physics, climatology, chemistry, biology and manufacturing as well as economics, social science, health care and engineering, and a model's reliability can be judged by comparing its results with the real outcomes it aims to predict.",
+      "wikipedia": {
+        "title": "Computer simulation",
+        "url": "https://en.wikipedia.org/wiki/Computer_simulation",
+        "description": "Process of mathematical modelling, performed on a computer",
+        "extract": "Computer simulation is the running of a mathematical model on a computer, the model being designed to represent the behaviour of, or the outcome of, a real-world or physical system. The reliability of some mathematical models can be determined by comparing their results to the real-world outcomes they aim to predict. Computer simulations have become a useful tool for the mathematical modeling of many natural systems in physics (computational physics), astrophysics, climatology, chemistry, biology and manufacturing, as well as human systems in economics, psychology, social science, health care and engineering. Simulation of a system is represented as the running of the system's model. It can be used to explore and gain new insights into new technology and to estimate the performance of systems too complex for analytical solutions.\nComputer simulations are realized by running computer programs that can be either small, running almost instantly on small devices, or large-scale programs that run for hours or days on network-based groups of computers. The scale of events being simulated by computer simulations has far exceeded anything possible (or perhaps even imaginable) using traditional paper-and-pencil mathematical modeling. In 1997, a desert-battle simulation of one force invading another involved the modeling of 66,239 tanks, trucks and other vehicles on simulated terrain around Kuwait, using multiple supercomputers in the DoD High Performance Computer Modernization Program. Other examples include a 1-billion-atom model of material deformation; a 2.64-million-atom model of the complex protein-producing organelle of all living organisms, the ribosome, in 2005; a complete simulation of the life cycle of Mycoplasma genitalium in 2012; and the Blue Brain project at EPFL (Switzerland), begun in May 2005 to create the first computer simulation of the entire human brain, right down to the molecular level.\nBecause of the computational cost of simulation, computer experiments are used to perform inference such as uncertainty quantification.",
+        "revisionId": 1384174893,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Complex_Systems_Simulation",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Computer_simulation"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 182
+      }
+    },
     "concept-complexity-measures": {
       "conceptId": "concept-complexity-measures",
       "summary": "Complexity describes systems or models whose components interact in many ways and follow local rules, producing non-linearity, randomness, collective dynamics, hierarchy and emergence. An intuitive criterion is that a system is more complex the more parts can be distinguished and the more connections exist between them. There is no single scientific definition, so many different measures and approaches to characterising complexity are in use.",
@@ -826,6 +1001,32 @@
         "row": 107
       }
     },
+    "concept-continuous-automata": {
+      "conceptId": "concept-continuous-automata",
+      "summary": "A continuous automaton is a cellular automaton extended so that a cell's state can take continuous values, for example any real number between 0 and 1, rather than a few discrete values, while the cells themselves remain discrete. Such automata can model some physical processes, such as diffusion, more closely — for instance with a rule that averages the values of neighbouring cells.",
+      "wikipedia": {
+        "title": "Continuous automaton",
+        "url": "https://en.wikipedia.org/wiki/Continuous_automaton",
+        "description": null,
+        "extract": "A continuous automaton can be described as a cellular automaton extended so that the valid states a cell can take are not just discrete (for example, the states consist of integers between 0 and 3), but continuous, for example, the real number range [0,1]. The cells however remain discretely separated from each other. One example is called computational verb cellular network (CVCN), of which the states of cells are in the region of [0,1].\nSuch automata can be used to model certain physical reactions more closely, such as diffusion. One such diffusion model could conceivably consist of a transition function based on the average values of the neighbourhood of the cell. Many implementations of Finite Element Analysis can be thought of as continuous automata, though this degree of abstraction away from the physics of the problem is probably inappropriate.\nContinuous spatial automata resemble continuous automata in having continuous values, but they also have a continuous set of locations rather than restricting the values to a discrete grid of cells.",
+        "revisionId": 1251833182,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Continuous_Automata",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Continuous_automaton"
+      },
+      "diagram": "cellular-automaton",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 174
+      }
+    },
     "concept-controllability": {
       "conceptId": "concept-controllability",
       "summary": "Controllability is the property of a control system that some choice of input can drive it from one state to another — roughly, the ability to steer the system through its configuration space. It underlies problems such as stabilising unstable systems by feedback, tracking and optimal control. Controllability and observability are dual notions: the first is about setting the state through the input, the second about knowing the state from the output.",
@@ -847,6 +1048,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 109
+      }
+    },
+    "concept-conways-game-of-life": {
+      "conceptId": "concept-conways-game-of-life",
+      "summary": "The Game of Life is a cellular automaton devised by the mathematician John Horton Conway in 1970. It is a zero-player game: once an initial configuration of live and dead cells is set on an infinite square grid, its evolution through discrete generations is fixed by simple rules, with no further input and no win condition.",
+      "wikipedia": {
+        "title": "Conway's Game of Life",
+        "url": "https://en.wikipedia.org/wiki/Conway's_Game_of_Life",
+        "description": "Two-dimensional cellular automaton",
+        "extract": "The Game of Life, also known as Conway's Game of Life (sometimes abbreviated as CGoL) or simply Life, is a cellular automaton devised by the British mathematician John Horton Conway in 1970. It is a zero-player game, meaning that its evolution is determined by its initial state, requiring no further input. One interacts with the Game of Life by creating an initial configuration and observing how it evolves in discrete time steps called generations. There is no limit to the number of generations (computational resources permitting) nor is there a win condition.\nThe Game of Life is played on an infinite square grid, with each cell being in one of two states: live or dead. Cells in configurations called patterns evolve over generations according to the number of live and dead cells in their Moore neighbourhood, that is, the eight cells in their immediate proximity.\nPatterns can be grouped into different types, such as still lifes, oscillators, and spaceships.\nThe Game of Life was first simulated manually, with computerized simulations arriving soon afterwards. Nowadays, more modern programs such as Golly are used. These programs often do not store cells as two-dimensional arrays, instead using algorithms such as Hashlife which represent patterns as a tree structure.\nThe Game of Life has spawned a number of other cellular automata, known as Life-like cellular automata. Examples include Highlife and Seeds. Other variations may include more than two states or use a non-square grid. Statistical physics inception of the game that has similarities with the Ising model and the lattice gas automaton so-called Ising-Conway-Entropy game (ICEg) is proposed as well in studying stochastic thermodynamics.",
+        "revisionId": 1391238901,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [
+        "John Conway"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 187
       }
     },
     "concept-coupled-map-lattices": {
@@ -1079,6 +1303,36 @@
         "row": 104
       }
     },
+    "concept-digital-organisms": {
+      "conceptId": "concept-digital-organisms",
+      "summary": "A digital organism is a self-replicating computer program that mutates and evolves. Digital organisms are used to study the dynamics of Darwinian evolution and to test specific hypotheses and mathematical models of evolution, and their study is closely related to artificial life.",
+      "wikipedia": {
+        "title": "Digital organism",
+        "url": "https://en.wikipedia.org/wiki/Digital_organism",
+        "description": "Self-replicating computer program that mutates and evolves",
+        "extract": "A digital organism is a self-replicating computer program that mutates and evolves. Digital organisms are used to study the dynamics of Darwinian evolution and to test or verify specific hypotheses or mathematical models of evolution. The study of digital organisms is closely related to the area of artificial life.",
+        "revisionId": 1372679605,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Digital_Organisms",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Digital_organism"
+      },
+      "diagram": null,
+      "people": [
+        "Thomas Ray",
+        "Charles Ofria",
+        "Christoph Adami"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 176
+      }
+    },
     "concept-directed-graphs": {
       "conceptId": "concept-directed-graphs",
       "summary": "A directed graph, or digraph, is a graph made of vertices connected by directed edges, often called arcs: each edge points from one vertex to another, so relationships need not be symmetric.",
@@ -1160,6 +1414,36 @@
         "row": 12
       }
     },
+    "concept-economic-simulations": {
+      "conceptId": "concept-economic-simulations",
+      "summary": "Agent-based computational economics studies economic processes, including whole economies, as dynamic systems of interacting agents, and so belongs to the paradigm of complex adaptive systems. Its agents are computational objects that interact according to rules over space and time, not real people; the rules model behaviour and social interaction based on incentives and information, and may themselves be learned, for example with reinforcement learning.",
+      "wikipedia": {
+        "title": "Agent-based computational economics",
+        "url": "https://en.wikipedia.org/wiki/Agent-based_computational_economics",
+        "description": "Systems-based study of economic processes",
+        "extract": "Agent-based computational economics (ACE) is the area of computational economics that studies economic processes, including whole economies, as dynamic systems of interacting agents. As such, it falls in the paradigm of complex adaptive systems. In corresponding agent-based models, the \"agents\" are \"computational objects modeled as interacting according to rules\" over space and time, not real people. The rules are formulated to model behavior and social interactions based on incentives and information. Such rules could also be the result of optimization, realized through use of AI methods (such as Q-learning and other reinforcement learning techniques).\nAs part of non-equilibrium economics, the theoretical assumption of mathematical optimization by agents in equilibrium is replaced by the less restrictive postulate of agents with bounded rationality adapting to market forces. ACE models apply numerical methods of analysis to computer-based simulations of complex dynamic problems for which more conventional methods, such as theorem formulation, may not find ready use. Starting from initial conditions specified by the modeler, the computational economy evolves over time as its constituent agents repeatedly interact with each other, including learning from interactions. In these respects, ACE has been characterized as a bottom-up culture-dish approach to the study of economic systems.\nACE has a similarity to, and overlap with, game theory as an agent-based method for modeling social interactions. But practitioners have also noted differences from standard methods, for example in ACE events modeled being driven solely by initial conditions, whether or not equilibria exist or are computationally tractable, and in the modeling facilitation of agent autonomy and learning.\nThe method has benefited from continuing improvements in modeling techniques of computer science and increased computer capabilities. The ultimate scientific objective of the method is to \"test theoretical findings against real-world data in ways that permit empirically supported theories to cumulate over time, with each researcher's work building appropriately on the work that has gone before\". The subject has been applied to research areas like asset pricing, energy systems, competition and collaboration, transaction costs, market structure and industrial organization and dynamics, welfare economics, and mechanism design, information and uncertainty, macroeconomics, and Marxist economics.\nRecent integrations of reinforcement learning and deep learning architectures have enabled simulation of AI-driven agents in complex multi-agent economic models, enhancing realism and emergent behaviour forecasting.",
+        "revisionId": 1384575790,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Economic_Simulations",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_computational_economics"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "W. Brian Arthur",
+        "John Holland",
+        "Leigh Tesfatsion"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 170
+      }
+    },
     "concept-effective-complexity": {
       "conceptId": "concept-effective-complexity",
       "summary": "Effective complexity is a measure introduced by Murray Gell-Mann and Seth Lloyd in 1996 that tries to quantify the amount of non-random information in a system — its regularities rather than its randomness. It has been criticised because the result depends on subjective decisions about which parts of a system's information are set aside as random.",
@@ -1182,6 +1466,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 6
+      }
+    },
+    "concept-elementary-automata": {
+      "conceptId": "concept-elementary-automata",
+      "summary": "An elementary cellular automaton is a one-dimensional cellular automaton with two possible states per cell, 0 and 1, in which a cell's next state depends only on its own current state and those of its two immediate neighbours. One of them, rule 110, can perform universal computation, making it one of the simplest possible models of computation.",
+      "wikipedia": {
+        "title": "Elementary cellular automaton",
+        "url": "https://en.wikipedia.org/wiki/Elementary_cellular_automaton",
+        "description": "Mathematics concept",
+        "extract": "In mathematics and computability theory, an elementary cellular automaton is a one-dimensional cellular automaton where there are two possible states (labeled 0 and 1) and the rule to determine the state of a cell in the next generation depends only on the current state of the cell and its two immediate neighbors. There is an elementary cellular automaton (rule 110, defined below) which is capable of universal computation, and as such it is one of the simplest possible models of computation.",
+        "revisionId": 1381730638,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Elementary_Automata",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Elementary_cellular_automaton"
+      },
+      "diagram": "cellular-automaton",
+      "people": [
+        "Stephen Wolfram"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 172
       }
     },
     "concept-emergence-theory": {
@@ -1368,6 +1680,54 @@
         "row": 56
       }
     },
+    "concept-evolution-strategies": {
+      "conceptId": "concept-evolution-strategies",
+      "summary": "Evolution strategies are a subclass of evolutionary algorithms used as optimisation techniques. They use the main genetic operators of mutation, recombination and selection of parents.",
+      "wikipedia": {
+        "title": "Evolution strategy",
+        "url": "https://en.wikipedia.org/wiki/Evolution_strategy",
+        "description": "Algorithm in computer science",
+        "extract": "In computer science, evolution strategy (ES) is a subclass of evolutionary algorithms, which serves as an optimization technique. It uses the major genetic operators mutation, recombination and selection of parents.",
+        "revisionId": 1387325483,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ingo Rechenberg",
+        "Hans-Paul Schwefel"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 180
+      }
+    },
+    "concept-evolutionary-computation": {
+      "conceptId": "concept-evolutionary-computation",
+      "summary": "Evolutionary computation is a family of global-optimisation algorithms inspired by biological evolution, and the subfield of computational intelligence that studies them. A population of candidate solutions is generated and updated generation by generation: less fit solutions are removed at random, random changes are introduced and, in some methods, parent solutions are mixed, so the population gradually improves.",
+      "wikipedia": {
+        "title": "Evolutionary computation",
+        "url": "https://en.wikipedia.org/wiki/Evolutionary_computation",
+        "description": "Trial and error problem solvers with a metaheuristic or stochastic optimization character",
+        "extract": "Evolutionary computation (EC) from computer science is a family of algorithms for global optimization inspired by biological evolution, and a subfield of computational intelligence and soft computing studying these algorithms. In technical terms, they are a family of population-based trial and error problem solvers with a metaheuristic or stochastic optimization character.\nIn evolutionary computation, an initial set of candidate solutions is generated and iteratively updated. Each new generation is produced by stochastically removing less desired solutions, and introducing random changes as well as, depending on the method, mixing parental information. In biological terminology, a population of solutions is subjected to natural selection (or artificial selection), mutation and possibly recombination. These biological functions serve as role models for the genetic operators - mutation, crossover, and selection - used in the EC procedures. As a result, the population will gradually evolve to increase in fitness, in this case the chosen fitness function of the algorithm.\nEvolutionary computation techniques can produce highly optimized solutions in a wide range of problem settings, making them popular in computer science. Many variants and extensions exist, suited to more specific families of problems and data structures. Evolutionary computation is also sometimes used in evolutionary biology as an in silico experimental procedure to study common aspects of general evolutionary processes.",
+        "revisionId": 1386283677,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fitness-landscape",
+      "people": [
+        "Nils Aall Barricelli",
+        "Lawrence Fogel"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 177
+      }
+    },
     "concept-excitable-media": {
       "conceptId": "concept-excitable-media",
       "summary": "An excitable medium is a nonlinear dynamical system that can propagate a wave but cannot support another until a refractory time has passed. A forest is an example: after a wildfire, fire cannot return until vegetation regrows. Oscillating chemical reactions such as the Belousov–Zhabotinsky reaction are excitable media, and excitability of cells underlies normal and pathological activity in the heart and brain.",
@@ -1513,6 +1873,52 @@
         "row": 29
       }
     },
+    "concept-genetic-algorithms": {
+      "conceptId": "concept-genetic-algorithms",
+      "summary": "A genetic algorithm is a metaheuristic inspired by natural selection and one of the class of evolutionary algorithms. It produces high-quality solutions to optimisation and search problems with biologically inspired operators — selection, crossover and mutation — and has been used, for example, to optimise decision trees, solve sudoku puzzles and tune hyperparameters.",
+      "wikipedia": {
+        "title": "Genetic algorithm",
+        "url": "https://en.wikipedia.org/wiki/Genetic_algorithm",
+        "description": "Competitive algorithm for searching a problem space",
+        "extract": "A genetic algorithm (GA) is a metaheuristic inspired by the process of natural selection that belongs to the larger class of evolutionary algorithms (EA) in computer science and operations research. Genetic algorithms are commonly used to generate high-quality solutions to optimization and search problems via biologically inspired operators such as selection, crossover, and mutation. Some examples of GA applications include optimizing decision trees for better performance, solving sudoku puzzles, hyperparameter optimization, and causal inference.",
+        "revisionId": 1391159985,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fitness-landscape",
+      "people": [
+        "John Holland"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 178
+      }
+    },
+    "concept-genetic-programming": {
+      "conceptId": "concept-genetic-programming",
+      "summary": "Genetic programming is an evolutionary algorithm that evolves a population of computer programs. Programs are selected according to a fitness measure, recombined by crossover — swapping parts of two parent programs to make offspring — and mutated by replacing a random part with another random part, while some unselected programs are copied unchanged into the next generation.",
+      "wikipedia": {
+        "title": "Genetic programming",
+        "url": "https://en.wikipedia.org/wiki/Genetic_programming",
+        "description": "Evolving computer programs with techniques analogous to natural genetic processes",
+        "extract": "Genetic programming (GP) is an evolutionary algorithm, an artificial intelligence technique mimicking natural evolution, which operates on a population of programs. It applies the genetic operators selection according to a predefined fitness measure, mutation and crossover.\nThe crossover operation involves swapping specified parts of selected pairs (parents) to produce new and different offspring that become part of the new generation of programs. Some programs not selected for reproduction are copied from the current generation to the new generation. Mutation involves substitution of some random part of a program with some other random part of a program. Then the selection and other operations are recursively applied to the new generation of programs.\nTypically, members of each new generation are on average more fit than the members of the previous generation, and the best-of-generation program is often better than the best-of-generation programs from previous generations. Termination of the evolution usually occurs when some individual program reaches a predefined proficiency or fitness level.\nIt may and often does happen that a particular run of the algorithm results in premature convergence to some local maximum that is not a globally optimal or even good solution. Multiple runs (dozens to hundreds) are usually necessary to produce a very good result. It may also be necessary to have a large starting population size and variability of the individuals to avoid pathologies.",
+        "revisionId": 1369585575,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "John Koza"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 179
+      }
+    },
     "concept-giant-component": {
       "conceptId": "concept-giant-component",
       "summary": "A giant component is a connected component of a random graph that contains a significant fraction of all its vertices — a fraction that stays bounded away from zero as graphs grow large. In sufficiently dense Erdős–Rényi random graphs a giant component exists with high probability.",
@@ -1535,6 +1941,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 122
+      }
+    },
+    "concept-gillespie-algorithm": {
+      "conceptId": "concept-gillespie-algorithm",
+      "summary": "The Gillespie algorithm, or stochastic simulation algorithm, generates statistically exact sample trajectories of certain continuous-time Markov jump processes, and is especially associated with simulating coupled chemical reactions. Daniel Gillespie presented it in 1976 and developed it in 1977. It is widely used in computational systems biology when molecule numbers are small enough for random fluctuations to matter, and in network epidemiology.",
+      "wikipedia": {
+        "title": "Gillespie algorithm",
+        "url": "https://en.wikipedia.org/wiki/Gillespie_algorithm",
+        "description": "Method for simulating stochastic systems",
+        "extract": "In probability theory and computational science, the Gillespie algorithm, also known as the stochastic simulation algorithm (SSA), is a method for generating statistically exact sample trajectories of certain continuous-time Markov jump processes. It is especially associated with the simulation of coupled chemical reaction systems. Daniel Gillespie presented the method in 1976 and developed it further in 1977.\nThe method is widely used in computational systems biology, particularly when the numbers of reacting molecules are small enough that stochastic fluctuations are important. Gillespie-type algorithms are also used in network epidemiology to simulate stochastic epidemic spreading on complex networks, including continuous-time SI, SIS, and SIR processes.\nMathematically, the algorithm is a form of dynamic Monte Carlo method and is closely related to kinetic Monte Carlo methods.",
+        "revisionId": 1373866241,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 205
       }
     },
     "concept-granger-causality": {
@@ -1809,6 +2236,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 86
+      }
+    },
+    "concept-individual-agents": {
+      "conceptId": "concept-individual-agents",
+      "summary": "Individual agents are the autonomous units — single individuals or collective entities such as organisations — whose actions and interactions an agent-based model simulates in order to understand the behaviour of a whole system. In ecology, models built from such individuals are called individual-based models.",
+      "wikipedia": {
+        "title": "Agent-based model",
+        "url": "https://en.wikipedia.org/wiki/Agent-based_model",
+        "description": "Type of computational models",
+        "extract": "An agent-based model (ABM) is a computational model for simulating the actions and interactions of an autonomous agent (both individual or collective entities such as organizations or groups) to understand the behavior of a system and what governs its outcomes. It combines elements of game theory, complex systems, emergence, computational sociology, multi-agent systems, and evolutionary programming. Monte Carlo methods are used to understand the stochasticity of these models. Particularly within ecology, an ABM is also called an individual-based model (IBM). A review of literature on individual-based models, agent-based models, and multiagent systems shows that ABMs are used in many scientific domains including biology, ecology, and social science. Agent-based modeling is related to, but distinct from, the concept of a multi-agent system.\nAn agent-based model is a type of microscale model that simulates the simultaneous operations and interactions of multiple agents in an attempt to re-create and predict the appearance of complex phenomena. The process is one of emergence, which some express as \"the whole is greater than the sum of its parts\". In other words, higher-level system properties emerge from the interactions of lower-level subsystems. Or, macro-scale state changes emerge from micro-scale agent behaviors. Or, simple behaviors (meaning rules followed by agents) generate complex behaviors (meaning state changes at the whole system level).\nAn individual agent is typically characterized as boundedly rational, presumed to be acting in what it perceives as its their own interests, such as reproduction, economic benefit, or social status, using heuristics or simple decision-making rules. An ABM agent may experience \"learning\", adaptation, and reproduction.\nAn agent-based model is usually composed of (1) numerous agents specified at various scales (typically referred to as agent-granularity), (2) decision-making heuristics, (3) learning rules or adaptive processes,(4) an interaction topology, and (5) an environment. An ABM is typically implemented as a computer simulation, either as custom software or using an ABM toolkit. This software can be then used to test how changes in individual behavior will affect the system's overall behavior.",
+        "revisionId": 1384575998,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Individual_Agents",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_model"
+      },
+      "diagram": "adaptive-agents",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 167
       }
     },
     "concept-information-cascades": {
@@ -2161,6 +2614,103 @@
         "row": 77
       }
     },
+    "concept-l-systems": {
+      "conceptId": "concept-l-systems",
+      "summary": "An L-system, or Lindenmayer system, is a parallel rewriting system and formal grammar: an alphabet of symbols, production rules that expand each symbol into a longer string, an initial axiom, and a way of turning the strings into geometric structures. It was introduced in 1968 by the theoretical biologist and botanist Aristid Lindenmayer to describe the behaviour of plant cells and model plant growth.",
+      "wikipedia": {
+        "title": "L-system",
+        "url": "https://en.wikipedia.org/wiki/L-system",
+        "description": "Rewriting system and type of formal grammar",
+        "extract": "An L-system or Lindenmayer system is a parallel rewriting system and a type of formal grammar. An L-system consists of an alphabet of symbols that can be used to make strings, a collection of production rules that expand each symbol into some larger string of symbols, an initial \"axiom\" string from which to begin construction, and a mechanism for translating the generated strings into geometric structures. L-systems were introduced and developed in 1968 by Aristid Lindenmayer, a Hungarian theoretical biologist and botanist at the University of Utrecht. Lindenmayer used L-systems to describe the behaviour of plant cells and to model the growth processes of plant development. L-systems have also been used to model the morphology of a variety of organisms and can be used to generate self-similar fractals.",
+        "revisionId": 1384665622,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fractal",
+      "people": [
+        "Aristid Lindenmayer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 203
+      }
+    },
+    "concept-langtons-ant": {
+      "conceptId": "concept-langtons-ant",
+      "summary": "Langton's ant is a two-dimensional Turing machine with very simple rules but complex emergent behaviour. Invented by Chris Langton in 1986, it moves on a square lattice of black and white cells. It has been generalised in several ways, for example to turmites with more colours and states.",
+      "wikipedia": {
+        "title": "Langton's ant",
+        "url": "https://en.wikipedia.org/wiki/Langton's_ant",
+        "description": "Two-dimensional Turing machine with emergent behavior",
+        "extract": "Langton's ant is a two-dimensional Turing machine with a very simple set of rules but complex emergent behavior. It was invented by Chris Langton in 1986 and runs on a square lattice of black and white cells. The idea has been generalized in several different ways, such as turmites which add more colors and more states.",
+        "revisionId": 1380847088,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [
+        "Christopher Langton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 189
+      }
+    },
+    "concept-large-scale-simulation": {
+      "conceptId": "concept-large-scale-simulation",
+      "summary": "Large-scale simulations are computer simulations that run for hours or days on networked groups of computers. Computer simulation in general runs a mathematical model to represent the behaviour of a real-world system, and is used to estimate the performance of systems too complex for analytical solutions; programs range from small ones that run almost instantly to such large-scale runs.",
+      "wikipedia": {
+        "title": "Computer simulation",
+        "url": "https://en.wikipedia.org/wiki/Computer_simulation",
+        "description": "Process of mathematical modelling, performed on a computer",
+        "extract": "Computer simulation is the running of a mathematical model on a computer, the model being designed to represent the behaviour of, or the outcome of, a real-world or physical system. The reliability of some mathematical models can be determined by comparing their results to the real-world outcomes they aim to predict. Computer simulations have become a useful tool for the mathematical modeling of many natural systems in physics (computational physics), astrophysics, climatology, chemistry, biology and manufacturing, as well as human systems in economics, psychology, social science, health care and engineering. Simulation of a system is represented as the running of the system's model. It can be used to explore and gain new insights into new technology and to estimate the performance of systems too complex for analytical solutions.\nComputer simulations are realized by running computer programs that can be either small, running almost instantly on small devices, or large-scale programs that run for hours or days on network-based groups of computers. The scale of events being simulated by computer simulations has far exceeded anything possible (or perhaps even imaginable) using traditional paper-and-pencil mathematical modeling. In 1997, a desert-battle simulation of one force invading another involved the modeling of 66,239 tanks, trucks and other vehicles on simulated terrain around Kuwait, using multiple supercomputers in the DoD High Performance Computer Modernization Program. Other examples include a 1-billion-atom model of material deformation; a 2.64-million-atom model of the complex protein-producing organelle of all living organisms, the ribosome, in 2005; a complete simulation of the life cycle of Mycoplasma genitalium in 2012; and the Blue Brain project at EPFL (Switzerland), begun in May 2005 to create the first computer simulation of the entire human brain, right down to the molecular level.\nBecause of the computational cost of simulation, computer experiments are used to perform inference such as uncertainty quantification.",
+        "revisionId": 1384174893,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Large-Scale_Simulation",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Computer_simulation"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 184
+      }
+    },
+    "concept-lattice-gas-automata": {
+      "conceptId": "concept-lattice-gas-automata",
+      "summary": "Lattice gas automata are cellular automata used to simulate fluid flow, pioneered by Hardy, Pomeau and de Pazzis and by Frisch, Hasslacher and Pomeau. The macroscopic Navier–Stokes equations can be derived from them, and they were the precursor of lattice Boltzmann methods, which overtook them in the early 1990s; a variant is still widely used to model collective cell migration in biology.",
+      "wikipedia": {
+        "title": "Lattice gas automaton",
+        "url": "https://en.wikipedia.org/wiki/Lattice_gas_automaton",
+        "description": "Type of cellular automaton",
+        "extract": "Lattice gas automata (LGCA), or lattice gas cellular automata, are a type of cellular automaton used to simulate fluid flows, pioneered by Hardy–Pomeau–de Pazzis and Frisch–Hasslacher–Pomeau. They were the precursor to the lattice Boltzmann methods. From lattice gas automata, it is possible to derive the macroscopic Navier–Stokes equations. Interest in lattice gas automaton methods levelled off in the early 1990s, as the interest in the lattice Boltzmann started to rise. However, an LGCA variant, termed BIO-LGCA, is still widely used to model collective migration in biology.",
+        "revisionId": 1378581856,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [
+        "Yves Pomeau",
+        "Uriel Frisch",
+        "Brosl Hasslacher"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 201
+      }
+    },
     "concept-learning": {
       "conceptId": "concept-learning",
       "summary": "Learning is the process of acquiring new understanding, knowledge, behaviour, skills, values, attitudes or preferences. Humans, other animals and some machines can learn, and there is evidence for some kind of learning in certain plants. Some learning follows from a single event, such as being burned by a hot stove, but much skill and knowledge accumulates through repeated experience, and the changes it brings can last a lifetime.",
@@ -2230,6 +2780,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 160
+      }
+    },
+    "concept-lenia": {
+      "conceptId": "concept-lenia",
+      "summary": "Lenia is a family of cellular automata created by Bert Wang-Chak Chan as a continuous generalisation of Conway's Game of Life, with continuous states, space and time. The self-organising patterns it produces — \"lifeforms\" or \"spaceships\" — are described as geometric, metameric, fuzzy, resilient, adaptive and rule-generic, unlike those of other cellular automata.",
+      "wikipedia": {
+        "title": "Lenia",
+        "url": "https://en.wikipedia.org/wiki/Lenia",
+        "description": "Continuous generalization of cellular automata",
+        "extract": "Lenia is a family of cellular automata created by Bert Wang-Chak Chan. It is intended to be a continuous generalization of Conway's Game of Life, with continuous states, space and time. As a consequence of its continuous, high-resolution domain, the complex autonomous patterns (\"lifeforms\" or \"spaceships\") generated in Lenia are described as differing from those appearing in other cellular automata, being \"geometric, metameric, fuzzy, resilient, adaptive, and rule-generic\".\nLenia won the 2018 Virtual Creatures Contest at the Genetic and Evolutionary Computation Conference in Kyoto, an honorable mention for the ALIFE Art Award at ALIFE 2018 in Tokyo, and Outstanding Publication of 2019 by the International Society for Artificial Life (ISAL).",
+        "revisionId": 1370109840,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 195
       }
     },
     "concept-limit-cycles": {
@@ -2479,6 +3050,88 @@
         "row": 158
       }
     },
+    "concept-metropolis-algorithm": {
+      "conceptId": "concept-metropolis-algorithm",
+      "summary": "The Metropolis–Hastings algorithm is a Markov chain Monte Carlo method for drawing random samples from a probability distribution that is hard to sample directly. Each step proposes a new sample based on the previous one and then accepts or rejects it depending on the value of the distribution there. The resulting sequence approximates the distribution and can be used to compute integrals such as expected values.",
+      "wikipedia": {
+        "title": "Metropolis–Hastings algorithm",
+        "url": "https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm",
+        "description": "Monte Carlo algorithm",
+        "extract": "In statistics and statistical physics, the Metropolis–Hastings algorithm is a Markov chain Monte Carlo (MCMC) method for obtaining a sequence of random samples from a probability distribution from which direct sampling is difficult. New samples are added to the sequence in two steps: first a new sample is proposed based on the previous sample, then the proposed sample is either added to the sequence or rejected depending on the value of the probability distribution at that point. The resulting sequence can be used to approximate the distribution (e.g. to generate a histogram) or to compute an integral (e.g. an expected value).\nMetropolis–Hastings and other MCMC algorithms are generally used for sampling from multi-dimensional distributions, especially when the number of dimensions is high. For single-dimensional distributions, there are usually other methods (e.g. adaptive rejection sampling) that can directly return independent samples from the distribution, and these are free from the problem of autocorrelated samples that is inherent in MCMC methods.",
+        "revisionId": 1377873950,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Nicholas Metropolis",
+        "Marshall Rosenbluth",
+        "Arianna Rosenbluth",
+        "Augusta Teller",
+        "Edward Teller",
+        "W. K. Hastings"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 204
+      }
+    },
+    "concept-monte-carlo-methods": {
+      "conceptId": "concept-monte-carlo-methods",
+      "summary": "Monte Carlo methods are a broad class of algorithms that obtain numerical results by repeated random sampling — using randomness to solve problems that may be deterministic in principle. They were conceived by the mathematician Stanisław Ulam and are used mainly for optimisation, numerical integration and generating samples from probability distributions, for example in risk assessments with large input uncertainties.",
+      "wikipedia": {
+        "title": "Monte Carlo method",
+        "url": "https://en.wikipedia.org/wiki/Monte_Carlo_method",
+        "description": "Probabilistic problem-solving algorithm",
+        "extract": "Monte Carlo methods, also called the Monte Carlo experiments or Monte Carlo simulations, are a broad class of computational algorithms based on repeated random sampling for obtaining numerical results, conceptualized by Polish mathematician Stanisław Ulam. The underlying concept is to use randomness to solve deterministic problems.\nMonte Carlo methods are mainly used in three distinct problem classes: optimization, numerical integration, and non-uniform random variate generation, available for modeling phenomena with significant input uncertainties, e.g. risk assessments for nuclear power plants. Monte Carlo methods are often implemented using computer simulations. They can provide approximate solutions to problems too complex for mathematical analysis.",
+        "revisionId": 1390092271,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Stanislaw Ulam",
+        "John von Neumann",
+        "Nicholas Metropolis"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 183
+      }
+    },
+    "concept-multi-agent-systems": {
+      "conceptId": "concept-multi-agent-systems",
+      "summary": "A multi-agent system is a computational system made of multiple interacting intelligent agents. Such systems can solve problems that are difficult or impossible for a single agent or a monolithic system. The agents' intelligence may come from procedural approaches, algorithmic search or reinforcement learning, and multi-agent systems built from large language models have recently become a research area of their own.",
+      "wikipedia": {
+        "title": "Multi-agent system",
+        "url": "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "description": "System of multiple interacting agents",
+        "extract": "A multi-agent system (MAS) or \"self-organized system\" is a computational system composed of multiple interacting intelligent agents. Multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system to solve. Intelligence may include methodic, functional, procedural approaches, algorithmic search or reinforcement learning. With advancements in large language models (LLMs), LLM-based multi-agent systems have emerged as a new area of research, enabling more sophisticated interactions and coordination among agents.\nDespite considerable overlap, a multi-agent system is not always the same as an agent-based model (ABM). The goal of an ABM is to search for explanatory insight into the collective behavior of agents (which do not necessarily need to be \"intelligent\") obeying simple rules, typically in natural systems, rather than in solving specific practical or engineering problems. The terminology of ABM tends to be used more often in the science, and MAS in engineering and technology. Applications where multi-agent systems research may deliver an appropriate approach include online trading, disaster response, target surveillance and social structure modelling.",
+        "revisionId": 1388491959,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Multi-Agent_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Multi-agent_system"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "Carl Hewitt",
+        "Michael Wooldridge"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 168
+      }
+    },
     "concept-multi-level-emergence": {
       "conceptId": "concept-multi-level-emergence",
       "summary": "Multi-level emergence refers to emergence occurring across several levels of organisation. The cited article describes emergence as a whole having properties or behaviours that its components lack on their own and that appear only when they interact, and notes the idea's central role in theories of integrative levels — for instance, life as an emergent property of chemistry and physics.",
@@ -2629,6 +3282,29 @@
         "row": 24
       }
     },
+    "concept-netlogo": {
+      "conceptId": "concept-netlogo",
+      "summary": "NetLogo is an open-source programming language and development environment for agent-based modelling, with related tools such as NetLogo Web, NetLogo 3D and HubNet. It is a Lisp-style language with support for lists, agentsets and plotting, maintained by the Center for Connected Learning and Computer-Based Modeling at Northwestern University.",
+      "wikipedia": {
+        "title": "NetLogo",
+        "url": "https://en.wikipedia.org/wiki/NetLogo",
+        "description": "Programming language",
+        "extract": "NetLogo is an open-source programming language and integrated development environment (IDE) for agent-based modeling. It is part of a family of agent-based modeling products, which includes NetLogo Web, NetLogo 3D, NetTango, TurtleUniverse, HubNet, HubNet Web, and BehaviorSpace. It is currently being maintained by the Center for Connected Learning and Computer-Based Modeling (CCL) at the School of Education and Social Policy (SESP), Northwestern University.\nNetLogo, the programming language, is a Lisp-style programming language with support for lists, “agentsets”, strings, input/output, and plotting. Like the software itself, the programming language is also extensible using the built-in extension manager. Many extensions are available, including support for arrays, tables, matrices as well as integrations with popular programming languages like R and Python.",
+        "revisionId": 1371280535,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Uri Wilensky"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 197
+      }
+    },
     "concept-network-control": {
       "conceptId": "concept-network-control",
       "summary": "Network controllability concerns the structural controllability of networks: the ability to steer a networked dynamical system from any initial state to any desired final state in finite time by a suitable choice of inputs. The controllability of general directed and weighted complex networks has recently been studied intensively by many groups across a wide variety of networks.",
@@ -2681,6 +3357,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 103
+      }
+    },
+    "concept-neuroevolution": {
+      "conceptId": "concept-neuroevolution",
+      "summary": "Neuroevolution uses evolutionary algorithms to generate artificial neural networks — their structure, parameters and rules. It is applied mostly in artificial life, general game playing and evolutionary robotics. Its main advantage is that it needs only a measure of a network's performance on a task, such as whether a game was won, rather than the labelled input–output examples that supervised learning requires.",
+      "wikipedia": {
+        "title": "Neuroevolution",
+        "url": "https://en.wikipedia.org/wiki/Neuroevolution",
+        "description": "Form of artificial intelligence",
+        "extract": "Neuroevolution, or neuro-evolution, is a form of artificial intelligence that uses evolutionary algorithms to generate artificial neural networks (ANNs), parameters, and rules. It is most commonly applied in artificial life, general game playing and evolutionary robotics. The main benefit is that neuroevolution can be applied more widely than supervised learning algorithms, which require a syllabus of correct input-output pairs. In contrast, neuroevolution requires only a measure of a network's performance at a task. For example, the outcome of a game (i.e., whether one player won or lost) can be easily measured without providing labeled examples of desired strategies. Neuroevolution is commonly used as part of the reinforcement learning paradigm, and it can be contrasted with conventional deep learning techniques that use backpropagation (gradient descent on a neural network) with a fixed topology.",
+        "revisionId": 1388500444,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Kenneth Stanley",
+        "Risto Miikkulainen"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 181
       }
     },
     "concept-nonlinear-dynamics": {
@@ -2830,6 +3530,30 @@
         "row": 117
       }
     },
+    "concept-particle-swarm-optimization": {
+      "conceptId": "concept-particle-swarm-optimization",
+      "summary": "Particle swarm optimisation improves a population of candidate solutions, called particles, by moving them through the search space with simple formulas for position and velocity. Each particle is pulled toward its own best position so far and toward the best position found by its neighbours, moving the swarm toward good solutions. Attributed to Kennedy and Eberhart, it was first intended to simulate social behaviour such as the movement of bird flocks and fish schools.",
+      "wikipedia": {
+        "title": "Particle swarm optimization",
+        "url": "https://en.wikipedia.org/wiki/Particle_swarm_optimization",
+        "description": "Iterative simulation method",
+        "extract": "In computational science, particle swarm optimization (PSO) is a computational method that optimizes a problem by iteratively trying to improve a population of candidate solutions with regard to a given measure of quality. It solves a problem through interactions among a population of candidate solutions, dubbed particles, moving the particles around in the search-space according to simple mathematical formulae that adjust each particle's position and velocity. Each particle's movement is influenced by its own best known position so far, and by the best known position in its topological neighborhood (which may include the entire population if so specified); vectors are updated as better positions are found. This is expected to move the swarm toward good solutions.\nPSO is originally attributed to Kennedy and Eberhart and was first intended for simulating social behaviour, as a stylized representation of the movement of organisms in a bird flock or fish school, or the evolution of attitudes in a human population. Simulation of principles of social behavior was observed to be capable of solving hard mathematical problems. The book by Kennedy and Eberhart describes many philosophical aspects of PSO and swarm intelligence. An extensive survey of PSO applications is made by Poli. In 2017, a comprehensive review on theoretical and experimental works on PSO was published by Bonyadi and Michalewicz.\nPSO is a metaheuristic as it makes few or no assumptions about the problem being optimized and can search very large spaces of candidate solutions. Also, PSO does not use the gradient of the problem being optimized, which means PSO does not require that the optimization problem be differentiable as is required by classic optimization methods such as gradient descent and quasi-newton methods. However, metaheuristics such as PSO do not guarantee an optimal solution is ever found.",
+        "revisionId": 1388521873,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "James Kennedy",
+        "Russell Eberhart"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 198
+      }
+    },
     "concept-pattern-formation": {
       "conceptId": "concept-pattern-formation",
       "summary": "Pattern formation studies the visible, statistically orderly outcomes of self-organisation and the common principles behind similar patterns in nature. In developmental biology it refers to how complex arrangements of cell fates are generated in space and time — part of morphogenesis, studied for example in the body patterning of fruit-fly embryos and the eyespots of butterflies.",
@@ -2967,6 +3691,57 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 150
+      }
+    },
+    "concept-probabilistic-automata": {
+      "conceptId": "concept-probabilistic-automata",
+      "summary": "A probabilistic automaton generalises the nondeterministic finite automaton by attaching a probability to each transition, so its transition function becomes a transition matrix; it thereby also generalises Markov chains. The languages it recognises are called stochastic languages and include the regular languages. The concept was introduced by Michael O. Rabin in 1963.",
+      "wikipedia": {
+        "title": "Probabilistic automaton",
+        "url": "https://en.wikipedia.org/wiki/Probabilistic_automaton",
+        "description": null,
+        "extract": "In mathematics and computer science, the probabilistic automaton (PA) is a generalization of the nondeterministic finite automaton; it includes the probability of a given transition into the transition function, turning it into a transition matrix. Thus, the probabilistic automaton also generalizes the concepts of a Markov chain and of a subshift of finite type. The languages recognized by probabilistic automata are called stochastic languages; these include the regular languages as a subset. The number of stochastic languages is uncountable.\nThe concept was introduced by Michael O. Rabin in 1963; a certain special case is sometimes known as the Rabin automaton (not to be confused with the subclass of ω-automata also referred to as Rabin automata). In recent years, a variant has been formulated in terms of quantum probabilities, the quantum finite automaton.",
+        "revisionId": 1374547354,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Probabilistic_Automata",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Probabilistic_automaton"
+      },
+      "diagram": null,
+      "people": [
+        "Michael Rabin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 173
+      }
+    },
+    "concept-random-boolean-networks": {
+      "conceptId": "concept-random-boolean-networks",
+      "summary": "A Boolean network is a set of on/off variables, each updated by its own Boolean function of some of the other variables; these dependencies define a network. The state of the whole network at the next time step is obtained by evaluating every function on the current state, synchronously or asynchronously. Boolean networks are used in biology as crude but often useful models of gene regulatory networks.",
+      "wikipedia": {
+        "title": "Boolean network",
+        "url": "https://en.wikipedia.org/wiki/Boolean_network",
+        "description": "Discrete set of Boolean variables",
+        "extract": "A Boolean network consists of a discrete set of Boolean variables each of which has a Boolean function (possibly different for each variable) assigned to it which takes inputs from a subset of those variables and output that determines the state of the variable it is assigned to. This set of functions in effect determines a topology (connectivity) on the set of variables, which then become nodes in a network. Usually, the dynamics of the system is taken as a discrete time series where the state of the entire network at time t+1 is determined by evaluating each variable's function on the state of the network at time t. This may be done synchronously or asynchronously.\nBoolean networks have been used in biology to model regulatory networks. Although Boolean networks are a crude simplification of genetic reality where genes are not simple binary switches, there are several cases where they correctly convey the correct pattern of expressed and suppressed genes. The seemingly mathematical easy (synchronous) model was only fully understood in the mid 2000s.",
+        "revisionId": 1385875750,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Stuart Kauffman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 202
       }
     },
     "concept-random-graphs": {
@@ -3112,6 +3887,29 @@
         "row": 90
       }
     },
+    "concept-rule-30": {
+      "conceptId": "concept-rule-30",
+      "summary": "Rule 30 is an elementary cellular automaton introduced by Stephen Wolfram in 1983. In Wolfram's classification it is a Class III rule, with aperiodic, chaotic behaviour: from simple, well-defined rules it produces complex, seemingly random patterns. A similar pattern appears on the shell of the cone snail Conus textile, and Rule 30 has been used as a random number generator.",
+      "wikipedia": {
+        "title": "Rule 30",
+        "url": "https://en.wikipedia.org/wiki/Rule_30",
+        "description": "Elementary cellular automaton",
+        "extract": "Rule 30 is an elementary cellular automaton introduced by Stephen Wolfram in 1983. Using Wolfram's classification scheme, Rule 30 is a Class III rule, displaying aperiodic, chaotic behaviour.\nThis rule is of particular interest because it produces complex, seemingly random patterns from simple, well-defined rules. Because of this, Wolfram believes that Rule 30, and cellular automata in general, are the key to understanding how simple rules produce complex structures and behaviour in nature. For instance, a pattern resembling Rule 30 appears on the shell of the widespread cone snail species Conus textile. Rule 30 has also been used as a random number generator in Mathematica, and has also been proposed as a possible stream cipher for use in cryptography. Wolfram is offering $30000 prize for solving three problems concerning Rule 30.\nRule 30 is so named because 30 is the smallest Wolfram code which describes its rule set (as described below). The mirror image, complement, and mirror complement of Rule 30 have Wolfram codes 86, 135, and 149, respectively.",
+        "revisionId": 1381805166,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [
+        "Stephen Wolfram"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 196
+      }
+    },
     "concept-scale-free-networks": {
       "conceptId": "concept-scale-free-networks",
       "summary": "A scale-free network is one whose degree distribution follows a power law, at least for large degrees: the fraction of nodes with k connections falls off as k^−γ, with γ typically between 2 and 3. The name reflects that some moments of this distribution are undefined, so the network has no characteristic scale. Preferential attachment and fitness models are proposed mechanisms that generate such networks.",
@@ -3186,6 +3984,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 61
+      }
+    },
+    "concept-schelling-segregation-model": {
+      "conceptId": "concept-schelling-segregation-model",
+      "summary": "Schelling's model of segregation is an agent-based model developed by the economist Thomas Schelling. It includes no outside pressure to segregate, yet shows that people with only a mild preference for their own group can still produce a highly segregated society.",
+      "wikipedia": {
+        "title": "Schelling's model of segregation",
+        "url": "https://en.wikipedia.org/wiki/Schelling's_model_of_segregation",
+        "description": "Agent-based segregation model",
+        "extract": "Schelling's model of segregation is an agent-based model developed by economist Thomas Schelling. Schelling's model does not include outside factors that place pressure on agents to segregate, such as Jim Crow laws in the United States, but Schelling's work does demonstrate that having people with \"mild\" in-group preference towards their own group could still lead to a highly segregated society via de facto segregation.",
+        "revisionId": 1370156857,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "adaptive-agents",
+      "people": [
+        "Thomas Schelling"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 191
       }
     },
     "concept-self-organization": {
@@ -3288,6 +4109,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 139
+      }
+    },
+    "concept-simulated-annealing": {
+      "conceptId": "concept-simulated-annealing",
+      "summary": "Simulated annealing is a probabilistic metaheuristic for approximating the global optimum of a function in a large search space, even one with many local optima. It is often used for discrete problems such as the travelling salesman problem, Boolean satisfiability, protein structure prediction and job-shop scheduling, where a good approximate optimum found with limited computing may matter more than an exact one.",
+      "wikipedia": {
+        "title": "Simulated annealing",
+        "url": "https://en.wikipedia.org/wiki/Simulated_annealing",
+        "description": "Probabilistic optimization technique and metaheuristic",
+        "extract": "Simulated annealing (SA) is a probabilistic technique for approximating the global optimum of a given function. Specifically, it is a metaheuristic to approximate global optimization in a large search space for an optimization problem. For large numbers of local optima, SA can find the global optimum. It is often used when the search space is discrete (for example the traveling salesman problem, the boolean satisfiability problem, protein structure prediction, and job-shop scheduling). For problems where a fixed amount of computing resource is available, finding an approximate global optimum may be more relevant than attempting to find a precise local optimum. In such cases, SA may be preferable to exact algorithms such as gradient descent or branch and bound. The problems solved by SA are currently formulated by an objective function of many variables, subject to several mathematical constraints. In practice, a constraint violation can be penalized as part of the objective function.\nSimilar techniques have been independently introduced on several occasions, including Pincus (1970), Khachaturyan et al. (1979, 1981), Kirkpatrick, Gelatt and Vecchi (1983), and Cerny (1985). In 1983, this approach was used by Kirkpatrick, Gelatt Jr., and Vecchi for a solution of the traveling salesman problem. They also proposed its current name, simulated annealing.\nThe name of the algorithm comes from annealing in metallurgy, a technique involving heating and controlled cooling of a material to alter its physical properties. This notion of slow cooling implemented in the simulated annealing algorithm is interpreted as a slow decrease in the probability of accepting worse solutions as the solution space is explored. Accepting worse solutions allows for a more extensive search for the global optimal solution. Simulated annealing algorithms work by progressively decreasing the temperature from an initial positive value to zero. At each time step, the algorithm randomly selects a solution close to the current one, measures its quality, and moves to it according to the temperature-dependent probabilities of selecting better or worse solutions.\nThe simulation can be performed either by a solution of kinetic equations for probability density functions, or by using a stochastic sampling method. The method is an adaptation of the Metropolis–Hastings algorithm, a Monte Carlo method to generate sample states of a thermodynamic system, published by N. Metropolis et al. in 1953.",
+        "revisionId": 1391457370,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Scott Kirkpatrick"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 200
       }
     },
     "concept-sir-model": {
@@ -3412,6 +4256,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 134
+      }
+    },
+    "concept-social-simulations": {
+      "conceptId": "concept-social-simulations",
+      "summary": "Social simulation is a research field that applies computational methods to questions in the social sciences, from sociology, economics and political science to law, psychology, anthropology, archaeology and linguistics. It aims to bridge the descriptive approach of the social sciences and the formal approach of the natural sciences by focusing on the processes, mechanisms and behaviours that build social reality.",
+      "wikipedia": {
+        "title": "Social simulation",
+        "url": "https://en.wikipedia.org/wiki/Social_simulation",
+        "description": "Research field that applies to methods of studying issues in social science",
+        "extract": "Social simulation is a research field that applies computational methods to study issues in the social sciences. The issues explored include problems in computational law, psychology, organizational behavior, sociology, political science, economics, anthropology, geography, engineering, archaeology and linguistics (Takahashi, Sallach & Rouchier 2007).\nSocial simulation aims to cross the gap between the descriptive approach used in the social sciences and the formal approach used in the natural sciences, by moving the focus on the processes/mechanisms/behaviors that build the social reality.\nIn social simulation, computers support human reasoning activities by executing these mechanisms. This field explores the simulation of societies as complex non-linear systems, which are difficult to study with classical mathematical equation-based models. Robert Axelrod regards social simulation as a third way of doing science, differing from both the deductive and inductive approach; generating data that can be analysed inductively, but coming from a rigorously specified set of rules rather than from direct measurement of the real world. Thus, simulating a phenomenon is akin to generating it—constructing artificial societies. These ambitious aims have encountered several criticisms.\nThe social simulation approach to the social sciences is promoted and coordinated by four regional associations, the European Social Simulation Association (ESSA) for Europe, the Asian Social Simulation Association (ASSA) for Asia, the Computational Social Science Society of the Americas (CSSS) in North America, and the Pan-Asian Association for Agent-based Approach in Social Systems Sciences (PAAA) in Pacific Asia.",
+        "revisionId": 1380070472,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Social_Simulations",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Social_simulation"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "Thomas Schelling",
+        "Nigel Gilbert"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 169
       }
     },
     "concept-solomonoff-induction": {
@@ -3677,6 +4550,30 @@
         "row": 136
       }
     },
+    "concept-sugarscape": {
+      "conceptId": "concept-sugarscape",
+      "summary": "Sugarscape is a model for agent-based social simulation following some or all of the rules set out by Joshua M. Epstein and Robert Axtell in their book Growing Artificial Societies.",
+      "wikipedia": {
+        "title": "Sugarscape",
+        "url": "https://en.wikipedia.org/wiki/Sugarscape",
+        "description": "Social simulation model",
+        "extract": "Sugarscape is a model for artificially intelligent agent-based social simulation following some or all rules presented by Joshua M. Epstein & Robert Axtell in their book Growing Artificial Societies.",
+        "revisionId": 1388864139,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "adaptive-agents",
+      "people": [
+        "Joshua Epstein",
+        "Robert Axtell"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 192
+      }
+    },
     "concept-swarm-intelligence": {
       "conceptId": "concept-swarm-intelligence",
       "summary": "Swarm intelligence is the collective behaviour of decentralised, self-organised systems, natural or artificial. The term was introduced by Jing Wang and Gerardo Beni in 1989 for cellular robotic systems. Such systems usually consist of many simple agents following simple rules and interacting locally with one another and their environment; with no central control, intelligent global behaviour emerges from these interactions, often inspired by biological examples.",
@@ -3939,6 +4836,29 @@
         "row": 88
       }
     },
+    "concept-tierra": {
+      "conceptId": "concept-tierra",
+      "summary": "Tierra is a computer simulation developed by the ecologist Thomas S. Ray in the early 1990s in which computer programs compete for processor time and memory. The programs can mutate, self-replicate and recombine, so they evolve. Tierra runs on a virtual machine with a custom instruction set designed to make such code changes workable.",
+      "wikipedia": {
+        "title": "Tierra (computer simulation)",
+        "url": "https://en.wikipedia.org/wiki/Tierra_(computer_simulation)",
+        "description": "Computer simulation of life by the ecologist Thomas S. Ray",
+        "extract": "Tierra is a computer simulation developed by ecologist Thomas S. Ray in the early 1990s in which computer programs compete for time (central processing unit (CPU) time) and space (access to main memory). In this context, the computer programs in Tierra are considered to be evolvable and can mutate, self-replicate and recombine. Tierra's virtual machine is written in C. It operates on a custom instruction set designed to facilitate code changes and reordering, including features such as jump to template (as opposed to the relative or absolute jumps common to most instruction sets).",
+        "revisionId": 1371079302,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Thomas Ray"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 193
+      }
+    },
     "concept-transfer-entropy": {
       "conceptId": "concept-transfer-entropy",
       "summary": "Transfer entropy is a non-parametric statistic that measures the directed, time-asymmetric transfer of information between two random processes. The transfer entropy from X to Y is the amount by which knowing the past of X reduces uncertainty about the future of Y, given Y's own past. It is defined with Shannon entropy and has been extended to other kinds of entropy.",
@@ -4007,6 +4927,29 @@
         "row": 164
       }
     },
+    "concept-turing-machine": {
+      "conceptId": "concept-turing-machine",
+      "summary": "A Turing machine is a mathematical model of computation: an abstract machine that reads and writes symbols on an infinite tape divided into cells, following a table of rules. A head sits over one cell; at each step the machine reads the symbol there and, according to a finite table indexed by its current state and that symbol, writes a symbol, moves the head one cell left or right, or halts. Despite its simplicity, it can implement any computer algorithm.",
+      "wikipedia": {
+        "title": "Turing machine",
+        "url": "https://en.wikipedia.org/wiki/Turing_machine",
+        "description": "Computation model defining an abstract machine",
+        "extract": "A Turing machine is a mathematical model of computation describing an abstract machine that manipulates symbols on a strip of tape according to a table of rules. Despite the model's simplicity, it is capable of implementing any computer algorithm.\nThe machine operates on an infinite memory tape divided into discrete cells, each of which can hold a single symbol drawn from a finite set of symbols called the alphabet of the machine. It has a \"head\" that, at any point in the machine's operation, is positioned over one of these cells, and a \"state\" selected from a finite set of states. At each step of its operation, the head reads the symbol in its cell. Then, based on the symbol and the machine's own present state, the machine writes a symbol into the same cell, and moves the head one step to the left or the right, or halts the computation. The choice of which replacement symbol to write, which direction to move the head, and whether to halt is based on a finite table that specifies what to do for each combination of the current state and the symbol that is read. As with a real computer program, it is possible for a Turing machine to go into an infinite loop which will never halt.\nThe Turing machine was invented in 1936 by Alan Turing, who called it an \"a-machine\" (automatic machine). It was Turing's doctoral advisor, Alonzo Church, who later coined the term \"Turing machine\" in a review. With this model, Turing was able to answer two questions in the negative:\nThus by providing a mathematical description of a very simple device capable of arbitrary computations, he was able to prove properties of computation in general—and in particular, the uncomputability of the Entscheidungsproblem, or 'decision problem' (whether every mathematical statement is provable or disprovable).\nTuring machines proved the existence of fundamental limitations on the power of mechanical computation.\nWhile they can express arbitrary computations, their minimalist design makes them too slow for computation in practice: real-world computers are based on different designs that, unlike Turing machines, use random-access memory.\nTuring completeness is the ability for a model of computation or a system of instructions to simulate a Turing machine. A programming language that is Turing complete is theoretically capable of expressing all tasks accomplishable by computers; nearly all programming languages are Turing complete if the limitations of finite memory are ignored.",
+        "revisionId": 1391378193,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alan Turing"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 185
+      }
+    },
     "concept-turing-patterns": {
       "conceptId": "concept-turing-patterns",
       "summary": "A Turing pattern is a pattern such as stripes or spots that arises spontaneously from a uniform state, as described by Alan Turing in his 1952 paper \"The Chemical Basis of Morphogenesis\". It results from a Turing instability, produced by the interplay of chemical reaction with different diffusion rates of the chemical species. The mechanism is surprising because diffusion alone would be expected to smooth differences out.",
@@ -4028,6 +4971,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 82
+      }
+    },
+    "concept-universal-turing-machine": {
+      "conceptId": "concept-universal-turing-machine",
+      "summary": "A universal Turing machine is a Turing machine that can compute any computable sequence — in other words, it can simulate any other Turing machine given a description of it. Alan Turing described it in his 1936 paper \"On Computable Numbers, with an Application to the Entscheidungsproblem\", proving that such a universal machine is possible.",
+      "wikipedia": {
+        "title": "Universal Turing machine",
+        "url": "https://en.wikipedia.org/wiki/Universal_Turing_machine",
+        "description": "Type of Turing machine",
+        "extract": "In computer science, a universal Turing machine (UTM) is a Turing machine capable of computing any computable sequence, as described by Alan Turing in his seminal paper \"On Computable Numbers, with an Application to the Entscheidungsproblem\". Or, in other words, a Turing machine that is capable of simulating any other specialized Turing machines.\nCommon sense might say that a universal machine is impossible, but Turing proves that it is possible. He suggested that we may compare a human in the process of computing a real number to a machine that is only capable of a finite number of conditions ⁠q1,q2,…,qR⁠; which will be called \"m-configurations\". He then described the operation of such machine, as described below, and argued:\nTuring introduced the idea of such a machine in 1936–1937.",
+        "revisionId": 1391744225,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alan Turing"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 186
       }
     },
     "concept-viable-systems-theory": {
@@ -4056,6 +5022,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 31
+      }
+    },
+    "concept-von-neumann-universal-constructor": {
+      "conceptId": "concept-von-neumann-universal-constructor",
+      "summary": "John von Neumann's universal constructor is a self-replicating machine designed in the 1940s, without a computer, within a cellular automaton. Its details were published in Theory of Self-Reproducing Automata, completed by Arthur Burks in 1966 after von Neumann's death. It is regarded as foundational for automata theory, complex systems and artificial life.",
+      "wikipedia": {
+        "title": "Von Neumann universal constructor",
+        "url": "https://en.wikipedia.org/wiki/Von_Neumann_universal_constructor",
+        "description": "Self-replicating cellular automaton",
+        "extract": "John von Neumann's universal constructor is a self-replicating machine in a cellular automaton (CA) environment. It was designed in the 1940s, without the use of a computer. The fundamental details of the machine were published in von Neumann's book Theory of Self-Reproducing Automata, completed in 1966 by Arthur W. Burks after von Neumann's death. It is regarded as foundational for automata theory, complex systems, and artificial life. Indeed, Nobel Laureate Sydney Brenner considered von Neumann's work on self-reproducing automata (together with Turing's work on computing machines) central to biological theory as well, allowing us to \"discipline our thoughts about machines, both natural and artificial.\"\nVon Neumann's goal, as specified in his lectures at the University of Illinois in 1949, was to design a machine whose complexity could grow automatically akin to biological organisms under natural selection. He asked what is the threshold of complexity that must be crossed for machines to be able to evolve. His answer was to specify an abstract machine which, when run, would replicate itself. In his design, the self-replicating machine consists of three parts: a \"description\" of ('blueprint' or program for) itself, a universal constructor mechanism that can read any description and construct the machine (sans description) encoded in that description, and a universal copy machine that can make copies of any description. After the universal constructor has been used to construct a new machine encoded in the description, the copy machine is used to create a copy of that description, and this copy is passed on to the new machine, resulting in a working replication of the original machine that can keep on reproducing. Some machines will do this backwards, copying the description and then building a machine. Crucially, the self-reproducing machine can evolve by accumulating mutations of the description, not the machine itself, thus gaining the ability to grow in complexity.\nTo define his machine in more detail, von Neumann applied Ulam's concept of a cellular automaton — Stanisław Ulam invented \"cellular automaton\" in the context of the von Neumann work on the self-reproducing automaton. The specific one he used consists of a two-dimensional grid of cells, each of which can be in one of 29 states at any point in time. At each timestep, each cell updates its state depending on the states of the surrounding cells at the prior timestep. The rules governing these updates are identical for all cells.\nThe universal constructor is a certain pattern of cell states in this cellular automaton. It contains one line of cells that serve as the description (akin to Turing's tape), encoding a sequence of instructions that serve as a 'blueprint' for the machine. The machine reads these instructions one by one and performs the corresponding actions. The instructions direct the machine to use its 'construction arm' (another automaton that functions like an operating system) to build a copy of the machine, without the description tape, at some other location in the cell grid. The description cannot contain instructions to build an equally long description tape, just as a container cannot contain a container of the same size. Therefore, the machine includes the separate copy machine which reads the description tape and passes a copy to the newly constructed machine. The resulting new set of universal constructor and copy machines plus description tape is identical to the old one, and it proceeds to replicate again.",
+        "revisionId": 1384875889,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [
+        "John von Neumann"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 188
       }
     },
     "concept-watts-strogatz-model": {
@@ -4392,6 +5381,34 @@
         "row": 7
       }
     },
+    "Arianna Rosenbluth": {
+      "name": "Arianna Rosenbluth",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Arianna W. Rosenbluth",
+        "url": "https://en.wikipedia.org/wiki/Arianna_W._Rosenbluth",
+        "description": "American physicist and computer scientist (1927-2020)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 209
+      }
+    },
+    "Aristid Lindenmayer": {
+      "name": "Aristid Lindenmayer",
+      "researcherId": "person-aristid-lindenmayer",
+      "wikipedia": {
+        "title": "Aristid Lindenmayer",
+        "url": "https://en.wikipedia.org/wiki/Aristid_Lindenmayer",
+        "description": "Hungarian biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 207
+      }
+    },
     "Arthur Koestler": {
       "name": "Arthur Koestler",
       "researcherId": "person-arthur-koestler",
@@ -4432,6 +5449,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 96
+      }
+    },
+    "Augusta Teller": {
+      "name": "Augusta Teller",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Augusta H. Teller",
+        "url": "https://en.wikipedia.org/wiki/Augusta_H._Teller",
+        "description": "American scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 210
       }
     },
     "Balthasar van der Pol": {
@@ -4490,6 +5521,20 @@
         "row": 79
       }
     },
+    "Brosl Hasslacher": {
+      "name": "Brosl Hasslacher",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Brosl Hasslacher",
+        "url": "https://en.wikipedia.org/wiki/Brosl_Hasslacher",
+        "description": "American theoretical physicist (1941–2005)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 206
+      }
+    },
     "Bruce Reed": {
       "name": "Bruce Reed",
       "researcherId": null,
@@ -4546,6 +5591,20 @@
         "row": 173
       }
     },
+    "Carl Hewitt": {
+      "name": "Carl Hewitt",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Carl Hewitt",
+        "url": "https://en.wikipedia.org/wiki/Carl_Hewitt",
+        "description": "American computer scientist; Planner programming language designer (1944–2022)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 179
+      }
+    },
     "Chao Tang": {
       "name": "Chao Tang",
       "researcherId": "person-chao-tang",
@@ -4588,6 +5647,20 @@
         "row": 15
       }
     },
+    "Charles Ofria": {
+      "name": "Charles Ofria",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Charles Ofria",
+        "url": "https://en.wikipedia.org/wiki/Charles_Ofria",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 190
+      }
+    },
     "Chris Argyris": {
       "name": "Chris Argyris",
       "researcherId": "person-chris-argyris",
@@ -4614,6 +5687,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 80
+      }
+    },
+    "Christoph Adami": {
+      "name": "Christoph Adami",
+      "researcherId": "person-christoph-adami",
+      "wikipedia": {
+        "title": "Chris Adami",
+        "url": "https://en.wikipedia.org/wiki/Chris_Adami",
+        "description": "German-American academic"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 191
+      }
+    },
+    "Christopher Langton": {
+      "name": "Christopher Langton",
+      "researcherId": "person-christopher-langton",
+      "wikipedia": {
+        "title": "Christopher Langton",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Langton",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 187
       }
     },
     "Christos Faloutsos": {
@@ -4712,6 +5813,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 161
+      }
+    },
+    "Craig Reynolds": {
+      "name": "Craig Reynolds",
+      "researcherId": "person-craig-reynolds",
+      "wikipedia": {
+        "title": "Craig Reynolds (computer graphics)",
+        "url": "https://en.wikipedia.org/wiki/Craig_Reynolds_(computer_graphics)",
+        "description": "American computer graphics expert (born 1953)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 176
       }
     },
     "Damon Centola": {
@@ -4894,6 +6009,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 65
+      }
+    },
+    "Edward Teller": {
+      "name": "Edward Teller",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Edward Teller",
+        "url": "https://en.wikipedia.org/wiki/Edward_Teller",
+        "description": "Hungarian-American physicist (1908–2003)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 211
       }
     },
     "Edwin Hutchins": {
@@ -5148,6 +6277,20 @@
         "row": 54
       }
     },
+    "Hans-Paul Schwefel": {
+      "name": "Hans-Paul Schwefel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Hans-Paul Schwefel",
+        "url": "https://en.wikipedia.org/wiki/Hans-Paul_Schwefel",
+        "description": "German computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 196
+      }
+    },
     "Heinz von Foerster": {
       "name": "Heinz von Foerster",
       "researcherId": "person-heinz-von-foerster",
@@ -5230,6 +6373,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 25
+      }
+    },
+    "Ingo Rechenberg": {
+      "name": "Ingo Rechenberg",
+      "researcherId": "person-ingo-rechenberg",
+      "wikipedia": {
+        "title": "Ingo Rechenberg",
+        "url": "https://en.wikipedia.org/wiki/Ingo_Rechenberg",
+        "description": "German researcher and academic (1934–2021)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 195
       }
     },
     "Isaac Newton": {
@@ -5344,6 +6501,20 @@
         "row": 55
       }
     },
+    "James Kennedy": {
+      "name": "James Kennedy",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "James Kennedy (social psychologist)",
+        "url": "https://en.wikipedia.org/wiki/James_Kennedy_(social_psychologist)",
+        "description": "American social psychologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 201
+      }
+    },
     "James Yorke": {
       "name": "James Yorke",
       "researcherId": "person-james-yorke",
@@ -5400,6 +6571,20 @@
         "row": 164
       }
     },
+    "John Conway": {
+      "name": "John Conway",
+      "researcherId": "person-john-conway",
+      "wikipedia": {
+        "title": "John Horton Conway",
+        "url": "https://en.wikipedia.org/wiki/John_Horton_Conway",
+        "description": "English mathematician (1937–2020)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 188
+      }
+    },
     "John Holland": {
       "name": "John Holland",
       "researcherId": "person-john-holland",
@@ -5412,6 +6597,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 36
+      }
+    },
+    "John Koza": {
+      "name": "John Koza",
+      "researcherId": "person-john-koza",
+      "wikipedia": {
+        "title": "John Koza",
+        "url": "https://en.wikipedia.org/wiki/John_Koza",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 194
       }
     },
     "John von Neumann": {
@@ -5440,6 +6639,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 146
+      }
+    },
+    "Joshua Epstein": {
+      "name": "Joshua Epstein",
+      "researcherId": "person-joshua-epstein",
+      "wikipedia": {
+        "title": "Joshua M. Epstein",
+        "url": "https://en.wikipedia.org/wiki/Joshua_M._Epstein",
+        "description": "Professor of Epidemiology"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 177
       }
     },
     "Josiah Willard Gibbs": {
@@ -5498,6 +6711,20 @@
         "row": 44
       }
     },
+    "Kenneth Stanley": {
+      "name": "Kenneth Stanley",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Kenneth Stanley",
+        "url": "https://en.wikipedia.org/wiki/Kenneth_Stanley",
+        "description": "Artificial intelligence researcher, author"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 197
+      }
+    },
     "Kenneth Wilson": {
       "name": "Kenneth Wilson",
       "researcherId": "person-kenneth-wilson",
@@ -5538,6 +6765,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 138
+      }
+    },
+    "Lawrence Fogel": {
+      "name": "Lawrence Fogel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Lawrence J. Fogel",
+        "url": "https://en.wikipedia.org/wiki/Lawrence_J._Fogel",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 193
+      }
+    },
+    "Leigh Tesfatsion": {
+      "name": "Leigh Tesfatsion",
+      "researcherId": "person-leigh-tesfatsion",
+      "wikipedia": {
+        "title": "Leigh Tesfatsion",
+        "url": "https://en.wikipedia.org/wiki/Leigh_Tesfatsion",
+        "description": "American economist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 183
       }
     },
     "Leo Szilard": {
@@ -5666,6 +6921,20 @@
         "row": 145
       }
     },
+    "Marco Dorigo": {
+      "name": "Marco Dorigo",
+      "researcherId": "person-marco-dorigo",
+      "wikipedia": {
+        "title": "Marco Dorigo",
+        "url": "https://en.wikipedia.org/wiki/Marco_Dorigo",
+        "description": "Italian researcher in evolutionary computing"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 203
+      }
+    },
     "Margaret Mead": {
       "name": "Margaret Mead",
       "researcherId": "person-margaret-mead",
@@ -5720,6 +6989,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 142
+      }
+    },
+    "Marshall Rosenbluth": {
+      "name": "Marshall Rosenbluth",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Marshall Rosenbluth",
+        "url": "https://en.wikipedia.org/wiki/Marshall_Rosenbluth",
+        "description": "American physicist (1927–2003)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 208
       }
     },
     "Marston Morse": {
@@ -5792,6 +7075,34 @@
         "row": 27
       }
     },
+    "Michael Rabin": {
+      "name": "Michael Rabin",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Michael O. Rabin",
+        "url": "https://en.wikipedia.org/wiki/Michael_O._Rabin",
+        "description": "Israeli mathematician and computer scientist (1931–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 186
+      }
+    },
+    "Michael Wooldridge": {
+      "name": "Michael Wooldridge",
+      "researcherId": "person-michael-wooldridge",
+      "wikipedia": {
+        "title": "Michael Wooldridge (computer scientist)",
+        "url": "https://en.wikipedia.org/wiki/Michael_Wooldridge_(computer_scientist)",
+        "description": "British computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 180
+      }
+    },
     "Michel Hénon": {
       "name": "Michel Hénon",
       "researcherId": "person-michel-henon",
@@ -5832,6 +7143,48 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 14
+      }
+    },
+    "Nicholas Metropolis": {
+      "name": "Nicholas Metropolis",
+      "researcherId": "person-nicholas-metropolis",
+      "wikipedia": {
+        "title": "Nicholas Metropolis",
+        "url": "https://en.wikipedia.org/wiki/Nicholas_Metropolis",
+        "description": "Greek-American physicist and mathematician (1915–1999)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 199
+      }
+    },
+    "Nigel Gilbert": {
+      "name": "Nigel Gilbert",
+      "researcherId": "person-nigel-gilbert",
+      "wikipedia": {
+        "title": "Nigel Gilbert",
+        "url": "https://en.wikipedia.org/wiki/Nigel_Gilbert",
+        "description": "British sociologist (born 1950)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 181
+      }
+    },
+    "Nils Aall Barricelli": {
+      "name": "Nils Aall Barricelli",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Nils Aall Barricelli",
+        "url": "https://en.wikipedia.org/wiki/Nils_Aall_Barricelli",
+        "description": "Norwegian-Italian mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 192
       }
     },
     "Norbert Wiener": {
@@ -6086,6 +7439,34 @@
         "row": 10
       }
     },
+    "Risto Miikkulainen": {
+      "name": "Risto Miikkulainen",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Risto Miikkulainen",
+        "url": "https://en.wikipedia.org/wiki/Risto_Miikkulainen",
+        "description": "Finnish-American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 198
+      }
+    },
+    "Robert Axtell": {
+      "name": "Robert Axtell",
+      "researcherId": "person-robert-axtell",
+      "wikipedia": {
+        "title": "Robert Axtell",
+        "url": "https://en.wikipedia.org/wiki/Robert_Axtell",
+        "description": "American professor"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 178
+      }
+    },
     "Robert May": {
       "name": "Robert May",
       "researcherId": "person-robert-may",
@@ -6170,6 +7551,20 @@
         "row": 132
       }
     },
+    "Russell Eberhart": {
+      "name": "Russell Eberhart",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Russell C. Eberhart",
+        "url": "https://en.wikipedia.org/wiki/Russell_C._Eberhart",
+        "description": "American electrical engineer"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 202
+      }
+    },
     "Réka Albert": {
       "name": "Réka Albert",
       "researcherId": "person-reka-albert",
@@ -6182,6 +7577,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 120
+      }
+    },
+    "Scott Kirkpatrick": {
+      "name": "Scott Kirkpatrick",
+      "researcherId": "person-scott-kirkpatrick",
+      "wikipedia": {
+        "title": "Scott Kirkpatrick",
+        "url": "https://en.wikipedia.org/wiki/Scott_Kirkpatrick",
+        "description": "Israeli computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 204
       }
     },
     "Sergey Brin": {
@@ -6282,6 +7691,20 @@
         "row": 51
       }
     },
+    "Stanislaw Ulam": {
+      "name": "Stanislaw Ulam",
+      "researcherId": "person-stanislaw-ulam",
+      "wikipedia": {
+        "title": "Stanisław Ulam",
+        "url": "https://en.wikipedia.org/wiki/Stanis%C5%82aw_Ulam",
+        "description": "Polish mathematician and physicist (1909–1984)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 184
+      }
+    },
     "Stanley Milgram": {
       "name": "Stanley Milgram",
       "researcherId": "person-stanley-milgram",
@@ -6322,6 +7745,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 107
+      }
+    },
+    "Stephen Wolfram": {
+      "name": "Stephen Wolfram",
+      "researcherId": "person-stephen-wolfram",
+      "wikipedia": {
+        "title": "Stephen Wolfram",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Wolfram",
+        "description": "British-American scientist (born 1959)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 185
       }
     },
     "Steven Strogatz": {
@@ -6380,6 +7817,34 @@
         "row": 31
       }
     },
+    "Thomas Ray": {
+      "name": "Thomas Ray",
+      "researcherId": "person-thomas-ray",
+      "wikipedia": {
+        "title": "Thomas S. Ray",
+        "url": "https://en.wikipedia.org/wiki/Thomas_S._Ray",
+        "description": "American zoologist (born 1954)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 189
+      }
+    },
+    "Thomas Schelling": {
+      "name": "Thomas Schelling",
+      "researcherId": "person-thomas-schelling",
+      "wikipedia": {
+        "title": "Thomas Schelling",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Schelling",
+        "description": "American economist (1921–2016)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 175
+      }
+    },
     "Tien Yien Li": {
       "name": "Tien Yien Li",
       "researcherId": "person-tien-yien-li",
@@ -6392,6 +7857,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 66
+      }
+    },
+    "Uri Wilensky": {
+      "name": "Uri Wilensky",
+      "researcherId": "person-uri-wilensky",
+      "wikipedia": {
+        "title": "Uri Wilensky",
+        "url": "https://en.wikipedia.org/wiki/Uri_Wilensky",
+        "description": "American academic and programmer"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 200
+      }
+    },
+    "Uriel Frisch": {
+      "name": "Uriel Frisch",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Uriel Frisch",
+        "url": "https://en.wikipedia.org/wiki/Uriel_Frisch",
+        "description": "French mathematical physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 205
       }
     },
     "Vincent Blondel": {
@@ -6434,6 +7927,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 90
+      }
+    },
+    "W. Brian Arthur": {
+      "name": "W. Brian Arthur",
+      "researcherId": "person-w-brian-arthur",
+      "wikipedia": {
+        "title": "W. Brian Arthur",
+        "url": "https://en.wikipedia.org/wiki/W._Brian_Arthur",
+        "description": "American economist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 182
+      }
+    },
+    "W. K. Hastings": {
+      "name": "W. K. Hastings",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "W. K. Hastings",
+        "url": "https://en.wikipedia.org/wiki/W._K._Hastings",
+        "description": "Canadian statistician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 212
       }
     },
     "W. Ross Ashby": {

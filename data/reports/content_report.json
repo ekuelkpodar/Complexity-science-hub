@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 164,
+  "conceptsWithContent": 204,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -8,6 +8,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Fitness_landscape"
+    },
+    {
+      "concept": "Agent-Based Modeling",
+      "originalUrl": "https://en.wikipedia.org/wiki/Agent-Based_Modeling",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_model"
     },
     {
       "concept": "Algorithmic Complexity",
@@ -59,6 +66,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Complex_network"
     },
     {
+      "concept": "Complex Systems Simulation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complex_Systems_Simulation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Computer_simulation"
+    },
+    {
       "concept": "Complexity Measures",
       "originalUrl": "https://en.wikipedia.org/wiki/Halstead_complexity_measures",
       "originalStatus": "ok",
@@ -85,6 +99,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Complex_contagion"
+    },
+    {
+      "concept": "Continuous Automata",
+      "originalUrl": "https://en.wikipedia.org/wiki/Continuous_Automata",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Continuous_automaton"
     },
     {
       "concept": "Coupled Systems",
@@ -122,6 +143,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Diffusion_process"
     },
     {
+      "concept": "Digital Organisms",
+      "originalUrl": "https://en.wikipedia.org/wiki/Digital_Organisms",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Digital_organism"
+    },
+    {
       "concept": "Directed Graphs",
       "originalUrl": "https://en.wikipedia.org/wiki/Directed_Graphs",
       "originalStatus": "missing",
@@ -134,6 +162,20 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Downward_causation"
+    },
+    {
+      "concept": "Economic Simulations",
+      "originalUrl": "https://en.wikipedia.org/wiki/Economic_Simulations",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_computational_economics"
+    },
+    {
+      "concept": "Elementary Automata",
+      "originalUrl": "https://en.wikipedia.org/wiki/Elementary_Automata",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Elementary_cellular_automaton"
     },
     {
       "concept": "Emergence Theory",
@@ -185,6 +227,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Holon_(philosophy)"
     },
     {
+      "concept": "Individual Agents",
+      "originalUrl": "https://en.wikipedia.org/wiki/Individual_Agents",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_model"
+    },
+    {
       "concept": "Information Cascades",
       "originalUrl": "https://en.wikipedia.org/wiki/Information_Cascades",
       "originalStatus": "missing",
@@ -220,6 +269,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Intervention_theory"
     },
     {
+      "concept": "Large-Scale Simulation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Large-Scale_Simulation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Computer_simulation"
+    },
+    {
       "concept": "Learning Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Learning_Systems",
       "originalStatus": "missing",
@@ -239,6 +295,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Lyapunov_exponent"
+    },
+    {
+      "concept": "Multi-Agent Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multi-Agent_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Multi-agent_system"
     },
     {
       "concept": "Multi-Level Emergence",
@@ -290,6 +353,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Kuramoto_model"
     },
     {
+      "concept": "Probabilistic Automata",
+      "originalUrl": "https://en.wikipedia.org/wiki/Probabilistic_Automata",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Probabilistic_automaton"
+    },
+    {
       "concept": "Random Graphs",
       "originalUrl": "https://en.wikipedia.org/wiki/Random_Graphs",
       "originalStatus": "missing",
@@ -316,6 +386,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Small-world_network"
+    },
+    {
+      "concept": "Social Simulations",
+      "originalUrl": "https://en.wikipedia.org/wiki/Social_Simulations",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_simulation"
     },
     {
       "concept": "Spontaneous Order",
@@ -374,7 +451,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     }
   ],
-  "peopleWithLinks": 173,
+  "peopleWithLinks": 211,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -404,7 +481,7 @@
       "domain": "Computational Complexity Science",
       "order": 5,
       "concepts": 44,
-      "withContent": 0
+      "withContent": 40
     },
     {
       "domain": "Biological Complexity",
