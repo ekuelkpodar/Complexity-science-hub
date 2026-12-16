@@ -29,7 +29,7 @@ export const learningPaths: LearningPath[] = [
       intermediate: ["Complex Adaptive Systems", "Nonlinear Dynamics", "Complex Networks", "Phase Transitions", "Scaling Laws"],
       advanced: ["Self-Organized Criticality", "Edge of Chaos", "Effective Complexity", "Causal Emergence", "Universality"],
     },
-    simulationSlugs: ["game-of-life", "boids", "logistic-map"],
+    simulationSlugs: ["game-of-life", "boids", "logistic-map", "sandpile", "ising-model"],
   },
   {
     slug: "network-science",
@@ -40,7 +40,7 @@ export const learningPaths: LearningPath[] = [
       intermediate: ["Preferential Attachment", "Community Detection", "Modularity", "Epidemic Spreading", "Cascading Failures", "Network Motifs"],
       advanced: ["Multiplex Networks", "Temporal Networks", "Higher-Order Networks", "Stochastic Block Models", "Controllability", "Error and Attack Tolerance"],
     },
-    simulationSlugs: ["network-contagion"],
+    simulationSlugs: ["network-contagion", "watts-strogatz", "barabasi-albert", "percolation", "cascading-failures"],
   },
   {
     slug: "dynamical-systems-and-chaos",
@@ -51,7 +51,7 @@ export const learningPaths: LearningPath[] = [
       intermediate: ["Bifurcation Theory", "Deterministic Chaos", "Strange Attractors", "Lyapunov Exponents", "Synchronization"],
       advanced: ["Delay Embedding", "Chaos Control", "Koopman Operator Theory", "Sparse Identification of Nonlinear Dynamics", "Reservoir Computing", "Critical Transitions"],
     },
-    simulationSlugs: ["lorenz-attractor", "logistic-map"],
+    simulationSlugs: ["lorenz-attractor", "logistic-map", "kuramoto-synchronization", "predator-prey"],
   },
   {
     slug: "cybernetics-and-control-theory",
@@ -84,7 +84,7 @@ export const learningPaths: LearningPath[] = [
       intermediate: ["Elementary Automata", "Genetic Algorithms", "Evolutionary Computation", "Artificial Life", "Multi-Agent Systems"],
       advanced: ["Algorithmic Complexity", "Kolmogorov Complexity", "Computational Irreducibility", "Undecidability", "Rule 110 Universality"],
     },
-    simulationSlugs: ["game-of-life", "boids"],
+    simulationSlugs: ["game-of-life", "boids", "artificial-life", "ising-model"],
   },
   {
     slug: "biological-complexity",
@@ -95,7 +95,7 @@ export const learningPaths: LearningPath[] = [
       intermediate: ["Gene Regulatory Networks", "Morphogenesis", "Food Webs", "Coevolution", "Evolutionary Dynamics"],
       advanced: ["NK Fitness Landscapes", "Hypercycles", "Major Transitions in Evolution", "Evolvability", "Criticality in the Brain", "Assembly Theory"],
     },
-    simulationSlugs: ["logistic-map", "game-of-life"],
+    simulationSlugs: ["logistic-map", "game-of-life", "predator-prey", "reaction-diffusion", "nk-landscapes", "evolutionary-games", "artificial-life"],
   },
   {
     slug: "social-and-economic-complexity",
@@ -106,7 +106,7 @@ export const learningPaths: LearningPath[] = [
       intermediate: ["Opinion Dynamics", "Threshold Models", "Path Dependence", "Increasing Returns", "Complexity Economics", "Evolution of Cooperation"],
       advanced: ["Agent-Based Economics", "Economic Complexity Index", "Financial Instability Hypothesis", "Cliodynamics", "Systemic Risk"],
     },
-    simulationSlugs: ["network-contagion"],
+    simulationSlugs: ["network-contagion", "schelling-segregation", "innovation-diffusion", "evolutionary-games", "minority-game"],
   },
   {
     slug: "collective-intelligence",
@@ -117,7 +117,7 @@ export const learningPaths: LearningPath[] = [
       intermediate: ["Ant Colonies", "Bird Flocking", "Stigmergy", "Prediction Markets", "Crowdsourcing"],
       advanced: ["Collective Computation", "Distributed Cognition", "Hybrid Intelligence", "Human-AI Systems"],
     },
-    simulationSlugs: ["boids"],
+    simulationSlugs: ["boids", "minority-game"],
   },
   {
     slug: "complex-systems-and-artificial-intelligence",
@@ -139,7 +139,7 @@ export const learningPaths: LearningPath[] = [
       intermediate: ["Cascading Failures", "Interdependent Systems", "Infrastructure Resilience", "Power Grids", "Systemic Risk"],
       advanced: ["Normal Accidents", "Resilience Engineering", "Highly Optimized Tolerance", "Robust Yet Fragile", "Antifragility"],
     },
-    simulationSlugs: ["network-contagion"],
+    simulationSlugs: ["network-contagion", "cascading-failures", "percolation"],
   },
 ];
 

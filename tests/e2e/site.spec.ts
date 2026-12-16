@@ -413,6 +413,13 @@ test.describe("learning paths and resources", () => {
     await expect(page.getByTestId("progress-text")).toHaveText("0 / 15");
   });
 
+  test("a learning path links to its simulations", async ({ page }) => {
+    await page.goto("/learning/network-science/");
+    for (const name of [/Watts–Strogatz networks/, /Barabási–Albert networks/, /Percolation/]) await expect(page.getByRole("link", { name }).first()).toBeVisible();
+    await page.getByRole("link", { name: /Watts–Strogatz networks/ }).first().click();
+    await expect(page).toHaveURL(/\/simulations\/watts-strogatz\/$/);
+  });
+
   test("resources are safe external links in six categories", async ({ page }) => {
     await page.goto("/resources/");
     await expect(page.locator("main section")).toHaveCount(6);
