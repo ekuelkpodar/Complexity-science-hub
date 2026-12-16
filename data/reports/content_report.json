@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 696,
+  "conceptsWithContent": 711,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -1116,6 +1116,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Path_dependence"
     },
     {
+      "concept": "Pattern-Oriented Modelling",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Pattern-oriented_modeling"
+    },
+    {
       "concept": "Persistent Homology",
       "originalUrl": "https://en.wikipedia.org/wiki/Persistent_Homology",
       "originalStatus": "missing",
@@ -1529,7 +1536,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 668,
+  "peopleWithLinks": 675,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1709,7 +1716,7 @@
       "domain": "Modelling, Inference and Methods",
       "order": 30,
       "concepts": 18,
-      "withContent": 0
+      "withContent": 15
     },
     {
       "domain": "Institutions and Landmark Works",

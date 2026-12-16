@@ -683,6 +683,30 @@
         "row": 624
       }
     },
+    "concept-approximate-bayesian-computation": {
+      "conceptId": "concept-approximate-bayesian-computation",
+      "summary": "Approximate Bayesian computation (ABC) is a class of computational methods rooted in Bayesian statistics for estimating the posterior distributions of model parameters. In model-based inference the likelihood function is central, since it expresses the probability of the observed data under a model; for simple models it can be written down analytically, but for more complex ones a formula may be elusive or very costly to evaluate. ABC methods bypass evaluating the likelihood, widening the range of models open to statistical inference at the cost of some assumptions and approximations.",
+      "wikipedia": {
+        "title": "Approximate Bayesian computation",
+        "url": "https://en.wikipedia.org/wiki/Approximate_Bayesian_computation",
+        "description": "Computational method in Bayesian statistics",
+        "extract": "Approximate Bayesian computation (ABC) constitutes a class of computational methods rooted in Bayesian statistics that can be used to estimate the posterior distributions of model parameters.\nIn all model-based statistical inference, the likelihood function is of central importance, since it expresses the probability of the observed data under a particular statistical model, and thus quantifies the support data lend to particular values of parameters and to choices among different models. For simple models, an analytical formula for the likelihood function can typically be derived. However, for more complex models, an analytical formula might be elusive or the likelihood function might be computationally very costly to evaluate.\nABC methods bypass the evaluation of the likelihood function. In this way, ABC methods widen the realm of models for which statistical inference can be considered. ABC methods are mathematically well-founded, but they inevitably make assumptions and approximations whose impact needs to be carefully assessed. Furthermore, the wider application domain of ABC exacerbates the challenges of parameter estimation and model selection.\nABC has rapidly gained popularity over the last years and in particular for the analysis of complex problems arising in biological sciences, e.g. in population genetics, ecology, epidemiology, systems biology, and in radio propagation.",
+        "revisionId": 1388800943,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Donald Rubin",
+        "Simon Tavaré"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 706
+      }
+    },
     "concept-approximate-entropy": {
       "conceptId": "concept-approximate-entropy",
       "summary": "Approximate entropy (ApEn) is a statistical technique for quantifying the regularity and unpredictability of fluctuations in time-series data. Moment statistics such as mean and variance, and rank-order statistics, cannot tell apart a perfectly regular series — where knowing one value predicts the next with certainty — from a random one where it gives no insight; approximate entropy is designed to capture that difference.",
@@ -1120,6 +1144,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 273
+      }
+    },
+    "concept-bayesian-inference": {
+      "conceptId": "concept-bayesian-inference",
+      "summary": "Bayesian inference is a method of statistical inference that uses Bayes' theorem to calculate the probability of a hypothesis given prior evidence and to update it as more information becomes available. Fundamentally, it uses a prior distribution to estimate posterior probabilities. It is an important technique in statistics, and Bayesian updating is particularly important in the dynamic analysis of a sequence of data.",
+      "wikipedia": {
+        "title": "Bayesian inference",
+        "url": "https://en.wikipedia.org/wiki/Bayesian_inference",
+        "description": "Method of statistical inference",
+        "extract": "Bayesian inference (/ˈbeɪziən/ BAY-zee-ən or /ˈbeɪʒən/ BAY-zhən) is a method of statistical inference in which Bayes' theorem is used to calculate a probability of a hypothesis, given prior evidence, and update it as more information becomes available. Fundamentally, Bayesian inference uses a prior distribution to estimate posterior probabilities. Bayesian inference is an important technique in statistics, and especially in mathematical statistics. Bayesian updating is particularly important in the dynamic analysis of a sequence of data. Bayesian inference has found application in a wide range of activities, including science, engineering, philosophy, medicine, sport, psychology, and law. In the philosophy of decision theory, Bayesian inference is closely related to subjective probability, often called \"Bayesian probability\".",
+        "revisionId": 1385049036,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Thomas Bayes",
+        "Pierre-Simon Laplace"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 705
       }
     },
     "concept-belousov-zhabotinsky-reaction": {
@@ -1737,6 +1785,51 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 391
+      }
+    },
+    "concept-causal-inference": {
+      "conceptId": "concept-causal-inference",
+      "summary": "Causal inference is the process of determining the independent, actual effect of a particular phenomenon that is part of a larger system. It differs from inferring association in that it analyses how an effect variable responds when its cause is changed. It is said to provide the evidence for causality theorised by causal reasoning, and is widely studied across the sciences.",
+      "wikipedia": {
+        "title": "Causal inference",
+        "url": "https://en.wikipedia.org/wiki/Causal_inference",
+        "description": "Branch of statistics",
+        "extract": "Causal inference is the process of determining the independent, actual effect of a particular phenomenon that is a component of a larger system. The main difference between causal inference and inference of association is that causal inference analyzes the response of an effect variable when a cause of the effect variable is changed.\nThe study of why things occur is called etiology, and can be described using the language of scientific causal notation. Causal inference is said to provide the evidence of causality theorized by causal reasoning. Causal inference is widely studied across all sciences. Several innovations in the development and implementation of methodology designed to determine causality have proliferated in recent decades. Causal inference remains especially difficult where experimentation is difficult or impossible, which is common throughout most sciences.\nThe approaches to causal inference are broadly applicable across all types of scientific disciplines, and many methods of causal inference that were designed for certain disciplines have found use in other disciplines. This article outlines the basic process behind causal inference and details some of the more conventional tests used across different disciplines; however, this should not be mistaken as a suggestion that these methods apply only to those disciplines, merely that they are the most commonly used in that discipline.\nCausal inference is difficult to perform and there is significant debate amongst scientists about the proper way to determine causality. Despite other innovations, there remain concerns of misattribution by scientists of correlative results as causal, of the usage of incorrect methodologies by scientists, and of deliberate manipulation by scientists of analytical results in order to obtain statistically significant estimates. Particular concern is raised in the use of regression models, especially linear regression models.",
+        "revisionId": 1389706798,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Donald Rubin",
+        "Judea Pearl"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 707
+      }
+    },
+    "concept-causal-loop-diagrams": {
+      "conceptId": "concept-causal-loop-diagrams",
+      "summary": "A causal loop diagram (CLD) is a causal diagram, made of words and arrows, that shows how variables in a system are causally interrelated, and is accompanied by a narrative describing the situation it represents. Its closed loops, or causal feedback loops, are especially important because they can reveal non-obvious vicious and virtuous circles. The words are variables whose values change over time, and the arrows are causal links between them.",
+      "wikipedia": {
+        "title": "Causal loop diagram",
+        "url": "https://en.wikipedia.org/wiki/Causal_loop_diagram",
+        "description": "Visualization of variable interrelationships",
+        "extract": "A causal loop diagram (CLD) is a causal diagram that visualizes how different variables in a system are causally interrelated. The diagram consists of a set of words and arrows. Causal loop diagrams are accompanied by a narrative which describes the causally closed situation the CLD describes. Closed loops, or causal feedback loops, in the diagram are very important features of CLDs because they may help identify non-obvious vicious circles and virtuous circles.\nThe words with arrows coming in and out represent variables, or quantities whose value changes over time and the links represent a causal relationship between the two variables (i.e., they do not represent a material flow). A link marked + indicates a positive relation where an increase in the causal variable leads, all else equal, to an increase in the effect variable, or a decrease in the causal variable leads, all else equal, to a decrease in the effect variable. A link marked - indicates a negative relation where an increase in the causal variable leads, all else equal, to a decrease in the effect variable, or a decrease in the causal variable leads, all else equal, to an increase in the effect variable. A positive causal link can be said to lead to a change in the same direction, and an opposite link can be said to lead to change in the opposite direction, i.e. if the variable in which the link starts increases, the other variable decreases and vice versa.\nThe words without arrows are loop labels. As with the links, feedback loops have either positive (i.e., reinforcing) or negative (i.e., balancing) polarity. CLDs contain labels for these processes, often using numbering (e.g., B1 for the first balancing loop being described in a narrative, B2 for the second one, etc.), and phrases that describe the function of the loop (i.e., \"haste makes waste\"). A reinforcing loop is a cycle in which the effect of a variation in any variable propagates through the loop and returns to reinforce the initial deviation (i.e. if a variable increases in a reinforcing loop the effect through the cycle will return an increase to the same variable and vice versa). A balancing loop is a cycle in which the effect of a variation in any variable propagates through the loop and returns to the variable a deviation opposite to the initial one (i.e. if a variable increases in a balancing loop the effect through the cycle will return a decrease to the same variable and vice versa). Balancing loops are typically goal-seeking, or error-sensitive, processes and are presented with the variable indicating the goal of the loop. Reinforcing loops are typically vicious or virtuous cycles.",
+        "revisionId": 1383030306,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 699
       }
     },
     "concept-cellular-automata": {
@@ -10633,6 +10726,27 @@
         "row": 101
       }
     },
+    "concept-multiscale-modelling": {
+      "conceptId": "concept-multiscale-modelling",
+      "summary": "Multiscale modelling, or multiscale mathematics, is the field of solving problems with important features at several scales of time or space, such as the modelling of fluids, solids, polymers, proteins and nucleic acids, and of physical and chemical phenomena like adsorption, chemical reactions and diffusion. Statistical techniques are increasingly built into multiscale frameworks to pass information between scales and quantify uncertainty.",
+      "wikipedia": {
+        "title": "Multiscale modeling",
+        "url": "https://en.wikipedia.org/wiki/Multiscale_modeling",
+        "description": "Mathematical field",
+        "extract": "Multiscale modeling or multiscale mathematics is the field of solving problems that have important features at multiple scales of time and/or space. Important problems include multiscale modeling of fluids, solids, polymers, proteins, nucleic acids as well as various physical and chemical phenomena (like adsorption, chemical reactions, diffusion). Statistical modeling techniques are increasingly integrated into multiscale modeling frameworks to bridge information between scales and quantify uncertainty. These approaches allow researchers to combine atomistic, mesoscale, and continuum data using probabilistic methods, improving predictive accuracy in complex systems.\nAn example of such problems involve the Navier–Stokes equations for incompressible fluid flow.\nρ0(∂t𝐮+(𝐮⋅∇)𝐮)=∇⋅τ,∇⋅𝐮=0.\nIn a wide variety of applications, the stress tensor τ is given as a linear function of the gradient ∇u. Such a choice for τ has been proven to be sufficient for describing the dynamics of a broad range of fluids. However, its use for more complex fluids such as polymers is dubious. In such a case, it may be necessary to use multiscale modeling to accurately model the system such that the stress tensor can be extracted without requiring the computational cost of a full microscale simulation.",
+        "revisionId": 1367481833,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 712
+      }
+    },
     "concept-multistability": {
       "conceptId": "concept-multistability",
       "summary": "Multistability is the property of a dynamical system having several stable equilibrium points. Mathematically there must also be unstable equilibria between the stable ones, so which stable state the system settles into depends on where it starts and what pushes it.",
@@ -11730,6 +11844,27 @@
         "row": 648
       }
     },
+    "concept-participatory-modelling": {
+      "conceptId": "concept-participatory-modelling",
+      "summary": "Participatory modelling is an approach in which stakeholders and members of the public help build, test or use a conceptual or computer model of a system that affects them. It combines researchers' scientific knowledge with people's practical, local and often tacit knowledge to describe how a system works, explore possible futures and support decisions. It is used mostly for environmental and social-ecological problems such as natural resource and water management.",
+      "wikipedia": {
+        "title": "Participatory modeling",
+        "url": "https://en.wikipedia.org/wiki/Participatory_modeling",
+        "description": "Modeling approach in which stakeholders help build a model of a system",
+        "extract": "Participatory modeling (also participatory modelling, abbreviated PM) is an approach in which stakeholders and members of the public take part in building, testing or using a conceptual or computer model of a system that affects them. It brings together the scientific knowledge of researchers and the practical, local and often tacit knowledge of the people involved, to describe how a system works, to explore possible futures and to support decisions about it. Participatory modeling is used mostly for environmental and social-ecological problems, such as natural resource management, water management, land use and disaster planning, and also in fields such as public health and energy planning.\nThe term covers a family of related methods that differ in who takes part, at which stages of the modeling process, and for what purpose. Proponents argue that involving stakeholders yields better-informed models, supports shared understanding and social learning, and leads to decisions that are implemented with less conflict. Practitioners and critics have pointed out that participation is often nominal, that power differences between participants can shape the outcome, and that inconsistent reporting has made it hard to compare cases.",
+        "revisionId": 1390467511,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 703
+      }
+    },
     "concept-particle-swarm-optimization": {
       "conceptId": "concept-particle-swarm-optimization",
       "summary": "Particle swarm optimisation improves a population of candidate solutions, called particles, by moving them through the search space with simple formulas for position and velocity. Each particle is pulled toward its own best position so far and toward the best position found by its neighbours, moving the swarm toward good solutions. Attributed to Kennedy and Eberhart, it was first intended to simulate social behaviour such as the movement of bird flocks and fish schools.",
@@ -11752,6 +11887,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 198
+      }
+    },
+    "concept-path-analysis": {
+      "conceptId": "concept-path-analysis",
+      "summary": "In statistics, path analysis describes the directed dependencies among a set of variables, covering models equivalent to multiple regression, factor analysis, canonical correlation and discriminant analysis, as well as more general families of multivariate analysis of variance and covariance. Besides being a form of multiple regression focused on causality, it can be viewed as a special case of structural equation modelling in which only single indicators are used.",
+      "wikipedia": {
+        "title": "Path analysis (statistics)",
+        "url": "https://en.wikipedia.org/wiki/Path_analysis_(statistics)",
+        "description": "Statistical term",
+        "extract": "In statistics, path analysis is used to describe the directed dependencies among a set of variables. This includes models equivalent to any form of multiple regression analysis, factor analysis, canonical correlation analysis, discriminant analysis, as well as more general families of models in the multivariate analysis of variance and covariance analyses (MANOVA, ANOVA, ANCOVA).\nIn addition to being thought of as a form of multiple regression focusing on causality, path analysis can be viewed as a special case of structural equation modeling (SEM) – one in which only single indicators are employed for each of the variables in the causal model. That is, path analysis is SEM with a structural model, but no measurement model. Other terms used to refer to path analysis include causal modeling and analysis of covariance structures.\nPath analysis is considered by Judea Pearl to be a direct ancestor to the techniques of causal inference.",
+        "revisionId": 1296405728,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Sewall Wright"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 708
       }
     },
     "concept-path-dependence": {
@@ -11827,6 +11985,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 608
+      }
+    },
+    "concept-pattern-oriented-modelling": {
+      "conceptId": "concept-pattern-oriented-modelling",
+      "summary": "Pattern-oriented modelling (POM) is an approach to bottom-up complex systems analysis developed for modelling complex ecological and agent-based systems, with the aim of making ecological modelling more rigorous and comprehensive. Rather than approximating the real system as closely as possible — which, its proponents argue, inevitably leaves out relevant information or over-parameterises the model and loses predictive power — POM focuses on the relevant patterns in the real system.",
+      "wikipedia": {
+        "title": "Pattern-oriented modeling",
+        "url": "https://en.wikipedia.org/wiki/Pattern-oriented_modeling",
+        "description": null,
+        "extract": "Pattern-oriented modeling (POM) is an approach to bottom-up complex systems analysis that was developed to model complex ecological and agent-based systems. A goal of POM is to make ecological modeling more rigorous and comprehensive.\nA traditional ecosystem model attempts to approximate the real system as closely as possible. POM proponents posit that an ecosystem is so information-rich that an ecosystem model will inevitably either leave out relevant information or become over-parameterized and lose predictive power. Through a focus on only the relevant patterns in the real system, POM offers a meaningful alternative to the traditional approach.\nAn attempt to mimic the scientific method, POM requires the researcher to begin with a pattern found in the real system, posit hypotheses to explain the pattern, and then develop predictions that can be tested. A model used to determine the original pattern may not be used to test the researcher's predictions. Through this focus on the pattern, the model can be constructed to include only information relevant to the question at hand.\nPOM is also characterized by an effort to identify the appropriate temporal and spatial scale at which to study a pattern, and to avoid the assumption that a single process might explain a pattern at multiple temporal or spatial scales. It does, however, offer the opportunity to look explicitly at how processes at multiple scales might be driving a particular pattern.\nA look at the trade-offs between model complexity and payoff can be considered in the framework of the Medawar zone. The model is considered too simple if it addresses a single problem (e.g., the explanation behind a single pattern), whereas it will be considered too complex if it incorporates all the available biological data. The Medawar zone, where the payoff in what is learned is greatest, is at an intermediate level of model complexity.",
+        "revisionId": 1377877507,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": null,
+        "originalStatus": "none",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Pattern-oriented_modeling"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 702
       }
     },
     "concept-perceptron": {
@@ -12769,6 +12953,29 @@
         "row": 314
       }
     },
+    "concept-qualitative-comparative-analysis": {
+      "conceptId": "concept-qualitative-comparative-analysis",
+      "summary": "Qualitative comparative analysis (QCA) is a set-theoretic method of data analysis that examines how conditions relate to an outcome, describing the relationship in terms of necessary and sufficient conditions. Charles Ragin developed it in 1987 for data sets too small for linear regression but large enough for cross-case analysis.",
+      "wikipedia": {
+        "title": "Qualitative comparative analysis",
+        "url": "https://en.wikipedia.org/wiki/Qualitative_comparative_analysis",
+        "description": "Data analysis technique",
+        "extract": "In statistics, qualitative comparative analysis (QCA) is a data analysis based on set theory to examine the relationship of conditions to outcome. QCA describes the relationship in terms of necessary conditions and sufficient conditions. The technique was originally developed by Charles Ragin in 1987 to study data sets that are too small for linear regression analysis but large enough for cross-case analysis.",
+        "revisionId": 1378556446,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Charles Ragin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 709
+      }
+    },
     "concept-quasispecies": {
       "conceptId": "concept-quasispecies",
       "summary": "The quasispecies model describes the Darwinian evolution of certain self-replicating entities within the framework of physical chemistry. A quasispecies is a large \"cloud\" of related genotypes living with a high mutation rate, where a large share of offspring carry one or more mutations relative to the parent — unlike a species, which is roughly a stable single genotype copied accurately. The model mainly gives a qualitative understanding of the evolution of self-replicating macromolecules such as RNA or DNA and of simple asexual organisms.",
@@ -13537,6 +13744,27 @@
         "row": 583
       }
     },
+    "concept-robust-decision-making": {
+      "conceptId": "concept-robust-decision-making",
+      "summary": "Robust decision-making (RDM) is an iterative decision-analytics framework for identifying potentially robust strategies, characterising their vulnerabilities and evaluating the trade-offs among them. It is aimed at decisions under \"deep uncertainty\", where the parties do not know or do not agree on the models linking actions to consequences, or on the prior probability distributions of the models' key inputs.",
+      "wikipedia": {
+        "title": "Robust decision-making",
+        "url": "https://en.wikipedia.org/wiki/Robust_decision-making",
+        "description": "Iterative decision analytic framework",
+        "extract": "Robust decision-making (RDM) is an iterative decision analytics framework that aims to help identify potential robust strategies, characterize the vulnerabilities of such strategies, and evaluate the tradeoffs among them. RDM focuses on informing decisions under conditions of what is called \"deep uncertainty\", that is, conditions where the parties to a decision do not know or do not agree on the system models relating actions to consequences or the prior probability distributions for the key input parameters to those models.",
+        "revisionId": 1388576383,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 711
+      }
+    },
     "concept-robustness": {
       "conceptId": "concept-robustness",
       "summary": "Robustness is the property of being strong and healthy in constitution; for a system, it is the ability to tolerate perturbations that might affect how it functions — \"the ability of a system to resist change without adapting its initial stable configuration\". When the probability distributions of uncertain parameters are known, the probability of instability can be estimated, giving the concept of stochastic robustness.",
@@ -13822,6 +14050,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 61
+      }
+    },
+    "concept-scenario-planning": {
+      "conceptId": "concept-scenario-planning",
+      "summary": "Scenario planning — also called scenario thinking, analysis or prediction — is a strategic planning method some organisations use to make flexible long-term plans, largely adapted and generalised from classic military intelligence methods. Analysts typically build simulation games for policymakers, combining known facts such as demographics, geography and mineral reserves with military, political and industrial information and key driving forces.",
+      "wikipedia": {
+        "title": "Scenario planning",
+        "url": "https://en.wikipedia.org/wiki/Scenario_planning",
+        "description": "Futures studies / Futures techniques method",
+        "extract": "Scenario planning, scenario thinking, scenario analysis, scenario prediction and the scenario method all describe a strategic planning method that some organizations use to make flexible long-term plans. It is in large part an adaptation and generalization of classic methods used by military intelligence.\nIn the most common application of the method, analysts generate simulation games for policy makers. The method combines known facts, such as demographics, geography and mineral reserves, with military, political, and industrial information, and key driving forces identified by a PEST analysis or one of its variants, which consider social, technical, economic, environmental, and political aspects of an organisation's business environment.\nIn business applications, the emphasis on understanding the behavior of opponents has been reduced while more attention is now paid to changes in the natural environment. At Royal Dutch Shell for example, scenario planning has been described as changing mindsets about the exogenous part of the world prior to formulating specific strategies.\nScenario planning may involve aspects of systems thinking, specifically the recognition that many factors may combine in complex ways to create sometimes surprising futures (due to non-linear feedback loops). The method also allows the inclusion of factors that are difficult to formalize, such as novel insights about the future, deep shifts in values, and unprecedented regulations or inventions. Systems thinking used in conjunction with scenario planning leads to plausible scenario storylines because the causal relationship between factors can be demonstrated. These cases, in which scenario planning is integrated with a systems thinking approach to scenario development, are sometimes referred to as \"dynamic scenarios\".\nCritics of using a subjective and heuristic methodology to deal with uncertainty and complexity argue that the technique has not been examined rigorously, nor influenced sufficiently by scientific evidence. They caution against using such methods to \"predict\" based on what can be described as arbitrary themes and \"forecasting techniques\".\nA challenge and a strength of scenario-building is that \"predictors are part of the social context about which they are trying to make a prediction and may influence that context in the process\". As a consequence, societal predictions can become self-destructing. For example, a scenario in which a large percentage of a population will become HIV infected based on existing trends may cause more people to avoid risky behavior and thus reduce the HIV infection rate, invalidating the forecast (which might have remained correct if it had not been publicly known). Or, a prediction that cybersecurity will become a major issue may cause organizations to implement more secure cybersecurity measures, thus limiting the issue.",
+        "revisionId": 1390681717,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Herman Kahn",
+        "Pierre Wack"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 710
       }
     },
     "concept-schelling-point": {
@@ -14201,6 +14453,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 605
+      }
+    },
+    "concept-sensitivity-analysis": {
+      "conceptId": "concept-sensitivity-analysis",
+      "summary": "Sensitivity analysis studies how the uncertainty in the output of a mathematical model or system can be divided and allocated to different sources of uncertainty in its inputs, by estimating sensitivity indices that quantify the influence of an input or group of inputs on the output. A related practice, uncertainty analysis, focuses more on quantifying and propagating uncertainty; ideally the two are run together.",
+      "wikipedia": {
+        "title": "Sensitivity analysis",
+        "url": "https://en.wikipedia.org/wiki/Sensitivity_analysis",
+        "description": "Study of uncertainty in the output of a mathematical model or system",
+        "extract": "Sensitivity analysis is the study of how the uncertainty in the output of a mathematical model or system (numerical or otherwise) can be divided and allocated to different sources of uncertainty in its inputs. This involves estimating sensitivity indices that quantify the influence of an input or group of inputs on the output. A related practice is uncertainty analysis, which has a greater focus on uncertainty quantification and propagation of uncertainty; ideally, uncertainty and sensitivity analysis should be run in tandem.",
+        "revisionId": 1377239974,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 700
       }
     },
     "concept-sensor-networks": {
@@ -15272,6 +15545,29 @@
         "row": 521
       }
     },
+    "concept-stock-and-flow-models": {
+      "conceptId": "concept-stock-and-flow-models",
+      "summary": "Economics, business, accounting and related fields distinguish quantities that are stocks from those that are flows, which differ in their units. A stock is measured at one specific time and represents a quantity existing at that point, possibly accumulated in the past; a flow is measured over an interval of time, per unit of time, and is roughly analogous to a rate or speed.",
+      "wikipedia": {
+        "title": "Stock and flow",
+        "url": "https://en.wikipedia.org/wiki/Stock_and_flow",
+        "description": "Types of quantities in financial fields",
+        "extract": "Economics, business, accounting, and related fields often distinguish between quantities that are stocks and those that are flows. These differ in their units of measurement. A stock is measured at one specific time, and represents a quantity existing at that point in time (say, December 31, 2004), which may have accumulated in the past. A flow variable is measured over an interval of time. Therefore, a flow would be measured per unit of time (say a year). Flow is roughly analogous to rate or speed in this sense.\nFor example, U.S. nominal gross domestic product refers to a total number of dollars spent over a time period, such as a year. Therefore, it is a flow variable, and has units of dollars/year. In contrast, the U.S. nominal capital stock is the total value, in dollars, of equipment, buildings, and other real productive assets in the U.S. economy, and has units of dollars. The diagram provides an intuitive illustration of how the stock of capital currently available is increased by the flow of new investment and depleted by the flow of depreciation.",
+        "revisionId": 1319081968,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Jay Forrester"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 698
+      }
+    },
     "concept-strange-attractors": {
       "conceptId": "concept-strange-attractors",
       "summary": "A strange attractor is an attractor of a chaotic system: a set of states toward which the system evolves from many starting points, but on which its motion never settles into a fixed point or simple cycle. The cited article covers attractors in general — sets of states that nearby states approach and stay close to even when disturbed, drawn as regions of the system's state space.",
@@ -15598,6 +15894,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 287
+      }
+    },
+    "concept-surrogate-data-testing": {
+      "conceptId": "concept-surrogate-data-testing",
+      "summary": "Surrogate data testing is a statistical proof-by-contradiction technique, similar to permutation tests and parametric bootstrapping, used to detect nonlinearity in a time series. A null hypothesis describing a linear process is specified, several surrogate data sets are generated under it by Monte Carlo methods, and a discriminating statistic is calculated for the original series and every surrogate. If the statistic differs significantly for the original series, the null hypothesis is rejected and nonlinearity assumed.",
+      "wikipedia": {
+        "title": "Surrogate data testing",
+        "url": "https://en.wikipedia.org/wiki/Surrogate_data_testing",
+        "description": "Statistical proof by contradiction technique",
+        "extract": "Surrogate data testing (or the method of surrogate data) is a statistical proof by contradiction technique similar to permutation tests and parametric bootstrapping. It is used to detect non-linearity in a time series. The technique involves specifying a null hypothesis H0 describing a linear process and then generating several surrogate data sets according to H0 using Monte Carlo methods. A discriminating statistic is then calculated for the original time series and all the surrogate set. If the value of the statistic is significantly different for the original series than for the surrogate set, the null hypothesis is rejected and non-linearity assumed.\nThe particular surrogate data testing method to be used is directly related to the null hypothesis. Usually this is similar to the following: The data is a realization of a stationary linear system, whose output has been possibly measured by a monotonically increasing possibly nonlinear (but static) function. Here linear means that each value is linearly dependent on past values or on present and past values of some independent identically distributed (i.i.d.) process, usually also Gaussian. This is equivalent to saying that the process is ARMA type. In case of fluxes (continuous mappings), linearity of system means that it can be expressed by a linear differential equation. In this hypothesis, the static measurement function is one which depends only on the present value of its argument, not on past ones.",
+        "revisionId": 1388633095,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 704
       }
     },
     "concept-sustainability-science": {
@@ -16707,6 +17024,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 666
+      }
+    },
+    "concept-uncertainty-quantification": {
+      "conceptId": "concept-uncertainty-quantification",
+      "summary": "Uncertainty quantification (UQ) is the science of characterising and estimating uncertainties quantitatively in computational and real-world applications, determining how likely outcomes are when some aspects of a system are not exactly known. For example, even if the speed in a head-on car crash were known exactly, small differences in manufacturing and in how tightly each bolt was fastened would lead to different results that can only be predicted statistically.",
+      "wikipedia": {
+        "title": "Uncertainty quantification",
+        "url": "https://en.wikipedia.org/wiki/Uncertainty_quantification",
+        "description": "Science of characterizing uncertainties",
+        "extract": "Uncertainty quantification (UQ) is the science of quantitative characterization and estimation of uncertainties in both computational and real world applications. It tries to determine how likely certain outcomes are if some aspects of the system are not exactly known. An example would be to predict the acceleration of a human body in a head-on crash with another car: even if the speed was exactly known, small differences in the manufacturing of individual cars, how tightly every bolt has been tightened, etc., will lead to different results that can only be predicted in a statistical sense.\nMany problems in the natural sciences and engineering are also rife with sources of uncertainty. Computer experiments on computer simulations are the most common approach to study problems in uncertainty quantification.",
+        "revisionId": 1389175728,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 701
       }
     },
     "concept-undecidability": {
@@ -18495,6 +18833,20 @@
         "row": 608
       }
     },
+    "Charles Ragin": {
+      "name": "Charles Ragin",
+      "researcherId": "person-charles-ragin",
+      "wikipedia": {
+        "title": "Charles C. Ragin",
+        "url": "https://en.wikipedia.org/wiki/Charles_C._Ragin",
+        "description": "American sociologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 674
+      }
+    },
     "Charles Tiebout": {
       "name": "Charles Tiebout",
       "researcherId": null,
@@ -19291,6 +19643,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 259
+      }
+    },
+    "Donald Rubin": {
+      "name": "Donald Rubin",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Donald Rubin",
+        "url": "https://en.wikipedia.org/wiki/Donald_Rubin",
+        "description": "American statistician (born 1943)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 671
       }
     },
     "Donald T. Campbell": {
@@ -20917,6 +21283,20 @@
         "row": 3
       }
     },
+    "Herman Kahn": {
+      "name": "Herman Kahn",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Herman Kahn",
+        "url": "https://en.wikipedia.org/wiki/Herman_Kahn",
+        "description": "American futurist (1922–1983)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 675
+      }
+    },
     "Hermann Haken": {
       "name": "Hermann Haken",
       "researcherId": "person-hermann-haken",
@@ -22175,6 +22555,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 89
+      }
+    },
+    "Judea Pearl": {
+      "name": "Judea Pearl",
+      "researcherId": "person-judea-pearl",
+      "wikipedia": {
+        "title": "Judea Pearl",
+        "url": "https://en.wikipedia.org/wiki/Judea_Pearl",
+        "description": "American computer scientist (born 1936)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 673
       }
     },
     "Julian Huxley": {
@@ -24445,6 +24839,20 @@
         "row": 355
       }
     },
+    "Pierre Wack": {
+      "name": "Pierre Wack",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Pierre Wack",
+        "url": "https://en.wikipedia.org/wiki/Pierre_Wack",
+        "description": "French oil executive (1922–1997)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 676
+      }
+    },
     "Pierre Weiss": {
       "name": "Pierre Weiss",
       "researcherId": null,
@@ -25453,6 +25861,20 @@
         "row": 558
       }
     },
+    "Simon Tavaré": {
+      "name": "Simon Tavaré",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Simon Tavaré",
+        "url": "https://en.wikipedia.org/wiki/Simon_Tavar%C3%A9",
+        "description": "British cancer researcher (born 1952)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 672
+      }
+    },
     "Solomon Asch": {
       "name": "Solomon Asch",
       "researcherId": null,
@@ -25773,6 +26195,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 433
+      }
+    },
+    "Thomas Bayes": {
+      "name": "Thomas Bayes",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Thomas Bayes",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Bayes",
+        "description": "British statistician (c. 1701 – 1761)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 670
       }
     },
     "Thomas Kuhn": {

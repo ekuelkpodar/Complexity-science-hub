@@ -786,6 +786,16 @@
       "url": "https://en.wikipedia.org/wiki/Antifragility",
       "fetched": "2026-12-16"
     },
+    "Approximate Bayesian computation": {
+      "status": "ok",
+      "title": "Approximate Bayesian computation",
+      "pageId": 11864519,
+      "revisionId": 1388800943,
+      "description": "Computational method in Bayesian statistics",
+      "extract": "Approximate Bayesian computation (ABC) constitutes a class of computational methods rooted in Bayesian statistics that can be used to estimate the posterior distributions of model parameters.\nIn all model-based statistical inference, the likelihood function is of central importance, since it expresses the probability of the observed data under a particular statistical model, and thus quantifies the support data lend to particular values of parameters and to choices among different models. For simple models, an analytical formula for the likelihood function can typically be derived. However, for more complex models, an analytical formula might be elusive or the likelihood function might be computationally very costly to evaluate.\nABC methods bypass the evaluation of the likelihood function. In this way, ABC methods widen the realm of models for which statistical inference can be considered. ABC methods are mathematically well-founded, but they inevitably make assumptions and approximations whose impact needs to be carefully assessed. Furthermore, the wider application domain of ABC exacerbates the challenges of parameter estimation and model selection.\nABC has rapidly gained popularity over the last years and in particular for the analysis of complex problems arising in biological sciences, e.g. in population genetics, ecology, epidemiology, systems biology, and in radio propagation.",
+      "url": "https://en.wikipedia.org/wiki/Approximate_Bayesian_computation",
+      "fetched": "2026-12-16"
+    },
     "Approximate entropy": {
       "status": "ok",
       "title": "Approximate entropy",
@@ -1182,6 +1192,16 @@
       "description": "Mathematical marketing model",
       "extract": "The Bass model or Bass diffusion model was developed by Frank Bass. It consists of a simple differential equation that describes the process of how new products get adopted in a population. The model presents a rationale of how current adopters and potential adopters of a new product interact. The basic premise of the model is that adopters can be classified as innovators or as imitators, and the speed and timing of adoption depends on their degree of innovation and the degree of imitation among adopters. The Bass model has been widely used in forecasting, especially new product sales forecasting and technology forecasting. Mathematically, the basic Bass diffusion is a Riccati equation with constant coefficients equivalent to Verhulst—Pearl logistic growth.\nIn 1969, Frank Bass published his paper on a new product growth model for consumer durables. Prior to this, Everett Rogers published Diffusion of Innovations, a highly influential work that described the different stages of product adoption. Bass contributed some mathematical ideas to the concept. While the Rogers model describes all four stages of the product lifecycle (Introduction, Growth, Maturity, Decline), The Bass model focuses on the first two (Introduction and Growth). Some of the Bass model extensions present mathematical models for the last two (Maturity and Decline).",
       "url": "https://en.wikipedia.org/wiki/Bass_diffusion_model",
+      "fetched": "2026-12-16"
+    },
+    "Bayesian inference": {
+      "status": "ok",
+      "title": "Bayesian inference",
+      "pageId": 49571,
+      "revisionId": 1385049036,
+      "description": "Method of statistical inference",
+      "extract": "Bayesian inference (/ˈbeɪziən/ BAY-zee-ən or /ˈbeɪʒən/ BAY-zhən) is a method of statistical inference in which Bayes' theorem is used to calculate a probability of a hypothesis, given prior evidence, and update it as more information becomes available. Fundamentally, Bayesian inference uses a prior distribution to estimate posterior probabilities. Bayesian inference is an important technique in statistics, and especially in mathematical statistics. Bayesian updating is particularly important in the dynamic analysis of a sequence of data. Bayesian inference has found application in a wide range of activities, including science, engineering, philosophy, medicine, sport, psychology, and law. In the philosophy of decision theory, Bayesian inference is closely related to subjective probability, often called \"Bayesian probability\".",
+      "url": "https://en.wikipedia.org/wiki/Bayesian_inference",
       "fetched": "2026-12-16"
     },
     "Bee colony": {
@@ -1796,6 +1816,26 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Causal inference": {
+      "status": "ok",
+      "title": "Causal inference",
+      "pageId": 37103476,
+      "revisionId": 1389706798,
+      "description": "Branch of statistics",
+      "extract": "Causal inference is the process of determining the independent, actual effect of a particular phenomenon that is a component of a larger system. The main difference between causal inference and inference of association is that causal inference analyzes the response of an effect variable when a cause of the effect variable is changed.\nThe study of why things occur is called etiology, and can be described using the language of scientific causal notation. Causal inference is said to provide the evidence of causality theorized by causal reasoning. Causal inference is widely studied across all sciences. Several innovations in the development and implementation of methodology designed to determine causality have proliferated in recent decades. Causal inference remains especially difficult where experimentation is difficult or impossible, which is common throughout most sciences.\nThe approaches to causal inference are broadly applicable across all types of scientific disciplines, and many methods of causal inference that were designed for certain disciplines have found use in other disciplines. This article outlines the basic process behind causal inference and details some of the more conventional tests used across different disciplines; however, this should not be mistaken as a suggestion that these methods apply only to those disciplines, merely that they are the most commonly used in that discipline.\nCausal inference is difficult to perform and there is significant debate amongst scientists about the proper way to determine causality. Despite other innovations, there remain concerns of misattribution by scientists of correlative results as causal, of the usage of incorrect methodologies by scientists, and of deliberate manipulation by scientists of analytical results in order to obtain statistically significant estimates. Particular concern is raised in the use of regression models, especially linear regression models.",
+      "url": "https://en.wikipedia.org/wiki/Causal_inference",
+      "fetched": "2026-12-16"
+    },
+    "Causal loop diagram": {
+      "status": "ok",
+      "title": "Causal loop diagram",
+      "pageId": 3148264,
+      "revisionId": 1383030306,
+      "description": "Visualization of variable interrelationships",
+      "extract": "A causal loop diagram (CLD) is a causal diagram that visualizes how different variables in a system are causally interrelated. The diagram consists of a set of words and arrows. Causal loop diagrams are accompanied by a narrative which describes the causally closed situation the CLD describes. Closed loops, or causal feedback loops, in the diagram are very important features of CLDs because they may help identify non-obvious vicious circles and virtuous circles.\nThe words with arrows coming in and out represent variables, or quantities whose value changes over time and the links represent a causal relationship between the two variables (i.e., they do not represent a material flow). A link marked + indicates a positive relation where an increase in the causal variable leads, all else equal, to an increase in the effect variable, or a decrease in the causal variable leads, all else equal, to a decrease in the effect variable. A link marked - indicates a negative relation where an increase in the causal variable leads, all else equal, to a decrease in the effect variable, or a decrease in the causal variable leads, all else equal, to an increase in the effect variable. A positive causal link can be said to lead to a change in the same direction, and an opposite link can be said to lead to change in the opposite direction, i.e. if the variable in which the link starts increases, the other variable decreases and vice versa.\nThe words without arrows are loop labels. As with the links, feedback loops have either positive (i.e., reinforcing) or negative (i.e., balancing) polarity. CLDs contain labels for these processes, often using numbering (e.g., B1 for the first balancing loop being described in a narrative, B2 for the second one, etc.), and phrases that describe the function of the loop (i.e., \"haste makes waste\"). A reinforcing loop is a cycle in which the effect of a variation in any variable propagates through the loop and returns to reinforce the initial deviation (i.e. if a variable increases in a reinforcing loop the effect through the cycle will return an increase to the same variable and vice versa). A balancing loop is a cycle in which the effect of a variation in any variable propagates through the loop and returns to the variable a deviation opposite to the initial one (i.e. if a variable increases in a balancing loop the effect through the cycle will return a decrease to the same variable and vice versa). Balancing loops are typically goal-seeking, or error-sensitive, processes and are presented with the variable indicating the goal of the loop. Reinforcing loops are typically vicious or virtuous cycles.",
+      "url": "https://en.wikipedia.org/wiki/Causal_loop_diagram",
+      "fetched": "2026-12-16"
+    },
     "Causal state": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -1938,6 +1978,16 @@
       "description": "American systems ecologist",
       "extract": "Charles A. S. Hall (born 1943) is an American systems ecologist and ESF Foundation Distinguished Professor at State University of New York in the College of Environmental Science & Forestry.",
       "url": "https://en.wikipedia.org/wiki/Charles_A._S._Hall",
+      "fetched": "2026-12-16"
+    },
+    "Charles C. Ragin": {
+      "status": "ok",
+      "title": "Charles C. Ragin",
+      "pageId": 13531128,
+      "revisionId": 1391129039,
+      "description": "American sociologist",
+      "extract": "Charles C. Ragin (born c. 1952) is Chancellor's Professor of Sociology at the University of California, Irvine.",
+      "url": "https://en.wikipedia.org/wiki/Charles_C._Ragin",
       "fetched": "2026-12-16"
     },
     "Charles Cantor": {
@@ -4038,6 +4088,16 @@
       "description": "Canadian neuropsychologist (1904–1985)",
       "extract": "Donald Olding Hebb FRS (July 22, 1904 – August 20, 1985) was a Canadian psychologist who was influential in the area of neuropsychology, where he sought to understand how the function of neurons contributed to psychological processes such as learning. He is best known for his theory of Hebbian learning, which he introduced in his classic 1949 work The Organization of Behavior. He has been described as the father of neuropsychology and neural networks. A Review of General Psychology survey, published in 2002, ranked Hebb as the 19th most cited psychologist of the 20th century. His views on learning described behavior and thought in terms of brain function, explaining cognitive processes in terms of connections between neuron assemblies.",
       "url": "https://en.wikipedia.org/wiki/Donald_O._Hebb",
+      "fetched": "2026-12-16"
+    },
+    "Donald Rubin": {
+      "status": "ok",
+      "title": "Donald Rubin",
+      "pageId": 7790659,
+      "revisionId": 1377666363,
+      "description": "American statistician (born 1943)",
+      "extract": "Donald Bruce Rubin (born December 22, 1943) is an American statistician, and Emeritus Professor of Statistics at Harvard University, where he chaired the department of statistics for 13 years. He also works at Tsinghua University in China and at Temple University in Philadelphia.\nHe is most well known for the Rubin causal model, a set of methods designed for causal inference with observational data, and for his methods for dealing with missing data.",
+      "url": "https://en.wikipedia.org/wiki/Donald_Rubin",
       "fetched": "2026-12-16"
     },
     "Donald T. Campbell": {
@@ -6968,6 +7028,16 @@
       "url": "https://en.wikipedia.org/wiki/Herd_immunity",
       "fetched": "2026-12-16"
     },
+    "Herman Kahn": {
+      "status": "ok",
+      "title": "Herman Kahn",
+      "pageId": 166223,
+      "revisionId": 1389004101,
+      "description": "American futurist (1922–1983)",
+      "extract": "Herman Kahn (February 15, 1922 – July 7, 1983) was an American physicist and a founding member of the Hudson Institute, regarded as an eminent futurist of the latter part of the twentieth century.\nHe originally came to prominence as a military strategist and systems theorist while employed at the RAND Corporation. There, he analyzed the likely consequences of nuclear war and recommended ways to improve survivability during the Cold War. Kahn posited the idea of a \"winnable\" nuclear exchange in his 1960 book On Thermonuclear War, for which he was one of the historical inspirations for the eponymous character of Stanley Kubrick's classic black comedy film satire Dr. Strangelove. In his commentary for Fail Safe, director Sidney Lumet remarked that the Professor Groeteschele character is also based on Herman Kahn.\nKahn's theories contributed to the development of the nuclear strategy of the United States.",
+      "url": "https://en.wikipedia.org/wiki/Herman_Kahn",
+      "fetched": "2026-12-16"
+    },
     "Hermann Haken": {
       "status": "ok",
       "title": "Hermann Haken",
@@ -8800,6 +8870,16 @@
       "description": "American scientist (1839–1903)",
       "extract": "Josiah Willard Gibbs (/ɡɪbz/; February 11, 1839 – April 28, 1903) was an American mathematical physicist, mathematician, theoretical chemist, engineer and inventor who made fundamental theoretical contributions to physics, chemistry, and mathematics. His work on the applications of thermodynamics was instrumental in transforming physical chemistry into a rigorous deductive science. Together with James Clerk Maxwell and Ludwig Boltzmann, he created statistical mechanics (a term that he coined), explaining the laws of thermodynamics as consequences of the statistical properties of ensembles of the possible states of a physical system composed of many particles. Gibbs also worked on the application of Maxwell's equations to problems in physical optics. As a mathematician, he created modern vector calculus (independently of the British scientist Oliver Heaviside, who carried out similar work during the same period) and described the Gibbs phenomenon in the theory of Fourier analysis.\nIn 1863, Yale University awarded Gibbs the first American doctorate in engineering. After a three-year sojourn in Europe, Gibbs spent the rest of his career at Yale, where he was a professor of mathematical physics from 1871 until his death in 1903. Working in relative isolation, he became the earliest theoretical scientist in the United States to earn an international reputation and was praised by Albert Einstein as \"the greatest mind in American history\". In 1901, Gibbs received what was then considered the highest honor awarded by the international scientific community, the Copley Medal of the Royal Society of London, \"for his contributions to mathematical physics\".\nCommentators and biographers have remarked on the contrast between Gibbs's quiet, solitary life in turn of the century New England and the great international impact of his ideas. Though his work was almost entirely theoretical, the practical value of Gibbs's contributions became evident with the development of industrial chemistry during the first half of the 20th century. According to Robert A. Millikan, in pure science, Gibbs \"did for statistical mechanics and thermodynamics what Laplace did for celestial mechanics and Maxwell did for electrodynamics, namely, made his field a well-nigh finished theoretical structure\".",
       "url": "https://en.wikipedia.org/wiki/Josiah_Willard_Gibbs",
+      "fetched": "2026-12-16"
+    },
+    "Judea Pearl": {
+      "status": "ok",
+      "title": "Judea Pearl",
+      "pageId": 699964,
+      "revisionId": 1382326876,
+      "description": "American computer scientist (born 1936)",
+      "extract": "Judea Pearl (Hebrew: יהודה פרל; born September 4, 1936) is an Israeli-American electrical engineer, computer scientist and philosopher, best known for championing the probabilistic approach to artificial intelligence and the development of Bayesian networks (see the article on belief propagation). He is also credited for developing a theory of causal and counterfactual inference based on structural models (see article on causality). In 2011, the Association for Computing Machinery (ACM) awarded Pearl with the Turing Award, the highest distinction in computer science, \"for fundamental contributions to artificial intelligence through the development of a calculus for probabilistic and causal reasoning\". He is the author of several books, including the technical Causality: Models, Reasoning and Inference, and The Book of Why, a book on causality aimed at the general public.\nJudea Pearl is the father of journalist Daniel Pearl, who was kidnapped and murdered by terrorists in Pakistan connected with Al-Qaeda and the International Islamic Front in 2002.",
+      "url": "https://en.wikipedia.org/wiki/Judea_Pearl",
       "fetched": "2026-12-16"
     },
     "Julian Huxley": {
@@ -11814,6 +11894,16 @@
       "url": "https://en.wikipedia.org/wiki/Partial_information_decomposition",
       "fetched": "2026-12-16"
     },
+    "Participatory modeling": {
+      "status": "ok",
+      "title": "Participatory modeling",
+      "pageId": 17272739,
+      "revisionId": 1390467511,
+      "description": "Modeling approach in which stakeholders help build a model of a system",
+      "extract": "Participatory modeling (also participatory modelling, abbreviated PM) is an approach in which stakeholders and members of the public take part in building, testing or using a conceptual or computer model of a system that affects them. It brings together the scientific knowledge of researchers and the practical, local and often tacit knowledge of the people involved, to describe how a system works, to explore possible futures and to support decisions about it. Participatory modeling is used mostly for environmental and social-ecological problems, such as natural resource management, water management, land use and disaster planning, and also in fields such as public health and energy planning.\nThe term covers a family of related methods that differ in who takes part, at which stages of the modeling process, and for what purpose. Proponents argue that involving stakeholders yields better-informed models, supports shared understanding and social learning, and leads to decisions that are implemented with less conflict. Practitioners and critics have pointed out that participation is often nominal, that power differences between participants can shape the outcome, and that inconsistent reporting has made it hard to compare cases.",
+      "url": "https://en.wikipedia.org/wiki/Participatory_modeling",
+      "fetched": "2026-12-16"
+    },
     "Particle swarm optimization": {
       "status": "ok",
       "title": "Particle swarm optimization",
@@ -11826,6 +11916,16 @@
     },
     "Path Dependence": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Path analysis (statistics)": {
+      "status": "ok",
+      "title": "Path analysis (statistics)",
+      "pageId": 590893,
+      "revisionId": 1296405728,
+      "description": "Statistical term",
+      "extract": "In statistics, path analysis is used to describe the directed dependencies among a set of variables. This includes models equivalent to any form of multiple regression analysis, factor analysis, canonical correlation analysis, discriminant analysis, as well as more general families of models in the multivariate analysis of variance and covariance analyses (MANOVA, ANOVA, ANCOVA).\nIn addition to being thought of as a form of multiple regression focusing on causality, path analysis can be viewed as a special case of structural equation modeling (SEM) – one in which only single indicators are employed for each of the variables in the causal model. That is, path analysis is SEM with a structural model, but no measurement model. Other terms used to refer to path analysis include causal modeling and analysis of covariance structures.\nPath analysis is considered by Judea Pearl to be a direct ancestor to the techniques of causal inference.",
+      "url": "https://en.wikipedia.org/wiki/Path_analysis_(statistics)",
       "fetched": "2026-12-16"
     },
     "Path dependence": {
@@ -11876,6 +11976,16 @@
       "description": "Method of describing good design practices",
       "extract": "A pattern language is an organized and coherent set of patterns, each of which describes a problem and the core of a solution that can be used in many ways within a specific field of expertise. The term was coined by architect Christopher Alexander and popularized by his 1977 book A Pattern Language.\nA pattern language can also be an attempt to express the deeper wisdom of what brings aliveness within a particular field of human endeavor, through a set of interconnected patterns. Aliveness is one placeholder term for \"the quality that has no name\": a sense of wholeness, spirit, or grace, that while of varying form, is precise and empirically verifiable. Alexander claims that ordinary people can use this design approach to successfully solve very large, complex design problems.",
       "url": "https://en.wikipedia.org/wiki/Pattern_language",
+      "fetched": "2026-12-16"
+    },
+    "Pattern-oriented modeling": {
+      "status": "ok",
+      "title": "Pattern-oriented modeling",
+      "pageId": 17144791,
+      "revisionId": 1377877507,
+      "description": null,
+      "extract": "Pattern-oriented modeling (POM) is an approach to bottom-up complex systems analysis that was developed to model complex ecological and agent-based systems. A goal of POM is to make ecological modeling more rigorous and comprehensive.\nA traditional ecosystem model attempts to approximate the real system as closely as possible. POM proponents posit that an ecosystem is so information-rich that an ecosystem model will inevitably either leave out relevant information or become over-parameterized and lose predictive power. Through a focus on only the relevant patterns in the real system, POM offers a meaningful alternative to the traditional approach.\nAn attempt to mimic the scientific method, POM requires the researcher to begin with a pattern found in the real system, posit hypotheses to explain the pattern, and then develop predictions that can be tested. A model used to determine the original pattern may not be used to test the researcher's predictions. Through this focus on the pattern, the model can be constructed to include only information relevant to the question at hand.\nPOM is also characterized by an effort to identify the appropriate temporal and spatial scale at which to study a pattern, and to avoid the assumption that a single process might explain a pattern at multiple temporal or spatial scales. It does, however, offer the opportunity to look explicitly at how processes at multiple scales might be driving a particular pattern.\nA look at the trade-offs between model complexity and payoff can be considered in the framework of the Medawar zone. The model is considered too simple if it addresses a single problem (e.g., the explanation behind a single pattern), whereas it will be considered too complex if it incorporates all the available biological data. The Medawar zone, where the payoff in what is learned is greatest, is at an intermediate level of model complexity.",
+      "url": "https://en.wikipedia.org/wiki/Pattern-oriented_modeling",
       "fetched": "2026-12-16"
     },
     "Paul A. David": {
@@ -12308,6 +12418,16 @@
       "description": "French philosopher",
       "extract": "Pierre Lévy (French: [levi]; born 2 July 1956) is a Tunisian-born French philosopher, cultural theorist and media scholar who specializes in the understanding of the cultural and cognitive implications of digital technologies and the phenomenon of human collective intelligence.\nLévy introduced the collective intelligence concept in his 1994 book L'intelligence collective: Pour une anthropologie du cyberspace (Collective Intelligence: Mankind's Emerging World in Cyberspace). Lévy's 1995 book, Qu'est-ce que le virtuel? (translated as Becoming Virtual: Reality in the Digital Age) develops philosopher Gilles Deleuze's conception of \"the virtual\" as a dimension of reality that subsists with the actual but is irreducible to it. In 2001, he wrote the book Cyberculture.\nFrom 2002 to 2019, Lévy was a professor at the communication department of the University of Ottawa, where he held a Canada Research Chair in Collective Intelligence. Lévy is fellow of the Royal Society of Canada and received several awards and academic distinctions. Pierre Lévy is currently retired and works on developing the Information Economy MetaLanguage (IEML).",
       "url": "https://en.wikipedia.org/wiki/Pierre_L%C3%A9vy",
+      "fetched": "2026-12-16"
+    },
+    "Pierre Wack": {
+      "status": "ok",
+      "title": "Pierre Wack",
+      "pageId": 24041510,
+      "revisionId": 1243492521,
+      "description": "French oil executive (1922–1997)",
+      "extract": "Pierre Wack (1922–1997) was a French oil executive who was the first to develop the use of scenario planning in the private sector, at Royal Dutch Shell’s London headquarters in the 1970s. So successful was he that the Anglo-Dutch oil giant was able to anticipate not just one Arab-induced oil shock during that decade, but two. His 1985 articles \"Scenarios: Uncharted Waters Ahead\" and \"Scenarios: Shooting the Rapids\" are considered among the first to bring the thoughts and theories of futurist Herman Kahn into business strategy. Thanks to his work for de Beers Co in South of Africa, he met Nelson Mandela and participated in the end of apartheid.\nA biography was written in 2017 about Pierre Wack by Thomas J. Chermack that details his life history as well as the evolution of scenario planning during his time at Shell and beyond. The book also details his work with de Beers and Anglo American Corporation in South Africa as well as his work on scenarios that tackled the end of apartheid.",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Wack",
       "fetched": "2026-12-16"
     },
     "Pierre-Ernest Weiss": {
@@ -12834,6 +12954,16 @@
       "description": "Conceptual framework for understanding the process of change in complex social systems",
       "extract": "Punctuated equilibrium in social theory is a conceptual framework for understanding the process of change in complex social systems. The approach studies the evolution of policy change, including the evolution of conflicts. The theory posits that most social systems exist in an extended period of stasis, which may be punctuated by sudden shifts leading to radical change. The theory was largely inspired by the evolutionary biology theory of punctuated equilibrium developed by paleontologists Niles Eldredge and Stephen Jay Gould.",
       "url": "https://en.wikipedia.org/wiki/Punctuated_equilibrium_in_social_theory",
+      "fetched": "2026-12-16"
+    },
+    "Qualitative comparative analysis": {
+      "status": "ok",
+      "title": "Qualitative comparative analysis",
+      "pageId": 18134289,
+      "revisionId": 1378556446,
+      "description": "Data analysis technique",
+      "extract": "In statistics, qualitative comparative analysis (QCA) is a data analysis based on set theory to examine the relationship of conditions to outcome. QCA describes the relationship in terms of necessary conditions and sufficient conditions. The technique was originally developed by Charles Ragin in 1987 to study data sets that are too small for linear regression analysis but large enough for cross-case analysis.",
+      "url": "https://en.wikipedia.org/wiki/Qualitative_comparative_analysis",
       "fetched": "2026-12-16"
     },
     "Quasispecies": {
@@ -13572,6 +13702,16 @@
       "url": "https://en.wikipedia.org/wiki/Robin_Hanson",
       "fetched": "2026-12-16"
     },
+    "Robust decision-making": {
+      "status": "ok",
+      "title": "Robust decision-making",
+      "pageId": 25988629,
+      "revisionId": 1388576383,
+      "description": "Iterative decision analytic framework",
+      "extract": "Robust decision-making (RDM) is an iterative decision analytics framework that aims to help identify potential robust strategies, characterize the vulnerabilities of such strategies, and evaluate the tradeoffs among them. RDM focuses on informing decisions under conditions of what is called \"deep uncertainty\", that is, conditions where the parties to a decision do not know or do not agree on the system models relating actions to consequences or the prior probability distributions for the key input parameters to those models.",
+      "url": "https://en.wikipedia.org/wiki/Robust_decision-making",
+      "fetched": "2026-12-16"
+    },
     "Robustness": {
       "status": "ok",
       "title": "Robustness",
@@ -13890,6 +14030,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Scenario planning": {
+      "status": "ok",
+      "title": "Scenario planning",
+      "pageId": 600500,
+      "revisionId": 1390681717,
+      "description": "Futures studies / Futures techniques method",
+      "extract": "Scenario planning, scenario thinking, scenario analysis, scenario prediction and the scenario method all describe a strategic planning method that some organizations use to make flexible long-term plans. It is in large part an adaptation and generalization of classic methods used by military intelligence.\nIn the most common application of the method, analysts generate simulation games for policy makers. The method combines known facts, such as demographics, geography and mineral reserves, with military, political, and industrial information, and key driving forces identified by a PEST analysis or one of its variants, which consider social, technical, economic, environmental, and political aspects of an organisation's business environment.\nIn business applications, the emphasis on understanding the behavior of opponents has been reduced while more attention is now paid to changes in the natural environment. At Royal Dutch Shell for example, scenario planning has been described as changing mindsets about the exogenous part of the world prior to formulating specific strategies.\nScenario planning may involve aspects of systems thinking, specifically the recognition that many factors may combine in complex ways to create sometimes surprising futures (due to non-linear feedback loops). The method also allows the inclusion of factors that are difficult to formalize, such as novel insights about the future, deep shifts in values, and unprecedented regulations or inventions. Systems thinking used in conjunction with scenario planning leads to plausible scenario storylines because the causal relationship between factors can be demonstrated. These cases, in which scenario planning is integrated with a systems thinking approach to scenario development, are sometimes referred to as \"dynamic scenarios\".\nCritics of using a subjective and heuristic methodology to deal with uncertainty and complexity argue that the technique has not been examined rigorously, nor influenced sufficiently by scientific evidence. They caution against using such methods to \"predict\" based on what can be described as arbitrary themes and \"forecasting techniques\".\nA challenge and a strength of scenario-building is that \"predictors are part of the social context about which they are trying to make a prediction and may influence that context in the process\". As a consequence, societal predictions can become self-destructing. For example, a scenario in which a large percentage of a population will become HIV infected based on existing trends may cause more people to avoid risky behavior and thus reduce the HIV infection rate, invalidating the forecast (which might have remained correct if it had not been publicly known). Or, a prediction that cybersecurity will become a major issue may cause organizations to implement more secure cybersecurity measures, thus limiting the issue.",
+      "url": "https://en.wikipedia.org/wiki/Scenario_planning",
+      "fetched": "2026-12-16"
+    },
     "Schelling's model of segregation": {
       "status": "ok",
       "title": "Schelling's model of segregation",
@@ -14084,6 +14234,16 @@
       "url": "https://en.wikipedia.org/wiki/Sensemaking",
       "fetched": "2026-12-16"
     },
+    "Sensitivity analysis": {
+      "status": "ok",
+      "title": "Sensitivity analysis",
+      "pageId": 620083,
+      "revisionId": 1377239974,
+      "description": "Study of uncertainty in the output of a mathematical model or system",
+      "extract": "Sensitivity analysis is the study of how the uncertainty in the output of a mathematical model or system (numerical or otherwise) can be divided and allocated to different sources of uncertainty in its inputs. This involves estimating sensitivity indices that quantify the influence of an input or group of inputs on the output. A related practice is uncertainty analysis, which has a greater focus on uncertainty quantification and propagation of uncertainty; ideally, uncertainty and sensitivity analysis should be run in tandem.",
+      "url": "https://en.wikipedia.org/wiki/Sensitivity_analysis",
+      "fetched": "2026-12-16"
+    },
     "Sensor Networks": {
       "status": "redirect",
       "title": "Wireless sensor network",
@@ -14258,6 +14418,16 @@
     },
     "Simon Broadbent": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Simon Tavaré": {
+      "status": "ok",
+      "title": "Simon Tavaré",
+      "pageId": 40682954,
+      "revisionId": 1389713007,
+      "description": "British cancer researcher (born 1952)",
+      "extract": "Simon Tavaré (born 1952) is a British researcher who is the founding Director of the Herbert and Florence Irving Institute of Cancer Dynamics at Columbia University. Prior to joining Columbia, he was Director of the Cancer Research UK Cambridge Institute, Professor of Cancer Research at the Department of Oncology and Professor in the Department of Applied Mathematics and Theoretical Physics (DAMTP) at the University of Cambridge.",
+      "url": "https://en.wikipedia.org/wiki/Simon_Tavar%C3%A9",
       "fetched": "2026-12-16"
     },
     "Simulated annealing": {
@@ -15004,6 +15174,16 @@
       "url": "https://en.wikipedia.org/wiki/Stochastic_thermodynamics",
       "fetched": "2026-12-16"
     },
+    "Stock and flow": {
+      "status": "ok",
+      "title": "Stock and flow",
+      "pageId": 888140,
+      "revisionId": 1319081968,
+      "description": "Types of quantities in financial fields",
+      "extract": "Economics, business, accounting, and related fields often distinguish between quantities that are stocks and those that are flows. These differ in their units of measurement. A stock is measured at one specific time, and represents a quantity existing at that point in time (say, December 31, 2004), which may have accumulated in the past. A flow variable is measured over an interval of time. Therefore, a flow would be measured per unit of time (say a year). Flow is roughly analogous to rate or speed in this sense.\nFor example, U.S. nominal gross domestic product refers to a total number of dollars spent over a time period, such as a year. Therefore, it is a flow variable, and has units of dollars/year. In contrast, the U.S. nominal capital stock is the total value, in dollars, of equipment, buildings, and other real productive assets in the U.S. economy, and has units of dollars. The diagram provides an intuitive illustration of how the stock of capital currently available is increased by the flow of new investment and depleted by the flow of depreciation.",
+      "url": "https://en.wikipedia.org/wiki/Stock_and_flow",
+      "fetched": "2026-12-16"
+    },
     "Strange Attractors": {
       "status": "ok",
       "title": "Strange Attractors",
@@ -15164,6 +15344,16 @@
       "description": "System involved in supplying a product or service to a consumer",
       "extract": "A supply chain is a complex logistics system that consists of facilities that convert raw materials into finished products and distribute them to end consumers or end customers, while supply chain management focuses on the optimization of the flow of goods within the supply chain's distribution channels to ensure efficiency.\nIn sophisticated supply chain systems, the reintroduction of used products into the supply chain may occur at any point where the residual value of the product is recyclable. Supply chains are linked to value chains, and suppliers within a supply chain are often organized into tiers. First-tier suppliers, also referred to as \"direct suppliers\", directly supply goods or services to the client. Second-tier suppliers supply to the first tier, and so on, creating a hierarchical structure within the supply network.\nThe phrase \"supply chain\" may have been first published in a 1905 article in The Independent, which briefly mentioned the difficulty of \"keeping a supply chain with India unbroken\" during the British expedition to Tibet.\nA logistics network is the interconnected physical web of facilities and sorting centers such as warehouses, airports, train stations, ports, hubs, production plants, retail stores, and online stores through which both physical and intangible goods are stored, moved, and distributed. Logistics network can be studied by network science.",
       "url": "https://en.wikipedia.org/wiki/Supply_chain",
+      "fetched": "2026-12-16"
+    },
+    "Surrogate data testing": {
+      "status": "ok",
+      "title": "Surrogate data testing",
+      "pageId": 34590269,
+      "revisionId": 1388633095,
+      "description": "Statistical proof by contradiction technique",
+      "extract": "Surrogate data testing (or the method of surrogate data) is a statistical proof by contradiction technique similar to permutation tests and parametric bootstrapping. It is used to detect non-linearity in a time series. The technique involves specifying a null hypothesis H0 describing a linear process and then generating several surrogate data sets according to H0 using Monte Carlo methods. A discriminating statistic is then calculated for the original time series and all the surrogate set. If the value of the statistic is significantly different for the original series than for the surrogate set, the null hypothesis is rejected and non-linearity assumed.\nThe particular surrogate data testing method to be used is directly related to the null hypothesis. Usually this is similar to the following: The data is a realization of a stationary linear system, whose output has been possibly measured by a monotonically increasing possibly nonlinear (but static) function. Here linear means that each value is linearly dependent on past values or on present and past values of some independent identically distributed (i.i.d.) process, usually also Gaussian. This is equivalent to saying that the process is ARMA type. In case of fluxes (continuous mappings), linearity of system means that it can be expressed by a linear differential equation. In this hypothesis, the static measurement function is one which depends only on the present value of its argument, not on past ones.",
+      "url": "https://en.wikipedia.org/wiki/Surrogate_data_testing",
       "fetched": "2026-12-16"
     },
     "Susan Oyama": {
@@ -15628,6 +15818,16 @@
       "description": "1995 book by John Maynard Smith and Eörs Szathmáry",
       "extract": "The Major Transitions in Evolution is a book written by John Maynard Smith and Eörs Szathmáry (Oxford University Press, 1995).\nMaynard Smith and Szathmary authored a review article in Nature.\nMaynard Smith and Szathmáry identified several properties common to the transitions:\nAs stated by the authors, this book was aimed at professional biologists and assumes considerable prior knowledge. They have also published a summary of their arguments in Nature as well as a presentation of their ideas for a general readership under the title The Origins of Life — From the Birth of Life to the Origins of Language. Two decades later, Eörs Szathmáry published an \"update\" of his thesis in the original book, and this update involved demoting sex from a major transition as well as promoting new transitions, such as the origins of plastids, to the list. The major transitions generally involve the formation of new levels of units of selection, consisting of ensembles of pre-existing entities. Therefore, the evolution of the major transitions can also be seen as the framework for studying the evolution of the levels of complexity in biology.\nTheir work has generated substantial interest and further research into major transitions, including a devoted issue of papers to the subject in 2016 in the journal Philosophical Transactions of the Royal Society B. Additional suggestions to the transitions concept include the inclusion of viruses as playing a role as major catalysts for evolutionary transitions in two ways. One, parasite-host arms race often leads to the formation of complex structures and levels of complexity to combat the threat of viruses. Two, gene transfer from viruses and virus-like elements may contribute important genes for the emergence of higher levels of organization. Others have noted that the concept of transitions in macroevolutionary history focuses on increases in the levels of complexity, whereas macroevolutionary events can also proceed through simplifications which undo these hierarchical increases in complexity (e.g. multicellular organisms losing adherence genes and so transitioning into unicellular organisms, or the animal and plant lineages with degenerated organelles such as mitosomes). Furthermore, simplifications can also enable other macroevolutionary complexifications (e.g. the bacterial endosymbiont that simplified into the integrated mitochondrial organelle). Thus, incorporating simplification dynamics will help further elucidate the emergence of life's lineages. On the other hand, Szathmáry pointed out the theory of phase transitions as a potentially useful framework for defining and characterizing major transitions. This framework has proved fruitful in some cases, such as the transition from prokaryotic to eukaryotic genome, identified as an algorithmic phase transition in the functioning of genes.",
       "url": "https://en.wikipedia.org/wiki/The_Major_Transitions_in_Evolution",
+      "fetched": "2026-12-16"
+    },
+    "Thomas Bayes": {
+      "status": "ok",
+      "title": "Thomas Bayes",
+      "pageId": 149117,
+      "revisionId": 1387800525,
+      "description": "British statistician (c. 1701 – 1761)",
+      "extract": "Thomas Bayes (/beɪz/ ⓘ BAYZ; c. 1701 – 7 April 1761) was an English statistician, philosopher and Presbyterian minister who is known for formulating a specific case of the theorem that bears his name: Bayes' theorem.\nBayes never published what would become his most famous accomplishment; his notes were edited and published posthumously by Richard Price.",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Bayes",
       "fetched": "2026-12-16"
     },
     "Thomas D. Seeley": {
@@ -16134,6 +16334,16 @@
     },
     "Ultrastability": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Uncertainty quantification": {
+      "status": "ok",
+      "title": "Uncertainty quantification",
+      "pageId": 5987648,
+      "revisionId": 1389175728,
+      "description": "Science of characterizing uncertainties",
+      "extract": "Uncertainty quantification (UQ) is the science of quantitative characterization and estimation of uncertainties in both computational and real world applications. It tries to determine how likely certain outcomes are if some aspects of the system are not exactly known. An example would be to predict the acceleration of a human body in a head-on crash with another car: even if the speed was exactly known, small differences in the manufacturing of individual cars, how tightly every bolt has been tightened, etc., will lead to different results that can only be predicted in a statistical sense.\nMany problems in the natural sciences and engineering are also rife with sources of uncertainty. Computer experiments on computer simulations are the most common approach to study problems in uncertainty quantification.",
+      "url": "https://en.wikipedia.org/wiki/Uncertainty_quantification",
       "fetched": "2026-12-16"
     },
     "Undecidability": {
