@@ -1182,6 +1182,16 @@
       "url": "https://en.wikipedia.org/wiki/Bifurcation_theory",
       "fetched": "2026-12-16"
     },
+    "Big History": {
+      "status": "ok",
+      "title": "Big History",
+      "pageId": 2377491,
+      "revisionId": 1388584629,
+      "description": "Education strategy or academic discipline",
+      "extract": "Big History is an academic discipline that examines history from the Big Bang to the present. Big History resists specialization and searches for universal patterns or trends. It examines long time frames using a multidisciplinary approach based on combining numerous disciplines from science and the humanities. It explores human existence in the context of this bigger picture. It integrates studies of the cosmos, Earth, life, and humanity using empirical evidence to explore cause-and-effect relations. It is taught at universities as well as primary and secondary schools often using web-based interactive presentations.\nHistorian David Christian has been credited with coining the term \"Big History\" while teaching one of the first such courses at Macquarie University. An all-encompassing study of humanity's relationship to cosmology and natural history has been pursued by scholars since the Renaissance, and the new field, Big History, continues such work.",
+      "url": "https://en.wikipedia.org/wiki/Big_History",
+      "fetched": "2026-12-16"
+    },
     "Bill Hillier": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -1360,6 +1370,26 @@
       "description": "Soviet-Russian mathematician (1912–1995)",
       "extract": "Boris Vladimirovich Gnedenko (Russian: Бори́с Влади́мирович Гнеде́нко; January 1, 1912 – December 27, 1995) was a Soviet mathematician and a student of Andrey Kolmogorov. He was born in Simbirsk (now Ulyanovsk), Russia, and died in Moscow. He is perhaps best known for his work with Kolmogorov, and his contributions to the study of probability theory, particularly extreme value theory, with such results as the Fisher–Tippett–Gnedenko theorem. Gnedenko was appointed as Head of the Physics, Mathematics and Chemistry Section of the Ukrainian Academy of Sciences in 1949, and became Director of the NASU Institute of Mathematics in 1955.\nGnedenko was a leading member of the Russian school of probability theory and statistics. He also worked on applications of statistics to reliability and quality control in manufacturing. He wrote a history of mathematics in Russia (published 1946), and with O. B. Sheynin the section on the history of probability theory in the history of mathematics by Kolmogorov and Adolph P. Yushkevich (published 1992). In 1958, he was a plenary speaker at the International Congress of Mathematicians in Edinburgh with a talk entitled \"Limit theorems of probability theory\".",
       "url": "https://en.wikipedia.org/wiki/Boris_Vladimirovich_Gnedenko",
+      "fetched": "2026-12-16"
+    },
+    "Bounded Rationality": {
+      "status": "redirect",
+      "title": "Bounded rationality",
+      "pageId": 70400,
+      "revisionId": 1391517878,
+      "description": "Making of satisfactory, not optimal, decisions",
+      "extract": "Bounded rationality is the idea that rationality is limited when individuals make decisions, and under these limitations, rational individuals will select a decision that is satisfactory rather than optimal.\nLimitations include the difficulty of the problem requiring a decision, the cognitive capability of the mind, and the time available to make the decision. Decision-makers, in this view, act as satisficers, seeking a satisfactory solution, with everything that they have at the moment rather than an optimal solution. Therefore, humans do not undertake a full cost-benefit analysis to determine the optimal decision, but rather, choose an option that fulfills their adequacy criteria.\nSome models of human behavior in the social sciences assume that humans can be reasonably approximated or described as rational entities, as in rational choice theory or Downs' political agency model. The concept of bounded rationality complements the idea of rationality as optimization, which views decision-making as a fully rational process of finding an optimal choice given the information available. Therefore, bounded rationality can be said to address the discrepancy between the assumed perfect rationality of human behaviour (which is utilised by other economics theories), and the reality of human cognition. In short, bounded rationality revises notions of perfect rationality to account for the fact that perfectly rational decisions are often not feasible in practice because of the intractability of natural decision problems and the finite computational resources available for making them. The concept of bounded rationality continues to influence (and be debated in) different disciplines, including political science, economics, psychology, law, philosophy, and cognitive science.",
+      "url": "https://en.wikipedia.org/wiki/Bounded_rationality",
+      "fetched": "2026-12-16"
+    },
+    "Bounded rationality": {
+      "status": "ok",
+      "title": "Bounded rationality",
+      "pageId": 70400,
+      "revisionId": 1391517878,
+      "description": "Making of satisfactory, not optimal, decisions",
+      "extract": "Bounded rationality is the idea that rationality is limited when individuals make decisions, and under these limitations, rational individuals will select a decision that is satisfactory rather than optimal.\nLimitations include the difficulty of the problem requiring a decision, the cognitive capability of the mind, and the time available to make the decision. Decision-makers, in this view, act as satisficers, seeking a satisfactory solution, with everything that they have at the moment rather than an optimal solution. Therefore, humans do not undertake a full cost-benefit analysis to determine the optimal decision, but rather, choose an option that fulfills their adequacy criteria.\nSome models of human behavior in the social sciences assume that humans can be reasonably approximated or described as rational entities, as in rational choice theory or Downs' political agency model. The concept of bounded rationality complements the idea of rationality as optimization, which views decision-making as a fully rational process of finding an optimal choice given the information available. Therefore, bounded rationality can be said to address the discrepancy between the assumed perfect rationality of human behaviour (which is utilised by other economics theories), and the reality of human cognition. In short, bounded rationality revises notions of perfect rationality to account for the fact that perfectly rational decisions are often not feasible in practice because of the intractability of natural decision problems and the finite computational resources available for making them. The concept of bounded rationality continues to influence (and be debated in) different disciplines, including political science, economics, psychology, law, philosophy, and cognitive science.",
+      "url": "https://en.wikipedia.org/wiki/Bounded_rationality",
       "fetched": "2026-12-16"
     },
     "Braess's paradox": {
@@ -1760,6 +1790,16 @@
       "url": "https://en.wikipedia.org/wiki/Chaos_theory",
       "fetched": "2026-12-16"
     },
+    "Charles A. S. Hall": {
+      "status": "ok",
+      "title": "Charles A. S. Hall",
+      "pageId": 11537894,
+      "revisionId": 1374082843,
+      "description": "American systems ecologist",
+      "extract": "Charles A. S. Hall (born 1943) is an American systems ecologist and ESF Foundation Distinguished Professor at State University of New York in the College of Environmental Science & Forestry.",
+      "url": "https://en.wikipedia.org/wiki/Charles_A._S._Hall",
+      "fetched": "2026-12-16"
+    },
     "Charles Cantor": {
       "status": "ok",
       "title": "Charles Cantor",
@@ -1778,6 +1818,26 @@
       "description": "English naturalist and biologist (1809–1882)",
       "extract": "Charles Robert Darwin (/ˈdɑːrwɪn/ DAR-win; 12 February 1809 – 19 April 1882) was an English naturalist, geologist, and biologist, widely known for his contributions to evolutionary biology. His proposition that all species have descended from a common ancestor is now accepted and considered a fundamental scientific concept. In a joint presentation with Alfred Russel Wallace, he proposed that this branching pattern of evolution resulted from a process he called natural selection, in which the struggle for existence has a similar effect to the artificial selection involved in selective breeding. Darwin has been described as one of the most influential figures in human history and was honoured by burial in Westminster Abbey.\nDarwin's early interest in nature led him to neglect his medical education at the University of Edinburgh; instead, he helped Robert Edmond Grant to investigate marine invertebrates. His studies at the University of Cambridge's Christ's College from 1828 to 1831 encouraged his passion for natural science. However, it was his five-year voyage on HMS Beagle from 1831 to 1836 that established Darwin as an eminent geologist. The observations he made during his voyage supported Charles Lyell's concept of gradual geological change. The Voyage of the Beagle (1839), Darwin's travel journal, made him a popular author. His first scientific work was The Structure and Distribution of Coral Reefs (1842). Along with his work on barnacles, it won him the Royal Medal in 1853.\nPuzzled by the geographical distribution of wildlife and fossils he collected on the voyage, Darwin began detailed investigations and, in 1838, devised his theory of natural selection. Although he discussed his ideas with several naturalists, he needed time for extensive research, and his geological work had priority. He was writing up his theory in 1858 when Wallace sent him an essay outlining the same idea, prompting the joint submission of \"On the Tendency of Species to form Varieties; and on the Perpetuation of Varieties and Species by Natural Means of Selection\" to the Linnean Society of London. Darwin's work established descent with modification as the scientific explanation of natural diversity. Darwin published his theory of evolution with compelling evidence in On the Origin of Species (1859). He explored coevolution in Fertilisation of Orchids (1862) and human evolution and sexual selection in The Descent of Man, and Selection in Relation to Sex (1871). The Expression of the Emotions in Man and Animals (1872) was an early work of psychology, and one of the first books to feature photographs. His final book was The Formation of Vegetable Mould, through the Actions of Worms (1881).\nBy the 1870s, the scientific community and a majority of the educated public had accepted evolution as a fact. However, many initially favoured competing explanations that gave only a minor role to natural selection. It was not until the emergence of the modern evolutionary synthesis from the 1930s to the 1950s that a broad consensus developed in which natural selection was the basic mechanism of evolution. Darwin's discovery is the unifying theory of the life sciences, explaining the unity and diversity of life.",
       "url": "https://en.wikipedia.org/wiki/Charles_Darwin",
+      "fetched": "2026-12-16"
+    },
+    "Charles E. Lindblom": {
+      "status": "ok",
+      "title": "Charles E. Lindblom",
+      "pageId": 3106890,
+      "revisionId": 1388297228,
+      "description": "American political scientist (1917–2018)",
+      "extract": "Charles Edward Lindblom (March 21, 1917 – January 30, 2018) was an American academic who studied economics at the University of Chicago and was Sterling Professor emeritus of political science and economics at Yale University. He served as president of the American Political Science Association and the Association for Comparative Economic Studies, as well as director of Yale's Institute for Social and Policy Studies.",
+      "url": "https://en.wikipedia.org/wiki/Charles_E._Lindblom",
+      "fetched": "2026-12-16"
+    },
+    "Charles Goodhart": {
+      "status": "ok",
+      "title": "Charles Goodhart",
+      "pageId": 4610632,
+      "revisionId": 1391222556,
+      "description": "British economist",
+      "extract": "Charles Albert Eric Goodhart, CBE, FBA (born 23 October 1936) is a British economist. He worked at the Bank of England mainly on domestic monetary policy from 1968 to 1985, and worked at the London School of Economics from 1966 to 1968 and 1986 to 2002. His work focuses on central bank governance practices and monetary frameworks. He also conducted academic research into foreign exchange markets. He is best known for formulating Goodhart's law, which states: \"When a measure becomes a target, it ceases to be a good measure.\"",
+      "url": "https://en.wikipedia.org/wiki/Charles_Goodhart",
       "fetched": "2026-12-16"
     },
     "Charles H. Bennett (physicist)": {
@@ -1886,6 +1946,16 @@
     },
     "Christoph Bandt": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Christopher Alexander": {
+      "status": "ok",
+      "title": "Christopher Alexander",
+      "pageId": 7612,
+      "revisionId": 1388588135,
+      "description": "British-American architect (1936–2022)",
+      "extract": "Christopher Wolfgang John Alexander (4 October 1936 – 17 March 2022) was an Austrian-born British-American architect and design theorist. He was a professor at the University of California, Berkeley. His theories about the nature of human-centered design have affected fields beyond architecture, including urban design, software design, and sociology. Alexander designed and personally built more than 200 buildings, both as an architect and a general contractor.\nIn software, Alexander is regarded as the father of the pattern language movement. According to creator Ward Cunningham, the first wiki—the technology behind Wikipedia—was inspired directly by Alexander's ideas. Alexander's work also informed the creation of the agile software development movement.",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Alexander",
       "fetched": "2026-12-16"
     },
     "Christopher Chabris": {
@@ -2052,6 +2122,16 @@
       "description": "Interactions that create Earth's climate",
       "extract": "Earth's climate system is a complex system with five interacting components: the atmosphere (air), the hydrosphere (water), the cryosphere (ice and permafrost), the lithosphere (earth's upper rocky layer) and the biosphere (living things). Climate is the statistical characterization of the climate system. It represents the average weather, typically over a period of 30 years, and is determined by a combination of processes, such as ocean currents and wind patterns. Circulation in the atmosphere and oceans transports heat from the tropical regions to regions that receive less energy from the Sun. Solar radiation is the main driving force for this circulation. The water cycle also moves energy throughout the climate system. In addition, certain chemical elements are constantly moving between the components of the climate system. Two examples for these biochemical cycles are the carbon and nitrogen cycles.\nThe climate system can change due to internal variability and external forcings. These external forcings can be natural, such as variations in solar intensity and volcanic eruptions, or caused by humans. Accumulation of greenhouse gases in the atmosphere, mainly being emitted by people burning fossil fuels, is causing climate change. Human activity also releases cooling aerosols, but their net effect is far less than that of greenhouse gases. Changes can be amplified by feedback processes in the different climate system components.",
       "url": "https://en.wikipedia.org/wiki/Climate_system",
+      "fetched": "2026-12-16"
+    },
+    "Cliodynamics": {
+      "status": "ok",
+      "title": "Cliodynamics",
+      "pageId": 20155525,
+      "revisionId": 1389988059,
+      "description": "Mathematical modeling of historical processes",
+      "extract": "Cliodynamics (/ˌkliːoʊdaɪˈnæmɪks/) is a transdisciplinary area of research that integrates cultural evolution, economic history/cliometrics, macrosociology, the mathematical modeling of historical processes during the longue durée, and the construction and analysis of historical databases. The word cliodynamics is composed of clio- and -dynamics. In Greek mythology, Clio is the muse of history. Dynamics, most broadly, is the study of how and why phenomena change with time.\nCliodynamics seeks to treat history as science. Its proponents develop theories intended to explain such dynamical processes as the rise and fall of empires, population booms and busts, and the spread and disappearance of religions. These theories are translated into mathematical models, whose predictions are then tested against data; building and analyzing massive databases of historical and archaeological information is therefore one of the central goals of cliodynamics. Critics, however, reject the premise that complex historical societies can be reduced to quantifiable points in phase space, or that historical mechanisms can be organized into a stable, time-invariant explanatory system.",
+      "url": "https://en.wikipedia.org/wiki/Cliodynamics",
       "fetched": "2026-12-16"
     },
     "Clive Granger": {
@@ -2700,6 +2780,16 @@
       "url": "https://en.wikipedia.org/wiki/Conway's_Game_of_Life",
       "fetched": "2026-12-16"
     },
+    "Conway's law": {
+      "status": "ok",
+      "title": "Conway's law",
+      "pageId": 2285258,
+      "revisionId": 1383764499,
+      "description": "Adage linking design systems to communication structures",
+      "extract": "Conway's law describes the link between communication structure of organizations and the systems they design. It is named after the computer scientist and programmer Melvin Conway, who introduced the idea in 1967. His original wording was:\nThe law is based on the reasoning that in order for a product to function, the authors and designers of its component parts must communicate with each other in order to ensure compatibility between the components. Therefore, the technical structure of a system will reflect the social boundaries of the organizations that produced it, across which communication is more difficult. In colloquial terms, it means complex products end up \"shaped like\" the organizational structure they are designed in or designed for. The law is applied primarily in the field of software architecture, though Conway directed it more broadly and its assumptions and conclusions apply to most technical fields.",
+      "url": "https://en.wikipedia.org/wiki/Conway's_law",
+      "fetched": "2026-12-16"
+    },
     "Coordination dynamics": {
       "status": "redirect",
       "title": "Metastability in the brain",
@@ -2984,6 +3074,26 @@
       "url": "https://en.wikipedia.org/wiki/Cybernetics",
       "fetched": "2026-12-16"
     },
+    "Cynefin Framework": {
+      "status": "redirect",
+      "title": "Cynefin framework",
+      "pageId": 3829401,
+      "revisionId": 1389771333,
+      "description": "Decision-making framework",
+      "extract": "The Cynefin framework (/kəˈnɛvɪn/ kuh-NEV-in) is a conceptual framework used to aid decision-making. Created in 1999 by Dave Snowden when he worked for IBM Global Services, it has been described as a \"sense-making device\". Cynefin is a Welsh word for 'habitat'.\nCynefin offers five decision-making contexts or \"domains\"—clear (also known as simple or obvious), complicated, complex, chaotic, and confusion (or disorder)—that help managers to identify how they perceive situations and make sense of their own and other people's behaviour. The framework draws on research into systems theory, complexity theory, network theory, and learning theories.",
+      "url": "https://en.wikipedia.org/wiki/Cynefin_framework",
+      "fetched": "2026-12-16"
+    },
+    "Cynefin framework": {
+      "status": "ok",
+      "title": "Cynefin framework",
+      "pageId": 3829401,
+      "revisionId": 1389771333,
+      "description": "Decision-making framework",
+      "extract": "The Cynefin framework (/kəˈnɛvɪn/ kuh-NEV-in) is a conceptual framework used to aid decision-making. Created in 1999 by Dave Snowden when he worked for IBM Global Services, it has been described as a \"sense-making device\". Cynefin is a Welsh word for 'habitat'.\nCynefin offers five decision-making contexts or \"domains\"—clear (also known as simple or obvious), complicated, complex, chaotic, and confusion (or disorder)—that help managers to identify how they perceive situations and make sense of their own and other people's behaviour. The framework draws on research into systems theory, complexity theory, network theory, and learning theories.",
+      "url": "https://en.wikipedia.org/wiki/Cynefin_framework",
+      "fetched": "2026-12-16"
+    },
     "César Hidalgo": {
       "status": "ok",
       "title": "César Hidalgo",
@@ -3098,6 +3208,16 @@
       "url": "https://en.wikipedia.org/wiki/Data_compression",
       "fetched": "2026-12-16"
     },
+    "Dave Snowden": {
+      "status": "ok",
+      "title": "Dave Snowden",
+      "pageId": 9435645,
+      "revisionId": 1342337072,
+      "description": "Welsh management consultant and researcher",
+      "extract": "David John Snowden (born 1954) is a Welsh management consultant and researcher in the field of knowledge management and the application of complexity science. Known for the development of the Cynefin framework, Snowden is the founder and chief scientific officer of The Cynefin Company, a Singapore-based management-consulting firm specialising in complexity and sensemaking.",
+      "url": "https://en.wikipedia.org/wiki/Dave_Snowden",
+      "fetched": "2026-12-16"
+    },
     "David Ackley": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -3110,6 +3230,16 @@
       "description": "Australian philosopher and cognitive scientist (born 1966)",
       "extract": "David John Chalmers (/ˈtʃɑːmərz/ CHAH-mərz; born 20 April 1966) is an Australian philosopher and cognitive scientist, specializing in philosophy of mind and philosophy of language. He is a professor of philosophy and neural science at New York University (NYU), as well as co-director of NYU's Center for Mind, Brain and Consciousness (along with Ned Block). In 2006, he was elected a fellow of the Australian Academy of the Humanities. In 2013, he was elected as a fellow of the American Academy of Arts and Sciences.\nChalmers is best known for formulating the hard problem of consciousness, and for popularizing the philosophical zombie thought experiment.\nChalmers and David Bourget, a philosopher from Québec, co-founded PhilPapers; a database of journal articles for philosophers.",
       "url": "https://en.wikipedia.org/wiki/David_Chalmers",
+      "fetched": "2026-12-16"
+    },
+    "David Christian (historian)": {
+      "status": "ok",
+      "title": "David Christian (historian)",
+      "pageId": 2692306,
+      "revisionId": 1389517543,
+      "description": "British American historian",
+      "extract": "David Gilbert Christian (born June 30, 1946) is a historian and scholar of Russian history. He has become notable for teaching and promoting the emerging discipline of Big History. In 1989 he began teaching the first course on the topic, examining history from the Big Bang to the present using a multidisciplinary approach with the assistance of scholars in diverse specializations from the sciences, social sciences, and humanities. Big History frames human history in terms of cosmic, geological, and biological history. Christian is credited with coining the term Big History and he serves as president of the International Big History Association. Christian's best-selling Teaching Company course entitled Big History caught the attention of philanthropist Bill Gates, who is funding Christian's efforts to develop a program to bring the course to secondary-school students worldwide.",
+      "url": "https://en.wikipedia.org/wiki/David_Christian_(historian)",
       "fetched": "2026-12-16"
     },
     "David D. Woods": {
@@ -3400,6 +3530,16 @@
       "description": "Evolutionary and developmental biology theory",
       "extract": "Developmental systems theory (DST) is an overarching theoretical perspective on biological development, heredity, and evolution. It emphasizes the shared contributions of genes, environment, and epigenetic factors on developmental processes. DST, unlike conventional scientific theories, is not directly used to help make predictions for testing experimental results; instead, it is seen as a collection of philosophical, psychological, and scientific models of development and evolution. As a whole, these models argue the inadequacy of the modern evolutionary synthesis on the roles of genes and natural selection as the principal explanation of living structures. Developmental systems theory embraces a large range of positions that expand biological explanations of organismal development and hold modern evolutionary theory as a misconception of the nature of living processes.",
       "url": "https://en.wikipedia.org/wiki/Developmental_systems_theory",
+      "fetched": "2026-12-16"
+    },
+    "Didier Sornette": {
+      "status": "ok",
+      "title": "Didier Sornette",
+      "pageId": 23467232,
+      "revisionId": 1380730613,
+      "description": "French researcher (born 1957)",
+      "extract": "Didier Sornette (born 25 June 1957 in Paris) is a French researcher studying subjects including complex systems and risk management. He is Professor on the Chair of Entrepreneurial Risks at the Swiss Federal Institute of Technology Zurich (ETH Zurich) and is also a professor of the Swiss Finance Institute, He was previously a Professor of Geophysics at UCLA, Los Angeles California (1996–2006) and a Research Professor at the French National Centre for Scientific Research (1981–2006).",
+      "url": "https://en.wikipedia.org/wiki/Didier_Sornette",
       "fetched": "2026-12-16"
     },
     "Dietrich Braess": {
@@ -3778,6 +3918,36 @@
       "description": "Causal relationship in philosophy",
       "extract": "In philosophy, downward causation is a causal relationship from higher levels of a system to lower-level parts of that system: for example, mental events acting to cause physical events. The term was originally coined in 1974 by the philosopher and social scientist Donald T. Campbell.\nIn science, downward causation is considered to be a causal interaction between two or more components that, in turn, influences the origin of that interaction. Cause and effect are thus reversed in an essentially recursive process. However, because it deals with the same interaction, this reversal is often more a function of the chosen perspective. The difference becomes clearer if there is any complex interaction of multiple components, leading to a new, emergent phenomenon: the emergent phenomenon itself can also conversely influence the behavior of its components. The emergent phenomenon then forms an attractor for neighboring components that are not yet involved in the interaction (for instance: clustering, condensation, crystallization). This is certainly the case with weak emergence. Whether this is also the case with strong emergence is a matter of philosophical debate.\nIn open, complex systems, downward causation is achieved through feedback from the environment. This is a very common phenomenon, especially in biological systems, such as an ecosystem and herd behavior. Adaptation is a similar phenomenon, often leading to a form of homeostasis.",
       "url": "https://en.wikipedia.org/wiki/Downward_causation",
+      "fetched": "2026-12-16"
+    },
+    "Dragon Kings": {
+      "status": "redirect",
+      "title": "Dragon King",
+      "pageId": 254956,
+      "revisionId": 1391815821,
+      "description": "Chinese water and weather deity",
+      "extract": "The Dragon King, also known as the Dragon God, is a celestial creature, water and weather god in Asian mythology. They can be found in various cultural and religious symbolic materials all around Asia, specifically in South, Southeast Asia and distinctly in East Asian cultures (Chinese folk-religion). He is known in many different names across Asia depending on the local language such as, Ryū in Japanese. (Korean Dragon, Indian Dragon, Vietnamese Dragon and more)\nHe can manipulate and control the weather, move seasons and bring rainfall with his divine power at his own will, thus, he is regarded as the dispenser of rain, divine ruler of the Seas, rivers and water bodies, commanding over all bodies of water. He is the collective personification of the ancient concept of the lóng in Chinese culture and Nāgarāja in Indian culture. It is described that they have their own under-water palace and a royal court system of their own.\nThere are also the cosmological \"Dragon Kings of the Four Seas\" (四海龍王; Sihai Longwang).\nBesides being a water deity, the Dragon God frequently also serves as a territorial tutelary deity, similarly to Tudigong \"Lord of the Earth\" and Houtu \"Queen of the Earth\".\nSerpent like creatures have been regarded as core part of Asian culture since 7000–5000 BCE (Neolithic period) at least. Numerous Serpent like crafts, marks and designs have been discovered in many archeological sites from south, southeast and east asia (Notably from ancient archeological sites of China and India), which proves that the serpent/naga/dragon symbolically has been part of the local folklores, rituals and festivals in these areas from a really long time. As time has passed the Dragon culture has been adapted and shifted in various forms, terms, tales and cultures through generation around these regions and the folk-religious cultures.",
+      "url": "https://en.wikipedia.org/wiki/Dragon_King",
+      "fetched": "2026-12-16"
+    },
+    "Dragon king theory": {
+      "status": "ok",
+      "title": "Dragon king theory",
+      "pageId": 48403381,
+      "revisionId": 1386180472,
+      "description": "Event that is both extremely large in effect and of unique origins",
+      "extract": "A dragon king event is one that is both extremely large in size or effect (a \"king\") and born of unique origins (a \"dragon\") relative to other events from the same system. DK events are generated by or correspond to mechanisms such as positive feedback, tipping points, bifurcations, and phase transitions, that tend to occur in nonlinear and complex systems, and serve to amplify dragon king events to extreme levels. By understanding and monitoring these dynamics, some predictability of such events may be obtained.\nThe dragon king theory was developed by Didier Sornette, who hypothesizes that many crises are in fact DKs rather than black swans, i.e., they may be predictable to some degree. Given the importance of crises to the long-term organization of a variety of systems, the DK theory urges that special attention be given to the study and monitoring of extremes, and that a dynamic view be taken. From a scientific viewpoint, such extremes are interesting because they may reveal underlying, often hidden, organizing principles. Practically speaking, one should study extreme risks, but not forget that significant uncertainty will almost always be present, and should be rigorously considered in decisions regarding risk management and design.\nThe dragon king theory is related to concepts such as black swan theory, outliers, complex systems, nonlinear dynamics, power laws, extreme value theory, prediction, extreme risks, and risk management.",
+      "url": "https://en.wikipedia.org/wiki/Dragon_king_theory",
+      "fetched": "2026-12-16"
+    },
+    "Dual inheritance theory": {
+      "status": "ok",
+      "title": "Dual inheritance theory",
+      "pageId": 3869283,
+      "revisionId": 1391468995,
+      "description": "Theory of human behavior",
+      "extract": "Dual inheritance theory (DIT), also known as gene–culture coevolution or biocultural evolution, developed in the 1960s through early 1980s to explain human behavior as a product of two different and interacting evolutionary processes: genetic evolution and cultural evolution. Genes and culture (DIT suggests) continually interact in a feedback loop: changes in genes can lead to changes in culture which can then influence genetic selection, and vice versa. One of the theory's central claims is that culture evolves partly through a Darwinian selection process, which dual-inheritance theorists often describe by analogy to genetic evolution.\n'Culture', in this context, is defined as 'socially learned behavior', and 'social learning' is defined as copying behaviors observed in others or acquiring behaviors through being taught by others. Most of the modelling done in the field relies on the first dynamic (copying), though it can be extended to the second (teaching). Social learning, at its simplest, involves blind copying of behaviors from a model (someone observed behaving), though it is also understood to have many potential biases, including success bias (copying from those who are perceived to be better off), status bias (copying from those with higher status), homophily (copying from those most like ourselves), conformist bias (disproportionately picking up behaviors that more people are performing), etc. Understanding that social learning is a system of pattern replication, and understanding that there are different rates of survival for different socially learned cultural variants – this sets up, by definition, an evolutionary structure: cultural evolution.\nBecause genetic evolution is relatively well-understood, most of DIT examines cultural evolution and the interactions between cultural evolution and genetic evolution.",
+      "url": "https://en.wikipedia.org/wiki/Dual_inheritance_theory",
       "fetched": "2026-12-16"
     },
     "Dunbar's number": {
@@ -4180,6 +4350,20 @@
       "url": "https://en.wikipedia.org/wiki/Effective_complexity",
       "fetched": "2026-12-16"
     },
+    "El Farol Bar Problem": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "El Farol Bar problem": {
+      "status": "ok",
+      "title": "El Farol Bar problem",
+      "pageId": 2067647,
+      "revisionId": 1371807338,
+      "description": "Problem in game theory",
+      "extract": "The El Farol bar problem is a problem in game theory. Every Thursday night, a fixed population want to go have fun at the El Farol Bar, unless it's too crowded.\nEveryone must decide at the same time whether to go or not, with no knowledge of others' choices.\nIf everyone uses a deterministic pure strategy which is symmetric (same strategy for all players), it is guaranteed to fail no matter what it is. If the strategy suggests it will not be crowded, everyone will go, and thus it will be crowded; but if the strategy suggests it will be crowded, nobody will go, and thus it will not be crowded, but again no one will have fun. Better success is possible with a probabilistic mixed strategy. For the single-stage El Farol Bar problem, there exists a unique symmetric Nash equilibrium mixed strategy where all players choose to go to the bar with a certain probability, determined according to the number of players, the threshold for crowdedness, and the relative utility of going to a crowded or uncrowded bar compared to staying home. There are also multiple Nash equilibria in which one or more players use a pure strategy, but these equilibria are not symmetric. Several variants are considered in Game Theory Evolving by Herbert Gintis.\nIn some variants of the problem, the players are allowed to communicate before deciding to go to the bar. However, they are not required to tell the truth.\nNamed after a bar in Santa Fe, New Mexico, the problem was created in 1994 by W. Brian Arthur. However, under another name, the problem was formulated and solved dynamically six years earlier by B. A. Huberman and T. Hogg. See Kolkata Paise Restaurant Problem for extending it from binary choice (go to the bar or stay home) to multiple options for each player.",
+      "url": "https://en.wikipedia.org/wiki/El_Farol_Bar_problem",
+      "fetched": "2026-12-16"
+    },
     "Eleanor Rosch": {
       "status": "ok",
       "title": "Eleanor Rosch",
@@ -4376,6 +4560,16 @@
       "description": "System enabling the sale and purchase of the physical property used for work",
       "extract": "An energy market is a type of international trade market on which electricity, heat, and fuel products are traded. Natural gas and electricity are examples of products traded on an energy market. Other energy commodities include: oil, coal, carbon emissions (greenhouse gases), nuclear power, solar energy and wind energy. Due to the difficulty in storing and transporting energy, current and future energy prices are rarely directly linked. This is because energy purchased at a current price is difficult (or impossible) to store and then sell at a later date. There are two types of market schemes (for pricing): spot market and forward market.\nTypically, energy development stems from a government's energy policy which encourages the development of an energy industry specifically in a competitive manner (as opposed to non competitive).\nUntil the 1970s when energy markets underwent dramatic changes, such markets were characterized by monopoly-based organizational structures. For instance, most of the world's petroleum reserves were controlled by the Seven Sisters. In the case of petroleum energy trade, circumstances then changed considerably in 1973 as the influence of OPEC grew and the repercussions of the 1973 oil crisis affected global energy markets.",
       "url": "https://en.wikipedia.org/wiki/Energy_market",
+      "fetched": "2026-12-16"
+    },
+    "Energy return on investment": {
+      "status": "ok",
+      "title": "Energy return on investment",
+      "pageId": 1228320,
+      "revisionId": 1378571525,
+      "description": "Ratio of usable energy from a resource",
+      "extract": "In energy economics and ecological energetics, energy return on investment (EROI), also sometimes called energy returned on energy invested (ERoEI), is the ratio of the amount of usable energy (the exergy) delivered from a particular energy resource to the amount of exergy used to obtain that energy resource.\nArithmetically, the EROI can be defined as: [equation omitted — see the article]\nWhen the EROI of a source of energy is less than or equal to one, that energy source becomes a net \"energy sink\" and can no longer be used as a source of energy. A related measure, called energy stored on energy invested (ESOEI), is used to analyse storage systems.\nTo be considered viable as a prominent fuel or energy source, a fuel or energy must have an EROI ratio of at least 3:1.",
+      "url": "https://en.wikipedia.org/wiki/Energy_return_on_investment",
       "fetched": "2026-12-16"
     },
     "Energy system": {
@@ -4676,6 +4870,16 @@
       "url": "https://en.wikipedia.org/wiki/Evolution_strategy",
       "fetched": "2026-12-16"
     },
+    "Evolution of Cooperation": {
+      "status": "redirect",
+      "title": "The Evolution of Cooperation",
+      "pageId": 30384,
+      "revisionId": 1386690244,
+      "description": "1984 book by Robert Axelrod",
+      "extract": "The Evolution of Cooperation is a 1984 book written by political scientist Robert Axelrod that expands upon a paper of the same name written by Axelrod and evolutionary biologist W.D. Hamilton. The article's summary addresses the issue in terms of \"cooperation in organisms, whether bacteria or primates\".\nThe book details a theory on the emergence of cooperation between individuals, drawing from game theory and evolutionary biology. Since 2006, reprints of the book have included a foreword by Richard Dawkins and have been marketed as a revised edition.\nThe book provides an investigation into how cooperation can emerge and persist as explained by the application of game theory. The book provides a detailed explanation of the evolution of cooperation, beyond traditional game theory. Academic literature regarding forms of cooperation that are not easily explained in traditional game theory, especially when considering evolutionary biology, largely took its modern form as a result of Axelrod's and Hamilton's influential 1981 paper and the subsequent book.",
+      "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation",
+      "fetched": "2026-12-16"
+    },
     "Evolution strategy": {
       "status": "ok",
       "title": "Evolution strategy",
@@ -4826,6 +5030,20 @@
       "description": "Hypothetical global-scale disaster risk",
       "extract": "A global catastrophic risk or a doomsday scenario is a hypothetical event that could damage human well-being on a global scale, endangering or even destroying modern civilization. Existential risk is a related term limited to events that could cause full-blown human extinction or permanently and drastically curtail humanity's existence or potential.\nIn the 21st century, a number of academic and non-profit organizations have been established to research global catastrophic and existential risks, formulate potential mitigation measures, and either advocate for or implement these measures.",
       "url": "https://en.wikipedia.org/wiki/Global_catastrophic_risk",
+      "fetched": "2026-12-16"
+    },
+    "Exploration vs Exploitation": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Exploration–exploitation dilemma": {
+      "status": "ok",
+      "title": "Exploration–exploitation dilemma",
+      "pageId": 73127816,
+      "revisionId": 1362095688,
+      "description": "Concept in decision-making",
+      "extract": "The exploration–exploitation dilemma, also known as the explore–exploit tradeoff, is a fundamental concept in decision-making that arises in many domains. It is depicted as the balancing act between two opposing strategies. Exploitation involves choosing the best option based on current knowledge of the system (which may be incomplete or misleading), while exploration involves trying out new options that may lead to better outcomes in the future at the expense of an exploitation opportunity. Finding the optimal balance between these two strategies is a crucial challenge in many decision-making problems whose goal is to maximize long-term benefits.",
+      "url": "https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma",
       "fetched": "2026-12-16"
     },
     "Exponential family random graph models": {
@@ -5362,6 +5580,26 @@
       "url": "https://en.wikipedia.org/wiki/Gaia_hypothesis",
       "fetched": "2026-12-16"
     },
+    "Garbage Can Model": {
+      "status": "redirect",
+      "title": "Garbage can model",
+      "pageId": 56893512,
+      "revisionId": 1390342888,
+      "description": "Theory of organizational decision-making",
+      "extract": "The garbage can model (also known as garbage can process, or garbage can theory) describes the chaotic reality of organizational decision making in an organized anarchy. The model originated in the 1972 seminal paper, A Garbage Can Model of Organizational Choice, written by Michael D. Cohen, James G. March, and Johan P. Olsen.\nOrganized anarchies are organizations, or decision situations (also known as choice opportunities), characterized by problematic preferences, unclear technology, and fluid participation. While some organizations (such as public, educational, and illegitimate organizations) are more frequently characterized by these traits of organized anarchy, the traits can be partially descriptive of any organization, part of the time.\nWithin this context, of an organized anarchy view of organizational decision making, the garbage can model symbolizes the choice-opportunity/decision-situation (for example: a meeting where ideas are discussed and decided on) as a \"garbage can\" that participants are chaotically dumping problems and solutions into, as they are being generated. The \"garbage can\" term's significance is best understood by considering the manner in which items in a trash can are organized, which is a messy, chaotic mix. The model portrays problems, solutions, and participants/decision-makers as three independent \"streams\" that are each generated separately, and flow disconnected from each other. These three streams only meet when the fourth stream of choice opportunity arises, as a garbage can, for the streams to flow into. The mix of garbage (streams) in a single can (choice opportunity) depends on the mix of cans available, on the labels attached to each can, and on what garbage is currently being generated. The mix of garbage in a single can also depend on the speed at which the garbage is collected and removed from the scene, for example, how long before problems, solutions, or participants move on to other choice opportunities, or, depending on how long the current choice opportunity remains available. This anarchic view of decision making contrasts with traditional decision theory.",
+      "url": "https://en.wikipedia.org/wiki/Garbage_can_model",
+      "fetched": "2026-12-16"
+    },
+    "Garbage can model": {
+      "status": "ok",
+      "title": "Garbage can model",
+      "pageId": 56893512,
+      "revisionId": 1390342888,
+      "description": "Theory of organizational decision-making",
+      "extract": "The garbage can model (also known as garbage can process, or garbage can theory) describes the chaotic reality of organizational decision making in an organized anarchy. The model originated in the 1972 seminal paper, A Garbage Can Model of Organizational Choice, written by Michael D. Cohen, James G. March, and Johan P. Olsen.\nOrganized anarchies are organizations, or decision situations (also known as choice opportunities), characterized by problematic preferences, unclear technology, and fluid participation. While some organizations (such as public, educational, and illegitimate organizations) are more frequently characterized by these traits of organized anarchy, the traits can be partially descriptive of any organization, part of the time.\nWithin this context, of an organized anarchy view of organizational decision making, the garbage can model symbolizes the choice-opportunity/decision-situation (for example: a meeting where ideas are discussed and decided on) as a \"garbage can\" that participants are chaotically dumping problems and solutions into, as they are being generated. The \"garbage can\" term's significance is best understood by considering the manner in which items in a trash can are organized, which is a messy, chaotic mix. The model portrays problems, solutions, and participants/decision-makers as three independent \"streams\" that are each generated separately, and flow disconnected from each other. These three streams only meet when the fourth stream of choice opportunity arises, as a garbage can, for the streams to flow into. The mix of garbage (streams) in a single can (choice opportunity) depends on the mix of cans available, on the labels attached to each can, and on what garbage is currently being generated. The mix of garbage in a single can also depend on the speed at which the garbage is collected and removed from the scene, for example, how long before problems, solutions, or participants move on to other choice opportunities, or, depending on how long the current choice opportunity remains available. This anarchic view of decision making contrasts with traditional decision theory.",
+      "url": "https://en.wikipedia.org/wiki/Garbage_can_model",
+      "fetched": "2026-12-16"
+    },
     "Garrett Hardin": {
       "status": "ok",
       "title": "Garrett Hardin",
@@ -5604,6 +5842,16 @@
       "url": "https://en.wikipedia.org/wiki/Gerardo_Beni",
       "fetched": "2026-12-16"
     },
+    "Gerd Gigerenzer": {
+      "status": "ok",
+      "title": "Gerd Gigerenzer",
+      "pageId": 903063,
+      "revisionId": 1390464917,
+      "description": "German psychologist (born 1947)",
+      "extract": "Gerd Gigerenzer (German: [ˈɡiːɡəˌʁɛntsɐ]; born 3 September 1947) is a German psychologist who has studied the use of bounded rationality and heuristics in decision making. Gigerenzer is director emeritus of the Center for Adaptive Behavior and Cognition (ABC) at the Max Planck Institute for Human Development, Berlin, and the Harding Center for Risk Literacy, University of Potsdam. He is former vice president of the European Research Council (ERC).\nGigerenzer investigates how humans make inferences about their world with limited time and knowledge. He proposes that, in an uncertain world, probability theory is not sufficient; people also use smart heuristics, that is, rules of thumb. He conceptualizes rational decisions in terms of the adaptive toolbox (the repertoire of heuristics an individual or institution has) and the ability to choose a good heuristics for the task at hand. A heuristic is called ecologically rational to the degree that it is adapted to the structure of an environment.\nGigerenzer argues that heuristics are not irrational or always second-best to optimization, as the accuracy-effort trade-off view assumes, in which heuristics are seen as short-cuts that trade less effort for less accuracy. In contrast, his and associated researchers' studies have identified situations in which \"less is more\", that is, where heuristics make more accurate decisions with less effort. This contradicts the traditional view that more information is always better or at least can never hurt if it is free. Less-is-more effects have been shown experimentally, analytically, and by computer simulations.",
+      "url": "https://en.wikipedia.org/wiki/Gerd_Gigerenzer",
+      "fetched": "2026-12-16"
+    },
     "Giant component": {
       "status": "ok",
       "title": "Giant component",
@@ -5734,6 +5982,16 @@
       "description": "Theorem in cybernetics",
       "extract": "The good regulator theorem is a theorem conceived by Roger C. Conant and W. Ross Ashby that is central to cybernetics. It was originally stated as \"every good regulator of a system must be a model of that system\". That is, any regulator that is maximally simple among optimal regulators must behave as an image of that system under a homomorphism.\nMore accurately, every good regulator must contain or have access to a model of the system it regulates. And while the authors sometimes say the regulator and regulated are 'isomorphic', the mapping they construct is only a homomorphism, meaning the model can lose information about the entity that is modeled. So, while the system that is regulated is a pattern of behavior in the world, it is not necessarily the only pattern of behavior observable in a regulated entity.",
       "url": "https://en.wikipedia.org/wiki/Good_regulator_theorem",
+      "fetched": "2026-12-16"
+    },
+    "Goodhart's law": {
+      "status": "ok",
+      "title": "Goodhart's law",
+      "pageId": 159956,
+      "revisionId": 1391210554,
+      "description": "Impact of control on statistics",
+      "extract": "Goodhart's law is an economic systems observation expressed in various ways, such as \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea in a 1975 article on monetary policy in the United Kingdom:",
+      "url": "https://en.wikipedia.org/wiki/Goodhart's_law",
       "fetched": "2026-12-16"
     },
     "Gordon Pask": {
@@ -6108,6 +6366,16 @@
       "url": "https://en.wikipedia.org/wiki/Harry_Swinney",
       "fetched": "2026-12-16"
     },
+    "Harvey Whitehouse": {
+      "status": "ok",
+      "title": "Harvey Whitehouse",
+      "pageId": 14102623,
+      "revisionId": 1391218336,
+      "description": "English anthropologist",
+      "extract": "Harvey Whitehouse is chair of social anthropology and professorial fellow of Magdalen College at the University of Oxford.",
+      "url": "https://en.wikipedia.org/wiki/Harvey_Whitehouse",
+      "fetched": "2026-12-16"
+    },
     "Hausdorff dimension": {
       "status": "ok",
       "title": "Hausdorff dimension",
@@ -6454,6 +6722,16 @@
       "url": "https://en.wikipedia.org/wiki/Horseshoe_map",
       "fetched": "2026-12-16"
     },
+    "Horst Rittel": {
+      "status": "ok",
+      "title": "Horst Rittel",
+      "pageId": 11520791,
+      "revisionId": 1379624888,
+      "description": "German design researcher (1930–1990)",
+      "extract": "Horst Wilhelm Johannes Rittel (14 July 1930 – 9 July 1990) was a design theorist and university professor. He is best known for popularizing the concept of wicked problem, but his influence on design theory and practice was much wider.\nHis field of work is the science of design, or, as it also known, the area of design theories and methods (DTM), with the understanding that activities like planning, engineering, and policy making are included as particular forms of design.\nIn response to the perceived failures of early attempts at systematic design, he introduced the concept of \"second generation design methods\" and a planning/design method known as issue-based information system (IBIS) for handling wicked problems.",
+      "url": "https://en.wikipedia.org/wiki/Horst_Rittel",
+      "fetched": "2026-12-16"
+    },
     "Howard H. Pattee": {
       "status": "ok",
       "title": "Howard H. Pattee",
@@ -6694,6 +6972,16 @@
       "description": null,
       "extract": "The immune network theory is a theory of how the adaptive immune system works, that has been developed since 1974 mainly by Niels Jerne and Geoffrey W. Hoffmann. The theory states that the immune system is an interacting network of lymphocytes and molecules that have variable (V) regions. These V regions bind not only to things that are foreign to the vertebrate, but also to other V regions within the system. The immune system is therefore seen as a network, with the components connected to each other by V-V interactions.\nIt has been suggested that the phenomena that the theory describes in terms of networks are also explained by clonal selection theory.\nThe scope of the symmetrical network theory developed by Hoffmann includes the phenomena of low dose and high dose tolerance, first reported for a single antigen by Avrion Mitchison, and confirmed by Geoffrey Shellam and Sir Gustav Nossal, the helper and suppressor roles of T cells, the role of non-specific accessory cells in immune responses, and the very important phenomenon called I-J. Jerne was awarded the Nobel Prize for Medicine or Physiology in 1984 partly for his work towards the clonal selection theory, as well as his proposal of the immune network concept.\nThe immune network theory has also inspired a subfield of optimization algorithms similar to artificial neural networks.",
       "url": "https://en.wikipedia.org/wiki/Immune_network_theory",
+      "fetched": "2026-12-16"
+    },
+    "Incrementalism": {
+      "status": "ok",
+      "title": "Incrementalism",
+      "pageId": 3370779,
+      "revisionId": 1388396372,
+      "description": "Adding to a project via many small changes instead of fewer large changes",
+      "extract": "Incrementalism is a method of working by adding to or subtracting from a project using many small incremental changes instead of a few (extensively planned) large jumps. Logical incrementalism implies that the steps in the process are sensible. Logical incrementalism focuses on \"the Power-Behavioral Approach to planning rather than to the Formal Systems Planning Approach\". In public policy, incrementalism is the method of change by which many small policy changes are enacted over time in order to create a larger broad based policy change. Political scientist Charles E. Lindblom developed this theoretical policy of rationality in the 1950s as a middle way between the rational actor model and bounded rationality, as both long term, goal-driven policy rationality and satisficing were not seen as adequate.",
+      "url": "https://en.wikipedia.org/wiki/Incrementalism",
       "fetched": "2026-12-16"
     },
     "Individual Agents": {
@@ -7114,6 +7402,16 @@
       "url": "https://en.wikipedia.org/wiki/Insular_biogeography",
       "fetched": "2026-12-16"
     },
+    "Isomorphism (sociology)": {
+      "status": "ok",
+      "title": "Isomorphism (sociology)",
+      "pageId": 2055266,
+      "revisionId": 1379281910,
+      "description": "Similarity between organizations",
+      "extract": "In sociology, an isomorphism is a similarity of the processes or structure of one organization to those of another, be it the result of imitation or independent development under similar constraints. The concept of institutional isomorphism was primarily developed by Paul DiMaggio and Walter Powell. The concept appears in their 1983 paper The iron cage revisited: institutional isomorphism and collective rationality in organizational fields. The term is borrowed from the mathematical concept of isomorphism.",
+      "url": "https://en.wikipedia.org/wiki/Isomorphism_(sociology)",
+      "fetched": "2026-12-16"
+    },
     "Ivo Welch": {
       "status": "ok",
       "title": "Ivo Welch",
@@ -7182,6 +7480,16 @@
       "description": "American biologist",
       "extract": "John Woodland \"Woody\" Hastings, (March 24, 1927 – August 6, 2014) was a leader in the field of photobiology, especially bioluminescence, and was one of the founders of the field of circadian biology (the study of circadian rhythms, or the sleep-wake cycle). He was the Paul C. Mangelsdorf Professor of Natural Sciences and Professor of Molecular and Cellular Biology at Harvard University. He published over 400 papers and co-edited three books.\nHastings research on bioluminescence principally focused on bacterial luminescence (over 150 papers) and dinoflagellates (over 80 papers). In addition to bacteria and dinoflagellates, he, with his students and colleagues, also published papers on the biochemical and molecular mechanisms of light production in fungi, cnidarians, ctenophores, polychaetes, insects (fireflies and dipterans), ostracod crustaceans, millipedes, tunicates, and fishes with bacterial light organs. His laboratory produced the first evidence for quorum sensing in bacteria, early evidence of the molecular mechanisms of circadian clock regulation in organisms (first using dinoflagellate luminescence and then expanded to other cellular proteins), and some of the initial studies of energy transfer in green fluorescent proteins (GFP) in cnidarian luminescence.",
       "url": "https://en.wikipedia.org/wiki/John_Woodland_Hastings",
+      "fetched": "2026-12-16"
+    },
+    "Jack Goldstone": {
+      "status": "ok",
+      "title": "Jack Goldstone",
+      "pageId": 7041833,
+      "revisionId": 1384782335,
+      "description": "American historian",
+      "extract": "Jack A. Goldstone (born September 30, 1953) is an American sociologist, political scientist, and historian, specializing in studies of social movements, revolutions, political demography, and the 'Rise of the West' in world history. He is an author or editor of 13 books and over 150 research articles. He is recognized as one of the leading authorities on revolutions and long-term social change.",
+      "url": "https://en.wikipedia.org/wiki/Jack_Goldstone",
       "fetched": "2026-12-16"
     },
     "Jacob L. Moreno": {
@@ -7286,6 +7594,16 @@
       "description": "American political scientist",
       "extract": "James D. Fearon (born c. 1963) is an American political scientist who is the Theodore and Francis Geballe Professor of Political Science at Stanford University. He is known for his work on the theory of civil wars, international bargaining, war's inefficiency puzzle, audience costs, and ethnic constructivism. According to a 2011 survey of International Relations scholars, Fearon is among the most influential International Relations scholars of the last twenty years. His 1995 article \"Rationalist Explanations for War\" is the most assigned journal article in International Relations graduate training at U.S. universities.",
       "url": "https://en.wikipedia.org/wiki/James_Fearon",
+      "fetched": "2026-12-16"
+    },
+    "James G. March": {
+      "status": "ok",
+      "title": "James G. March",
+      "pageId": 650782,
+      "revisionId": 1384667318,
+      "description": "American political scientist, sociologist, and economist",
+      "extract": "James Gardner March (January 15, 1928 – September 27, 2018) was an American political scientist, sociologist, and economist. A professor at Stanford University in the Stanford Graduate School of Business and Stanford Graduate School of Education, he is best known for his research on organizations, his seminal work with Richard Cyert on A Behavioral Theory of the Firm, and the organizational decision making model known as the Garbage Can Model.",
+      "url": "https://en.wikipedia.org/wiki/James_G._March",
       "fetched": "2026-12-16"
     },
     "James Grier Miller": {
@@ -7544,6 +7862,16 @@
       "url": "https://en.wikipedia.org/wiki/Jianguo_Liu",
       "fetched": "2026-12-16"
     },
+    "Johan Olsen": {
+      "status": "ok",
+      "title": "Johan Olsen",
+      "pageId": 7483656,
+      "revisionId": 1383388723,
+      "description": "Norwegian political scientist",
+      "extract": "Johan Peder Olsen (born August 14, 1939) is a Norwegian political scientist, and professor emeritus in political science at the University of Bergen, known for his work on new institutionalism.",
+      "url": "https://en.wikipedia.org/wiki/Johan_Olsen",
+      "fetched": "2026-12-16"
+    },
     "Johan Rockström": {
       "status": "ok",
       "title": "Johan Rockström",
@@ -7582,6 +7910,16 @@
       "description": "American technical engineer and professor",
       "extract": "John Comstock Doyle is an American control theorist and the Jean-Lou Chameau Professor of Control and Dynamical Systems, Electrical Engineering, and BioEngineering at the California Institute of Technology. His current research interests are in theoretical foundations for complex networks in engineering, biology, and multiscale physics.",
       "url": "https://en.wikipedia.org/wiki/John_Doyle_(engineer)",
+      "fetched": "2026-12-16"
+    },
+    "John Gall (author)": {
+      "status": "ok",
+      "title": "John Gall (author)",
+      "pageId": 986065,
+      "revisionId": 1391731716,
+      "description": "American author and pediatrician",
+      "extract": "John Gall (September 18, 1925 – December 15, 2014) was an American author, scholar, and pediatrician. Gall is known for his 1975 book General systemantics: an essay on how systems work, and especially how they fail..., a critique of systems theory. One of the statements from this book has become known as Gall's law.",
+      "url": "https://en.wikipedia.org/wiki/John_Gall_(author)",
       "fetched": "2026-12-16"
     },
     "John Geanakoplos": {
@@ -7866,6 +8204,16 @@
       "description": "Algorithm that estimates unknowns from a series of measurements over time",
       "extract": "In statistics and control theory, Kalman filtering (also known as linear quadratic estimation) is an algorithm that uses a series of measurements observed over time, including statistical noise and other inaccuracies, to produce estimates of unknown variables that tend to be more accurate than those based on a single measurement, by estimating a joint probability distribution over the variables for each time-step. The filter is constructed as a mean squared error minimizer, but also relates to maximum likelihood statistics. The filter is named after Rudolf E. Kálmán.\nKalman filtering has numerous technological applications. A common application is for guidance, navigation, and control of vehicles, particularly aircraft, spacecraft and ships positioned dynamically. Furthermore, Kalman filtering is much applied in time series analysis tasks such as signal processing and econometrics. Kalman filtering is also important for robotic motion planning and control, and can be used for trajectory optimization. Kalman filtering also works for modeling the central nervous system's control of movement. Due to the time delay between issuing motor commands and receiving sensory feedback, the use of Kalman filters provides a realistic model for making estimates of the current state of a motor system and issuing updated commands.\nThe algorithm works via a two-phase process: a prediction phase and an update phase. In the prediction phase, the Kalman filter produces estimates of the current state variables, including their uncertainties. Once the outcome of the next measurement (necessarily corrupted with some error, including random noise) is observed, these estimates are updated using a weighted average, with more weight given to estimates with greater certainty. The algorithm is recursive. It can operate in real time, using only the present input measurements and the state calculated previously and its uncertainty matrix; no additional past information is required.\nOptimality of Kalman filtering assumes that errors have a zero mean normal (Gaussian) distribution. In the words of Rudolf E. Kálmán, \"The following assumptions are made about random processes: Physical random phenomena may be thought of as due to primary random sources exciting dynamic systems. The primary sources are assumed to be independent gaussian random processes with zero mean; the dynamic systems will be linear.\" Regardless of Gaussianity, however, if the process and measurement covariances are known and mean is zero, then the Kalman filter is the best possible linear estimator in the minimum mean-square-error sense, although there may be better nonlinear estimators. It is a common misconception (perpetuated in the literature) that the Kalman filter cannot be rigorously applied unless all noise processes are assumed to be Gaussian.\nExtensions and generalizations of the method have also been developed, such as the extended Kalman filter and the unscented Kalman filter which work on nonlinear systems. The basis is a hidden Markov model such that the state space of the latent variables is continuous and all latent and observed variables have Gaussian distributions. Kalman filtering has been used successfully in multi-sensor fusion, and distributed sensor networks to develop distributed or consensus Kalman filtering.",
       "url": "https://en.wikipedia.org/wiki/Kalman_filter",
+      "fetched": "2026-12-16"
+    },
+    "Karl E. Weick": {
+      "status": "ok",
+      "title": "Karl E. Weick",
+      "pageId": 5954856,
+      "revisionId": 1383146925,
+      "description": "American organizational theorist (1936–2026)",
+      "extract": "Karl Emmanuel Weick (October 31, 1936 – May 21, 2026) was an American organizational theorist who introduced the concepts of \"loose coupling\", \"mindfulness\", and \"sensemaking\" into organizational studies. He was the Rensis Likert Distinguished University Professor at the Ross School of Business at the University of Michigan.",
+      "url": "https://en.wikipedia.org/wiki/Karl_E._Weick",
       "fetched": "2026-12-16"
     },
     "Karl Pearson": {
@@ -8326,8 +8674,22 @@
       "url": "https://en.wikipedia.org/wiki/Learning",
       "fetched": "2026-12-16"
     },
+    "Learning Organization": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Learning Systems": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Learning organization": {
+      "status": "ok",
+      "title": "Learning organization",
+      "pageId": 1392681,
+      "revisionId": 1367040775,
+      "description": "Type of company",
+      "extract": "In business management, a learning organization is a company that facilitates the learning of its members and continuously transforms itself. The concept was coined through the work and research of Peter Senge and his colleagues.\nLearning organizations may develop as a result of the pressures facing modern organizations; this enables them to remain competitive in the business environment.",
+      "url": "https://en.wikipedia.org/wiki/Learning_organization",
       "fetched": "2026-12-16"
     },
     "Learning system": {
@@ -9132,6 +9494,16 @@
       "url": "https://en.wikipedia.org/wiki/Mathis_Wackernagel",
       "fetched": "2026-12-16"
     },
+    "Matthew Effect": {
+      "status": "redirect",
+      "title": "Matthew effect",
+      "pageId": 29076341,
+      "revisionId": 1383245157,
+      "description": "The rich get richer and the poor get poorer",
+      "extract": "The Matthew effect, sometimes called the Matthew principle or cumulative advantage, is the tendency of individuals to accrue social or economic success in proportion to their initial level of popularity, friends, wealth, and natural advantages. It is sometimes summarized by the adage or platitude \"the rich get richer and the poor get poorer\". Also termed the \"Matthew effect of accumulated advantage\", taking its name from the Parable of the Talents in the Christian-biblical Gospel of Matthew, it was coined by sociologists Robert K. Merton and Harriet Zuckerman in 1968.\nEarly studies of the Matthew effect focused primarily on inequality in how scientists were recognized for their work. However, Norman W. Storer of Columbia University led a new wave of research. He believed he had discovered that the inequality in the social sciences also existed in other institutions. Later, in network science, researchers discovered a form of the Matthew effect in internet networks, terming it \"preferential attachment\". Researchers later reapplied the mathematics used for this network analysis to the Matthew effect more generally, where wealth or credit is distributed among individuals according to how much they already have. This has the net effect of making it increasingly difficult for low-ranked individuals to increase their totals because they have fewer resources to risk over time, and increasingly easy for high-ranked individuals to preserve a large total because they have more to risk.",
+      "url": "https://en.wikipedia.org/wiki/Matthew_effect",
+      "fetched": "2026-12-16"
+    },
     "Matthew O. Jackson": {
       "status": "ok",
       "title": "Matthew O. Jackson",
@@ -9140,6 +9512,16 @@
       "description": "Economist, Stanford University",
       "extract": "Matthew Owen Jackson is the William D. Eberle Professor of Economics at Stanford University, an external faculty member of the Santa Fe Institute, and a fellow of CIFAR.\nJackson's research concerns game theory, microeconomic theory, and the study of social and economic networks. Jackson was one of the founders of the study of networks in economics. His work has analyzed the formation of networks and the sources and effects of homophily in social relationships. He has also made important contributions to the study of how networks mediate access to jobs and information as well as the contagion of financial distress.\nHe received his Ph.D. from Stanford University in 1988, and has taught at Northwestern University and the California Institute of Technology.\nHe has served as co-editor of Games and Economic Behavior, the Review of Economic Design, and Econometrica. Jackson co-teaches a popular game theory course on Coursera.org, along with Kevin Leyton-Brown and Yoav Shoham.\nJackson has been honored with the Social Choice and Welfare Prize, the B.E.Press Arrow Prize for Senior Economists, and a Guggenheim Fellowship. He has been elected to the National Academy of Sciences, the American Academy of Arts and Sciences, and is a Fellow of the Econometric Society. For 2021 he was awarded the BBVA Foundation Frontiers of Knowledge Award in Economics, Finance and Management.",
       "url": "https://en.wikipedia.org/wiki/Matthew_O._Jackson",
+      "fetched": "2026-12-16"
+    },
+    "Matthew effect": {
+      "status": "ok",
+      "title": "Matthew effect",
+      "pageId": 29076341,
+      "revisionId": 1383245157,
+      "description": "The rich get richer and the poor get poorer",
+      "extract": "The Matthew effect, sometimes called the Matthew principle or cumulative advantage, is the tendency of individuals to accrue social or economic success in proportion to their initial level of popularity, friends, wealth, and natural advantages. It is sometimes summarized by the adage or platitude \"the rich get richer and the poor get poorer\". Also termed the \"Matthew effect of accumulated advantage\", taking its name from the Parable of the Talents in the Christian-biblical Gospel of Matthew, it was coined by sociologists Robert K. Merton and Harriet Zuckerman in 1968.\nEarly studies of the Matthew effect focused primarily on inequality in how scientists were recognized for their work. However, Norman W. Storer of Columbia University led a new wave of research. He believed he had discovered that the inequality in the social sciences also existed in other institutions. Later, in network science, researchers discovered a form of the Matthew effect in internet networks, terming it \"preferential attachment\". Researchers later reapplied the mathematics used for this network analysis to the Matthew effect more generally, where wealth or credit is distributed among individuals according to how much they already have. This has the net effect of making it increasingly difficult for low-ranked individuals to increase their totals because they have fewer resources to risk over time, and increasingly easy for high-ranked individuals to preserve a large total because they have more to risk.",
+      "url": "https://en.wikipedia.org/wiki/Matthew_effect",
       "fetched": "2026-12-16"
     },
     "Maurice Howard Halstead": {
@@ -9218,6 +9600,26 @@
       "description": "Reverse-engineering neural networks",
       "extract": "Mechanistic interpretability (sometimes abbreviated as mech interp, mechinterp, or MI) is a subfield of research within explainable artificial intelligence that aims to understand the internal workings of neural networks by analyzing their concrete structures, algorithms and circuits. This approach seeks to analyze neural networks in a manner similar to the reverse engineering of conventional software.",
       "url": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+      "fetched": "2026-12-16"
+    },
+    "Melvin Conway": {
+      "status": "ok",
+      "title": "Melvin Conway",
+      "pageId": 2285264,
+      "revisionId": 1386671176,
+      "description": "American computer scientist",
+      "extract": "Melvin Edward Conway is an American computer scientist, computer programmer, and hacker who coined what is now known as Conway's law: \"Organizations, who design systems, are constrained to produce designs which are copies of the communication structures of these organizations.\" Conway developed the concept of coroutines.",
+      "url": "https://en.wikipedia.org/wiki/Melvin_Conway",
+      "fetched": "2026-12-16"
+    },
+    "Melvin M. Webber": {
+      "status": "ok",
+      "title": "Melvin M. Webber",
+      "pageId": 8869746,
+      "revisionId": 1386198149,
+      "description": "American urban planning theorist (1920–2006)",
+      "extract": "Melvin M. Webber (May 6, 1920 – November 25, 2006) was an urban designer and theorist associated for most of his career with the University of California at Berkeley but whose work was internationally significant. In 1970, Professor Webber became director of the Institute of Urban and Regional Development (IURD), an author of classic theoretical papers and of major consulting reports, and an active contributor to debates on transportation policy, regional development and planning theory.\nHis most important work was in the 1960s & 1970s when he pioneered thinking about cities of the future, adapted for the age of telecommunications and mass automotive mobility. These would not be concentric clusters as in the past but urban-associational areas. Webber's 1964 paper Urban Place and the Non-Place Urban Realm set the terms for much of his later work and introduced the idea of 'community without propinquity': cities that were clusters of settlements with the urban realm of its occupants being determined by social links and economic networks in a 'Non-Place Urban Realm'. His 1974 article Permissive Planning developed the idea that urbanists should be enablers not designers or controllers, using an engineering approach to solving urban planning issues. In that paper he criticised urban designers for internalising 'the concepts and methods of design from civil engineering and architecture'.\nWebber was also well known for his collaboration with Berkeley colleague, Horst Rittel in their seminal paper in 1973 on wicked problems, ones that defied ready solution by the straightforward application of scientific rationality.\nDuring the 1950s, as Bay Area leaders recognized the need for a regional mass transit system, Webber helped plan the Bay Area Rapid Transit (BART) system. Although his subsequent study documented BART's shortcomings, Webber was concerned about the car-focused implications of his early work. Today his theories are applicable to transport planning using a road hierarchy model in urbanism; one of the more developed examples of his ideas is the mid-1960s design for Milton Keynes (a new city in England), where the Chief Architect Derek Walker described Webber as \"the father of the city\".\nHe did his bachelor (1947) and masters (1948) degrees at the University of Texas, Austin before doing a Master of City Planning degree (1952) at Berkeley. In 1956 he returned to Berkeley to teach.",
+      "url": "https://en.wikipedia.org/wiki/Melvin_M._Webber",
       "fetched": "2026-12-16"
     },
     "Meme Dynamics": {
@@ -9314,6 +9716,16 @@
       "description": "Group of separated yet interacting ecological populations",
       "extract": "A metapopulation consists of a group of spatially separated populations of the same species which interact at some level. The term metapopulation was coined by Richard Levins in 1969 to describe a model of population dynamics of insect pests in agricultural fields, but the idea has been most broadly applied to species in naturally or artificially fragmented habitats. In Levins' own words, it consists of \"a population of populations\".\nA metapopulation is generally considered to consist of several distinct populations together with areas of suitable habitat which are currently unoccupied. In classical metapopulation theory, each population cycles in relative independence of the other populations and eventually goes extinct as a consequence of demographic stochasticity (fluctuations in population size due to random demographic events); the smaller the population, the more chances of inbreeding depression and prone to extinction.\nAlthough individual populations have finite life-spans, the metapopulation as a whole is often stable because immigrants from one population (which may, for example, be experiencing a population boom) are likely to re-colonize habitat which has been left open by the extinction of another population. They may also emigrate to a small population and rescue that population from extinction (called the rescue effect). Such a rescue effect may occur because declining populations leave niche opportunities open to the \"rescuers\".\nThe development of metapopulation theory, in conjunction with the development of source–sink dynamics, emphasised the importance of connectivity between seemingly isolated populations. Although no single population may be able to guarantee the long-term survival of a given species, the combined effect of many populations may be able to do this.\nMetapopulation theory was first developed for terrestrial ecosystems, and subsequently applied to the marine realm. In fisheries science, the term \"sub-population\" is equivalent to the metapopulation science term \"local population\". Most marine examples are provided by relatively sedentary species occupying discrete patches of habitat, with both local recruitment and recruitment from other local populations in the larger metapopulation. Kritzer & Sale have argued against strict application of the metapopulation definitional criteria that extinction risks to local populations must be non-negligible.\nFinnish biologist Ilkka Hanski of the University of Helsinki was an important contributor to metapopulation theory.",
       "url": "https://en.wikipedia.org/wiki/Metapopulation",
+      "fetched": "2026-12-16"
+    },
+    "Metascience": {
+      "status": "ok",
+      "title": "Metascience",
+      "pageId": 53147698,
+      "revisionId": 1390583143,
+      "description": "Scientific study of science",
+      "extract": "Metascience, also known as science of science, is the systematic study of science itself. It analyzes the practices, structures, and outcomes of scientific research, including research design, peer review, publication bias, replication, and incentive structures, with the aim of improving the reliability, transparency, and impact of scientific knowledge production. Emerging at the intersection of the philosophy of science, the sociology of science, scientometrics, and research methodology, it draws on empirical and quantitative approaches to evaluate how science is conducted, communicated, and assessed.\nThe field has gained prominence in the context of the replication crisis and broader debates around open science, research integrity, and evidence-based policy. Its scope encompasses all fields of research and has been described as offering \"a bird's eye view of science\". In the words of John Ioannidis, \"Science is the best thing that has happened to human beings... but we can do it better.\"\nIn 1966, an early meta-research paper examined the statistical methods of 295 papers published in ten high-profile medical journals. It found that \"in almost 73% of the reports read... conclusions were drawn when the justification for these conclusions was invalid.\" Meta-research in the following decades found many methodological flaws, inefficiencies, and poor practices in research across numerous scientific fields. Many scientific studies could not be reproduced, particularly in medicine and the social sciences. The term \"replication crisis\" was coined in the early 2010s as part of a growing awareness of the problem.\nMeasures have been implemented to address the issues revealed by metascience. These measures include the pre-registration of scientific studies and clinical trials, as well as the founding of organizations such as CONSORT and the EQUATOR Network that issue guidelines for methodology and reporting. There are ongoing efforts aimed at addressing misuse of statistics, eliminating perverse incentives within academic institutions, improving the peer review process, systematically collecting data about the scholarly publication system, combating bias in scientific literature, and enhancing the overall quality and efficiency of the scientific process. As such, metascience is a big part of methods underlying the open science movement.",
+      "url": "https://en.wikipedia.org/wiki/Metascience",
       "fetched": "2026-12-16"
     },
     "Metastability in the brain": {
@@ -9432,6 +9844,16 @@
     },
     "Michael Schreckenberg": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Michael T. Hannan": {
+      "status": "ok",
+      "title": "Michael T. Hannan",
+      "pageId": 53384688,
+      "revisionId": 1382716346,
+      "description": null,
+      "extract": "Michael Thomas Hannan (born July 14, 1943) is an American sociologist known for his seminal work in the field of organizational ecology. He is a professor of sociology at Stanford University and the StrataCom Professor of Management at the Stanford Graduate School of Business. He was previously the Scarborough Professor of Social Sciences at Cornell University from 1986 to 1991.",
+      "url": "https://en.wikipedia.org/wiki/Michael_T._Hannan",
       "fetched": "2026-12-16"
     },
     "Michael Wooldridge (computer scientist)": {
@@ -10300,6 +10722,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Organizational ecology": {
+      "status": "ok",
+      "title": "Organizational ecology",
+      "pageId": 1156815,
+      "revisionId": 1363355991,
+      "description": "Academic discipline; examines how goal-driven social entities grow, survive and die",
+      "extract": "Organizational ecology (also organizational demography and the population ecology of organizations) is a theoretical and empirical approach in the social sciences that is considered a sub-field of organizational studies. Organizational ecology utilizes insights from biology, economics, and sociology, and employs statistical analysis to try to understand the conditions under which organizations emerge, grow, and die.\nThe ecology of organizations is divided into three levels, the community, the population, and the organization. The community level is the functionally integrated system of interacting populations. The population level is the set of organizations engaged in similar activities. The organization level focuses on the individual organizations (some research further divides organizations into individual member and sub-unit levels).\nWhat is generally referred to as organizational ecology in research is more accurately population ecology, focusing on the second level.",
+      "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
+      "fetched": "2026-12-16"
+    },
     "Organizational network": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -10372,6 +10804,20 @@
       "url": "https://en.wikipedia.org/wiki/Particle_swarm_optimization",
       "fetched": "2026-12-16"
     },
+    "Path Dependence": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Path dependence": {
+      "status": "ok",
+      "title": "Path dependence",
+      "pageId": 728760,
+      "revisionId": 1388866821,
+      "description": "Actions in the present are dependent on previous decisions or experiences",
+      "extract": "In the social sciences, path dependence is the phenomenon of past events or decisions constraining or defining later events or decisions. It can describe outcomes at a single point in time or to the long-run equilibria of a process. Path dependence has been used to describe institutions, technical standards, patterns of economic or social development, organizational behavior, and more.\nIn common usage, it makes two types of claims. The first is the broad concept that \"history matters\", often used to challenge explanations that pay insufficient attention to historical factors. This claim can be formulated simply as \"the future development of an economic system is affected by the path it has traced out in the past\" or \"particular events in the past can have crucial effects in the future.\" The second is a more specific claim about how past events or decisions affect future events or decisions in significant or disproportionate ways, through mechanisms such as increasing returns, positive feedback effects, or other mechanisms.",
+      "url": "https://en.wikipedia.org/wiki/Path_dependence",
+      "fetched": "2026-12-16"
+    },
     "Pattern Formation": {
       "status": "redirect",
       "title": "Pattern formation",
@@ -10382,6 +10828,16 @@
       "url": "https://en.wikipedia.org/wiki/Pattern_formation",
       "fetched": "2026-12-16"
     },
+    "Pattern Language": {
+      "status": "redirect",
+      "title": "Pattern language",
+      "pageId": 182837,
+      "revisionId": 1377927502,
+      "description": "Method of describing good design practices",
+      "extract": "A pattern language is an organized and coherent set of patterns, each of which describes a problem and the core of a solution that can be used in many ways within a specific field of expertise. The term was coined by architect Christopher Alexander and popularized by his 1977 book A Pattern Language.\nA pattern language can also be an attempt to express the deeper wisdom of what brings aliveness within a particular field of human endeavor, through a set of interconnected patterns. Aliveness is one placeholder term for \"the quality that has no name\": a sense of wholeness, spirit, or grace, that while of varying form, is precise and empirically verifiable. Alexander claims that ordinary people can use this design approach to successfully solve very large, complex design problems.",
+      "url": "https://en.wikipedia.org/wiki/Pattern_language",
+      "fetched": "2026-12-16"
+    },
     "Pattern formation": {
       "status": "ok",
       "title": "Pattern formation",
@@ -10390,6 +10846,26 @@
       "description": "Study of how patterns form by self-organization in nature",
       "extract": "The science of pattern formation deals with the visible, (statistically) orderly outcomes of self-organization and the common principles behind similar patterns in nature.\nIn developmental biology, pattern formation refers to the generation of complex organizations of cell fates in space and time. The role of genes in pattern formation is an aspect of morphogenesis, the creation of diverse anatomies from similar genes, now being explored in the science of evolutionary developmental biology or evo-devo. The mechanisms involved are well seen in the anterior-posterior patterning of embryos from the model organism Drosophila melanogaster (a fruit fly), one of the first organisms to have its morphogenesis studied, and in the eyespots of butterflies, whose development is a variant of the standard (fruit fly) mechanism.",
       "url": "https://en.wikipedia.org/wiki/Pattern_formation",
+      "fetched": "2026-12-16"
+    },
+    "Pattern language": {
+      "status": "ok",
+      "title": "Pattern language",
+      "pageId": 182837,
+      "revisionId": 1377927502,
+      "description": "Method of describing good design practices",
+      "extract": "A pattern language is an organized and coherent set of patterns, each of which describes a problem and the core of a solution that can be used in many ways within a specific field of expertise. The term was coined by architect Christopher Alexander and popularized by his 1977 book A Pattern Language.\nA pattern language can also be an attempt to express the deeper wisdom of what brings aliveness within a particular field of human endeavor, through a set of interconnected patterns. Aliveness is one placeholder term for \"the quality that has no name\": a sense of wholeness, spirit, or grace, that while of varying form, is precise and empirically verifiable. Alexander claims that ordinary people can use this design approach to successfully solve very large, complex design problems.",
+      "url": "https://en.wikipedia.org/wiki/Pattern_language",
+      "fetched": "2026-12-16"
+    },
+    "Paul A. David": {
+      "status": "ok",
+      "title": "Paul A. David",
+      "pageId": 33609929,
+      "revisionId": 1379641879,
+      "description": "American economist (1935–2023)",
+      "extract": "Paul Allan David (May 24, 1935 – January 23, 2023) was an American academic economist, noted for his work on the economics of scientific progress and technical change. He was also well known for his work in American economic history and in demographic economics.",
+      "url": "https://en.wikipedia.org/wiki/Paul_A._David",
       "fetched": "2026-12-16"
     },
     "Paul Baran": {
@@ -10414,6 +10890,16 @@
     },
     "Paul C. Stern": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Paul DiMaggio": {
+      "status": "ok",
+      "title": "Paul DiMaggio",
+      "pageId": 5389229,
+      "revisionId": 1372387536,
+      "description": "American sociologist",
+      "extract": "Paul Joseph DiMaggio (born January 10, 1951, in Philadelphia, Pennsylvania) is an American educator, and professor of sociology at New York University since 2015. Previously, he was a professor of sociology at Princeton University.",
+      "url": "https://en.wikipedia.org/wiki/Paul_DiMaggio",
       "fetched": "2026-12-16"
     },
     "Paul Ehrenfest": {
@@ -10658,6 +11144,16 @@
       "description": "American systems scientist (born 1947)",
       "extract": "Peter Michael Senge (born 1947) is an American systems scientist who is a senior lecturer at the MIT Sloan School of Management, co-faculty at the New England Complex Systems Institute, and the founder of the Society for Organizational Learning. He is known as the author of the book The Fifth Discipline: The Art and Practice of the Learning Organization (1990, rev. 2006).",
       "url": "https://en.wikipedia.org/wiki/Peter_Senge",
+      "fetched": "2026-12-16"
+    },
+    "Peter Turchin": {
+      "status": "ok",
+      "title": "Peter Turchin",
+      "pageId": 8606018,
+      "revisionId": 1391652710,
+      "description": "Russian-American scientist (born 1957)",
+      "extract": "Peter Valentinovich Turchin (/ˈtɜːrtʃɪn/ Russian: Пётр Валенти́нович Турчи́н; born 22 May 1957) is a Russian-American scientist who specializes in an area of study he and his colleagues developed called cliodynamics—mathematical modeling and statistical analysis of the dynamics of historical societies.\nTurchin is an emeritus professor at the University of Connecticut in the departments of ecology and evolutionary biology and mathematics. He is a project leader at the Complexity Science Hub Vienna and a research associate at the School of Anthropology of the University of Oxford.\nHe was editor-in-chief and remains a member of the editorial board at Cliodynamics: The Journal of Quantitative History and Cultural Evolution. Turchin is a founding director of the Seshat: Global History Databank. He was a director of the Evolution Institute. In 2021, he was elected a fellow of the American Association for the Advancement of Science (FAAAS).",
+      "url": "https://en.wikipedia.org/wiki/Peter_Turchin",
       "fetched": "2026-12-16"
     },
     "Petter Holme": {
@@ -11788,6 +12284,16 @@
       "url": "https://en.wikipedia.org/wiki/Robert_H._MacArthur",
       "fetched": "2026-12-16"
     },
+    "Robert K. Merton": {
+      "status": "ok",
+      "title": "Robert K. Merton",
+      "pageId": 230600,
+      "revisionId": 1383117519,
+      "description": "American sociologist (1910–2003)",
+      "extract": "Robert King Merton (born Meyer Robert Schkolnick; July 4, 1910 – February 23, 2003) was an American sociologist who is considered a founding father of modern sociology, and a major contributor to the subfield of criminology. He served as the 47th president of the American Sociological Association. He spent most of his career teaching at Columbia University, where he attained the rank of University Professor. In 1994 he was awarded the National Medal of Science for his contributions to the field and for having founded the sociology of science.\nMerton's contribution to sociology falls into three areas: (1) sociology of science; (2) sociology of crime and deviance; (3) sociological theory. He popularized notable concepts, such as \"unintended consequences\", the \"reference group\", and \"role strain\", but is perhaps best known for the terms \"role model\" and \"self-fulfilling prophecy\". The concept of self-fulfilling prophecy, which is a central element in modern sociological, political, and economic theory, is one type of process through which a belief or expectation affects the outcome of a situation or the way a person or group will behave. More specifically, as Merton defined, \"the self-fulfilling prophecy is, in the beginning, a false definition of the situation evoking a new behavior, which makes the originally false conception come true\".\nMerton's term \"role model\" first appeared in a study on the socialization of medical students at Columbia University. The term grew from the concept of the reference group, the group to which individuals compare themselves but to which they do not necessarily belong. Social roles were central to the theory of social groups. Merton emphasized that, rather than a person assuming just one role and one status, they have a status set in the social structure that has, attached to it, a whole set of expected behaviors.",
+      "url": "https://en.wikipedia.org/wiki/Robert_K._Merton",
+      "fetched": "2026-12-16"
+    },
     "Robert Kates": {
       "status": "ok",
       "title": "Robert Kates",
@@ -12078,6 +12584,16 @@
       "url": "https://en.wikipedia.org/wiki/Sara_Imari_Walker",
       "fetched": "2026-12-16"
     },
+    "Satisficing": {
+      "status": "ok",
+      "title": "Satisficing",
+      "pageId": 70401,
+      "revisionId": 1377167154,
+      "description": "Cognitive heuristic of searching for an acceptable decision",
+      "extract": "Satisficing is a decision-making strategy or cognitive heuristic that entails searching through the available alternatives until an acceptability threshold is met, without necessarily maximizing any specific objective. The term satisficing, a portmanteau of satisfy and suffice, was introduced by Herbert A. Simon in 1956, although the concept was first posited in his 1947 book Administrative Behavior. Simon used satisficing to explain the behavior of decision makers under circumstances in which an optimal solution cannot be determined. He maintained that many natural problems are characterized by computational intractability or a lack of information, both of which preclude the use of mathematical optimization procedures. He observed in his Nobel Prize in Economics speech that \"decision makers can satisfice either by finding optimum solutions for a simplified world, or by finding satisfactory solutions for a more realistic world. Neither approach, in general, dominates the other, and both have continued to co-exist in the world of management science\".\nSimon formulated the concept within a novel approach to rationality, which posits that rational choice theory is an unrealistic description of human decision processes and calls for psychological realism. He referred to this approach as bounded rationality. Moral satisficing is a branch of bounded rationality that views moral behavior as based on pragmatic social heuristics rather than on moral rules or optimization principles. These heuristics are neither good nor bad per se, but only in relation to the environments in which they are used. Some consequentialist theories in moral philosophy use the concept of satisficing in a similar sense, though most call for optimization instead.",
+      "url": "https://en.wikipedia.org/wiki/Satisficing",
+      "fetched": "2026-12-16"
+    },
     "Scale invariance": {
       "status": "ok",
       "title": "Scale invariance",
@@ -12120,6 +12636,10 @@
       "description": "Agent-based segregation model",
       "extract": "Schelling's model of segregation is an agent-based model developed by economist Thomas Schelling. Schelling's model does not include outside factors that place pressure on agents to segregate, such as Jim Crow laws in the United States, but Schelling's work does demonstrate that having people with \"mild\" in-group preference towards their own group could still lead to a highly segregated society via de facto segregation.",
       "url": "https://en.wikipedia.org/wiki/Schelling's_model_of_segregation",
+      "fetched": "2026-12-16"
+    },
+    "Science of Science": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Scientific Collaboration": {
@@ -12292,6 +12812,16 @@
       "url": "https://en.wikipedia.org/wiki/Semantic_network",
       "fetched": "2026-12-16"
     },
+    "Sensemaking": {
+      "status": "ok",
+      "title": "Sensemaking",
+      "pageId": 9005414,
+      "revisionId": 1379829103,
+      "description": "Giving meaning to collective experiences",
+      "extract": "Sensemaking or sense-making is the process by which people give meaning to their collective experiences. It has been defined as \"the ongoing retrospective development of plausible images that rationalize what people are doing\" (Weick, Sutcliffe, & Obstfeld, 2005, p. 409). The concept was introduced to organizational studies by Karl E. Weick in the late 1960's and has affected both theory and practice. Weick intended to encourage a shift away from the traditional focus of organization theorists on decision-making and towards the processes that constitute the meaning of the decisions that are enacted in behavior.",
+      "url": "https://en.wikipedia.org/wiki/Sensemaking",
+      "fetched": "2026-12-16"
+    },
     "Sensor Networks": {
       "status": "redirect",
       "title": "Wireless sensor network",
@@ -12334,6 +12864,26 @@
     },
     "Sergey Buldyrev": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Sergey Nefedov": {
+      "status": "ok",
+      "title": "Sergey Nefedov",
+      "pageId": 72456161,
+      "revisionId": 1373381579,
+      "description": "Russian historian",
+      "extract": "Sergey Aleksandrovich Nefedov (Russian: Сергей Александрович Нефёдов; born November 4, 1951) is a Russian historian, Doctor of Sciences in Historical Sciences (2007), Candidate of Sciences in physico-mathematical sciences (1981), leading researcher at the Institute of History and Archaeology of the Ural branch of the Russian Academy of Sciences. He also is a professor at the Ural Federal University.\nIn 1968 he entered and in 1973 he graduated from the Ural State University, Mathematics and Mechanics Faculty. From 1973 to 1975, he was a graduate student at Ural State University. He was a student of Nikolay Krasovsky.\nHe has twice received 'Public Thought Award' (2008, 2011). He also received the Academician Rychkov Award (2011). He is a Novy Mir magazine award winner (2016).\nAuthor of more than 300 publications, including several monographs. He published in Voprosy Istorii, Russian History, Herald of the Russian Academy of Sciences, Voprosy Ekonomiki, Social Evolution & History, Economics & Sociology.\nHe is co-author (with Peter Turchin) of “Secular Cycles” (Princeton University Press, 2009), reviewed by William R. Thompson, Laura Panza, and Brian J. L. Berry.\nHe is a regular contributor to the magazine Novy Mir.\nHe's into snorkeling.",
+      "url": "https://en.wikipedia.org/wiki/Sergey_Nefedov",
+      "fetched": "2026-12-16"
+    },
+    "Seshat (project)": {
+      "status": "ok",
+      "title": "Seshat (project)",
+      "pageId": 48079393,
+      "revisionId": 1292470321,
+      "description": "International scientific research project",
+      "extract": "The Seshat: Global History Databank (named after Seshat, the ancient Egyptian goddess of wisdom, knowledge, and writing) is an international scientific research project of the nonprofit Evolution Institute. Founded in 2011, the Seshat: Global History Databank gathers data into a single, large database that can be used to test scientific hypotheses. The Databank consults directly with expert scholars to code what historical societies and their environments were like in the form of accessible datapoints and thus forms a digital storehouse for data on the political and social organization of all human groups from the early modern back to the ancient and neolithic periods. The organizers of this research project contend that the mass of data then can be used to test a variety of competing hypotheses about the rise and fall of large-scale societies around the globe which may help science provide answers to global problems.\nThe Seshat: Global History Databank claims to be a scientific approach to historical research, and its large dataset, though compiled with the intention of being theory-neutral, is frequently of interest to researchers of cliodynamics. The main goal of cliodynamics researchers is to use the scientific method to produce the data necessary to empirically test competing theories. A large interdisciplinary and international team of experts helps the Seshat project to produce a database that is historically rigorous enough to study the past using well-established scientific techniques. Seshat data may be used with sociocultural evolutionary theory or cultural evolutionary theory to identify long-term dynamics that may have had significant effects on the course of human history.",
+      "url": "https://en.wikipedia.org/wiki/Seshat_(project)",
       "fetched": "2026-12-16"
     },
     "Seth Lloyd": {
@@ -13152,6 +13702,26 @@
       "url": "https://en.wikipedia.org/wiki/Emergence",
       "fetched": "2026-12-16"
     },
+    "Structural-Demographic Theory": {
+      "status": "redirect",
+      "title": "Structural-demographic theory",
+      "pageId": 59359901,
+      "revisionId": 1360294668,
+      "description": "Theoretical framework in sociology",
+      "extract": "In social science, the structural-demographic theory (SDT, also known as Demographic Structural Theory) uses mathematical modeling to explain and predict outbreaks of political instability in complex societies. It originated in the work of sociologist Jack Goldstone and has recently been developed further by the quantitative historians Peter Turchin, Andrey Korotayev, Leonid Grinin and Sergey Nefedov.",
+      "url": "https://en.wikipedia.org/wiki/Structural-demographic_theory",
+      "fetched": "2026-12-16"
+    },
+    "Structural-demographic theory": {
+      "status": "ok",
+      "title": "Structural-demographic theory",
+      "pageId": 59359901,
+      "revisionId": 1360294668,
+      "description": "Theoretical framework in sociology",
+      "extract": "In social science, the structural-demographic theory (SDT, also known as Demographic Structural Theory) uses mathematical modeling to explain and predict outbreaks of political instability in complex societies. It originated in the work of sociologist Jack Goldstone and has recently been developed further by the quantitative historians Peter Turchin, Andrey Korotayev, Leonid Grinin and Sergey Nefedov.",
+      "url": "https://en.wikipedia.org/wiki/Structural-demographic_theory",
+      "fetched": "2026-12-16"
+    },
     "Stuart Kauffman": {
       "status": "ok",
       "title": "Stuart Kauffman",
@@ -13428,6 +13998,16 @@
       "url": "https://en.wikipedia.org/wiki/System_of_systems",
       "fetched": "2026-12-16"
     },
+    "Systemantics": {
+      "status": "ok",
+      "title": "Systemantics",
+      "pageId": 838362,
+      "revisionId": 1384232626,
+      "description": "Book by John Gall",
+      "extract": "General Systemantics (retitled to Systemantics in its second edition and The Systems Bible in its third) is a systems engineering treatise by John Gall in which he offers practical principles of systems design based on experience and anecdotes.\nIt is offered from the perspective of how not to design systems, based on system engineering failures. The primary precept of the treatise is that large complex systems are extremely difficult to design correctly despite best intentions, so care must be taken to design smaller, less-complex systems and to do so with incremental functionality based on close and continual touch with user needs and measures of effectiveness.",
+      "url": "https://en.wikipedia.org/wiki/Systemantics",
+      "fetched": "2026-12-16"
+    },
     "Systemic Risk": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -13618,6 +14198,16 @@
       "description": "Finnish computer scientist (1934–2021)",
       "extract": "Teuvo Kalevi Kohonen (11 July 1934 – 13 December 2021) was a Finnish computer scientist. He was professor emeritus of the Academy of Finland.",
       "url": "https://en.wikipedia.org/wiki/Teuvo_Kohonen",
+      "fetched": "2026-12-16"
+    },
+    "The Evolution of Cooperation": {
+      "status": "ok",
+      "title": "The Evolution of Cooperation",
+      "pageId": 30384,
+      "revisionId": 1386690244,
+      "description": "1984 book by Robert Axelrod",
+      "extract": "The Evolution of Cooperation is a 1984 book written by political scientist Robert Axelrod that expands upon a paper of the same name written by Axelrod and evolutionary biologist W.D. Hamilton. The article's summary addresses the issue in terms of \"cooperation in organisms, whether bacteria or primates\".\nThe book details a theory on the emergence of cooperation between individuals, drawing from game theory and evolutionary biology. Since 2006, reprints of the book have included a foreword by Richard Dawkins and have been marketed as a revised edition.\nThe book provides an investigation into how cooperation can emerge and persist as explained by the application of game theory. The book provides a detailed explanation of the evolution of cooperation, beyond traditional game theory. Academic literature regarding forms of cooperation that are not easily explained in traditional game theory, especially when considering evolutionary biology, largely took its modern form as a result of Axelrod's and Hamilton's influential 1981 paper and the subsequent book.",
+      "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation",
       "fetched": "2026-12-16"
     },
     "The Limits to Growth": {
@@ -14136,6 +14726,16 @@
       "url": "https://en.wikipedia.org/wiki/Unified_neutral_theory_of_biodiversity",
       "fetched": "2026-12-16"
     },
+    "Unintended consequences": {
+      "status": "ok",
+      "title": "Unintended consequences",
+      "pageId": 97517,
+      "revisionId": 1391418543,
+      "description": "Unforeseen outcomes of an action",
+      "extract": "In the social sciences, unintended consequences (sometimes unanticipated consequences or unforeseen consequences, more colloquially called knock-on effects) are outcomes of a purposeful action that are not intended or foreseen. The term was popularized in the 20th century by the American sociologist Robert K. Merton.\nUnintended consequences can be grouped into three types:",
+      "url": "https://en.wikipedia.org/wiki/Unintended_consequences",
+      "fetched": "2026-12-16"
+    },
     "Universal Turing machine": {
       "status": "ok",
       "title": "Universal Turing machine",
@@ -14522,6 +15122,16 @@
       "url": "https://en.wikipedia.org/wiki/Walter_Pitts",
       "fetched": "2026-12-16"
     },
+    "Walter W. Powell": {
+      "status": "ok",
+      "title": "Walter W. Powell",
+      "pageId": 21257236,
+      "revisionId": 1390745097,
+      "description": "American sociologist",
+      "extract": "Walter W. Powell (born August 15, 1951), also known as Woody Powell, is a contemporary American sociologist. Powell is Professor of Education, Sociology, Organizational Behavior, Management Science and Engineering, and Communication at Stanford University and the Stanford Graduate School of Education since 1999 and is known for his contributions to organizational theory, in particular to the new institutionalism and network theory. Since 2000, he has been an external faculty member of the Santa Fe Institute.\nPowell received his Ph.D. and M.A. in sociology from the State University of New York, Stony Brook. Powell earned a B.A. from Florida State University.\nProfessor Powell works in the areas of organization theory and economic sociology. Powell is widely known for his contributions to institutional analysis, beginning with his article with Paul DiMaggio, \"The Iron Cage Revisited: Institutional Isomorphism and Collective Rationality in Organizational Fields\" (1983) and their subsequent edited book, The New Institutionalism in Organizational Analysis (1991). These works are widely considered seminal to the development of the new institutionalism within organizational theory.\nPowell is also engaged in research on the origins and development of the commercial field of the life sciences, and the dynamics of collaboration that knit together this field. This line of work continues his interests in networks as a governance mechanism, first developed in his seminal 1990 article, \"Neither Market Nor Hierarchy: Network Forms of Organization,\" which won the American Sociological Association's Max Weber Prize. Powell and his collaborators have developed a longitudinal database that tracks the development of the biotechnology industry worldwide from the 1980s to the present.\nPowell is author and co-author of a number of books: The Culture and Commerce of Publishing (1982), an analysis of the transformation of book publishing from a family-run, craft-based field into a multinational media industry, and author of Getting Into Print (1985), an ethnographic study of decision-making processes in scholarly publishing houses. He has conducted numerous studies of nonprofit organizations, ranging from public television and university presses to art museums and higher education. He edited The Nonprofit Sector (1987, referred to by reviewers as \"the Bible of scholarship on the nonprofit sector\"). The second edition of the handbook, co-edited with Richard Steinberg, was published by Yale University Press in 2006. Powell is also co-editor with Elisabeth Clemens of Private Action and the Public Good (1998). He is currently working on a new book titled \"How Bordeaux became Bordeaux: persistence and privilege\".\nIn 2007, Powell was elected a foreign member of the Royal Swedish Academy of Sciences.",
+      "url": "https://en.wikipedia.org/wiki/Walter_W._Powell",
+      "fetched": "2026-12-16"
+    },
     "War": {
       "status": "ok",
       "title": "War",
@@ -14636,6 +15246,20 @@
       "description": "1944 non-fiction science book by Erwin Schrödinger",
       "extract": "What Is Life? The Physical Aspect of the Living Cell is a 1944 science book written for the lay reader by the physicist Erwin Schrödinger. The book was based on a course of public lectures delivered by Schrödinger in February 1943, under the auspices of the Dublin Institute for Advanced Studies, where he was Director of Theoretical Physics, at Trinity College, Dublin. The lectures attracted an audience of about 400, who were warned \"that the subject-matter was a difficult one and that the lectures could not be termed popular, even though the physicist’s most dreaded weapon, mathematical deduction, would hardly be utilized.\" Schrödinger's lecture focused on one important question: \"How can the events in space and time which take place within the spatial boundary of a living organism be accounted for by physics and chemistry?\"\nIn the book, Schrödinger introduced the idea of an \"aperiodic solid\" that contained genetic information in its configuration of covalent chemical bonds. In the 1940s, this idea stimulated enthusiasm for discovering the chemical basis of genetic inheritance. Although the existence of some form of hereditary information had been hypothesized since 1869, its role in reproduction and its helical shape were still unknown at the time of Schrödinger's lecture. In 1953, James D. Watson and Francis Crick jointly proposed the double helix structure of deoxyribonucleic acid (DNA) on the basis of, amongst other theoretical insights, X-ray diffraction experiments conducted by Rosalind Franklin. They both credited Schrödinger's book with presenting an early theoretical description of how the storage of genetic information would work, and each independently acknowledged the book as a source of inspiration for their initial researches.",
       "url": "https://en.wikipedia.org/wiki/What_Is_Life%3F",
+      "fetched": "2026-12-16"
+    },
+    "Wicked Problems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Wicked problem": {
+      "status": "ok",
+      "title": "Wicked problem",
+      "pageId": 1192971,
+      "revisionId": 1391222428,
+      "description": "Problem that is difficult or impossible to solve",
+      "extract": "In planning and policy, a wicked problem is a problem that is difficult or impossible to solve because of incomplete, contradictory, and changing requirements that are often difficult to recognize. It refers to an idea or problem that cannot be fixed, where there is no single solution to the problem; \"wicked\" does not indicate evil, but rather resistance to resolution. Another definition is \"a problem whose social complexity means that it has no determinable stopping point\". Because of complex interdependencies, the effort to solve one aspect of a wicked problem may reveal or create other problems. Due to their complexity, wicked problems are often characterized by organized irresponsibility.\nThe phrase was originally used in social planning. Its modern sense was introduced in 1967 by C. West Churchman in a guest editorial he wrote in the journal Management Science. He explains that \"The adjective 'wicked' is supposed to describe the mischievous and even evil quality of these problems, where proposed 'solutions' often turn out to be worse than the symptoms\". In the editorial, he credits Horst Rittel with first describing wicked problems, though it may have been Churchman who coined the term. Churchman discussed the moral responsibility of operations research \"to inform the manager in what respect our 'solutions' have failed to tame his wicked problems.\" Rittel and Melvin M. Webber formally described the concept of wicked problems in a 1973 treatise, contrasting \"wicked\" problems with relatively \"tame\", solvable problems in mathematics, chess, or puzzle solving.",
+      "url": "https://en.wikipedia.org/wiki/Wicked_problem",
       "fetched": "2026-12-16"
     },
     "Wilhelm Lenz": {

@@ -1033,6 +1033,29 @@
         "row": 48
       }
     },
+    "concept-big-history": {
+      "conceptId": "concept-big-history",
+      "summary": "Big History is an academic discipline that examines history from the Big Bang to the present. It resists specialisation and looks for universal patterns over long time frames, combining many disciplines from the sciences and humanities to integrate the study of the cosmos, Earth, life and humanity and to explore cause and effect with empirical evidence. The historian David Christian has been credited with coining the term.",
+      "wikipedia": {
+        "title": "Big History",
+        "url": "https://en.wikipedia.org/wiki/Big_History",
+        "description": "Education strategy or academic discipline",
+        "extract": "Big History is an academic discipline that examines history from the Big Bang to the present. Big History resists specialization and searches for universal patterns or trends. It examines long time frames using a multidisciplinary approach based on combining numerous disciplines from science and the humanities. It explores human existence in the context of this bigger picture. It integrates studies of the cosmos, Earth, life, and humanity using empirical evidence to explore cause-and-effect relations. It is taught at universities as well as primary and secondary schools often using web-based interactive presentations.\nHistorian David Christian has been credited with coining the term \"Big History\" while teaching one of the first such courses at Macquarie University. An all-encompassing study of humanity's relationship to cosmology and natural history has been pursued by scholars since the Renaissance, and the new field, Big History, continues such work.",
+        "revisionId": 1388584629,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "David Christian"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 610
+      }
+    },
     "concept-biodiversity-dynamics": {
       "conceptId": "concept-biodiversity-dynamics",
       "summary": "Biodiversity is the variability of life on Earth, measurable at several levels — genetic variability, species diversity, ecosystem diversity and phylogenetic diversity. It is unevenly distributed, being greatest in the tropics because of the warm climate and high primary productivity: tropical forests cover less than a fifth of Earth's land but hold about half of its species. Both marine and terrestrial taxa show latitudinal gradients in species diversity.",
@@ -1275,6 +1298,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 430
+      }
+    },
+    "concept-bounded-rationality": {
+      "conceptId": "concept-bounded-rationality",
+      "summary": "Bounded rationality is the idea that rationality is limited when individuals make decisions, so that rational individuals choose an option that is satisfactory rather than optimal. The limits include the difficulty of the problem, the cognitive capacity of the mind and the time available. Decision-makers in this view act as satisficers: rather than running a full cost–benefit analysis to find the best choice, they pick an option that meets their criteria of adequacy with what they have at hand.",
+      "wikipedia": {
+        "title": "Bounded rationality",
+        "url": "https://en.wikipedia.org/wiki/Bounded_rationality",
+        "description": "Making of satisfactory, not optimal, decisions",
+        "extract": "Bounded rationality is the idea that rationality is limited when individuals make decisions, and under these limitations, rational individuals will select a decision that is satisfactory rather than optimal.\nLimitations include the difficulty of the problem requiring a decision, the cognitive capability of the mind, and the time available to make the decision. Decision-makers, in this view, act as satisficers, seeking a satisfactory solution, with everything that they have at the moment rather than an optimal solution. Therefore, humans do not undertake a full cost-benefit analysis to determine the optimal decision, but rather, choose an option that fulfills their adequacy criteria.\nSome models of human behavior in the social sciences assume that humans can be reasonably approximated or described as rational entities, as in rational choice theory or Downs' political agency model. The concept of bounded rationality complements the idea of rationality as optimization, which views decision-making as a fully rational process of finding an optimal choice given the information available. Therefore, bounded rationality can be said to address the discrepancy between the assumed perfect rationality of human behaviour (which is utilised by other economics theories), and the reality of human cognition. In short, bounded rationality revises notions of perfect rationality to account for the fact that perfectly rational decisions are often not feasible in practice because of the intractability of natural decision problems and the finite computational resources available for making them. The concept of bounded rationality continues to influence (and be debated in) different disciplines, including political science, economics, psychology, law, philosophy, and cognitive science.",
+        "revisionId": 1391517878,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Herbert Simon",
+        "Gerd Gigerenzer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 593
       }
     },
     "concept-braesss-paradox": {
@@ -1836,6 +1883,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 367
+      }
+    },
+    "concept-cliodynamics": {
+      "conceptId": "concept-cliodynamics",
+      "summary": "Cliodynamics is a transdisciplinary research area combining cultural evolution, economic history (cliometrics), macrosociology, mathematical modelling of long-run historical processes, and the building and analysis of historical databases. Its name joins Clio, the Greek muse of history, with dynamics, the study of how and why things change over time. It seeks to treat history as a science, developing theories of processes such as the rise and fall of empires, population booms and busts, and the spread and disappearance of religions.",
+      "wikipedia": {
+        "title": "Cliodynamics",
+        "url": "https://en.wikipedia.org/wiki/Cliodynamics",
+        "description": "Mathematical modeling of historical processes",
+        "extract": "Cliodynamics (/ˌkliːoʊdaɪˈnæmɪks/) is a transdisciplinary area of research that integrates cultural evolution, economic history/cliometrics, macrosociology, the mathematical modeling of historical processes during the longue durée, and the construction and analysis of historical databases. The word cliodynamics is composed of clio- and -dynamics. In Greek mythology, Clio is the muse of history. Dynamics, most broadly, is the study of how and why phenomena change with time.\nCliodynamics seeks to treat history as science. Its proponents develop theories intended to explain such dynamical processes as the rise and fall of empires, population booms and busts, and the spread and disappearance of religions. These theories are translated into mathematical models, whose predictions are then tested against data; building and analyzing massive databases of historical and archaeological information is therefore one of the central goals of cliodynamics. Critics, however, reject the premise that complex historical societies can be reduced to quantifiable points in phase space, or that historical mechanisms can be organized into a stable, time-invariant explanatory system.",
+        "revisionId": 1389988059,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Peter Turchin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 600
       }
     },
     "concept-clustering-coefficient": {
@@ -2847,6 +2917,29 @@
         "row": 187
       }
     },
+    "concept-conways-law": {
+      "conceptId": "concept-conways-law",
+      "summary": "Conway's law describes the link between an organisation's communication structure and the systems it designs, and is named after the computer scientist Melvin Conway, who introduced the idea in 1967. Because the designers of a product's components must communicate to make them compatible, the technical structure of a system reflects the social boundaries of the organisations that produced it — complex products end up \"shaped like\" the organisation that designed them. It is applied mainly in software architecture, though Conway meant it more broadly.",
+      "wikipedia": {
+        "title": "Conway's law",
+        "url": "https://en.wikipedia.org/wiki/Conway's_law",
+        "description": "Adage linking design systems to communication structures",
+        "extract": "Conway's law describes the link between communication structure of organizations and the systems they design. It is named after the computer scientist and programmer Melvin Conway, who introduced the idea in 1967. His original wording was:\nThe law is based on the reasoning that in order for a product to function, the authors and designers of its component parts must communicate with each other in order to ensure compatibility between the components. Therefore, the technical structure of a system will reflect the social boundaries of the organizations that produced it, across which communication is more difficult. In colloquial terms, it means complex products end up \"shaped like\" the organizational structure they are designed in or designed for. The law is applied primarily in the field of software architecture, though Conway directed it more broadly and its assumptions and conclusions apply to most technical fields.",
+        "revisionId": 1383764499,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Melvin Conway"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 619
+      }
+    },
     "concept-coordination-dynamics": {
       "conceptId": "concept-coordination-dynamics",
       "summary": "\"Coordination dynamics\" redirects on Wikipedia to metastability in the brain: in computational neuroscience, the brain's ability to integrate several functional parts and produce neural oscillations in a cooperative, coordinated way, providing a basis for conscious activity. Metastability is a state in which signals lie outside their natural equilibrium yet persist for an extended time, and the field draws on the framework of nonlinear dynamics.",
@@ -3293,6 +3386,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 511
+      }
+    },
+    "concept-cynefin-framework": {
+      "conceptId": "concept-cynefin-framework",
+      "summary": "The Cynefin framework is a conceptual framework to aid decision-making, created in 1999 by Dave Snowden while at IBM Global Services and described as a \"sense-making device\"; cynefin is Welsh for \"habitat\". It offers five decision-making contexts, or domains — clear, complicated, complex, chaotic and confusion — to help managers see how they perceive situations and make sense of behaviour. It draws on systems theory, complexity theory, network theory and learning theories.",
+      "wikipedia": {
+        "title": "Cynefin framework",
+        "url": "https://en.wikipedia.org/wiki/Cynefin_framework",
+        "description": "Decision-making framework",
+        "extract": "The Cynefin framework (/kəˈnɛvɪn/ kuh-NEV-in) is a conceptual framework used to aid decision-making. Created in 1999 by Dave Snowden when he worked for IBM Global Services, it has been described as a \"sense-making device\". Cynefin is a Welsh word for 'habitat'.\nCynefin offers five decision-making contexts or \"domains\"—clear (also known as simple or obvious), complicated, complex, chaotic, and confusion (or disorder)—that help managers to identify how they perceive situations and make sense of their own and other people's behaviour. The framework draws on research into systems theory, complexity theory, network theory, and learning theories.",
+        "revisionId": 1389771333,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "order-chaos",
+      "people": [
+        "Dave Snowden"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 606
       }
     },
     "concept-daisyworld": {
@@ -3979,6 +4095,60 @@
         "row": 12
       }
     },
+    "concept-dragon-kings": {
+      "conceptId": "concept-dragon-kings",
+      "summary": "A dragon king event is one that is both extremely large in size or effect (a \"king\") and of unique origin (a \"dragon\") compared with other events from the same system. Such events arise from mechanisms common in nonlinear and complex systems — positive feedback, tipping points, bifurcations and phase transitions — that amplify them to extremes, so monitoring these dynamics may give some predictability. The theory was developed by Didier Sornette, who hypothesises that many crises are dragon kings rather than black swans.",
+      "wikipedia": {
+        "title": "Dragon king theory",
+        "url": "https://en.wikipedia.org/wiki/Dragon_king_theory",
+        "description": "Event that is both extremely large in effect and of unique origins",
+        "extract": "A dragon king event is one that is both extremely large in size or effect (a \"king\") and born of unique origins (a \"dragon\") relative to other events from the same system. DK events are generated by or correspond to mechanisms such as positive feedback, tipping points, bifurcations, and phase transitions, that tend to occur in nonlinear and complex systems, and serve to amplify dragon king events to extreme levels. By understanding and monitoring these dynamics, some predictability of such events may be obtained.\nThe dragon king theory was developed by Didier Sornette, who hypothesizes that many crises are in fact DKs rather than black swans, i.e., they may be predictable to some degree. Given the importance of crises to the long-term organization of a variety of systems, the DK theory urges that special attention be given to the study and monitoring of extremes, and that a dynamic view be taken. From a scientific viewpoint, such extremes are interesting because they may reveal underlying, often hidden, organizing principles. Practically speaking, one should study extreme risks, but not forget that significant uncertainty will almost always be present, and should be rigorously considered in decisions regarding risk management and design.\nThe dragon king theory is related to concepts such as black swan theory, outliers, complex systems, nonlinear dynamics, power laws, extreme value theory, prediction, extreme risks, and risk management.",
+        "revisionId": 1386180472,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Dragon_Kings",
+        "originalStatus": "redirect",
+        "originalResolvedTitle": "Dragon King",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Dragon_king_theory"
+      },
+      "diagram": "power-law",
+      "people": [
+        "Didier Sornette"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 597
+      }
+    },
+    "concept-dual-inheritance-theory": {
+      "conceptId": "concept-dual-inheritance-theory",
+      "summary": "Dual inheritance theory, also called gene–culture coevolution or biocultural evolution, was developed from the 1960s to the early 1980s to explain human behaviour as the product of two interacting evolutionary processes, genetic and cultural. Genes and culture interact in a feedback loop: genetic change can change culture, which can in turn influence genetic selection, and vice versa. A central claim is that culture evolves partly through a Darwinian selection process.",
+      "wikipedia": {
+        "title": "Dual inheritance theory",
+        "url": "https://en.wikipedia.org/wiki/Dual_inheritance_theory",
+        "description": "Theory of human behavior",
+        "extract": "Dual inheritance theory (DIT), also known as gene–culture coevolution or biocultural evolution, developed in the 1960s through early 1980s to explain human behavior as a product of two different and interacting evolutionary processes: genetic evolution and cultural evolution. Genes and culture (DIT suggests) continually interact in a feedback loop: changes in genes can lead to changes in culture which can then influence genetic selection, and vice versa. One of the theory's central claims is that culture evolves partly through a Darwinian selection process, which dual-inheritance theorists often describe by analogy to genetic evolution.\n'Culture', in this context, is defined as 'socially learned behavior', and 'social learning' is defined as copying behaviors observed in others or acquiring behaviors through being taught by others. Most of the modelling done in the field relies on the first dynamic (copying), though it can be extended to the second (teaching). Social learning, at its simplest, involves blind copying of behaviors from a model (someone observed behaving), though it is also understood to have many potential biases, including success bias (copying from those who are perceived to be better off), status bias (copying from those with higher status), homophily (copying from those most like ourselves), conformist bias (disproportionately picking up behaviors that more people are performing), etc. Understanding that social learning is a system of pattern replication, and understanding that there are different rates of survival for different socially learned cultural variants – this sets up, by definition, an evolutionary structure: cultural evolution.\nBecause genetic evolution is relatively well-understood, most of DIT examines cultural evolution and the interactions between cultural evolution and genetic evolution.",
+        "revisionId": 1391468995,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Luigi Cavalli-Sforza",
+        "Marcus Feldman",
+        "Robert Boyd",
+        "Peter Richerson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 620
+      }
+    },
     "concept-dunbars-number": {
       "conceptId": "concept-dunbars-number",
       "summary": "Dunbar's number is a suggested cognitive limit to the number of people with whom one can maintain stable social relationships, knowing who each person is and how each relates to the others. The anthropologist Robin Dunbar proposed it in the 1990s after finding a correlation between primate brain size and average social group size; extrapolating from average human brain size, he proposed that humans can comfortably maintain about 150 stable relationships.",
@@ -4364,6 +4534,34 @@
         "row": 6
       }
     },
+    "concept-el-farol-bar-problem": {
+      "conceptId": "concept-el-farol-bar-problem",
+      "summary": "The El Farol bar problem is a problem in game theory: every Thursday night a fixed population wants to go to the El Farol Bar, unless it is too crowded, and everyone must decide at the same time without knowing others' choices. If all use the same deterministic strategy, it is bound to fail — if it predicts the bar will be quiet, everyone goes and it is crowded; if it predicts a crowd, nobody goes. Probabilistic mixed strategies can do better.",
+      "wikipedia": {
+        "title": "El Farol Bar problem",
+        "url": "https://en.wikipedia.org/wiki/El_Farol_Bar_problem",
+        "description": "Problem in game theory",
+        "extract": "The El Farol bar problem is a problem in game theory. Every Thursday night, a fixed population want to go have fun at the El Farol Bar, unless it's too crowded.\nEveryone must decide at the same time whether to go or not, with no knowledge of others' choices.\nIf everyone uses a deterministic pure strategy which is symmetric (same strategy for all players), it is guaranteed to fail no matter what it is. If the strategy suggests it will not be crowded, everyone will go, and thus it will be crowded; but if the strategy suggests it will be crowded, nobody will go, and thus it will not be crowded, but again no one will have fun. Better success is possible with a probabilistic mixed strategy. For the single-stage El Farol Bar problem, there exists a unique symmetric Nash equilibrium mixed strategy where all players choose to go to the bar with a certain probability, determined according to the number of players, the threshold for crowdedness, and the relative utility of going to a crowded or uncrowded bar compared to staying home. There are also multiple Nash equilibria in which one or more players use a pure strategy, but these equilibria are not symmetric. Several variants are considered in Game Theory Evolving by Herbert Gintis.\nIn some variants of the problem, the players are allowed to communicate before deciding to go to the bar. However, they are not required to tell the truth.\nNamed after a bar in Santa Fe, New Mexico, the problem was created in 1994 by W. Brian Arthur. However, under another name, the problem was formulated and solved dynamically six years earlier by B. A. Huberman and T. Hogg. See Kolkata Paise Restaurant Problem for extending it from binary choice (go to the bar or stay home) to multiple options for each player.",
+        "revisionId": 1371807338,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/El_Farol_Bar_Problem",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/El_Farol_Bar_problem"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "W. Brian Arthur"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 595
+      }
+    },
     "concept-elementary-automata": {
       "conceptId": "concept-elementary-automata",
       "summary": "An elementary cellular automaton is a one-dimensional cellular automaton with two possible states per cell, 0 and 1, in which a cell's next state depends only on its own current state and those of its two immediate neighbours. One of them, rule 110, can perform universal computation, making it one of the simplest possible models of computation.",
@@ -4618,6 +4816,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 478
+      }
+    },
+    "concept-energy-return-on-investment": {
+      "conceptId": "concept-energy-return-on-investment",
+      "summary": "Energy return on investment (EROI) is, in energy economics and ecological energetics, the ratio of the usable energy (exergy) delivered by an energy resource to the exergy used to obtain it. When a source's EROI is one or less, it becomes a net \"energy sink\" and can no longer serve as a source of energy. A related measure, energy stored on energy invested, is used for storage systems.",
+      "wikipedia": {
+        "title": "Energy return on investment",
+        "url": "https://en.wikipedia.org/wiki/Energy_return_on_investment",
+        "description": "Ratio of usable energy from a resource",
+        "extract": "In energy economics and ecological energetics, energy return on investment (EROI), also sometimes called energy returned on energy invested (ERoEI), is the ratio of the amount of usable energy (the exergy) delivered from a particular energy resource to the amount of exergy used to obtain that energy resource.\nArithmetically, the EROI can be defined as: [equation omitted — see the article]\nWhen the EROI of a source of energy is less than or equal to one, that energy source becomes a net \"energy sink\" and can no longer be used as a source of energy. A related measure, called energy stored on energy invested (ESOEI), is used to analyse storage systems.\nTo be considered viable as a prominent fuel or energy source, a fuel or energy must have an EROI ratio of at least 3:1.",
+        "revisionId": 1378571525,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Charles Hall"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 611
       }
     },
     "concept-energy-systems": {
@@ -4902,6 +5123,30 @@
         "row": 56
       }
     },
+    "concept-evolution-of-cooperation": {
+      "conceptId": "concept-evolution-of-cooperation",
+      "summary": "The Evolution of Cooperation is a 1984 book by the political scientist Robert Axelrod, expanding a paper of the same name by Axelrod and the evolutionary biologist W. D. Hamilton about cooperation \"in organisms, whether bacteria or primates\". Drawing on game theory and evolutionary biology, it sets out a theory of how cooperation between individuals can emerge and persist.",
+      "wikipedia": {
+        "title": "The Evolution of Cooperation",
+        "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation",
+        "description": "1984 book by Robert Axelrod",
+        "extract": "The Evolution of Cooperation is a 1984 book written by political scientist Robert Axelrod that expands upon a paper of the same name written by Axelrod and evolutionary biologist W.D. Hamilton. The article's summary addresses the issue in terms of \"cooperation in organisms, whether bacteria or primates\".\nThe book details a theory on the emergence of cooperation between individuals, drawing from game theory and evolutionary biology. Since 2006, reprints of the book have included a foreword by Richard Dawkins and have been marketed as a revised edition.\nThe book provides an investigation into how cooperation can emerge and persist as explained by the application of game theory. The book provides a detailed explanation of the evolution of cooperation, beyond traditional game theory. Academic literature regarding forms of cooperation that are not easily explained in traditional game theory, especially when considering evolutionary biology, largely took its modern form as a result of Axelrod's and Hamilton's influential 1981 paper and the subsequent book.",
+        "revisionId": 1386690244,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "adaptive-agents",
+      "people": [
+        "Robert Axelrod",
+        "William Hamilton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 596
+      }
+    },
     "concept-evolution-strategies": {
       "conceptId": "concept-evolution-strategies",
       "summary": "Evolution strategies are a subclass of evolutionary algorithms used as optimisation techniques. They use the main genetic operators of mutation, recombination and selection of parents.",
@@ -5113,6 +5358,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 79
+      }
+    },
+    "concept-exploration-vs-exploitation": {
+      "conceptId": "concept-exploration-vs-exploitation",
+      "summary": "The exploration–exploitation dilemma, or explore–exploit trade-off, is a fundamental concept in decision-making across many domains. Exploitation means choosing the best option given current, possibly incomplete or misleading, knowledge; exploration means trying new options that may pay off later at the cost of a present opportunity. Finding the best balance between the two is a central challenge whenever the goal is to maximise long-term benefit.",
+      "wikipedia": {
+        "title": "Exploration–exploitation dilemma",
+        "url": "https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma",
+        "description": "Concept in decision-making",
+        "extract": "The exploration–exploitation dilemma, also known as the explore–exploit tradeoff, is a fundamental concept in decision-making that arises in many domains. It is depicted as the balancing act between two opposing strategies. Exploitation involves choosing the best option based on current knowledge of the system (which may be incomplete or misleading), while exploration involves trying out new options that may lead to better outcomes in the future at the expense of an exploitation opportunity. Finding the optimal balance between these two strategies is a crucial challenge in many decision-making problems whose goal is to maximize long-term benefits.",
+        "revisionId": 1362095688,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Exploration_vs_Exploitation",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma"
+      },
+      "diagram": null,
+      "people": [
+        "James March"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 604
       }
     },
     "concept-exponential-random-graph-models": {
@@ -5608,6 +5881,53 @@
         "row": 581
       }
     },
+    "concept-galls-law": {
+      "conceptId": "concept-galls-law",
+      "summary": "General Systemantics (later Systemantics and The Systems Bible) is a systems-engineering treatise by John Gall offering practical principles of system design drawn from experience, anecdote and engineering failures. Its main precept is that large complex systems are extremely hard to design correctly despite the best intentions, so one should design smaller, simpler systems and add functionality incrementally, in close and continual touch with users' needs.",
+      "wikipedia": {
+        "title": "Systemantics",
+        "url": "https://en.wikipedia.org/wiki/Systemantics",
+        "description": "Book by John Gall",
+        "extract": "General Systemantics (retitled to Systemantics in its second edition and The Systems Bible in its third) is a systems engineering treatise by John Gall in which he offers practical principles of systems design based on experience and anecdotes.\nIt is offered from the perspective of how not to design systems, based on system engineering failures. The primary precept of the treatise is that large complex systems are extremely difficult to design correctly despite best intentions, so care must be taken to design smaller, less-complex systems and to do so with incremental functionality based on close and continual touch with user needs and measures of effectiveness.",
+        "revisionId": 1384232626,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "John Gall"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 618
+      }
+    },
+    "concept-garbage-can-model": {
+      "conceptId": "concept-garbage-can-model",
+      "summary": "The garbage can model describes the chaotic reality of organisational decision-making in an \"organized anarchy\". It comes from the 1972 paper A Garbage Can Model of Organizational Choice by Michael D. Cohen, James G. March and Johan P. Olsen. Organised anarchies are organisations or decision situations marked by problematic preferences, unclear technology and fluid participation — traits that can partly describe any organisation some of the time.",
+      "wikipedia": {
+        "title": "Garbage can model",
+        "url": "https://en.wikipedia.org/wiki/Garbage_can_model",
+        "description": "Theory of organizational decision-making",
+        "extract": "The garbage can model (also known as garbage can process, or garbage can theory) describes the chaotic reality of organizational decision making in an organized anarchy. The model originated in the 1972 seminal paper, A Garbage Can Model of Organizational Choice, written by Michael D. Cohen, James G. March, and Johan P. Olsen.\nOrganized anarchies are organizations, or decision situations (also known as choice opportunities), characterized by problematic preferences, unclear technology, and fluid participation. While some organizations (such as public, educational, and illegitimate organizations) are more frequently characterized by these traits of organized anarchy, the traits can be partially descriptive of any organization, part of the time.\nWithin this context, of an organized anarchy view of organizational decision making, the garbage can model symbolizes the choice-opportunity/decision-situation (for example: a meeting where ideas are discussed and decided on) as a \"garbage can\" that participants are chaotically dumping problems and solutions into, as they are being generated. The \"garbage can\" term's significance is best understood by considering the manner in which items in a trash can are organized, which is a messy, chaotic mix. The model portrays problems, solutions, and participants/decision-makers as three independent \"streams\" that are each generated separately, and flow disconnected from each other. These three streams only meet when the fourth stream of choice opportunity arises, as a garbage can, for the streams to flow into. The mix of garbage (streams) in a single can (choice opportunity) depends on the mix of cans available, on the labels attached to each can, and on what garbage is currently being generated. The mix of garbage in a single can also depend on the speed at which the garbage is collected and removed from the scene, for example, how long before problems, solutions, or participants move on to other choice opportunities, or, depending on how long the current choice opportunity remains available. This anarchic view of decision making contrasts with traditional decision theory.",
+        "revisionId": 1390342888,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "James March",
+        "Johan Olsen"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 603
+      }
+    },
     "concept-gene-regulatory-networks": {
       "conceptId": "concept-gene-regulatory-networks",
       "summary": "A gene regulatory network is a collection of molecular regulators that interact with each other and with other substances in the cell to govern the expression levels of mRNA and proteins, which in turn determine the cell's function. The regulators can be DNA, RNA, protein or complexes of these. Such networks also play a central role in morphogenesis, the creation of body structures, and so in evolutionary developmental biology.",
@@ -5916,6 +6236,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 492
+      }
+    },
+    "concept-goodharts-law": {
+      "conceptId": "concept-goodharts-law",
+      "summary": "Goodhart's law is an observation about economic systems, often stated as \"When a measure becomes a target, it ceases to be a good measure\". It is named after the British economist Charles Goodhart, credited with expressing the core idea in a 1975 article on monetary policy in the United Kingdom.",
+      "wikipedia": {
+        "title": "Goodhart's law",
+        "url": "https://en.wikipedia.org/wiki/Goodhart's_law",
+        "description": "Impact of control on statistics",
+        "extract": "Goodhart's law is an economic systems observation expressed in various ways, such as \"When a measure becomes a target, it ceases to be a good measure\". It is named after British economist Charles Goodhart, who is credited with expressing the core idea in a 1975 article on monetary policy in the United Kingdom:",
+        "revisionId": 1391210554,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Charles Goodhart"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 616
       }
     },
     "concept-governance-systems": {
@@ -6770,6 +7113,29 @@
         "row": 243
       }
     },
+    "concept-incrementalism": {
+      "conceptId": "concept-incrementalism",
+      "summary": "Incrementalism is a way of working by adding to or subtracting from a project through many small changes rather than a few large, extensively planned jumps. In public policy it is the method of change in which many small policy changes are enacted over time to create a larger, broad-based change. The political scientist Charles E. Lindblom developed it in the 1950s as a middle way between the rational actor model and bounded rationality.",
+      "wikipedia": {
+        "title": "Incrementalism",
+        "url": "https://en.wikipedia.org/wiki/Incrementalism",
+        "description": "Adding to a project via many small changes instead of fewer large changes",
+        "extract": "Incrementalism is a method of working by adding to or subtracting from a project using many small incremental changes instead of a few (extensively planned) large jumps. Logical incrementalism implies that the steps in the process are sensible. Logical incrementalism focuses on \"the Power-Behavioral Approach to planning rather than to the Formal Systems Planning Approach\". In public policy, incrementalism is the method of change by which many small policy changes are enacted over time in order to create a larger broad based policy change. Political scientist Charles E. Lindblom developed this theoretical policy of rationality in the 1950s as a middle way between the rational actor model and bounded rationality, as both long term, goal-driven policy rationality and satisficing were not seen as adequate.",
+        "revisionId": 1388396372,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Charles Lindblom"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 614
+      }
+    },
     "concept-individual-agents": {
       "conceptId": "concept-individual-agents",
       "summary": "Individual agents are the autonomous units — single individuals or collective entities such as organisations — whose actions and interactions an agent-based model simulates in order to understand the behaviour of a whole system. In ecology, models built from such individuals are called individual-based models.",
@@ -7055,6 +7421,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 317
+      }
+    },
+    "concept-institutional-isomorphism": {
+      "conceptId": "concept-institutional-isomorphism",
+      "summary": "In sociology, an isomorphism is a similarity in the processes or structure of one organisation to those of another, whether from imitation or from independent development under similar constraints. The concept of institutional isomorphism was developed mainly by Paul DiMaggio and Walter Powell in their 1983 paper \"The iron cage revisited\". The term is borrowed from the mathematical concept of isomorphism.",
+      "wikipedia": {
+        "title": "Isomorphism (sociology)",
+        "url": "https://en.wikipedia.org/wiki/Isomorphism_(sociology)",
+        "description": "Similarity between organizations",
+        "extract": "In sociology, an isomorphism is a similarity of the processes or structure of one organization to those of another, be it the result of imitation or independent development under similar constraints. The concept of institutional isomorphism was primarily developed by Paul DiMaggio and Walter Powell. The concept appears in their 1983 paper The iron cage revisited: institutional isomorphism and collective rationality in organizational fields. The term is borrowed from the mathematical concept of isomorphism.",
+        "revisionId": 1379281910,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Paul DiMaggio",
+        "Walter Powell"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 612
       }
     },
     "concept-institutions": {
@@ -7890,6 +8280,34 @@
         "row": 93
       }
     },
+    "concept-learning-organization": {
+      "conceptId": "concept-learning-organization",
+      "summary": "In business management, a learning organisation is a company that facilitates the learning of its members and continuously transforms itself. The concept came from the work of Peter Senge and his colleagues. Learning organisations may develop in response to the pressures facing modern organisations, helping them stay competitive.",
+      "wikipedia": {
+        "title": "Learning organization",
+        "url": "https://en.wikipedia.org/wiki/Learning_organization",
+        "description": "Type of company",
+        "extract": "In business management, a learning organization is a company that facilitates the learning of its members and continuously transforms itself. The concept was coined through the work and research of Peter Senge and his colleagues.\nLearning organizations may develop as a result of the pressures facing modern organizations; this enables them to remain competitive in the business environment.",
+        "revisionId": 1367040775,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Learning_Organization",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Learning_organization"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "Peter Senge"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 607
+      }
+    },
     "concept-learning-systems": {
       "conceptId": "concept-learning-systems",
       "summary": "Learning is the process of acquiring new understanding, knowledge, behaviour, skills, values or preferences. Humans, other animals and some machines can learn, and there is evidence for some kind of learning in certain plants. Some learning happens from a single event, but much accumulates through repeated experience, and its effects can last a lifetime.",
@@ -8526,6 +8944,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 461
+      }
+    },
+    "concept-matthew-effect": {
+      "conceptId": "concept-matthew-effect",
+      "summary": "The Matthew effect, also called the Matthew principle or cumulative advantage, is the tendency of individuals to gain social or economic success in proportion to their initial popularity, friends, wealth and natural advantages — summed up as \"the rich get richer and the poor get poorer\". Named after the Parable of the Talents in the Gospel of Matthew, the term was coined by the sociologists Robert K. Merton and Harriet Zuckerman in 1968. Early studies focused on inequality in how scientists were recognised for their work.",
+      "wikipedia": {
+        "title": "Matthew effect",
+        "url": "https://en.wikipedia.org/wiki/Matthew_effect",
+        "description": "The rich get richer and the poor get poorer",
+        "extract": "The Matthew effect, sometimes called the Matthew principle or cumulative advantage, is the tendency of individuals to accrue social or economic success in proportion to their initial level of popularity, friends, wealth, and natural advantages. It is sometimes summarized by the adage or platitude \"the rich get richer and the poor get poorer\". Also termed the \"Matthew effect of accumulated advantage\", taking its name from the Parable of the Talents in the Christian-biblical Gospel of Matthew, it was coined by sociologists Robert K. Merton and Harriet Zuckerman in 1968.\nEarly studies of the Matthew effect focused primarily on inequality in how scientists were recognized for their work. However, Norman W. Storer of Columbia University led a new wave of research. He believed he had discovered that the inequality in the social sciences also existed in other institutions. Later, in network science, researchers discovered a form of the Matthew effect in internet networks, terming it \"preferential attachment\". Researchers later reapplied the mathematics used for this network analysis to the Matthew effect more generally, where wealth or credit is distributed among individuals according to how much they already have. This has the net effect of making it increasingly difficult for low-ranked individuals to increase their totals because they have fewer resources to risk over time, and increasingly easy for high-ranked individuals to preserve a large total because they have more to risk.",
+        "revisionId": 1383245157,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Robert Merton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 598
       }
     },
     "concept-maximum-entropy-principle": {
@@ -9967,6 +10408,29 @@
         "row": 264
       }
     },
+    "concept-organizational-ecology": {
+      "conceptId": "concept-organizational-ecology",
+      "summary": "Organisational ecology, also called organisational demography or the population ecology of organisations, is a sub-field of organisational studies that uses insights from biology, economics and sociology, with statistical analysis, to understand the conditions under which organisations emerge, grow and die. It works on three levels: the community of interacting populations, the population of organisations doing similar things, and the individual organisation.",
+      "wikipedia": {
+        "title": "Organizational ecology",
+        "url": "https://en.wikipedia.org/wiki/Organizational_ecology",
+        "description": "Academic discipline; examines how goal-driven social entities grow, survive and die",
+        "extract": "Organizational ecology (also organizational demography and the population ecology of organizations) is a theoretical and empirical approach in the social sciences that is considered a sub-field of organizational studies. Organizational ecology utilizes insights from biology, economics, and sociology, and employs statistical analysis to try to understand the conditions under which organizations emerge, grow, and die.\nThe ecology of organizations is divided into three levels, the community, the population, and the organization. The community level is the functionally integrated system of interacting populations. The population level is the set of organizations engaged in similar activities. The organization level focuses on the individual organizations (some research further divides organizations into individual member and sub-unit levels).\nWhat is generally referred to as organizational ecology in research is more accurately population ecology, focusing on the second level.",
+        "revisionId": 1363355991,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Michael Hannan"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 615
+      }
+    },
     "concept-organizational-networks": {
       "conceptId": "concept-organizational-networks",
       "summary": "Organisational network analysis is a method for studying communication and socio-technical networks within a formal organisation. It builds statistical and graphical models of an organisation's people, tasks, groups, knowledge and resources, and is based on social network theory, more specifically on dynamic network analysis.",
@@ -10093,6 +10557,35 @@
         "row": 198
       }
     },
+    "concept-path-dependence": {
+      "conceptId": "concept-path-dependence",
+      "summary": "In the social sciences, path dependence is the phenomenon of past events or decisions constraining or defining later ones, whether outcomes at one point in time or the long-run equilibria of a process. It has been used to describe institutions, technical standards, patterns of economic or social development, organisational behaviour and more. In its broadest sense it is the claim that \"history matters\" — that the future development of an economic system is affected by the path it has traced in the past.",
+      "wikipedia": {
+        "title": "Path dependence",
+        "url": "https://en.wikipedia.org/wiki/Path_dependence",
+        "description": "Actions in the present are dependent on previous decisions or experiences",
+        "extract": "In the social sciences, path dependence is the phenomenon of past events or decisions constraining or defining later events or decisions. It can describe outcomes at a single point in time or to the long-run equilibria of a process. Path dependence has been used to describe institutions, technical standards, patterns of economic or social development, organizational behavior, and more.\nIn common usage, it makes two types of claims. The first is the broad concept that \"history matters\", often used to challenge explanations that pay insufficient attention to historical factors. This claim can be formulated simply as \"the future development of an economic system is affected by the path it has traced out in the past\" or \"particular events in the past can have crucial effects in the future.\" The second is a more specific claim about how past events or decisions affect future events or decisions in significant or disproportionate ways, through mechanisms such as increasing returns, positive feedback effects, or other mechanisms.",
+        "revisionId": 1388866821,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Path_Dependence",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Path_dependence"
+      },
+      "diagram": "bifurcation",
+      "people": [
+        "Paul David",
+        "W. Brian Arthur"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 594
+      }
+    },
     "concept-pattern-formation": {
       "conceptId": "concept-pattern-formation",
       "summary": "Pattern formation studies the visible, statistically orderly outcomes of self-organisation and the common principles behind similar patterns in nature. In developmental biology it refers to how complex arrangements of cell fates are generated in space and time — part of morphogenesis, studied for example in the body patterning of fruit-fly embryos and the eyespots of butterflies.",
@@ -10114,6 +10607,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 16
+      }
+    },
+    "concept-pattern-language": {
+      "conceptId": "concept-pattern-language",
+      "summary": "A pattern language is an organised, coherent set of patterns, each describing a problem and the core of a solution that can be used in many ways within a field of expertise. The architect Christopher Alexander coined the term and popularised it in his 1977 book A Pattern Language. A pattern language can also try to express, through interconnected patterns, the deeper wisdom of what brings \"aliveness\" to a field of human endeavour.",
+      "wikipedia": {
+        "title": "Pattern language",
+        "url": "https://en.wikipedia.org/wiki/Pattern_language",
+        "description": "Method of describing good design practices",
+        "extract": "A pattern language is an organized and coherent set of patterns, each of which describes a problem and the core of a solution that can be used in many ways within a specific field of expertise. The term was coined by architect Christopher Alexander and popularized by his 1977 book A Pattern Language.\nA pattern language can also be an attempt to express the deeper wisdom of what brings aliveness within a particular field of human endeavor, through a set of interconnected patterns. Aliveness is one placeholder term for \"the quality that has no name\": a sense of wholeness, spirit, or grace, that while of varying form, is precise and empirically verifiable. Alexander claims that ordinary people can use this design approach to successfully solve very large, complex design problems.",
+        "revisionId": 1377927502,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Christopher Alexander"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 608
       }
     },
     "concept-perceptron": {
@@ -11700,6 +12216,29 @@
         "row": 534
       }
     },
+    "concept-satisficing": {
+      "conceptId": "concept-satisficing",
+      "summary": "Satisficing — a blend of \"satisfy\" and \"suffice\" — is a decision-making strategy that searches through the available alternatives until an acceptability threshold is met, without necessarily maximising any objective. Herbert A. Simon introduced the term in 1956, though the idea first appeared in his 1947 book Administrative Behavior. He used it to explain decision-makers' behaviour where an optimal solution cannot be found, arguing that many natural problems are computationally intractable or lack the information needed for optimisation.",
+      "wikipedia": {
+        "title": "Satisficing",
+        "url": "https://en.wikipedia.org/wiki/Satisficing",
+        "description": "Cognitive heuristic of searching for an acceptable decision",
+        "extract": "Satisficing is a decision-making strategy or cognitive heuristic that entails searching through the available alternatives until an acceptability threshold is met, without necessarily maximizing any specific objective. The term satisficing, a portmanteau of satisfy and suffice, was introduced by Herbert A. Simon in 1956, although the concept was first posited in his 1947 book Administrative Behavior. Simon used satisficing to explain the behavior of decision makers under circumstances in which an optimal solution cannot be determined. He maintained that many natural problems are characterized by computational intractability or a lack of information, both of which preclude the use of mathematical optimization procedures. He observed in his Nobel Prize in Economics speech that \"decision makers can satisfice either by finding optimum solutions for a simplified world, or by finding satisfactory solutions for a more realistic world. Neither approach, in general, dominates the other, and both have continued to co-exist in the world of management science\".\nSimon formulated the concept within a novel approach to rationality, which posits that rational choice theory is an unrealistic description of human decision processes and calls for psychological realism. He referred to this approach as bounded rationality. Moral satisficing is a branch of bounded rationality that views moral behavior as based on pragmatic social heuristics rather than on moral rules or optimization principles. These heuristics are neither good nor bad per se, but only in relation to the environments in which they are used. Some consequentialist theories in moral philosophy use the concept of satisficing in a similar sense, though most call for optimization instead.",
+        "revisionId": 1377167154,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Herbert Simon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 613
+      }
+    },
     "concept-scale-free-networks": {
       "conceptId": "concept-scale-free-networks",
       "summary": "A scale-free network is one whose degree distribution follows a power law, at least for large degrees: the fraction of nodes with k connections falls off as k^−γ, with γ typically between 2 and 3. The name reflects that some moments of this distribution are undefined, so the network has no characteristic scale. Preferential attachment and fitness models are proposed mechanisms that generate such networks.",
@@ -11797,6 +12336,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 191
+      }
+    },
+    "concept-science-of-science": {
+      "conceptId": "concept-science-of-science",
+      "summary": "Metascience, also known as the science of science, is the systematic study of science itself. It analyses the practices, structures and outcomes of research — including research design, peer review, publication bias, replication and incentives — with the aim of making scientific knowledge more reliable, transparent and useful. It sits at the meeting point of philosophy and sociology of science, scientometrics and research methodology, and uses empirical and quantitative approaches.",
+      "wikipedia": {
+        "title": "Metascience",
+        "url": "https://en.wikipedia.org/wiki/Metascience",
+        "description": "Scientific study of science",
+        "extract": "Metascience, also known as science of science, is the systematic study of science itself. It analyzes the practices, structures, and outcomes of scientific research, including research design, peer review, publication bias, replication, and incentive structures, with the aim of improving the reliability, transparency, and impact of scientific knowledge production. Emerging at the intersection of the philosophy of science, the sociology of science, scientometrics, and research methodology, it draws on empirical and quantitative approaches to evaluate how science is conducted, communicated, and assessed.\nThe field has gained prominence in the context of the replication crisis and broader debates around open science, research integrity, and evidence-based policy. Its scope encompasses all fields of research and has been described as offering \"a bird's eye view of science\". In the words of John Ioannidis, \"Science is the best thing that has happened to human beings... but we can do it better.\"\nIn 1966, an early meta-research paper examined the statistical methods of 295 papers published in ten high-profile medical journals. It found that \"in almost 73% of the reports read... conclusions were drawn when the justification for these conclusions was invalid.\" Meta-research in the following decades found many methodological flaws, inefficiencies, and poor practices in research across numerous scientific fields. Many scientific studies could not be reproduced, particularly in medicine and the social sciences. The term \"replication crisis\" was coined in the early 2010s as part of a growing awareness of the problem.\nMeasures have been implemented to address the issues revealed by metascience. These measures include the pre-registration of scientific studies and clinical trials, as well as the founding of organizations such as CONSORT and the EQUATOR Network that issue guidelines for methodology and reporting. There are ongoing efforts aimed at addressing misuse of statistics, eliminating perverse incentives within academic institutions, improving the peer review process, systematically collecting data about the scholarly publication system, combating bias in scientific literature, and enhancing the overall quality and efficiency of the scientific process. As such, metascience is a big part of methods underlying the open science movement.",
+        "revisionId": 1390583143,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Science_of_Science",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Metascience"
+      },
+      "diagram": null,
+      "people": [
+        "Derek de Solla Price"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 599
       }
     },
     "concept-scientific-collaboration": {
@@ -12081,6 +12648,29 @@
         "row": 43
       }
     },
+    "concept-sensemaking": {
+      "conceptId": "concept-sensemaking",
+      "summary": "Sensemaking is the process by which people give meaning to their collective experiences, defined as \"the ongoing retrospective development of plausible images that rationalize what people are doing\". Karl E. Weick introduced the concept to organisational studies in the late 1960s, aiming to shift attention from decision-making towards the processes that give meaning to the decisions enacted in behaviour.",
+      "wikipedia": {
+        "title": "Sensemaking",
+        "url": "https://en.wikipedia.org/wiki/Sensemaking",
+        "description": "Giving meaning to collective experiences",
+        "extract": "Sensemaking or sense-making is the process by which people give meaning to their collective experiences. It has been defined as \"the ongoing retrospective development of plausible images that rationalize what people are doing\" (Weick, Sutcliffe, & Obstfeld, 2005, p. 409). The concept was introduced to organizational studies by Karl E. Weick in the late 1960's and has affected both theory and practice. Weick intended to encourage a shift away from the traditional focus of organization theorists on decision-making and towards the processes that constitute the meaning of the decisions that are enacted in behavior.",
+        "revisionId": 1379829103,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Karl Weick"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 605
+      }
+    },
     "concept-sensor-networks": {
       "conceptId": "concept-sensor-networks",
       "summary": "Wireless sensor networks are networks of spatially dispersed, dedicated sensors that monitor and record the physical conditions of the environment — temperature, sound, pollution, humidity, wind or pressure — and forward the data to a central location. Like wireless ad hoc networks, they rely on wireless connectivity and spontaneously formed networks to transport sensor data; modern networks are bi-directional, also allowing control of the sensors.",
@@ -12100,6 +12690,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 345
+      }
+    },
+    "concept-seshat-global-history-databank": {
+      "conceptId": "concept-seshat-global-history-databank",
+      "summary": "Seshat: Global History Databank, named after the ancient Egyptian goddess of wisdom and writing, is an international research project of the nonprofit Evolution Institute, founded in 2011. It gathers data into a single large database for testing scientific hypotheses, working with expert scholars to code what historical societies and their environments were like. The result is a digital store of data on the political and social organisation of human groups from the early modern period back to the neolithic.",
+      "wikipedia": {
+        "title": "Seshat (project)",
+        "url": "https://en.wikipedia.org/wiki/Seshat_(project)",
+        "description": "International scientific research project",
+        "extract": "The Seshat: Global History Databank (named after Seshat, the ancient Egyptian goddess of wisdom, knowledge, and writing) is an international scientific research project of the nonprofit Evolution Institute. Founded in 2011, the Seshat: Global History Databank gathers data into a single, large database that can be used to test scientific hypotheses. The Databank consults directly with expert scholars to code what historical societies and their environments were like in the form of accessible datapoints and thus forms a digital storehouse for data on the political and social organization of all human groups from the early modern back to the ancient and neolithic periods. The organizers of this research project contend that the mass of data then can be used to test a variety of competing hypotheses about the rise and fall of large-scale societies around the globe which may help science provide answers to global problems.\nThe Seshat: Global History Databank claims to be a scientific approach to historical research, and its large dataset, though compiled with the intention of being theory-neutral, is frequently of interest to researchers of cliodynamics. The main goal of cliodynamics researchers is to use the scientific method to produce the data necessary to empirically test competing theories. A large interdisciplinary and international team of experts helps the Seshat project to produce a database that is historically rigorous enough to study the past using well-established scientific techniques. Seshat data may be used with sociocultural evolutionary theory or cultural evolutionary theory to identify long-term dynamics that may have had significant effects on the course of human history.",
+        "revisionId": 1292470321,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Peter Turchin",
+        "Harvey Whitehouse"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 609
       }
     },
     "concept-shannon-information": {
@@ -13090,6 +13704,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 136
+      }
+    },
+    "concept-structural-demographic-theory": {
+      "conceptId": "concept-structural-demographic-theory",
+      "summary": "Structural-demographic theory (SDT), also called demographic structural theory, uses mathematical modelling to explain and predict outbreaks of political instability in complex societies. It originated in the work of the sociologist Jack Goldstone and has been developed further by the quantitative historians Peter Turchin, Andrey Korotayev, Leonid Grinin and Sergey Nefedov.",
+      "wikipedia": {
+        "title": "Structural-demographic theory",
+        "url": "https://en.wikipedia.org/wiki/Structural-demographic_theory",
+        "description": "Theoretical framework in sociology",
+        "extract": "In social science, the structural-demographic theory (SDT, also known as Demographic Structural Theory) uses mathematical modeling to explain and predict outbreaks of political instability in complex societies. It originated in the work of sociologist Jack Goldstone and has recently been developed further by the quantitative historians Peter Turchin, Andrey Korotayev, Leonid Grinin and Sergey Nefedov.",
+        "revisionId": 1360294668,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Jack Goldstone",
+        "Peter Turchin",
+        "Sergey Nefedov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 601
       }
     },
     "concept-stylized-facts": {
@@ -14235,6 +14874,29 @@
         "row": 556
       }
     },
+    "concept-unintended-consequences": {
+      "conceptId": "concept-unintended-consequences",
+      "summary": "In the social sciences, unintended consequences — also called unanticipated or unforeseen consequences, or knock-on effects — are outcomes of a purposeful action that were neither intended nor foreseen. The term was popularised in the 20th century by the American sociologist Robert K. Merton.",
+      "wikipedia": {
+        "title": "Unintended consequences",
+        "url": "https://en.wikipedia.org/wiki/Unintended_consequences",
+        "description": "Unforeseen outcomes of an action",
+        "extract": "In the social sciences, unintended consequences (sometimes unanticipated consequences or unforeseen consequences, more colloquially called knock-on effects) are outcomes of a purposeful action that are not intended or foreseen. The term was popularized in the 20th century by the American sociologist Robert K. Merton.\nUnintended consequences can be grouped into three types:",
+        "revisionId": 1391418543,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Robert Merton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 617
+      }
+    },
     "concept-universal-turing-machine": {
       "conceptId": "concept-universal-turing-machine",
       "summary": "A universal Turing machine is a Turing machine that can compute any computable sequence — in other words, it can simulate any other Turing machine given a description of it. Alan Turing described it in his 1936 paper \"On Computable Numbers, with an Application to the Entscheidungsproblem\", proving that such a universal machine is possible.",
@@ -14615,6 +15277,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 591
+      }
+    },
+    "concept-wicked-problems": {
+      "conceptId": "concept-wicked-problems",
+      "summary": "In planning and policy, a wicked problem is one that is difficult or impossible to solve because its requirements are incomplete, contradictory, changing and often hard to recognise; \"wicked\" means resistant to resolution rather than evil. Such a problem has no single solution and, in one definition, \"no determinable stopping point\". Because of complex interdependencies, solving one aspect of a wicked problem may reveal or create others.",
+      "wikipedia": {
+        "title": "Wicked problem",
+        "url": "https://en.wikipedia.org/wiki/Wicked_problem",
+        "description": "Problem that is difficult or impossible to solve",
+        "extract": "In planning and policy, a wicked problem is a problem that is difficult or impossible to solve because of incomplete, contradictory, and changing requirements that are often difficult to recognize. It refers to an idea or problem that cannot be fixed, where there is no single solution to the problem; \"wicked\" does not indicate evil, but rather resistance to resolution. Another definition is \"a problem whose social complexity means that it has no determinable stopping point\". Because of complex interdependencies, the effort to solve one aspect of a wicked problem may reveal or create other problems. Due to their complexity, wicked problems are often characterized by organized irresponsibility.\nThe phrase was originally used in social planning. Its modern sense was introduced in 1967 by C. West Churchman in a guest editorial he wrote in the journal Management Science. He explains that \"The adjective 'wicked' is supposed to describe the mischievous and even evil quality of these problems, where proposed 'solutions' often turn out to be worse than the symptoms\". In the editorial, he credits Horst Rittel with first describing wicked problems, though it may have been Churchman who coined the term. Churchman discussed the moral responsibility of operations research \"to inform the manager in what respect our 'solutions' have failed to tame his wicked problems.\" Rittel and Melvin M. Webber formally described the concept of wicked problems in a 1973 treatise, contrasting \"wicked\" problems with relatively \"tame\", solvable problems in mathematics, chess, or puzzle solving.",
+        "revisionId": 1391222428,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Wicked_Problems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Wicked_problem"
+      },
+      "diagram": null,
+      "people": [
+        "Horst Rittel",
+        "Melvin Webber"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 602
       }
     },
     "concept-wisdom-of-crowds": {
@@ -15758,6 +16449,20 @@
         "row": 229
       }
     },
+    "Charles Goodhart": {
+      "name": "Charles Goodhart",
+      "researcherId": "person-charles-goodhart",
+      "wikipedia": {
+        "title": "Charles Goodhart",
+        "url": "https://en.wikipedia.org/wiki/Charles_Goodhart",
+        "description": "British economist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 604
+      }
+    },
     "Charles H. Bennett": {
       "name": "Charles H. Bennett",
       "researcherId": "person-charles-h-bennett",
@@ -15770,6 +16475,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 15
+      }
+    },
+    "Charles Hall": {
+      "name": "Charles Hall",
+      "researcherId": "person-charles-hall",
+      "wikipedia": {
+        "title": "Charles A. S. Hall",
+        "url": "https://en.wikipedia.org/wiki/Charles_A._S._Hall",
+        "description": "American systems ecologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 599
+      }
+    },
+    "Charles Lindblom": {
+      "name": "Charles Lindblom",
+      "researcherId": "person-charles-lindblom",
+      "wikipedia": {
+        "title": "Charles E. Lindblom",
+        "url": "https://en.wikipedia.org/wiki/Charles_E._Lindblom",
+        "description": "American political scientist (1917–2018)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 602
       }
     },
     "Charles Ofria": {
@@ -15868,6 +16601,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 191
+      }
+    },
+    "Christopher Alexander": {
+      "name": "Christopher Alexander",
+      "researcherId": "person-christopher-alexander",
+      "wikipedia": {
+        "title": "Christopher Alexander",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Alexander",
+        "description": "British-American architect (1936–2022)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 596
       }
     },
     "Christopher Chabris": {
@@ -16206,6 +16953,20 @@
         "row": 571
       }
     },
+    "Dave Snowden": {
+      "name": "Dave Snowden",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Dave Snowden",
+        "url": "https://en.wikipedia.org/wiki/Dave_Snowden",
+        "description": "Welsh management consultant and researcher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 595
+      }
+    },
     "David Chalmers": {
       "name": "David Chalmers",
       "researcherId": null,
@@ -16218,6 +16979,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 20
+      }
+    },
+    "David Christian": {
+      "name": "David Christian",
+      "researcherId": "person-david-christian",
+      "wikipedia": {
+        "title": "David Christian (historian)",
+        "url": "https://en.wikipedia.org/wiki/David_Christian_(historian)",
+        "description": "British American historian"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 598
       }
     },
     "David Deutsch": {
@@ -16414,6 +17189,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 122
+      }
+    },
+    "Didier Sornette": {
+      "name": "Didier Sornette",
+      "researcherId": "person-didier-sornette",
+      "wikipedia": {
+        "title": "Didier Sornette",
+        "url": "https://en.wikipedia.org/wiki/Didier_Sornette",
+        "description": "French researcher (born 1957)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 585
       }
     },
     "Dietrich Braess": {
@@ -17508,6 +18297,20 @@
         "row": 162
       }
     },
+    "Gerd Gigerenzer": {
+      "name": "Gerd Gigerenzer",
+      "researcherId": "person-gerd-gigerenzer",
+      "wikipedia": {
+        "title": "Gerd Gigerenzer",
+        "url": "https://en.wikipedia.org/wiki/Gerd_Gigerenzer",
+        "description": "German psychologist (born 1947)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 583
+      }
+    },
     "Giorgio Parisi": {
       "name": "Giorgio Parisi",
       "researcherId": "person-giorgio-parisi",
@@ -17816,6 +18619,20 @@
         "row": 522
       }
     },
+    "Harvey Whitehouse": {
+      "name": "Harvey Whitehouse",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Harvey Whitehouse",
+        "url": "https://en.wikipedia.org/wiki/Harvey_Whitehouse",
+        "description": "English anthropologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 597
+      }
+    },
     "Heinz von Foerster": {
       "name": "Heinz von Foerster",
       "researcherId": "person-heinz-von-foerster",
@@ -17982,6 +18799,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 557
+      }
+    },
+    "Horst Rittel": {
+      "name": "Horst Rittel",
+      "researcherId": "person-horst-rittel",
+      "wikipedia": {
+        "title": "Horst Rittel",
+        "url": "https://en.wikipedia.org/wiki/Horst_Rittel",
+        "description": "German design researcher (1930–1990)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 590
       }
     },
     "Howard Odum": {
@@ -18236,6 +19067,20 @@
         "row": 255
       }
     },
+    "Jack Goldstone": {
+      "name": "Jack Goldstone",
+      "researcherId": "person-jack-goldstone",
+      "wikipedia": {
+        "title": "Jack Goldstone",
+        "url": "https://en.wikipedia.org/wiki/Jack_Goldstone",
+        "description": "American historian"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 588
+      }
+    },
     "Jacob Moreno": {
       "name": "Jacob Moreno",
       "researcherId": "person-jacob-moreno",
@@ -18488,6 +19333,20 @@
         "row": 397
       }
     },
+    "James March": {
+      "name": "James March",
+      "researcherId": "person-james-march",
+      "wikipedia": {
+        "title": "James G. March",
+        "url": "https://en.wikipedia.org/wiki/James_G._March",
+        "description": "American political scientist, sociologist, and economist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 592
+      }
+    },
     "James Surowiecki": {
       "name": "James Surowiecki",
       "researcherId": "person-james-surowiecki",
@@ -18670,6 +19529,20 @@
         "row": 405
       }
     },
+    "Johan Olsen": {
+      "name": "Johan Olsen",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Johan Olsen",
+        "url": "https://en.wikipedia.org/wiki/Johan_Olsen",
+        "description": "Norwegian political scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 593
+      }
+    },
     "Johan Rockström": {
       "name": "Johan Rockström",
       "researcherId": "person-johan-rockstrom",
@@ -18710,6 +19583,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 418
+      }
+    },
+    "John Gall": {
+      "name": "John Gall",
+      "researcherId": "person-john-gall",
+      "wikipedia": {
+        "title": "John Gall (author)",
+        "url": "https://en.wikipedia.org/wiki/John_Gall_(author)",
+        "description": "American author and pediatrician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 605
       }
     },
     "John Geanakoplos": {
@@ -19046,6 +19933,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 476
+      }
+    },
+    "Karl Weick": {
+      "name": "Karl Weick",
+      "researcherId": "person-karl-weick",
+      "wikipedia": {
+        "title": "Karl E. Weick",
+        "url": "https://en.wikipedia.org/wiki/Karl_E._Weick",
+        "description": "American organizational theorist (1936–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 594
       }
     },
     "Karl von Frisch": {
@@ -19594,6 +20495,20 @@
         "row": 43
       }
     },
+    "Luigi Cavalli-Sforza": {
+      "name": "Luigi Cavalli-Sforza",
+      "researcherId": "person-luigi-cavalli-sforza",
+      "wikipedia": {
+        "title": "Luigi Luca Cavalli-Sforza",
+        "url": "https://en.wikipedia.org/wiki/Luigi_Luca_Cavalli-Sforza",
+        "description": "Italian population geneticist (1922–2018)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 607
+      }
+    },
     "Luigi Luca Cavalli-Sforza": {
       "name": "Luigi Luca Cavalli-Sforza",
       "researcherId": null,
@@ -20056,6 +20971,34 @@
         "row": 445
       }
     },
+    "Melvin Conway": {
+      "name": "Melvin Conway",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Melvin Conway",
+        "url": "https://en.wikipedia.org/wiki/Melvin_Conway",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 606
+      }
+    },
+    "Melvin Webber": {
+      "name": "Melvin Webber",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Melvin M. Webber",
+        "url": "https://en.wikipedia.org/wiki/Melvin_M._Webber",
+        "description": "American urban planning theorist (1920–2006)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 591
+      }
+    },
     "Michael Batty": {
       "name": "Michael Batty",
       "researcherId": "person-michael-batty",
@@ -20110,6 +21053,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 381
+      }
+    },
+    "Michael Hannan": {
+      "name": "Michael Hannan",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Michael T. Hannan",
+        "url": "https://en.wikipedia.org/wiki/Michael_T._Hannan",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 603
       }
     },
     "Michael Levin": {
@@ -20630,6 +21587,34 @@
         "row": 402
       }
     },
+    "Paul David": {
+      "name": "Paul David",
+      "researcherId": "person-paul-david",
+      "wikipedia": {
+        "title": "Paul A. David",
+        "url": "https://en.wikipedia.org/wiki/Paul_A._David",
+        "description": "American economist (1935–2023)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 584
+      }
+    },
+    "Paul DiMaggio": {
+      "name": "Paul DiMaggio",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Paul DiMaggio",
+        "url": "https://en.wikipedia.org/wiki/Paul_DiMaggio",
+        "description": "American sociologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 600
+      }
+    },
     "Paul Ehrenfest": {
       "name": "Paul Ehrenfest",
       "researcherId": null,
@@ -20824,6 +21809,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 508
+      }
+    },
+    "Peter Turchin": {
+      "name": "Peter Turchin",
+      "researcherId": "person-peter-turchin",
+      "wikipedia": {
+        "title": "Peter Turchin",
+        "url": "https://en.wikipedia.org/wiki/Peter_Turchin",
+        "description": "Russian-American scientist (born 1957)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 587
       }
     },
     "Philip Tetlock": {
@@ -21302,6 +22301,20 @@
         "row": 68
       }
     },
+    "Robert Merton": {
+      "name": "Robert Merton",
+      "researcherId": "person-robert-merton",
+      "wikipedia": {
+        "title": "Robert K. Merton",
+        "url": "https://en.wikipedia.org/wiki/Robert_K._Merton",
+        "description": "American sociologist (1910–2003)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 586
+      }
+    },
     "Robert Paine": {
       "name": "Robert Paine",
       "researcherId": "person-robert-paine",
@@ -21650,6 +22663,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 139
+      }
+    },
+    "Sergey Nefedov": {
+      "name": "Sergey Nefedov",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Sergey Nefedov",
+        "url": "https://en.wikipedia.org/wiki/Sergey_Nefedov",
+        "description": "Russian historian"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 589
       }
     },
     "Seth Lloyd": {
@@ -22546,6 +23573,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 237
+      }
+    },
+    "Walter Powell": {
+      "name": "Walter Powell",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Walter W. Powell",
+        "url": "https://en.wikipedia.org/wiki/Walter_W._Powell",
+        "description": "American sociologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 601
       }
     },
     "Warren McCulloch": {

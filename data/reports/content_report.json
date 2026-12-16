@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 591,
+  "conceptsWithContent": 619,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -430,6 +430,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Downward_causation"
     },
     {
+      "concept": "Dragon Kings",
+      "originalUrl": "https://en.wikipedia.org/wiki/Dragon_Kings",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "Dragon King",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Dragon_king_theory"
+    },
+    {
       "concept": "Economic Simulations",
       "originalUrl": "https://en.wikipedia.org/wiki/Economic_Simulations",
       "originalStatus": "missing",
@@ -449,6 +456,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Ecological_network"
+    },
+    {
+      "concept": "El Farol Bar Problem",
+      "originalUrl": "https://en.wikipedia.org/wiki/El_Farol_Bar_Problem",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/El_Farol_Bar_problem"
     },
     {
       "concept": "Elementary Automata",
@@ -512,6 +526,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Evolutionary_computation"
+    },
+    {
+      "concept": "Exploration vs Exploitation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Exploration_vs_Exploitation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma"
     },
     {
       "concept": "Feedback Loops",
@@ -736,6 +757,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Computer_simulation"
+    },
+    {
+      "concept": "Learning Organization",
+      "originalUrl": "https://en.wikipedia.org/wiki/Learning_Organization",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Learning_organization"
     },
     {
       "concept": "Learning Systems",
@@ -983,6 +1011,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Kuramoto_model"
     },
     {
+      "concept": "Path Dependence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Path_Dependence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Path_dependence"
+    },
+    {
       "concept": "Persistent Homology",
       "originalUrl": "https://en.wikipedia.org/wiki/Persistent_Homology",
       "originalStatus": "missing",
@@ -1093,6 +1128,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Power_law"
+    },
+    {
+      "concept": "Science of Science",
+      "originalUrl": "https://en.wikipedia.org/wiki/Science_of_Science",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Metascience"
     },
     {
       "concept": "Scientific Collaboration",
@@ -1340,6 +1382,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Distribution_of_wealth"
     },
     {
+      "concept": "Wicked Problems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Wicked_Problems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Wicked_problem"
+    },
+    {
       "concept": "Wisdom of Crowds",
       "originalUrl": "https://en.wikipedia.org/wiki/Wisdom_of_Crowds",
       "originalStatus": "redirect",
@@ -1347,7 +1396,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 581,
+  "peopleWithLinks": 606,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1491,7 +1540,7 @@
       "domain": "Societies, History and Institutions",
       "order": 24,
       "concepts": 43,
-      "withContent": 0
+      "withContent": 28
     },
     {
       "domain": "Safety and Socio-Technical Systems",
