@@ -1,6 +1,31 @@
 {
   "license": "Wikipedia excerpts: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Summaries: editorial, unverified.",
   "concepts": {
+    "concept-actor-network-theory": {
+      "conceptId": "concept-actor-network-theory",
+      "summary": "Actor–network theory is a theoretical and methodological approach in social theory in which everything in the social and natural worlds exists in constantly shifting networks of relationships, with nothing outside them. All factors in a social situation are on the same level, so objects, ideas and processes are as important as humans in creating social situations. Social forces are not taken as given; social activity is first to be described empirically rather than explained.",
+      "wikipedia": {
+        "title": "Actor–network theory",
+        "url": "https://en.wikipedia.org/wiki/Actor%E2%80%93network_theory",
+        "description": "Theory within social science",
+        "extract": "Actor–network theory (ANT) is a theoretical and methodological approach to social theory where everything in the social and natural worlds exists in constantly shifting networks of relationships. It posits that nothing exists outside those relationships. All the factors involved in a social situation are on the same level, and thus there are no external social forces beyond what and how the network participants interact at present. Thus, objects, ideas, processes, and any other relevant factors are seen as just as important in creating social situations as humans.\nANT holds that social forces do not exist in themselves, and therefore cannot be used to explain social phenomena. Instead, strictly empirical analysis should be undertaken to \"describe\" rather than \"explain\" social activity. Only after this can one introduce the concept of social forces, and only as an abstract theoretical concept, not something which genuinely exists in the world.\nAlthough it is best known for its controversial insistence on the capacity of nonhumans to act or participate in systems or networks or both, ANT is also associated with forceful critiques of conventional and critical sociology. Developed by science and technology studies (STS) scholars Michel Callon, Madeleine Akrich and Bruno Latour, the sociologist John Law, and others, it can more technically be described as a \"material-semiotic\" method. This means that it maps relations that are simultaneously material (between things) and semiotic (between concepts). It assumes that many relations are both material and semiotic.\nThe theory demonstrates that everything in the social and natural worlds, human and nonhuman, interacts in shifting networks of relationships without any other elements out of the networks. ANT challenges many traditional approaches by defining nonhumans as actors equal to humans. This claim provides a new perspective when applying the theory in practice.\nBroadly speaking, ANT is a constructivist approach in that it avoids essentialist explanations of events or innovations (i.e. ANT explains a successful theory by understanding the combinations and interactions of elements that make it successful, rather than saying it is true and the others are false). Likewise, it is not a cohesive theory in itself. Rather, ANT functions as a strategy that assists people in being sensitive to terms and the often unexplored assumptions underlying them. It is distinguished from many other STS and sociological network theories for its distinct material-semiotic approach.",
+        "revisionId": 1386400908,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Bruno Latour",
+        "Michel Callon",
+        "John Law"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 281
+      }
+    },
     "concept-adaptation": {
       "conceptId": "concept-adaptation",
       "summary": "In biology, adaptation means three related things: the evolutionary process of natural selection that fits organisms to their environment, the state a population reaches through that process, and an individual trait with a functional role that has evolved and is maintained by natural selection. Charles Darwin and Alfred Russel Wallace explained adaptation by natural selection. Species can also co-adapt, evolving interlocking adaptations such as those of flowering plants and pollinating insects.",
@@ -383,6 +408,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 120
+      }
+    },
+    "concept-bass-diffusion-model": {
+      "conceptId": "concept-bass-diffusion-model",
+      "summary": "The Bass diffusion model, developed by Frank Bass, is a simple differential equation describing how new products are adopted in a population. It classifies adopters as innovators or imitators, with the speed and timing of adoption depending on their degree of innovation and of imitation. It is widely used in forecasting new product sales and technology; mathematically it is a Riccati equation with constant coefficients, equivalent to logistic growth.",
+      "wikipedia": {
+        "title": "Bass diffusion model",
+        "url": "https://en.wikipedia.org/wiki/Bass_diffusion_model",
+        "description": "Mathematical marketing model",
+        "extract": "The Bass model or Bass diffusion model was developed by Frank Bass. It consists of a simple differential equation that describes the process of how new products get adopted in a population. The model presents a rationale of how current adopters and potential adopters of a new product interact. The basic premise of the model is that adopters can be classified as innovators or as imitators, and the speed and timing of adoption depends on their degree of innovation and the degree of imitation among adopters. The Bass model has been widely used in forecasting, especially new product sales forecasting and technology forecasting. Mathematically, the basic Bass diffusion is a Riccati equation with constant coefficients equivalent to Verhulst—Pearl logistic growth.\nIn 1969, Frank Bass published his paper on a new product growth model for consumer durables. Prior to this, Everett Rogers published Diffusion of Innovations, a highly influential work that described the different stages of product adoption. Bass contributed some mathematical ideas to the concept. While the Rogers model describes all four stages of the product lifecycle (Introduction, Growth, Maturity, Decline), The Bass model focuses on the first two (Introduction and Growth). Some of the Bass model extensions present mathematical models for the last two (Maturity and Decline).",
+        "revisionId": 1373717666,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "tipping-point",
+      "people": [
+        "Frank Bass"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 273
       }
     },
     "concept-belousov-zhabotinsky-reaction": {
@@ -828,6 +876,29 @@
         "row": 226
       }
     },
+    "concept-collective-action-problem": {
+      "conceptId": "concept-collective-action-problem",
+      "summary": "A collective action problem, or social dilemma, is a situation in which all individuals would be better off cooperating but fail to do so because conflicting individual interests discourage joint action. Discussed in political philosophy for centuries, it was famously analysed in Mancur Olson's The Logic of Collective Action (1965). It is studied in psychology, economics and political science, and helps explain phenomena such as resource depletion and low voter turnout.",
+      "wikipedia": {
+        "title": "Collective action problem",
+        "url": "https://en.wikipedia.org/wiki/Collective_action_problem",
+        "description": "Type of social dilemma",
+        "extract": "A collective action problem or social dilemma is a situation in which all individuals would be better off cooperating but fail to do so because of conflicting interests between individuals that discourage joint action. The collective action problem has been addressed in political philosophy for centuries, but was more famously interpreted in 1965 in Mancur Olson's The Logic of Collective Action.\nProblems arise when too many group members choose to pursue individual profit and immediate satisfaction rather than behave in the group's best long-term interests. Social dilemmas can take many forms and are studied across disciplines such as psychology, economics, and political science. Examples of phenomena that can be explained using social dilemmas include resource depletion and low voter turnout. The collective action problem can be understood through the analysis of game theory and the free-rider problem, which results from the provision of public goods. Additionally, the collective problem can be applied to numerous public policy concerns that countries across the world currently face.",
+        "revisionId": 1389513168,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Mancur Olson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 270
+      }
+    },
     "concept-collective-behavior": {
       "conceptId": "concept-collective-behavior",
       "summary": "Collective animal behaviour is social behaviour involving the coordinated behaviour of large groups of similar animals, together with the emergent properties of those groups. Its study covers the costs and benefits of group membership, information transfer, decision-making, locomotion and synchronisation. Understanding the rules by which an animal moves relative to its neighbours is also relevant to engineering, through biomimetics.",
@@ -932,6 +1003,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 112
+      }
+    },
+    "concept-community-detection": {
+      "conceptId": "concept-community-detection",
+      "summary": "A network has community structure when its nodes can easily be grouped into (possibly overlapping) sets that are densely connected internally. For non-overlapping communities this means the network divides naturally into groups with dense connections inside and sparser connections between them. More generally, two nodes are more likely to be connected if they share a community. Community search, a related problem, seeks the community a given node belongs to.",
+      "wikipedia": {
+        "title": "Community structure",
+        "url": "https://en.wikipedia.org/wiki/Community_structure",
+        "description": "Concept in graph theory",
+        "extract": "In the study of complex networks, a network is said to have community structure if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally. In the particular case of non-overlapping community finding, this implies that the network divides naturally into groups of nodes with dense connections internally and sparser connections between groups. But overlapping communities are also allowed. The more general definition is based on the principle that pairs of nodes are more likely to be connected if they are both members of the same community(ies), and less likely to be connected if they do not share communities. A related but different problem is community search, where the goal is to find a community that a certain vertex belongs to.",
+        "revisionId": 1388224362,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Community_Detection",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Community_structure"
+      },
+      "diagram": "network",
+      "people": [
+        "Michelle Girvan",
+        "Mark Newman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 251
       }
     },
     "concept-complex-adaptive-systems": {
@@ -1131,6 +1231,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 5
+      }
+    },
+    "concept-computational-social-science": {
+      "conceptId": "concept-computational-social-science",
+      "summary": "Computational social science is an interdisciplinary field that uses computers to model, simulate and analyse social phenomena. It has been applied in areas such as computational economics and sociology, media analysis, cliodynamics and culturomics, and studies social and behavioural relationships with data-science methods such as machine learning, with network analysis, with social simulation and with studies using interactive systems.",
+      "wikipedia": {
+        "title": "Computational social science",
+        "url": "https://en.wikipedia.org/wiki/Computational_social_science",
+        "description": "Academic sub-disciplines",
+        "extract": "Computational social science is an interdisciplinary academic sub-field concerned with computational approaches to the social sciences. This means that computers are used to model, simulate, and analyze social phenomena. It has been applied in areas such as computational economics, computational sociology, computational media analysis, cliodynamics, culturomics, nonprofit studies. It focuses on investigating social and behavioral relationships and interactions using data science approaches (such as machine learning or rule-based analysis), network analysis, social simulation and studies using interactive systems.",
+        "revisionId": 1385851826,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Computational_Social_Science",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Computational_social_science"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "David Lazer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 257
       }
     },
     "concept-configuration-model": {
@@ -1385,6 +1513,65 @@
         "row": 57
       }
     },
+    "concept-crowds": {
+      "conceptId": "concept-crowds",
+      "summary": "A crowd is a group of people gathered for a common purpose or intent — for example a demonstration, a sports event or, in sociological terms an \"acting crowd\", a looting. A crowd may also simply be many people going about their business in a busy area. \"The crowd\" is sometimes used to mean the lower orders of people in general.",
+      "wikipedia": {
+        "title": "Crowd",
+        "url": "https://en.wikipedia.org/wiki/Crowd",
+        "description": "Group who have gathered for a common purpose or intent",
+        "extract": "A crowd is a group of people that have gathered for a common purpose or intent. Examples are a demonstration, a sports event, or a looting (classified in sociology as an acting crowd). A crowd may also simply be made up of many people going about their business in a busy area.\nThe term \"the crowd\" may sometimes refer to the lower orders of people in general.",
+        "revisionId": 1380989501,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Crowds",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Crowd"
+      },
+      "diagram": "emergence",
+      "people": [
+        "Gustave Le Bon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 253
+      }
+    },
+    "concept-cultural-evolution": {
+      "conceptId": "concept-cultural-evolution",
+      "summary": "Cultural evolution is an evolutionary theory of social change. Taking culture to be the information that individuals acquire from others of their species through teaching, imitation and other social transmission, it studies how that information changes over time, using concepts such as cultural variants, transmission mechanisms and selective pressures to model how ideas, behaviours and technologies spread and change. The idea was first developed by anthropologists in the 19th century, following Darwin.",
+      "wikipedia": {
+        "title": "Cultural evolution",
+        "url": "https://en.wikipedia.org/wiki/Cultural_evolution",
+        "description": "Evolutionary theory of social change",
+        "extract": "Cultural evolution is an evolutionary theory of social change. It follows from the definition of culture as the \"information capable of affecting individuals' behavior that they acquire from other members of their species through teaching, imitation and other forms of social transmission\". Cultural evolution is the change of this information over time. This theoretical framework uses concepts like cultural variants, transmission mechanisms, and selective pressures to model how ideas, behaviors, and technologies spread and change over time, enabling rapid adaptation beyond purely genetic means.\nAnthropologists originally developed the idea of cultural evolution, historically also known as sociocultural evolution, in the 19th century, stemming from Charles Darwin's research on evolution. Today, cultural evolution has become the basis for a growing field of scientific research in the social sciences, including anthropology, economics, psychology, and organizational studies. Previously, theorists believed that social change resulted from biological adaptations. However, anthropologists now commonly accept that social changes arise from a combination of social, environmental, and biological influences, as viewed from a nature vs nurture framework.\nJoseph Henrich credits cultural evolution with vast and sweeping influence:\nThere have been a number of different approaches to the study of cultural evolution, including dual inheritance theory, sociocultural evolution, memetics, and other variants on cultural selection theory. The approaches differ not just in the history of their development and discipline of origin but in how they conceptualize the process of cultural evolution and the assumptions, theories, and methods that they apply to its study. There has been a convergence of the cluster of related theories towards seeing cultural evolution as a unified discipline in its own right. The evolutionary origins of human cultural evolution remain debated, including when cumulative forms of culture first emerged in the hominin lineage and how early archaeological evidence should be interpreted. The evolution of the human capacity for cultural evolution is therefore a distinct research question that can be investigated through archaeology together with comparative approaches to humans and other primates.",
+        "revisionId": 1382144839,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Cultural_Evolution",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Cultural_evolution"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "Luigi Luca Cavalli-Sforza",
+        "Marcus Feldman",
+        "Robert Boyd",
+        "Peter Richerson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 260
+      }
+    },
     "concept-cybernetics": {
       "conceptId": "concept-cybernetics",
       "summary": "Cybernetics is the transdisciplinary study of circular causal processes such as feedback and recursion, in which the outcomes of actions return as inputs for further actions. It looks for general principles that apply across engineering, ecological, economic, biological, cognitive and social systems, and in designing, learning and managing. Its name refers to steering a ship, where the rudder is continually adjusted in response to its observed effect, keeping a steady course despite wind and tide.",
@@ -1512,6 +1699,31 @@
         "row": 210
       }
     },
+    "concept-diffusion-of-innovations": {
+      "conceptId": "concept-diffusion-of-innovations",
+      "summary": "Diffusion of innovations is a theory of how, why and at what rate new ideas and technology spread, popularised by Everett Rogers in his 1962 book of that name. Rogers describes diffusion as the process by which an innovation is communicated through certain channels over time among the members of a social system, shaped by five main elements: the innovation itself, adopters, communication channels, time and the social system.",
+      "wikipedia": {
+        "title": "Diffusion of innovations",
+        "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+        "description": "Theory on how and why new ideas spread",
+        "extract": "Diffusion of innovations is a theory that seeks to explain how, why, and at what rate new ideas and technology spread. The theory was popularized by Everett Rogers in his book Diffusion of Innovations, first published in 1962. Rogers argues that diffusion is the process by which an innovation is communicated through certain channels over time among the participants in a social system. The origins of the diffusion of innovations theory are varied and span multiple disciplines. This concept has also influenced modern design and human-computer interaction.\nRogers proposes that five main elements influence the spread of a new idea: the innovation itself, adopters, communication channels, time, and a social system. This process relies heavily on social capital. The innovation must be widely adopted in order to self-sustain. Within the rate of adoption, there is a point at which an innovation reaches critical mass. In 1989, management consultants working at the consulting firm Regis McKenna, Inc. theorized that this point lies at the boundary between the early adopters and the early majority. This gap between niche appeal and mass (self-sustained) adoption was originally labeled \"the marketing chasm\".\nThe categories of adopters are innovators, early adopters, early majority, late majority, and laggards. Diffusion manifests itself in different ways and is highly subject to the type of adopters and innovation-decision process. The criterion for the adopter categorization is innovativeness, defined as the degree to which an individual adopts a new idea.",
+        "revisionId": 1387323530,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "tipping-point",
+      "people": [
+        "Gabriel Tarde",
+        "Everett Rogers",
+        "Torsten Hägerstrand"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 272
+      }
+    },
     "concept-diffusion-processes": {
       "conceptId": "concept-diffusion-processes",
       "summary": "In probability and statistics, diffusion processes are continuous-time Markov processes whose sample paths are continuous; Brownian motion and the Ornstein–Uhlenbeck process are examples. Being stochastic, they model many real systems — a sample path describes, for instance, a particle in a fluid buffeted by random collisions — and they are used in statistical physics, information theory, neural networks and finance.",
@@ -1569,6 +1781,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 176
+      }
+    },
+    "concept-digital-trace-analysis": {
+      "conceptId": "concept-digital-trace-analysis",
+      "summary": "A digital footprint, or digital shadow, is the unique set of traceable digital activities, actions, contributions and communications a person leaves on the Internet or on digital devices. Passive footprints include browsing activity and information stored as cookies; active footprints are created intentionally by sharing information on websites or social media. The information these activities produce can be gathered, linked and analysed to draw inferences about people.",
+      "wikipedia": {
+        "title": "Digital footprint",
+        "url": "https://en.wikipedia.org/wiki/Digital_footprint",
+        "description": "One's unique set of traceable digital activities",
+        "extract": "Digital footprint or digital shadow refers to one's unique set of traceable digital activities, actions, contributions, and communications manifested on the Internet or digital devices. Digital footprints can be classified as either passive or active. Passive footprints consist of a user's web-browsing activity and information stored as cookies. Users intentionally create active footprints to share information on websites or social media. While the term usually applies to a person, a digital footprint can also refer to a business, organization or corporation.\nDigital footprints can have consequences for privacy, advertising, employment, and reputation. Online activities can produce information that is gathered, linked and analyzed by any group or other parties, which can be used for inferences to be drawn about people. Research on digital footprints has also explored the relationship between difference in access to digital technologies, and difference in people's capacity to manage their online data, and their role in digital inequality.\nOn one side, it is the subject of many privacy issues. For example, without an individual's authorization, strangers can piece together information about that individual by only using search engines. Social inequalities are exacerbated by the limited access afforded to marginalized communities. Furthermore, employers use a candidate's digital footprint for online vetting. Between two equal candidates, a candidate with a positive digital footprint may have an advantage. As technology use becomes more widespread, even children generate larger digital footprints with potential positive and negative consequences such as college admissions. Media and information literacy frameworks and educational efforts promote awareness of digital footprints as part of a citizen's digital privacy. Because digital footprints are difficult to avoid, scholars and policymakers increasingly emphasize the importance of understanding how online behavior can shape public perception and opportunities.",
+        "revisionId": 1388340533,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Digital_Trace_Analysis",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Digital_footprint"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 259
       }
     },
     "concept-directed-graphs": {
@@ -1650,6 +1888,50 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 12
+      }
+    },
+    "concept-dunbars-number": {
+      "conceptId": "concept-dunbars-number",
+      "summary": "Dunbar's number is a suggested cognitive limit to the number of people with whom one can maintain stable social relationships, knowing who each person is and how each relates to the others. The anthropologist Robin Dunbar proposed it in the 1990s after finding a correlation between primate brain size and average social group size; extrapolating from average human brain size, he proposed that humans can comfortably maintain about 150 stable relationships.",
+      "wikipedia": {
+        "title": "Dunbar's number",
+        "url": "https://en.wikipedia.org/wiki/Dunbar's_number",
+        "description": "Suggested cognitive limit important in sociology and anthropology",
+        "extract": "Dunbar's number is a suggested cognitive limit to the number of people with whom one can maintain stable social relationships—relationships in which an individual knows who each person is and how each person relates to every other person. This number was first proposed in the 1990s by Robin Dunbar, a British anthropologist who found a correlation between primate brain size and average social group size. By using the average human brain size and extrapolating from the results of primates, he proposed that humans can comfortably maintain 150 stable relationships. There is some evidence that brain structure predicts the number of friends one has, though causality remains to be seen.\nDunbar explained the principle informally as \"the number of people you would not feel embarrassed about joining uninvited for a drink if you happened to bump into them in a bar.\" Dunbar theorised that \"this limit is a direct function of relative neocortex size, and that this, in turn, limits group size... the limit imposed by neocortical processing capacity is simply on the number of individuals with whom a stable inter-personal relationship can be maintained\". On the periphery, the number also includes past colleagues, such as high school friends, with whom a person would want to reacquaint themselves if they met again. Proponents assert that numbers larger than this generally require more restrictive rules, laws, and enforced norms to maintain a stable, cohesive group. It has been proposed to lie between 100 and 250, with a commonly used value of 150.",
+        "revisionId": 1391882423,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Robin Dunbar"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 268
+      }
+    },
+    "concept-echo-chambers": {
+      "conceptId": "concept-echo-chambers",
+      "summary": "In news and social media, an echo chamber is an environment in which participants encounter beliefs that amplify or reinforce their existing ones through communication and repetition inside a closed system insulated from rebuttal. By circulating existing views without opposing ones, echo chambers can feed correlation neglect, selection bias and confirmation bias, and may increase social and political polarisation and extremism.",
+      "wikipedia": {
+        "title": "Echo chamber (media)",
+        "url": "https://en.wikipedia.org/wiki/Echo_chamber_(media)",
+        "description": "Situation that reinforces beliefs by repetition inside a closed system",
+        "extract": "In the context of news media and social media, an echo chamber is defined as an environment or ecosystem in which participants encounter beliefs that amplify or reinforce their preexisting beliefs, by communication and repetition inside a closed system and insulated from rebuttal. The echo chambers function by circulating existing views without encountering opposing views, potentially leading to three cognitive biases: correlation neglect, selection bias and confirmation bias. Echo chambers may increase social and political polarization and extremism. On social media, it is thought that echo chambers limit exposure to diverse perspectives, and also favor and reinforce presupposed narratives and ideologies.\nThe term “echo chamber” originally comes from acoustics, where it describes a space in which sound waves bounce around and repeat, amplifying the original noise. In media and communication studies, the term has been adapted to describe environments where ideas and beliefs are repeated and reinforced within a closed system.\nWhile the concept existed before the internet, it became much more widely used with the rise of online communication and social media in the early 21st century. Large-scale studies of online behavior show that digital platforms make it easier for people with similar views to group together and interact mostly with each other. This increases the likelihood that users will mainly see information that supports what they already believe. For example, research across multiple platforms shows how interactions among like-minded users help reinforce and spread shared viewpoints (Cinelli et al., 2020). Due to this, the term has become an important part of discussions about political communication, misinformation, and polarization in online spaces.\nThe term is a metaphor based on an acoustic echo chamber, in which sounds reverberate in a hollow enclosure. Another emerging term for this echoing and homogenizing effect within social-media communities on the Internet is neotribalism.\nMany scholars note the effects that echo chambers can have on citizens' stances and viewpoints, and particularly their implications for political attitudes and civic engagement. Concerns have also been raised that reduced exposure to opposing viewpoints influences democratic participation. However, some studies have suggested that the effects of echo chambers are weaker than often assumed.",
+        "revisionId": 1383234549,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 278
       }
     },
     "concept-ecology": {
@@ -2153,6 +2435,29 @@
         "row": 70
       }
     },
+    "concept-filter-bubbles": {
+      "conceptId": "concept-filter-bubbles",
+      "summary": "A filter bubble is a state of intellectual isolation that arises when personalised search, recommendation systems and algorithmic curation select information for each user based on data such as location, past clicks and search history. Users are increasingly exposed to information that reinforces their beliefs and separated from content that challenges them. The internet activist Eli Pariser coined the term around 2010.",
+      "wikipedia": {
+        "title": "Filter bubble",
+        "url": "https://en.wikipedia.org/wiki/Filter_bubble",
+        "description": "Intellectual isolation through internet algorithms",
+        "extract": "A filter bubble is a state of intellectual isolation that arises when personalized searches, recommendation systems, and algorithmic curation selectively presents information to each user; the search results are based on information about the user, such as their location, past click-behavior, and search history. As a result, users are increasingly exposed to information that reinforces their existing beliefs, while also separating themselves from content that challenges them. This has effectively enclosed individuals in a cultural or ideological bubble, resulting in a narrow and more customized view of the world. The choices made by these algorithms are only sometimes transparent. Prime examples include Google Personalized Search results and Facebook's personalized news-stream.\nThe term filter bubble was coined by internet activist Eli Pariser circa 2010. Pariser's book The Filter Bubble (2011) predicted that individualized personalization by algorithmic filtering would lead to intellectual isolation and social fragmentation. The bubble effect may have negative implications for civic discourse, according to Pariser, but contrasting views regard the effect as minimal and addressable. According to Pariser, \"users get less exposure to conflicting viewpoints and are isolated intellectually in their informational bubble.\" He related an example in which one user searched Google for \"BP\" and got investment news about BP, while another searcher got information about the Deepwater Horizon oil spill, noting that the two search results pages were \"strikingly different\" despite use of the same key words. The results of the U.S. presidential election in 2016 have been associated with the influence of social media platforms such as Twitter and Facebook, and as a result have called into question the effects of the \"filter bubble\" phenomenon on user exposure to fake news and echo chambers, spurring new interest in the term, with many concerned that the phenomenon may harm democracy and well-being by making the effects of misinformation worse.",
+        "revisionId": 1391267592,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Eli Pariser"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 279
+      }
+    },
     "concept-fisher-information": {
       "conceptId": "concept-fisher-information",
       "summary": "Fisher information measures how much information an observable random variable carries about an unknown parameter of the distribution that models it; formally, it is the variance of the score. Its role in the theory of maximum-likelihood estimation was emphasised by the statistician Ronald Fisher, and the Fisher information matrix is used to compute the covariances of maximum-likelihood estimates.",
@@ -2424,6 +2729,32 @@
         "row": 205
       }
     },
+    "concept-governance-systems": {
+      "conceptId": "concept-governance-systems",
+      "summary": "Governance is the overall system or framework of processes, functions, structures, rules, laws and norms arising from the relationships, interactions, power dynamics and communication within an organised group. It sets the boundaries of acceptable conduct, controls decision-making through creating and enforcing rules, manages and allocates resources, and sets the group's overall direction. It applies to social, political and economic entities, such as a state and its government.",
+      "wikipedia": {
+        "title": "Governance",
+        "url": "https://en.wikipedia.org/wiki/Governance",
+        "description": "Processes of interacting with people and making decisions",
+        "extract": "Governance is the overall complex system or framework of processes, functions, structures, rules, laws and norms born out of the relationships, interactions, power dynamics and communication within an organized group of individuals. It sets the boundaries of acceptable conduct and practices of different actors of the group and controls their decision-making powers through the creation and enforcement of rules and regulations. Furthermore, it also manages, allocates and mobilizes relevant resources and capacities of different members and sets the overall direction of the group in order to effectively address its specific collective needs, problems and challenges.\nThe concept of governance can be applied to social, political or economic entities (groups of individuals engaged in some purposeful activity) such as a state and its government (public administration), a governed territory, a society, a community, a social group (like a tribe or a family), a formal or informal organization, a corporation, a non-governmental organization, a non-profit organization, a project team, a market, a network or even on the global stage. \"Governance\" can also pertain to a specific sector of activities such as land, environment, health, internet, security, etc. The degree of formality in governance depends on the internal rules of a given entity and its external interactions with similar entities. As such, governance may take many forms, driven by many different motivations and with many different results.\nSmaller groups may rely on informal leadership structures, whereas effective governance of a larger group typically relies on a well-functioning governing body, which is a specific group of people entrusted with the authority and responsibilities to make decisions about the rules, enforcing them and overseeing the smooth operation of the group within the broader framework of governance. The most formal type of a governing body is a government, which has the responsibility and authority to make binding decisions for a specific geopolitical system (like a country) through established rules and guidelines. A government may operate as a democracy where citizens vote on who should govern towards the goal of public good. Beyond governments, other entities can also have governing bodies. These can be legal entities or organizations, such as corporations, companies or non-profit organizations governed by small boards of directors pursuing more specific aims. They can also be socio-political groups including hierarchical political structures, tribes, religious subgroups, or even families. In the case of a state, governance expresses a growing awareness of the ways in which diffuse forms of power and authority can secure order even in the absence of state activity. A variety of external actors without decision-making power can influence this system of state governance. These include lobbies, think-tanks, political parties, non-government organizations, community and media. Governance is also shaped by external factors such as globalization, social movements or technological progress.\nMany institutions of higher education - such as the Balsillie School of International Affairs, Munk School of Global Affairs, Sciences Po Paris, Graduate Institute Geneva, Hertie School, and the London School of Economics, among others - offer governance as an academic subjects. Many social scientists prefer to use the term \"governance\" when discussing the process of governing, because it covers the whole range of institutions and involved relationships.",
+        "revisionId": 1390583177,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Governance_Systems",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Governance"
+      },
+      "diagram": "regulation",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 266
+      }
+    },
     "concept-granger-causality": {
       "conceptId": "concept-granger-causality",
       "summary": "The Granger causality test, first proposed in 1969, is a statistical hypothesis test of whether one time series helps forecast another. Clive Granger argued that causality in economics could be tested by measuring whether past values of one series improve predictions of another. Because true causation is a deep philosophical question, econometricians say the test establishes only predictive causality.",
@@ -2475,6 +2806,34 @@
         "row": 94
       }
     },
+    "concept-group-dynamics": {
+      "conceptId": "concept-group-dynamics",
+      "summary": "Group dynamics is the system of behaviours and psychological processes occurring within a social group (intragroup dynamics) or between groups (intergroup dynamics). Its study helps in understanding decision-making, tracking the spread of diseases, designing therapy and following the emergence and popularity of new ideas and technologies, and it is pursued in fields from psychology, sociology and political science to epidemiology, education and management.",
+      "wikipedia": {
+        "title": "Group dynamics",
+        "url": "https://en.wikipedia.org/wiki/Group_dynamics",
+        "description": "System of behaviors within or between social groups",
+        "extract": "Group dynamics is a system of behaviors and psychological processes occurring within a social group (intragroup dynamics), or between social groups (intergroup dynamics). The study of group dynamics can be useful in understanding decision-making behavior, tracking the spread of diseases in society, creating effective therapy techniques, and following the emergence and popularity of new ideas and technologies. These applications of the field are studied in psychology, sociology, anthropology, political science, epidemiology, education, social work, leadership studies, business and managerial studies, as well as communication studies.",
+        "revisionId": 1388316490,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Group_Dynamics",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Group_dynamics"
+      },
+      "diagram": null,
+      "people": [
+        "Kurt Lewin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 256
+      }
+    },
     "concept-hebbian-learning": {
       "conceptId": "concept-hebbian-learning",
       "summary": "Hebbian theory is a neuropsychological theory that synaptic efficacy increases when a presynaptic cell repeatedly and persistently stimulates a postsynaptic cell. It attempts to explain synaptic plasticity, the adaptation of neurons during learning. Donald Hebb introduced it in his 1949 book The Organization of Behavior; it is also called Hebb's rule, Hebb's postulate and cell assembly theory.",
@@ -2519,6 +2878,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 89
+      }
+    },
+    "concept-herd-behavior": {
+      "conceptId": "concept-herd-behavior",
+      "summary": "Herd behaviour is the behaviour of individuals in a group acting collectively without centralised direction. The term describes animals in herds, packs, flocks and schools, and human herd behaviour may appear in voting, demonstrations, riots, strikes, sporting events, religious gatherings, everyday decisions, judgement and opinion-forming.",
+      "wikipedia": {
+        "title": "Herd behavior",
+        "url": "https://en.wikipedia.org/wiki/Herd_behavior",
+        "description": "Behavior of groups without centralized direction",
+        "extract": "Herd behavior is the behavior of individuals in a group acting collectively without centralized direction. The term refers to behavior in animals in herds, packs, bird flocks, fish schools, etc. Voting, demonstrations, riots, general strikes, sporting events, religious gatherings, everyday decision-making, judgement, and opinion-forming may include human herd behavior.",
+        "revisionId": 1390053140,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 276
       }
     },
     "concept-heterarchy": {
@@ -2951,6 +3331,30 @@
         "row": 138
       }
     },
+    "concept-institutions": {
+      "conceptId": "concept-institutions",
+      "summary": "An institution is a humanly devised structure of rules and norms that shapes and constrains social behaviour, with some persistence and continuity; laws, rules, social conventions and norms are all examples, varying in formality. Institutions embody much of a society's knowledge of how to do things and are a principal object of study in political science, anthropology, economics and sociology. Broad primary institutions, such as the family or money, encompass sets of related institutions.",
+      "wikipedia": {
+        "title": "Institution",
+        "url": "https://en.wikipedia.org/wiki/Institution",
+        "description": "Structure or mechanism of social order",
+        "extract": "An institution is a humanly devised structure of rules and norms that shape and constrain social behavior. All definitions of institutions generally entail that there is a level of persistence and continuity. Laws, rules, social conventions and norms are all examples of institutions. Institutions vary in their level of formality and informality. Institutions embody a great deal of knowledge of how to do things in society and have been described as the social science equivalent of theories in the natural sciences.\nInstitutions are a principal object of study in social sciences such as political science, anthropology, economics, and sociology (the latter described by Émile Durkheim as the \"science of institutions, their genesis and their functioning\"). Primary or meta-institutions are institutions such as the family or money that are broad enough to encompass sets of related institutions. Institutions are also a central concern for law, the formal mechanism for political rule-making and enforcement. Historians study and document the founding, growth, decay and development of institutions as part of political, economic and cultural history.",
+        "revisionId": 1383239336,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "Douglass North",
+        "Elinor Ostrom"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 265
+      }
+    },
     "concept-interdependent-networks": {
       "conceptId": "concept-interdependent-networks",
       "summary": "The study of interdependent networks is a subfield of network science concerned with phenomena caused by interactions between networks, particularly dependency: nodes in one network require support from nodes in another.",
@@ -3257,6 +3661,36 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 189
+      }
+    },
+    "concept-language-evolution": {
+      "conceptId": "concept-language-evolution",
+      "summary": "Evolutionary linguistics is a sociobiological approach to language that studies languages as products of nature, interested in their biological origin and development. It is closely linked with evolutionary anthropology, cognitive linguistics and biolinguistics. A main challenge is the lack of empirical data, since early human language left no archaeological traces; computational biological modelling and research with artificial languages have been used to fill the gaps.",
+      "wikipedia": {
+        "title": "Evolutionary linguistics",
+        "url": "https://en.wikipedia.org/wiki/Evolutionary_linguistics",
+        "description": "Sociobiological approaches to linguistics",
+        "extract": "Evolutionary linguistics or Darwinian linguistics is a sociobiological approach to the study of language. Evolutionary linguists consider linguistics as a subfield of sociobiology and evolutionary psychology. The approach is also closely linked with evolutionary anthropology, cognitive linguistics and biolinguistics. Studying languages as the products of nature, it is interested in the biological origin and development of language. Evolutionary linguistics is contrasted with humanistic approaches, especially structural linguistics.\nA main challenge in this research is the lack of empirical data: there are no archaeological traces of early human language. Computational biological modelling and clinical research with artificial languages have been employed to fill in gaps of knowledge. Although biology is understood to shape the brain, which processes language, there is no clear link between biology and specific human language structures or linguistic universals.\nFor lack of a breakthrough in the field, there have been numerous debates about what kind of natural phenomenon language might be. Some researchers focus on the innate aspects of language. It is suggested that grammar has emerged adaptationally from the human genome, bringing about a language instinct; or that it depends on a single mutation which has caused a language organ to appear in the human brain. This is hypothesized to result in a crystalline grammatical structure underlying all human languages. Others suggest language is not crystallized, but fluid and ever-changing. Others, yet, liken languages to living organisms. Languages are considered analogous to a parasite or populations of mind-viruses. There is so far little scientific evidence for any of these claims, and some of them have been labelled as pseudoscience.",
+        "revisionId": 1388290428,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Language_Evolution",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Evolutionary_linguistics"
+      },
+      "diagram": null,
+      "people": [
+        "Steven Pinker",
+        "Paul Bloom",
+        "Luc Steels"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 262
       }
     },
     "concept-large-scale-simulation": {
@@ -3647,6 +4081,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 158
+      }
+    },
+    "concept-meme-dynamics": {
+      "conceptId": "concept-meme-dynamics",
+      "summary": "Memetics is the study of memes — ideas, behaviours, beliefs and expressions that spread from person to person through imitation — as units of culture. Richard Dawkins coined the term \"meme\" in The Selfish Gene in 1976: all evolutionary processes depend on information being copied, varied and selected, and Dawkins proposed that, just as the gene is the replicator in biological evolution, the meme is a second replicator driving cultural evolution.",
+      "wikipedia": {
+        "title": "Memetics",
+        "url": "https://en.wikipedia.org/wiki/Memetics",
+        "description": "Study of self-replicating units of culture",
+        "extract": "Memetics, or the study of memes, is an emerging discipline in cultural evolution, based on the idea that culture can be reduced to the study of cultural units, called memes: ideas, behaviors, beliefs, and expressions that spread from person to person in a culture through imitation. The term \"meme\" was coined by biologist Richard Dawkins in his 1976 book The Selfish Gene, to illustrate the principle that he later called \"Universal Darwinism\". All evolutionary processes depend on information being copied, varied, and selected, a process also known as variation with selective retention. The conveyor of the information being copied is known as the replicator, with the gene functioning as the replicator in biological evolution. Dawkins proposed that the same process drives cultural evolution, and he called this second replicator the \"meme\", citing examples such as musical tunes, catchphrases, fashions, and technologies. Like genes, memes are selfish replicators and have causal efficacy; in other words, their properties influence their chances of being copied and passed on. Some succeed because they are valuable or useful to their human hosts while others are more like viruses.\nJust as genes can work together to form co-adapted gene complexes, so form groups of memes acting together co-adapted meme complexes or memeplexes. Memeplexes include (among many other things) languages, traditions, scientific theories, financial institutions, and religions. Dawkins famously referred to religions as \"viruses of the mind\".\nAmong proponents of memetics are psychologist Susan Blackmore, author of The Meme Machine, who argues that when our ancestors began imitating behaviours, they let loose a second replicator and co-evolved to become the \"meme machines\" that copy, vary, and select memes in culture. Philosopher Daniel Dennett develops memetics extensively, notably in his books Darwin's Dangerous Idea, and From Bacteria to Bach and Back. He describes the units of memes as \"the smallest elements that replicate themselves with reliability and fecundity\", and claims that \"Human consciousness is itself a huge complex of memes.\" In The Beginning of Infinity, the physicist David Deutsch contrasts static societies that depend on anti-rational memes, which suppress innovation and creativity, with dynamic societies based on rational memes that encourage enlightenment values, scientific curiosity, and progress.\nCriticisms of memetics include claims that memes do not exist, that the analogy with genes is false, that the units cannot be specified, that culture does not evolve through imitation, and that the sources of variation are intelligently designed rather than random. Critics of memetics include biologist Stephen Jay Gould who calls memetics a \"meaningless metaphor\". Philosopher Dan Sperber argues against memetics as a viable approach to cultural evolution because cultural items are not directly copied or imitated but are reproduced. Anthropologist Robert Boyd and biologist Peter Richerson work within the alternative, and more mainstream, field of cultural evolution theory and gene-culture coevolution. Dual inheritance theory has much in common with memetics but rejects the idea that memes are replicators. From this perspective, memetics is seen as just one of several approaches to cultural evolution and one that is generally considered less useful than the alternatives of gene-culture coevolution or dual inheritance theory. The main difference is that dual inheritance theory ultimately depends on biological advantage to genes, whereas memetics treats memes as a second replicator in its own right. Memetics also extends to the analysis of Internet culture, including Internet memes.",
+        "revisionId": 1389989310,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Meme_Dynamics",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Memetics"
+      },
+      "diagram": null,
+      "people": [
+        "Richard Dawkins"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 261
       }
     },
     "concept-metabolic-control-analysis": {
@@ -4256,6 +4718,35 @@
         "row": 46
       }
     },
+    "concept-norm-formation": {
+      "conceptId": "concept-norm-formation",
+      "summary": "A social norm is a standard of acceptable behaviour shared by a group. Norms can be informal understandings governing members of a society or be codified into rules and laws, and they are powerful drivers of changes in human behaviour; institutions are made up of multiple norms. Because they are shared beliefs about behaviour, norms differ from privately held ideas, attitudes and values, and they depend on context, social group and historical circumstances.",
+      "wikipedia": {
+        "title": "Social norm",
+        "url": "https://en.wikipedia.org/wiki/Social_norm",
+        "description": "Informal understanding of acceptable conduct",
+        "extract": "A social norm or norm is a shared standard of acceptable behavior by a group. Social norms can both be informal understandings that govern the behavior of members of a society, as well as be codified into rules and laws. Social normative influences or social norms, are deemed to be powerful drivers of human behavioural changes and well organized and incorporated by major theories which explain human behaviour. Institutions are composed of multiple norms. Norms are shared social beliefs about behavior; thus, they are distinct from \"ideas\", \"attitudes\", and \"values\", which can be held privately, and which do not necessarily concern behavior. Norms are contingent on context, social group, and historical circumstances.\nScholars distinguish between regulative norms (which constrain behavior), constitutive norms (which shape interests), and prescriptive norms (which prescribe what actors ought to do). The effects of norms can be determined by a logic of appropriateness and logic of consequences; the former entails that actors follow norms because it is socially appropriate, and the latter entails that actors follow norms because of cost-benefit calculations. Others see social norms emerging as part of an evolutionarily stable strategy, where they stabilize through third-party punishment.\nNorms can have strong effects on human behavior and can promote social control across many cultures. Those who do not conform with social norms are considered \"deviants.\" The life cycle of a norm occurs in three stages: (1) Norm emergence – norm entrepreneurs seek to persuade others of the desirability and appropriateness of certain behaviors; (2) Norm cascade – when a norm obtains broad acceptance; and (3) Norm internalization – when a norm acquires a \"taken-for-granted\" quality. Norms are robust to various degrees: some norms are often violated whereas other norms are so deeply internalized that violations are infrequent. Evidence for the existence of norms can be detected in the patterns of behavior within and across social groups, as well as their articulation in group discourse.\nMany disciplines study norms, including sociologists, psychologists, political scientists, and economists. Within and across these disciplines, academics study several types of norms, including political norms and gender norms.",
+        "revisionId": 1389600879,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Norm_Formation",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Social_norm"
+      },
+      "diagram": null,
+      "people": [
+        "Robert Axelrod",
+        "Cristina Bicchieri"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 263
+      }
+    },
     "concept-observability": {
       "conceptId": "concept-observability",
       "summary": "Observability measures how well the internal states of a system can be inferred from its external outputs. In control theory, observability and controllability of linear systems are mathematical duals. The concept was introduced by Rudolf E. Kálmán for linear dynamic systems; a system built to estimate another system's state from its outputs, such as a Kalman filter, is called a state observer.",
@@ -4300,6 +4791,60 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 37
+      }
+    },
+    "concept-organizational-complexity": {
+      "conceptId": "concept-organizational-complexity",
+      "summary": "Complexity theory and organisations applies the study of complex systems to strategic management and organisational studies. Drawing on natural-science research into uncertainty and non-linearity, it emphasises interactions and the feedback loops that constantly change systems, which are unpredictable yet constrained by order-generating rules. It is used to understand how organisations adapt to their environments and cope with uncertainty, treating them as dynamic networks of interactions.",
+      "wikipedia": {
+        "title": "Complexity theory and organizations",
+        "url": "https://en.wikipedia.org/wiki/Complexity_theory_and_organizations",
+        "description": "Application of complexity theory to strategy",
+        "extract": "Complexity theory and organizations, also called complexity strategy or complex adaptive organizations, is the use of the study of complexity systems in the field of strategic management and organizational studies. It draws from research in the natural sciences that examines uncertainty and non-linearity. Complexity theory emphasizes interactions and the accompanying feedback loops that constantly change systems. While it proposes that systems are unpredictable, they are also constrained by order-generating rules.\nComplexity theory has been used in the fields of strategic management and organizational studies. Application areas include understanding how organizations or firms adapt to their environments and how they cope with conditions of uncertainty. Organizations have complex structures in that they are dynamic networks of interactions, and their relationships are not aggregations of the individual static entities. They are adaptive; in that, the individual and collective behavior mutate and self-organize corresponding to a change-initiating micro-event or collection of events.",
+        "revisionId": 1390939865,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Organizational_Complexity",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Complexity_theory_and_organizations"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "Ralph Stacey"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 264
+      }
+    },
+    "concept-organizational-networks": {
+      "conceptId": "concept-organizational-networks",
+      "summary": "Organisational network analysis is a method for studying communication and socio-technical networks within a formal organisation. It builds statistical and graphical models of an organisation's people, tasks, groups, knowledge and resources, and is based on social network theory, more specifically on dynamic network analysis.",
+      "wikipedia": {
+        "title": "Organizational network analysis",
+        "url": "https://en.wikipedia.org/wiki/Organizational_network_analysis",
+        "description": null,
+        "extract": "Organizational network analysis (ONA) is a method for studying communication and socio-technical networks within a formal organization. This technique creates statistical and graphical models of the people, tasks, groups, knowledge and resources of organizational systems. It is based on social network theory and more specifically, dynamic network analysis.",
+        "revisionId": 1377995819,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Organizational_Networks",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Organizational_network_analysis"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 267
       }
     },
     "concept-oscillator-networks": {
@@ -4571,6 +5116,29 @@
         "row": 150
       }
     },
+    "concept-preference-falsification": {
+      "conceptId": "concept-preference-falsification",
+      "summary": "Preference falsification is misrepresenting one's preference under perceived public pressure — publicly expressing a preference that differs from the one held privately, as people often do compared with what they would say under credible anonymity. The economist and political scientist Timur Kuran coined the term in 1987, arguing that widely disliked policies may appear popular when controversial issues induce preference falsification.",
+      "wikipedia": {
+        "title": "Preference falsification",
+        "url": "https://en.wikipedia.org/wiki/Preference_falsification",
+        "description": "Stating a preference not truly held",
+        "extract": "Preference falsification is the act of misrepresenting a preference under perceived public pressure. It involves publicly expressing a preference that differs from one's underlying privately held preference (or simply, a public preference at odds with one's private preference). People frequently convey to each other preferences that differ from what they would communicate privately under credible cover of anonymity (such as in opinion surveys to researchers or pollsters). Techniques such as list experiments can be used to uncover preference falsification.\nThe term was coined by economist and political scientist Timur Kuran in a 1987 article, \"Chameleon voters and public choice.\" In the article, Kuran argued that widely disliked policies may appear popular when controversial issues induce preference falsification. The distribution of public preferences, which Kuran defines as public opinion, may differ greatly from private opinion, which is the distribution of private preferences known only to individuals themselves.\nKuran developed the implications in a 1995 book, Private Truths, Public Lies: The Social Consequences of Preference Falsification. He argues that preference falsification is not only ubiquitous but has major social and political consequences. He provides a theory of how preference falsification shapes collective illusions, sustains social stability, distorts human knowledge, and conceals political possibilities. Collective illusion is an occurrence when most people in a group go along with an idea or a preference that they don't agree with, because they incorrectly believe that most people in the group agree with it.",
+        "revisionId": 1388286183,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Timur Kuran"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 277
+      }
+    },
     "concept-probabilistic-automata": {
       "conceptId": "concept-probabilistic-automata",
       "summary": "A probabilistic automaton generalises the nondeterministic finite automaton by attaching a probability to each transition, so its transition function becomes a transition matrix; it thereby also generalises Markov chains. The languages it recognises are called stochastic languages and include the regular languages. The concept was introduced by Michael O. Rabin in 1963.",
@@ -4625,6 +5193,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 209
+      }
+    },
+    "concept-protests": {
+      "conceptId": "concept-protests",
+      "summary": "A protest, or demonstration, is a public act of objection, disapproval or dissent. Protests can be seen as acts of cooperation in which many people attend and share the potential costs and risks of doing so, and they range from individual statements to mass demonstrations. Protesters may aim to influence public opinion or government policy, or take direct action to bring about changes themselves; systematic, peaceful campaigns using pressure as well as persuasion are better described as civil resistance.",
+      "wikipedia": {
+        "title": "Protest",
+        "url": "https://en.wikipedia.org/wiki/Protest",
+        "description": "Public act against political advantage",
+        "extract": "A protest (also called a demonstration, remonstration, or remonstrance) is a public act of objection, disapproval or dissent against political advantage. Protests can be thought of as acts of cooperation in which numerous people cooperate by attending, and share the potential costs and risks of doing so. Protests can take many different forms, from individual statements to mass political demonstrations. Protesters may organize a protest as a way of publicly making their opinions heard in an attempt to influence public opinion or government policy, or they may undertake direct action in an attempt to enact desired changes themselves. When protests are part of a systematic and peaceful nonviolent campaign to achieve a particular objective, and involve the use of pressure as well as persuasion, they go beyond mere protest and may be better described as civil resistance or nonviolent resistance.\nVarious forms of self-expression and protest are sometimes restricted by governmental policy (such as the requirement of protest permits), economic circumstances, religious orthodoxy, social structures, or media monopoly. One state reaction to protests is the use of riot police. Observers have noted an increased militarization of protest policing in many countries, with police deploying armored vehicles and snipers against protesters. When such restrictions occur, protests may assume the form of open civil disobedience, more subtle forms of resistance against the restrictions, or may spill over into other areas such as culture and emigration.\nA protest itself may at times be the subject of a counter-protest. In such cases, counter-protesters demonstrate their support for the person, policy, action, etc. that is the subject of the original protest. Protesters and counter-protesters can sometimes violently clash. One study found that nonviolent activism during the civil rights movement in the United States tended to produce favorable media coverage and changes in public opinion focusing on the issues organizers were raising, but violent protests tended to generate unfavorable media coverage that generated public desire to restore law and order.",
+        "revisionId": 1389435199,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Protests",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Protest"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 254
       }
     },
     "concept-punctuated-equilibrium": {
@@ -5181,6 +5775,29 @@
         "row": 91
       }
     },
+    "concept-small-world-experiment": {
+      "conceptId": "concept-small-world-experiment",
+      "summary": "The small-world experiment comprised several experiments by Stanley Milgram and other researchers measuring the average path length of social networks of people in the United States. They suggested that human society is a small-world network with short path lengths, and are often associated with the phrase \"six degrees of separation\", although Milgram himself did not use it.",
+      "wikipedia": {
+        "title": "Small-world experiment",
+        "url": "https://en.wikipedia.org/wiki/Small-world_experiment",
+        "description": "Experiments examining the average path length for social networks",
+        "extract": "The small-world experiment comprised several experiments conducted by Stanley Milgram and other researchers examining the average path length for social networks of people in the United States. The research was groundbreaking in that it suggested that human society is a small-world-type network characterized by short path-lengths. The experiments are often associated with the phrase \"six degrees of separation\", although Milgram did not use this term himself.",
+        "revisionId": 1390285953,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Stanley Milgram"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 274
+      }
+    },
     "concept-small-world-networks": {
       "conceptId": "concept-small-world-networks",
       "summary": "A small-world network combines high clustering with short distances. In a social network, high clustering means two friends of a person are likely to be friends themselves, while short distances mean that a short chain of acquaintances connects any two people — the six degrees of separation effect. Formally, the typical distance between two random nodes grows only with the logarithm of the number of nodes.",
@@ -5232,6 +5849,171 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 134
+      }
+    },
+    "concept-social-capital": {
+      "conceptId": "concept-social-capital",
+      "summary": "Social capital is a concept in sociology and economics for the networks of relationships that help individuals and groups achieve their goals. It involves the effective functioning of social groups through interpersonal relationships, a shared sense of identity and understanding, shared norms and values, trust, cooperation and reciprocity, and it has been used to explain business performance, strategic alliances and the production of public goods by communities.",
+      "wikipedia": {
+        "title": "Social capital",
+        "url": "https://en.wikipedia.org/wiki/Social_capital",
+        "description": "Networks of relationships among people who live and work in a particular society",
+        "extract": "Social capital is a concept used in sociology and economics to define networks of relationships which are productive towards advancing the goals of individuals and groups. It involves the effective functioning of social groups through interpersonal relationships, a shared sense of identity, a shared understanding, shared norms, shared values, trust, cooperation, and reciprocity.\nSome have described social capital as the foundation of career networking and as an explanation for enhanced managerial performance, improved performance and growth of entrepreneurial firms, and the value derived from strategic alliances, such as supply chain relationships. It also contributes to the evolution of communities that work towards a common purpose, including the production of public goods.",
+        "revisionId": 1389587393,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Pierre Bourdieu",
+        "James Coleman",
+        "Robert Putnam"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 271
+      }
+    },
+    "concept-social-contagion": {
+      "conceptId": "concept-social-contagion",
+      "summary": "Social contagion is the spontaneous spread of knowledge, behaviour, emotions or conditions through a group or network. Social scientists have discussed it since the late 19th century, with varying definitions; it is generally distinguished from collective behaviour resulting from deliberate attempts at social influence. Its two broad divisions are behavioural and emotional contagion, and its study has intensified in the 21st century, notably in network science.",
+      "wikipedia": {
+        "title": "Social contagion",
+        "url": "https://en.wikipedia.org/wiki/Social_contagion",
+        "description": "Spontaneous spread of knowledge, behavior or emotions among a group",
+        "extract": "Social contagion involves knowledge, behaviour, emotions, or conditions spreading spontaneously through a group or network. The phenomenon has been discussed by social scientists since the late 19th century, although much work on the subject was based on unclear or even contradictory conceptions of what social contagion is, so exact definitions vary. Some scholars include the unplanned spread of ideas through a population as social contagion, though others prefer to class that as memetics. Generally social contagion is understood to be separate from the collective behaviour which results from a direct attempt to exert social influence.\nTwo broad divisions of social contagion are behavioural contagion and emotional contagion. The study of social contagion has intensified in the 21st century. Much recent work involves academics from social psychology, sociology, and network science investigating online social networks. Studies in the 20th century typically focused on negative effects such as violent mob behaviour, whereas those of the 21st century, while sometimes looking at harmful effects, have often focused on relatively neutral or positive effects like the tendency for people to take action on climate change once a sufficient number of their neighbours do. Throughout history all social contagions have had a single thing in common: the people who follow them genuinely believe their group is only doing positive effects, and cannot rationalize negative effects from within their group.",
+        "revisionId": 1389586518,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Nicholas Christakis",
+        "James Fowler",
+        "Gustave Le Bon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 283
+      }
+    },
+    "concept-social-influence": {
+      "conceptId": "concept-social-influence",
+      "summary": "Social influence comprises the ways individuals adjust their behaviour to meet the demands of a social environment. It takes many forms, including conformity, socialisation, peer pressure, obedience, leadership, persuasion, sales and marketing. It usually follows a specific action, command or request, but people also change their attitudes and behaviour in response to what they think others might do or think. In 1958 the psychologist Herbert Kelman identified three broad varieties of social influence.",
+      "wikipedia": {
+        "title": "Social influence",
+        "url": "https://en.wikipedia.org/wiki/Social_influence",
+        "description": "Alteration of attitudes and behaviors based on outside influences",
+        "extract": "Social influence comprises the ways in which individuals adjust their behavior to meet the demands of a social environment. It takes many forms and can be seen in conformity, socialization, peer pressure, obedience, leadership, persuasion, sales, and marketing. Typically social influence results from a specific action, command, or request, but people also alter their attitudes and behaviors in response to what they perceive others might do or think. In 1958, Harvard psychologist Herbert Kelman identified three broad varieties of social influence.\nMorton Deutsch and Harold Gerard described two psychological needs that lead humans to conform to the expectations of others. These include our need to be right (informational social influence) and our need to be liked (normative social influence). Informational influence (or social proof) is an influence to accept information from another as evidence about reality. Informational influence comes into play when people are uncertain, either from stimuli being intrinsically ambiguous or because of social disagreement. Normative influence is an influence to conform to the positive expectations of others. In terms of Kelman's typology, normative influence leads to public compliance and identification, whereas informational influence leads to private acceptance and internalization. Beyond these classic forms of social influence, University of Kansas psychologist Christian S Crandall emphasize that imitation, conformity, and social norms form the deeper foundation of how influence works. Humans are biologically prepared to pay attention to others and learn from them, and this shared expectation of what behaviors are appropriate (social norms), shapes nearly all group behavior.\nKonya (2026) examines how people influence one another when making decisions under uncertainty; their decisions depend on whether they can communicate or not.In this study, the majority is the side chosen by more people; the minority refers to those who are on the less populated side. When communication is prohibited, two-thirds of the population in the study, after changing their minds, follow the majority. When communication is allowed, they mostly choose the minority, but they are less confident and have greater difficulty deciding. This study suggests that social influence does not always result in conformity or agreement. Some groups reached highly uniform decisions, while others remained divided. Social influence is not simply about following the majority; communication can lead individuals to change their opinions and reconsider their original decisions. Normative and informational influence do not always explain why individuals follow the majority or the minority in an anonymous crowd. Social influence involves more than following the majority; their decisions are also based on their level of confidence in an individual and the ability to communicate with each other.\nResearch by Lorentz et al. (2011), in an experiment involving 144 participants, they found that when people know information about other participants, they tend to adjust their information to make it similar to the others. Sometimes, people may follow the majority even when they are aware that different decisions may lead to better results. This study suggests that when in a room people know each other’s answers, although choosing their own answer, they tend to adjust their answers to be similar to each other when asked again. During this experience they also found that even though their answer were close to each other, the accuracy of the group did not improve.\nFrey and van de Rijt, in “Social Influence Undermines the Wisdom of the Crowd in Sequential Decision Making,” go beyond conformity. In this research, they found earlier decisions can influence the choice of people who make decisions later. This study shows that when people make decisions one after another, previous mistakes can influence the upcoming decision. This could lead the majority to choose the wrong decision, especially when the question is difficult to answer.",
+        "revisionId": 1390587916,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Social_Influence",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Social_influence"
+      },
+      "diagram": null,
+      "people": [
+        "Muzafer Sherif",
+        "Solomon Asch",
+        "Herbert Kelman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 252
+      }
+    },
+    "concept-social-media-analytics": {
+      "conceptId": "concept-social-media-analytics",
+      "summary": "Social media analytics, or social media monitoring, is the gathering and analysis of data from social networks such as Facebook, Instagram, LinkedIn or Twitter. Part of it, social listening, is commonly used by marketers to track online conversations about products and companies. One author defined it as extracting valuable hidden insights from large amounts of semi-structured and unstructured social media data to support informed decisions.",
+      "wikipedia": {
+        "title": "Social media analytics",
+        "url": "https://en.wikipedia.org/wiki/Social_media_analytics",
+        "description": "Process of gathering and analyzing data from social media networks",
+        "extract": "Social media analytics or social media monitoring is the process of gathering and analyzing data from social networks such as Facebook, Instagram, LinkedIn, or Twitter. A part of social media analytics is called social media monitoring or social listening. It is commonly used by marketers to track online conversations about products and companies. One author defined it as \"the art and science of extracting valuable hidden insights from vast amounts of semi-structured and unstructured social media data to enable informed and insightful decision-making.\"",
+        "revisionId": 1391483241,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Social_Media_Analytics",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Social_media_analytics"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 258
+      }
+    },
+    "concept-social-movements": {
+      "conceptId": "concept-social-movements",
+      "summary": "A social movement is a loosely organised effort by a large number of people to achieve a particular goal, typically social or political — to carry out a social change, or to resist or undo one. It is a type of group action that may involve individuals, organisations or both, and has been described as a way of bringing about social change from below within nations; some movements, however, aim to maintain or amplify existing power relationships.",
+      "wikipedia": {
+        "title": "Social movement",
+        "url": "https://en.wikipedia.org/wiki/Social_movement",
+        "description": "Group sharing social or political objectives",
+        "extract": "A social movement or popular movement is a loosely organized effort by a large number of people to achieve a particular goal, typically a social or political one. This may be to carry out a social change, or to resist or undo one. It is a type of group action and may involve individuals, organisations, or both. Social movements have been described as \"organizational structures and strategies that may empower oppressed populations to mount effective challenges and resist the more powerful and advantaged elites\". They represent a method of social change from the bottom within nations. On the other hand, some social movements do not aim to make society more egalitarian, but to maintain or amplify existing power relationships. For example, scholars have described fascism as a social movement.\nPolitical science and sociology have developed a variety of theories and empirical research on social movements. For example, some research in political science highlights the relation between popular movements and the formation of new political parties as well as discussing the function of social movements in relation to agenda setting and influence on politics. Sociologists distinguish between several types of social movement examining things such as scope, type of change, method of work, range, and time frame.\nSome scholars have argued that modern Western social movements became possible through education (the wider dissemination of literature) and increased mobility of labor due to the industrialization and urbanization of 19th-century societies. It is sometimes argued that the freedom of expression, education and relative economic independence prevalent in the modern Western culture are responsible for the unprecedented number and scope of various contemporary social movements. Many of the social movements of the last hundred years grew up, like the Mau Mau in Kenya, to oppose Western colonialism. Social movements have been and continue to be closely connected with democratic political systems. Occasionally, social movements have been involved in democratizing nations, but more often they have flourished after democratization. Over the past 200 years, they have become part of a popular and global expression of dissent.\nModern movements often use technology and the internet to mobilize people globally. Adapting to communication trends is a common theme among successful movements. Research is beginning to explore how advocacy organisations linked to social movements in the U.S. and Canada use social media to facilitate civic engagement and collective action.",
+        "revisionId": 1391495422,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Social_Movements",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Social_movement"
+      },
+      "diagram": null,
+      "people": [
+        "Lorenz von Stein",
+        "Charles Tilly"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 255
+      }
+    },
+    "concept-social-network-analysis": {
+      "conceptId": "concept-social-network-analysis",
+      "summary": "Social network analysis investigates social structures with networks and graph theory, describing them as nodes — individual actors, people or things — and the ties or links, relationships or interactions, that connect them. Examples include social media, friendship and acquaintance networks, business and collaboration networks, kinship and disease transmission. Such networks are often drawn as sociograms, with nodes as points and ties as lines.",
+      "wikipedia": {
+        "title": "Social network analysis",
+        "url": "https://en.wikipedia.org/wiki/Social_network_analysis",
+        "description": "Analysis of social structures using network and graph theory",
+        "extract": "Social network analysis (SNA) is the process of investigating social structures through the use of networks and graph theory. It characterizes networked structures in terms of nodes (individual actors, people, or things within the network) and the ties, edges, or links (relationships or interactions) that connect them. Examples of social structures commonly visualized through social network analysis include social media networks, meme proliferation, information circulation, friendship and acquaintance networks, business networks, knowledge networks, difficult working relationships, collaboration graphs, kinship, disease transmission, and sexual relationships. These networks are often visualized through sociograms in which nodes are represented as points and ties are represented as lines. These visualizations provide a means of qualitatively assessing networks by varying the visual representation of their nodes and edges to reflect attributes of interest.\nSocial network analysis has emerged as a key technique in modern sociology. It has also gained significant popularity in the following: anthropology, biology, demography, communication studies, economics, geography, agriculture, history, information science, organizational studies, physics, political science, public health, social psychology, development studies, sociolinguistics, and computer science, education and distance education research, and is now commonly available as a consumer tool (see the list of SNA software).",
+        "revisionId": 1390526187,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Social_Network_Analysis",
+        "originalStatus": "unchecked",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Social_network_analysis"
+      },
+      "diagram": "network",
+      "people": [
+        "Jacob Moreno",
+        "J. A. Barnes",
+        "Harrison White"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 250
       }
     },
     "concept-social-simulations": {
@@ -5934,6 +6716,55 @@
         "row": 193
       }
     },
+    "concept-tipping-points-sociology": {
+      "conceptId": "concept-tipping-points-sociology",
+      "summary": "In sociology, a tipping point is the moment when a group — or many of its members — rapidly and dramatically changes its behaviour by widely adopting a previously rare practice.",
+      "wikipedia": {
+        "title": "Tipping point (sociology)",
+        "url": "https://en.wikipedia.org/wiki/Tipping_point_(sociology)",
+        "description": "Point in time when a group rapidly and dramatically changes its behaviour",
+        "extract": "In sociology, a tipping point is a point in time when a group—or many group members—rapidly and dramatically changes its behavior by widely adopting a previously rare practice.",
+        "revisionId": 1385004360,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "tipping-point",
+      "people": [
+        "Morton Grodzins",
+        "Thomas Schelling",
+        "Mark Granovetter"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 275
+      }
+    },
+    "concept-tragedy-of-the-commons": {
+      "conceptId": "concept-tragedy-of-the-commons",
+      "summary": "The tragedy of the commons is the idea that when a resource is shared and using it benefits the individual at a cost to the community, it is rational for each individual to overuse it, even though this collectively depletes the resource for everyone. The concept has been widely discussed and criticised in economics, ecology and other sciences. The term is the title of a 1968 essay by Garrett Hardin, though versions of the idea go back to Aristotle.",
+      "wikipedia": {
+        "title": "Tragedy of the commons",
+        "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+        "description": "Overuse of a shared resource",
+        "extract": "The tragedy of the commons is the idea that when a resource is shared and can benefit the individual at a cost to the community, it is rational for the individual to overuse the resource, even though this collectively leads to the depletion of the resource for everyone. The concept has been widely discussed and criticized in economics, ecology, and other sciences.\nThe metaphorical term is the title of a 1968 essay by ecologist, microbiologist and ethno-nationalist Garrett Hardin. Versions of this concept extend back to classical antiquity, being discussed by Aristotle. The principal concern of Hardin's essay was overpopulation of the planet. To prevent the inevitable tragedy (he argued) it was necessary to reject the principle (supposedly enshrined in the Universal Declaration of Human Rights) according to which every family has a right to choose the number of its offspring, and to replace it by \"mutual coercion, mutually agreed upon\". On the same grounds, Hardin argued that rich countries should adopt lifeboat ethics ending aid to the poor and stopping migration from poor countries.\nSome scholars have argued that over-exploitation of the common resource is by no means inevitable, since the individuals concerned may be able to achieve mutual restraint by consensus. Others have contended that the metaphor of a common pasture is inapposite or inaccurate because its exemplar – unfettered access to common land – did not exist historically, the right to exploit common land being controlled by law. The work of Elinor Ostrom, who received the Nobel Prize in Economics, is seen by some economists as having refuted Hardin's claims. Hardin's views on over-population have been criticised as simplistic, eugenicist, and racist.",
+        "revisionId": 1389430309,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "William Forster Lloyd",
+        "Garrett Hardin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 269
+      }
+    },
     "concept-transfer-entropy": {
       "conceptId": "concept-transfer-entropy",
       "summary": "Transfer entropy is a non-parametric statistic that measures the directed, time-asymmetric transfer of information between two random processes. The transfer entropy from X to Y is the amount by which knowing the past of X reduces uncertainty about the future of Y, given Y's own past. It is defined with Shannon entropy and has been extended to other kinds of entropy.",
@@ -6147,6 +6978,29 @@
         "row": 188
       }
     },
+    "concept-voter-model": {
+      "conceptId": "concept-voter-model",
+      "summary": "The voter model is an interacting particle system in probability theory introduced by Richard A. Holley and Thomas M. Liggett in 1975. A voter sits at each node of a connected graph and holds one of two opinions, 0 or 1. At random times a randomly chosen voter adopts the opinion of one of its neighbours, chosen according to a given set of probabilities.",
+      "wikipedia": {
+        "title": "Voter model",
+        "url": "https://en.wikipedia.org/wiki/Voter_model",
+        "description": null,
+        "extract": "In the mathematical theory of probability, the voter model is an interacting particle system introduced by Richard A. Holley and Thomas M. Liggett in 1975.\nOne can imagine that there is a \"voter\" at each point on a connected graph, where the connections indicate that there is some form of interaction between a pair of voters (nodes). The opinions of any given voter on some issue changes at random times under the influence of opinions of his neighbours. A voter's opinion at any given time can take one of two values, labelled 0 and 1. At random times, a random individual is selected and that voter's opinion is changed according to a stochastic rule. Specifically, one of the chosen voter's neighbors is chosen according to a given set of probabilities and that neighbor’s opinion is transferred to the chosen voter.\nAn alternative interpretation is in terms of spatial conflict. Suppose two nations control the areas (sets of nodes) labelled 0 or 1. A flip from 0 to 1 at a given location indicates an invasion of that site by the other nation.\nNote that only one flip happens each time. Problems involving the voter model will often be recast in terms of the dual system of coalescing Markov chains. Frequently, these problems will then be reduced to others involving independent Markov chains.",
+        "revisionId": 1315116263,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Thomas Liggett"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 280
+      }
+    },
     "concept-watts-strogatz-model": {
       "conceptId": "concept-watts-strogatz-model",
       "summary": "The Watts–Strogatz model generates random graphs with small-world properties: short average path lengths together with high clustering. It was proposed by Duncan J. Watts and Steven Strogatz in Nature in 1998, and is also known as the beta model after the rewiring parameter β.",
@@ -6197,6 +7051,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 10
+      }
+    },
+    "concept-world-systems-theory": {
+      "conceptId": "concept-world-systems-theory",
+      "summary": "World-systems theory is a multidisciplinary approach to world history and social change that takes the world-system, rather than nation states, as the primary unit of social analysis. The world-system is the inter-regional and transnational division of labour that divides the world into core, semi-periphery and periphery countries: core countries have higher-skill, capital-intensive industries, while the rest have low-skill, labour-intensive industries and raw-material extraction, which reinforces the core's dominance.",
+      "wikipedia": {
+        "title": "World-systems theory",
+        "url": "https://en.wikipedia.org/wiki/World-systems_theory",
+        "description": "Approach emphasizing the world-system as the primary unit of social analysis",
+        "extract": "World-systems theory (also known as world-systems analysis or the world-systems perspective) is a multidisciplinary approach to world history and social change which emphasizes the world-system (and not nation states) as the primary (but not exclusive) unit of social analysis. World-systems theorists argue that their theory explains the rise and fall of states, income inequality, social unrest, and imperialism.\nThe \"world-system\" refers to the inter-regional and transnational division of labor, which divides the world into core countries, semi-periphery countries, and periphery countries. Core countries have higher-skill, capital-intensive industries, and the rest of the world has low-skill, labor-intensive industries and extraction of raw materials. This constantly reinforces the dominance of the core countries. This structure is unified by the division of labour. It is a world-economy rooted in a capitalist economy. For a time, certain countries have become the world hegemon; during the last few centuries, as the world-system has extended geographically and intensified economically, this status has passed from the Netherlands, to the United Kingdom and (most recently) to the United States.\nImmanuel Wallerstein is the main proponent of world systems theory. Components of the world-systems analysis are longue durée by Fernand Braudel, \"development of underdevelopment\" by Andre Gunder Frank, and the single-society assumption. Longue durée is the concept of the gradual change through the day-to-day activities by which social systems are continually reproduced. \"Development of underdevelopment\" describes the economic processes in the periphery as the opposite of the development in the core. Poorer countries are impoverished to enable a few countries to get richer. Lastly, the single-society assumption opposes the multiple-society assumption and includes looking at the world as a whole.",
+        "revisionId": 1389990261,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "Immanuel Wallerstein"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 282
       }
     }
   },
@@ -6691,6 +7568,20 @@
         "row": 141
       }
     },
+    "Bruno Latour": {
+      "name": "Bruno Latour",
+      "researcherId": "person-bruno-latour",
+      "wikipedia": {
+        "title": "Bruno Latour",
+        "url": "https://en.wikipedia.org/wiki/Bruno_Latour",
+        "description": "French philosopher, anthropologist and sociologist (1947–2022)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 311
+      }
+    },
     "Béla Bollobás": {
       "name": "Béla Bollobás",
       "researcherId": null,
@@ -6829,6 +7720,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 190
+      }
+    },
+    "Charles Tilly": {
+      "name": "Charles Tilly",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Charles Tilly",
+        "url": "https://en.wikipedia.org/wiki/Charles_Tilly",
+        "description": "American sociologist (1929–2008)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 282
       }
     },
     "Chris Argyris": {
@@ -7013,6 +7918,34 @@
         "row": 176
       }
     },
+    "Cristina Bicchieri": {
+      "name": "Cristina Bicchieri",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Cristina Bicchieri",
+        "url": "https://en.wikipedia.org/wiki/Cristina_Bicchieri",
+        "description": "Italian–American philosopher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 295
+      }
+    },
+    "César Hidalgo": {
+      "name": "César Hidalgo",
+      "researcherId": "person-cesar-hidalgo",
+      "wikipedia": {
+        "title": "César Hidalgo",
+        "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Hidalgo",
+        "description": "Chilean-Spanish-American physicist, author and entrepreneur"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 285
+      }
+    },
     "D'Arcy Thompson": {
       "name": "D'Arcy Thompson",
       "researcherId": "person-darcy-thompson",
@@ -7095,6 +8028,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 165
+      }
+    },
+    "David Lazer": {
+      "name": "David Lazer",
+      "researcherId": "person-david-lazer",
+      "wikipedia": {
+        "title": "David Lazer",
+        "url": "https://en.wikipedia.org/wiki/David_Lazer",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 284
       }
     },
     "David Ruelle": {
@@ -7181,6 +8128,20 @@
         "row": 116
       }
     },
+    "Douglass North": {
+      "name": "Douglass North",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Douglass North",
+        "url": "https://en.wikipedia.org/wiki/Douglass_North",
+        "description": "American economist and Nobel laureate (1920–2015)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 297
+      }
+    },
     "Duncan Watts": {
       "name": "Duncan Watts",
       "researcherId": "person-duncan-watts",
@@ -7263,6 +8224,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 163
+      }
+    },
+    "Eli Pariser": {
+      "name": "Eli Pariser",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Eli Pariser",
+        "url": "https://en.wikipedia.org/wiki/Eli_Pariser",
+        "description": "Author, activist, and entrepreneur"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 309
+      }
+    },
+    "Elinor Ostrom": {
+      "name": "Elinor Ostrom",
+      "researcherId": "person-elinor-ostrom",
+      "wikipedia": {
+        "title": "Elinor Ostrom",
+        "url": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
+        "description": "American political economist (1933–2012)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 298
       }
     },
     "Elliott Sober": {
@@ -7349,6 +8338,20 @@
         "row": 70
       }
     },
+    "Frank Bass": {
+      "name": "Frank Bass",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Frank Bass",
+        "url": "https://en.wikipedia.org/wiki/Frank_Bass",
+        "description": "American academic (1926–2006)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 306
+      }
+    },
     "Frank Harary": {
       "name": "Frank Harary",
       "researcherId": "person-frank-harary",
@@ -7431,6 +8434,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 150
+      }
+    },
+    "Gabriel Tarde": {
+      "name": "Gabriel Tarde",
+      "researcherId": "person-gabriel-tarde",
+      "wikipedia": {
+        "title": "Gabriel Tarde",
+        "url": "https://en.wikipedia.org/wiki/Gabriel_Tarde",
+        "description": "French sociologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 279
+      }
+    },
+    "Garrett Hardin": {
+      "name": "Garrett Hardin",
+      "researcherId": "person-garrett-hardin",
+      "wikipedia": {
+        "title": "Garrett Hardin",
+        "url": "https://en.wikipedia.org/wiki/Garrett_Hardin",
+        "description": "American ecologist (1915–2003)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 301
       }
     },
     "Geoffrey West": {
@@ -7601,6 +8632,20 @@
         "row": 110
       }
     },
+    "Gustave Le Bon": {
+      "name": "Gustave Le Bon",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Gustave Le Bon",
+        "url": "https://en.wikipedia.org/wiki/Gustave_Le_Bon",
+        "description": "French psychologist (1841–1931)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 280
+      }
+    },
     "H. Eugene Stanley": {
       "name": "H. Eugene Stanley",
       "researcherId": "person-h-eugene-stanley",
@@ -7655,6 +8700,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 196
+      }
+    },
+    "Harrison White": {
+      "name": "Harrison White",
+      "researcherId": "person-harrison-white",
+      "wikipedia": {
+        "title": "Harrison White",
+        "url": "https://en.wikipedia.org/wiki/Harrison_White",
+        "description": "American sociologist (1930–2024)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 274
       }
     },
     "Heinz von Foerster": {
@@ -7725,6 +8784,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 234
+      }
+    },
+    "Herbert Kelman": {
+      "name": "Herbert Kelman",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Herbert Kelman",
+        "url": "https://en.wikipedia.org/wiki/Herbert_Kelman",
+        "description": "American psychologist (1927–2022)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 278
       }
     },
     "Herbert Simon": {
@@ -7825,6 +8898,20 @@
         "row": 25
       }
     },
+    "Immanuel Wallerstein": {
+      "name": "Immanuel Wallerstein",
+      "researcherId": "person-immanuel-wallerstein",
+      "wikipedia": {
+        "title": "Immanuel Wallerstein",
+        "url": "https://en.wikipedia.org/wiki/Immanuel_Wallerstein",
+        "description": "American sociologist and economic historian (1930–2019)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 314
+      }
+    },
     "Ingo Rechenberg": {
       "name": "Ingo Rechenberg",
       "researcherId": "person-ingo-rechenberg",
@@ -7867,6 +8954,20 @@
         "row": 158
       }
     },
+    "J. A. Barnes": {
+      "name": "J. A. Barnes",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "John Arundel Barnes",
+        "url": "https://en.wikipedia.org/wiki/John_Arundel_Barnes",
+        "description": "Australian and British anthropologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 273
+      }
+    },
     "J. William Costerton": {
       "name": "J. William Costerton",
       "researcherId": null,
@@ -7893,6 +8994,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 255
+      }
+    },
+    "Jacob Moreno": {
+      "name": "Jacob Moreno",
+      "researcherId": "person-jacob-moreno",
+      "wikipedia": {
+        "title": "Jacob L. Moreno",
+        "url": "https://en.wikipedia.org/wiki/Jacob_L._Moreno",
+        "description": "Romanian-American psychiatrist (1889–1974)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 272
       }
     },
     "Jacob Ziv": {
@@ -7979,6 +9094,20 @@
         "row": 169
       }
     },
+    "James Coleman": {
+      "name": "James Coleman",
+      "researcherId": "person-james-coleman",
+      "wikipedia": {
+        "title": "James Samuel Coleman",
+        "url": "https://en.wikipedia.org/wiki/James_Samuel_Coleman",
+        "description": "American sociologist (1926–1995)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 304
+      }
+    },
     "James Collins": {
       "name": "James Collins",
       "researcherId": "person-james-collins",
@@ -8005,6 +9134,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 16
+      }
+    },
+    "James Fowler": {
+      "name": "James Fowler",
+      "researcherId": "person-james-fowler",
+      "wikipedia": {
+        "title": "James H. Fowler",
+        "url": "https://en.wikipedia.org/wiki/James_H._Fowler",
+        "description": "American social scientist (born 1970)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 316
       }
     },
     "James Grier Miller": {
@@ -8131,6 +9274,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 194
+      }
+    },
+    "John Law": {
+      "name": "John Law",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "John Law (sociologist)",
+        "url": "https://en.wikipedia.org/wiki/John_Law_(sociologist)",
+        "description": "British sociologist (born 1946)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 313
       }
     },
     "John Maynard Smith": {
@@ -8315,6 +9472,20 @@
         "row": 250
       }
     },
+    "Kurt Lewin": {
+      "name": "Kurt Lewin",
+      "researcherId": "person-kurt-lewin",
+      "wikipedia": {
+        "title": "Kurt Lewin",
+        "url": "https://en.wikipedia.org/wiki/Kurt_Lewin",
+        "description": "German-American psychologist (1890–1947)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 283
+      }
+    },
     "Kurt Wiesenfeld": {
       "name": "Kurt Wiesenfeld",
       "researcherId": "person-kurt-wiesenfeld",
@@ -8497,6 +9668,34 @@
         "row": 137
       }
     },
+    "Lorenz von Stein": {
+      "name": "Lorenz von Stein",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Lorenz von Stein",
+        "url": "https://en.wikipedia.org/wiki/Lorenz_von_Stein",
+        "description": "German legal scholar (1815–1890)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 281
+      }
+    },
+    "Luc Steels": {
+      "name": "Luc Steels",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Luc Steels",
+        "url": "https://en.wikipedia.org/wiki/Luc_Steels",
+        "description": "Belgian computer scientist and artist (born 1952)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 293
+      }
+    },
     "Ludwig Boltzmann": {
       "name": "Ludwig Boltzmann",
       "researcherId": "person-ludwig-boltzmann",
@@ -8525,6 +9724,20 @@
         "row": 43
       }
     },
+    "Luigi Luca Cavalli-Sforza": {
+      "name": "Luigi Luca Cavalli-Sforza",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Luigi Luca Cavalli-Sforza",
+        "url": "https://en.wikipedia.org/wiki/Luigi_Luca_Cavalli-Sforza",
+        "description": "Italian population geneticist (1922–2018)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 286
+      }
+    },
     "Lynn Margulis": {
       "name": "Lynn Margulis",
       "researcherId": "person-lynn-margulis",
@@ -8537,6 +9750,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 251
+      }
+    },
+    "Mancur Olson": {
+      "name": "Mancur Olson",
+      "researcherId": "person-mancur-olson",
+      "wikipedia": {
+        "title": "Mancur Olson",
+        "url": "https://en.wikipedia.org/wiki/Mancur_Olson",
+        "description": "American economist and political scientist (1932–1998)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 302
       }
     },
     "Manfred Eigen": {
@@ -8579,6 +9806,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 203
+      }
+    },
+    "Marcus Feldman": {
+      "name": "Marcus Feldman",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Marcus Feldman",
+        "url": "https://en.wikipedia.org/wiki/Marcus_Feldman",
+        "description": "Australian-American evolutionary biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 287
       }
     },
     "Margaret Mead": {
@@ -8777,6 +10018,20 @@
         "row": 180
       }
     },
+    "Michel Callon": {
+      "name": "Michel Callon",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Michel Callon",
+        "url": "https://en.wikipedia.org/wiki/Michel_Callon",
+        "description": "French sociologist and philosopher of science (1945–2025)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 312
+      }
+    },
     "Michel Hénon": {
       "name": "Michel Hénon",
       "researcherId": "person-michel-henon",
@@ -8789,6 +10044,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 105
+      }
+    },
+    "Michelle Girvan": {
+      "name": "Michelle Girvan",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Michelle Girvan",
+        "url": "https://en.wikipedia.org/wiki/Michelle_Girvan",
+        "description": "American physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 275
       }
     },
     "Mihajlo Mesarović": {
@@ -8819,6 +10088,20 @@
         "row": 85
       }
     },
+    "Morton Grodzins": {
+      "name": "Morton Grodzins",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Morton Grodzins",
+        "url": "https://en.wikipedia.org/wiki/Morton_Grodzins",
+        "description": "American political scientist (1917–1964)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 307
+      }
+    },
     "Murray Gell-Mann": {
       "name": "Murray Gell-Mann",
       "researcherId": "person-murray-gell-mann",
@@ -8833,6 +10116,20 @@
         "row": 14
       }
     },
+    "Muzafer Sherif": {
+      "name": "Muzafer Sherif",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Muzafer Sherif",
+        "url": "https://en.wikipedia.org/wiki/Muzafer_Sherif",
+        "description": "Turkish-American psychologist (1906–1988)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 276
+      }
+    },
     "Nelson Hairston": {
       "name": "Nelson Hairston",
       "researcherId": null,
@@ -8845,6 +10142,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 261
+      }
+    },
+    "Nicholas Christakis": {
+      "name": "Nicholas Christakis",
+      "researcherId": "person-nicholas-christakis",
+      "wikipedia": {
+        "title": "Nicholas Christakis",
+        "url": "https://en.wikipedia.org/wiki/Nicholas_Christakis",
+        "description": "American physician and sociologist (born 1962)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 315
       }
     },
     "Nicholas Metropolis": {
@@ -8973,6 +10284,20 @@
         "row": 135
       }
     },
+    "Paul Bloom": {
+      "name": "Paul Bloom",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Paul Bloom (psychologist)",
+        "url": "https://en.wikipedia.org/wiki/Paul_Bloom_(psychologist)",
+        "description": "Canadian-American psychologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 292
+      }
+    },
     "Paul Ehrenfest": {
       "name": "Paul Ehrenfest",
       "researcherId": null,
@@ -9057,6 +10382,20 @@
         "row": 39
       }
     },
+    "Peter Richerson": {
+      "name": "Peter Richerson",
+      "researcherId": "person-peter-richerson",
+      "wikipedia": {
+        "title": "Peter J. Richerson",
+        "url": "https://en.wikipedia.org/wiki/Peter_J._Richerson",
+        "description": "American biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 289
+      }
+    },
     "Peter Schuster": {
       "name": "Peter Schuster",
       "researcherId": "person-peter-schuster",
@@ -9085,6 +10424,20 @@
         "row": 4
       }
     },
+    "Pierre Bourdieu": {
+      "name": "Pierre Bourdieu",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Pierre Bourdieu",
+        "url": "https://en.wikipedia.org/wiki/Pierre_Bourdieu",
+        "description": "French sociologist, anthropologist, and philosopher (1930–2002)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 303
+      }
+    },
     "Pierre-François Verhulst": {
       "name": "Pierre-François Verhulst",
       "researcherId": null,
@@ -9111,6 +10464,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 46
+      }
+    },
+    "Ralph Stacey": {
+      "name": "Ralph Stacey",
+      "researcherId": "person-ralph-stacey",
+      "wikipedia": {
+        "title": "Ralph D. Stacey",
+        "url": "https://en.wikipedia.org/wiki/Ralph_D._Stacey",
+        "description": "British organizational theorist (1942–2021)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 296
       }
     },
     "Ray Solomonoff": {
@@ -9153,6 +10520,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 148
+      }
+    },
+    "Richard Dawkins": {
+      "name": "Richard Dawkins",
+      "researcherId": "person-richard-dawkins",
+      "wikipedia": {
+        "title": "Richard Dawkins",
+        "url": "https://en.wikipedia.org/wiki/Richard_Dawkins",
+        "description": "British evolutionary biologist and author (born 1941)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 290
       }
     },
     "Richard Karp": {
@@ -9211,6 +10592,20 @@
         "row": 198
       }
     },
+    "Robert Axelrod": {
+      "name": "Robert Axelrod",
+      "researcherId": "person-robert-axelrod",
+      "wikipedia": {
+        "title": "Robert Axelrod (political scientist)",
+        "url": "https://en.wikipedia.org/wiki/Robert_Axelrod_(political_scientist)",
+        "description": "American political scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 294
+      }
+    },
     "Robert Axtell": {
       "name": "Robert Axtell",
       "researcherId": "person-robert-axtell",
@@ -9223,6 +10618,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 178
+      }
+    },
+    "Robert Boyd": {
+      "name": "Robert Boyd",
+      "researcherId": "person-robert-boyd",
+      "wikipedia": {
+        "title": "Robert Boyd (anthropologist)",
+        "url": "https://en.wikipedia.org/wiki/Robert_Boyd_(anthropologist)",
+        "description": "American anthropologist (born 1948)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 288
       }
     },
     "Robert May": {
@@ -9267,6 +10676,20 @@
         "row": 232
       }
     },
+    "Robert Putnam": {
+      "name": "Robert Putnam",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Robert D. Putnam",
+        "url": "https://en.wikipedia.org/wiki/Robert_D._Putnam",
+        "description": "American political scientist (born 1941)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 305
+      }
+    },
     "Roberto Benzi": {
       "name": "Roberto Benzi",
       "researcherId": null,
@@ -9279,6 +10702,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 103
+      }
+    },
+    "Robin Dunbar": {
+      "name": "Robin Dunbar",
+      "researcherId": "person-robin-dunbar",
+      "wikipedia": {
+        "title": "Robin Dunbar",
+        "url": "https://en.wikipedia.org/wiki/Robin_Dunbar",
+        "description": "British evolutionary psychologist (1947-)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 299
       }
     },
     "Roger Sperry": {
@@ -9463,6 +10900,20 @@
         "row": 174
       }
     },
+    "Solomon Asch": {
+      "name": "Solomon Asch",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Solomon Asch",
+        "url": "https://en.wikipedia.org/wiki/Solomon_Asch",
+        "description": "Polish-American psychologist (1907–1996)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 277
+      }
+    },
     "Solomon Kullback": {
       "name": "Solomon Kullback",
       "researcherId": null,
@@ -9603,6 +11054,20 @@
         "row": 185
       }
     },
+    "Steven Pinker": {
+      "name": "Steven Pinker",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Steven Pinker",
+        "url": "https://en.wikipedia.org/wiki/Steven_Pinker",
+        "description": "Canadian-American psycholinguist (born 1954)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 291
+      }
+    },
     "Steven Strogatz": {
       "name": "Steven Strogatz",
       "researcherId": "person-steven-strogatz",
@@ -9657,6 +11122,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 83
+      }
+    },
+    "Thomas Liggett": {
+      "name": "Thomas Liggett",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Thomas M. Liggett",
+        "url": "https://en.wikipedia.org/wiki/Thomas_M._Liggett",
+        "description": "American mathematician (1944–2020)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 310
       }
     },
     "Thomas Malone": {
@@ -9729,6 +11208,20 @@
         "row": 66
       }
     },
+    "Timur Kuran": {
+      "name": "Timur Kuran",
+      "researcherId": "person-timur-kuran",
+      "wikipedia": {
+        "title": "Timur Kuran",
+        "url": "https://en.wikipedia.org/wiki/Timur_Kuran",
+        "description": "American economist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 308
+      }
+    },
     "Tom Rapoport": {
       "name": "Tom Rapoport",
       "researcherId": null,
@@ -9741,6 +11234,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 267
+      }
+    },
+    "Torsten Hägerstrand": {
+      "name": "Torsten Hägerstrand",
+      "researcherId": "person-torsten-hagerstrand",
+      "wikipedia": {
+        "title": "Torsten Hägerstrand",
+        "url": "https://en.wikipedia.org/wiki/Torsten_H%C3%A4gerstrand",
+        "description": "Swedish geographer (1916–2004)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 317
       }
     },
     "Uri Wilensky": {
@@ -9909,6 +11416,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 2
+      }
+    },
+    "William Forster Lloyd": {
+      "name": "William Forster Lloyd",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "William Forster Lloyd",
+        "url": "https://en.wikipedia.org/wiki/William_Forster_Lloyd",
+        "description": "English economic writer (1794–1852)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 300
       }
     },
     "William Hamilton": {

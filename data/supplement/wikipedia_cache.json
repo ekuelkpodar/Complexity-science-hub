@@ -22,6 +22,16 @@
       "url": "https://en.wikipedia.org/wiki/Abraham_Lempel",
       "fetched": "2026-12-16"
     },
+    "Actor–network theory": {
+      "status": "ok",
+      "title": "Actor–network theory",
+      "pageId": 505093,
+      "revisionId": 1386400908,
+      "description": "Theory within social science",
+      "extract": "Actor–network theory (ANT) is a theoretical and methodological approach to social theory where everything in the social and natural worlds exists in constantly shifting networks of relationships. It posits that nothing exists outside those relationships. All the factors involved in a social situation are on the same level, and thus there are no external social forces beyond what and how the network participants interact at present. Thus, objects, ideas, processes, and any other relevant factors are seen as just as important in creating social situations as humans.\nANT holds that social forces do not exist in themselves, and therefore cannot be used to explain social phenomena. Instead, strictly empirical analysis should be undertaken to \"describe\" rather than \"explain\" social activity. Only after this can one introduce the concept of social forces, and only as an abstract theoretical concept, not something which genuinely exists in the world.\nAlthough it is best known for its controversial insistence on the capacity of nonhumans to act or participate in systems or networks or both, ANT is also associated with forceful critiques of conventional and critical sociology. Developed by science and technology studies (STS) scholars Michel Callon, Madeleine Akrich and Bruno Latour, the sociologist John Law, and others, it can more technically be described as a \"material-semiotic\" method. This means that it maps relations that are simultaneously material (between things) and semiotic (between concepts). It assumes that many relations are both material and semiotic.\nThe theory demonstrates that everything in the social and natural worlds, human and nonhuman, interacts in shifting networks of relationships without any other elements out of the networks. ANT challenges many traditional approaches by defining nonhumans as actors equal to humans. This claim provides a new perspective when applying the theory in practice.\nBroadly speaking, ANT is a constructivist approach in that it avoids essentialist explanations of events or innovations (i.e. ANT explains a successful theory by understanding the combinations and interactions of elements that make it successful, rather than saying it is true and the others are false). Likewise, it is not a cohesive theory in itself. Rather, ANT functions as a strategy that assists people in being sensitive to terms and the often unexplored assumptions underlying them. It is distinguished from many other STS and sociological network theories for its distinct material-semiotic approach.",
+      "url": "https://en.wikipedia.org/wiki/Actor%E2%80%93network_theory",
+      "fetched": "2026-12-16"
+    },
     "Adam Ferguson": {
       "status": "ok",
       "title": "Adam Ferguson",
@@ -124,6 +134,10 @@
       "url": "https://en.wikipedia.org/wiki/Agent-based_model",
       "fetched": "2026-12-16"
     },
+    "Aidan Sudbury": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Alan Hodgkin": {
       "status": "ok",
       "title": "Alan Hodgkin",
@@ -132,6 +146,10 @@
       "description": "English physiologist and biophysicist",
       "extract": "Sir Alan Lloyd Hodgkin (5 February 1914 – 20 December 1998) was an English physiologist and biophysicist who shared the 1963 Nobel Prize in Physiology or Medicine with Andrew Huxley and John Eccles.",
       "url": "https://en.wikipedia.org/wiki/Alan_Hodgkin",
+      "fetched": "2026-12-16"
+    },
+    "Alan Kirman": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Alan Turing": {
@@ -488,6 +506,14 @@
       "url": "https://en.wikipedia.org/wiki/Avida_(software)",
       "fetched": "2026-12-16"
     },
+    "Axelrod model of dissemination of culture": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Axelrod's model": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Balance theory": {
       "status": "ok",
       "title": "Balance theory",
@@ -516,6 +542,16 @@
       "description": "Scale-free network generation algorithm",
       "extract": "The Barabási–Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. Several natural and human-made systems, including the Internet, the World Wide Web, citation networks, and some social networks are thought to be approximately scale-free and certainly contain few nodes (called hubs) with unusually high degree as compared to the other nodes of the network. The BA model tries to explain the existence of such nodes in real networks. The algorithm is named for its inventors Albert-László Barabási and Réka Albert.",
       "url": "https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model",
+      "fetched": "2026-12-16"
+    },
+    "Bass diffusion model": {
+      "status": "ok",
+      "title": "Bass diffusion model",
+      "pageId": 6837693,
+      "revisionId": 1373717666,
+      "description": "Mathematical marketing model",
+      "extract": "The Bass model or Bass diffusion model was developed by Frank Bass. It consists of a simple differential equation that describes the process of how new products get adopted in a population. The model presents a rationale of how current adopters and potential adopters of a new product interact. The basic premise of the model is that adopters can be classified as innovators or as imitators, and the speed and timing of adoption depends on their degree of innovation and the degree of imitation among adopters. The Bass model has been widely used in forecasting, especially new product sales forecasting and technology forecasting. Mathematically, the basic Bass diffusion is a Riccati equation with constant coefficients equivalent to Verhulst—Pearl logistic growth.\nIn 1969, Frank Bass published his paper on a new product growth model for consumer durables. Prior to this, Everett Rogers published Diffusion of Innovations, a highly influential work that described the different stages of product adoption. Bass contributed some mathematical ideas to the concept. While the Rogers model describes all four stages of the product lifecycle (Introduction, Growth, Maturity, Decline), The Bass model focuses on the first two (Introduction and Growth). Some of the Bass model extensions present mathematical models for the last two (Maturity and Decline).",
+      "url": "https://en.wikipedia.org/wiki/Bass_diffusion_model",
       "fetched": "2026-12-16"
     },
     "Belousov–Zhabotinsky reaction": {
@@ -684,6 +720,16 @@
       "description": "Canadian mathematician",
       "extract": "Bruce Alan Reed FRSC is a Canadian mathematician and computer scientist, a former Canada Research Chair in Graph Theory at McGill University. His research is primarily in graph theory. He is a distinguished research fellow of the Institute of Mathematics in the Academia Sinica, Taiwan, and an adjunct professor at the University of Victoria in Canada.",
       "url": "https://en.wikipedia.org/wiki/Bruce_Reed_(mathematician)",
+      "fetched": "2026-12-16"
+    },
+    "Bruno Latour": {
+      "status": "ok",
+      "title": "Bruno Latour",
+      "pageId": 362828,
+      "revisionId": 1386551265,
+      "description": "French philosopher, anthropologist and sociologist (1947–2022)",
+      "extract": "Bruno Latour (/ləˈtʊər/; French: [latuʁ]; 22 June 1947 – 9 October 2022) was a French philosopher, anthropologist and sociologist. He was especially known for his work in the field of science and technology studies (STS). After teaching at the Centre de Sociologie de l'Innovation of the École des Mines de Paris from 1982 to 2006, he became a professor at Sciences Po Paris (2006–2017), where he was the scientific director of the Sciences Po Medialab. He retired from several university activities in 2017. He was also a Centennial Professor at the London School of Economics.\nLatour is best known for his books We Have Never Been Modern (1991; English translation, 1993), Laboratory Life (with Steve Woolgar, 1979) and Science in Action (1987). He was best known for withdrawing from the subjective/objective division and redeveloping the approach to work in practice. Latour said in 2017 that he is interested in helping to rebuild trust in science and that some of the authority of science needs to be regained. Along with Michel Callon, Madeleine Akrich, and John Law, Latour is one of the primary developers of actor–network theory (ANT), a constructionist approach influenced by the ethnomethodology of Harold Garfinkel, the generative semiotics of Algirdas Julien Greimas, and the sociology of Émile Durkheim's rival Gabriel Tarde.",
+      "url": "https://en.wikipedia.org/wiki/Bruno_Latour",
       "fetched": "2026-12-16"
     },
     "Butterfly effect": {
@@ -924,6 +970,16 @@
       "url": "https://en.wikipedia.org/wiki/Charles_Sutherland_Elton",
       "fetched": "2026-12-16"
     },
+    "Charles Tilly": {
+      "status": "ok",
+      "title": "Charles Tilly",
+      "pageId": 3130952,
+      "revisionId": 1390855466,
+      "description": "American sociologist (1929–2008)",
+      "extract": "Charles Tilly (May 27, 1929 – April 29, 2008) was an American sociologist, political scientist, and historian who wrote on the relationship between politics and society. He was a professor of history, sociology, and social science at the University of Michigan from 1969 to 1984 before becoming the Joseph L. Buttenwieser Professor of Social Science at Columbia University.\nHe published widely across topics such as urban sociology, state formation, democracy, social movements, labor, and inequality. He was an influential proponent of large-scale historical social science research. The title of Tilly's 1984 book, Big Structures, Large Processes, Huge Comparisons, is characteristic of his approach to social science research.",
+      "url": "https://en.wikipedia.org/wiki/Charles_Tilly",
+      "fetched": "2026-12-16"
+    },
     "Chimera state": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -1072,6 +1128,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Collective action problem": {
+      "status": "ok",
+      "title": "Collective action problem",
+      "pageId": 8276451,
+      "revisionId": 1389513168,
+      "description": "Type of social dilemma",
+      "extract": "A collective action problem or social dilemma is a situation in which all individuals would be better off cooperating but fail to do so because of conflicting interests between individuals that discourage joint action. The collective action problem has been addressed in political philosophy for centuries, but was more famously interpreted in 1965 in Mancur Olson's The Logic of Collective Action.\nProblems arise when too many group members choose to pursue individual profit and immediate satisfaction rather than behave in the group's best long-term interests. Social dilemmas can take many forms and are studied across disciplines such as psychology, economics, and political science. Examples of phenomena that can be explained using social dilemmas include resource depletion and low voter turnout. The collective action problem can be understood through the analysis of game theory and the free-rider problem, which results from the provision of public goods. Additionally, the collective problem can be applied to numerous public policy concerns that countries across the world currently face.",
+      "url": "https://en.wikipedia.org/wiki/Collective_action_problem",
+      "fetched": "2026-12-16"
+    },
     "Collective animal behavior": {
       "status": "ok",
       "title": "Collective animal behavior",
@@ -1124,6 +1190,16 @@
       "description": "Network for communications over distance",
       "extract": "A telecommunications network is a group of nodes interconnected by telecommunications links that are used to exchange messages between the nodes. The links may use a variety of technologies based on the methodologies of circuit switching, message switching, or packet switching to pass messages and signals.\nMultiple nodes may cooperate to pass a message from an originating node to a destination node via multiple network hops. For this routing function, each node in the network is assigned a network address for identification and locating it on the network. The collection of addresses in the network is called the address space of the network.\nExamples of telecommunications networks include computer networks, the Internet, the public switched telephone network (PSTN), the global Telex network, the aeronautical ACARS network, and the wireless radio networks of cell phone telecommunication providers.",
       "url": "https://en.wikipedia.org/wiki/Telecommunications_network",
+      "fetched": "2026-12-16"
+    },
+    "Community structure": {
+      "status": "ok",
+      "title": "Community structure",
+      "pageId": 8287543,
+      "revisionId": 1388224362,
+      "description": "Concept in graph theory",
+      "extract": "In the study of complex networks, a network is said to have community structure if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally. In the particular case of non-overlapping community finding, this implies that the network divides naturally into groups of nodes with dense connections internally and sparser connections between groups. But overlapping communities are also allowed. The more general definition is based on the principle that pairs of nodes are more likely to be connected if they are both members of the same community(ies), and less likely to be connected if they do not share communities. A related but different problem is community search, where the goal is to find a community that a certain vertex belongs to.",
+      "url": "https://en.wikipedia.org/wiki/Community_structure",
       "fetched": "2026-12-16"
     },
     "Compartmental models in epidemiology": {
@@ -1278,6 +1354,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Computational social science": {
+      "status": "ok",
+      "title": "Computational social science",
+      "pageId": 40077102,
+      "revisionId": 1385851826,
+      "description": "Academic sub-disciplines",
+      "extract": "Computational social science is an interdisciplinary academic sub-field concerned with computational approaches to the social sciences. This means that computers are used to model, simulate, and analyze social phenomena. It has been applied in areas such as computational economics, computational sociology, computational media analysis, cliodynamics, culturomics, nonprofit studies. It focuses on investigating social and behavioral relationships and interactions using data science approaches (such as machine learning or rule-based analysis), network analysis, social simulation and studies using interactive systems.",
+      "url": "https://en.wikipedia.org/wiki/Computational_social_science",
+      "fetched": "2026-12-16"
+    },
     "Computer simulation": {
       "status": "ok",
       "title": "Computer simulation",
@@ -1398,6 +1484,16 @@
       "url": "https://en.wikipedia.org/wiki/Craig_Reynolds_(computer_graphics)",
       "fetched": "2026-12-16"
     },
+    "Cristina Bicchieri": {
+      "status": "ok",
+      "title": "Cristina Bicchieri",
+      "pageId": 14832576,
+      "revisionId": 1383929716,
+      "description": "Italian–American philosopher",
+      "extract": "Cristina Bicchieri (born 1950) is an Italian–American philosopher. She is the S.J.P. Harvie Professor of Social Thought and Comparative Ethics in the Philosophy and Psychology Departments at the University of Pennsylvania, professor of Legal Studies in the Wharton School, and director of the Master in Behavioral Decision Sciences program (https://www.lps.upenn.edu/degree-programs/mbds) and the Philosophy, Politics and Economics program. She has worked on problems in the philosophy of social science, rational choice and game theory. More recently, her work has focused on the nature and evolution of social norms, and the design of behavioral experiments to test under which conditions norms will be followed. She is a leader in the field of behavioral ethics and is the director of the Center for Social Norms and Behavioral Dynamics at the University of Pennsylvania.",
+      "url": "https://en.wikipedia.org/wiki/Cristina_Bicchieri",
+      "fetched": "2026-12-16"
+    },
     "Critical Phenomena": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -1442,6 +1538,26 @@
       "url": "https://en.wikipedia.org/wiki/Criticality",
       "fetched": "2026-12-16"
     },
+    "Crowd": {
+      "status": "ok",
+      "title": "Crowd",
+      "pageId": 928595,
+      "revisionId": 1380989501,
+      "description": "Group who have gathered for a common purpose or intent",
+      "extract": "A crowd is a group of people that have gathered for a common purpose or intent. Examples are a demonstration, a sports event, or a looting (classified in sociology as an acting crowd). A crowd may also simply be made up of many people going about their business in a busy area.\nThe term \"the crowd\" may sometimes refer to the lower orders of people in general.",
+      "url": "https://en.wikipedia.org/wiki/Crowd",
+      "fetched": "2026-12-16"
+    },
+    "Cultural evolution": {
+      "status": "ok",
+      "title": "Cultural evolution",
+      "pageId": 50482513,
+      "revisionId": 1382144839,
+      "description": "Evolutionary theory of social change",
+      "extract": "Cultural evolution is an evolutionary theory of social change. It follows from the definition of culture as the \"information capable of affecting individuals' behavior that they acquire from other members of their species through teaching, imitation and other forms of social transmission\". Cultural evolution is the change of this information over time. This theoretical framework uses concepts like cultural variants, transmission mechanisms, and selective pressures to model how ideas, behaviors, and technologies spread and change over time, enabling rapid adaptation beyond purely genetic means.\nAnthropologists originally developed the idea of cultural evolution, historically also known as sociocultural evolution, in the 19th century, stemming from Charles Darwin's research on evolution. Today, cultural evolution has become the basis for a growing field of scientific research in the social sciences, including anthropology, economics, psychology, and organizational studies. Previously, theorists believed that social change resulted from biological adaptations. However, anthropologists now commonly accept that social changes arise from a combination of social, environmental, and biological influences, as viewed from a nature vs nurture framework.\nJoseph Henrich credits cultural evolution with vast and sweeping influence:\nThere have been a number of different approaches to the study of cultural evolution, including dual inheritance theory, sociocultural evolution, memetics, and other variants on cultural selection theory. The approaches differ not just in the history of their development and discipline of origin but in how they conceptualize the process of cultural evolution and the assumptions, theories, and methods that they apply to its study. There has been a convergence of the cluster of related theories towards seeing cultural evolution as a unified discipline in its own right. The evolutionary origins of human cultural evolution remain debated, including when cumulative forms of culture first emerged in the hominin lineage and how early archaeological evidence should be interpreted. The evolution of the human capacity for cultural evolution is therefore a distinct research question that can be investigated through archaeology together with comparative approaches to humans and other primates.",
+      "url": "https://en.wikipedia.org/wiki/Cultural_evolution",
+      "fetched": "2026-12-16"
+    },
     "Cybernetics": {
       "status": "ok",
       "title": "Cybernetics",
@@ -1450,6 +1566,16 @@
       "description": "Study of circular causal processes",
       "extract": "Cybernetics is the transdisciplinary study of circular causal processes such as feedback and recursion, where the outcomes of actions return as inputs for subsequent actions. It is concerned with general principles that are relevant across multiple contexts, including engineering, ecological, economic, biological, cognitive and social systems and also in practical activities such as designing, learning, and managing. Cybernetics' transdisciplinary character means that it intersects with a number of other fields, resulting in a wide influence and diverse interpretations.\nThe field is named after an example of circular causal feedback—that of steering a ship (the ancient Greek κυβερνήτης (kybernḗtēs) refers to the person who steers a ship). In steering a ship, the position of the rudder is adjusted in continual response to the effect it is observed as having, forming a feedback loop through which a steady course can be maintained in a changing environment, responding to disturbances from cross winds and tide.\nCybernetics has its origins in exchanges between numerous disciplines during the 1940s. Initial developments were consolidated through meetings such as the Macy conferences and the Ratio Club. Early focuses included purposeful behaviour, neural networks, heterarchy, information theory, and self-organisation. As cybernetics developed, it became broader in scope to include work in design, family therapy, management and organisation, pedagogy, sociology, the creative arts and the counterculture.",
       "url": "https://en.wikipedia.org/wiki/Cybernetics",
+      "fetched": "2026-12-16"
+    },
+    "César Hidalgo": {
+      "status": "ok",
+      "title": "César Hidalgo",
+      "pageId": 49041372,
+      "revisionId": 1385962891,
+      "description": "Chilean-Spanish-American physicist, author and entrepreneur",
+      "extract": "César Augusto Hidalgo Ramaciotti (born December 22, 1979) is a Chilean born, Chilean-Spanish-American physicist, author, and entrepreneur. He is a tenured professor at the department of social and behavioral sciences at the Toulouse School of Economics and director of the Center for Collective Learning, a multidisciplinary research laboratory with offices at the Toulouse School of Economics and at Corvinus University of Budapest. He is also an Honorary Professor at the University of Manchester's Alliance Manchester Business School. Hidalgo is known for pioneering the field of economic complexity by developing concepts and methods such as relatedness and the Economic Complexity Index. He is also known for the creation of public data infrastructure, as a co-creator of The Observatory of Economic Complexity, as well as several national scale economic data visualization platforms including Data USA, Data Mexico, and Data Saudi. Hidalgo works also on applied artificial intelligence and digital democracy. Before moving to France, to found the Center for Collective Learning, Hidalgo was a professor at MIT where he directed the Collective Learning group. He is also a founder and partner at Datawheel, a data visualization and distribution company.\nHidalgo works broadly in the field of collective intelligence. His contributions to the field includes the introduction of methods to measure economic complexity and relatedness, the study of people's perception of A.I., the study of collective memory, and the development of multiple data visualization platforms, including The Observatory of Economic Complexity, DataUSA, DataViva, DataMexico, DataAfrica, Pantheon, and Rankless, among others. He is the author of dozens of academic papers in complex systems, networks, and economic development, and has created applications of data science and artificial intelligence to understand urban perception and to explore the idea of augmented democracy.\nHidalgo has published four books. He co-authored The Atlas of Economic Complexity and How Humans Judge Machines together with teams of colleagues. He is also the author of Why Information Grows, and The Infinite Alphabet, and the laws of knowledge.\nHis work was honored with the Bicentennial Medial from the Chilean Congress in 2011, the Lagrange Prize in 2018, and the Centennial Medal from the University of Concepcion in 2019. His data visualization and distribution platforms include three Webbys, one Information is Beautiful award, and one Indigo Design Award.",
+      "url": "https://en.wikipedia.org/wiki/C%C3%A9sar_Hidalgo",
       "fetched": "2026-12-16"
     },
     "D'Arcy Wentworth Thompson": {
@@ -1534,6 +1660,16 @@
       "description": "American evolutionary biologist (born 1967)",
       "extract": "David C. Krakauer (born December 28, 1967) is an American evolutionary biologist. He is the president and William H. Miller Professor of Complex Systems at the Santa Fe Institute.",
       "url": "https://en.wikipedia.org/wiki/David_Krakauer_(scientist)",
+      "fetched": "2026-12-16"
+    },
+    "David Lazer": {
+      "status": "ok",
+      "title": "David Lazer",
+      "pageId": 40568765,
+      "revisionId": 1371985290,
+      "description": "American computer scientist",
+      "extract": "David Lazer is a distinguished professor of political science and computer and information science at Northeastern University, as well as the co-director of the NULab of Texts, Maps, and Networks.",
+      "url": "https://en.wikipedia.org/wiki/David_Lazer",
       "fetched": "2026-12-16"
     },
     "David Ruelle": {
@@ -1654,6 +1790,10 @@
       "url": "https://en.wikipedia.org/wiki/Diffusion_(business)",
       "fetched": "2026-12-16"
     },
+    "Diffusion (sociology)": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Diffusion Processes": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -1682,6 +1822,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Digital footprint": {
+      "status": "ok",
+      "title": "Digital footprint",
+      "pageId": 16508527,
+      "revisionId": 1388340533,
+      "description": "One's unique set of traceable digital activities",
+      "extract": "Digital footprint or digital shadow refers to one's unique set of traceable digital activities, actions, contributions, and communications manifested on the Internet or digital devices. Digital footprints can be classified as either passive or active. Passive footprints consist of a user's web-browsing activity and information stored as cookies. Users intentionally create active footprints to share information on websites or social media. While the term usually applies to a person, a digital footprint can also refer to a business, organization or corporation.\nDigital footprints can have consequences for privacy, advertising, employment, and reputation. Online activities can produce information that is gathered, linked and analyzed by any group or other parties, which can be used for inferences to be drawn about people. Research on digital footprints has also explored the relationship between difference in access to digital technologies, and difference in people's capacity to manage their online data, and their role in digital inequality.\nOn one side, it is the subject of many privacy issues. For example, without an individual's authorization, strangers can piece together information about that individual by only using search engines. Social inequalities are exacerbated by the limited access afforded to marginalized communities. Furthermore, employers use a candidate's digital footprint for online vetting. Between two equal candidates, a candidate with a positive digital footprint may have an advantage. As technology use becomes more widespread, even children generate larger digital footprints with potential positive and negative consequences such as college admissions. Media and information literacy frameworks and educational efforts promote awareness of digital footprints as part of a citizen's digital privacy. Because digital footprints are difficult to avoid, scholars and policymakers increasingly emphasize the importance of understanding how online behavior can shape public perception and opportunities.",
+      "url": "https://en.wikipedia.org/wiki/Digital_footprint",
+      "fetched": "2026-12-16"
+    },
     "Digital organism": {
       "status": "ok",
       "title": "Digital organism",
@@ -1690,6 +1840,16 @@
       "description": "Self-replicating computer program that mutates and evolves",
       "extract": "A digital organism is a self-replicating computer program that mutates and evolves. Digital organisms are used to study the dynamics of Darwinian evolution and to test or verify specific hypotheses or mathematical models of evolution. The study of digital organisms is closely related to the area of artificial life.",
       "url": "https://en.wikipedia.org/wiki/Digital_organism",
+      "fetched": "2026-12-16"
+    },
+    "Digital trace": {
+      "status": "redirect",
+      "title": "Digital footprint",
+      "pageId": 16508527,
+      "revisionId": 1388340533,
+      "description": "One's unique set of traceable digital activities",
+      "extract": "Digital footprint or digital shadow refers to one's unique set of traceable digital activities, actions, contributions, and communications manifested on the Internet or digital devices. Digital footprints can be classified as either passive or active. Passive footprints consist of a user's web-browsing activity and information stored as cookies. Users intentionally create active footprints to share information on websites or social media. While the term usually applies to a person, a digital footprint can also refer to a business, organization or corporation.\nDigital footprints can have consequences for privacy, advertising, employment, and reputation. Online activities can produce information that is gathered, linked and analyzed by any group or other parties, which can be used for inferences to be drawn about people. Research on digital footprints has also explored the relationship between difference in access to digital technologies, and difference in people's capacity to manage their online data, and their role in digital inequality.\nOn one side, it is the subject of many privacy issues. For example, without an individual's authorization, strangers can piece together information about that individual by only using search engines. Social inequalities are exacerbated by the limited access afforded to marginalized communities. Furthermore, employers use a candidate's digital footprint for online vetting. Between two equal candidates, a candidate with a positive digital footprint may have an advantage. As technology use becomes more widespread, even children generate larger digital footprints with potential positive and negative consequences such as college admissions. Media and information literacy frameworks and educational efforts promote awareness of digital footprints as part of a citizen's digital privacy. Because digital footprints are difficult to avoid, scholars and policymakers increasingly emphasize the importance of understanding how online behavior can shape public perception and opportunities.",
+      "url": "https://en.wikipedia.org/wiki/Digital_footprint",
       "fetched": "2026-12-16"
     },
     "Directed Graphs": {
@@ -1770,6 +1930,16 @@
       "url": "https://en.wikipedia.org/wiki/Dorwin_Cartwright",
       "fetched": "2026-12-16"
     },
+    "Douglass North": {
+      "status": "ok",
+      "title": "Douglass North",
+      "pageId": 408288,
+      "revisionId": 1386111623,
+      "description": "American economist and Nobel laureate (1920–2015)",
+      "extract": "Douglass Cecil North (November 5, 1920 – November 23, 2015) was an American economist known for his work in economic history. Along with Robert Fogel, he received the Nobel Memorial Prize in Economic Sciences in 1993. In the words of the Nobel Committee, North and Fogel \"renewed research in economic history by applying economic theory and quantitative methods in order to explain economic and institutional change.\"\nNorth helped popularize cliometrics and was later an influential figure in New Institutional Economics, which emphasizes the impact of institutions on economic behaviors and outcomes. North argued, \"Institutions provide the incentive structure of an economy; as that structure evolves, it shapes the direction of economic change towards growth, stagnation, or decline.\" Rational and wealth-maximizing individuals lack complete information and have difficulties monitoring and enforcing agreements. Institutions can provide information and reduce transaction costs, thus encouraging economic activity.",
+      "url": "https://en.wikipedia.org/wiki/Douglass_North",
+      "fetched": "2026-12-16"
+    },
     "Downward Causation": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -1782,6 +1952,16 @@
       "description": "Causal relationship in philosophy",
       "extract": "In philosophy, downward causation is a causal relationship from higher levels of a system to lower-level parts of that system: for example, mental events acting to cause physical events. The term was originally coined in 1974 by the philosopher and social scientist Donald T. Campbell.\nIn science, downward causation is considered to be a causal interaction between two or more components that, in turn, influences the origin of that interaction. Cause and effect are thus reversed in an essentially recursive process. However, because it deals with the same interaction, this reversal is often more a function of the chosen perspective. The difference becomes clearer if there is any complex interaction of multiple components, leading to a new, emergent phenomenon: the emergent phenomenon itself can also conversely influence the behavior of its components. The emergent phenomenon then forms an attractor for neighboring components that are not yet involved in the interaction (for instance: clustering, condensation, crystallization). This is certainly the case with weak emergence. Whether this is also the case with strong emergence is a matter of philosophical debate.\nIn open, complex systems, downward causation is achieved through feedback from the environment. This is a very common phenomenon, especially in biological systems, such as an ecosystem and herd behavior. Adaptation is a similar phenomenon, often leading to a form of homeostasis.",
       "url": "https://en.wikipedia.org/wiki/Downward_causation",
+      "fetched": "2026-12-16"
+    },
+    "Dunbar's number": {
+      "status": "ok",
+      "title": "Dunbar's number",
+      "pageId": 2678638,
+      "revisionId": 1391882423,
+      "description": "Suggested cognitive limit important in sociology and anthropology",
+      "extract": "Dunbar's number is a suggested cognitive limit to the number of people with whom one can maintain stable social relationships—relationships in which an individual knows who each person is and how each person relates to every other person. This number was first proposed in the 1990s by Robin Dunbar, a British anthropologist who found a correlation between primate brain size and average social group size. By using the average human brain size and extrapolating from the results of primates, he proposed that humans can comfortably maintain 150 stable relationships. There is some evidence that brain structure predicts the number of friends one has, though causality remains to be seen.\nDunbar explained the principle informally as \"the number of people you would not feel embarrassed about joining uninvited for a drink if you happened to bump into them in a bar.\" Dunbar theorised that \"this limit is a direct function of relative neocortex size, and that this, in turn, limits group size... the limit imposed by neocortical processing capacity is simply on the number of individuals with whom a stable inter-personal relationship can be maintained\". On the periphery, the number also includes past colleagues, such as high school friends, with whom a person would want to reacquaint themselves if they met again. Proponents assert that numbers larger than this generally require more restrictive rules, laws, and enforced norms to maintain a stable, cohesive group. It has been proposed to lie between 100 and 250, with a commonly used value of 150.",
+      "url": "https://en.wikipedia.org/wiki/Dunbar's_number",
       "fetched": "2026-12-16"
     },
     "Duncan J. Watts": {
@@ -1812,6 +1992,16 @@
       "description": "German mathematician",
       "extract": "Eberhard Frederich Ferdinand Hopf (April 4, 1902 – July 24, 1983) was a German mathematician and astronomer, one of the founding fathers of ergodic theory and a pioneer of bifurcation theory who also made significant contributions to the subjects of partial differential equations and integral equations, fluid dynamics, and differential geometry. The Hopf maximum principle is an early result of his (1927) that is one of the most important techniques in the theory of elliptic partial differential equations.",
       "url": "https://en.wikipedia.org/wiki/Eberhard_Hopf",
+      "fetched": "2026-12-16"
+    },
+    "Echo chamber (media)": {
+      "status": "ok",
+      "title": "Echo chamber (media)",
+      "pageId": 16143262,
+      "revisionId": 1383234549,
+      "description": "Situation that reinforces beliefs by repetition inside a closed system",
+      "extract": "In the context of news media and social media, an echo chamber is defined as an environment or ecosystem in which participants encounter beliefs that amplify or reinforce their preexisting beliefs, by communication and repetition inside a closed system and insulated from rebuttal. The echo chambers function by circulating existing views without encountering opposing views, potentially leading to three cognitive biases: correlation neglect, selection bias and confirmation bias. Echo chambers may increase social and political polarization and extremism. On social media, it is thought that echo chambers limit exposure to diverse perspectives, and also favor and reinforce presupposed narratives and ideologies.\nThe term “echo chamber” originally comes from acoustics, where it describes a space in which sound waves bounce around and repeat, amplifying the original noise. In media and communication studies, the term has been adapted to describe environments where ideas and beliefs are repeated and reinforced within a closed system.\nWhile the concept existed before the internet, it became much more widely used with the rise of online communication and social media in the early 21st century. Large-scale studies of online behavior show that digital platforms make it easier for people with similar views to group together and interact mostly with each other. This increases the likelihood that users will mainly see information that supports what they already believe. For example, research across multiple platforms shows how interactions among like-minded users help reinforce and spread shared viewpoints (Cinelli et al., 2020). Due to this, the term has become an important part of discussions about political communication, misinformation, and polarization in online spaces.\nThe term is a metaphor based on an acoustic echo chamber, in which sounds reverberate in a hollow enclosure. Another emerging term for this echoing and homogenizing effect within social-media communities on the Internet is neotribalism.\nMany scholars note the effects that echo chambers can have on citizens' stances and viewpoints, and particularly their implications for political attitudes and civic engagement. Concerns have also been raised that reduced exposure to opposing viewpoints influences democratic participation. However, some studies have suggested that the effects of echo chambers are weaker than often assumed.",
+      "url": "https://en.wikipedia.org/wiki/Echo_chamber_(media)",
       "fetched": "2026-12-16"
     },
     "Ecology": {
@@ -1914,6 +2104,26 @@
       "description": "Mathematics concept",
       "extract": "In mathematics and computability theory, an elementary cellular automaton is a one-dimensional cellular automaton where there are two possible states (labeled 0 and 1) and the rule to determine the state of a cell in the next generation depends only on the current state of the cell and its two immediate neighbors. There is an elementary cellular automaton (rule 110, defined below) which is capable of universal computation, and as such it is one of the simplest possible models of computation.",
       "url": "https://en.wikipedia.org/wiki/Elementary_cellular_automaton",
+      "fetched": "2026-12-16"
+    },
+    "Eli Pariser": {
+      "status": "ok",
+      "title": "Eli Pariser",
+      "pageId": 2924108,
+      "revisionId": 1387839850,
+      "description": "Author, activist, and entrepreneur",
+      "extract": "Eli Pariser (born December 17, 1980) is an author, activist, and entrepreneur. He has stated that his focus is \"how to make technology and media serve democracy\". He became executive director of MoveOn.org in 2004, where he helped pioneer the practice of online citizen engagement. He is the co-founder of Upworthy, a website for meaningful viral content, and Avaaz, a global citizen's organization. His bestselling book, The Filter Bubble: What the Internet Is Hiding from You, introduced the term “filter bubble” to the lexicon. He is currently an Omidyar Fellow at New America and co-directs New_ Public.",
+      "url": "https://en.wikipedia.org/wiki/Eli_Pariser",
+      "fetched": "2026-12-16"
+    },
+    "Elinor Ostrom": {
+      "status": "ok",
+      "title": "Elinor Ostrom",
+      "pageId": 5033761,
+      "revisionId": 1389271471,
+      "description": "American political economist (1933–2012)",
+      "extract": "Elinor Claire \"Lin\" Ostrom (née Awan; August 7, 1933 – June 12, 2012) was an American political scientist and political economist whose work was associated with New Institutional Economics and the resurgence of political economy. In 2009, she was awarded the Nobel Memorial Prize in Economic Sciences for her \"analysis of economic governance, especially the commons\", which she shared with Oliver E. Williamson; she was the first woman to win the prize.\nTrained in political science at UCLA, Ostrom was a faculty member at Indiana University Bloomington for 47 years. In the 1960s, she was involved in resource management policy and created a research center, the Workshop in Political Theory and Policy Analysis, designed around workshop principles (rather than those of a traditional university, which typically relies on lectures and a strict hierarchy). It attracted scientists from different disciplines from around the world. Late in her career, she became affiliated with Arizona State University.\nOstrom studied the interaction of people and ecosystems for many years and showed that the use of exhaustible resources by groups of people (communities, cooperatives, trusts, trade unions) can be rational and prevent depletion of the resource without either state intervention or markets with private property.",
+      "url": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
       "fetched": "2026-12-16"
     },
     "Elliott Sober": {
@@ -2160,6 +2370,16 @@
       "url": "https://en.wikipedia.org/wiki/Evolutionary_dynamics",
       "fetched": "2026-12-16"
     },
+    "Evolutionary linguistics": {
+      "status": "ok",
+      "title": "Evolutionary linguistics",
+      "pageId": 9281,
+      "revisionId": 1388290428,
+      "description": "Sociobiological approaches to linguistics",
+      "extract": "Evolutionary linguistics or Darwinian linguistics is a sociobiological approach to the study of language. Evolutionary linguists consider linguistics as a subfield of sociobiology and evolutionary psychology. The approach is also closely linked with evolutionary anthropology, cognitive linguistics and biolinguistics. Studying languages as the products of nature, it is interested in the biological origin and development of language. Evolutionary linguistics is contrasted with humanistic approaches, especially structural linguistics.\nA main challenge in this research is the lack of empirical data: there are no archaeological traces of early human language. Computational biological modelling and clinical research with artificial languages have been employed to fill in gaps of knowledge. Although biology is understood to shape the brain, which processes language, there is no clear link between biology and specific human language structures or linguistic universals.\nFor lack of a breakthrough in the field, there have been numerous debates about what kind of natural phenomenon language might be. Some researchers focus on the innate aspects of language. It is suggested that grammar has emerged adaptationally from the human genome, bringing about a language instinct; or that it depends on a single mutation which has caused a language organ to appear in the human brain. This is hypothesized to result in a crystalline grammatical structure underlying all human languages. Others suggest language is not crystallized, but fluid and ever-changing. Others, yet, liken languages to living organisms. Languages are considered analogous to a parasite or populations of mind-viruses. There is so far little scientific evidence for any of these claims, and some of them have been labelled as pseudoscience.",
+      "url": "https://en.wikipedia.org/wiki/Evolutionary_linguistics",
+      "fetched": "2026-12-16"
+    },
     "Evolutionary system": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -2202,6 +2422,16 @@
       "description": "Mathematical constants related to chaotic behavior",
       "extract": "In mathematics, specifically bifurcation theory, the Feigenbaum constants /ˈfaɪɡənbaʊm/ δ and α are two mathematical constants which both express ratios in a bifurcation diagram for a non-linear map. They are named after the physicist Mitchell J. Feigenbaum.",
       "url": "https://en.wikipedia.org/wiki/Feigenbaum_constants",
+      "fetched": "2026-12-16"
+    },
+    "Filter bubble": {
+      "status": "ok",
+      "title": "Filter bubble",
+      "pageId": 31657187,
+      "revisionId": 1391267592,
+      "description": "Intellectual isolation through internet algorithms",
+      "extract": "A filter bubble is a state of intellectual isolation that arises when personalized searches, recommendation systems, and algorithmic curation selectively presents information to each user; the search results are based on information about the user, such as their location, past click-behavior, and search history. As a result, users are increasingly exposed to information that reinforces their existing beliefs, while also separating themselves from content that challenges them. This has effectively enclosed individuals in a cultural or ideological bubble, resulting in a narrow and more customized view of the world. The choices made by these algorithms are only sometimes transparent. Prime examples include Google Personalized Search results and Facebook's personalized news-stream.\nThe term filter bubble was coined by internet activist Eli Pariser circa 2010. Pariser's book The Filter Bubble (2011) predicted that individualized personalization by algorithmic filtering would lead to intellectual isolation and social fragmentation. The bubble effect may have negative implications for civic discourse, according to Pariser, but contrasting views regard the effect as minimal and addressable. According to Pariser, \"users get less exposure to conflicting viewpoints and are isolated intellectually in their informational bubble.\" He related an example in which one user searched Google for \"BP\" and got investment news about BP, while another searcher got information about the Deepwater Horizon oil spill, noting that the two search results pages were \"strikingly different\" despite use of the same key words. The results of the U.S. presidential election in 2016 have been associated with the influence of social media platforms such as Twitter and Facebook, and as a result have called into question the effects of the \"filter bubble\" phenomenon on user exposure to fake news and echo chambers, spurring new interest in the term, with many concerned that the phenomenon may harm democracy and well-being by making the effects of misinformation worse.",
+      "url": "https://en.wikipedia.org/wiki/Filter_bubble",
       "fetched": "2026-12-16"
     },
     "Fisher information": {
@@ -2282,6 +2512,16 @@
       "url": "https://en.wikipedia.org/wiki/Fractal_analysis",
       "fetched": "2026-12-16"
     },
+    "Frank Bass": {
+      "status": "ok",
+      "title": "Frank Bass",
+      "pageId": 6837537,
+      "revisionId": 1388296604,
+      "description": "American academic (1926–2006)",
+      "extract": "Frank Myron Bass (December 27, 1926 – December 1, 2006) was an American academic in the field of marketing research and marketing science. He was the creator of the Bass diffusion model that describes the adoption of new products and technologies by first-time buyers.",
+      "url": "https://en.wikipedia.org/wiki/Frank_Bass",
+      "fetched": "2026-12-16"
+    },
     "Frank Harary": {
       "status": "ok",
       "title": "Frank Harary",
@@ -2350,6 +2590,26 @@
       "description": "American/Austrian psychologist",
       "extract": "Fritz Heider (19 February 1896 – 2 January 1988) was an Austrian social psychologist whose work was related to the Gestalt school. In 1958, he published The Psychology of Interpersonal Relations, which expanded upon his creations of balance theory and attribution theory. This book presents a wide-ranging analysis of the conceptual framework and the psychological processes that influence human social perception (Malle, 2008). It took 15 years to complete; before it was completed, it had already circulated through a small group of social psychologists.",
       "url": "https://en.wikipedia.org/wiki/Fritz_Heider",
+      "fetched": "2026-12-16"
+    },
+    "Gabriel Tarde": {
+      "status": "ok",
+      "title": "Gabriel Tarde",
+      "pageId": 325489,
+      "revisionId": 1377269509,
+      "description": "French sociologist",
+      "extract": "Jean-Gabriel (de) Tarde (/tɑːrd/; French: [taʁd]; 12 March 1843 – 13 May 1904) was a French sociologist, criminologist and social psychologist who conceived sociology as based on small psychological interactions among individuals (much as if it were chemistry), the fundamental forces being imitation and innovation.",
+      "url": "https://en.wikipedia.org/wiki/Gabriel_Tarde",
+      "fetched": "2026-12-16"
+    },
+    "Garrett Hardin": {
+      "status": "ok",
+      "title": "Garrett Hardin",
+      "pageId": 2025411,
+      "revisionId": 1377668608,
+      "description": "American ecologist (1915–2003)",
+      "extract": "Garrett James Hardin (April 21, 1915 – September 14, 2003) was an American ecologist and microbiologist. He focused his career on the issue of human overpopulation, and is best known for his exposition of the tragedy of the commons in a 1968 paper of the same title in Science, which called attention to \"the damage that innocent actions by individuals can inflict on the environment\". He is also known for Hardin's First Law of Human Ecology: \"We can never do merely one thing. Any intrusion into nature has numerous effects, many of which are unpredictable.\"\nHardin held hardline anti-immigrant positions as well as positions on race and eugenics that have led multiple sources to label him a white nationalist. The Southern Poverty Law Center described his publications as \"frank in their racism and quasi-fascist ethnonationalism\".",
+      "url": "https://en.wikipedia.org/wiki/Garrett_Hardin",
       "fetched": "2026-12-16"
     },
     "Gene Regulatory Networks": {
@@ -2536,6 +2796,16 @@
       "url": "https://en.wikipedia.org/wiki/Glossary_of_graph_theory",
       "fetched": "2026-12-16"
     },
+    "Governance": {
+      "status": "ok",
+      "title": "Governance",
+      "pageId": 652849,
+      "revisionId": 1390583177,
+      "description": "Processes of interacting with people and making decisions",
+      "extract": "Governance is the overall complex system or framework of processes, functions, structures, rules, laws and norms born out of the relationships, interactions, power dynamics and communication within an organized group of individuals. It sets the boundaries of acceptable conduct and practices of different actors of the group and controls their decision-making powers through the creation and enforcement of rules and regulations. Furthermore, it also manages, allocates and mobilizes relevant resources and capacities of different members and sets the overall direction of the group in order to effectively address its specific collective needs, problems and challenges.\nThe concept of governance can be applied to social, political or economic entities (groups of individuals engaged in some purposeful activity) such as a state and its government (public administration), a governed territory, a society, a community, a social group (like a tribe or a family), a formal or informal organization, a corporation, a non-governmental organization, a non-profit organization, a project team, a market, a network or even on the global stage. \"Governance\" can also pertain to a specific sector of activities such as land, environment, health, internet, security, etc. The degree of formality in governance depends on the internal rules of a given entity and its external interactions with similar entities. As such, governance may take many forms, driven by many different motivations and with many different results.\nSmaller groups may rely on informal leadership structures, whereas effective governance of a larger group typically relies on a well-functioning governing body, which is a specific group of people entrusted with the authority and responsibilities to make decisions about the rules, enforcing them and overseeing the smooth operation of the group within the broader framework of governance. The most formal type of a governing body is a government, which has the responsibility and authority to make binding decisions for a specific geopolitical system (like a country) through established rules and guidelines. A government may operate as a democracy where citizens vote on who should govern towards the goal of public good. Beyond governments, other entities can also have governing bodies. These can be legal entities or organizations, such as corporations, companies or non-profit organizations governed by small boards of directors pursuing more specific aims. They can also be socio-political groups including hierarchical political structures, tribes, religious subgroups, or even families. In the case of a state, governance expresses a growing awareness of the ways in which diffuse forms of power and authority can secure order even in the absence of state activity. A variety of external actors without decision-making power can influence this system of state governance. These include lobbies, think-tanks, political parties, non-government organizations, community and media. Governance is also shaped by external factors such as globalization, social movements or technological progress.\nMany institutions of higher education - such as the Balsillie School of International Affairs, Munk School of Global Affairs, Sciences Po Paris, Graduate Institute Geneva, Hertie School, and the London School of Economics, among others - offer governance as an academic subjects. Many social scientists prefer to use the term \"governance\" when discussing the process of governing, because it covers the whole range of institutions and involved relationships.",
+      "url": "https://en.wikipedia.org/wiki/Governance",
+      "fetched": "2026-12-16"
+    },
     "Granger causality": {
       "status": "ok",
       "title": "Granger causality",
@@ -2590,6 +2860,16 @@
       "url": "https://en.wikipedia.org/wiki/Gregory_Chaitin",
       "fetched": "2026-12-16"
     },
+    "Group dynamics": {
+      "status": "ok",
+      "title": "Group dynamics",
+      "pageId": 157894,
+      "revisionId": 1388316490,
+      "description": "System of behaviors within or between social groups",
+      "extract": "Group dynamics is a system of behaviors and psychological processes occurring within a social group (intragroup dynamics), or between social groups (intergroup dynamics). The study of group dynamics can be useful in understanding decision-making behavior, tracking the spread of diseases in society, creating effective therapy techniques, and following the emergence and popularity of new ideas and technologies. These applications of the field are studied in psychology, sociology, anthropology, political science, epidemiology, education, social work, leadership studies, business and managerial studies, as well as communication studies.",
+      "url": "https://en.wikipedia.org/wiki/Group_dynamics",
+      "fetched": "2026-12-16"
+    },
     "Group selection": {
       "status": "ok",
       "title": "Group selection",
@@ -2608,6 +2888,16 @@
       "description": "American mathematician (1904–1993)",
       "extract": "Gustav Arnold Hedlund (May 7, 1904 – March 15, 1993), an American mathematician, was one of the founders of symbolic and topological dynamics.",
       "url": "https://en.wikipedia.org/wiki/Gustav_A._Hedlund",
+      "fetched": "2026-12-16"
+    },
+    "Gustave Le Bon": {
+      "status": "ok",
+      "title": "Gustave Le Bon",
+      "pageId": 164045,
+      "revisionId": 1376548277,
+      "description": "French psychologist (1841–1931)",
+      "extract": "Charles-Marie Gustave Le Bon (7 May 1841 – 13 December 1931) was a leading French polymath whose areas of interest included anthropology, psychology, sociology, medicine, invention, and physics. He is best known for his 1895 work The Crowd: A Study of the Popular Mind, which is considered one of the seminal works of crowd psychology.\nA native of Nogent-le-Rotrou, Le Bon qualified as a doctor of medicine at the University of Paris in 1866. He opted against the formal practice of medicine as a physician, instead beginning his writing career the same year of his graduation. He published a number of medical articles and books before joining the French Army after the outbreak of the Franco-Prussian War. Defeat in the war coupled with being a first-hand witness to the Paris Commune of 1871 strongly shaped Le Bon's worldview. He then travelled widely, touring Europe, Asia and North Africa. He analysed the peoples and the civilisations he encountered under the umbrella of the nascent field of anthropology, developing an essentialist view of humanity, and invented a portable cephalometer during his travels.\nIn the 1890s, he turned to psychology and sociology, in which fields he released his most successful works. Le Bon developed the view that crowds are not the sum of their individual parts, proposing that within crowds there forms a new psychological entity, the characteristics of which are determined by the \"racial unconscious\" of the crowd. At the same time he created his psychological and sociological theories, he performed experiments in physics and published popular books on the subject, anticipating the mass–energy equivalence and prophesising the Atomic Age. Le Bon maintained his eclectic interests up until his death in 1931.\nIgnored or maligned by sections of the French academic and scientific establishment during his life due to his politically conservative and reactionary views, Le Bon was critical of majoritarianism and socialism.",
+      "url": "https://en.wikipedia.org/wiki/Gustave_Le_Bon",
       "fetched": "2026-12-16"
     },
     "H. Eugene Stanley": {
@@ -2658,6 +2948,16 @@
       "description": "German computer scientist",
       "extract": "Hans-Paul Schwefel (born December 4, 1940) is a German computer scientist and professor emeritus at University of Dortmund (now Dortmund University of Technology), where he held the chair of systems analysis from 1985 until 2006. He is one of the pioneers in evolutionary computation and one of the authors responsible for the evolution strategies (Evolutionsstrategien). His work has helped to understand the dynamics of evolutionary algorithms and to put evolutionary computation on formal grounds.\nSchwefel was born in Berlin. He attended the Technische Universität Berlin (TU Berlin) and graduated as an aerospace engineer in 1965 and got his Dr.-Ing. in 1975. While as a student at TU Berlin, he met Ingo Rechenberg in November 1963. Both of them were studying the aero- and space technology and both of them were keen on cybernetics and bionics. Rechenberg was dealing with wall shear stress measurements and Schwefel was responsible for organizing fluid dynamics exercises for other students. Together they were dreaming of a research robot working according to cybernetic principles, but computers became available only later on.\nWhile attending the Hermann Föttinger-Institute for Hydrodynamics (HFI) at TU Berlin, he and Rechenberg began performing experiments upon wings, kinked plates, and other objects related to fluid dynamics. The main objective of those experiments concerned optimizing the shape and/or parameters through mostly small modifications on the real objects, a \"technique\" they called experimental optimization, in order to reduce the drag, increase the thrust, and so on. Applying classical optimization methods (such as Gauss–Seidel and gradient-based techniques) on such experiments showed that those methods are not well suited to be adopted in experimental optimization, mainly due to noisy measurements and/or multimodality. They realized modifying all the variables at same time via a random manner (e.g., small modifications are more frequent than larger ones). This was the seminal idea to bring to light the first, two membered, evolution strategy, which was initially used on a discrete problem (optimization of a kinked plate in a wind tunnel) and was handled without computers.\nSome time later, Schwefel expanded the idea toward evolution strategies to deal with numerical/parametric optimization and, also, has helped to formalize it as it is known nowadays.\nSchwefel was one of the initiators of the Parallel Problem Solving from Nature conference series.",
       "url": "https://en.wikipedia.org/wiki/Hans-Paul_Schwefel",
+      "fetched": "2026-12-16"
+    },
+    "Harrison White": {
+      "status": "ok",
+      "title": "Harrison White",
+      "pageId": 4756214,
+      "revisionId": 1390494733,
+      "description": "American sociologist (1930–2024)",
+      "extract": "Harrison Colyar White (March 21, 1930 – May 18, 2024) was an American sociologist who was the Giddings Professor of Sociology at Columbia University. White played an influential role in the “Harvard Revolution” in social networks and the New York School of relational sociology. He is credited with the development of a number of mathematical models of social structure including vacancy chains and blockmodels. He has been a leader of a revolution in sociology that is still in process, using models of social structure that are based on patterns of relations instead of the attributes and attitudes of individuals.\nAmong social network researchers, White is widely respected. For instance, at the 1997 International Network of Social Network Analysis conference, the organizer held a special “White Tie” event, dedicated to White. Social network researcher Emmanuel Lazega refers to him as both “Copernicus and Galileo” because he invented both the vision and the tools.\nThe most comprehensive documentation of his theories can be found in the book Identity and Control, first published in 1992. A major rewrite of the book appeared in June 2008. In 2011, White received the W.E.B. DuBois Career of Distinguished Scholarship Award from the American Sociological Association, which honors \"scholars who have shown outstanding commitment to the profession of sociology and whose cumulative work has contributed in important ways to the advancement of the discipline.\" Before his retirement to live in Tucson, Arizona, White was interested in sociolinguistics and business strategy as well as sociology.",
+      "url": "https://en.wikipedia.org/wiki/Harrison_White",
       "fetched": "2026-12-16"
     },
     "Hawoong Jeong": {
@@ -2732,6 +3032,26 @@
       "description": "American sociologist (1900–1987)",
       "extract": "Herbert George Blumer (March 7, 1900 – April 13, 1987) was an American sociologist whose main scholarly interests were symbolic interactionism and methods of social research. Believing that individuals create social reality through collective and individual action, he was an avid interpreter and proponent of George Herbert Mead's social psychology, which he labeled symbolic interactionism. Blumer elaborated and developed this line of thought in a series of articles, many of which were brought together in the book Symbolic Interactionism. An ongoing theme throughout his work, he argued that the creation of social reality is a continuous process. Blumer was also a vociferous critic of positivistic methodological ideas in sociology.",
       "url": "https://en.wikipedia.org/wiki/Herbert_Blumer",
+      "fetched": "2026-12-16"
+    },
+    "Herbert Kelman": {
+      "status": "ok",
+      "title": "Herbert Kelman",
+      "pageId": 9449750,
+      "revisionId": 1384347081,
+      "description": "American psychologist (1927–2022)",
+      "extract": "Herbert Chanoch Kelman (March 18, 1927 – March 1, 2022) was an Austrian-born American psychologist who was the Richard Clarke Cabot Professor of Social Ethics at Harvard University. He is known for his work on conflict resolution in the Middle East.",
+      "url": "https://en.wikipedia.org/wiki/Herbert_Kelman",
+      "fetched": "2026-12-16"
+    },
+    "Herd behavior": {
+      "status": "ok",
+      "title": "Herd behavior",
+      "pageId": 20757790,
+      "revisionId": 1390053140,
+      "description": "Behavior of groups without centralized direction",
+      "extract": "Herd behavior is the behavior of individuals in a group acting collectively without centralized direction. The term refers to behavior in animals in herds, packs, bird flocks, fish schools, etc. Voting, demonstrations, riots, general strikes, sporting events, religious gatherings, everyday decision-making, judgement, and opinion-forming may include human herd behavior.",
+      "url": "https://en.wikipedia.org/wiki/Herd_behavior",
       "fetched": "2026-12-16"
     },
     "Hermann Haken": {
@@ -2870,6 +3190,10 @@
       "url": "https://en.wikipedia.org/wiki/Howard_T._Odum",
       "fetched": "2026-12-16"
     },
+    "Human mobility": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Hybrid Models": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -2950,6 +3274,16 @@
       "description": "Belgian physical chemist (1917–2003)",
       "extract": "Viscount Ilya Romanovich Prigogine (/prɪˈɡoʊʒiːn/; Russian: Илья Романович Пригожин; 25 January [O.S. 12 January] 1917 – 28 May 2003) was a Belgian physical chemist of Russian origin, noted for his work on dissipative structures, complex systems, and irreversibility.\nPrigogine's work most notably earned him the 1977 Nobel Prize in Chemistry “for his contributions to non-equilibrium thermodynamics, particularly the theory of dissipative structures”, as well as the Francqui Prize in 1955, and the Rumford Medal in 1976.",
       "url": "https://en.wikipedia.org/wiki/Ilya_Prigogine",
+      "fetched": "2026-12-16"
+    },
+    "Immanuel Wallerstein": {
+      "status": "ok",
+      "title": "Immanuel Wallerstein",
+      "pageId": 675321,
+      "revisionId": 1391283726,
+      "description": "American sociologist and economic historian (1930–2019)",
+      "extract": "Immanuel Maurice Wallerstein (/ˈwɔːlərstiːn/ also /ˈwɔːlərstaɪn/; September 28, 1930 – August 31, 2019) was an American sociologist and economic historian. He is perhaps best known for his development in sociology of world-systems approach. He was a Senior Research Scholar at Yale University from 2000 until his death in 2019, and published bimonthly syndicated commentaries through Agence Global on world affairs from October 1998 to July 2019.\nHe was the 13th president of International Sociological Association (1994–1998).",
+      "url": "https://en.wikipedia.org/wiki/Immanuel_Wallerstein",
       "fetched": "2026-12-16"
     },
     "Immune network theory": {
@@ -3072,6 +3406,26 @@
       "url": "https://en.wikipedia.org/wiki/Ingo_Rechenberg",
       "fetched": "2026-12-16"
     },
+    "Institution": {
+      "status": "ok",
+      "title": "Institution",
+      "pageId": 294833,
+      "revisionId": 1383239336,
+      "description": "Structure or mechanism of social order",
+      "extract": "An institution is a humanly devised structure of rules and norms that shape and constrain social behavior. All definitions of institutions generally entail that there is a level of persistence and continuity. Laws, rules, social conventions and norms are all examples of institutions. Institutions vary in their level of formality and informality. Institutions embody a great deal of knowledge of how to do things in society and have been described as the social science equivalent of theories in the natural sciences.\nInstitutions are a principal object of study in social sciences such as political science, anthropology, economics, and sociology (the latter described by Émile Durkheim as the \"science of institutions, their genesis and their functioning\"). Primary or meta-institutions are institutions such as the family or money that are broad enough to encompass sets of related institutions. Institutions are also a central concern for law, the formal mechanism for political rule-making and enforcement. Historians study and document the founding, growth, decay and development of institutions as part of political, economic and cultural history.",
+      "url": "https://en.wikipedia.org/wiki/Institution",
+      "fetched": "2026-12-16"
+    },
+    "Institutions": {
+      "status": "redirect",
+      "title": "Institution",
+      "pageId": 294833,
+      "revisionId": 1383239336,
+      "description": "Structure or mechanism of social order",
+      "extract": "An institution is a humanly devised structure of rules and norms that shape and constrain social behavior. All definitions of institutions generally entail that there is a level of persistence and continuity. Laws, rules, social conventions and norms are all examples of institutions. Institutions vary in their level of formality and informality. Institutions embody a great deal of knowledge of how to do things in society and have been described as the social science equivalent of theories in the natural sciences.\nInstitutions are a principal object of study in social sciences such as political science, anthropology, economics, and sociology (the latter described by Émile Durkheim as the \"science of institutions, their genesis and their functioning\"). Primary or meta-institutions are institutions such as the family or money that are broad enough to encompass sets of related institutions. Institutions are also a central concern for law, the formal mechanism for political rule-making and enforcement. Historians study and document the founding, growth, decay and development of institutions as part of political, economic and cultural history.",
+      "url": "https://en.wikipedia.org/wiki/Institution",
+      "fetched": "2026-12-16"
+    },
     "Interactome": {
       "status": "ok",
       "title": "Interactome",
@@ -3186,6 +3540,16 @@
       "url": "https://en.wikipedia.org/wiki/John_Woodland_Hastings",
       "fetched": "2026-12-16"
     },
+    "Jacob L. Moreno": {
+      "status": "ok",
+      "title": "Jacob L. Moreno",
+      "pageId": 1812202,
+      "revisionId": 1391837214,
+      "description": "Romanian-American psychiatrist (1889–1974)",
+      "extract": "Jacob Levy Moreno (born Iacob Levy; May 18, 1889 – May 14, 1974) was a Romanian-American psychiatrist, psychosociologist, and educator, the founder of psychodrama, and the foremost pioneer of group psychotherapy. During his lifetime, he was recognized as one of the leading social scientists.",
+      "url": "https://en.wikipedia.org/wiki/Jacob_L._Moreno",
+      "fetched": "2026-12-16"
+    },
     "Jacob Ziv": {
       "status": "ok",
       "title": "Jacob Ziv",
@@ -3270,6 +3634,16 @@
       "url": "https://en.wikipedia.org/wiki/James_Grier_Miller",
       "fetched": "2026-12-16"
     },
+    "James H. Fowler": {
+      "status": "ok",
+      "title": "James H. Fowler",
+      "pageId": 11551652,
+      "revisionId": 1383235354,
+      "description": "American social scientist (born 1970)",
+      "extract": "James H. Fowler (born February 18, 1970) is an American social scientist specializing in social networks, cooperation, political participation, and genopolitics (the study of the genetic basis of political behavior). He is currently Professor of Medical Genetics in the School of Medicine and Professor of Political Science in the Division of Social Science at the University of California, San Diego. He was named a 2010 Fellow of the John Simon Guggenheim Foundation.",
+      "url": "https://en.wikipedia.org/wiki/James_H._Fowler",
+      "fetched": "2026-12-16"
+    },
     "James J. Collins": {
       "status": "ok",
       "title": "James J. Collins",
@@ -3298,6 +3672,16 @@
       "description": "American physicist and mathematician (born 1955)",
       "extract": "James P. Crutchfield (born 1955) is an American mathematician and physicist. He received his B.A. summa cum laude in physics and mathematics from the University of California, Santa Cruz, in 1979 and his Ph.D. in physics there in 1983. Currently, he is a Distinguished Professor Emeritus of Physics and Astronomy at the University of California, Davis, where he directs the Complexity Sciences Center—a research and graduate program in complex systems.\nPrior to this, he was Research Professor at the Santa Fe Institute for many years, where he ran the Dynamics of Learning Group and SFI's Network Dynamics Program funded by Intel Research. From 1985 to 1997, he was a Research Physicist in the Physics Department at the University of California, Berkeley. He has been a Visiting Research Professor in the Sloan Center for Theoretical Neurobiology, University of California, San Francisco; in the Physics Department, California Institute of Technology, Pasadena, California, and in the Institute for Advanced Study, University of Amsterdam, Netherlands; and a Postdoctoral Fellow of the Miller Institute for Basic Research in Science at UCB; a UCB Physics Department IBM Postdoctoral Fellow in condensed matter physics; a Distinguished Visiting Research Professor of the Beckman Institute at the University of Illinois, Urbana-Champaign; and a Bernard Osher Fellow at the San Francisco Exploratorium.",
       "url": "https://en.wikipedia.org/wiki/James_P._Crutchfield",
+      "fetched": "2026-12-16"
+    },
+    "James Samuel Coleman": {
+      "status": "ok",
+      "title": "James Samuel Coleman",
+      "pageId": 612754,
+      "revisionId": 1382337317,
+      "description": "American sociologist (1926–1995)",
+      "extract": "James Samuel Coleman (May 12, 1926 – March 25, 1995) was an American sociologist, theorist, and empirical researcher, based chiefly at the University of Chicago.\nHe served as president of the American Sociological Association in 1991–1992. He studied the sociology of education and public policy, and was one of the earliest users of the term social capital. He may be considered one of the original neoconservatives in sociology. His work Foundations of Social Theory (1990) influenced countless sociological theories, and his works The Adolescent Society (1961) and \"Coleman Report\" (Equality of Educational Opportunity, 1966) were two of the most cited books in educational sociology. The landmark Coleman Report helped transform educational theory and reshape national education policies, and it influenced public and scholarly opinion regarding the role of schooling in determining equality and productivity in the United States.",
+      "url": "https://en.wikipedia.org/wiki/James_Samuel_Coleman",
       "fetched": "2026-12-16"
     },
     "Jan Smuts": {
@@ -3334,6 +3718,16 @@
       "url": "https://en.wikipedia.org/wiki/Jessica_Flack",
       "fetched": "2026-12-16"
     },
+    "John Arundel Barnes": {
+      "status": "ok",
+      "title": "John Arundel Barnes",
+      "pageId": 34230070,
+      "revisionId": 1336121344,
+      "description": "Australian and British anthropologist",
+      "extract": "John Arundel Barnes FBA (9 September 1918 – 13 September 2010) was an Australian and British social anthropologist. Until his death in 2010, Barnes held the post of Emeritus Professor of Sociology, Fellow of Churchill College. From 1969 to 1982, he held the post of Professor of Sociology at the University of Cambridge. Previous positions include faculty posts in social anthropology at the University of Sydney and the Australian National University in Canberra, He also was associated with Academy of the Social Sciences in Australia, University College London, St John's College, Cambridge, Balliol College, Oxford and the Rhodes-Livingstone Institute. Barnes was a student of Max Gluckman in the Manchester School.",
+      "url": "https://en.wikipedia.org/wiki/John_Arundel_Barnes",
+      "fetched": "2026-12-16"
+    },
     "John Henry Holland": {
       "status": "ok",
       "title": "John Henry Holland",
@@ -3362,6 +3756,16 @@
       "description": "American computer scientist",
       "extract": "John R. Koza is a computer scientist and a former adjunct professor at Stanford University, most notable for his work in pioneering the use of genetic programming for the optimization of complex problems. Koza co-founded Scientific Games Corporation, a company which builds computer systems to run state lotteries in the United States. John Koza is also credited with being the creator of the 'scratch card' with the help of retail promotions specialist Daniel Bower.\nKoza was born in 1944 and earned a bachelor's degree in computer science from the University of Michigan, being the second person to ever earn a bachelor's degree in computer science. He earned a doctoral degree in computer science from the University of Michigan in 1972.\nKoza was featured in Popular Science for his work on evolutionary programming that alters its own code to find far more complex solutions. The machine, which he calls the \"invention machine\", has created antennae, circuits, and lenses, and has received a patent from the US Patent Office.",
       "url": "https://en.wikipedia.org/wiki/John_Koza",
+      "fetched": "2026-12-16"
+    },
+    "John Law (sociologist)": {
+      "status": "ok",
+      "title": "John Law (sociologist)",
+      "pageId": 2627033,
+      "revisionId": 1379596637,
+      "description": "British sociologist (born 1946)",
+      "extract": "John Law (born 16 May 1946), is a sociologist and science and technology studies scholar, currently on the Faculty of Social Sciences at the Open University. He has remained one of the leading proponents of Actor-Network Theory together with Madeleine Akrich, Michel Callon and Bruno Latour.",
+      "url": "https://en.wikipedia.org/wiki/John_Law_(sociologist)",
       "fetched": "2026-12-16"
     },
     "John Maynard Smith": {
@@ -3598,6 +4002,16 @@
       "description": "Exactly solvable model of coupled oscillators",
       "extract": "The Kuramoto model (or Kuramoto–Daido model), first proposed by Yoshiki Kuramoto (蔵本 由紀, Kuramoto Yoshiki), is a mathematical model used in describing synchronization. More specifically, it is a model for the behavior of a large set of coupled oscillators. Its formulation was motivated by the behavior of systems of chemical and biological oscillators, and it has found widespread applications in areas such as neuroscience and oscillating flame dynamics. Kuramoto was quite surprised when the behavior of some physical systems, namely coupled arrays of Josephson junctions, followed his model.\nThe model makes several assumptions, including that there is weak coupling, that the oscillators are identical or nearly identical, and that interactions depend sinusoidally on the phase difference between each pair of objects.",
       "url": "https://en.wikipedia.org/wiki/Kuramoto_model",
+      "fetched": "2026-12-16"
+    },
+    "Kurt Lewin": {
+      "status": "ok",
+      "title": "Kurt Lewin",
+      "pageId": 1976138,
+      "revisionId": 1385944342,
+      "description": "German-American psychologist (1890–1947)",
+      "extract": "Kurt Zadek Lewin or Kurt Tsadek Lewin (/ˈluːɪn, ləˈviːn/ LOO-in, lə-VEEN; German: [leˈviːn]; 9 September 1890 – 12 February 1947) was a German-American psychologist, known as one of the modern pioneers of social, organizational, and applied psychology in the United States. During his professional career, Lewin's academic research and writings focuses on applied research, action research, and group communication.\nLewin is often recognized as the \"founder of social psychology\" and was one of the first to study group dynamics and organizational development. A Review of General Psychology survey, published in 2002, ranked Lewin as the 18th-most cited psychologist of the 20th century. During his career, he was affiliated with several U.S. and European universities, including the University of Berlin, Cornell University, MIT, Stanford University, and the University of Iowa.",
+      "url": "https://en.wikipedia.org/wiki/Kurt_Lewin",
       "fetched": "2026-12-16"
     },
     "Kurt Wiesenfeld": {
@@ -3880,6 +4294,16 @@
       "url": "https://en.wikipedia.org/wiki/Lorenz_system",
       "fetched": "2026-12-16"
     },
+    "Lorenz von Stein": {
+      "status": "ok",
+      "title": "Lorenz von Stein",
+      "pageId": 2221326,
+      "revisionId": 1379801061,
+      "description": "German legal scholar (1815–1890)",
+      "extract": "Lorenz von Stein (18 November 1815 – 23 September 1890) was a German economist, sociologist, and public administration scholar from Eckernförde. As an advisor to Meiji period Japan, his liberal political views influenced the wording of the Constitution of the Empire of Japan as well as major constitutional thinkers such as Rudolf von Gneist.\nAccording to Colin Gordon, Stein articulated a \"vision of a liberal state as active historic partner in the making of civil society\" and called for \"a tabling of the question of class formation as part of the state's agenda.\" Stein advocated a combination of constitutional liberal state with a welfare state, and has been called the \"intellectual father of the welfare state. Stein and other Hegelian liberals, such as Robert von Mohl, also had a profound influence on American progressivism.",
+      "url": "https://en.wikipedia.org/wiki/Lorenz_von_Stein",
+      "fetched": "2026-12-16"
+    },
     "Lossless compression": {
       "status": "ok",
       "title": "Lossless compression",
@@ -3910,6 +4334,16 @@
       "url": "https://en.wikipedia.org/wiki/Louvain_method",
       "fetched": "2026-12-16"
     },
+    "Luc Steels": {
+      "status": "ok",
+      "title": "Luc Steels",
+      "pageId": 385879,
+      "revisionId": 1391147740,
+      "description": "Belgian computer scientist and artist (born 1952)",
+      "extract": "Luc Leo Steels (born 22 January 1952) is a Belgian scientist and artist. Steels works with artificial intelligence in Europe who has made contributions to expert systems, behavior-based robotics, artificial life and evolutionary computational linguistics. He was a fellow of the Catalan Institution for Research and Advanced Studies (ICREA) associated as a research professor with the Institute of Evolutionary Biology (UPF/CSIC) in Barcelona. He was formerly founding Director of the Artificial Intelligence Laboratory of the Vrije Universiteit Brussel and founding director of the Sony Computer Science Laboratory in Paris. Steels has collaborated with visual artists and theater makers and composed music for opera.",
+      "url": "https://en.wikipedia.org/wiki/Luc_Steels",
+      "fetched": "2026-12-16"
+    },
     "Ludwig Boltzmann": {
       "status": "ok",
       "title": "Ludwig Boltzmann",
@@ -3928,6 +4362,16 @@
       "description": "Austrian biologist and systems theorist (1901–1972)",
       "extract": "Karl Ludwig von Bertalanffy (19 September 1901 – 12 June 1972) was an Austrian biologist known as one of the founders of general systems theory (GST). This is an interdisciplinary practice that describes systems with interacting components, applicable to biology, cybernetics and other fields. Bertalanffy proposed that the classical laws of thermodynamics might be applied to closed systems, but not necessarily to \"open systems\" such as living things. His mathematical model of an organism's growth over time, published in 1934, is still in use today.\nBertalanffy grew up in Austria and subsequently worked in Vienna, London, Canada, and the United States.",
       "url": "https://en.wikipedia.org/wiki/Ludwig_von_Bertalanffy",
+      "fetched": "2026-12-16"
+    },
+    "Luigi Luca Cavalli-Sforza": {
+      "status": "ok",
+      "title": "Luigi Luca Cavalli-Sforza",
+      "pageId": 163851,
+      "revisionId": 1372745486,
+      "description": "Italian population geneticist (1922–2018)",
+      "extract": "Luigi Luca Cavalli-Sforza (pronounced [luˈiːdʒi ˈluːka kaˈvalli ˈsfɔrtsa]; 25 January 1922 – 31 August 2018) was an Italian geneticist. He was a population geneticist who taught at the University of Parma, the University of Pavia, and then at Stanford University.",
+      "url": "https://en.wikipedia.org/wiki/Luigi_Luca_Cavalli-Sforza",
       "fetched": "2026-12-16"
     },
     "Lyapunov Exponents": {
@@ -3952,6 +4396,16 @@
       "description": "American evolutionary biologist (1938–2011)",
       "extract": "Lynn Margulis (born Lynn Petra Alexander; March 5, 1938 – November 22, 2011) was an American evolutionary biologist, who was the primary modern proponent for the significance of symbiosis in evolution. In particular, Margulis transformed and fundamentally framed biologists' understanding of the evolution of the eukaryotes, organisms with nuclei in their cells. She proposed that they came into being by symbiotic mergers of bacteria. Margulis was the co-developer of the Gaia hypothesis with the British chemist James Lovelock, proposing that the Earth functions as a unified self-regulating system, and the principal defender and promulgator of the five kingdom classification of Robert Whittaker.\nThroughout her career, Margulis' work could arouse intense objections, and her formative paper, \"On the Origin of Mitosing Cells\", appeared in 1967 after being rejected by about fifteen journals. Still a junior faculty member at Boston University at the time, her theory that cell organelles such as mitochondria and chloroplasts were once independent bacteria was largely ignored for another decade, becoming widely accepted only after it was powerfully substantiated through genetic evidence. Margulis was elected a member of the US National Academy of Sciences in 1983. President Bill Clinton presented her the National Medal of Science in 1999. The Linnean Society of London awarded her the Darwin-Wallace Medal in 2008.\nMargulis was a strong critic of neo-Darwinism. Her position sparked lifelong debate with leading neo-Darwinian biologists, including Richard Dawkins, George C. Williams, and John Maynard Smith. Margulis' work on symbiosis and her endosymbiotic theory had important predecessors, going back to the mid-19th century – notably Andreas Franz Wilhelm Schimper, Konstantin Mereschkowski, Boris Kozo-Polyansky, and Ivan Wallin – and Margulis not only promoted greater recognition for their contributions, but personally oversaw the first English translation of Kozo-Polyansky's Symbiogenesis: A New Principle of Evolution, which appeared the year before her death. Many of her major works, particularly those intended for a general readership, were collaboratively written with her son Dorion Sagan.\nIn 2002, Discover magazine recognized Margulis as one of the 50 most important women in science.",
       "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
+      "fetched": "2026-12-16"
+    },
+    "Mancur Olson": {
+      "status": "ok",
+      "title": "Mancur Olson",
+      "pageId": 1287116,
+      "revisionId": 1379800791,
+      "description": "American economist and political scientist (1932–1998)",
+      "extract": "Mancur Lloyd Olson Jr. (/ˈmænsər/; January 22, 1932 – February 19, 1998) was an American economist and political scientist who taught at the University of Maryland, College Park. His most influential contributions were to new institutional economics, and focused on the role played by private property, taxation, public goods, collective action, and contract rights in economic development.",
+      "url": "https://en.wikipedia.org/wiki/Mancur_Olson",
       "fetched": "2026-12-16"
     },
     "Manfred Eigen": {
@@ -3982,6 +4436,16 @@
       "description": "Italian researcher in evolutionary computing",
       "extract": "Marco Dorigo (born 26 August 1961, in Milan, Italy) is a research director for the Belgian Funds for Scientific Research and a co-director of IRIDIA, the artificial intelligence lab of the Université libre de Bruxelles. He received a PhD in System and Information Engineering in 1992 from the Polytechnic University of Milan with a thesis titled Optimization, learning, and natural algorithms. He is the leading proponent of the ant colony optimization metaheuristic (see his book published by MIT Press in 2004), and one of the founders of the swarm intelligence research field. Recently he got involved with research in swarm robotics: he is the coordinator of Swarm-bots: Swarms of self-assembling artifacts and of Swarmanoid: Towards humanoid robotic swarms, two swarm robotics projects funded by the Future and Emerging Technologies Program of the European Commission. He is also the founding editor and editor in chief of Swarm Intelligence, the principal peer-reviewed publication dedicated to reporting research and new developments in this multidisciplinary field.\nFor these contributions, in 2003 he was awarded the Marie Curie Research Excellence Award by the European Commission; on 22 November 2005, he was presented the Dr A. De Leeuw-Damry-Bourlart award in Applied Sciences by the King of Belgium, Albert II; in 2007 he received the Cajastur International Prize for Soft Computing, awarded by the European Centre for Soft Computing; and in 2015 he received the IEEE Frank Rosenblatt Award. He is the recipient of an ERC Advanced Grant (2010). He is the most cited author in three journals:\nHe was named as an ACM Fellow in the 2025 class of fellows.",
       "url": "https://en.wikipedia.org/wiki/Marco_Dorigo",
+      "fetched": "2026-12-16"
+    },
+    "Marcus Feldman": {
+      "status": "ok",
+      "title": "Marcus Feldman",
+      "pageId": 40428711,
+      "revisionId": 1372331445,
+      "description": "Australian-American evolutionary biologist",
+      "extract": "Marcus William Feldman (born 14 November 1942) is the Burnet C. and Mildred Finley Wohlford Professor of Biological Sciences, director of the Morrison Institute for Population and Resource Studies, and co-director of the Center for Computational, Evolutionary and Human Genomics (CEHG) at Stanford University. He is an Australian-born mathematician turned American theoretical biologist, best known for his mathematical evolutionary theory and computational studies in evolutionary biology, and for originating with L. L. Cavalli-Sforza the theory of cultural evolution.",
+      "url": "https://en.wikipedia.org/wiki/Marcus_Feldman",
       "fetched": "2026-12-16"
     },
     "Margaret Mead": {
@@ -4044,6 +4508,10 @@
       "url": "https://en.wikipedia.org/wiki/Marston_Morse",
       "fetched": "2026-12-16"
     },
+    "Marta C. González": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Martin Nowak": {
       "status": "ok",
       "title": "Martin Nowak",
@@ -4100,6 +4568,16 @@
       "description": "Thought experiment of 1867",
       "extract": "Maxwell's demon is a thought experiment that appears to disprove the second law of thermodynamics. It was proposed by the physicist James Clerk Maxwell in 1867. In his first letter, Maxwell referred to the entity as a \"finite being\" or a \"being who can play a game of skill with the molecules\". Lord Kelvin would later call it a \"demon\".\nIn the thought experiment, a demon controls a door between two chambers containing gas. As individual gas molecules (or atoms) approach the door, the demon quickly opens and closes the door to allow only fast-moving molecules to pass through in one direction, and only slow-moving molecules to pass through in the other. Because the kinetic temperature of a gas depends on the velocities of its constituent molecules, the demon's actions cause one chamber to warm up and the other to cool down. This would decrease the total entropy of the system, seemingly without applying any work, thereby violating the second law of thermodynamics.\nThe concept of Maxwell's demon has provoked substantial debate in the philosophy of science and theoretical physics, which continues to the present day. It stimulated work on the relationship between thermodynamics and information theory. Most scientists argue that, on theoretical grounds, no device can violate the second law in this way. Other researchers have implemented forms of Maxwell's demon in experiments, though they all differ from the thought experiment to some extent and none have been shown to violate the second law.",
       "url": "https://en.wikipedia.org/wiki/Maxwell's_demon",
+      "fetched": "2026-12-16"
+    },
+    "Memetics": {
+      "status": "ok",
+      "title": "Memetics",
+      "pageId": 19770,
+      "revisionId": 1389989310,
+      "description": "Study of self-replicating units of culture",
+      "extract": "Memetics, or the study of memes, is an emerging discipline in cultural evolution, based on the idea that culture can be reduced to the study of cultural units, called memes: ideas, behaviors, beliefs, and expressions that spread from person to person in a culture through imitation. The term \"meme\" was coined by biologist Richard Dawkins in his 1976 book The Selfish Gene, to illustrate the principle that he later called \"Universal Darwinism\". All evolutionary processes depend on information being copied, varied, and selected, a process also known as variation with selective retention. The conveyor of the information being copied is known as the replicator, with the gene functioning as the replicator in biological evolution. Dawkins proposed that the same process drives cultural evolution, and he called this second replicator the \"meme\", citing examples such as musical tunes, catchphrases, fashions, and technologies. Like genes, memes are selfish replicators and have causal efficacy; in other words, their properties influence their chances of being copied and passed on. Some succeed because they are valuable or useful to their human hosts while others are more like viruses.\nJust as genes can work together to form co-adapted gene complexes, so form groups of memes acting together co-adapted meme complexes or memeplexes. Memeplexes include (among many other things) languages, traditions, scientific theories, financial institutions, and religions. Dawkins famously referred to religions as \"viruses of the mind\".\nAmong proponents of memetics are psychologist Susan Blackmore, author of The Meme Machine, who argues that when our ancestors began imitating behaviours, they let loose a second replicator and co-evolved to become the \"meme machines\" that copy, vary, and select memes in culture. Philosopher Daniel Dennett develops memetics extensively, notably in his books Darwin's Dangerous Idea, and From Bacteria to Bach and Back. He describes the units of memes as \"the smallest elements that replicate themselves with reliability and fecundity\", and claims that \"Human consciousness is itself a huge complex of memes.\" In The Beginning of Infinity, the physicist David Deutsch contrasts static societies that depend on anti-rational memes, which suppress innovation and creativity, with dynamic societies based on rational memes that encourage enlightenment values, scientific curiosity, and progress.\nCriticisms of memetics include claims that memes do not exist, that the analogy with genes is false, that the units cannot be specified, that culture does not evolve through imitation, and that the sources of variation are intelligently designed rather than random. Critics of memetics include biologist Stephen Jay Gould who calls memetics a \"meaningless metaphor\". Philosopher Dan Sperber argues against memetics as a viable approach to cultural evolution because cultural items are not directly copied or imitated but are reproduced. Anthropologist Robert Boyd and biologist Peter Richerson work within the alternative, and more mainstream, field of cultural evolution theory and gene-culture coevolution. Dual inheritance theory has much in common with memetics but rejects the idea that memes are replicators. From this perspective, memetics is seen as just one of several approaches to cultural evolution and one that is generally considered less useful than the alternatives of gene-culture coevolution or dual inheritance theory. The main difference is that dual inheritance theory ultimately depends on biological advantage to genes, whereas memetics treats memes as a second replicator in its own right. Memetics also extends to the analysis of Internet culture, including Internet memes.",
+      "url": "https://en.wikipedia.org/wiki/Memetics",
       "fetched": "2026-12-16"
     },
     "Metabolic Networks": {
@@ -4190,6 +4668,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Michel Callon": {
+      "status": "ok",
+      "title": "Michel Callon",
+      "pageId": 2626472,
+      "revisionId": 1379596812,
+      "description": "French sociologist and philosopher of science (1945–2025)",
+      "extract": "Michel Callon (1945 – 28 July 2025) was a French sociologist who was a professor of sociology at the École des mines de Paris and member of the Centre de sociologie de l'innovation. He was an author in the field of Science and Technology Studies and one of the leading proponents of actor–network theory (ANT) with Madeleine Akrich, John Law and Bruno Latour. Callon died on 28 July 2025.",
+      "url": "https://en.wikipedia.org/wiki/Michel_Callon",
+      "fetched": "2026-12-16"
+    },
     "Michel Hénon": {
       "status": "ok",
       "title": "Michel Hénon",
@@ -4198,6 +4686,16 @@
       "description": "French mathematician and astronomer (1931–2013)",
       "extract": "Michel Hénon (French: [enɔ̃]; 23 July 1931, Paris – 7 April 2013, Nice) was a French mathematician and astronomer. He worked for a long time at the Nice Observatory.\nIn astronomy, Hénon is well known for his contributions to stellar dynamics. In the late 1960s and early 1970s he made important contributions on the dynamical evolution of star clusters, in particular globular clusters. He developed a numerical technique using Monte Carlo methods to follow the dynamical evolution of a spherical star cluster much faster than the so-called n-body methods.\nIn mathematics, he is well known for the Hénon map, a simple discrete dynamical system that exhibits chaotic behavior. He published a two-volume work on the restricted three-body problem.\nIn 1978 he was awarded the Prix Jean Ricard.\nThe European Space Agency's HENON spacecraft is named after him and will use a type of orbit he developed.",
       "url": "https://en.wikipedia.org/wiki/Michel_H%C3%A9non",
+      "fetched": "2026-12-16"
+    },
+    "Michelle Girvan": {
+      "status": "ok",
+      "title": "Michelle Girvan",
+      "pageId": 64518546,
+      "revisionId": 1381799229,
+      "description": "American physicist",
+      "extract": "Michelle Girvan (born 1977) is an American physicist and network scientist whose research combines methods from dynamical systems, graph theory, and statistical mechanics and applies them to problems including epidemiology, gene regulation, and the study of Information cascades. She is one of the namesakes of the Girvan–Newman algorithm, used to detect community structure in complex systems.\nGirvan is a professor of physics at the University of Maryland, College Park.",
+      "url": "https://en.wikipedia.org/wiki/Michelle_Girvan",
       "fetched": "2026-12-16"
     },
     "Microbial Systems": {
@@ -4298,6 +4796,16 @@
       "url": "https://en.wikipedia.org/wiki/Morphogenesis",
       "fetched": "2026-12-16"
     },
+    "Morton Grodzins": {
+      "status": "ok",
+      "title": "Morton Grodzins",
+      "pageId": 3904885,
+      "revisionId": 1345246958,
+      "description": "American political scientist (1917–1964)",
+      "extract": "Morton M. Grodzins (11 August 1917 – 7 March 1964) was a professor of political science at the University of Chicago, as well as a dean of the school and an editor at University of Chicago Press. He is known for coining the term \"tipping point\" in studies of white flight, such as \"Metropolitan Segregation\" (1957) and The Metropolitan Area as a Racial Problem (1958). His theories related to Tipping Point were later made famous by Canadian journalist Malcolm Gladwell and his book, The Tipping Point. His book Americans Betrayed (1949) was the first major study criticizing the Japanese-American internment during World War II, based on his and others' work at the Japanese-American Evacuation and Resettlement Study at University of California, Berkeley. His book Making un-Americans (1955) looked at Cold War paranoia in a critical light. Owing to his concern about the threat of nuclear war, he played a leading role in the Pugwash Conferences on Science and World Affairs. He also wrote major studies of American federalism, in which he criticized the idea that the federal, state, and local governments operated distinctly from one another. He argued that the governments resembled a marble cake where the different flavors blended together rather than remaining in layers. This concept of cooperative federalism was distinct from dual federalism.",
+      "url": "https://en.wikipedia.org/wiki/Morton_Grodzins",
+      "fetched": "2026-12-16"
+    },
     "Multi-Agent Systems": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -4386,6 +4894,16 @@
       "description": "Measure of dependence between two variables",
       "extract": "In probability theory and information theory, the mutual information (MI) of two random variables is a measure of the mutual dependence between the two variables. More specifically, it quantifies the \"amount of information\" (in units such as shannons (bits), nats or hartleys) obtained about one random variable by observing the other random variable. The concept of mutual information is intimately linked to that of entropy of a random variable, a fundamental notion in information theory that quantifies the expected \"amount of information\" held in a random variable.\nNot limited to real-valued random variables and linear dependence like the correlation coefficient, MI is more general and determines how different the joint distribution of the pair (X,Y) is from the product of the marginal distributions of X and Y. MI is the expected value of the pointwise mutual information (PMI).\nThe quantity was defined and analyzed by Claude Shannon in his landmark paper \"A Mathematical Theory of Communication\", although he did not call it \"mutual information\". This term was coined later by Robert Fano. Mutual Information is also known as information gain.",
       "url": "https://en.wikipedia.org/wiki/Mutual_information",
+      "fetched": "2026-12-16"
+    },
+    "Muzafer Sherif": {
+      "status": "ok",
+      "title": "Muzafer Sherif",
+      "pageId": 61705026,
+      "revisionId": 1388834262,
+      "description": "Turkish-American psychologist (1906–1988)",
+      "extract": "Muzafer Sherif (born Muzaffer Şerif Başoğlu; July 29, 1906 – October 16, 1988) was a Turkish-American social psychologist. He helped develop social judgment theory and realistic conflict theory.\nSherif was a founder of modern social psychology who developed several unique and powerful techniques for understanding social processes, particularly social norms and social conflict. Many of his original contributions to social psychology have been absorbed into the field so fully that his role in the development and discovery has disappeared. Other reformulations of social psychology have taken his contributions for granted, and re-presented his ideas as new.",
+      "url": "https://en.wikipedia.org/wiki/Muzafer_Sherif",
       "fetched": "2026-12-16"
     },
     "Nelson Hairston": {
@@ -4524,6 +5042,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Nicholas Christakis": {
+      "status": "ok",
+      "title": "Nicholas Christakis",
+      "pageId": 21566523,
+      "revisionId": 1390994275,
+      "description": "American physician and sociologist (born 1962)",
+      "extract": "Nicholas A. Christakis (US: /ˌnɪkələs krɪˌstɑːkɪs/ NIK-ə-liss kriss-TAK-iss) (born May 7, 1962) is an American and Greek sociologist and physician known for his research on social networks and on the social, economic, biological, and evolutionary determinants of human welfare (including the behavior, health, and capabilities of individuals and groups). He is the Sterling Professor of Social and Natural Science at Yale University, where he directs the Human Nature Lab. He is also the codirector of the Yale Institute for Network Science.\nChristakis was elected a Fellow of the National Academy of Sciences in 2024. He was elected a Fellow of the National Academy of Medicine in 2006; of the American Association for the Advancement of Science in 2010; and of the American Academy of Arts and Sciences in 2017. In 2021, he received an honorary degree in economics from the University of Athens, Greece. He was awarded the Barry Prize for Distinguished Intellectual Achievement by the American Academy of Sciences and Letters in 2024.\nIn 2009, Christakis was named to the Time 100, Time magazine's list of the 100 most influential people in the world. In 2009 and again in 2010, he was named by Foreign Policy magazine to its list of top global thinkers.",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Christakis",
+      "fetched": "2026-12-16"
+    },
     "Nicholas Metropolis": {
       "status": "ok",
       "title": "Nicholas Metropolis",
@@ -4648,6 +5176,30 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Organizational network": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Organizational network analysis": {
+      "status": "ok",
+      "title": "Organizational network analysis",
+      "pageId": 10141125,
+      "revisionId": 1377995819,
+      "description": null,
+      "extract": "Organizational network analysis (ONA) is a method for studying communication and socio-technical networks within a formal organization. This technique creates statistical and graphical models of the people, tasks, groups, knowledge and resources of organizational systems. It is based on social network theory and more specifically, dynamic network analysis.",
+      "url": "https://en.wikipedia.org/wiki/Organizational_network_analysis",
+      "fetched": "2026-12-16"
+    },
+    "Origin of language": {
+      "status": "ok",
+      "title": "Origin of language",
+      "pageId": 620396,
+      "revisionId": 1390057973,
+      "description": "Relationship between language and human evolution",
+      "extract": "The origin of language, its relationship with human evolution, and its consequences have been subjects of study for centuries. Scholars wishing to study the origins of language draw inferences from evidence such as the fossil record, archaeological evidence, and contemporary language diversity. They may also study language acquisition as well as comparisons between human language and systems of animal communication (particularly those of other primates). Many argue for the close relation between the origins of language and the origins of modern human behavior, but there is little agreement about the facts and implications of this connection.\nThe shortage of direct, empirical evidence has caused many scholars to regard the entire topic as unsuitable for serious study; in 1866, the Linguistic Society of Paris banned any existing or future debates on the subject, a prohibition which remained influential across much of the Western world until the late twentieth century. Various hypotheses have been developed on the emergence of language.\nWhile Charles Darwin's theory of evolution by natural selection had provoked a surge of speculation on the origin of language over a century and a half ago, the speculations had not resulted in a scientific consensus by 1996. Despite this, academic interest had returned to the topic by the early 1990s. Linguists, archaeologists, psychologists, and anthropologists have renewed the investigation into the origin of language with modern methods.",
+      "url": "https://en.wikipedia.org/wiki/Origin_of_language",
+      "fetched": "2026-12-16"
+    },
     "Oscillator Networks": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -4716,6 +5268,16 @@
       "url": "https://en.wikipedia.org/wiki/Paul_Baran",
       "fetched": "2026-12-16"
     },
+    "Paul Bloom (psychologist)": {
+      "status": "ok",
+      "title": "Paul Bloom (psychologist)",
+      "pageId": 8709704,
+      "revisionId": 1388733649,
+      "description": "Canadian-American psychologist",
+      "extract": "Paul Bloom (born December 24, 1963) is a Canadian-American psychologist. He is the Brooks and Suzanne Ragen Professor Emeritus of psychology and cognitive science at Yale University and Professor of Psychology at the University of Toronto. His research explores how children and adults understand the physical and social world, with special focus on language, morality, religion, fiction, and art.",
+      "url": "https://en.wikipedia.org/wiki/Paul_Bloom_(psychologist)",
+      "fetched": "2026-12-16"
+    },
     "Paul Ehrenfest": {
       "status": "ok",
       "title": "Paul Ehrenfest",
@@ -4774,6 +5336,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Peter Clifford (mathematician)": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Peter Grassberger": {
       "status": "ok",
       "title": "Peter Grassberger",
@@ -4796,6 +5362,16 @@
     },
     "Peter J. Mucha": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Peter Richerson": {
+      "status": "redirect",
+      "title": "Peter J. Richerson",
+      "pageId": 35845983,
+      "revisionId": 1356721851,
+      "description": "American biologist",
+      "extract": "Peter James Richerson (born October 11, 1943) is an American biologist. He is Distinguished Professor Emeritus of the Department of Environmental Science and Policy at the University of California, Davis.",
+      "url": "https://en.wikipedia.org/wiki/Peter_J._Richerson",
       "fetched": "2026-12-16"
     },
     "Peter Schuster": {
@@ -4862,6 +5438,16 @@
       "url": "https://en.wikipedia.org/wiki/Philip_W._Anderson",
       "fetched": "2026-12-16"
     },
+    "Pierre Bourdieu": {
+      "status": "ok",
+      "title": "Pierre Bourdieu",
+      "pageId": 109275,
+      "revisionId": 1386557056,
+      "description": "French sociologist, anthropologist, and philosopher (1930–2002)",
+      "extract": "Pierre Bourdieu (UK: /bʊərˈdjɜː/, US: /bʊərˈd(j)uː/; French: [pjɛʁ buʁdjø]; Gascon: Pèir Bordièu; 1 August 1930 – 23 January 2002) was a French sociologist and public intellectual. Bourdieu's contributions to the sociology of education, the theory of sociology, and sociology of aesthetics have achieved wide influence in several related academic fields (e.g. anthropology, media and cultural studies, education, popular culture, and the arts). During his academic career he was primarily associated with the School for Advanced Studies in the Social Sciences in Paris and the Collège de France.\nBourdieu's work was primarily concerned with the dynamics of power in society, especially the diverse and subtle ways in which power is transferred and social order is maintained within and across generations. In conscious opposition to the idealist tradition of much of Western philosophy, his work often emphasized the corporeal nature of social life and stressed the role of practice and embodiment in social dynamics. Building upon and criticizing the theories of Karl Marx, Sigmund Freud, Max Weber, Émile Durkheim, Claude Lévi-Strauss, Erwin Panofsky and Marcel Mauss among others, his research pioneered novel investigative frameworks and methods, and introduced such influential concepts as cultural reproduction, habitus, field or location, and symbolic violence, as well as cultural capital, social capital, and symbolic capital (as distinct from traditionally recognized economic forms of capital). Another notable influence on Bourdieu was Blaise Pascal, after whom Bourdieu titled his Pascalian Meditations.\nBourdieu was a prolific author, producing hundreds of articles and three dozen books, nearly all of which are now available in English. His best-known book is Distinction: A Social Critique of the Judgment of Taste (1979), in which he argues that judgments of taste are acts of social positioning. The argument is put forward by an original combination of social theory and data from quantitative surveys, photographs and interviews, in an attempt to reconcile difficulties such as how to understand the subject within objective structures. In the process, Bourdieu attempts to reconcile the influences of both external social structures and subjective experience on the individual. The book was named \"the sixth most important sociological work of the twentieth century\" by the International Sociological Association (ISA).\nPierre Bourdieu's work emphasized how social classes, especially the ruling and intellectual classes, preserve their social privileges across generations despite what he called a myth that contemporary post-industrial society boasts equality of opportunity and high social mobility, achieved through formal education.",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Bourdieu",
+      "fetched": "2026-12-16"
+    },
     "Pierre François Verhulst": {
       "status": "ok",
       "title": "Pierre François Verhulst",
@@ -4926,6 +5512,16 @@
       "url": "https://en.wikipedia.org/wiki/Predictive_modelling",
       "fetched": "2026-12-16"
     },
+    "Preference falsification": {
+      "status": "ok",
+      "title": "Preference falsification",
+      "pageId": 38379189,
+      "revisionId": 1388286183,
+      "description": "Stating a preference not truly held",
+      "extract": "Preference falsification is the act of misrepresenting a preference under perceived public pressure. It involves publicly expressing a preference that differs from one's underlying privately held preference (or simply, a public preference at odds with one's private preference). People frequently convey to each other preferences that differ from what they would communicate privately under credible cover of anonymity (such as in opinion surveys to researchers or pollsters). Techniques such as list experiments can be used to uncover preference falsification.\nThe term was coined by economist and political scientist Timur Kuran in a 1987 article, \"Chameleon voters and public choice.\" In the article, Kuran argued that widely disliked policies may appear popular when controversial issues induce preference falsification. The distribution of public preferences, which Kuran defines as public opinion, may differ greatly from private opinion, which is the distribution of private preferences known only to individuals themselves.\nKuran developed the implications in a 1995 book, Private Truths, Public Lies: The Social Consequences of Preference Falsification. He argues that preference falsification is not only ubiquitous but has major social and political consequences. He provides a theory of how preference falsification shapes collective illusions, sustains social stability, distorts human knowledge, and conceals political possibilities. Collective illusion is an occurrence when most people in a group go along with an idea or a preference that they don't agree with, because they incorrectly believe that most people in the group agree with it.",
+      "url": "https://en.wikipedia.org/wiki/Preference_falsification",
+      "fetched": "2026-12-16"
+    },
     "Probabilistic Automata": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -4960,6 +5556,16 @@
       "url": "https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction",
       "fetched": "2026-12-16"
     },
+    "Protest": {
+      "status": "ok",
+      "title": "Protest",
+      "pageId": 266137,
+      "revisionId": 1389435199,
+      "description": "Public act against political advantage",
+      "extract": "A protest (also called a demonstration, remonstration, or remonstrance) is a public act of objection, disapproval or dissent against political advantage. Protests can be thought of as acts of cooperation in which numerous people cooperate by attending, and share the potential costs and risks of doing so. Protests can take many different forms, from individual statements to mass political demonstrations. Protesters may organize a protest as a way of publicly making their opinions heard in an attempt to influence public opinion or government policy, or they may undertake direct action in an attempt to enact desired changes themselves. When protests are part of a systematic and peaceful nonviolent campaign to achieve a particular objective, and involve the use of pressure as well as persuasion, they go beyond mere protest and may be better described as civil resistance or nonviolent resistance.\nVarious forms of self-expression and protest are sometimes restricted by governmental policy (such as the requirement of protest permits), economic circumstances, religious orthodoxy, social structures, or media monopoly. One state reaction to protests is the use of riot police. Observers have noted an increased militarization of protest policing in many countries, with police deploying armored vehicles and snipers against protesters. When such restrictions occur, protests may assume the form of open civil disobedience, more subtle forms of resistance against the restrictions, or may spill over into other areas such as culture and emigration.\nA protest itself may at times be the subject of a counter-protest. In such cases, counter-protesters demonstrate their support for the person, policy, action, etc. that is the subject of the original protest. Protesters and counter-protesters can sometimes violently clash. One study found that nonviolent activism during the civil rights movement in the United States tended to produce favorable media coverage and changes in public opinion focusing on the issues organizers were raising, but violent protests tended to generate unfavorable media coverage that generated public desire to restore law and order.",
+      "url": "https://en.wikipedia.org/wiki/Protest",
+      "fetched": "2026-12-16"
+    },
     "Punctuated equilibrium": {
       "status": "ok",
       "title": "Punctuated equilibrium",
@@ -4978,6 +5584,16 @@
       "description": "Biological ability to detect and respond to cell population density",
       "extract": "In biology, quorum sensing or quorum signaling (QS) is the process of cell-to-cell communication that allows bacteria to detect and respond to cell population density by gene regulation, typically as a means of acclimating to environmental disadvantages.\nQuorum sensing is a type of cellular signaling, and can be more specifically considered a type of paracrine signaling. However, it also contains traits of autocrine signaling: a cell produces both an autoinducer molecule and the receptor for the autoinducer. As one example, quorum sensing enables bacteria to restrict the expression of specific genes to the high cell densities at which the resulting phenotypes will be most beneficial, especially for phenotypes that would be ineffective at low cell densities and therefore too energetically costly to express.\nMany species of bacteria use quorum sensing to coordinate gene expression according to the density of their local population. In a similar fashion, some social insects use quorum sensing to determine where to nest. Quorum sensing in pathogenic bacteria activates host immune signaling and prolongs host survival, by limiting the bacterial intake of nutrients, such as tryptophan, which further is converted to serotonin. As such, quorum sensing allows a commensal interaction between host and pathogenic bacteria. Quorum sensing may also be useful for cancer cell communications.\nIn addition to its function in biological systems, quorum sensing has several useful applications for computing and robotics. In general, quorum sensing can function as a decision-making process in any decentralized system in which the components have: (a) a means of assessing the number of other components they interact with and (b) a standard response once a threshold of the number of components is detected.",
       "url": "https://en.wikipedia.org/wiki/Quorum_sensing",
+      "fetched": "2026-12-16"
+    },
+    "Ralph Douglas Stacey": {
+      "status": "redirect",
+      "title": "Ralph D. Stacey",
+      "pageId": 36632643,
+      "revisionId": 1372630091,
+      "description": "British organizational theorist (1942–2021)",
+      "extract": "Ralph Douglas Stacey (October 1948 – 4 September 2021) was a British organizational theorist and Professor of Management at Hertfordshire Business School, University of Hertfordshire, and one of the pioneers of enquiring into the implications of the natural sciences of complexity for understanding human organisations and their management. He is best known for his writings on the theory of organisations as complex responsive processes of relating.",
+      "url": "https://en.wikipedia.org/wiki/Ralph_D._Stacey",
       "fetched": "2026-12-16"
     },
     "Ralph W. Gerard": {
@@ -5074,6 +5690,16 @@
       "url": "https://en.wikipedia.org/wiki/Rich-club_coefficient",
       "fetched": "2026-12-16"
     },
+    "Richard Dawkins": {
+      "status": "ok",
+      "title": "Richard Dawkins",
+      "pageId": 25867,
+      "revisionId": 1391213777,
+      "description": "British evolutionary biologist and author (born 1941)",
+      "extract": "Richard Dawkins (born 26 March 1941) is a British evolutionary biologist, zoologist, science communicator, atheist activist, and author. He is an emeritus fellow of New College, Oxford. In 1995 he was named the first Simonyi Professor for the Public Understanding of Science, a position he held until 2008, and is on the advisory board of the University of Austin. Dawkins has won several academic and writing awards, among them the 2005 Shakespeare Prize and the 2006 Lewis Thomas Prize.\nDawkins has written a number of popular books explicating evolution. In The Selfish Gene (1976), he espoused the gene-centred view of evolution and coined the word meme. In The Blind Watchmaker (1986), he explains how the cumulative, non-random process of natural selection, coupled with random variation, creates complexity. In Climbing Mount Improbable (1996), he explores how complex adaptations gradually evolve through a series of intermediates. The book grew out of his Royal Institution Christmas Lectures, Growing Up in the Universe. With Yan Wong, he co-authored The Ancestor's Tale (2004), a \"Chaucerian pilgrimage to the dawn of life\". He considers The Extended Phenotype (1982) his major contribution to biology.\nAlong with Daniel Dennett, Sam Harris and Christopher Hitchens, he is known as one of the \"Four Horsemen\" of New Atheism. He made the case for atheism in The God Delusion (2006), which The Sunday Times described as one of the 12 most influential books since the Second World War. That year he founded the Richard Dawkins Foundation for Reason and Science. He edited The Oxford Book of Modern Science Writing (2008) and wrote a children's book, The Magic of Reality (2011). He published two collections of essays, Unweaving the Rainbow (1998) and A Devil's Chaplain (2003) and two volumes of memoirs, An Appetite for Wonder (2013) and Brief Candle in the Dark (2015).",
+      "url": "https://en.wikipedia.org/wiki/Richard_Dawkins",
+      "fetched": "2026-12-16"
+    },
     "Richard E. Stearns": {
       "status": "ok",
       "title": "Richard E. Stearns",
@@ -5082,6 +5708,10 @@
       "description": "American computer scientist (1936–2026)",
       "extract": "Richard Edwin Stearns (July 5, 1936 – August 29, 2026) was an American computer scientist who, with Juris Hartmanis, received the 1993 ACM Turing Award \"in recognition of their seminal paper which established the foundations for the field of computational complexity theory\". In 1994 he was inducted as a Fellow of the Association for Computing Machinery.",
       "url": "https://en.wikipedia.org/wiki/Richard_E._Stearns",
+      "fetched": "2026-12-16"
+    },
+    "Richard Holley": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Richard Leibler": {
@@ -5114,6 +5744,16 @@
       "url": "https://en.wikipedia.org/wiki/Risto_Miikkulainen",
       "fetched": "2026-12-16"
     },
+    "Robert Axelrod (political scientist)": {
+      "status": "ok",
+      "title": "Robert Axelrod (political scientist)",
+      "pageId": 236408,
+      "revisionId": 1390274515,
+      "description": "American political scientist",
+      "extract": "Robert Marshall Axelrod (born May 27, 1943) is an American political scientist. He is Professor of Political Science and Public Policy at the University of Michigan, where he has worked since 1974. He is best known for his interdisciplinary work on the evolution of cooperation. His current research interests include complexity theory (especially agent-based modeling), international security, and cyber security. His research includes approaches to explaining conflict of interest, the emergence of norms, the use of game theory to study cooperation, and cross-disciplinary studies on evolutionary processes.",
+      "url": "https://en.wikipedia.org/wiki/Robert_Axelrod_(political_scientist)",
+      "fetched": "2026-12-16"
+    },
     "Robert Axtell": {
       "status": "ok",
       "title": "Robert Axtell",
@@ -5122,6 +5762,26 @@
       "description": "American professor",
       "extract": "Robert Axtell is a professor at George Mason University, Krasnow Institute for Advanced Study, where he is departmental chair of the Department of Computational Social Science. He is also a member of the External Faculty of the Santa Fe Institute. Axtell is also the co-director of the new Computational Public Policy Lab at Mason.",
       "url": "https://en.wikipedia.org/wiki/Robert_Axtell",
+      "fetched": "2026-12-16"
+    },
+    "Robert Boyd (anthropologist)": {
+      "status": "ok",
+      "title": "Robert Boyd (anthropologist)",
+      "pageId": 35846325,
+      "revisionId": 1391806068,
+      "description": "American anthropologist (born 1948)",
+      "extract": "Robert Turner Boyd (born February 11, 1948) is an American anthropologist. He is professor of the School of Human Evolution and Social Change (SHESC) at Arizona State University (ASU). His research interests include evolutionary psychology and in particular the evolutionary roots of culture. Together with his primatologist wife, Joan B. Silk (who is also a professor in SHESC at ASU), he wrote the textbook How Humans Evolved.",
+      "url": "https://en.wikipedia.org/wiki/Robert_Boyd_(anthropologist)",
+      "fetched": "2026-12-16"
+    },
+    "Robert D. Putnam": {
+      "status": "ok",
+      "title": "Robert D. Putnam",
+      "pageId": 615394,
+      "revisionId": 1391023365,
+      "description": "American political scientist (born 1941)",
+      "extract": "Robert David Putnam (born January 9, 1941) is an American political scientist specializing in comparative politics. He is the Peter and Isabel Malkin Professor of Public Policy at the Harvard University John F. Kennedy School of Government.\nPutnam developed the influential two-level game theory that assumes international agreements will only be successfully brokered if they also result in domestic benefits. His most famous work, Bowling Alone, argues that the United States has undergone an unprecedented collapse in civic, social, associational, and political life (social capital) since the 1960s, with serious negative consequences. In March 2015, he published a book called Our Kids: The American Dream in Crisis that looked at issues of inequality of opportunity in the United States. According to the Open Syllabus Project, Putnam is the fourth most frequently cited author on college syllabi for political science courses.\nJoin or Die, a 2023 documentary film about community connections and club participation, features Putnam and is based on Putnam's works.",
+      "url": "https://en.wikipedia.org/wiki/Robert_D._Putnam",
       "fetched": "2026-12-16"
     },
     "Robert E. Park": {
@@ -5172,6 +5832,16 @@
       "description": "French conductor and former child actor (born 1937)",
       "extract": "Roberto Benzi (born 12 December 1937) is a French conductor and former child actor. A musical prodigy, he began conducting publicly as a child and attracted national attention in France during the late 1940s. He later pursued an international conducting career, serving as director of the orchestra that became the Orchestre National Bordeaux Aquitaine and as music director and artistic adviser of the Arnhem Philharmonic Orchestra in the Netherlands.",
       "url": "https://en.wikipedia.org/wiki/Roberto_Benzi",
+      "fetched": "2026-12-16"
+    },
+    "Robin Dunbar": {
+      "status": "ok",
+      "title": "Robin Dunbar",
+      "pageId": 924176,
+      "revisionId": 1389331845,
+      "description": "British evolutionary psychologist (1947-)",
+      "extract": "Robin Ian MacDonald Dunbar (born 28 June 1947) is a British biological anthropologist, evolutionary psychologist, and specialist in primate behaviour. Dunbar is professor emeritus of evolutionary psychology of the Social and Evolutionary Neuroscience Research Group in the Department of Experimental Psychology at the University of Oxford. He is best known for formulating Dunbar's number, a measurement of the \"cognitive limit to the number of individuals with whom any one person can maintain stable relationships\".",
+      "url": "https://en.wikipedia.org/wiki/Robin_Dunbar",
       "fetched": "2026-12-16"
     },
     "Roger Wolcott Sperry": {
@@ -5504,6 +6174,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Social capital": {
+      "status": "ok",
+      "title": "Social capital",
+      "pageId": 45802,
+      "revisionId": 1389587393,
+      "description": "Networks of relationships among people who live and work in a particular society",
+      "extract": "Social capital is a concept used in sociology and economics to define networks of relationships which are productive towards advancing the goals of individuals and groups. It involves the effective functioning of social groups through interpersonal relationships, a shared sense of identity, a shared understanding, shared norms, shared values, trust, cooperation, and reciprocity.\nSome have described social capital as the foundation of career networking and as an explanation for enhanced managerial performance, improved performance and growth of entrepreneurial firms, and the value derived from strategic alliances, such as supply chain relationships. It also contributes to the evolution of communities that work towards a common purpose, including the production of public goods.",
+      "url": "https://en.wikipedia.org/wiki/Social_capital",
+      "fetched": "2026-12-16"
+    },
     "Social contagion": {
       "status": "ok",
       "title": "Social contagion",
@@ -5514,6 +6194,56 @@
       "url": "https://en.wikipedia.org/wiki/Social_contagion",
       "fetched": "2026-12-16"
     },
+    "Social influence": {
+      "status": "ok",
+      "title": "Social influence",
+      "pageId": 509500,
+      "revisionId": 1390587916,
+      "description": "Alteration of attitudes and behaviors based on outside influences",
+      "extract": "Social influence comprises the ways in which individuals adjust their behavior to meet the demands of a social environment. It takes many forms and can be seen in conformity, socialization, peer pressure, obedience, leadership, persuasion, sales, and marketing. Typically social influence results from a specific action, command, or request, but people also alter their attitudes and behaviors in response to what they perceive others might do or think. In 1958, Harvard psychologist Herbert Kelman identified three broad varieties of social influence.\nMorton Deutsch and Harold Gerard described two psychological needs that lead humans to conform to the expectations of others. These include our need to be right (informational social influence) and our need to be liked (normative social influence). Informational influence (or social proof) is an influence to accept information from another as evidence about reality. Informational influence comes into play when people are uncertain, either from stimuli being intrinsically ambiguous or because of social disagreement. Normative influence is an influence to conform to the positive expectations of others. In terms of Kelman's typology, normative influence leads to public compliance and identification, whereas informational influence leads to private acceptance and internalization. Beyond these classic forms of social influence, University of Kansas psychologist Christian S Crandall emphasize that imitation, conformity, and social norms form the deeper foundation of how influence works. Humans are biologically prepared to pay attention to others and learn from them, and this shared expectation of what behaviors are appropriate (social norms), shapes nearly all group behavior.\nKonya (2026) examines how people influence one another when making decisions under uncertainty; their decisions depend on whether they can communicate or not.In this study, the majority is the side chosen by more people; the minority refers to those who are on the less populated side. When communication is prohibited, two-thirds of the population in the study, after changing their minds, follow the majority. When communication is allowed, they mostly choose the minority, but they are less confident and have greater difficulty deciding. This study suggests that social influence does not always result in conformity or agreement. Some groups reached highly uniform decisions, while others remained divided. Social influence is not simply about following the majority; communication can lead individuals to change their opinions and reconsider their original decisions. Normative and informational influence do not always explain why individuals follow the majority or the minority in an anonymous crowd. Social influence involves more than following the majority; their decisions are also based on their level of confidence in an individual and the ability to communicate with each other.\nResearch by Lorentz et al. (2011), in an experiment involving 144 participants, they found that when people know information about other participants, they tend to adjust their information to make it similar to the others. Sometimes, people may follow the majority even when they are aware that different decisions may lead to better results. This study suggests that when in a room people know each other’s answers, although choosing their own answer, they tend to adjust their answers to be similar to each other when asked again. During this experience they also found that even though their answer were close to each other, the accuracy of the group did not improve.\nFrey and van de Rijt, in “Social Influence Undermines the Wisdom of the Crowd in Sequential Decision Making,” go beyond conformity. In this research, they found earlier decisions can influence the choice of people who make decisions later. This study shows that when people make decisions one after another, previous mistakes can influence the upcoming decision. This could lead the majority to choose the wrong decision, especially when the question is difficult to answer.",
+      "url": "https://en.wikipedia.org/wiki/Social_influence",
+      "fetched": "2026-12-16"
+    },
+    "Social media analytics": {
+      "status": "ok",
+      "title": "Social media analytics",
+      "pageId": 45455383,
+      "revisionId": 1391483241,
+      "description": "Process of gathering and analyzing data from social media networks",
+      "extract": "Social media analytics or social media monitoring is the process of gathering and analyzing data from social networks such as Facebook, Instagram, LinkedIn, or Twitter. A part of social media analytics is called social media monitoring or social listening. It is commonly used by marketers to track online conversations about products and companies. One author defined it as \"the art and science of extracting valuable hidden insights from vast amounts of semi-structured and unstructured social media data to enable informed and insightful decision-making.\"",
+      "url": "https://en.wikipedia.org/wiki/Social_media_analytics",
+      "fetched": "2026-12-16"
+    },
+    "Social movement": {
+      "status": "ok",
+      "title": "Social movement",
+      "pageId": 234984,
+      "revisionId": 1391495422,
+      "description": "Group sharing social or political objectives",
+      "extract": "A social movement or popular movement is a loosely organized effort by a large number of people to achieve a particular goal, typically a social or political one. This may be to carry out a social change, or to resist or undo one. It is a type of group action and may involve individuals, organisations, or both. Social movements have been described as \"organizational structures and strategies that may empower oppressed populations to mount effective challenges and resist the more powerful and advantaged elites\". They represent a method of social change from the bottom within nations. On the other hand, some social movements do not aim to make society more egalitarian, but to maintain or amplify existing power relationships. For example, scholars have described fascism as a social movement.\nPolitical science and sociology have developed a variety of theories and empirical research on social movements. For example, some research in political science highlights the relation between popular movements and the formation of new political parties as well as discussing the function of social movements in relation to agenda setting and influence on politics. Sociologists distinguish between several types of social movement examining things such as scope, type of change, method of work, range, and time frame.\nSome scholars have argued that modern Western social movements became possible through education (the wider dissemination of literature) and increased mobility of labor due to the industrialization and urbanization of 19th-century societies. It is sometimes argued that the freedom of expression, education and relative economic independence prevalent in the modern Western culture are responsible for the unprecedented number and scope of various contemporary social movements. Many of the social movements of the last hundred years grew up, like the Mau Mau in Kenya, to oppose Western colonialism. Social movements have been and continue to be closely connected with democratic political systems. Occasionally, social movements have been involved in democratizing nations, but more often they have flourished after democratization. Over the past 200 years, they have become part of a popular and global expression of dissent.\nModern movements often use technology and the internet to mobilize people globally. Adapting to communication trends is a common theme among successful movements. Research is beginning to explore how advocacy organisations linked to social movements in the U.S. and Canada use social media to facilitate civic engagement and collective action.",
+      "url": "https://en.wikipedia.org/wiki/Social_movement",
+      "fetched": "2026-12-16"
+    },
+    "Social network analysis": {
+      "status": "ok",
+      "title": "Social network analysis",
+      "pageId": 325726,
+      "revisionId": 1390526187,
+      "description": "Analysis of social structures using network and graph theory",
+      "extract": "Social network analysis (SNA) is the process of investigating social structures through the use of networks and graph theory. It characterizes networked structures in terms of nodes (individual actors, people, or things within the network) and the ties, edges, or links (relationships or interactions) that connect them. Examples of social structures commonly visualized through social network analysis include social media networks, meme proliferation, information circulation, friendship and acquaintance networks, business networks, knowledge networks, difficult working relationships, collaboration graphs, kinship, disease transmission, and sexual relationships. These networks are often visualized through sociograms in which nodes are represented as points and ties are represented as lines. These visualizations provide a means of qualitatively assessing networks by varying the visual representation of their nodes and edges to reflect attributes of interest.\nSocial network analysis has emerged as a key technique in modern sociology. It has also gained significant popularity in the following: anthropology, biology, demography, communication studies, economics, geography, agriculture, history, information science, organizational studies, physics, political science, public health, social psychology, development studies, sociolinguistics, and computer science, education and distance education research, and is now commonly available as a consumer tool (see the list of SNA software).",
+      "url": "https://en.wikipedia.org/wiki/Social_network_analysis",
+      "fetched": "2026-12-16"
+    },
+    "Social norm": {
+      "status": "ok",
+      "title": "Social norm",
+      "pageId": 43851,
+      "revisionId": 1389600879,
+      "description": "Informal understanding of acceptable conduct",
+      "extract": "A social norm or norm is a shared standard of acceptable behavior by a group. Social norms can both be informal understandings that govern the behavior of members of a society, as well as be codified into rules and laws. Social normative influences or social norms, are deemed to be powerful drivers of human behavioural changes and well organized and incorporated by major theories which explain human behaviour. Institutions are composed of multiple norms. Norms are shared social beliefs about behavior; thus, they are distinct from \"ideas\", \"attitudes\", and \"values\", which can be held privately, and which do not necessarily concern behavior. Norms are contingent on context, social group, and historical circumstances.\nScholars distinguish between regulative norms (which constrain behavior), constitutive norms (which shape interests), and prescriptive norms (which prescribe what actors ought to do). The effects of norms can be determined by a logic of appropriateness and logic of consequences; the former entails that actors follow norms because it is socially appropriate, and the latter entails that actors follow norms because of cost-benefit calculations. Others see social norms emerging as part of an evolutionarily stable strategy, where they stabilize through third-party punishment.\nNorms can have strong effects on human behavior and can promote social control across many cultures. Those who do not conform with social norms are considered \"deviants.\" The life cycle of a norm occurs in three stages: (1) Norm emergence – norm entrepreneurs seek to persuade others of the desirability and appropriateness of certain behaviors; (2) Norm cascade – when a norm obtains broad acceptance; and (3) Norm internalization – when a norm acquires a \"taken-for-granted\" quality. Norms are robust to various degrees: some norms are often violated whereas other norms are so deeply internalized that violations are infrequent. Evidence for the existence of norms can be detected in the patterns of behavior within and across social groups, as well as their articulation in group discourse.\nMany disciplines study norms, including sociologists, psychologists, political scientists, and economists. Within and across these disciplines, academics study several types of norms, including political norms and gender norms.",
+      "url": "https://en.wikipedia.org/wiki/Social_norm",
+      "fetched": "2026-12-16"
+    },
     "Social simulation": {
       "status": "ok",
       "title": "Social simulation",
@@ -5522,6 +6252,16 @@
       "description": "Research field that applies to methods of studying issues in social science",
       "extract": "Social simulation is a research field that applies computational methods to study issues in the social sciences. The issues explored include problems in computational law, psychology, organizational behavior, sociology, political science, economics, anthropology, geography, engineering, archaeology and linguistics (Takahashi, Sallach & Rouchier 2007).\nSocial simulation aims to cross the gap between the descriptive approach used in the social sciences and the formal approach used in the natural sciences, by moving the focus on the processes/mechanisms/behaviors that build the social reality.\nIn social simulation, computers support human reasoning activities by executing these mechanisms. This field explores the simulation of societies as complex non-linear systems, which are difficult to study with classical mathematical equation-based models. Robert Axelrod regards social simulation as a third way of doing science, differing from both the deductive and inductive approach; generating data that can be analysed inductively, but coming from a rigorously specified set of rules rather than from direct measurement of the real world. Thus, simulating a phenomenon is akin to generating it—constructing artificial societies. These ambitious aims have encountered several criticisms.\nThe social simulation approach to the social sciences is promoted and coordinated by four regional associations, the European Social Simulation Association (ESSA) for Europe, the Asian Social Simulation Association (ASSA) for Asia, the Computational Social Science Society of the Americas (CSSS) in North America, and the Pan-Asian Association for Agent-based Approach in Social Systems Sciences (PAAA) in Pacific Asia.",
       "url": "https://en.wikipedia.org/wiki/Social_simulation",
+      "fetched": "2026-12-16"
+    },
+    "Solomon Asch": {
+      "status": "ok",
+      "title": "Solomon Asch",
+      "pageId": 371490,
+      "revisionId": 1386644416,
+      "description": "Polish-American psychologist (1907–1996)",
+      "extract": "Solomon Eliot Asch (September 14, 1907 – February 20, 1996) was a Polish-born American psychologist and pioneer in social psychology. Asch conducted seminal research on impression formation, prestige suggestion, and many other issues. He is most well known for his conformity experiments, in which he demonstrated the influence of group pressure on opinions.\nAs a proponent of Gestalt psychology, Asch's work reflects a common theme of that school of thought: that the whole is not only different from the sum of its parts, but the nature of the whole fundamentally alters our understanding of the parts. As he wrote in his book Social Psychology: \"Most social acts have to be understood in their setting, and lose meaning if isolated. No error in thinking about social facts is more serious than the failure to see their place and function\".\nA Review of General Psychology survey, published in 2002, ranked Asch as the 41st most cited psychologist of the 20th century.",
+      "url": "https://en.wikipedia.org/wiki/Solomon_Asch",
       "fetched": "2026-12-16"
     },
     "Solomon Kullback": {
@@ -5694,6 +6434,16 @@
       "description": "British-American scientist (born 1959)",
       "extract": "Stephen Wolfram (/ˈwʊlfrəm/ WUUL-frəm; born 29 August 1959) is a British-American computer scientist, physicist, and businessman. He works in computer algebra and theoretical physics. In 2012, he was named a fellow of the American Mathematical Society.\nAs a businessman, Wolfram is the founder and CEO of the software company Wolfram Research, where he works as chief designer of Mathematica and the Wolfram Alpha answer engine.",
       "url": "https://en.wikipedia.org/wiki/Stephen_Wolfram",
+      "fetched": "2026-12-16"
+    },
+    "Steven Pinker": {
+      "status": "ok",
+      "title": "Steven Pinker",
+      "pageId": 44340,
+      "revisionId": 1391799390,
+      "description": "Canadian-American psycholinguist (born 1954)",
+      "extract": "Steven Arthur Pinker (born September 18, 1954) is a Canadian cognitive psychologist, psycholinguist, popular science author, and public intellectual. He is an advocate of evolutionary psychology and the computational theory of mind. Pinker is the Johnstone Family professor of psychology at Harvard University.\nPinker specializes in visual cognition and developmental linguistics, as well as a number of experimental topics. He has written two technical books that propose a general theory of language acquisition. In particular, his work with Alan Prince posits that children use default rules sometimes in error but are obliged to learn irregular forms one by one. Pinker is the author of nine books for general audiences. The Language Instinct (1994), How the Mind Works (1997), Words and Rules (1999), The Blank Slate (2002), and The Stuff of Thought (2007) posit that language is an innate behavior shaped by natural selection and adapted to our communication needs. The Sense of Style (2014) is a general language-oriented style guide. The Better Angels of Our Nature (2010) posits that violence in human societies has generally declined over time, and identifies six major trends and five historical forces of this decline. Enlightenment Now (2018) further argues that the human condition has generally improved over recent history because of reason, science, and humanism. The nature and importance of reason is also discussed in his book Rationality: What It Is, Why It Seems Scarce, Why It Matters (2021).\nIn 2004, Pinker was named in Time's \"The 100 Most Influential People in the World Today\", and in 2005, 2008, 2010, and 2011 in Foreign Policy's list of \"Top 100 Global Thinkers\". He was also included in Prospect Magazine's top 10 \"World Thinkers\" in 2013. He has won awards from the American Psychological Association, the National Academy of Sciences, the Royal Institution, the Cognitive Neuroscience Society, and the American Humanist Association. He has served on the editorial boards of various journals and the advisory boards of several institutions. Pinker chaired the Usage Panel of the American Heritage Dictionary from 2008 to 2018.",
+      "url": "https://en.wikipedia.org/wiki/Steven_Pinker",
       "fetched": "2026-12-16"
     },
     "Steven Strogatz": {
@@ -6008,6 +6758,16 @@
       "url": "https://en.wikipedia.org/wiki/Temporal_network",
       "fetched": "2026-12-16"
     },
+    "Thomas M. Liggett": {
+      "status": "ok",
+      "title": "Thomas M. Liggett",
+      "pageId": 23204656,
+      "revisionId": 1372464971,
+      "description": "American mathematician (1944–2020)",
+      "extract": "Thomas Milton Liggett (March 29, 1944 – May 12, 2020) was a mathematician at the University of California, Los Angeles. He worked in probability theory, specializing in interacting particle systems.",
+      "url": "https://en.wikipedia.org/wiki/Thomas_M._Liggett",
+      "fetched": "2026-12-16"
+    },
     "Thomas Robert Malthus": {
       "status": "ok",
       "title": "Thomas Robert Malthus",
@@ -6092,6 +6852,26 @@
       "url": "https://en.wikipedia.org/wiki/Tierra_(computer_simulation)",
       "fetched": "2026-12-16"
     },
+    "Timur Kuran": {
+      "status": "ok",
+      "title": "Timur Kuran",
+      "pageId": 2864586,
+      "revisionId": 1390174089,
+      "description": "American economist",
+      "extract": "Timur Kuran is a Turkish-American economist and political scientist currently serving as a professor of Economics and Political Science, and Gorter Family Professor of Islamic Studies at Duke University. His research lies at the intersection of economics, political science, history, and law.",
+      "url": "https://en.wikipedia.org/wiki/Timur_Kuran",
+      "fetched": "2026-12-16"
+    },
+    "Tipping point (sociology)": {
+      "status": "ok",
+      "title": "Tipping point (sociology)",
+      "pageId": 432984,
+      "revisionId": 1385004360,
+      "description": "Point in time when a group rapidly and dramatically changes its behaviour",
+      "extract": "In sociology, a tipping point is a point in time when a group—or many group members—rapidly and dramatically changes its behavior by widely adopting a previously rare practice.",
+      "url": "https://en.wikipedia.org/wiki/Tipping_point_(sociology)",
+      "fetched": "2026-12-16"
+    },
     "Tom Rapoport": {
       "status": "ok",
       "title": "Tom Rapoport",
@@ -6100,6 +6880,26 @@
       "description": "German-American cell biologist (born 1947)",
       "extract": "Tom Abraham Rapoport (born June 17, 1947) is a German-American cell biologist who studies protein transport in cells. Currently, he is the Don W. Fawcett Professor of Cell Biology at Harvard Medical School and a Howard Hughes Medical Institute investigator. Born in Cincinnati, Ohio, he grew up in East Germany. In 1995, he accepted an offer to become a professor at Harvard Medical School. In 1997, he became an investigator of the Howard Hughes Medical Institute. He is a member of the American and German National Academies of Science, a fellow of the American Academy of Arts and Sciences, a fellow of the American Society for Cell Biology and a fellow of the American Association for the Advancement of Science.",
       "url": "https://en.wikipedia.org/wiki/Tom_Rapoport",
+      "fetched": "2026-12-16"
+    },
+    "Torsten Hägerstrand": {
+      "status": "ok",
+      "title": "Torsten Hägerstrand",
+      "pageId": 1880457,
+      "revisionId": 1390110133,
+      "description": "Swedish geographer (1916–2004)",
+      "extract": "Torsten Stig Erik Hägerstrand (October 11, 1916, in Moheda – May 3, 2004, in Lund) was a Swedish geographer. He is known for his work on migration, cultural diffusion and time geography.\nA native and resident of Sweden, Hägerstrand was a professor (later professor emeritus) of geography at Lund University, where he received his doctorate in 1953. His doctoral research was on cultural diffusion. His research has helped to make Sweden, and particularly Lund, a major center of innovative work in cultural geography. He also influenced the practice of spatial planning in Sweden through his students.",
+      "url": "https://en.wikipedia.org/wiki/Torsten_H%C3%A4gerstrand",
+      "fetched": "2026-12-16"
+    },
+    "Tragedy of the commons": {
+      "status": "ok",
+      "title": "Tragedy of the commons",
+      "pageId": 30802,
+      "revisionId": 1389430309,
+      "description": "Overuse of a shared resource",
+      "extract": "The tragedy of the commons is the idea that when a resource is shared and can benefit the individual at a cost to the community, it is rational for the individual to overuse the resource, even though this collectively leads to the depletion of the resource for everyone. The concept has been widely discussed and criticized in economics, ecology, and other sciences.\nThe metaphorical term is the title of a 1968 essay by ecologist, microbiologist and ethno-nationalist Garrett Hardin. Versions of this concept extend back to classical antiquity, being discussed by Aristotle. The principal concern of Hardin's essay was overpopulation of the planet. To prevent the inevitable tragedy (he argued) it was necessary to reject the principle (supposedly enshrined in the Universal Declaration of Human Rights) according to which every family has a right to choose the number of its offspring, and to replace it by \"mutual coercion, mutually agreed upon\". On the same grounds, Hardin argued that rich countries should adopt lifeboat ethics ending aid to the poor and stopping migration from poor countries.\nSome scholars have argued that over-exploitation of the common resource is by no means inevitable, since the individuals concerned may be able to achieve mutual restraint by consensus. Others have contended that the metaphor of a common pasture is inapposite or inaccurate because its exemplar – unfettered access to common land – did not exist historically, the right to exploit common land being controlled by law. The work of Elinor Ostrom, who received the Nobel Prize in Economics, is seen by some economists as having refuted Hardin's claims. Hardin's views on over-population have been criticised as simplistic, eugenicist, and racist.",
+      "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
       "fetched": "2026-12-16"
     },
     "Transfer entropy": {
@@ -6260,6 +7060,16 @@
       "url": "https://en.wikipedia.org/wiki/Von_Neumann_universal_constructor",
       "fetched": "2026-12-16"
     },
+    "Voter model": {
+      "status": "ok",
+      "title": "Voter model",
+      "pageId": 35998199,
+      "revisionId": 1315116263,
+      "description": null,
+      "extract": "In the mathematical theory of probability, the voter model is an interacting particle system introduced by Richard A. Holley and Thomas M. Liggett in 1975.\nOne can imagine that there is a \"voter\" at each point on a connected graph, where the connections indicate that there is some form of interaction between a pair of voters (nodes). The opinions of any given voter on some issue changes at random times under the influence of opinions of his neighbours. A voter's opinion at any given time can take one of two values, labelled 0 and 1. At random times, a random individual is selected and that voter's opinion is changed according to a stochastic rule. Specifically, one of the chosen voter's neighbors is chosen according to a given set of probabilities and that neighbor’s opinion is transferred to the chosen voter.\nAn alternative interpretation is in terms of spatial conflict. Suppose two nations control the areas (sets of nodes) labelled 0 or 1. A flip from 0 to 1 at a given location indicates an invasion of that site by the other nation.\nNote that only one flip happens each time. Problems involving the voter model will often be recast in terms of the dual system of coalescing Markov chains. Frequently, these problems will then be reduced to others involving independent Markov chains.",
+      "url": "https://en.wikipedia.org/wiki/Voter_model",
+      "fetched": "2026-12-16"
+    },
     "W. Brian Arthur": {
       "status": "ok",
       "title": "W. Brian Arthur",
@@ -6378,6 +7188,16 @@
       "url": "https://en.wikipedia.org/wiki/Glossary_of_graph_theory",
       "fetched": "2026-12-16"
     },
+    "William Forster Lloyd": {
+      "status": "ok",
+      "title": "William Forster Lloyd",
+      "pageId": 3701635,
+      "revisionId": 1389694497,
+      "description": "English economic writer (1794–1852)",
+      "extract": "William Forster Lloyd FRS (1794 – 2 June 1852) was an English writer on economics. He is best known today for one of his 1833 lectures on population control which have influenced writers in modern economic theory.",
+      "url": "https://en.wikipedia.org/wiki/William_Forster_Lloyd",
+      "fetched": "2026-12-16"
+    },
     "William Ogilvy Kermack": {
       "status": "ok",
       "title": "William Ogilvy Kermack",
@@ -6396,6 +7216,16 @@
       "description": null,
       "extract": "William T. Powers (August 29, 1926 – May 24, 2013) was a medical physicist and an independent scholar of experimental and theoretical psychology who developed the perceptual control theory (PCT) model of behavior as the control of perception. He was the son of cement scientist and economist Treval Clifford Powers.\nPCT demonstrates that rather than controlling their behavioral outputs, living things control their perceptual inputs, and explains how they vary their behavior as the means of controlling inputs to their sense organs. Living control systems differ from those specified by engineering control theory (a thermostat is a simple example), for which the reference value (setpoint) for control is specified outside the system by what is called the controller, whereas in living systems the reference variable for each feedback control loop in a control hierarchy is generated within the system, usually as a function of error output from a higher-level system or systems. Powers and his students and colleagues in diverse fields have developed many demonstrations of autonomous negative feedback control with endogenously generated reference values, and computer models or simulations that replicate observed and measured behavior of living systems (human and animal, individuals and groups of individuals) with a very high degree of fidelity (0.95 or better). Some corresponding control structures have been demonstrated neurophysiologically.\nPowers also designed the board game Trippples, originally produced by Benassi Enterprises, later transferred to Aladdin Industries and granted US Patent 3,820,791 in 1974. He published a number of science fiction stories. Through the network of science fiction writers, he was also an early advocate of Dianetics, which he abandoned in the early 1950s.",
       "url": "https://en.wikipedia.org/wiki/William_T._Powers",
+      "fetched": "2026-12-16"
+    },
+    "World-systems theory": {
+      "status": "ok",
+      "title": "World-systems theory",
+      "pageId": 1582335,
+      "revisionId": 1389990261,
+      "description": "Approach emphasizing the world-system as the primary unit of social analysis",
+      "extract": "World-systems theory (also known as world-systems analysis or the world-systems perspective) is a multidisciplinary approach to world history and social change which emphasizes the world-system (and not nation states) as the primary (but not exclusive) unit of social analysis. World-systems theorists argue that their theory explains the rise and fall of states, income inequality, social unrest, and imperialism.\nThe \"world-system\" refers to the inter-regional and transnational division of labor, which divides the world into core countries, semi-periphery countries, and periphery countries. Core countries have higher-skill, capital-intensive industries, and the rest of the world has low-skill, labor-intensive industries and extraction of raw materials. This constantly reinforces the dominance of the core countries. This structure is unified by the division of labour. It is a world-economy rooted in a capitalist economy. For a time, certain countries have become the world hegemon; during the last few centuries, as the world-system has extended geographically and intensified economically, this status has passed from the Netherlands, to the United Kingdom and (most recently) to the United States.\nImmanuel Wallerstein is the main proponent of world systems theory. Components of the world-systems analysis are longue durée by Fernand Braudel, \"development of underdevelopment\" by Andre Gunder Frank, and the single-society assumption. Longue durée is the concept of the gradual change through the day-to-day activities by which social systems are continually reproduced. \"Development of underdevelopment\" describes the economic processes in the periphery as the opposite of the development in the core. Poorer countries are impoverished to enable a few countries to get richer. Lastly, the single-society assumption opposes the multiple-society assumption and includes looking at the world as a whole.",
+      "url": "https://en.wikipedia.org/wiki/World-systems_theory",
       "fetched": "2026-12-16"
     },
     "Yoshiki Kuramoto": {

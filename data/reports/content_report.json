@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 248,
+  "conceptsWithContent": 282,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -80,6 +80,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Collective_intelligence"
     },
     {
+      "concept": "Community Detection",
+      "originalUrl": "https://en.wikipedia.org/wiki/Community_Detection",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Community_structure"
+    },
+    {
       "concept": "Complex Adaptive Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Complex_Adaptive_Systems",
       "originalStatus": "missing",
@@ -122,6 +129,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Data_compression"
     },
     {
+      "concept": "Computational Social Science",
+      "originalUrl": "https://en.wikipedia.org/wiki/Computational_Social_Science",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Computational_social_science"
+    },
+    {
       "concept": "Contagion Models",
       "originalUrl": "https://en.wikipedia.org/wiki/Contagion_Models",
       "originalStatus": "missing",
@@ -157,6 +171,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Critical_point_(thermodynamics)"
     },
     {
+      "concept": "Crowds",
+      "originalUrl": "https://en.wikipedia.org/wiki/Crowds",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Crowd"
+    },
+    {
+      "concept": "Cultural Evolution",
+      "originalUrl": "https://en.wikipedia.org/wiki/Cultural_Evolution",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Cultural_evolution"
+    },
+    {
       "concept": "Deterministic Chaos",
       "originalUrl": "https://en.wikipedia.org/wiki/Deterministic_Chaos",
       "originalStatus": "missing",
@@ -183,6 +211,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Digital_organism"
+    },
+    {
+      "concept": "Digital Trace Analysis",
+      "originalUrl": "https://en.wikipedia.org/wiki/Digital_Trace_Analysis",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Digital_footprint"
     },
     {
       "concept": "Directed Graphs",
@@ -255,11 +290,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Gene_regulatory_network"
     },
     {
+      "concept": "Governance Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Governance_Systems",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Governance"
+    },
+    {
       "concept": "Graph Theory Foundations",
       "originalUrl": "https://en.wikipedia.org/wiki/Graph_Theory_Foundations",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Graph_theory"
+    },
+    {
+      "concept": "Group Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Group_Dynamics",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Group_dynamics"
     },
     {
       "concept": "Hierarchical Dynamics",
@@ -325,6 +374,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Intervention_theory"
     },
     {
+      "concept": "Language Evolution",
+      "originalUrl": "https://en.wikipedia.org/wiki/Language_Evolution",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Evolutionary_linguistics"
+    },
+    {
       "concept": "Large-Scale Simulation",
       "originalUrl": "https://en.wikipedia.org/wiki/Large-Scale_Simulation",
       "originalStatus": "missing",
@@ -351,6 +407,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Lyapunov_exponent"
+    },
+    {
+      "concept": "Meme Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Meme_Dynamics",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Memetics"
     },
     {
       "concept": "Metabolic Networks",
@@ -423,6 +486,27 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Neural_network_(biology)"
     },
     {
+      "concept": "Norm Formation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Norm_Formation",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_norm"
+    },
+    {
+      "concept": "Organizational Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Organizational_Complexity",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complexity_theory_and_organizations"
+    },
+    {
+      "concept": "Organizational Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Organizational_Networks",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Organizational_network_analysis"
+    },
+    {
       "concept": "Oscillator Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Oscillator_Networks",
       "originalStatus": "missing",
@@ -451,6 +535,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction"
     },
     {
+      "concept": "Protests",
+      "originalUrl": "https://en.wikipedia.org/wiki/Protests",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Protest"
+    },
+    {
       "concept": "Random Graphs",
       "originalUrl": "https://en.wikipedia.org/wiki/Random_Graphs",
       "originalStatus": "missing",
@@ -477,6 +568,34 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Small-world_network"
+    },
+    {
+      "concept": "Social Influence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Social_Influence",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_influence"
+    },
+    {
+      "concept": "Social Media Analytics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Social_Media_Analytics",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_media_analytics"
+    },
+    {
+      "concept": "Social Movements",
+      "originalUrl": "https://en.wikipedia.org/wiki/Social_Movements",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_movement"
+    },
+    {
+      "concept": "Social Network Analysis",
+      "originalUrl": "https://en.wikipedia.org/wiki/Social_Network_Analysis",
+      "originalStatus": "unchecked",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_network_analysis"
     },
     {
       "concept": "Social Simulations",
@@ -542,7 +661,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     }
   ],
-  "peopleWithLinks": 270,
+  "peopleWithLinks": 316,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -584,7 +703,7 @@
       "domain": "Social Complexity",
       "order": 7,
       "concepts": 38,
-      "withContent": 1
+      "withContent": 35
     },
     {
       "domain": "Economic Complexity",
@@ -596,7 +715,7 @@
       "domain": "Political Complexity",
       "order": 9,
       "concepts": 22,
-      "withContent": 0
+      "withContent": 1
     },
     {
       "domain": "Collective Intelligence",
