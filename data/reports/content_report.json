@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 564,
+  "conceptsWithContent": 591,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -45,6 +45,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_model"
     },
     {
+      "concept": "Algorithmic Chemistry",
+      "originalUrl": "https://en.wikipedia.org/wiki/Algorithmic_Chemistry",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Artificial_chemistry"
+    },
+    {
       "concept": "Algorithmic Complexity",
       "originalUrl": "https://en.wikipedia.org/wiki/Algorithmic_complexity",
       "originalStatus": "disambiguation",
@@ -57,6 +64,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Ant_colony"
+    },
+    {
+      "concept": "Assembly Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Assembly_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Assembly_theory"
     },
     {
       "concept": "Atmospheric Systems",
@@ -325,6 +339,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Critical_point_(thermodynamics)"
     },
     {
+      "concept": "Criticality in the Brain",
+      "originalUrl": "https://en.wikipedia.org/wiki/Criticality_in_the_Brain",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_brain_hypothesis"
+    },
+    {
       "concept": "Decision Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Decision_Systems",
       "originalStatus": "missing",
@@ -479,6 +500,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases"
     },
     {
+      "concept": "Error Threshold",
+      "originalUrl": "https://en.wikipedia.org/wiki/Error_Threshold",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Error_threshold_(evolution)"
+    },
+    {
       "concept": "Evolutionary AI",
       "originalUrl": "https://en.wikipedia.org/wiki/Evolutionary_AI",
       "originalStatus": "missing",
@@ -612,6 +640,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Intelligence_amplification"
     },
     {
+      "concept": "Hypercycles",
+      "originalUrl": "https://en.wikipedia.org/wiki/Hypercycles",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hypercycle_(chemistry)"
+    },
+    {
       "concept": "Individual Agents",
       "originalUrl": "https://en.wikipedia.org/wiki/Individual_Agents",
       "originalStatus": "missing",
@@ -738,6 +773,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Lyapunov_exponent"
     },
     {
+      "concept": "Major Transitions in Evolution",
+      "originalUrl": "https://en.wikipedia.org/wiki/Major_Transitions_in_Evolution",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/The_Major_Transitions_in_Evolution"
+    },
+    {
       "concept": "Management Cybernetics",
       "originalUrl": "https://en.wikipedia.org/wiki/Management_Cybernetics",
       "originalStatus": "missing",
@@ -829,6 +871,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Multidimensional_network"
     },
     {
+      "concept": "NK Fitness Landscapes",
+      "originalUrl": "https://en.wikipedia.org/wiki/NK_Fitness_Landscapes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/NK_model"
+    },
+    {
       "concept": "Nested Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Nested_Systems",
       "originalStatus": "missing",
@@ -869,6 +918,27 @@
       "originalStatus": "redirect",
       "originalResolvedTitle": "Neural network",
       "correctedUrl": "https://en.wikipedia.org/wiki/Neural_network_(biology)"
+    },
+    {
+      "concept": "Neutral Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Neutral_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Neutral_network_(evolution)"
+    },
+    {
+      "concept": "Neutral Theory of Biodiversity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Neutral_Theory_of_Biodiversity",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Unified_neutral_theory_of_biodiversity"
+    },
+    {
+      "concept": "Niche Construction",
+      "originalUrl": "https://en.wikipedia.org/wiki/Niche_Construction",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Niche_construction"
     },
     {
       "concept": "Non-Equilibrium Thermodynamics",
@@ -1277,7 +1347,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 556,
+  "peopleWithLinks": 581,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1415,7 +1485,7 @@
       "domain": "Origins of Life and Major Transitions",
       "order": 23,
       "concepts": 31,
-      "withContent": 0
+      "withContent": 27
     },
     {
       "domain": "Societies, History and Institutions",

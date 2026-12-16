@@ -46,6 +46,16 @@
       "url": "https://en.wikipedia.org/wiki/Abhijit_Banerjee",
       "fetched": "2026-12-16"
     },
+    "Abiogenesis": {
+      "status": "ok",
+      "title": "Abiogenesis",
+      "pageId": 19179706,
+      "revisionId": 1391697158,
+      "description": "Life arising from non-living matter",
+      "extract": "Abiogenesis or the origin of life (sometimes called biopoiesis) is the natural process by which life arises from non-living matter, such as simple organic compounds. The prevailing scientific hypothesis is that the transition from non-living to living entities on Earth was not a single event, but a process of increasing complexity involving the formation of a habitable planet, the prebiotic synthesis of organic molecules, molecular self-replication, self-assembly, autocatalysis, and the emergence of cell membranes. The transition from non-life to life has not been observed experimentally, but many proposals have been made for different stages of the process.\nThe study of abiogenesis aims to determine how pre-life chemical reactions gave rise to life under conditions strikingly different from those on Earth today. It uses tools from biology and chemistry, attempting a synthesis of many sciences. Life functions through the chemistry of carbon and water, and builds on four chemical families: lipids for cell membranes, carbohydrates for chemical energy storage and structural composition, amino acids for protein metabolism, and the nucleic acids DNA and RNA for heredity. A theory of abiogenesis must explain the origins and interactions of these classes of molecules.\nMany approaches investigate how self-replicating molecules came into existence. Researchers think that life descends from an RNA world, although other self-replicating and self-catalyzing molecules may have preceded RNA. Other approaches (\"metabolism-first\" hypotheses) focus on how catalysis on the early Earth might have provided the precursor molecules for self-replication. The 1952 Miller–Urey experiment demonstrated that amino acids can be synthesized from inorganic compounds under conditions like early Earth's. Subsequently, amino acids have been found in meteorites, comets, asteroids, and star-forming regions of space.\nWhile the last universal common ancestor of all modern organisms (LUCA) existed millions of years after the origin of life, its study can guide research into early universal characteristics. A genomics approach has sought to characterize LUCA by identifying the genes shared by Archaea and Bacteria, major branches of life. It appears there are 60 proteins common to all life and 355 prokaryotic genes that trace to LUCA; their functions imply that LUCA was anaerobic with the Wood–Ljungdahl pathway, deriving energy by chemiosmosis, and used DNA, the genetic code, and ribosomes. Earlier cells might have had a leaky membrane and been powered by a naturally occurring proton gradient near a deep-sea white smoker hydrothermal vent; or, life may have originated inside the continental crust or in water at Earth's surface.\nAlthough Earth is the only place known to harbor life, astrobiologists assume that life exists and came into being by similar processes on other planets. Geochemical and fossil evidence informs most studies. The Earth was formed at 4.54 Gya, and the earliest evidence of life on Earth dates from 3.8 Gya from Western Australia. Fossil micro-organisms may have lived in hydrothermal vent precipitates from Quebec, soon after ocean formation during the Hadean, so the process appears to have been relatively rapid in terms of geological time.",
+      "url": "https://en.wikipedia.org/wiki/Abiogenesis",
+      "fetched": "2026-12-16"
+    },
     "Abraham Lempel": {
       "status": "ok",
       "title": "Abraham Lempel",
@@ -392,6 +402,16 @@
       "url": "https://en.wikipedia.org/wiki/Alexander_Bogdanov",
       "fetched": "2026-12-16"
     },
+    "Alexander Oparin": {
+      "status": "ok",
+      "title": "Alexander Oparin",
+      "pageId": 610074,
+      "revisionId": 1375161669,
+      "description": "Soviet biochemist (1894–1980)",
+      "extract": "Alexander Ivanovich Oparin (Russian: Александр Иванович Опарин; 2 March [O.S. 18 February] 1894 – 21 April 1980) was a Soviet biochemist notable for his theories about the origin of life and for his book The Origin of Life.\nHe also studied the biochemistry of material processing by plants and enzyme reactions in plant cells. He showed that many food production processes were based on biocatalysis and developed the foundations for industrial biochemistry in the USSR.",
+      "url": "https://en.wikipedia.org/wiki/Alexander_Oparin",
+      "fetched": "2026-12-16"
+    },
     "Alfred J. Lotka": {
       "status": "ok",
       "title": "Alfred J. Lotka",
@@ -420,6 +440,10 @@
       "description": "Hungarian mathematician (1921–1970)",
       "extract": "Alfréd Rényi (20 March 1921 – 1 February 1970) was a Hungarian mathematician known for his work in probability theory, though he also made contributions in combinatorics, graph theory, and number theory.",
       "url": "https://en.wikipedia.org/wiki/Alfr%C3%A9d_R%C3%A9nyi",
+      "fetched": "2026-12-16"
+    },
+    "Algorithmic Chemistry": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Algorithmic Information Theory": {
@@ -544,6 +568,16 @@
       "description": "Professor of Physics",
       "extract": "Andrea Jo-Wei Liu (born 1962) is the Hepburn Professor of Physics at the University of Pennsylvania, where she holds a joint appointment in the Department of Chemistry. She is a theoretical physicist studying condensed matter physics and biophysics. She is particularly known for her study of jamming, a phenomenon in which disordered materials become rigid with increasing density and stress. She is a Simons Investigator and Simons Fellow in Theoretical Physics, fellow of the American Physical Society (APS), the American Association for the Advancement of Science (AAAS), the American Academy of Arts and Sciences, and a member of the National Academy of Sciences (NAS).",
       "url": "https://en.wikipedia.org/wiki/Andrea_Liu",
+      "fetched": "2026-12-16"
+    },
+    "Andreas Wagner": {
+      "status": "ok",
+      "title": "Andreas Wagner",
+      "pageId": 34015182,
+      "revisionId": 1391006713,
+      "description": null,
+      "extract": "Andreas Wagner (born 26 January 1967) is an Austrian/US evolutionary biologist and professor at the University of Zürich, Switzerland. He is known for his work on the role of robustness and innovation in biological evolution. Wagner is professor and chairman at the Department of Evolutionary Biology and Environmental Studies at the University of Zürich.",
+      "url": "https://en.wikipedia.org/wiki/Andreas_Wagner",
       "fetched": "2026-12-16"
     },
     "Andrew Barto": {
@@ -772,6 +806,16 @@
       "url": "https://en.wikipedia.org/wiki/Artificial_life",
       "fetched": "2026-12-16"
     },
+    "Artificial chemistry": {
+      "status": "ok",
+      "title": "Artificial chemistry",
+      "pageId": 1000441,
+      "revisionId": 1389768714,
+      "description": "Simulated system used to study chemical processes",
+      "extract": "An artificial chemistry is a chemical-like system that usually consists of objects, called molecules, that interact according to rules resembling chemical reaction rules. Artificial chemistries are created and studied in order to understand fundamental properties of chemical systems, including prebiotic evolution, as well as for developing chemical computing systems. Artificial chemistry is a field within computer science wherein chemical reactions—often biochemical ones—are computer-simulated, yielding insights on evolution, self-assembly, and other biochemical phenomena.\nThe field does not use actual chemicals, and should not be confused with either synthetic chemistry, computational chemistry or chemoinformatics. Rather, bits of information are used to represent the starting molecules, and the end products are examined along with the processes that led to them. The field originated in artificial life but has shown to be a versatile method with applications in many fields such as chemistry, economics, sociology and linguistics.",
+      "url": "https://en.wikipedia.org/wiki/Artificial_chemistry",
+      "fetched": "2026-12-16"
+    },
     "Artificial intelligence": {
       "status": "ok",
       "title": "Artificial intelligence",
@@ -816,6 +860,20 @@
       "url": "https://en.wikipedia.org/wiki/Ashish_Vaswani",
       "fetched": "2026-12-16"
     },
+    "Assembly Theory": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Assembly theory": {
+      "status": "ok",
+      "title": "Assembly theory",
+      "pageId": 68116797,
+      "revisionId": 1369754631,
+      "description": "Theory that characterizes object complexity",
+      "extract": "Assembly theory is a framework developed to quantify the complexity of molecules and objects by assessing the minimal number of steps required to assemble them from fundamental building blocks. Proposed by chemist Lee Cronin and his team, the theory assigns an assembly index to molecules, which serves as a measurable indicator of their structural complexity. Cronin and colleagues argue that this approach allows for experimental verification and has applications in understanding selection processes, evolution, and the identification of biosignatures in astrobiology. However, the usefulness of the approach has been disputed.",
+      "url": "https://en.wikipedia.org/wiki/Assembly_theory",
+      "fetched": "2026-12-16"
+    },
     "Assortativity": {
       "status": "ok",
       "title": "Assortativity",
@@ -824,6 +882,16 @@
       "description": "Tendency for similar nodes to be connected",
       "extract": "Assortativity, or assortative mixing, is a preference for a network's nodes to attach to others that are similar in some way. Though the specific measure of similarity may vary, network theorists often examine assortativity in terms of a node's degree. The addition of this characteristic to network models more closely approximates the behaviors of many real world networks.\nCorrelations between nodes of similar degree are often found in the mixing patterns of many observable networks. For instance, in social networks, nodes tend to be connected with other nodes with similar degree values. This tendency is referred to as assortative mixing, or assortativity. On the other hand, technological and biological networks typically show disassortative mixing, or disassortativity, as high degree nodes tend to attach to low degree nodes.",
       "url": "https://en.wikipedia.org/wiki/Assortativity",
+      "fetched": "2026-12-16"
+    },
+    "Astrobiology": {
+      "status": "ok",
+      "title": "Astrobiology",
+      "pageId": 2787,
+      "revisionId": 1391098395,
+      "description": "Science concerned with life in the universe",
+      "extract": "Astrobiology is an interdisciplinary field of scientific study that aims to answer fundamental questions about the origin, distribution and evolution of life in the universe. Its scope includes the origin and evolution of life on Earth, the search for extraterrestrial life, and the future prospects for life in the universe. Astrobiology is founded on the premise that life may exist beyond Earth, and posits that studying how life arose and developed on Earth may inform our search for life elsewhere. Astrobiology is closely related to (but distinct from) exobiology: by definition, exobiology is focused on the study of life beyond Earth, including human spaceflight and the prospects for human exploration of other planets.\nResearch in astrobiology builds on interdisciplinary collaborations between experts in disciplines such as astronomy, astrochemistry, the Earth sciences, and the life and environmental sciences. The scope of the research includes the exploration of potentially habitable environments in our Solar System, the discovery and characterization of potentially habitable exoplanets, elucidating conditions on the early Earth that may have given rise to life, the origin and evolution of terrestrial life, and the identification of biosignatures that may enable us to detect life elsewhere.",
+      "url": "https://en.wikipedia.org/wiki/Astrobiology",
       "fetched": "2026-12-16"
     },
     "Atmosphere": {
@@ -1140,6 +1208,16 @@
       "description": "Extinction of species or loss of species in a given habitat",
       "extract": "Biodiversity loss happens when species disappear completely from Earth (extinction) or when there is a decrease or disappearance of species in a specific area. Biodiversity loss means that there is a reduction in biological diversity in a given area. The decrease can be temporary or permanent. It is temporary if the damage that led to the loss is reversible in time, for example through ecological restoration.If this is not possible, then the decrease is permanent. The cause of most of the biodiversity loss is, generally speaking, human activities that push the planetary boundaries too far. These activities include habitat destruction (for example deforestation) and land use intensification (for example monoculture farming). Further problem areas are air and water pollution (including nutrient pollution), over-exploitation, invasive species and climate change.\nMany scientists, along with the Global Assessment Report on Biodiversity and Ecosystem Services, say that the main reason for biodiversity loss is a growing human population because this leads to human overpopulation and excessive consumption. Others disagree, saying that loss of habitat is caused mainly by \"the growth of commodities for export\" and that population has little to do with overall consumption. More important are wealth disparities between and within countries. In any case, all contemporary biodiversity loss has been attributed to human activities.\nClimate change is another threat to global biodiversity. For example, coral reefs—which are biodiversity hotspots—will be lost by the year 2100 if global warming continues at the current rate. Additionally, the change of temperatures are likely to increase fire activity driving events such as forest fires. Still, it is the general habitat destruction (often for expansion of agriculture), not climate change, that is currently the bigger driver of biodiversity loss. Invasive species and other disturbances have become more common in forests in the last several decades. These tend to be directly or indirectly connected to climate change and can cause a deterioration of forest ecosystems.\nGroups that care about the environment have been working for many years to stop the decrease in biodiversity. Nowadays, many global policies include activities to stop biodiversity loss. For example, the UN Convention on Biological Diversity aims to prevent biodiversity loss and to conserve wilderness areas. However, a 2020 United Nations Environment Programme report found that most of these efforts had failed to meet their goals. For example, of the 20 biodiversity goals laid out by the Aichi Biodiversity Targets in 2010, only six were \"partially achieved\" by 2020.\nThis ongoing global extinction is also called the holocene extinction or sixth mass extinction.",
       "url": "https://en.wikipedia.org/wiki/Biodiversity_loss",
+      "fetched": "2026-12-16"
+    },
+    "Bioelectricity": {
+      "status": "redirect",
+      "title": "Developmental bioelectricity",
+      "pageId": 55498066,
+      "revisionId": 1381727569,
+      "description": "Electric current produced in living cells",
+      "extract": "In biology, developmental bioelectricity is the regulation of cell, tissue, and organ-level patterning and behavior by electrical signals during the development of embryonic animals and plants. The charge carrier in developmental bioelectricity is the ion (a charged atom) rather than the electron, and an electric current and field are generated whenever a net ion flux occurs. Cells and tissues of all types use flows of ions to communicate electrically. Endogenous electric currents and fields, ion fluxes, and differences in resting potential across tissues comprise a signalling system. It functions along with biochemical factors, transcriptional networks, and other physical forces to regulate cell behaviour and large-scale patterning in processes such as embryogenesis, regeneration, and cancer suppression.",
+      "url": "https://en.wikipedia.org/wiki/Developmental_bioelectricity",
       "fetched": "2026-12-16"
     },
     "Biofilm": {
@@ -1496,6 +1574,16 @@
       "url": "https://en.wikipedia.org/wiki/Carl_Shapiro",
       "fetched": "2026-12-16"
     },
+    "Carl Woese": {
+      "status": "ok",
+      "title": "Carl Woese",
+      "pageId": 40598,
+      "revisionId": 1388317547,
+      "description": "American microbiologist (1928–2012)",
+      "extract": "Carl Richard Woese (/woʊz/ WOHZ; July 15, 1928 – December 30, 2012) was an American microbiologist and biophysicist. Woese defined the Archaea (a new domain of life) in 1977 through a pioneering phylogenetic taxonomy of 16S ribosomal RNA, a technique that has revolutionized microbiology. He also originated the RNA world hypothesis in 1967, although not by that name. Woese held the Stanley O. Ikenberry Chair and was professor of microbiology at the University of Illinois Urbana–Champaign.",
+      "url": "https://en.wikipedia.org/wiki/Carl_Woese",
+      "fetched": "2026-12-16"
+    },
     "Carrying capacity": {
       "status": "ok",
       "title": "Carrying capacity",
@@ -1740,6 +1828,16 @@
       "description": "American sociologist (1929–2008)",
       "extract": "Charles Tilly (May 27, 1929 – April 29, 2008) was an American sociologist, political scientist, and historian who wrote on the relationship between politics and society. He was a professor of history, sociology, and social science at the University of Michigan from 1969 to 1984 before becoming the Joseph L. Buttenwieser Professor of Social Science at Columbia University.\nHe published widely across topics such as urban sociology, state formation, democracy, social movements, labor, and inequality. He was an influential proponent of large-scale historical social science research. The title of Tilly's 1984 book, Big Structures, Large Processes, Huge Comparisons, is characteristic of his approach to social science research.",
       "url": "https://en.wikipedia.org/wiki/Charles_Tilly",
+      "fetched": "2026-12-16"
+    },
+    "Chemoton": {
+      "status": "ok",
+      "title": "Chemoton",
+      "pageId": 23298857,
+      "revisionId": 1377596580,
+      "description": "Abstract model for the fundamental unit of life",
+      "extract": "The term chemoton (short for 'chemical automaton') refers to an abstract model for the fundamental unit of life introduced by Hungarian theoretical biologist Tibor Gánti. Gánti conceived the basic idea in 1952 and formulated the concept in 1971 in his book The Principles of Life (originally written in Hungarian, and translated to English only in 2003). He suggested that the chemoton was the original ancestor of all organisms.\nThe basic assumption of the model is that life should fundamentally and essentially have three properties: metabolism, self-replication, and a bilipid membrane. The metabolic and replication functions together form an autocatalytic subsystem necessary for the basic functions of life, and a membrane encloses this subsystem to separate it from the surrounding environment. Therefore, any system having such properties may be regarded as alive, and it will be subjected to natural selection and contain a self-sustaining cellular information. Some consider this model a significant contribution to origin of life as it provides a philosophy of evolutionary units.",
+      "url": "https://en.wikipedia.org/wiki/Chemoton",
       "fetched": "2026-12-16"
     },
     "Chiara Marletto": {
@@ -2722,6 +2820,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Critical brain hypothesis": {
+      "status": "ok",
+      "title": "Critical brain hypothesis",
+      "pageId": 51682515,
+      "revisionId": 1385566580,
+      "description": "Hypothesis that states certain biological neuronal networks work near phase transitions",
+      "extract": "In neuroscience, the critical brain hypothesis states that certain biological neuronal networks work near phase transitions. Experimental recordings from large groups of neurons have shown bursts of activity, so-called neuronal avalanches, with sizes that follow a power law distribution. These results, and subsequent replication on a number of settings, led to the hypothesis that the collective dynamics of large neuronal networks in the brain operates close to the critical point of a phase transition. According to this hypothesis, the activity of the brain would be continuously transitioning between two phases, one in which activity will rapidly reduce and die, and another where activity will build up and amplify over time. In criticality, the brain capacity for information processing is enhanced, so subcritical, critical and slightly supercritical branching process of thoughts could describe how human and animal minds function.",
+      "url": "https://en.wikipedia.org/wiki/Critical_brain_hypothesis",
+      "fetched": "2026-12-16"
+    },
     "Critical infrastructure": {
       "status": "ok",
       "title": "Critical infrastructure",
@@ -2800,6 +2908,10 @@
       "description": "Topics referred to by the same term",
       "extract": "Criticality may refer to:",
       "url": "https://en.wikipedia.org/wiki/Criticality",
+      "fetched": "2026-12-16"
+    },
+    "Criticality in the Brain": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Crowd": {
@@ -2954,6 +3066,16 @@
       "description": "American psychologist (1948–2013)",
       "extract": "Daniel Merton Wegner (June 28, 1948 – July 5, 2013) was an American social psychologist. He was a professor of psychology at Harvard University, Trinity University, and a fellow of both the American Association for the Advancement of Science and the American Academy of Arts and Sciences. He was known for applying experimental psychology to the topics of mental control (for example ironic process theory) and conscious will, and for originating the study of transactive memory and action identification. In The Illusion of Conscious Will and other works, he argued that the human sense of free will is an illusion.",
       "url": "https://en.wikipedia.org/wiki/Daniel_Wegner",
+      "fetched": "2026-12-16"
+    },
+    "Dante R. Chialvo": {
+      "status": "ok",
+      "title": "Dante R. Chialvo",
+      "pageId": 24927437,
+      "revisionId": 1372269362,
+      "description": "American academic",
+      "extract": "Dante R. Chialvo (born 1956) is a professor at Universidad Nacional de San Martin. Together with Per Bak, they put forward concrete models considering the brain as a critical system. Initial contributions focussed on mathematical ideas of how learning could benefit from criticality. Further work provided experimental evidence for this conjecture both at large and small scale. He was named Fulbright Scholar in 2005 and elected as a Fellow of the American Physical Society in 2007 and as Member of the Academia de Ciencias de America Latina in 2022. The Academia Nacional de Ciencias Exactas y Naturales granted the Life Achievement Award (Premio Consagración) in Mathematics, Physics & Astronomy in 2024. The School of Science of the Hong Kong Baptist University honored him as Distinguished Professor of Physics in 2024. In 2025 was inducted as Member of the Academia Nacional de Ciencias (Cordoba, Argentina).",
+      "url": "https://en.wikipedia.org/wiki/Dante_R._Chialvo",
       "fetched": "2026-12-16"
     },
     "Data assimilation": {
@@ -3248,6 +3370,16 @@
     },
     "Developmental Systems": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Developmental bioelectricity": {
+      "status": "ok",
+      "title": "Developmental bioelectricity",
+      "pageId": 55498066,
+      "revisionId": 1381727569,
+      "description": "Electric current produced in living cells",
+      "extract": "In biology, developmental bioelectricity is the regulation of cell, tissue, and organ-level patterning and behavior by electrical signals during the development of embryonic animals and plants. The charge carrier in developmental bioelectricity is the ion (a charged atom) rather than the electron, and an electric current and field are generated whenever a net ion flux occurs. Cells and tissues of all types use flows of ions to communicate electrically. Endogenous electric currents and fields, ion fluxes, and differences in resting potential across tissues comprise a signalling system. It functions along with biochemical factors, transcriptional networks, and other physical forces to regulate cell behaviour and large-scale patterning in processes such as embryogenesis, regeneration, and cancer suppression.",
+      "url": "https://en.wikipedia.org/wiki/Developmental_bioelectricity",
       "fetched": "2026-12-16"
     },
     "Developmental biology": {
@@ -4440,6 +4572,30 @@
       "url": "https://en.wikipedia.org/wiki/Ernst_von_Glasersfeld",
       "fetched": "2026-12-16"
     },
+    "Error Threshold": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Error threshold (evolution)": {
+      "status": "ok",
+      "title": "Error threshold (evolution)",
+      "pageId": 2915834,
+      "revisionId": 1177192156,
+      "description": "Theoretical limit on rate of mutation",
+      "extract": "In evolutionary biology and population genetics, the error threshold (or critical mutation rate) is a limit on the number of base pairs a self-replicating molecule may have before mutation will destroy the information in subsequent generations of the molecule. The error threshold is crucial to understanding \"Eigen's paradox\".\nThe error threshold is a concept in the origins of life (abiogenesis), in particular of very early life, before the advent of DNA. It is postulated that the first self-replicating molecules might have been small ribozyme-like RNA molecules. These molecules consist of strings of base pairs or \"digits\", and their order is a code that directs how the molecule interacts with its environment. All replication is subject to mutation error. During the replication process, each digit has a certain probability of being replaced by some other digit, which changes the way the molecule interacts with its environment, and may increase or decrease its fitness, or ability to reproduce, in that environment.",
+      "url": "https://en.wikipedia.org/wiki/Error_threshold_(evolution)",
+      "fetched": "2026-12-16"
+    },
+    "Erwin Schrödinger": {
+      "status": "ok",
+      "title": "Erwin Schrödinger",
+      "pageId": 9942,
+      "revisionId": 1388899895,
+      "description": "Austrian physicist (1887–1961)",
+      "extract": "Erwin Rudolf Josef Alexander Schrödinger (12 August 1887 – 4 January 1961) was an Austrian theoretical physicist who developed fundamental results in quantum theory, one of the main pioneers of quantum mechanics. In particular, he is recognized for devising the Schrödinger equation, an equation that provides a way to calculate the wave function of a system and how it changes dynamically in time. He coined the term \"quantum entanglement\" in 1935. Schrödinger shared the 1933 Nobel Prize in Physics with Paul Dirac \"for the discovery of new productive forms of atomic theory\".\nIn addition, Schrödinger wrote many works on various aspects of physics: statistical mechanics and thermodynamics, physics of dielectrics, color theory, electrodynamics, general relativity, and cosmology, and he made several attempts to construct a unified field theory. In his book, What Is Life?, Schrödinger addressed the problems of genetics, looking at the phenomenon of life from the point of view of physics. He also paid great attention to the philosophical aspects of science, ancient and oriental philosophical concepts, ethics, and religion. He also wrote on philosophy and theoretical biology. In popular culture, he is best known for \"Schrödinger's cat\", a thought experiment. He and Dirac tied for eighth in a Physics World poll of the greatest physicists of all time.\nIn his personal life, he lived with both his wife and his mistress which may have led to problems causing him to leave his position at Oxford. Subsequently, until 1938, he had a position in Graz, Austria, until the Nazi takeover when he fled, finally finding a long-term arrangement in Dublin, Ireland, where he remained until retirement in 1955. He returned to Vienna in 1956, with an emeritus professor position, and died of tuberculosis in 1961. In 1989, allegations of sexual abuse of several minors emerged. In 2026, a defence was published challenging some of these allegations.",
+      "url": "https://en.wikipedia.org/wiki/Erwin_Schr%C3%B6dinger",
+      "fetched": "2026-12-16"
+    },
     "Eshel Ben-Jacob": {
       "status": "ok",
       "title": "Eshel Ben-Jacob",
@@ -4642,6 +4798,16 @@
       "url": "https://en.wikipedia.org/wiki/Evolutionary_systems",
       "fetched": "2026-12-16"
     },
+    "Evolvability": {
+      "status": "ok",
+      "title": "Evolvability",
+      "pageId": 812109,
+      "revisionId": 1388278733,
+      "description": "Capacity of a system for adaptive evolution",
+      "extract": "Evolvability is defined as the capacity of a system for adaptive evolution. Evolvability is the ability of a population of organisms to not merely generate genetic diversity, but to generate adaptive genetic diversity, and thereby evolve through natural selection.\nIn order for a biological organism to evolve by natural selection, there must be a certain minimum probability that new, heritable variants are beneficial. Random mutations, unless they occur in DNA sequences with no function, are expected to be mostly detrimental. Beneficial mutations are always rare, but if they are too rare, then adaptation cannot occur. Early failed efforts to evolve computer programs by random mutation and selection showed that evolvability is not a given, but depends on the representation of the program as a data structure, because this determines how changes in the program map to changes in its behavior. Analogously, the evolvability of organisms depends on their genotype–phenotype map. This means that genomes are structured in ways that make beneficial changes more likely. This has been taken as evidence that evolution has created fitter populations of organisms that are better able to evolve.",
+      "url": "https://en.wikipedia.org/wiki/Evolvability",
+      "fetched": "2026-12-16"
+    },
     "Excitable medium": {
       "status": "ok",
       "title": "Excitable medium",
@@ -4690,6 +4856,16 @@
       "description": "Branch of statistics focusing on large deviations",
       "extract": "Extreme value theory or extreme value analysis (EVA) is the study of extremes in statistical distributions.\nIt is widely used in many disciplines, such as structural engineering, finance, actuarial science, economics, earth sciences, traffic prediction, and geological engineering. For example, EVA might be used in the field of hydrology to estimate the probability of an unusually large flooding event, such as the 100-year flood. Similarly, for the design of a breakwater, a coastal engineer would seek to estimate the 50 year wave and design the structure accordingly.",
       "url": "https://en.wikipedia.org/wiki/Extreme_value_theory",
+      "fetched": "2026-12-16"
+    },
+    "Eörs Szathmáry": {
+      "status": "ok",
+      "title": "Eörs Szathmáry",
+      "pageId": 608385,
+      "revisionId": 1215365352,
+      "description": "Hungarian biologist",
+      "extract": "Eörs Szathmáry (born 1959) is a Hungarian theoretical evolutionary biologist at the now-defunct Collegium Budapest Institute for Advanced Study and at the Department of Plant Taxonomy and Ecology of Eötvös Loránd University, Budapest. He is the co-author with John Maynard Smith of The Major Transitions in Evolution, a seminal work which continues to contribute to ongoing issues in evolutionary biology. He is a member of the Batthyány Society of Professors.",
+      "url": "https://en.wikipedia.org/wiki/E%C3%B6rs_Szathm%C3%A1ry",
       "fetched": "2026-12-16"
     },
     "Feedback": {
@@ -4984,6 +5160,16 @@
       "url": "https://en.wikipedia.org/wiki/Francis_Bretherton",
       "fetched": "2026-12-16"
     },
+    "Francis Crick": {
+      "status": "ok",
+      "title": "Francis Crick",
+      "pageId": 11461,
+      "revisionId": 1391758652,
+      "description": "English physicist and biologist (1916–2004)",
+      "extract": "Francis Harry Compton Crick (8 June 1916 – 28 July 2004) was an English molecular biologist, biophysicist, and neuroscientist. He, James Watson, Rosalind Franklin, and Maurice Wilkins played crucial roles in deciphering the helical structure of the DNA molecule.\nCrick and Watson's paper in Nature in 1953 laid the groundwork for understanding DNA structure and functions. Together with Maurice Wilkins, they were jointly awarded the 1962 Nobel Prize in Physiology or Medicine \"for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material\".\nCrick was an important theoretical molecular biologist and played a crucial role in research related to revealing the helical structure of DNA. He is widely known for the use of the term \"central dogma\" to summarise the idea that once information is transferred from nucleic acids (DNA or RNA) to proteins, it cannot flow back to nucleic acids. In other words, the final step in the flow of information from nucleic acids to proteins is irreversible.\nDuring the remainder of his career, Crick held the post of J.W. Kieckhefer Distinguished Research Professor at the Salk Institute for Biological Studies in La Jolla, California. His later research centred on theoretical neurobiology and attempts to advance the scientific study of human consciousness. Crick remained in this post until his death in 2004; \"he was editing a manuscript on his death bed, a scientist until the bitter end\" according to Christof Koch.",
+      "url": "https://en.wikipedia.org/wiki/Francis_Crick",
+      "fetched": "2026-12-16"
+    },
     "Francis Galton": {
       "status": "ok",
       "title": "Francis Galton",
@@ -5154,6 +5340,26 @@
       "description": "French sociologist",
       "extract": "Jean-Gabriel (de) Tarde (/tɑːrd/; French: [taʁd]; 12 March 1843 – 13 May 1904) was a French sociologist, criminologist and social psychologist who conceived sociology as based on small psychological interactions among individuals (much as if it were chemistry), the fundamental forces being imitation and innovation.",
       "url": "https://en.wikipedia.org/wiki/Gabriel_Tarde",
+      "fetched": "2026-12-16"
+    },
+    "Gaia Hypothesis": {
+      "status": "redirect",
+      "title": "Gaia hypothesis",
+      "pageId": 248189,
+      "revisionId": 1389250896,
+      "description": "Scientific hypothesis about Earth",
+      "extract": "The Gaia hypothesis (/ˈɡaɪ.ə/), also known as the Gaia theory, Gaia paradigm, or the Gaia principle, proposes that living organisms interact with their inorganic surroundings on Earth to form a synergistic and self-regulating complex system that helps to maintain and perpetuate the conditions for life on the planet.\nThe Gaia hypothesis was formulated by the chemist James Lovelock and co-developed by the microbiologist Lynn Margulis in the 1970s. Following the suggestion by his neighbour, novelist William Golding, Lovelock named the hypothesis after Gaia, the primordial deity who was sometimes personified as the Earth in Greek mythology. In 2006, the Geological Society of London awarded Lovelock the Wollaston Medal in part for his work on the Gaia hypothesis.\nTopics related to the Gaia hypothesis include how the biosphere and the evolution of organisms affect the stability of global temperature, salinity of seawater, atmospheric oxygen levels, the maintenance of the hydrosphere, and other environmental variables that affect the habitability of Earth.\nThe Gaia hypothesis was initially criticized for being teleological – implying the Earth purposefully maintains an atmosphere suitable for life – but this interpretation was rejected by Lovelock. The Gaia hypothesis continues to attract criticism, and today many scientists consider it to be only weakly supported by, or at odds with, the available evidence.",
+      "url": "https://en.wikipedia.org/wiki/Gaia_hypothesis",
+      "fetched": "2026-12-16"
+    },
+    "Gaia hypothesis": {
+      "status": "ok",
+      "title": "Gaia hypothesis",
+      "pageId": 248189,
+      "revisionId": 1389250896,
+      "description": "Scientific hypothesis about Earth",
+      "extract": "The Gaia hypothesis (/ˈɡaɪ.ə/), also known as the Gaia theory, Gaia paradigm, or the Gaia principle, proposes that living organisms interact with their inorganic surroundings on Earth to form a synergistic and self-regulating complex system that helps to maintain and perpetuate the conditions for life on the planet.\nThe Gaia hypothesis was formulated by the chemist James Lovelock and co-developed by the microbiologist Lynn Margulis in the 1970s. Following the suggestion by his neighbour, novelist William Golding, Lovelock named the hypothesis after Gaia, the primordial deity who was sometimes personified as the Earth in Greek mythology. In 2006, the Geological Society of London awarded Lovelock the Wollaston Medal in part for his work on the Gaia hypothesis.\nTopics related to the Gaia hypothesis include how the biosphere and the evolution of organisms affect the stability of global temperature, salinity of seawater, atmospheric oxygen levels, the maintenance of the hydrosphere, and other environmental variables that affect the habitability of Earth.\nThe Gaia hypothesis was initially criticized for being teleological – implying the Earth purposefully maintains an atmosphere suitable for life – but this interpretation was rejected by Lovelock. The Gaia hypothesis continues to attract criticism, and today many scientists consider it to be only weakly supported by, or at odds with, the available evidence.",
+      "url": "https://en.wikipedia.org/wiki/Gaia_hypothesis",
       "fetched": "2026-12-16"
     },
     "Garrett Hardin": {
@@ -5768,6 +5974,16 @@
       "url": "https://en.wikipedia.org/wiki/Gustave_Le_Bon",
       "fetched": "2026-12-16"
     },
+    "Günter Wächtershäuser": {
+      "status": "ok",
+      "title": "Günter Wächtershäuser",
+      "pageId": 394406,
+      "revisionId": 1232231237,
+      "description": "German chemist turned patent lawyer (born 1938)",
+      "extract": "Günter Wächtershäuser (born 1938 in Gießen) is a German chemist turned patent lawyer who is widely known for his work on the origin of life, and in particular his iron-sulfur world theory, a theory that life on Earth has hydrothermal origins. The hypothesis proposes that early life may have formed on the surface of iron sulfide minerals, hence the name. It was developed by retrodiction from extant biochemistry in conjunction with chemical experiments. The theory is consistent with the hypothesis that life originated near seafloor hydrothermal vents. He was encouraged and supported by science philosopher Karl R. Popper to publish his ideas.",
+      "url": "https://en.wikipedia.org/wiki/G%C3%BCnter_W%C3%A4chtersh%C3%A4user",
+      "fetched": "2026-12-16"
+    },
     "H. Eugene Stanley": {
       "status": "ok",
       "title": "H. Eugene Stanley",
@@ -5860,6 +6076,16 @@
       "description": "American electrical engineer",
       "extract": "Harold Stephen Black (April 14, 1898 – December 11, 1983) was an American electrical engineer, who revolutionized the field of applied electronics by inventing the negative feedback amplifier in 1927. To some, his invention is considered the most important breakthrough of the twentieth century in the field of electronics, since it has a wide area of application. This is because all electronic devices (vacuum tubes, bipolar transistors and MOS transistors) are inherently nonlinear, but they can be made substantially linear with the application of negative feedback. Negative feedback works by sacrificing gain for higher linearity (or in other words, smaller distortion/intermodulation). By sacrificing gain, it also has an additional effect of increasing the bandwidth of the amplifier. However, a negative feedback amplifier can be unstable such that it may oscillate. Once the stability problem is solved, the negative feedback amplifier is extremely useful in the field of electronics. Black published a famous paper, Stabilized feedback amplifiers, in 1934.",
       "url": "https://en.wikipedia.org/wiki/Harold_Stephen_Black",
+      "fetched": "2026-12-16"
+    },
+    "Harold Urey": {
+      "status": "ok",
+      "title": "Harold Urey",
+      "pageId": 453578,
+      "revisionId": 1386816059,
+      "description": "American physical chemist (1893–1981)",
+      "extract": "Harold Clayton Urey ForMemRS (/ˈjʊəri/ YOOR-ee; April 29, 1893 – January 5, 1981) was an American physical chemist who conducted pioneering work on isotopes. He earned the 1934 Nobel Prize in Chemistry \"for his discovery of heavy hydrogen.\" He played a significant role in the development of the atom bomb, as well as contributing to theories on the development of organic life from non-living matter.\nBorn in Walkerton, Indiana, Urey studied thermodynamics under Gilbert N. Lewis at the University of California, Berkeley. After he received his PhD in 1923, he was awarded a fellowship by the American-Scandinavian Foundation to study at the Niels Bohr Institute in Copenhagen. He was a research associate at Johns Hopkins University from 1924 to 1929, before becoming an associate professor of chemistry at Columbia University. In 1931, he began work with the separation of isotopes that resulted in the discovery of deuterium.\nDuring World War II, Urey turned his knowledge of isotope separation to the problem of uranium enrichment. He headed the group located at Columbia University that developed isotope separation using gaseous diffusion. The method was successfully developed, becoming the sole method used in the early post-war period. After the war, Urey became professor of chemistry at the Institute for Nuclear Studies, and later Ryerson professor of chemistry at the University of Chicago.\nUrey speculated the early terrestrial atmosphere was composed of ammonia, methane, and hydrogen. One of his Chicago graduate students was Stanley L. Miller, who showed in the Miller–Urey experiment that if such a mixture were exposed to electric sparks and water, it can interact to produce amino acids, which are among the molecular building blocks of life. Work with isotopes of oxygen led to pioneering the new field of paleoclimatic research. In 1958, he accepted a post as a professor at large at the new University of California, San Diego (UCSD), where he helped create the science faculty. He was one of the founding members of UCSD's school of chemistry created in 1960. He became increasingly interested in space science, and when Apollo 11 returned Moon rock samples from the Moon, Urey examined them at the Lunar Receiving Laboratory. Lunar astronaut Harrison Schmitt said Urey approached him as a volunteer for a one-way mission to the Moon, stating \"I will go, and I don't care if I don't come back.\"",
+      "url": "https://en.wikipedia.org/wiki/Harold_Urey",
       "fetched": "2026-12-16"
     },
     "Harrison White": {
@@ -6356,6 +6582,20 @@
       "url": "https://en.wikipedia.org/wiki/Hybrid_warfare",
       "fetched": "2026-12-16"
     },
+    "Hypercycle (chemistry)": {
+      "status": "ok",
+      "title": "Hypercycle (chemistry)",
+      "pageId": 29491519,
+      "revisionId": 1388388211,
+      "description": "Cyclic sequence of self-reproducing single cycles",
+      "extract": "In chemistry, a hypercycle is an abstract model of organization of self-replicating molecules connected in a cyclic, autocatalytic manner. It was introduced in an ordinary differential equation (ODE) form by the Nobel Prize in Chemistry winner Manfred Eigen in 1967 and subsequently further extended in collaboration with Peter Schuster. It was proposed as a solution to the error threshold problem encountered during modelling of replicative molecules that hypothetically existed on the primordial Earth (see: abiogenesis). As such, it explained how life on Earth could have begun using only relatively short genetic sequences, which in theory were too short to store all essential information. The hypercycle is a special case of the replicator equation. The most important properties of hypercycles are autocatalytic growth competition between cycles, once-for-ever selective behaviour, utilization of small selective advantage, rapid evolvability, increased information capacity, and selection against parasitic branches.",
+      "url": "https://en.wikipedia.org/wiki/Hypercycle_(chemistry)",
+      "fetched": "2026-12-16"
+    },
+    "Hypercycles": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Hypergraph": {
       "status": "ok",
       "title": "Hypergraph",
@@ -6666,6 +6906,16 @@
       "url": "https://en.wikipedia.org/wiki/Institution",
       "fetched": "2026-12-16"
     },
+    "Insular biogeography": {
+      "status": "ok",
+      "title": "Insular biogeography",
+      "pageId": 1294453,
+      "revisionId": 1360691845,
+      "description": "Study of the ecology of isolated habitats",
+      "extract": "Insular biogeography or island biogeography is a field within biogeography that examines the factors that affect the species richness and diversification of isolated natural communities. The theory was originally developed to explain the pattern of the species–area relationship occurring in oceanic islands. Under either name it is now used in reference to any ecosystem (present or past) that is isolated due to being surrounded by unlike ecosystems, and has been extended to mountain peaks, seamounts, oases, fragmented forests, and even natural habitats isolated by human land development. The field was started in the 1960s by the ecologists Robert H. MacArthur and E. O. Wilson, who coined the term island biogeography in their inaugural contribution to Princeton's Monograph in Population Biology series, which attempted to predict the number of species that would exist on a newly created island.",
+      "url": "https://en.wikipedia.org/wiki/Insular_biogeography",
+      "fetched": "2026-12-16"
+    },
     "Intelligence amplification": {
       "status": "ok",
       "title": "Intelligence amplification",
@@ -6824,6 +7074,16 @@
       "url": "https://en.wikipedia.org/wiki/Invisible_hand",
       "fetched": "2026-12-16"
     },
+    "Iron–sulfur world hypothesis": {
+      "status": "ok",
+      "title": "Iron–sulfur world hypothesis",
+      "pageId": 394464,
+      "revisionId": 1388409165,
+      "description": "Hypothetical scenario for the origin of life",
+      "extract": "The iron–sulfur world hypothesis is a set of proposals for the origin of life and the early evolution of life advanced in a series of articles between 1988 and 1992 by Günter Wächtershäuser, a Munich patent lawyer with a degree in chemistry, who had been encouraged and supported by philosopher Karl R. Popper to publish his ideas. The hypothesis proposes that early life may have formed on the surface of iron sulfide minerals, hence the name. It was developed by retrodiction (making a \"prediction\" about the past) from extant biochemistry (non-extinct, surviving biochemistry) in conjunction with chemical experiments.",
+      "url": "https://en.wikipedia.org/wiki/Iron%E2%80%93sulfur_world_hypothesis",
+      "fetched": "2026-12-16"
+    },
     "Isaac Newton": {
       "status": "ok",
       "title": "Isaac Newton",
@@ -6844,6 +7104,16 @@
       "url": "https://en.wikipedia.org/wiki/Ising_model",
       "fetched": "2026-12-16"
     },
+    "Island Biogeography": {
+      "status": "redirect",
+      "title": "Insular biogeography",
+      "pageId": 1294453,
+      "revisionId": 1360691845,
+      "description": "Study of the ecology of isolated habitats",
+      "extract": "Insular biogeography or island biogeography is a field within biogeography that examines the factors that affect the species richness and diversification of isolated natural communities. The theory was originally developed to explain the pattern of the species–area relationship occurring in oceanic islands. Under either name it is now used in reference to any ecosystem (present or past) that is isolated due to being surrounded by unlike ecosystems, and has been extended to mountain peaks, seamounts, oases, fragmented forests, and even natural habitats isolated by human land development. The field was started in the 1960s by the ecologists Robert H. MacArthur and E. O. Wilson, who coined the term island biogeography in their inaugural contribution to Princeton's Monograph in Population Biology series, which attempted to predict the number of species that would exist on a newly created island.",
+      "url": "https://en.wikipedia.org/wiki/Insular_biogeography",
+      "fetched": "2026-12-16"
+    },
     "Ivo Welch": {
       "status": "ok",
       "title": "Ivo Welch",
@@ -6862,6 +7132,16 @@
       "description": "Northern Irish scientist (born 1947)",
       "extract": "J. A. Scott Kelso (born 1947 in Derry, Northern Ireland) is an American neuroscientist, and Professor of Complex Systems and Brain Sciences, Professor of Psychology, Biological Sciences and Biomedical Science at Florida Atlantic University (FAU) in Boca Raton, Florida and The University of Ulster (Magee Campus) in Derry, N. Ireland.\nKelso has worked on coordination dynamics, the science of coordination and on fundamental mechanisms underlying voluntary movements and their relation to the large-scale coordination dynamics of the human brain.\nHis experimental research in the late 1970s and early 1980s led to the HKB model (Haken–Kelso–Bunz), a mathematical formulation that quantitatively describes and predicts how elementary forms of coordinated behavior arise and change adaptively as a result of nonlinear interactions among components.",
       "url": "https://en.wikipedia.org/wiki/J._A._Scott_Kelso",
+      "fetched": "2026-12-16"
+    },
+    "J. B. S. Haldane": {
+      "status": "ok",
+      "title": "J. B. S. Haldane",
+      "pageId": 62417,
+      "revisionId": 1391126832,
+      "description": "Geneticist and evolutionary biologist (1892–1964)",
+      "extract": "John Burdon Sanderson Haldane (/ˈhɔːldeɪn/; 5 November 1892 – 1 December 1964), nicknamed \"Jack\" or \"JBS\", was a British-born scientist and polymath, and a foundational figure in the modern synthesis of evolutionary biology. He worked in the fields of physiology, genetics, evolutionary biology, and mathematics. With innovative use of statistics in biology, he was one of the founders of neo-Darwinism. Largely self-taught in biology, he held professorships at the University of Cambridge, the Royal Institution, and University College London. Renouncing his British citizenship, he became an Indian citizen in 1961 and worked at the Indian Statistical Institute until his death in 1964.\nHaldane's article on abiogenesis in 1929 introduced the \"primordial soup theory\", which became the foundation for the concept of the chemical origin of life. He established human gene maps for haemophilia and colour blindness on the X chromosome, and codified Haldane's rule on sterility in the heterogametic sex of hybrids in species. He correctly proposed that sickle-cell disease confers some immunity to malaria. He was the first to suggest the central idea of in vitro fertilisation, as well as concepts such as hydrogen economy, cis and trans-acting regulation, coupling reaction, molecular repulsion, the darwin (as a unit of evolution), and organismal cloning.\nIn 1957, Haldane articulated Haldane's dilemma, a limit on the speed of beneficial evolution, an idea that is still debated today. He is also remembered for his work in human biology, having coined \"clone\", \"cloning\", and \"ectogenesis\". With his sister, Naomi Mitchison, Haldane was the first to demonstrate genetic linkage in mammals. Subsequent works established a unification of Mendelian genetics and Darwinian evolution by natural selection whilst laying the groundwork for modern synthesis, and helped to create population genetics.\nHaldane served in World War I, and obtained the rank of captain. He was a professed socialist, Marxist, atheist, and secular humanist whose political dissent led him to leave England in 1956 and live in India, becoming a naturalised Indian citizen in 1961. Arthur C. Clarke credited him as \"perhaps the most brilliant science populariser of his generation\". Brazilian-British biologist and Nobel laureate Peter Medawar called Haldane \"the cleverest man I ever knew\". According to Theodosius Dobzhansky, \"Haldane was always recognized as a singular case\"; Ernst Mayr described him as a \"polymath\" (as did others); Michael J. D. White described him as \"the most erudite biologist of his generation, and perhaps of the century\"; James Watson described him as \"England's most clever and eccentric biologist\", and Sahotra Sarkar described him as \"probably the most prescient biologist of this [20th] century\". According to a Cambridge student, \"he seemed to be the last man who might know all there was to be known\". He willed his body for medical studies, as he wanted to remain useful even in death.",
+      "url": "https://en.wikipedia.org/wiki/J._B._S._Haldane",
       "fetched": "2026-12-16"
     },
     "J. C. R. Licklider": {
@@ -6976,6 +7256,16 @@
     },
     "James Brown (biologist)": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "James Brown (ecologist)": {
+      "status": "ok",
+      "title": "James Brown (ecologist)",
+      "pageId": 1263188,
+      "revisionId": 1375088933,
+      "description": "American biologist and academic (born 1942)",
+      "extract": "James Hemphill Brown (born September 25, 1942) is an American biologist and academic known for his contributions to ecology.\nBrown is an ecologist and, as of 2001, a Distinguished Professor of Biology at the University of New Mexico. His research has focused on three main areas of ecology:\nIn 2005, Brown was awarded the Robert H. MacArthur Award by the Ecological Society of America for his contributions to the field, including his work on the metabolic theory of ecology.\nBetween 1969 and 2011, Brown was awarded over $18.4 million in research grants.",
+      "url": "https://en.wikipedia.org/wiki/James_Brown_(ecologist)",
       "fetched": "2026-12-16"
     },
     "James Clerk Maxwell": {
@@ -7642,6 +7932,16 @@
       "url": "https://en.wikipedia.org/wiki/Kevin_Ashton",
       "fetched": "2026-12-16"
     },
+    "Kevin Lala": {
+      "status": "ok",
+      "title": "Kevin Lala",
+      "pageId": 58716210,
+      "revisionId": 1390610460,
+      "description": "British evolutionary biologist",
+      "extract": "Kevin Neville Lala (formerly Laland; born 5 October 1962) is a British evolutionary biologist who is Professor of Behavioural and Evolutionary Biology at the University of St Andrews in Scotland. Educated at the University of Southampton and University College London, he was a Human Frontier Science Program fellow at the University of California, Berkeley before joining the University of St Andrews in 2002. He is one of the co-founders of niche construction theory and a prominent advocate of the extended evolutionary synthesis. He is a fellow of the Royal Society of Edinburgh and the Society of Biology. He has also received a European Research Council Advanced Grant, a Royal Society Wolfson Research Merit Award, and a John Templeton Foundation grant. He was the president of the European Human Behaviour and Evolution Association from 2007 to 2010 and a former president of the Cultural Evolution Society. Lala is currently an external faculty of the Konrad Lorenz Institute for Evolution and Cognition Research and Editor-in-Chief of Biological Theory.",
+      "url": "https://en.wikipedia.org/wiki/Kevin_Lala",
+      "fetched": "2026-12-16"
+    },
     "Keystone species": {
       "status": "ok",
       "title": "Keystone species",
@@ -7956,6 +8256,16 @@
       "url": "https://en.wikipedia.org/wiki/Lars_Onsager",
       "fetched": "2026-12-16"
     },
+    "Last universal common ancestor": {
+      "status": "ok",
+      "title": "Last universal common ancestor",
+      "pageId": 1301827,
+      "revisionId": 1391475148,
+      "description": "Ancestor of all current life on Earth",
+      "extract": "The last universal common ancestor (LUCA) is the hypothesized latest common ancestral population of single-celled organisms from which all subsequent life forms descend under the three-domain system of bacteria, archaea, and eukarya. Most studies suggest that the LUCA existed by 3.5 billion years ago, and possibly as early as 4.3 billion years ago or earlier. The nature of this point or stage of divergence remains a topic of research.\nAll earlier forms of life preceding this divergence and all extant organisms are generally thought to share common ancestry. On the basis of a formal statistical test, this theory of a universal common ancestry (UCA) is supported in preference to competing multiple-ancestry hypotheses. The first universal common ancestor (FUCA) is a hypothetical non-cellular ancestor to LUCA and other now-extinct sister lineages. Whether the genesis of viruses falls before or after the LUCA—as well as the diversity of extant viruses and their hosts—remains a subject of investigation as part of the virus world hypothesis.\nWith no discovered fossil evidence of LUCA, it may precede the earliest known life forms. However, the detailed biochemical similarity of all current life makes its existence widely accepted by biologists. Its characteristics can be inferred from shared features of modern genomes. These genes describe a complex life form with a lipid bilayer, and many co-adapted features, including the genetic code and ribosomes for transcription and translation mechanisms, to convert information from DNA to mRNA to proteins.",
+      "url": "https://en.wikipedia.org/wiki/Last_universal_common_ancestor",
+      "fetched": "2026-12-16"
+    },
     "Lattice gas automaton": {
       "status": "ok",
       "title": "Lattice gas automaton",
@@ -8074,6 +8384,16 @@
       "url": "https://en.wikipedia.org/wiki/Lennart_Ljung",
       "fetched": "2026-12-16"
     },
+    "Leo Buss": {
+      "status": "ok",
+      "title": "Leo Buss",
+      "pageId": 977351,
+      "revisionId": 1372249297,
+      "description": "Evolutionary biologist",
+      "extract": "Leo W. Buss (born 1953) is a retired Professor at Yale University's departments of geology, geophysics, and ecology and evolutionary biology.",
+      "url": "https://en.wikipedia.org/wiki/Leo_Buss",
+      "fetched": "2026-12-16"
+    },
     "Leo Kadanoff": {
       "status": "ok",
       "title": "Leo Kadanoff",
@@ -8124,6 +8444,16 @@
       "url": "https://en.wikipedia.org/wiki/Leonid_Levin",
       "fetched": "2026-12-16"
     },
+    "Leroy Cronin": {
+      "status": "ok",
+      "title": "Leroy Cronin",
+      "pageId": 7127855,
+      "revisionId": 1372293729,
+      "description": "British chemist",
+      "extract": "Leroy \"Lee\" Cronin FRSE FRSC (born 1 June 1973) is the Regius Chair of Chemistry in the School of Chemistry at the University of Glasgow. He was elected to the Fellowship of the Royal Society of Edinburgh, the Royal Society of Chemistry, and appointed to the Regius Chair of Chemistry in 2013. He was previously the Gardiner Chair, appointed April 2009.",
+      "url": "https://en.wikipedia.org/wiki/Leroy_Cronin",
+      "fetched": "2026-12-16"
+    },
     "Leroy Hood": {
       "status": "ok",
       "title": "Leroy Hood",
@@ -8132,6 +8462,16 @@
       "description": "American biologist (born 1938)",
       "extract": "Leroy \"Lee\" Edward Hood (born October 10, 1938) is an American biologist who has served on the faculties at the California Institute of Technology (Caltech) and the University of Washington. His inventions include the first gas phase protein sequencer (1982), for determining the sequence of amino acids in a given protein; a DNA synthesizer (1983), to synthesize short sections of DNA; a peptide synthesizer (1984), to combine amino acids into longer peptides and short proteins; the first automated DNA sequencer (1986), to identify the order of nucleotides in DNA; ink-jet oligonucleotide technology for synthesizing DNA and nanostring technology for analyzing single molecules of DNA and RNA.\nThe protein sequencer, DNA synthesizer, peptide synthesizer, and DNA sequencer were commercialized through Applied Biosystems, Inc. and the ink-jet technology was commercialized through Agilent Technologies. The automated DNA sequencer was an enabling technology for the Human Genome Project. The peptide synthesizer was used in the synthesis of the HIV protease by Stephen Kent and others, and the development of a protease inhibitor for AIDS treatment.\nHood established the first cross-disciplinary biology department, the Department of Molecular Biotechnology (MBT), at the University of Washington in 1992, and co-founded the Institute for Systems Biology in 2000. Hood is credited with introducing the term \"systems biology\", and advocates for \"P4 medicine\", medicine that is \"predictive, personalized, preventive, and participatory.\" Scientific American counted him among the 10 most influential people in the field of biotechnology in 2015.\nHood was elected a member of the National Academy of Engineering in 2007 for the invention and commercialization of key instruments, notably the automated DNA sequencer, that have enabled the biotechnology revolution.",
       "url": "https://en.wikipedia.org/wiki/Leroy_Hood",
+      "fetched": "2026-12-16"
+    },
+    "Leslie Orgel": {
+      "status": "ok",
+      "title": "Leslie Orgel",
+      "pageId": 538810,
+      "revisionId": 1371962426,
+      "description": "British chemist (1927–2007)",
+      "extract": "Leslie Eleazer Orgel FRS (12 January 1927 – 27 October 2007) was a British chemist and member of the National Academy of Sciences, known for his theories on the origin of life.",
+      "url": "https://en.wikipedia.org/wiki/Leslie_Orgel",
       "fetched": "2026-12-16"
     },
     "Lev Landau": {
@@ -8494,6 +8834,10 @@
       "url": "https://en.wikipedia.org/wiki/Magoroh_Maruyama",
       "fetched": "2026-12-16"
     },
+    "Major Transitions in Evolution": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Management Cybernetics": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -8556,6 +8900,16 @@
       "description": "Physicist",
       "extract": "Marc Barthelemy is a French theoretical physicist at the Institute of Theoretical Physics (IPhT) in Paris-Saclay (CEA/CNRS). He worked on complex and spatial networks, theoretical epidemiology, and urban dynamics. His work addresses issues at the intersection of physics and various disciplines such as geography, urban planning, epidemiology, and demography. By leveraging tools and concepts from statistical physics, he has analyzed empirical data and modeled diverse systems, tackling crucial challenges such as virus propagation, mobility and congestion in cities, the historical evolution of infrastructures, and the dynamics of urban populations.\nMarc Barthelemy is known for his studies on spatial networks and infrastructures, the structure of cities, transportation systems, and the urban population evolution and Zipf's law. The city growth equation reveals that urban population evolution is governed by a stochastic model incorporating two types of fluctuations: those related to interurban migrations and those due to natural growth.",
       "url": "https://en.wikipedia.org/wiki/Marc_Barthelemy",
+      "fetched": "2026-12-16"
+    },
+    "Marc Kirschner": {
+      "status": "ok",
+      "title": "Marc Kirschner",
+      "pageId": 1911160,
+      "revisionId": 1387863649,
+      "description": "American biologist (born 1945)",
+      "extract": "Marc Wallace Kirschner (born February 28, 1945) is an American cell biologist and biochemist and the founding chair of the Department of Systems Biology at Harvard Medical School. He is known for discoveries in cell and developmental biology related to the dynamics and function of the cytoskeleton, the regulation of the cell cycle, and the process of signaling in embryos, as well as the evolution of the vertebrate body plan. He has applied mathematical approaches to biology. He is the John Franklin Enders University Professor at Harvard University. In 1989 he was elected to the National Academy of Sciences. In 2021 he was elected to the American Philosophical Society.",
+      "url": "https://en.wikipedia.org/wiki/Marc_Kirschner",
       "fetched": "2026-12-16"
     },
     "Marc Mézard": {
@@ -8902,6 +9256,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Metabolic Theory of Ecology": {
+      "status": "redirect",
+      "title": "Metabolic theory of ecology",
+      "pageId": 662349,
+      "revisionId": 1390985179,
+      "description": "Theory concerning metabolism and observed patterns in ecology",
+      "extract": "The metabolic theory of ecology (MTE) is the ecological component of the more general West, Brown, and Enquist (WBE) Metabolic Scaling Theory and Kleiber's law. It posits that the metabolic rate of organisms is the fundamental biological rate that governs most observed patterns in ecology. MTE is part of a larger set of theory known as metabolic scaling theory that attempts to provide a unified theory for the importance of metabolism in driving pattern and process in biology from the level of cells all the way to the biosphere.\nMTE is based on an interpretation of the relationships between body size, body temperature, and metabolic rate across all organisms. Small-bodied organisms tend to have higher mass-specific metabolic rates than larger-bodied organisms. Furthermore, organisms that operate at warm temperatures through endothermy or by living in warm environments tend towards higher metabolic rates than organisms that operate at colder temperatures. This pattern is consistent from the unicellular level up to the level of the largest animals and plants on the planet.\nIn MTE, this relationship is considered to be the primary constraint that influences biological processes (via their rates and times) at all levels of organization (from individual up to ecosystem level). MTE is a macroecological theory that aims to be universal in scope and application.",
+      "url": "https://en.wikipedia.org/wiki/Metabolic_theory_of_ecology",
+      "fetched": "2026-12-16"
+    },
     "Metabolic control analysis": {
       "status": "ok",
       "title": "Metabolic control analysis",
@@ -8920,6 +9284,36 @@
       "description": "Set of biological pathways",
       "extract": "A metabolic network is the complete set of metabolic and physical processes that determine the physiological and biochemical properties of a cell. As such, these networks comprise the chemical reactions of metabolism, the metabolic pathways, as well as the regulatory interactions that guide these reactions.\nWith the sequencing of complete genomes, it is now possible to reconstruct the network of biochemical reactions in many organisms, from bacteria to human. Several of these networks are available online: Kyoto Encyclopedia of Genes and Genomes (KEGG), EcoCyc, BioCyc and metaTIGER. Metabolic networks are powerful tools for studying and modelling metabolism.",
       "url": "https://en.wikipedia.org/wiki/Metabolic_network",
+      "fetched": "2026-12-16"
+    },
+    "Metabolic theory of ecology": {
+      "status": "ok",
+      "title": "Metabolic theory of ecology",
+      "pageId": 662349,
+      "revisionId": 1390985179,
+      "description": "Theory concerning metabolism and observed patterns in ecology",
+      "extract": "The metabolic theory of ecology (MTE) is the ecological component of the more general West, Brown, and Enquist (WBE) Metabolic Scaling Theory and Kleiber's law. It posits that the metabolic rate of organisms is the fundamental biological rate that governs most observed patterns in ecology. MTE is part of a larger set of theory known as metabolic scaling theory that attempts to provide a unified theory for the importance of metabolism in driving pattern and process in biology from the level of cells all the way to the biosphere.\nMTE is based on an interpretation of the relationships between body size, body temperature, and metabolic rate across all organisms. Small-bodied organisms tend to have higher mass-specific metabolic rates than larger-bodied organisms. Furthermore, organisms that operate at warm temperatures through endothermy or by living in warm environments tend towards higher metabolic rates than organisms that operate at colder temperatures. This pattern is consistent from the unicellular level up to the level of the largest animals and plants on the planet.\nIn MTE, this relationship is considered to be the primary constraint that influences biological processes (via their rates and times) at all levels of organization (from individual up to ecosystem level). MTE is a macroecological theory that aims to be universal in scope and application.",
+      "url": "https://en.wikipedia.org/wiki/Metabolic_theory_of_ecology",
+      "fetched": "2026-12-16"
+    },
+    "Metapopulation": {
+      "status": "ok",
+      "title": "Metapopulation",
+      "pageId": 1260217,
+      "revisionId": 1389522508,
+      "description": "Group of separated yet interacting ecological populations",
+      "extract": "A metapopulation consists of a group of spatially separated populations of the same species which interact at some level. The term metapopulation was coined by Richard Levins in 1969 to describe a model of population dynamics of insect pests in agricultural fields, but the idea has been most broadly applied to species in naturally or artificially fragmented habitats. In Levins' own words, it consists of \"a population of populations\".\nA metapopulation is generally considered to consist of several distinct populations together with areas of suitable habitat which are currently unoccupied. In classical metapopulation theory, each population cycles in relative independence of the other populations and eventually goes extinct as a consequence of demographic stochasticity (fluctuations in population size due to random demographic events); the smaller the population, the more chances of inbreeding depression and prone to extinction.\nAlthough individual populations have finite life-spans, the metapopulation as a whole is often stable because immigrants from one population (which may, for example, be experiencing a population boom) are likely to re-colonize habitat which has been left open by the extinction of another population. They may also emigrate to a small population and rescue that population from extinction (called the rescue effect). Such a rescue effect may occur because declining populations leave niche opportunities open to the \"rescuers\".\nThe development of metapopulation theory, in conjunction with the development of source–sink dynamics, emphasised the importance of connectivity between seemingly isolated populations. Although no single population may be able to guarantee the long-term survival of a given species, the combined effect of many populations may be able to do this.\nMetapopulation theory was first developed for terrestrial ecosystems, and subsequently applied to the marine realm. In fisheries science, the term \"sub-population\" is equivalent to the metapopulation science term \"local population\". Most marine examples are provided by relatively sedentary species occupying discrete patches of habitat, with both local recruitment and recruitment from other local populations in the larger metapopulation. Kritzer & Sale have argued against strict application of the metapopulation definitional criteria that extinction risks to local populations must be non-negligible.\nFinnish biologist Ilkka Hanski of the University of Helsinki was an important contributor to metapopulation theory.",
+      "url": "https://en.wikipedia.org/wiki/Metapopulation",
+      "fetched": "2026-12-16"
+    },
+    "Metapopulations": {
+      "status": "redirect",
+      "title": "Metapopulation",
+      "pageId": 1260217,
+      "revisionId": 1389522508,
+      "description": "Group of separated yet interacting ecological populations",
+      "extract": "A metapopulation consists of a group of spatially separated populations of the same species which interact at some level. The term metapopulation was coined by Richard Levins in 1969 to describe a model of population dynamics of insect pests in agricultural fields, but the idea has been most broadly applied to species in naturally or artificially fragmented habitats. In Levins' own words, it consists of \"a population of populations\".\nA metapopulation is generally considered to consist of several distinct populations together with areas of suitable habitat which are currently unoccupied. In classical metapopulation theory, each population cycles in relative independence of the other populations and eventually goes extinct as a consequence of demographic stochasticity (fluctuations in population size due to random demographic events); the smaller the population, the more chances of inbreeding depression and prone to extinction.\nAlthough individual populations have finite life-spans, the metapopulation as a whole is often stable because immigrants from one population (which may, for example, be experiencing a population boom) are likely to re-colonize habitat which has been left open by the extinction of another population. They may also emigrate to a small population and rescue that population from extinction (called the rescue effect). Such a rescue effect may occur because declining populations leave niche opportunities open to the \"rescuers\".\nThe development of metapopulation theory, in conjunction with the development of source–sink dynamics, emphasised the importance of connectivity between seemingly isolated populations. Although no single population may be able to guarantee the long-term survival of a given species, the combined effect of many populations may be able to do this.\nMetapopulation theory was first developed for terrestrial ecosystems, and subsequently applied to the marine realm. In fisheries science, the term \"sub-population\" is equivalent to the metapopulation science term \"local population\". Most marine examples are provided by relatively sedentary species occupying discrete patches of habitat, with both local recruitment and recruitment from other local populations in the larger metapopulation. Kritzer & Sale have argued against strict application of the metapopulation definitional criteria that extinction risks to local populations must be non-negligible.\nFinnish biologist Ilkka Hanski of the University of Helsinki was an important contributor to metapopulation theory.",
+      "url": "https://en.wikipedia.org/wiki/Metapopulation",
       "fetched": "2026-12-16"
     },
     "Metastability in the brain": {
@@ -8994,6 +9388,16 @@
       "description": "American computer scientist (born 1966)",
       "extract": "Michael Lederman Littman (born August 30, 1966) is a computer scientist, researcher, educator, and author. His research interests focus on reinforcement learning. He is currently a University Professor of Computer Science at Brown University, where he has taught since 2012. As of July 2025, he is also the university’s inaugural Associate Provost for Artificial Intelligence.",
       "url": "https://en.wikipedia.org/wiki/Michael_L._Littman",
+      "fetched": "2026-12-16"
+    },
+    "Michael Levin (biologist)": {
+      "status": "ok",
+      "title": "Michael Levin (biologist)",
+      "pageId": 67888266,
+      "revisionId": 1388158187,
+      "description": "American developmental and synthetic biologist",
+      "extract": "Michael Levin is an American developmental and synthetic biologist. He is a professor of biomedical engineering and the Vannevar Bush Distinguished Professor of Biology at Tufts University, where he is the director of the Allen Discovery Center and the Tufts Center for Regenerative and Developmental Biology. He is also co-director of the Institute for Computationally Designed Organisms with Josh Bongard.",
+      "url": "https://en.wikipedia.org/wiki/Michael_Levin_(biologist)",
       "fetched": "2026-12-16"
     },
     "Michael Macy": {
@@ -9144,6 +9548,16 @@
       "description": "Alliance between different states with the purpose to cooperate militarily",
       "extract": "A military alliance is a formal agreement between nations that specifies mutual obligations regarding national security. In the event a nation is attacked, members of the alliance are often obligated to come to their defense regardless if attacked directly. Military alliances can be classified into defense pacts, non-aggression pacts, and ententes. Alliances may be covert (as was common from 1870 to 1916) or public.\nAccording to a 2002 dataset of military alliances, there have been 538 alliance treaties from 1815 to 2003. The vast majority of the alliances involve commitments to come to the military support of one ally involved in war. The vast majority are defensive in nature. Since the end of the Second World War, military alliances have usually behaved less aggressively and act more as a deterrent. A 2025 analysis of alliances across the 19th and 20th century found that alliances overall tend to deter war.",
       "url": "https://en.wikipedia.org/wiki/Military_alliance",
+      "fetched": "2026-12-16"
+    },
+    "Miller–Urey experiment": {
+      "status": "ok",
+      "title": "Miller–Urey experiment",
+      "pageId": 20821,
+      "revisionId": 1387388737,
+      "description": "Experiment testing the origin of life",
+      "extract": "The Miller–Urey experiment, or Miller experiment, was an experiment in chemical synthesis carried out in 1952 that simulated the conditions thought at the time to be present in the atmosphere of the early, prebiotic Earth. It is seen as one of the first successful experiments demonstrating the synthesis of organic compounds from inorganic constituents in an origin of life scenario. The experiment used methane (CH4), ammonia (NH3), hydrogen (H2), in ratio 2:2:1, and water (H2O). Applying an electric arc (simulating lightning) resulted in the production of amino acids.\nIt is regarded as a groundbreaking experiment, and the classic experiment investigating the origin of life (abiogenesis). It was performed in 1952 by Stanley Miller, supervised by Nobel laureate Harold Urey at the University of Chicago, and published the following year. At the time, it supported Alexander Oparin's and J. B. S. Haldane's hypothesis that the conditions on the primitive Earth favored chemical reactions that synthesized complex organic compounds from simpler inorganic precursors.\nAfter Miller's death in 2007, scientists examining sealed vials preserved from the original experiments showed that more amino acids were produced in the original experiment than Miller reported with paper chromatography. While evidence suggests that Earth's prebiotic atmosphere might typically have had a composition different from the gas used in the Miller experiment, prebiotic experiments continue to produce racemic mixtures of simple-to-complex organic compounds, including amino acids, under varying conditions. Moreover, researchers have shown that transient, hydrogen-rich atmospheres – conducive to Miller–Urey synthesis – would have occurred after large asteroid impacts on early Earth.",
+      "url": "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment",
       "fetched": "2026-12-16"
     },
     "Miroslav Fiedler": {
@@ -9346,6 +9760,20 @@
       "description": "Turkish-American psychologist (1906–1988)",
       "extract": "Muzafer Sherif (born Muzaffer Şerif Başoğlu; July 29, 1906 – October 16, 1988) was a Turkish-American social psychologist. He helped develop social judgment theory and realistic conflict theory.\nSherif was a founder of modern social psychology who developed several unique and powerful techniques for understanding social processes, particularly social norms and social conflict. Many of his original contributions to social psychology have been absorbed into the field so fully that his role in the development and discovery has disappeared. Other reformulations of social psychology have taken his contributions for granted, and re-presented his ideas as new.",
       "url": "https://en.wikipedia.org/wiki/Muzafer_Sherif",
+      "fetched": "2026-12-16"
+    },
+    "NK Fitness Landscapes": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "NK model": {
+      "status": "ok",
+      "title": "NK model",
+      "pageId": 30353558,
+      "revisionId": 1356030538,
+      "description": "Mathematical model",
+      "extract": "The NK model is a mathematical model described by its primary inventor Stuart Kauffman as a \"tunably rugged\" fitness landscape. \"Tunable ruggedness\" captures the intuition that both the overall size of the landscape and the number of its local \"hills and valleys\" can be adjusted via changes to its two parameters, N and K, with N being the length of a string of evolution and K determining the level of landscape ruggedness.\nThe NK model has found application in a wide variety of fields, including the theoretical study of evolutionary biology, immunology, optimisation, technological evolution, team science, and complex systems. The model was also adopted in organizational theory, where it is used to describe the way an agent may search a landscape by manipulating various characteristics of itself. For example, an agent can be an organization, the hills and valleys represent profit (or changes thereof), and movement on the landscape necessitates organizational decisions (such as adding product lines or altering the organizational structure), which tend to interact with each other and affect profit in a complex fashion.\nAn early version of the model, which considered only the smoothest (K=0) and most rugged (K=N−1) landscapes, was presented in Kauffman and Levin (1987). The model as it is currently known first appeared in Kauffman and Weinberger (1989).\nOne of the reasons why the model has attracted wide attention in optimisation is that it is a particularly simple instance of a so-called NP-complete problem which means it is difficult to find global optima. Recently, it was shown that the NK model for K > 1 is also PLS-complete which means that, in general, it is difficult to find even local fitness optima. This has consequences for the study of open-ended evolution.",
+      "url": "https://en.wikipedia.org/wiki/NK_model",
       "fetched": "2026-12-16"
     },
     "Nagel–Schreckenberg model": {
@@ -9578,8 +10006,40 @@
       "url": "https://en.wikipedia.org/wiki/Neuroscience",
       "fetched": "2026-12-16"
     },
+    "Neutral Networks": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Neutral Theory of Biodiversity": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Neutral network (evolution)": {
+      "status": "ok",
+      "title": "Neutral network (evolution)",
+      "pageId": 41625353,
+      "revisionId": 1388097944,
+      "description": "Set of genes all related by point mutations that have equivalent function or fitness",
+      "extract": "A neutral network is a set of genes all related by point mutations that have equivalent function or fitness. Each node represents a gene sequence and each line represents the mutation connecting two sequences. Neutral networks can be thought of as high, flat plateaus in a fitness landscape. During neutral evolution, genes can randomly move through neutral networks and traverse regions of sequence space which may have consequences for robustness and evolvability.",
+      "url": "https://en.wikipedia.org/wiki/Neutral_network_(evolution)",
+      "fetched": "2026-12-16"
+    },
     "Nichael Lynn Cramer": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Niche Construction": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Niche construction": {
+      "status": "ok",
+      "title": "Niche construction",
+      "pageId": 769065,
+      "revisionId": 1388502264,
+      "description": "Process by which an organism shapes its environment",
+      "extract": "Niche construction is the ecological process by which an organism alters its own (or another species') local environment. These alterations can be a physical change to the organism's environment, or it can encompass the active movement of an organism from one habitat to another where it then experiences different environmental pressures. Examples of niche construction include the building of nests and burrows by animals, the creation of shade, the influencing of wind speed, and alternations to nutrient cycling by plants. Although these modifications are often directly beneficial to the constructor, they are not necessarily always. For example, when organisms dump detritus, they can degrade their own local environments. Within some biological evolutionary frameworks, niche construction can actively beget processes pertaining to ecological inheritance whereby the organism in question \"constructs\" new or unique ecologic, and perhaps even sociologic environmental realities characterized by specific selective pressures.",
+      "url": "https://en.wikipedia.org/wiki/Niche_construction",
       "fetched": "2026-12-16"
     },
     "Nicholas Christakis": {
@@ -10706,6 +11166,16 @@
       "url": "https://en.wikipedia.org/wiki/Protest",
       "fetched": "2026-12-16"
     },
+    "Protocell": {
+      "status": "ok",
+      "title": "Protocell",
+      "pageId": 19179678,
+      "revisionId": 1376700919,
+      "description": "Lipid globule proposed as a precursor of living cells",
+      "extract": "A protocell (or protobiont) is a self-organized, membrane-bound or membraneless compartment that concentrates biomolecules, proposed as a rudimentary precursor to cells during the origin of life. It is a minimal unit that can undergo Darwinian evolution. The term \"protocell\" is also used interchangeably with other terms such as \"artificial cell\", \"minimal cell\", \"synthetic cell\" to describe similar things developed in a laboratory. A central question in evolution is how simple protocells first arose and how their progeny could diversify, thus enabling the accumulation of novel biological emergences over time (i.e. biological evolution). Although a functional protocell that evolves has not yet been achieved in a laboratory setting, the goal to understand the process appears possible.\nA protocell is a pre-cell in abiogenesis, and was a contained system consisting of simple biologically relevant molecules like ribozymes, and encapsulated in a simple membrane structure – isolating the entity from the environment and other individuals – thought to consist of simple fatty acids, mineral structures, or rock-pore structures.",
+      "url": "https://en.wikipedia.org/wiki/Protocell",
+      "fetched": "2026-12-16"
+    },
     "Punctuated equilibrium": {
       "status": "ok",
       "title": "Punctuated equilibrium",
@@ -10726,6 +11196,26 @@
       "url": "https://en.wikipedia.org/wiki/Punctuated_equilibrium_in_social_theory",
       "fetched": "2026-12-16"
     },
+    "Quasispecies": {
+      "status": "redirect",
+      "title": "Quasispecies model",
+      "pageId": 25308,
+      "revisionId": 1385636204,
+      "description": "Darwinian evolution of self-replicating entities within framework of physical chemistry",
+      "extract": "The quasispecies model is a description of the process of the Darwinian evolution of certain self-replicating entities within the framework of physical chemistry. A quasispecies is a large group or \"cloud\" of related genotypes that exist in an environment of high mutation rate (at stationary state), where a large fraction of offspring are expected to contain one or more mutations relative to the parent. This is in contrast to a species, which from an evolutionary perspective is a more-or-less stable single genotype, most of the offspring of which will be genetically accurate copies.\nIt is useful mainly in providing a qualitative understanding of the evolutionary processes of self-replicating macromolecules such as RNA or DNA or simple asexual organisms such as bacteria or viruses (see also viral quasispecies), and is helpful in explaining something of the early stages of the origin of life. Quantitative predictions based on this model are difficult because the parameters that serve as its input are impossible to obtain from actual biological systems. The quasispecies model was put forward by Manfred Eigen and Peter Schuster based on initial work done by Eigen.",
+      "url": "https://en.wikipedia.org/wiki/Quasispecies_model",
+      "fetched": "2026-12-16"
+    },
+    "Quasispecies model": {
+      "status": "ok",
+      "title": "Quasispecies model",
+      "pageId": 25308,
+      "revisionId": 1385636204,
+      "description": "Darwinian evolution of self-replicating entities within framework of physical chemistry",
+      "extract": "The quasispecies model is a description of the process of the Darwinian evolution of certain self-replicating entities within the framework of physical chemistry. A quasispecies is a large group or \"cloud\" of related genotypes that exist in an environment of high mutation rate (at stationary state), where a large fraction of offspring are expected to contain one or more mutations relative to the parent. This is in contrast to a species, which from an evolutionary perspective is a more-or-less stable single genotype, most of the offspring of which will be genetically accurate copies.\nIt is useful mainly in providing a qualitative understanding of the evolutionary processes of self-replicating macromolecules such as RNA or DNA or simple asexual organisms such as bacteria or viruses (see also viral quasispecies), and is helpful in explaining something of the early stages of the origin of life. Quantitative predictions based on this model are difficult because the parameters that serve as its input are impossible to obtain from actual biological systems. The quasispecies model was put forward by Manfred Eigen and Peter Schuster based on initial work done by Eigen.",
+      "url": "https://en.wikipedia.org/wiki/Quasispecies_model",
+      "fetched": "2026-12-16"
+    },
     "Quorum sensing": {
       "status": "ok",
       "title": "Quorum sensing",
@@ -10734,6 +11224,16 @@
       "description": "Biological ability to detect and respond to cell population density",
       "extract": "In biology, quorum sensing or quorum signaling (QS) is the process of cell-to-cell communication that allows bacteria to detect and respond to cell population density by gene regulation, typically as a means of acclimating to environmental disadvantages.\nQuorum sensing is a type of cellular signaling, and can be more specifically considered a type of paracrine signaling. However, it also contains traits of autocrine signaling: a cell produces both an autoinducer molecule and the receptor for the autoinducer. As one example, quorum sensing enables bacteria to restrict the expression of specific genes to the high cell densities at which the resulting phenotypes will be most beneficial, especially for phenotypes that would be ineffective at low cell densities and therefore too energetically costly to express.\nMany species of bacteria use quorum sensing to coordinate gene expression according to the density of their local population. In a similar fashion, some social insects use quorum sensing to determine where to nest. Quorum sensing in pathogenic bacteria activates host immune signaling and prolongs host survival, by limiting the bacterial intake of nutrients, such as tryptophan, which further is converted to serotonin. As such, quorum sensing allows a commensal interaction between host and pathogenic bacteria. Quorum sensing may also be useful for cancer cell communications.\nIn addition to its function in biological systems, quorum sensing has several useful applications for computing and robotics. In general, quorum sensing can function as a decision-making process in any decentralized system in which the components have: (a) a means of assessing the number of other components they interact with and (b) a standard response once a threshold of the number of components is detected.",
       "url": "https://en.wikipedia.org/wiki/Quorum_sensing",
+      "fetched": "2026-12-16"
+    },
+    "RNA world": {
+      "status": "ok",
+      "title": "RNA world",
+      "pageId": 25765,
+      "revisionId": 1388575777,
+      "description": "Hypothetical stage in the early evolutionary history of life on Earth",
+      "extract": "The RNA world is a hypothetical stage in the evolutionary history of life on Earth in which self-replicating RNA molecules proliferated before the evolution of DNA and proteins. The term also refers to the hypothesis that posits the existence of this stage. Alexander Rich first proposed the concept of the RNA world in 1962, and Walter Gilbert coined the term in 1986.\nAmong the characteristics of RNA that suggest its original prominence are that:\nAlthough alternative chemical paths to life have been proposed, and RNA-based life may not have been the first life to exist, the RNA world hypothesis seems to be the most favored abiogenesis paradigm. However, even proponents agree that there is still not conclusive evidence to completely falsify other paradigms and hypotheses. Regardless of its plausibility in a prebiotic scenario, the RNA world can serve as a model system for studying the origin of life.\nIf the RNA world existed, it was probably followed by an age characterized by the evolution of ribonucleoproteins (RNP world), which in turn ushered in the era of DNA and longer proteins. DNA has greater stability and durability than RNA, which may explain why it became the predominant information storage molecule. Protein enzymes may have replaced RNA-based ribozymes as biocatalysts because the greater abundance and diversity of the monomers of which they are built makes them more versatile. As some cofactors contain both nucleotide and amino-acid characteristics, it may be that amino acids, peptides, and finally proteins initially were cofactors for ribozymes.",
+      "url": "https://en.wikipedia.org/wiki/RNA_world",
       "fetched": "2026-12-16"
     },
     "Rajesh P. N. Rao": {
@@ -11122,6 +11622,16 @@
       "url": "https://en.wikipedia.org/wiki/Richard_Leibler",
       "fetched": "2026-12-16"
     },
+    "Richard Levins": {
+      "status": "ok",
+      "title": "Richard Levins",
+      "pageId": 3010875,
+      "revisionId": 1389666193,
+      "description": "American Marxist biologist (1930–2016)",
+      "extract": "Richard Levins (June 1, 1930 – January 19, 2016) was a Marxist biologist, population geneticist, biomathematician, mathematical ecologist, zoologist and philosopher of science who researched diversity in human populations. Until his death, he was a university professor at the Harvard T.H. Chan School of Public Health and a long-time political activist. He was best known for his work on evolution and complexity in changing environments and on metapopulations.\nIn addition to his scientific work, Levins wrote extensively on philosophical issues in biology and modelling. One of his most cited articles is \"The Strategy of Model Building in Population Biology\" (1966). He influenced a number of philosophers of science through his writings.\nLevins often boasted that he was a \"fourth generation Marxist\" and said that his methodology in Evolution in Changing Environments was based on Marx's Grundrisse, the notes (not published till 1939) for Das Kapital. With evolutionary geneticist Richard Lewontin, Levins authored numerous articles on the social implications of biology, many of which were collected in The Dialectical Biologist (1985). In 2007, the duo published a second anthology titled Biology Under the Influence: Dialectical Essays on Ecology, Agriculture, and Health. Levins and Lewontin also co-wrote satirical articles criticizing sociobiology, systems modeling in ecology, and other topics under the pseudonym Isadore Nabi.",
+      "url": "https://en.wikipedia.org/wiki/Richard_Levins",
+      "fetched": "2026-12-16"
+    },
     "Richard Lewontin": {
       "status": "ok",
       "title": "Richard Lewontin",
@@ -11266,6 +11776,16 @@
     },
     "Robert Gibrat": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Robert H. MacArthur": {
+      "status": "ok",
+      "title": "Robert H. MacArthur",
+      "pageId": 2308414,
+      "revisionId": 1390815626,
+      "description": "Canadian-American ecologist (1930–1972)",
+      "extract": "Robert Helmer MacArthur (April 7, 1930 – November 1, 1972) was a Canadian-born American ecologist who made a major impact on many areas of community and population ecology. He is considered to be one of the founders of ecology.",
+      "url": "https://en.wikipedia.org/wiki/Robert_H._MacArthur",
       "fetched": "2026-12-16"
     },
     "Robert Kates": {
@@ -11546,6 +12066,16 @@
       "description": "Spanish neuroscientist (1852–1934)",
       "extract": "Santiago Ramón y Cajal (Spanish: [sanˈtjaɣo raˈmon i kaˈxal]; 1 May 1852 – 17 October 1934) was a Spanish neuroscientist, pathologist, and histologist specialising in neuroanatomy, and the central nervous system. He and Camillo Golgi received the Nobel Prize in Physiology or Medicine in 1906. Ramón y Cajal was the first Spaniard to win a scientific Nobel Prize. His original investigations of the microscopic structure of the brain made him a pioneer of modern neuroscience.\nHundreds of his drawings illustrating the arborization (tree-like growth) of brain cells are still in use, since the mid-20th century, for educational and training purposes.",
       "url": "https://en.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+      "fetched": "2026-12-16"
+    },
+    "Sara Imari Walker": {
+      "status": "ok",
+      "title": "Sara Imari Walker",
+      "pageId": 51761578,
+      "revisionId": 1382521177,
+      "description": "American theoretical physicist and astrobiologist",
+      "extract": "Sara Imari Walker is an American theoretical physicist and astrobiologist with research interests in the origins of life, astrobiology, physics of life, emergence, complex and dynamical systems, and artificial life. Walker is deputy director of the Beyond Center for Fundamental Concepts in Science at Arizona State University (ASU), associate director of the ASU-SFI Center for Biosocial Complex Systems and an associate professor at ASU. She is a co-founder of the astrobiology social network SAGANet, and on the board of directors for Blue Marble Space, a nonprofit education and science organization. As a science communicator, she is a frequent guest on podcasts and series, such as Through the Wormhole with Morgan Freeman.",
+      "url": "https://en.wikipedia.org/wiki/Sara_Imari_Walker",
       "fetched": "2026-12-16"
     },
     "Scale invariance": {
@@ -11872,6 +12402,16 @@
       "description": null,
       "extract": "Sidney Robert Nagel is an American physicist and the Stein-Freiler Distinguished Service Professor at the University of Chicago, where he is affiliated with the Department of Physics, the James Franck Institute, and the Enrico Fermi Institute. His research focuses on complex everyday physics such as \"the anomalous flow of granular material, the long messy tendrils left by honey spooned from one dish to another, the pesky rings deposited by spilled coffee on a table after the liquid evaporates or the common splash of a drop of liquid onto a countertop.\" His work includes high-speed photography of splashing liquids and drop formation.\nNagel was born September 28, 1948, in New York, the son of Ernest Nagel and brother of mathematician Alexander Nagel. His academic career began as a research associate at Brown University in 1974, and from there he went in 1976 to the University of Chicago, becoming a full professor in 1984, and gaining his present position in 2001.",
       "url": "https://en.wikipedia.org/wiki/Sidney_R._Nagel",
+      "fetched": "2026-12-16"
+    },
+    "Simon A. Levin": {
+      "status": "ok",
+      "title": "Simon A. Levin",
+      "pageId": 6077869,
+      "revisionId": 1390813802,
+      "description": "American ecologist",
+      "extract": "Simon Asher Levin (born April 22, 1941) is an American ecologist and the James S. McDonnell Distinguished University Professor in Ecology and Evolutionary Biology and the director of the Center for BioComplexity at Princeton University. He specializes in using mathematical modeling and empirical studies in the understanding of macroscopic patterns of ecosystems and biological diversities.",
+      "url": "https://en.wikipedia.org/wiki/Simon_A._Levin",
       "fetched": "2026-12-16"
     },
     "Simon Broadbent": {
@@ -12366,6 +12906,16 @@
       "url": "https://en.wikipedia.org/wiki/Stanley_Milgram",
       "fetched": "2026-12-16"
     },
+    "Stanley Miller": {
+      "status": "ok",
+      "title": "Stanley Miller",
+      "pageId": 92419,
+      "revisionId": 1385627895,
+      "description": "American scientist (1930–2007)",
+      "extract": "Stanley Lloyd Miller (March 7, 1930 – May 20, 2007) was an American chemist who made a wide range of experiments, demonstrating that select organic compounds can be synthesized by chemical processes from inorganic substances. In 1952 he performed the Miller–Urey experiment, which showed that complex organic molecules could be synthesised from inorganic precursors. The experiment was widely reported.",
+      "url": "https://en.wikipedia.org/wiki/Stanley_Miller",
+      "fetched": "2026-12-16"
+    },
     "Statistical Complexity": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -12436,6 +12986,16 @@
       "description": "American biologist and historian of science (1941–2002)",
       "extract": "Stephen Jay Gould (/ɡuːld/ GOOLD; September 10, 1941 – May 20, 2002) was an American paleontologist, evolutionary biologist, historian of science, and one of the most widely read authors of popular science of his generation. Gould spent most of his career teaching at Harvard University and working at the American Museum of Natural History in New York. In 1996, Gould was hired as the Vincent Astor Visiting Research Professor of Biology at New York University, after which he divided his time teaching between there and Harvard.\nGould's most significant contribution to his field was the theory of punctuated equilibrium developed with Niles Eldredge in 1972. The theory proposes that most evolution is characterized by long periods of evolutionary stability, infrequently punctuated by swift periods of branching speciation. The theory was contrasted against phyletic gradualism, the popular idea that evolutionary change is marked by a pattern of smooth and continuous change in the fossil record.\nMost of Gould's empirical research was based on the land snail genera Poecilozonites and Cerion. He also made important contributions to evolutionary developmental biology, receiving broad professional recognition for his book Ontogeny and Phylogeny. In evolutionary theory he opposed the overemphasis placed on natural selection, and was critical of biological determinist theories of human behavior in sociobiology and evolutionary psychology. As a public advocate for science he campaigned against creationism and proposed that science and religion should be considered two distinct fields (or \"non-overlapping magisteria\") whose authorities do not overlap.\nGould was known by the general public mainly for his 300 popular essays in Natural History magazine, and his numerous books written for both the specialist and non-specialist. In April 2000, the US Library of Congress named him a \"Living Legend\".",
       "url": "https://en.wikipedia.org/wiki/Stephen_Jay_Gould",
+      "fetched": "2026-12-16"
+    },
+    "Stephen P. Hubbell": {
+      "status": "ok",
+      "title": "Stephen P. Hubbell",
+      "pageId": 4186736,
+      "revisionId": 1389092529,
+      "description": "American ecologist",
+      "extract": "Stephen P. Hubbell (born February 17, 1942) is an American ecologist known for his work on tropical rainforests, theoretical ecology, and biodiversity. He is a professor emeritus at the University of Georgia and the University of California, Los Angeles.\nHubbell is the author of the unified neutral theory of biodiversity and biogeography, former chair of the National Council for Science and the Environment, co-founder of the CTFS Forest Global Earth Observatory, a researcher at the Smithsonian Tropical Research Institute, and a fellow of the American Academy of Arts and Sciences. In 2016, he was awarded the International Prize for Biology.",
+      "url": "https://en.wikipedia.org/wiki/Stephen_P._Hubbell",
       "fetched": "2026-12-16"
     },
     "Stephen R. Carpenter": {
@@ -13070,6 +13630,16 @@
       "url": "https://en.wikipedia.org/wiki/The_Limits_to_Growth",
       "fetched": "2026-12-16"
     },
+    "The Major Transitions in Evolution": {
+      "status": "ok",
+      "title": "The Major Transitions in Evolution",
+      "pageId": 645344,
+      "revisionId": 1384230576,
+      "description": "1995 book by John Maynard Smith and Eörs Szathmáry",
+      "extract": "The Major Transitions in Evolution is a book written by John Maynard Smith and Eörs Szathmáry (Oxford University Press, 1995).\nMaynard Smith and Szathmary authored a review article in Nature.\nMaynard Smith and Szathmáry identified several properties common to the transitions:\nAs stated by the authors, this book was aimed at professional biologists and assumes considerable prior knowledge. They have also published a summary of their arguments in Nature as well as a presentation of their ideas for a general readership under the title The Origins of Life — From the Birth of Life to the Origins of Language. Two decades later, Eörs Szathmáry published an \"update\" of his thesis in the original book, and this update involved demoting sex from a major transition as well as promoting new transitions, such as the origins of plastids, to the list. The major transitions generally involve the formation of new levels of units of selection, consisting of ensembles of pre-existing entities. Therefore, the evolution of the major transitions can also be seen as the framework for studying the evolution of the levels of complexity in biology.\nTheir work has generated substantial interest and further research into major transitions, including a devoted issue of papers to the subject in 2016 in the journal Philosophical Transactions of the Royal Society B. Additional suggestions to the transitions concept include the inclusion of viruses as playing a role as major catalysts for evolutionary transitions in two ways. One, parasite-host arms race often leads to the formation of complex structures and levels of complexity to combat the threat of viruses. Two, gene transfer from viruses and virus-like elements may contribute important genes for the emergence of higher levels of organization. Others have noted that the concept of transitions in macroevolutionary history focuses on increases in the levels of complexity, whereas macroevolutionary events can also proceed through simplifications which undo these hierarchical increases in complexity (e.g. multicellular organisms losing adherence genes and so transitioning into unicellular organisms, or the animal and plant lineages with degenerated organelles such as mitosomes). Furthermore, simplifications can also enable other macroevolutionary complexifications (e.g. the bacterial endosymbiont that simplified into the integrated mitochondrial organelle). Thus, incorporating simplification dynamics will help further elucidate the emergence of life's lineages. On the other hand, Szathmáry pointed out the theory of phase transitions as a potentially useful framework for defining and characterizing major transitions. This framework has proved fruitful in some cases, such as the transition from prokaryotic to eukaryotic genome, identified as an algorithmic phase transition in the functioning of genes.",
+      "url": "https://en.wikipedia.org/wiki/The_Major_Transitions_in_Evolution",
+      "fetched": "2026-12-16"
+    },
     "Thomas D. Seeley": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -13190,6 +13760,16 @@
       "description": "Physics problem related to laws of motion and gravity",
       "extract": "In physics, specifically classical mechanics, the three-body problem is to take the initial positions and velocities (or momenta) of three point masses orbiting each other in space and then to calculate their subsequent trajectories using Newton's laws of motion and Newton's law of universal gravitation.\nUnlike the two-body problem, the three-body problem has been proven to have no general closed-form analytic solution. The differential equations that govern the motions of three gravitating bodies are not integrable and cannot be solved to give explicit formulas for the positions of the bodies as a function of time. For most initial conditions, the dynamical system for three orbiting bodies is chaotic, and the only way to predict their motions is to estimate them using numerical methods.\nThe three-body problem is a special case of the n-body problem. Historically, the first specific three-body problem to receive extended study was the one involving the Earth, the Moon, and the Sun. In an extended modern sense, a three-body problem is any problem in classical mechanics or quantum mechanics that models the motion of three particles.",
       "url": "https://en.wikipedia.org/wiki/Three-body_problem",
+      "fetched": "2026-12-16"
+    },
+    "Tibor Gánti": {
+      "status": "ok",
+      "title": "Tibor Gánti",
+      "pageId": 40326010,
+      "revisionId": 1385184483,
+      "description": "Hungarian theocratical biologist and biochemist",
+      "extract": "Tibor Gánti (10 September 1933 – 15 April 2009) was a Hungarian theoretical biologist and biochemist, who is best known for his theory of the chemoton, a model for defining the minimal nature of life. He taught industrial biochemistry at Faculty of Science of the Eötvös University, and theoretical biology at University of Gödöllő, József Attila University, and Eötvös University.",
+      "url": "https://en.wikipedia.org/wiki/Tibor_G%C3%A1nti",
       "fetched": "2026-12-16"
     },
     "Tien-Yien Li": {
@@ -13544,6 +14124,16 @@
       "description": "Yes-or-no question that cannot ever be solved by a computer",
       "extract": "In computability theory and computational complexity theory, an undecidable problem is a decision problem for which it is proved to be impossible to construct an algorithm that always leads to a correct yes-or-no answer. The halting problem is an example: it can be proven that there is no algorithm that correctly determines whether an arbitrary program eventually halts when run.",
       "url": "https://en.wikipedia.org/wiki/Undecidable_problem",
+      "fetched": "2026-12-16"
+    },
+    "Unified neutral theory of biodiversity": {
+      "status": "ok",
+      "title": "Unified neutral theory of biodiversity",
+      "pageId": 635546,
+      "revisionId": 1384230494,
+      "description": "Theory of evolutionary biology",
+      "extract": "The unified neutral theory of biodiversity and biogeography (here \"Unified Theory\" or \"UNTB\") is a theory and the title of a monograph by ecologist Stephen P. Hubbell. It aims to explain the diversity and relative abundance of species in ecological communities. Like other neutral theories of ecology, Hubbell assumes that the differences between members of an ecological community of trophically similar species are \"neutral\", or irrelevant to their success. This implies that niche differences do not influence abundance and the abundance of each species follows a random walk. The theory has sparked controversy, and some authors consider it a more complex version of other null models that fit the data better.\n\"Neutrality\" means that at a given trophic level in a food web, species are equivalent in birth rates, death rates, dispersal rates and speciation rates, when measured on a per-capita basis. This can be considered a null hypothesis to niche theory. Hubbell built on earlier neutral models, including Robert MacArthur and E.O. Wilson's theory of island biogeography and Stephen Jay Gould's concepts of symmetry and null models.\nAn \"ecological community\" is a group of trophically similar, sympatric species that actually or potentially compete in a local area for the same or similar resources. Under the Unified Theory, complex ecological interactions are permitted among individuals of an ecological community (such as competition and cooperation), provided that all individuals obey the same rules. Asymmetric phenomena such as parasitism and predation are ruled out by the terms of reference; but cooperative strategies such as swarming, and negative interactions such as competing for limited food or light are allowed (so long as all individuals behave alike).\nThe theory predicts the existence of a fundamental biodiversity constant, conventionally written θ, that appears to govern species richness on a wide variety of spatial and temporal scales.",
+      "url": "https://en.wikipedia.org/wiki/Unified_neutral_theory_of_biodiversity",
       "fetched": "2026-12-16"
     },
     "Universal Turing machine": {
@@ -13902,6 +14492,16 @@
       "url": "https://en.wikipedia.org/wiki/Walter_Christaller",
       "fetched": "2026-12-16"
     },
+    "Walter Gilbert": {
+      "status": "ok",
+      "title": "Walter Gilbert",
+      "pageId": 34051,
+      "revisionId": 1388963043,
+      "description": "American biochemist, physicist and Nobel laureate (born 1932)",
+      "extract": "Walter Gilbert (born March 21, 1932) is an American biochemist, physicist, molecular biology pioneer, and Nobel laureate.",
+      "url": "https://en.wikipedia.org/wiki/Walter_Gilbert",
+      "fetched": "2026-12-16"
+    },
     "Walter Jackson Freeman III": {
       "status": "ok",
       "title": "Walter Jackson Freeman III",
@@ -14026,6 +14626,16 @@
       "description": "Swiss systems scientist",
       "extract": "Werner Ulrich (born 1948) is a Swiss social scientist and practical philosopher, and a former professor of the theory and practice of social planning at the University of Fribourg. He is known as one of the originators of critical systems thinking (CST) and in particular for the development of critical systems heuristics.",
       "url": "https://en.wikipedia.org/wiki/Werner_Ulrich",
+      "fetched": "2026-12-16"
+    },
+    "What Is Life?": {
+      "status": "ok",
+      "title": "What Is Life?",
+      "pageId": 2334511,
+      "revisionId": 1386040230,
+      "description": "1944 non-fiction science book by Erwin Schrödinger",
+      "extract": "What Is Life? The Physical Aspect of the Living Cell is a 1944 science book written for the lay reader by the physicist Erwin Schrödinger. The book was based on a course of public lectures delivered by Schrödinger in February 1943, under the auspices of the Dublin Institute for Advanced Studies, where he was Director of Theoretical Physics, at Trinity College, Dublin. The lectures attracted an audience of about 400, who were warned \"that the subject-matter was a difficult one and that the lectures could not be termed popular, even though the physicist’s most dreaded weapon, mathematical deduction, would hardly be utilized.\" Schrödinger's lecture focused on one important question: \"How can the events in space and time which take place within the spatial boundary of a living organism be accounted for by physics and chemistry?\"\nIn the book, Schrödinger introduced the idea of an \"aperiodic solid\" that contained genetic information in its configuration of covalent chemical bonds. In the 1940s, this idea stimulated enthusiasm for discovering the chemical basis of genetic inheritance. Although the existence of some form of hereditary information had been hypothesized since 1869, its role in reproduction and its helical shape were still unknown at the time of Schrödinger's lecture. In 1953, James D. Watson and Francis Crick jointly proposed the double helix structure of deoxyribonucleic acid (DNA) on the basis of, amongst other theoretical insights, X-ray diffraction experiments conducted by Rosalind Franklin. They both credited Schrödinger's book with presenting an early theoretical description of how the storage of genetic information would work, and each independently acknowledged the book as a source of inspiration for their initial researches.",
+      "url": "https://en.wikipedia.org/wiki/What_Is_Life%3F",
       "fetched": "2026-12-16"
     },
     "Wilhelm Lenz": {
