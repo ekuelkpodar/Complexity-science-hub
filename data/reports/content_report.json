@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 386,
+  "conceptsWithContent": 398,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -80,6 +80,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Flocking"
     },
     {
+      "concept": "Black Swan Events",
+      "originalUrl": "https://en.wikipedia.org/wiki/Black_Swan_Events",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Black_swan_theory"
+    },
+    {
       "concept": "Brain Dynamics",
       "originalUrl": "https://en.wikipedia.org/wiki/Brain_Dynamics",
       "originalStatus": "missing",
@@ -92,6 +99,13 @@
       "originalStatus": "ok",
       "originalResolvedTitle": "Cascading Failures",
       "correctedUrl": "https://en.wikipedia.org/wiki/Cascading_failure"
+    },
+    {
+      "concept": "Catastrophic Risk",
+      "originalUrl": "https://en.wikipedia.org/wiki/Catastrophic_Risk",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Global_catastrophic_risk"
     },
     {
       "concept": "Cities as Complex Systems",
@@ -295,6 +309,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Directed_graph"
+    },
+    {
+      "concept": "Disaster Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Disaster_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Disaster"
     },
     {
       "concept": "Downward Causation",
@@ -808,11 +829,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Supply_chain"
     },
     {
+      "concept": "System Resilience",
+      "originalUrl": "https://en.wikipedia.org/wiki/System_Resilience",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Resilience_engineering"
+    },
+    {
       "concept": "System Robustness",
       "originalUrl": "https://en.wikipedia.org/wiki/System_Robustness",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Robustness"
+    },
+    {
+      "concept": "Systemic Risk",
+      "originalUrl": "https://en.wikipedia.org/wiki/Systemic_Risk",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Systemic_risk"
     },
     {
       "concept": "Temporal Networks",
@@ -885,7 +920,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 413,
+  "peopleWithLinks": 423,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -969,7 +1004,7 @@
       "domain": "Resilience Science",
       "order": 14,
       "concepts": 15,
-      "withContent": 0
+      "withContent": 12
     },
     {
       "domain": "Cognitive Complexity",
@@ -993,7 +1028,7 @@
       "domain": "Complexity Applications",
       "order": 18,
       "concepts": 24,
-      "withContent": 0
+      "withContent": 1
     },
     {
       "domain": "Grand Unified Complexity Science",

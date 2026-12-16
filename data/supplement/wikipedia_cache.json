@@ -62,6 +62,16 @@
       "url": "https://en.wikipedia.org/wiki/Adam_Smith",
       "fetched": "2026-12-16"
     },
+    "Adaptability": {
+      "status": "ok",
+      "title": "Adaptability",
+      "pageId": 12486885,
+      "revisionId": 1388820326,
+      "description": "Characteristics of a body to cope with another external body or factor",
+      "extract": "Adaptability (Latin: adaptō \"fit to, adjust\") is a feature of a system or a process describing the capacity to adjust in response to new conditions. adaptability in the field of organizational management can be generally seen as the ability to change something or oneself under conditions of the environment. In ecology, adaptability has been described as an organism's ability to adjust and thrive under the conditions of its own environment, see adaptive behaviour (ecology).\nIn business and manufacturing, adaptability is increasingly seen as an important factor towards efficiency and economic success. In contrast, in biological and ecological systems, adaptability and efficiency tend to be opposites of each other; thus, requiring a trade-off, since both are critical factors in system success.\nAdaptability can be measured through characteristics, including responsiveness, flexibility, and stability. Responsiveness refers to how quickly a system can detect and react to a change in the environment, like changes in demand or changes in the amount of resources available. Flexibility refers to the ability of a system or a process to adapt to a change without fully disrupting the system or process. Stability refers to the ability for a system or process to maintain certain functions after a change in the environment.",
+      "url": "https://en.wikipedia.org/wiki/Adaptability",
+      "fetched": "2026-12-16"
+    },
     "Adaptation": {
       "status": "ok",
       "title": "Adaptation",
@@ -444,6 +454,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Andrew Haldane": {
+      "status": "ok",
+      "title": "Andrew Haldane",
+      "pageId": 27627456,
+      "revisionId": 1380178651,
+      "description": "U.S. Marine Corps captain (1917–1944)",
+      "extract": "Andrew Allison Haldane (August 22, 1917 – October 12, 1944), nicknamed Ack-Ack, was a United States Marine Corps officer who served in the Pacific theatre during World War II. He was killed in action during the Battle of Peleliu.",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Haldane",
+      "fetched": "2026-12-16"
+    },
     "Andrew Huxley": {
       "status": "ok",
       "title": "Andrew Huxley",
@@ -485,6 +505,14 @@
       "fetched": "2026-12-16"
     },
     "Anita Williams Woolley": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Ann Kinzig": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Anne Brigitte Kern": {
       "status": "missing",
       "fetched": "2026-12-16"
     },
@@ -932,6 +960,20 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Black Swan Events": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Black swan theory": {
+      "status": "ok",
+      "title": "Black swan theory",
+      "pageId": 7361848,
+      "revisionId": 1389437670,
+      "description": "Theory of response to surprise events",
+      "extract": "The black swan theory or theory of black swan events is a metaphor that describes an event that comes as a surprise, has a major effect, and is often inappropriately rationalized after the fact with the benefit of hindsight. The term arose from a Latin expression which was based on the presumption that black swans did not exist. The expression was used in the original manner until around 1697 when Dutch mariners saw black swans living in Australia. After this, the term was reinterpreted to mean an unforeseen and consequential event.\nThe reinterpreted theory was articulated by Nassim Nicholas Taleb, starting in 2001, to explain:\nIn his 2010 book, Taleb defines the term as an event with two characteristics: first, it is so rare and outside the realm of expectations that it is unpredictable; second, its consequences are extreme—either beneficial or catastrophic—though usually only the catastrophic Black Swan events attract attention. Definitionally, Taleb considers black swans to be in the eye of the beholder and warns that objectively defining a black swan in a way \"invariant in the eyes of all observers\" would be erroneous. Taleb provides the example of the 9/11 attacks, which were a black swan for many, but not for its planners and perpetrators.\nTaleb's \"black swan theory\" (which differs from the earlier philosophical versions of the problem) refers only to statistically unexpected events of large magnitude and consequence and their dominant role in history. Such events, considered extreme outliers, collectively play vastly larger roles than regular occurrences. More technically, in the scientific monograph \"Silent Risk\", Taleb mathematically defines the black swan problem as \"stemming from the use of degenerate metaprobability\".",
+      "url": "https://en.wikipedia.org/wiki/Black_swan_theory",
+      "fetched": "2026-12-16"
+    },
     "Blake LeBaron": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -998,6 +1040,20 @@
       "description": "American biologist and academic",
       "extract": "Brian Joseph Enquist is an American biologist and academic. Enquist is a professor of biology at the University of Arizona. He is also external professor at the Santa Fe Institute. He is a biologist, plant biologist and an ecologist. He was elected as a Fellow of the American Association for the Advancement of Science (AAAS) in 2012 and the Ecological Society of America (ESA) in 2018.",
       "url": "https://en.wikipedia.org/wiki/Brian_J._Enquist",
+      "fetched": "2026-12-16"
+    },
+    "Brian Walker (ecologist)": {
+      "status": "ok",
+      "title": "Brian Walker (ecologist)",
+      "pageId": 17509767,
+      "revisionId": 1379225990,
+      "description": "Australian ecologist",
+      "extract": "Brian Harrison Walker AO is an Australian scientist specialising in ecological sustainability and resilience in socio-ecological systems.",
+      "url": "https://en.wikipedia.org/wiki/Brian_Walker_(ecologist)",
+      "fetched": "2026-12-16"
+    },
+    "Brian Walker (scientist)": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Brosl Hasslacher": {
@@ -1192,6 +1248,10 @@
       "description": "Systemic risk of failure",
       "extract": "A cascading failure is a failure in a system of interconnected parts in which the failure of one or few parts leads to the failure of other parts, growing progressively as a result of positive feedback. This can occur when a single part fails, increasing the probability that other portions of the system fail. Such a failure may happen in many types of systems, including power transmission, computer networking, finance, transportation systems, organisms, the human body, and ecosystems.\nCascading failures may occur when one part of the system fails. When this happens, other parts must then compensate for the failed component. This in turn overloads these nodes, causing them to fail as well, prompting additional nodes to fail one after another.",
       "url": "https://en.wikipedia.org/wiki/Cascading_failure",
+      "fetched": "2026-12-16"
+    },
+    "Catastrophic Risk": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Causal States": {
@@ -2110,6 +2170,26 @@
       "url": "https://en.wikipedia.org/wiki/Creative_destruction",
       "fetched": "2026-12-16"
     },
+    "Crisis Management": {
+      "status": "redirect",
+      "title": "Crisis management",
+      "pageId": 348268,
+      "revisionId": 1388579534,
+      "description": "Process by which an organization deals with a harmful emergency",
+      "extract": "Crisis management is the process by which an organization deals with a disruptive and unexpected event that threatens to harm the organization or its stakeholders. The study of crisis management originated with large-scale industrial and environmental disasters in the 1980s. It is considered to be the most important process in public relations.\nThree elements are common to a crisis: (a) a threat to the organization, (b) the element of surprise, and (c) a short decision time. Venette argues that \"crisis is a process of transformation where the old system can no longer be maintained\". Therefore, the fourth defining quality is the need for change. If change is not needed, the event could more accurately be described as a failure or incident.\nIn contrast to risk management, which involves assessing potential threats and finding the best ways to avoid those threats, crisis management involves dealing with threats before, during, and after they have occurred. It is a discipline within the broader context of management consisting of skills and techniques required to identify, assess, understand, and cope with a serious situation, especially from the moment it first occurs to the point that recovery procedures start.",
+      "url": "https://en.wikipedia.org/wiki/Crisis_management",
+      "fetched": "2026-12-16"
+    },
+    "Crisis management": {
+      "status": "ok",
+      "title": "Crisis management",
+      "pageId": 348268,
+      "revisionId": 1388579534,
+      "description": "Process by which an organization deals with a harmful emergency",
+      "extract": "Crisis management is the process by which an organization deals with a disruptive and unexpected event that threatens to harm the organization or its stakeholders. The study of crisis management originated with large-scale industrial and environmental disasters in the 1980s. It is considered to be the most important process in public relations.\nThree elements are common to a crisis: (a) a threat to the organization, (b) the element of surprise, and (c) a short decision time. Venette argues that \"crisis is a process of transformation where the old system can no longer be maintained\". Therefore, the fourth defining quality is the need for change. If change is not needed, the event could more accurately be described as a failure or incident.\nIn contrast to risk management, which involves assessing potential threats and finding the best ways to avoid those threats, crisis management involves dealing with threats before, during, and after they have occurred. It is a discipline within the broader context of management consisting of skills and techniques required to identify, assess, understand, and cope with a serious situation, especially from the moment it first occurs to the point that recovery procedures start.",
+      "url": "https://en.wikipedia.org/wiki/Crisis_management",
+      "fetched": "2026-12-16"
+    },
     "Cristina Bicchieri": {
       "status": "ok",
       "title": "Cristina Bicchieri",
@@ -2330,6 +2410,10 @@
       "description": "Australian philosopher and cognitive scientist (born 1966)",
       "extract": "David John Chalmers (/ˈtʃɑːmərz/ CHAH-mərz; born 20 April 1966) is an Australian philosopher and cognitive scientist, specializing in philosophy of mind and philosophy of language. He is a professor of philosophy and neural science at New York University (NYU), as well as co-director of NYU's Center for Mind, Brain and Consciousness (along with Ned Block). In 2006, he was elected a fellow of the Australian Academy of the Humanities. In 2013, he was elected as a fellow of the American Academy of Arts and Sciences.\nChalmers is best known for formulating the hard problem of consciousness, and for popularizing the philosophical zombie thought experiment.\nChalmers and David Bourget, a philosopher from Québec, co-founded PhilPapers; a database of journal articles for philosophers.",
       "url": "https://en.wikipedia.org/wiki/David_Chalmers",
+      "fetched": "2026-12-16"
+    },
+    "David D. Woods": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "David Hirshleifer": {
@@ -2640,6 +2724,20 @@
       "url": "https://en.wikipedia.org/wiki/Directed_graph",
       "fetched": "2026-12-16"
     },
+    "Disaster": {
+      "status": "ok",
+      "title": "Disaster",
+      "pageId": 8137,
+      "revisionId": 1391576959,
+      "description": "Event resulting in major damage, destruction or death",
+      "extract": "A disaster is an event that causes such serious harm to people, buildings, economies, or the environment that the affected community cannot manage without external assistance or relief. The United Nations Office for Disaster Risk Reduction defines a disaster as \"a serious disruption of the functioning of a community or a society at any scale due to hazardous events interacting with conditions of exposure, vulnerability and capacity, leading to one or more of the following: human, material, economic and environmental losses and impacts\". Natural disasters like avalanches, floods, earthquakes, and wildfires are caused by natural hazards. Human-made disasters like oil spills, terrorist attacks and power outages are caused by people. It may be difficult to separate natural and human-made disasters because human actions can make natural disasters worse. Climate change also affects how often disasters due to extreme weather hazards happen.\nDisasters usually affect people in developing countries more than people in wealthy countries. Over 95% of deaths from disasters happen in low-income countries, and those countries have higher economic losses compared to higher-income countries. For example, the damage from natural disasters is 20 times greater in developing countries than in industrialized countries. This is because low-income countries often do not have well-built buildings or good plans to handle emergencies.\nTo reduce the damage from disasters, it is important to be prepared and have fit-for-purpose infrastructure. Disaster risk reduction (DRR) aims to make communities stronger and better prepared to handle disasters. It focuses on actions to reduce risk before a disaster occurs, rather than on response and recovery after the event. DRR and climate change adaptation measures are similar in that they aim to reduce vulnerability of people and places to natural hazards.\nWhen a disaster happens, the response includes actions like warning and evacuating people, rescuing those in danger, and quickly providing food, shelter, and medical care. The goal is to save lives and help people recover as quickly as possible. In some cases, national or international help may be needed to support recovery. This can happen, for example, through the work of humanitarian organizations.",
+      "url": "https://en.wikipedia.org/wiki/Disaster",
+      "fetched": "2026-12-16"
+    },
+    "Disaster Dynamics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Disaster recovery": {
       "status": "disambiguation",
       "title": "Disaster recovery",
@@ -2648,6 +2746,16 @@
       "description": "Topics referred to by the same term",
       "extract": "Disaster recovery may refer to:",
       "url": "https://en.wikipedia.org/wiki/Disaster_recovery",
+      "fetched": "2026-12-16"
+    },
+    "Disaster recovery and business continuity auditing": {
+      "status": "redirect",
+      "title": "Business continuity and disaster recovery auditing",
+      "pageId": 1997263,
+      "revisionId": 1377065321,
+      "description": "Validating efficacy of recovery plans",
+      "extract": "Given organizations' increasing dependency on information technology (IT) to run their operations, business continuity planning (and its subset IT service continuity planning) covers the entire organization, while disaster recovery focuses on IT.\nAuditing documents covering an organization's business continuity and disaster recovery (BCDR) plans provides a third-party validation to stakeholders that the documentation is complete and does not contain material misrepresentations.",
+      "url": "https://en.wikipedia.org/wiki/Business_continuity_and_disaster_recovery_auditing",
       "fetched": "2026-12-16"
     },
     "Distributed Cognition": {
@@ -3026,6 +3134,16 @@
       "url": "https://en.wikipedia.org/wiki/Edgar_Gilbert",
       "fetched": "2026-12-16"
     },
+    "Edgar Morin": {
+      "status": "ok",
+      "title": "Edgar Morin",
+      "pageId": 3058250,
+      "revisionId": 1388306033,
+      "description": "French philosopher and sociologist (1921–2026)",
+      "extract": "Edgar Morin (/mɔːˈræn/; French: [ɛdɡaʁ mɔʁɛ̃]; né Nahoum; 8 July 1921 – 29 May 2026) was a French philosopher and sociologist of the theory of information who has been recognised for his work on complexity and complex thought, and for his scholarly contributions to such diverse fields as media studies, politics, sociology, visual anthropology, ecology, education, and systems biology. He held two bachelors degrees, one in history and geography and one in law, and never did a Ph.D.\nDuring his academic career, Morin was primarily associated with the École des hautes études en sciences sociales (EHESS) in Paris. Although less well known in the Anglophone world due to the limited availability of English translations of his over 60 books, Morin is renowned in the French-speaking world, Europe, and Latin America.",
+      "url": "https://en.wikipedia.org/wiki/Edgar_Morin",
+      "fetched": "2026-12-16"
+    },
     "Eduard Suess": {
       "status": "ok",
       "title": "Eduard Suess",
@@ -3258,6 +3376,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Erik Hollnagel": {
+      "status": "ok",
+      "title": "Erik Hollnagel",
+      "pageId": 80425347,
+      "revisionId": 1371155241,
+      "description": "Safety researcher",
+      "extract": "Erik Hollnagel is a Danish safety researcher who worked in multiple domains, including aviation and health care. He has worked in the fields of cognitive systems engineering and resilience engineering.",
+      "url": "https://en.wikipedia.org/wiki/Erik_Hollnagel",
+      "fetched": "2026-12-16"
+    },
     "Ernest Burgess": {
       "status": "ok",
       "title": "Ernest Burgess",
@@ -3464,6 +3592,16 @@
       "description": "Nonlinear dynamical system",
       "extract": "An excitable medium is a nonlinear dynamical system which has the capacity to propagate a wave of some description, and which cannot support the passing of another wave until a certain amount of time has passed (known as the refractory time).\nA forest is an example of an excitable medium: if a wildfire burns through the forest, no fire can return to a burnt spot until the vegetation has gone through its refractory period and regrown. In chemistry, oscillating reactions are excitable media, for example the Belousov–Zhabotinsky reaction and the Briggs–Rauscher reaction. Cell excitability is the change in membrane potential that is necessary for cellular responses in various tissues. The resting potential forms the basis of cell excitability and these processes are fundamental for the generation of graded and action potentials. Normal and pathological activities in the heart and brain can be modelled as excitable media. A group of spectators at a sporting event are an excitable medium, as can be observed in a Mexican wave (so-called from its initial appearance in the 1986 World Cup in Mexico).",
       "url": "https://en.wikipedia.org/wiki/Excitable_medium",
+      "fetched": "2026-12-16"
+    },
+    "Existential risk": {
+      "status": "redirect",
+      "title": "Global catastrophic risk",
+      "pageId": 21221594,
+      "revisionId": 1388024470,
+      "description": "Hypothetical global-scale disaster risk",
+      "extract": "A global catastrophic risk or a doomsday scenario is a hypothetical event that could damage human well-being on a global scale, endangering or even destroying modern civilization. Existential risk is a related term limited to events that could cause full-blown human extinction or permanently and drastically curtail humanity's existence or potential.\nIn the 21st century, a number of academic and non-profit organizations have been established to research global catastrophic and existential risks, formulate potential mitigation measures, and either advocate for or implement these measures.",
+      "url": "https://en.wikipedia.org/wiki/Global_catastrophic_risk",
       "fetched": "2026-12-16"
     },
     "Exponential family random graph models": {
@@ -4028,6 +4166,16 @@
       "description": "Futuristic concept of a global interconnected network",
       "extract": "The global brain is a neuroscience-inspired and futurological vision of the planetary information and communications technology network that interconnects all humans and their technological artifacts. As this network stores ever more information, takes over ever more functions of coordination and communication from traditional organizations, and becomes increasingly intelligent, it increasingly plays the role of a brain for the planet Earth. In the philosophy of mind, global brain finds an analog in Averroes's theory of the unity of the intellect.",
       "url": "https://en.wikipedia.org/wiki/Global_brain",
+      "fetched": "2026-12-16"
+    },
+    "Global catastrophic risk": {
+      "status": "ok",
+      "title": "Global catastrophic risk",
+      "pageId": 21221594,
+      "revisionId": 1388024470,
+      "description": "Hypothetical global-scale disaster risk",
+      "extract": "A global catastrophic risk or a doomsday scenario is a hypothetical event that could damage human well-being on a global scale, endangering or even destroying modern civilization. Existential risk is a related term limited to events that could cause full-blown human extinction or permanently and drastically curtail humanity's existence or potential.\nIn the 21st century, a number of academic and non-profit organizations have been established to research global catastrophic and existential risks, formulate potential mitigation measures, and either advocate for or implement these measures.",
+      "url": "https://en.wikipedia.org/wiki/Global_catastrophic_risk",
       "fetched": "2026-12-16"
     },
     "Global governance": {
@@ -5276,6 +5424,26 @@
       "url": "https://en.wikipedia.org/wiki/Jay_Wright_Forrester",
       "fetched": "2026-12-16"
     },
+    "Jean Carlson": {
+      "status": "redirect",
+      "title": "Jean M. Carlson",
+      "pageId": 60493997,
+      "revisionId": 1372255638,
+      "description": "American scientist",
+      "extract": "Jean Marie Carlson (born 1962) is a professor of complexity at the University of California, Santa Barbara. She studies robustness and feedback in highly connected complex systems, which have applications in a variety of areas including earthquakes, wildfires and neuroscience.",
+      "url": "https://en.wikipedia.org/wiki/Jean_M._Carlson",
+      "fetched": "2026-12-16"
+    },
+    "Jean M. Carlson": {
+      "status": "ok",
+      "title": "Jean M. Carlson",
+      "pageId": 60493997,
+      "revisionId": 1372255638,
+      "description": "American scientist",
+      "extract": "Jean Marie Carlson (born 1962) is a professor of complexity at the University of California, Santa Barbara. She studies robustness and feedback in highly connected complex systems, which have applications in a variety of areas including earthquakes, wildfires and neuroscience.",
+      "url": "https://en.wikipedia.org/wiki/Jean_M._Carlson",
+      "fetched": "2026-12-16"
+    },
     "Jean-Jacques Slotine": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -5332,6 +5500,26 @@
       "description": "Australian and British anthropologist",
       "extract": "John Arundel Barnes FBA (9 September 1918 – 13 September 2010) was an Australian and British social anthropologist. Until his death in 2010, Barnes held the post of Emeritus Professor of Sociology, Fellow of Churchill College. From 1969 to 1982, he held the post of Professor of Sociology at the University of Cambridge. Previous positions include faculty posts in social anthropology at the University of Sydney and the Australian National University in Canberra, He also was associated with Academy of the Social Sciences in Australia, University College London, St John's College, Cambridge, Balliol College, Oxford and the Rhodes-Livingstone Institute. Barnes was a student of Max Gluckman in the Manchester School.",
       "url": "https://en.wikipedia.org/wiki/John_Arundel_Barnes",
+      "fetched": "2026-12-16"
+    },
+    "John C. Doyle": {
+      "status": "redirect",
+      "title": "John Doyle (engineer)",
+      "pageId": 13979602,
+      "revisionId": 1391876718,
+      "description": "American technical engineer and professor",
+      "extract": "John Comstock Doyle is an American control theorist and the Jean-Lou Chameau Professor of Control and Dynamical Systems, Electrical Engineering, and BioEngineering at the California Institute of Technology. His current research interests are in theoretical foundations for complex networks in engineering, biology, and multiscale physics.",
+      "url": "https://en.wikipedia.org/wiki/John_Doyle_(engineer)",
+      "fetched": "2026-12-16"
+    },
+    "John Doyle (engineer)": {
+      "status": "ok",
+      "title": "John Doyle (engineer)",
+      "pageId": 13979602,
+      "revisionId": 1391876718,
+      "description": "American technical engineer and professor",
+      "extract": "John Comstock Doyle is an American control theorist and the Jean-Lou Chameau Professor of Control and Dynamical Systems, Electrical Engineering, and BioEngineering at the California Institute of Technology. His current research interests are in theoretical foundations for complex networks in engineering, biology, and multiscale physics.",
+      "url": "https://en.wikipedia.org/wiki/John_Doyle_(engineer)",
       "fetched": "2026-12-16"
     },
     "John Geanakoplos": {
@@ -6844,6 +7032,26 @@
       "url": "https://en.wikipedia.org/wiki/Nagel%E2%80%93Schreckenberg_model",
       "fetched": "2026-12-16"
     },
+    "Nancy Leveson": {
+      "status": "ok",
+      "title": "Nancy Leveson",
+      "pageId": 12008094,
+      "revisionId": 1366298827,
+      "description": "American computer scientist",
+      "extract": "Nancy G. Leveson is an American specialist in system and software safety and a professor of Aeronautics and Astronautics at Massachusetts Institute of Technology (MIT), United States.\nLeveson gained her degrees (in computer science, mathematics and management) from University of California, Los Angeles, including her PhD in 1980. Previously she worked at University of California, Irvine, and the University of Washington as a faculty member. She has studied safety-critical systems such as the Traffic Collision Avoidance System (TCAS) for the avoidance of midair collisions between aircraft and problems with the Therac-25 radiation therapy machine.\nLeveson has been editor of the journal IEEE Transactions on Software Engineering. She has held memberships in the ACM, IEEE Computer Society, System Safety Society, and AIAA.",
+      "url": "https://en.wikipedia.org/wiki/Nancy_Leveson",
+      "fetched": "2026-12-16"
+    },
+    "Nassim Nicholas Taleb": {
+      "status": "ok",
+      "title": "Nassim Nicholas Taleb",
+      "pageId": 1093496,
+      "revisionId": 1391580203,
+      "description": "Lebanese-American author (born 1960)",
+      "extract": "Nassim Nicholas Taleb (/ˈtɑːləb/; born 12 September 1960) is a Lebanese-American university professor, essayist, mathematical statistician, former option trader, risk analyst, and aphorist. His work concerns problems of randomness, probability, complexity, and uncertainty.\nTaleb wrote Incerto, a five-volume work on the nature of uncertainty published between 2001 and 2018 which includes the notable volumes The Black Swan and Antifragile. He has taught at several universities, serving as a Distinguished Professor of Risk Engineering at the New York University Tandon School of Engineering since September 2008. He has also been a practitioner of mathematical finance and is currently an adviser at Universa Investments. The Sunday Times described his 2007 book The Black Swan as one of the 12 most influential books since World War II.\nTaleb criticized risk management methods used by the finance industry and warned about financial crises, subsequently profiting from 1987's Black Monday, and later from the 2008 financial crisis. He advocates what he calls a \"black swan robust\" society, meaning a society that can withstand difficult-to-predict events. He proposes what he has termed \"antifragility\" in systems; that is, an ability to benefit and grow from a certain class of random events, errors, and volatility, as well as \"convex tinkering\" as a method of scientific discovery, by which he means that decentralized experimentation outperforms directed research.",
+      "url": "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb",
+      "fetched": "2026-12-16"
+    },
     "Nelson Hairston": {
       "status": "ok",
       "title": "Nelson Hairston",
@@ -7018,6 +7226,16 @@
       "description": "Greek-American physicist and mathematician (1915–1999)",
       "extract": "Nicholas Constantine Metropolis (Greek: Νικόλαος Μητρόπουλος; June 11, 1915 – October 17, 1999) was a Greek-American physicist.\nMetropolis received his BSc (1937) and PhD in physics (1941, with Robert Mulliken) at the University of Chicago. Shortly afterwards, Robert Oppenheimer recruited him from Chicago, where he was collaborating with Enrico Fermi and Edward Teller on the first nuclear reactors, to the Los Alamos National Laboratory.\nHe arrived in Los Alamos in April 1943, as a member of the original staff of fifty scientists. He came back to Los Alamos in 1948 to lead the group in the Theoretical Division that designed and built the MANIAC I computer in 1952 that was modeled on the IAS machine, and the MANIAC II in 1957.",
       "url": "https://en.wikipedia.org/wiki/Nicholas_Metropolis",
+      "fetched": "2026-12-16"
+    },
+    "Nick Bostrom": {
+      "status": "ok",
+      "title": "Nick Bostrom",
+      "pageId": 408292,
+      "revisionId": 1391272122,
+      "description": "Philosopher and writer (born 1973)",
+      "extract": "Niklas Boström (born 10 March 1973) is a Swedish philosopher known for his work on existential risk, the anthropic principle, human enhancement ethics, whole brain emulation, risks from artificial intelligence, and the reversal test. He was the founding director of the Future of Humanity Institute at the University of Oxford from 2005 until it closed in 2024, and is currently principal researcher at the Macrostrategy Research Initiative, a nonprofit he founded.\nBostrom is the author of Anthropic Bias: Observation Selection Effects in Science and Philosophy (2002), Superintelligence: Paths, Dangers, Strategies (2014) and Deep Utopia: Life and Meaning in a Solved World (2024). In 2008 and 2009, he co-edited two books titled Global Catastrophic Risks and Human Enhancement.\nBostrom believes that advances in artificial intelligence (AI) may lead to superintelligence, which he defines as \"any intellect that greatly exceeds the cognitive performance of humans in virtually all domains of interest\". He views this as a major source of opportunities and existential risks.",
+      "url": "https://en.wikipedia.org/wiki/Nick_Bostrom",
       "fetched": "2026-12-16"
     },
     "Niels Kaj Jerne": {
@@ -7600,6 +7818,16 @@
       "url": "https://en.wikipedia.org/wiki/Polycentric",
       "fetched": "2026-12-16"
     },
+    "Polycrisis": {
+      "status": "ok",
+      "title": "Polycrisis",
+      "pageId": 75988673,
+      "revisionId": 1387570070,
+      "description": "Intersecting global crises with compounding effects across systems",
+      "extract": "A polycrisis (from the French polycrise) describes multiple crises (economic, environmental, geopolitical, social, or technological) occurring simultaneously and interacting in ways that amplify each other, producing outcomes more severe than the sum of the individual crises. The concept highlights the interdependencies and feedback loops within global systems, where shocks in one domain (e.g., climate change, financial instability, pandemics, energy insecurity, or political conflict) cascade into others. Beyond describing complexity and fragility, the \"polycrisis\" also captures elite helplessness in the face of ruptures, as observed in Project Syndicate: \"We often complain that [leaders] in Davos are out of touch with everyday people. Today... they are just as confused as the people they are meant to represent.\" Critics such as Daniel Drezner have characterized it as a buzzword, which may distract from the root causes of crises and create an overwhelming sense of complexity that hinders effective responses.\nAlthough the word was coined in the 1990s by French theorists Edgar Morin and Anne-Brigitte Kern, it gained widespread currency in the 2010s through amplification by Western leaders, academics and institutions such as the World Economic Forum (WEF). Adam Tooze is widely credited for popularizing the term, after he was profiled at Davos in 2023 in a prominent segment \"Tooze has his say.\" Defining the meaning and salience of polycrisis, Adam Tooze states: \"Here is your fear. This is what it might be called.\" Mark Leonard, Director of the European Council on Foreign Relations, described global elites' reactions to the polycrisis narrative at Davos as \"exhausting and bewildering.\"\nScholars distinguish a polycrisis from a mere coincidence of crises: it implies systemic entanglement, where crises cannot be effectively understood—or resolved—in isolation. The framing has been influential in academic, policy, and media discussions around global governance, risk management, and long-term sustainability.\nOthers argue that as a buzzword of the world's economic elite, the idea has been developed without taking the experiences of people in the global South into consideration, people who have experienced multiple and interlocking crises for decades. One direct counter-narrative is polytunity, proposed by Yuen Yuen Ang, which reframes the polycrisis not as paralysis but as a generational opening for deep transformation of global institutions and thought, emphasizing the principles of AIM (Adaptive, Inclusive, Moral), local agency, and solutions from the global south.",
+      "url": "https://en.wikipedia.org/wiki/Polycrisis",
+      "fetched": "2026-12-16"
+    },
     "Population Dynamics": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -7646,6 +7874,16 @@
       "description": "Ability to influence the behaviour of others",
       "extract": "In political science, power is the ability to direct the actions and conduct of others. Political power is usually exercised through government offices with authority, over political societies which are often termed states. Power does not exclusively refer to the threat or use of force (coercion) by one actor against another, but may also be exerted through diffuse means (such as institutions).\nThe term authority is often used for power that is perceived as legitimate or socially approved by the social structure. Scholars have distinguished between soft power and hard power.",
       "url": "https://en.wikipedia.org/wiki/Power_(political_science)",
+      "fetched": "2026-12-16"
+    },
+    "Precautionary principle": {
+      "status": "ok",
+      "title": "Precautionary principle",
+      "pageId": 50354,
+      "revisionId": 1375473918,
+      "description": "Risk management strategy",
+      "extract": "The precautionary principle (or precautionary approach) is a broad epistemological, philosophical and legal approach to innovations with potential for causing harm when extensive scientific knowledge on the matter is lacking. It emphasizes caution, pausing and review before leaping into new innovations that may prove disastrous. Critics argue that it is vague, self-cancelling, unscientific and an obstacle to progress.\nIn an engineering context, the precautionary principle manifests itself as the factor of safety. It was apparently suggested, in civil engineering, by Belidor in 1729. Interrelation between safety factor and reliability is extensively studied by engineers and philosophers.\nThe principle is often used by policy makers in situations where there is the possibility of harm from making a certain decision (e.g. taking a particular course of action) and conclusive evidence is not yet available. For example, a government may decide to limit or restrict the widespread release of a medicine or new technology until it has been thoroughly tested. The principle acknowledges that while the progress of science and technology has often brought great benefit to humanity, it has also contributed to the creation of new threats and risks. It implies that there is a social responsibility to protect the public from exposure to such harm, when scientific investigation has found a plausible risk. These protections should be relaxed only if further scientific findings emerge that provide sound evidence that no harm will result.\nThe principle has become an underlying rationale for a large and increasing number of international treaties and declarations in the fields of sustainable development, environmental protection, health, trade, and food safety, although at times it has attracted debate over how to accurately define it and apply it to complex scenarios with multiple risks. In some legal systems, as in law of the European Union, the application of the precautionary principle has been made a statutory requirement in some areas of law.",
+      "url": "https://en.wikipedia.org/wiki/Precautionary_principle",
       "fetched": "2026-12-16"
     },
     "Prediction Markets": {
@@ -7876,6 +8114,16 @@
       "url": "https://en.wikipedia.org/wiki/Red_Queen_hypothesis",
       "fetched": "2026-12-16"
     },
+    "Redundancy (engineering)": {
+      "status": "ok",
+      "title": "Redundancy (engineering)",
+      "pageId": 1953581,
+      "revisionId": 1391191185,
+      "description": "Duplication of critical components to increase reliability of a system",
+      "extract": "In engineering and systems theory, redundancy is the intentional duplication of critical components or functions of a system with the goal of increasing reliability of the system, usually in the form of a backup or fail-safe, or to improve actual system performance, such as in the case of GNSS receivers, or multi-threaded computer processing.\nIn many safety-critical systems, such as fly-by-wire and hydraulic systems in aircraft, some parts of the control system may be triplicated, which is formally termed triple modular redundancy (TMR). An error in one component may then be out-voted by the other two. In a triply redundant system, the system has three sub components, all three of which must fail before the system fails. Since each one rarely fails, and the sub components are designed to preclude common failure modes (which can then be modelled as independent failure), the probability of all three failing is calculated to be extraordinarily small; it is often outweighed by other risk factors, such as human error. Electrical surges arising from lightning strikes are an example of a failure mode which is difficult to fully isolate, unless the components are powered from independent power busses and have no direct electrical pathway in their interconnect (communication by some means is required for voting). Redundancy may also be known by the terms \"majority voting systems\" or \"voting logic\".\nRedundancy sometimes produces less, instead of greater reliability – it creates a more complex system which is prone to various issues, it may lead to human neglect of duty, and may lead to higher production demands which by overstressing the system may make it less safe.\nRedundancy is one form of robustness as practiced in computer science.\nGeographic redundancy has become important in the data center industry, to safeguard data against natural disasters and political instability (see below).",
+      "url": "https://en.wikipedia.org/wiki/Redundancy_(engineering)",
+      "fetched": "2026-12-16"
+    },
     "Reflexivity (social theory)": {
       "status": "ok",
       "title": "Reflexivity (social theory)",
@@ -7944,6 +8192,10 @@
       "description": "Infrastructure design able to absorb damage without suffering complete failure",
       "extract": "In the fields of engineering and construction, resilience is the ability to absorb or avoid damage without suffering complete failure and is an objective of design, maintenance and restoration for buildings and infrastructure, as well as communities. A more comprehensive definition is that it is the ability to respond, absorb, and adapt to, as well as recover in a disruptive event. A resilient structure/system/community is expected to be able to resist to an extreme event with minimal damages and functionality disruptions during the event; after the event, it should be able to rapidly recovery its functionality similar to or even better than the pre-event level.\nThe concept of resilience originated from engineering and then gradually applied to other fields. It is related to that of vulnerability. Both terms are specific to the event perturbation, meaning that a system/infrastructure/community may be more vulnerable or less resilient to one event than another one. However, they are not the same. One obvious difference is that vulnerability focuses on the evaluation of system susceptibility in the pre-event phase; resilience emphasizes the dynamic features in the pre-event, during-event, and post-event phases.\nResilience is a multi-facet property, covering four dimensions: technical, organization, social and economic. Therefore, using one metric may not be representative to describe and quantify resilience. In engineering, resilience is characterized by four Rs: robustness, redundancy, resourcefulness, and rapidity. Current research studies have developed various ways to quantify resilience from multiple aspects, such as functionality- and socioeconomic- related aspects.\nThe built environment need resilience to existing and emerging threats such as severe wind storms or earthquakes and creating robustness and redundancy in building design. New implications of changing conditions on the efficiency of different approaches to design and planning can be addressed in the following term.\nEngineering resilience has inspired other fields and influenced the way how they interpret resilience, e.g. supply chain resilience.",
       "url": "https://en.wikipedia.org/wiki/Resilience_(engineering_and_construction)",
+      "fetched": "2026-12-16"
+    },
+    "Resilience (engineering)": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Resilience engineering": {
@@ -8042,6 +8294,26 @@
     },
     "Richardson's arms race model": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Risk management": {
+      "status": "ok",
+      "title": "Risk management",
+      "pageId": 26404,
+      "revisionId": 1390183555,
+      "description": "Identification, evaluation and control of risks",
+      "extract": "Risk management is the identification, evaluation, and prioritization of risks, followed by the minimization, monitoring, and control of the impact or probability of those risks occurring. Risks can come from various sources (i.e., threats), including uncertainty in international markets, political instability, dangers of project failures (at any phase in design, development, production, or sustaining of life-cycles), legal liabilities, credit risk, accidents, natural causes and disasters, deliberate attack from an adversary, or events of uncertain or unpredictable root-cause. Retail traders also apply risk management by using fixed percentage position sizing and risk-to-reward frameworks to avoid large drawdowns and support consistent decision-making under pressure.\nTwo types of events are analyzed in risk management: risks and opportunities. Negative events can be classified as risks while positive events are classified as opportunities. Risk management standards have been developed by various institutions, including the Project Management Institute, the National Institute of Standards and Technology, actuarial societies, and International Organization for Standardization. Methods, definitions and goals vary widely according to whether the risk management method is in the context of project management, security, engineering, industrial processes, financial portfolios, actuarial assessments, or public health and safety. Certain risk management standards have been criticized for having no measurable improvement on risk, whereas the confidence in estimates and decisions seems to increase.\nStrategies to manage threats (uncertainties with negative consequences) typically include avoiding the threat, reducing the negative effect or probability of the threat, transferring all or part of the threat to another party, and even retaining some or all of the potential or actual consequences of a particular threat. The opposite of these strategies can be used to respond to opportunities (uncertain future states with benefits).\nAs a professional role, a risk manager will \"oversee the organization's comprehensive insurance and risk management program, assessing and identifying risks that could impede the reputation, safety, security, or financial success of the organization\", and then develop plans to minimize and/or mitigate any negative (financial) outcomes. Risk analysts support the technical side of the organization's risk management approach: once risk data has been compiled and evaluated, analysts share their findings with their managers, who use those insights to decide among possible solutions. See also Chief Risk Officer, internal audit, and Financial risk management § Corporate finance.",
+      "url": "https://en.wikipedia.org/wiki/Risk_management",
+      "fetched": "2026-12-16"
+    },
+    "Risk society": {
+      "status": "ok",
+      "title": "Risk society",
+      "pageId": 1742287,
+      "revisionId": 1336500146,
+      "description": "Manner in which modern society organizes in response to risk",
+      "extract": "Risk society is the manner in which modern society organizes in response to risk. The term is closely associated with several key writers on modernity, in particular Ulrich Beck and Anthony Giddens. The term was coined in the 1980s and its popularity during the 1990s was both as a consequence of its links to trends in thinking about wider modernity, and also to its links to popular discourse, in particular the growing environmental concerns during the period.",
+      "url": "https://en.wikipedia.org/wiki/Risk_society",
       "fetched": "2026-12-16"
     },
     "Risto Miikkulainen": {
@@ -9004,6 +9276,10 @@
       "url": "https://en.wikipedia.org/wiki/Statistics_of_Deadly_Quarrels",
       "fetched": "2026-12-16"
     },
+    "Stefano Battiston": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Stephen Cook": {
       "status": "ok",
       "title": "Stephen Cook",
@@ -9336,6 +9612,10 @@
       "url": "https://en.wikipedia.org/wiki/Synthetic_biology",
       "fetched": "2026-12-16"
     },
+    "System Resilience": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "System Robustness": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -9358,6 +9638,20 @@
       "description": "Collection of co-operating systems",
       "extract": "The term system of systems refers to a collection of task-oriented or dedicated systems that pool their resources and capabilities together to create a new, more complex system which offers more functionality and performance than simply the sum of the constituent systems. Currently, systems of systems is a critical research discipline for which frames of reference, thought processes, quantitative analysis, tools, and design methods are incomplete. referred to system of systems engineering.",
       "url": "https://en.wikipedia.org/wiki/System_of_systems",
+      "fetched": "2026-12-16"
+    },
+    "Systemic Risk": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Systemic risk": {
+      "status": "ok",
+      "title": "Systemic risk",
+      "pageId": 1013769,
+      "revisionId": 1388635771,
+      "description": "Risk of collapse of an entire financial system or entire market",
+      "extract": "In finance, systemic risk is the risk of collapse of an entire financial system or entire market, as opposed to the risk associated with any one individual entity, group or component of a system, that can be contained therein without harming the entire system. It can be defined as \"financial system instability, potentially catastrophic, caused or exacerbated by idiosyncratic events or conditions in financial intermediaries\". It refers to the risks imposed by interlinkages and interdependencies in a system or market, where the failure of a single entity or cluster of entities can cause a cascading failure, which could potentially bankrupt or bring down the entire system or market. It is also sometimes erroneously referred to as \"systematic risk\".",
+      "url": "https://en.wikipedia.org/wiki/Systemic_risk",
       "fetched": "2026-12-16"
     },
     "Systems Biology": {
@@ -9726,6 +10020,14 @@
       "url": "https://en.wikipedia.org/wiki/Transfer_entropy",
       "fetched": "2026-12-16"
     },
+    "Transformability": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Transformative resilience": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Transport": {
       "status": "ok",
       "title": "Transport",
@@ -9798,6 +10100,16 @@
       "description": "Concept from evolutionary biology",
       "extract": "The Turing pattern is a concept introduced by English mathematician Alan Turing in a 1952 paper titled \"The Chemical Basis of Morphogenesis\", which describes how patterns in nature, such as stripes and spots, can arise naturally and autonomously from a homogeneous, uniform state. The pattern arises due to Turing instability, which in turn arises due to the interplay between differential diffusion of chemical species and chemical reaction. The instability mechanism is surprising because a pure diffusion, such as molecular diffusion, would be expected to have a stabilizing influence on the system (i.e., complete mixing).",
       "url": "https://en.wikipedia.org/wiki/Turing_pattern",
+      "fetched": "2026-12-16"
+    },
+    "Ulrich Beck": {
+      "status": "ok",
+      "title": "Ulrich Beck",
+      "pageId": 273869,
+      "revisionId": 1354128966,
+      "description": "German sociologist (1944–2015)",
+      "extract": "Ulrich Beck (German: [bɛk]; 15 May 1944 – 1 January 2015) was a German sociologist, and one of the most cited social scientists in the world during his lifetime. His work focused on questions of uncontrollability, ignorance and uncertainty in the modern age, and he coined the terms \"risk society\" and \"second modernity\" or \"reflexive modernization\". He also tried to overturn national perspectives that predominated in sociological investigations with a cosmopolitanism that acknowledges the interconnectedness of the modern world. He was a professor at LMU Munich and also held appointments at the Fondation Maison des Sciences de l’Homme (FMSH) in Paris, and at the London School of Economics.",
+      "url": "https://en.wikipedia.org/wiki/Ulrich_Beck",
       "fetched": "2026-12-16"
     },
     "Universal Turing machine": {
