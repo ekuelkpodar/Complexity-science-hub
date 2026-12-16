@@ -340,6 +340,36 @@
         "row": 228
       }
     },
+    "concept-ant-colonies": {
+      "conceptId": "concept-ant-colonies",
+      "summary": "An ant colony is a population of ants, typically of a single species, able to maintain its complete life cycle. Ant colonies are eusocial, communal and efficiently organised, much like those of other social Hymenoptera, though sociality evolved independently in these groups. A typical colony has one or more egg-laying queens, many sterile female workers and soldiers and, seasonally, winged males and females that leave the nest in mating flights to found new colonies.",
+      "wikipedia": {
+        "title": "Ant colony",
+        "url": "https://en.wikipedia.org/wiki/Ant_colony",
+        "description": "Underground lair where ants live, eat, and tend eggs",
+        "extract": "An ant colony is a population of ants, typically from a single species, capable of maintaining their complete lifecycle. Ant colonies are eusocial, communal, and efficiently organized and are very much like those found in other social Hymenoptera, though the various groups of these developed sociality independently through convergent evolution. The typical colony consists of one or more egg-laying queens, numerous sterile females (workers, soldiers) and, seasonally, many winged sexual males and females. In order to establish new colonies, ants undertake flights that occur at species-characteristic times of the day. Swarms of the winged sexuals (known as alates) depart the nest in search of other nests. The males die shortly thereafter, along with most of the females. A small percentage of the females survive to initiate new nests.",
+        "revisionId": 1391051019,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Ant_Colonies",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Ant_colony"
+      },
+      "diagram": "self-organization",
+      "people": [
+        "E. O. Wilson",
+        "Deborah Gordon",
+        "Marco Dorigo"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 322
+      }
+    },
     "concept-ant-colony-optimization": {
       "conceptId": "concept-ant-colony-optimization",
       "summary": "Ant colony optimisation is a probabilistic technique for problems that reduce to finding good paths through graphs. Artificial ants, inspired by real ants that lay pheromone trails to guide one another, record their positions and the quality of their solutions so that later ants find better ones. Combined with local search, it is used for tasks such as vehicle routing and internet routing.",
@@ -648,6 +678,35 @@
         "row": 128
       }
     },
+    "concept-bird-flocking": {
+      "conceptId": "concept-bird-flocking",
+      "summary": "Flocking is the behaviour of a group of birds, a flock, when foraging or in flight; sheep and goats flock too, and it resembles schooling in fish. It is generally thought to arise from the need for cover and protection from predators. Flocking is an emergent behaviour governed by local rules that individuals follow, without any central coordination.",
+      "wikipedia": {
+        "title": "Flocking",
+        "url": "https://en.wikipedia.org/wiki/Flocking",
+        "description": "Swarming behaviour of birds when flying or foraging",
+        "extract": "Flocking is the behavior exhibited when a group of birds, called a flock, are foraging or in flight. Sheep and goats also exhibit flocking behavior. Flocking by birds and mammals is similar to schooling in fish and these are often studied together.\nFlocking is generally believed to arise from the need for cover and protection from predators in animal behavior. This is an emergent behaviour governed by local rules that are followed by individuals and does not involve any central coordination.",
+        "revisionId": 1388291659,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Bird_Flocking",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Flocking"
+      },
+      "diagram": "self-organization",
+      "people": [
+        "Craig Reynolds",
+        "Tamás Vicsek"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 323
+      }
+    },
     "concept-boids": {
       "conceptId": "concept-boids",
       "summary": "Boids is an artificial life algorithm developed by Craig Reynolds in 1986 that simulates the flocking of birds and similar group motion; his paper was published at SIGGRAPH in 1987. The name is short for \"bird-oid object\". Many variations of the model have been developed since.",
@@ -921,6 +980,27 @@
         "row": 50
       }
     },
+    "concept-citizen-science": {
+      "conceptId": "concept-citizen-science",
+      "summary": "Citizen science is research conducted with the participation of the general public, amateur or non-professional researchers. Its exact definition varies between individuals and organisations. It is used in a wide range of fields, including ecology, biology, conservation, health and medical research, astronomy, media and communications, and information science.",
+      "wikipedia": {
+        "title": "Citizen science",
+        "url": "https://en.wikipedia.org/wiki/Citizen_science",
+        "description": "Amateur scientific research",
+        "extract": "Citizen science is research conducted with the participation of the general public, amateur or nonprofessional researchers, or participants from the fields of science, social science, and many other disciplines. The exact definition of \"citizen science\" varies, with different individuals and organizations having their own specific interpretations of its scope. Citizen science is employed in a wide range of areas of study, including ecology, biology, conservation, health and medical research, astronomy, media and communications, and information science.\nThe applications and functions of citizen science in research projects are multifaceted. Citizen science can be used as a methodology in which public volunteers help in data collection and classification, thereby improving the scientific community's capacity. Citizen science observations can be used to uncover general trends in native habitats across broad spatial and temporal scales, extending data collection beyond the capacity of individual researchers. These observations can then be integrated with findings from designed experiments to provide a more complete understanding of natural variation and ecological processes. Citizen science can also involve more direct involvement from the public, with communities initiating projects researching environment and health hazards within their own communities. Participation in citizen science projects also educates the public about the scientific process and increases awareness about different topics. Some schools incorporate citizen science projects as part of their teaching curricula for this very purpose. More recently, libraries have also emerged as community hubs for citizen science.",
+        "revisionId": 1391322606,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 328
+      }
+    },
     "concept-civil-wars": {
       "conceptId": "concept-civil-wars",
       "summary": "A civil war is a war between organised groups within the same state, in which one side may aim to take control of the country or a region, win a region's independence, or change government policies. Most modern civil wars involve intervention by outside powers. They are often sustained, organised, large-scale and high-intensity conflicts, and since the Second World War they have lasted on average just over four years, much longer than in 1900–1944, so that more are ongoing at any one time.",
@@ -1079,6 +1159,29 @@
         "row": 270
       }
     },
+    "concept-collective-animal-behavior": {
+      "conceptId": "concept-collective-animal-behavior",
+      "summary": "Collective animal behaviour is the coordinated behaviour of large groups of similar animals, together with the emergent properties of those groups. Its study covers the costs and benefits of group membership, how information is transferred, how decisions are made, and how groups move and synchronise. Learning the rules by which an animal navigates relative to its neighbours can also inform engineering, for example the control of groups of flying or swimming micro-robots.",
+      "wikipedia": {
+        "title": "Collective animal behavior",
+        "url": "https://en.wikipedia.org/wiki/Collective_animal_behavior",
+        "description": "Animal cognition",
+        "extract": "Collective animal behaviour is a form of social behavior involving the coordinated behavior of large groups of similar animals as well as emergent properties of these groups. This can include the costs and benefits of group membership, the transfer of information, decision-making process, locomotion and synchronization of the group. Studying the principles of collective animal behavior has relevance to human engineering problems through the philosophy of biomimetics. For instance, determining the rules by which an individual animal navigates relative to its neighbors in a group can lead to advances in the deployment and control of groups of swimming or flying micro-robots such as UAVs (Unmanned Aerial Vehicles).",
+        "revisionId": 1377597941,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Iain Couzin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 334
+      }
+    },
     "concept-collective-behavior": {
       "conceptId": "concept-collective-behavior",
       "summary": "Collective animal behaviour is social behaviour involving the coordinated behaviour of large groups of similar animals, together with the emergent properties of those groups. Its study covers the costs and benefits of group membership, information transfer, decision-making, locomotion and synchronisation. Understanding the rules by which an animal moves relative to its neighbours is also relevant to engineering, through biomimetics.",
@@ -1160,6 +1263,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 151
+      }
+    },
+    "concept-commons-based-peer-production": {
+      "conceptId": "concept-commons-based-peer-production",
+      "summary": "Commons-based peer production is a term coined by the Harvard Law School professor Yochai Benkler for a model of socio-economic production in which large numbers of people work cooperatively, usually over the Internet. Such projects generally have less rigid hierarchies than traditional businesses, and participation is often not driven by direct financial incentives — sharing designs for 3D-printable objects freely online is one example.",
+      "wikipedia": {
+        "title": "Commons-based peer production",
+        "url": "https://en.wikipedia.org/wiki/Commons-based_peer_production",
+        "description": "Method of producing value",
+        "extract": "Commons-based peer production (CBPP) is a term coined by Harvard Law School professor Yochai Benkler. It describes a model of socio-economic production in which large numbers of people work cooperatively; usually over the Internet. Commons-based projects generally have less rigid hierarchical structures than those under more traditional business models.\nOne of the major characteristics of commons-based peer production is that participation is not necessarily driven by direct financial incentives. Often—but not always—commons-based projects are designed without a need for financial compensation for contributors. For example, sharing STL files for 3D-printable objects freely on the Internet enables anyone with a 3D printer to digitally replicate the object, potentially reducing costs for users who own a 3D printer.\nRelated concepts include co-production, crowdsourcing, and collaborative media production..",
+        "revisionId": 1388210717,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Yochai Benkler"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 329
       }
     },
     "concept-communication-networks": {
@@ -1490,6 +1616,29 @@
         "row": 257
       }
     },
+    "concept-condorcet-jury-theorem": {
+      "conceptId": "concept-condorcet-jury-theorem",
+      "summary": "Condorcet's jury theorem is a statistical theorem about the probability that a group reaches a correct decision, first stated by the Marquis de Condorcet in 1785. A group decides by majority vote between two outcomes, one correct, and each voter independently votes correctly with probability p. The theorem asks how many voters the group should include, and the answer depends on whether p is greater or less than one half.",
+      "wikipedia": {
+        "title": "Condorcet's jury theorem",
+        "url": "https://en.wikipedia.org/wiki/Condorcet's_jury_theorem",
+        "description": "Statistical theorem",
+        "extract": "Condorcet's jury theorem is a statistical theorem about the probability of a given group of individuals arriving at a correct decision. The theorem was first expressed by the Marquis de Condorcet in his 1785 work Essay on the Application of Analysis to the Probability of Majority Decisions.\nThe assumptions of the theorem are that a group wishes to reach a decision by majority vote. One of the two outcomes of the vote is correct, and each voter has an independent probability p of voting for the correct decision. The theorem asks how many voters we should include in the group. The result depends on whether p is greater than or less than 1/2:\nSince Condorcet, many other researchers have proved various other jury theorems, relaxing some or all of Condorcet's assumptions.",
+        "revisionId": 1365511324,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Marquis de Condorcet"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 327
+      }
+    },
     "concept-configuration-model": {
       "conceptId": "concept-configuration-model",
       "summary": "The configuration model is a family of random graph models that generate networks with a given degree sequence. Unlike the Erdős–Rényi model, it preserves each vertex's degree, so networks with arbitrary degree distributions can be built; it is therefore widely used as a reference model for real social, biological and technological networks. The concept was first introduced by Béla Bollobás.",
@@ -1788,6 +1937,29 @@
         "row": 253
       }
     },
+    "concept-crowdsourcing": {
+      "conceptId": "concept-crowdsourcing",
+      "summary": "Crowdsourcing is the contribution or production of goods or services — ideas, votes, micro-tasks or money — by a large group of dispersed participants, paid or as volunteers. Today it often uses digital platforms to attract participants and divide work among them towards a cumulative result, though it is not limited to online activity and has historical precedents. Unlike outsourcing, it usually involves less specific and more public groups; the word blends \"crowd\" and \"outsourcing\".",
+      "wikipedia": {
+        "title": "Crowdsourcing",
+        "url": "https://en.wikipedia.org/wiki/Crowdsourcing",
+        "description": "Sourcing services or funds from a group",
+        "extract": "Crowdsourcing involves a large group of dispersed participants contributing or producing goods or services—including ideas, votes, micro-tasks, and finances—for payment or as volunteers. Contemporary crowdsourcing often involves digital platforms to attract and divide work between participants to achieve a cumulative result. Crowdsourcing is not limited to online activity, however, and there are various historical examples of crowdsourcing. The word crowdsourcing is a portmanteau of \"crowd\" and \"outsourcing\". In contrast to outsourcing, crowdsourcing usually involves less specific and more public groups of participants.\nAdvantages of using crowdsourcing include lowered costs, expandable knowledge bases, improved speed, improved quality, increased flexibility, and/or increased scalability of the work, as well as promoting diversity. Crowdsourcing methods include competitions, virtual labor markets, open online collaboration and data donation. Crowdsourcing is also used by nonprofit organizations to develop common goods, such as Wikipedia. More recently, podcasting communities have leveraged crowdsourcing to try to solve cold cases and find missing persons.",
+        "revisionId": 1391878820,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Jeff Howe"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 319
+      }
+    },
     "concept-cultural-evolution": {
       "conceptId": "concept-cultural-evolution",
       "summary": "Cultural evolution is an evolutionary theory of social change. Taking culture to be the information that individuals acquire from others of their species through teaching, imitation and other social transmission, it studies how that information changes over time, using concepts such as cultural variants, transmission mechanisms and selective pressures to model how ideas, behaviours and technologies spread and change. The idea was first developed by anthropologists in the 19th century, following Darwin.",
@@ -1883,6 +2055,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 113
+      }
+    },
+    "concept-delphi-method": {
+      "conceptId": "concept-delphi-method",
+      "summary": "The Delphi method, also called Estimate–Talk–Estimate, is a structured communication technique originally developed as a systematic, interactive forecasting method that relies on a panel of experts. It is widely used for business forecasting, and also to reach expert consensus and develop professional guidelines, especially in health-related fields. It rests on the principle that forecasts or decisions from a structured group of individuals are more accurate than those from unstructured groups.",
+      "wikipedia": {
+        "title": "Delphi method",
+        "url": "https://en.wikipedia.org/wiki/Delphi_method",
+        "description": "Interactive forecasting method",
+        "extract": "The Delphi method, or Delphi technique (/ˈdɛlfaɪ/ DEL-fy; also known as Estimate–Talk–Estimate, or ETE), is a structured communication technique, or method, originally developed as a systematic, interactive forecasting method that relies on a panel of experts. Delphi has been widely used for business forecasting and has certain advantages over another structured forecasting approach, prediction markets.\nDelphi can also be used to help reach expert consensus and develop professional guidelines. It is used for such purposes in many health-related fields, including clinical medicine, public health, and research.\nDelphi is based on the principle that forecasts (or decisions) from a structured group of individuals are more accurate than those from unstructured groups. In classic applications, experts answer questionnaires in two or more discrete rounds. However, modern Real-Time Delphi formats often utilize a continuous, roundless interaction. After each round, a facilitator, or change agent, provides an anonymised summary of the experts' forecasts from the previous round as well as the reasons they provided for their judgments. Thus, experts are encouraged to revise their earlier answers in light of the replies of other members of their panel. It is believed that during this process the range of the answers will decrease and the group will converge towards the \"correct\" answer. Finally, the process is stopped after a predefined stopping criterion (e.g., number of rounds, achievement of consensus, stability of results), while traditional stopping criteria aimed for statistical convergence (e.g., mean or median scores), contemporary methodology prioritizes mapping the landscape of expert opinion, exploring qualitative reasoning, and identifying valid minority views rather than forcing an artificial consensus.\nIn a Delphi consensus and in research, reaching consensus does not necessarily show that the correct answer has been found but only that agreement has been reached among the experts. The method has been critiqued for emphasizing consensus in ways that may limit participant discussion and explanations. Alternative methods, such as focus groups, prioritize discussion and elaboration. In face-to-face discussions, there is always the disadvantage that strong personalities may influence or dictate the direction of the conversation. The Delphi method is often presented as a way to reduce individual control by collecting responses independently.\nSpecial attention has to be paid to the formulation of the Delphi theses and the definition and selection of the experts in order to avoid methodological weaknesses that severely threaten the validity and reliability of the results. For example, care must be taken to ensure that the panelists have the requisite subject-matter expertise and that the more domineering participants do not overwhelm weaker-willed participants—the former may be less inclined to change their minds, or the latter more motivated to fit in, and either case could inhibit reaching true consensus.",
+        "revisionId": 1391417566,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Olaf Helmer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 330
       }
     },
     "concept-deterministic-chaos": {
@@ -3142,6 +3337,27 @@
         "row": 205
       }
     },
+    "concept-global-brain": {
+      "conceptId": "concept-global-brain",
+      "summary": "The global brain is a neuroscience-inspired, futurological vision of the planetary information and communication network that connects all humans and their technological artefacts. As this network stores ever more information, takes over more of the coordination and communication done by traditional organisations, and becomes more intelligent, it increasingly plays the role of a brain for the planet. In philosophy of mind it has an analogue in Averroes's theory of the unity of the intellect.",
+      "wikipedia": {
+        "title": "Global brain",
+        "url": "https://en.wikipedia.org/wiki/Global_brain",
+        "description": "Futuristic concept of a global interconnected network",
+        "extract": "The global brain is a neuroscience-inspired and futurological vision of the planetary information and communications technology network that interconnects all humans and their technological artifacts. As this network stores ever more information, takes over ever more functions of coordination and communication from traditional organizations, and becomes increasingly intelligent, it increasingly plays the role of a brain for the planet Earth. In the philosophy of mind, global brain finds an analog in Averroes's theory of the unity of the intellect.",
+        "revisionId": 1388308569,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 331
+      }
+    },
     "concept-governance-systems": {
       "conceptId": "concept-governance-systems",
       "summary": "Governance is the overall system or framework of processes, functions, structures, rules, laws and norms arising from the relationships, interactions, power dynamics and communication within an organised group. It sets the boundaries of acceptable conduct, controls decision-making through creating and enforcing rules, manages and allocates resources, and sets the group's overall direction. It applies to social, political and economic entities, such as a state and its government.",
@@ -3508,6 +3724,87 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 71
+      }
+    },
+    "concept-human-ai-systems": {
+      "conceptId": "concept-human-ai-systems",
+      "summary": "Intelligence amplification, also called augmented intelligence or cognitive augmentation, is the use of information technology to enhance human cognitive abilities such as reasoning, learning, problem-solving and decision-making, rather than to replace human intelligence with autonomous artificial systems. It was first proposed in the 1950s and 1960s by cybernetics and early computing pioneers, and is sometimes contrasted with artificial intelligence, the project of building autonomous human-like intelligence.",
+      "wikipedia": {
+        "title": "Intelligence amplification",
+        "url": "https://en.wikipedia.org/wiki/Intelligence_amplification",
+        "description": "Use of information technology to augment human intelligence",
+        "extract": "Intelligence amplification (IA), also known as augmented intelligence or cognitive augmentation, refers to the use of information technology to enhance human cognitive capabilities, such as reasoning, learning, problem-solving, and decision-making, rather than replacing human intelligence with autonomous artificial systems. The idea was first proposed in the 1950s and 1960s by cybernetics and early computer pioneers.\nIA is sometimes contrasted with AI (artificial intelligence), that is, the project of building a human-like intelligence in the form of an autonomous technological system such as a computer or robot. AI has encountered many fundamental obstacles, practical as well as theoretical, which for IA seem moot, as it needs technology merely as an extra support for an autonomous intelligence that has already proven to function. Moreover, IA has a long history of success, since all forms of information technology, from the abacus to writing to the Internet, have been developed basically to extend the information processing capabilities of the human mind (see extended mind and distributed cognition).",
+        "revisionId": 1386032538,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Human-AI_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Intelligence_amplification"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "J. C. R. Licklider",
+        "Douglas Engelbart"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 324
+      }
+    },
+    "concept-human-collective-intelligence": {
+      "conceptId": "concept-human-collective-intelligence",
+      "summary": "Collective intelligence, or group intelligence, is the emergent ability of groups — of humans, of animals, or of networks of humans and artificial agents — to solve problems, make decisions or generate knowledge more effectively than individuals alone, through cooperation or by aggregating diverse information, perspectives and behaviours. Swarm intelligence is sometimes used interchangeably with it but is one instance of it. It covers both self-organising complex adaptive systems and creative and cognitive processes in social groups.",
+      "wikipedia": {
+        "title": "Collective intelligence",
+        "url": "https://en.wikipedia.org/wiki/Collective_intelligence",
+        "description": "Group intelligence that emerges from collective efforts",
+        "extract": "Collective intelligence (CI) or group intelligence (GI) is the emergent ability of groups, whether composed of humans alone, animals, or networks of humans and artificial agents, to solve problems, make decisions, or generate knowledge more effectively than individuals alone, through either cooperation or by aggregation of diverse information, perspectives, and behaviors. The term swarm intelligence (SI) is sometimes used interchangeably with collective intelligence but is simply one instance of it.\nCollective intelligence encompasses not only complex adaptive systems, which self-organize and adapt in dynamic environments, but also creative and cognitive processes observed in social groups, which are often referred to as the wisdom of crowds. In this context, collective judgments, sometimes from non-experts, often exceed the accuracy of expert predictions, as illustrated by Francis Galton's famous experiment on estimating the weight of an ox. Contemporary theorists have posited that intelligence can be interpreted as an emergent collective process that manifests across various biological and social scales, including neural, organismal, and group levels.\nThe term appears in sociobiology, political science and in the context of mass peer review and crowdsourcing applications. It may involve consensus decision-making, social capital and formalisms such as voting systems, social media and other means of quantifying mass activity. Collective intelligence should not be conflated with metaphysical theories of panpsychism or with claims about group consciousness. These concern the fundamental nature of the mind, and the possibility that consciousness is a ubiquitous or emergent property. The empirical study of collective intelligence, however, focuses on observable mechanisms by which groups coordinate information, tasks or problem-solving.\nThe term group intelligence is sometimes used interchangeably with the term collective intelligence. Anita Woolley presents collective intelligence as a measure of group intelligence and group creativity. The idea is that a measure of collective intelligence covers a broad range of features of the group, mainly group composition and group interaction. The features of composition that lead to increased levels of collective intelligence in groups include criteria such as higher numbers of women in the group as well as increased diversity of the group.\nCollective intelligence is attributed to bacteria and animals, but also algorithmic governance. It can be understood as an emergent property from the synergies among:\nOr it can be more narrowly understood as an emergent property between people and ways of processing information. This notion of collective intelligence is referred to as \"symbiotic intelligence\" by Norman Lee Johnson. The concept is used in sociology, business, computer science and mass communications: it also appears in science fiction.\nPierre Lévy defines collective intelligence as \"a form of universally distributed intelligence, constantly enhanced, coordinated in real time, and resulting in the effective mobilization of skills. (...) The basis and goal of collective intelligence is mutual recognition and enrichment of individuals rather than the cult of fetishized or hypostatized communities.\"\nAccording to Lévy and Derrick de Kerckhove, it refers to capacity of networked ICTs (Information communication technologies) to enhance the collective pool of social knowledge by simultaneously expanding the extent of human interactions.\nA broader definition was provided by Geoff Mulgan in a series of lectures and reports from 2006 onwards and in the book Big Mind, which proposed a framework for analysing any thinking system, including both human and machine intelligence, in terms of functional elements (observation, prediction, creativity, judgement etc.), learning loops and forms of organisation. The aim was to provide a way to diagnose, and improve, the collective intelligence of a city, business, NGO or parliament.\nCollective intelligence strongly contributes to the shift of knowledge and power from the individual to the collective. According to Eric S. Raymond in 1998 and JC Herz in 2005, open-source intelligence will eventually generate superior outcomes to knowledge generated by proprietary software developed within corporations. Media theorist Henry Jenkins sees collective intelligence as an 'alternative source of media power', related to convergence culture. He draws attention to education and the way people are learning to participate in knowledge cultures outside formal learning settings. Henry Jenkins criticizes schools which promote 'autonomous problem solvers and self-contained learners' while remaining hostile to learning through the means of collective intelligence. Both Pierre Lévy and Henry Jenkins support the claim that collective intelligence is important for democratization, as it is interlinked with knowledge-based culture and sustained by collective idea sharing, and thus contributes to a better understanding of diverse society.\nSimilar to the g factor (g) for general individual intelligence, a new scientific understanding of collective intelligence aims to extract a general collective intelligence factor c factor for groups indicating a group's ability to perform a wide range of tasks, although the score is not a quotient per se.\nCollective intelligence is often facilitated by digital communication platforms and collaborative technologies.",
+        "revisionId": 1388222636,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Human_Collective_Intelligence",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Collective_intelligence"
+      },
+      "diagram": "emergence",
+      "people": [
+        "Pierre Lévy",
+        "Thomas Malone"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 318
+      }
+    },
+    "concept-human-computation": {
+      "conceptId": "concept-human-computation",
+      "summary": "Human-based computation is a computer-science technique in which a machine carries out its function by outsourcing certain steps to humans, usually as microwork. It exploits the differing abilities and costs of humans and computers to achieve symbiotic human–computer interaction. For hard tasks such as image recognition it plays a central role in training deep-learning systems, where it is also called human-aided artificial intelligence.",
+      "wikipedia": {
+        "title": "Human-based computation",
+        "url": "https://en.wikipedia.org/wiki/Human-based_computation",
+        "description": "Computer science technique",
+        "extract": "Human-based computation (HBC), human-assisted computation, ubiquitous human computing or distributed thinking (by analogy to distributed computing) is a computer science technique in which a machine performs its function by outsourcing certain steps to humans, usually as microwork. This approach uses differences in abilities and alternative costs between humans and computer agents to achieve symbiotic human–computer interaction. For computationally difficult tasks such as image recognition, human-based computation plays a central role in training deep learning-based Artificial Intelligence systems. In this case, human-based computation has been referred to as human-aided artificial intelligence.\nIn traditional computation, a human employs a computer to solve a problem; a human provides a formalized problem description and an algorithm to a computer, and receives a solution to interpret. Human-based computation frequently reverses the roles; the computer asks a person or a large group of people to solve a problem, then collects, interprets, and integrates their solutions. This turns hybrid networks of humans and computers into \"large scale distributed computing networks\". where code is partially executed in human brains and on silicon based processors.",
+        "revisionId": 1391056359,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Luis von Ahn"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 333
       }
     },
     "concept-hypergraphs": {
@@ -4049,6 +4346,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 227
+      }
+    },
+    "concept-knowledge-graphs": {
+      "conceptId": "concept-knowledge-graphs",
+      "summary": "A knowledge graph is a knowledge base that uses a graph-structured data model to represent and operate on data. It typically stores interlinked descriptions of entities — objects, events, situations or abstract concepts — while also encoding the relationships between them. Since the Semantic Web, knowledge graphs have often been associated with linked open data, and they are used by search engines such as Google and Bing and by question-answering services.",
+      "wikipedia": {
+        "title": "Knowledge graph",
+        "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+        "description": "Type of knowledge base",
+        "extract": "In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data. Knowledge graphs are often used to store interlinked descriptions of entities – objects, events, situations or abstract concepts – while also encoding the free-form semantics or relationships underlying these entities.\nSince the development of the Semantic Web, knowledge graphs have often been associated with linked open data projects, focusing on the connections between concepts and entities. They are also historically associated with and used by search engines such as Google, Bing, and Yahoo; knowledge engines and question-answering services such as WolframAlpha, Apple's Siri, and Amazon Alexa; and social networks such as LinkedIn and Facebook.\nRecent developments in data science and machine learning, particularly in graph neural networks, representation learning, and machine learning, have broadened the scope of knowledge graphs beyond their traditional use in search engines and recommender systems. They are increasingly used in scientific research, with notable applications in fields such as genomics, proteomics, and systems biology.",
+        "revisionId": 1391270154,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Knowledge_Graphs",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Knowledge_graph"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 326
       }
     },
     "concept-kolmogorov-complexity": {
@@ -5747,6 +6070,29 @@
         "row": 309
       }
     },
+    "concept-prediction-markets": {
+      "conceptId": "concept-prediction-markets",
+      "summary": "Prediction markets — also called betting or information markets, decision markets, idea futures or event derivatives — are open, exchange-traded markets for trading bets on the outcomes of events, using financial incentives to predict them. The most common form is a binary option that expires at a price of 0 or 100%. They can be seen as a form of crowdsourcing designed to aggregate beliefs, with the market price indicating what the crowd thinks the probability of the event is.",
+      "wikipedia": {
+        "title": "Prediction market",
+        "url": "https://en.wikipedia.org/wiki/Prediction_market",
+        "description": "Platforms for betting on events",
+        "extract": "Prediction markets, also known as betting markets, information markets, decision markets, idea futures, or event derivatives, are open markets that enable the prediction of specific outcomes using financial incentives. They are exchange-traded markets established for trading bets in the outcome of various events. The most common form of a prediction market is a binary option market, which will expire at the price of 0 or 100%.\nPrediction markets can be thought of as belonging to the more general concept of crowdsourcing which is specially designed to aggregate beliefs on particular topics of interest, where the market price can indicate what the crowd thinks the probability of the event is. Traders with different beliefs trade on contracts whose payoffs are related to the unknown future outcome and the market prices of the contracts are considered as the aggregated belief.\nPrediction markets are considered gambling by many governments, and are banned in some locations. Some users and researchers have reported that prediction markets are similar to gambling and can cause addiction.",
+        "revisionId": 1390526310,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Robin Hanson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 320
+      }
+    },
     "concept-predictive-models": {
       "conceptId": "concept-predictive-models",
       "summary": "Predictive modelling is the use of statistics to predict outcomes. The event predicted is usually in the future but can be any unknown event, even one in the past, such as identifying a suspect after a crime. Predictive models can output the probability of an event, as in binary regression, or a numerical value, as in linear regression.",
@@ -6271,6 +6617,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 191
+      }
+    },
+    "concept-scientific-collaboration": {
+      "conceptId": "concept-scientific-collaboration",
+      "summary": "A scientific collaboration network is a social network whose nodes are scientists and whose links are co-authorships, one of the best-documented forms of collaboration. It is an undirected, scale-free network whose degree distribution follows a power law with an exponential cutoff: most authors have few connections, a few have many. It is also assortative — hubs tend to link to hubs — and this arises from the process by which the network evolves, not from its degree distribution.",
+      "wikipedia": {
+        "title": "Scientific collaboration network",
+        "url": "https://en.wikipedia.org/wiki/Scientific_collaboration_network",
+        "description": null,
+        "extract": "A scientific collaboration network is a social network where nodes are scientists and links are co-authorships, as the latter is one of the most well documented forms of scientific collaboration. It is an undirected, scale-free network where the degree distribution follows a power law with an exponential cutoff – most authors are sparsely connected while a few authors are intensively connected. The network has an assortative nature – hubs tend to link to other hubs and low-degree nodes tend to link to low-degree nodes. Assortativity is not structural, meaning that it is not a consequence of the degree distribution, but it is generated by some process that governs the network’s evolution.",
+        "revisionId": 1371830830,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Scientific_Collaboration",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Scientific_collaboration_network"
+      },
+      "diagram": "network",
+      "people": [
+        "Derek de Solla Price",
+        "Mark Newman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 325
       }
     },
     "concept-security-dilemma": {
@@ -7080,6 +7455,54 @@
         "row": 192
       }
     },
+    "concept-superforecasting": {
+      "conceptId": "concept-superforecasting",
+      "summary": "A superforecaster is a person whose forecasts can be shown statistically to have been consistently more accurate than those of the general public or experts. Superforecasters sometimes use analytical and statistical methods to refine estimates of base rates, and research finds them typically more accurate than experts who do not, though this has been overstated in some sources. \"Superforecaster\" is a trademark of Good Judgment Inc.",
+      "wikipedia": {
+        "title": "Superforecaster",
+        "url": "https://en.wikipedia.org/wiki/Superforecaster",
+        "description": "Forecasters whose results are more accurate than average",
+        "extract": "A superforecaster is a person who makes forecasts that can be shown by statistical means to have been consistently more accurate than the general public or experts. Superforecasters sometimes use modern analytical and statistical methodologies to augment estimates of base rates of events; research finds that such forecasters are typically more accurate than experts in the field who do not use analytical and statistical techniques, though this has been overstated in some sources. The term \"superforecaster\" is a trademark of Good Judgment Inc.",
+        "revisionId": 1391064611,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Philip Tetlock"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 336
+      }
+    },
+    "concept-superorganism": {
+      "conceptId": "concept-superorganism",
+      "summary": "A superorganism is a group of synergetically interacting organisms of the same species; a community of such organisms of different species is called a holobiont. The origin of superorganisms is widely regarded as a major evolutionary transition, alongside the origin of multicellular organisms.",
+      "wikipedia": {
+        "title": "Superorganism",
+        "url": "https://en.wikipedia.org/wiki/Superorganism",
+        "description": "Group of synergistic organisms",
+        "extract": "A superorganism, or supraorganism, is a group of synergetically interacting organisms of the same species. A community of synergetically interacting organisms of different species is called a holobiont. The origin of superorganisms is widely regarded as a major evolutionary transition, along with the origin of multicellular organisms, and the parallels between their points of no return are stressed.",
+        "revisionId": 1390232947,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "William Morton Wheeler",
+        "Bert Hölldobler",
+        "E. O. Wilson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 332
+      }
+    },
     "concept-supply-chains": {
       "conceptId": "concept-supply-chains",
       "summary": "A supply chain is a complex logistics system of facilities that convert raw materials into finished products and distribute them to end customers; supply chain management optimises the flow of goods through its distribution channels. Used products may re-enter the chain wherever their residual value is recyclable. Supply chains are linked to value chains, and suppliers are often organised in tiers, with first-tier, or direct, suppliers supplying the client directly.",
@@ -7731,6 +8154,30 @@
         "row": 31
       }
     },
+    "concept-vicsek-model": {
+      "conceptId": "concept-vicsek-model",
+      "summary": "The Vicsek model is a mathematical model of active matter, introduced by Tamás Vicsek and colleagues in 1995, and the most famous of the many models built to capture collective motion and swarming from a microscopic description. It consists of point-like self-propelled particles moving at constant speed that align their velocity with their neighbours' in the presence of noise. Physicists value it because it is minimal yet describes a kind of universality.",
+      "wikipedia": {
+        "title": "Vicsek model",
+        "url": "https://en.wikipedia.org/wiki/Vicsek_model",
+        "description": "Mathematical model used to describe active matter",
+        "extract": "The Vicsek model is a mathematical model used to describe active matter. One motivation of the study of active matter by physicists is the rich phenomenology associated to this field. Collective motion and swarming are among the most studied phenomena. Within the huge number of models that have been developed to catch such behavior from a microscopic description, the most famous is the model introduced by Tamás Vicsek et al. in 1995.\nPhysicists have a great interest in this model as it is minimal and describes a kind of universality. It consists in point-like self-propelled particles that evolve at constant speed and align their velocity with their neighbours' one in presence of noise. Such a model shows collective motion at high density of particles or low noise on the alignment.",
+        "revisionId": 1384632711,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Tamás Vicsek",
+        "Eshel Ben-Jacob"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 335
+      }
+    },
     "concept-von-neumann-universal-constructor": {
       "conceptId": "concept-von-neumann-universal-constructor",
       "summary": "John von Neumann's universal constructor is a self-replicating machine designed in the 1940s, without a computer, within a cellular automaton. Its details were published in Theory of Self-Reproducing Automata, completed by Arthur Burks in 1966 after von Neumann's death. It is regarded as foundational for automata theory, complex systems and artificial life.",
@@ -7855,6 +8302,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 285
+      }
+    },
+    "concept-wisdom-of-crowds": {
+      "conceptId": "concept-wisdom-of-crowds",
+      "summary": "The \"wisdom of the crowd\" is the idea that the collective opinion of a diverse and independent group of individuals, rather than that of a single expert, gives the best judgement. One explanation is that the idiosyncratic noise in each individual judgement is averaged out over many responses. The idea is old, but has been brought to prominence by sites such as Wikipedia, Quora, Reddit and Stack Exchange that rely on collective human knowledge.",
+      "wikipedia": {
+        "title": "Wisdom of the crowd",
+        "url": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd",
+        "description": "Collective perception of a group of people",
+        "extract": "\"Wisdom of the crowd\" or \"wisdom of the majority\" expresses the notion that the collective opinion of a diverse and independent group of individuals (rather than that of a single expert) yields the best judgement. This concept, while not new to the Information Age, has been pushed into the spotlight by social information sites such as Quora, Reddit, Stack Exchange, Wikipedia, Yahoo! Answers, and other web resources which rely on collective human knowledge. An explanation for this supposition is that the idiosyncratic noise associated with each individual judgment is replaced by an average of that noise taken over a large number of responses, tempering the effect of the noise.\nTrial by jury can be understood as at least partly relying on wisdom of the crowd, compared to bench trial which relies on one or a few experts. In politics, sometimes sortition is held as an example of what wisdom of the crowd would look like. Decision-making would happen by a diverse group instead of by a fairly homogenous political group or party. Research in cognitive science has sought to model the relationship between wisdom of the crowd effects and individual cognition.\nA large group's aggregated answers to questions involving quantity estimation, general world knowledge, and spatial reasoning have generally been found to be as good as, but often superior to, the answers given by any of the individuals within the group.\nJury theorems from social choice theory provide formal arguments for wisdom of the crowd given a variety of more or less plausible assumptions. Both the assumptions and the conclusions remain controversial, even though the theorems themselves are not. The oldest and simplest is Condorcet's jury theorem (1785).",
+        "revisionId": 1381022795,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Wisdom_of_Crowds",
+        "originalStatus": "redirect",
+        "originalResolvedTitle": "The Wisdom of Crowds",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
+      },
+      "diagram": null,
+      "people": [
+        "Francis Galton",
+        "James Surowiecki"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 321
       }
     },
     "concept-world-systems-theory": {
@@ -8076,6 +8552,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 136
+      }
+    },
+    "Alex Pentland": {
+      "name": "Alex Pentland",
+      "researcherId": "person-alex-pentland",
+      "wikipedia": {
+        "title": "Alex Pentland",
+        "url": "https://en.wikipedia.org/wiki/Alex_Pentland",
+        "description": "American academic and entrepreneur (born 1951)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 367
       }
     },
     "Alexander Bogdanov": {
@@ -8356,6 +8846,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 58
+      }
+    },
+    "Bert Hölldobler": {
+      "name": "Bert Hölldobler",
+      "researcherId": "person-bert-holldobler",
+      "wikipedia": {
+        "title": "Bert Hölldobler",
+        "url": "https://en.wikipedia.org/wiki/Bert_H%C3%B6lldobler",
+        "description": "German biologist (born 1936)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 372
       }
     },
     "Boris Belousov": {
@@ -8694,6 +9198,20 @@
         "row": 191
       }
     },
+    "Christopher Chabris": {
+      "name": "Christopher Chabris",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Christopher Chabris",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Chabris",
+        "description": "American psychologist (born 1966)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 368
+      }
+    },
     "Christopher Freeman": {
       "name": "Christopher Freeman",
       "researcherId": null,
@@ -9016,6 +9534,20 @@
         "row": 253
       }
     },
+    "Deborah Gordon": {
+      "name": "Deborah Gordon",
+      "researcherId": "person-deborah-gordon",
+      "wikipedia": {
+        "title": "Deborah M. Gordon",
+        "url": "https://en.wikipedia.org/wiki/Deborah_M._Gordon",
+        "description": "American biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 361
+      }
+    },
     "Derek de Solla Price": {
       "name": "Derek de Solla Price",
       "researcherId": "person-derek-de-solla-price",
@@ -9072,6 +9604,20 @@
         "row": 116
       }
     },
+    "Douglas Engelbart": {
+      "name": "Douglas Engelbart",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Douglas Engelbart",
+        "url": "https://en.wikipedia.org/wiki/Douglas_Engelbart",
+        "description": "American engineer and inventor (1925–2013)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 364
+      }
+    },
     "Douglas Gale": {
       "name": "Douglas Gale",
       "researcherId": null,
@@ -9112,6 +9658,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 118
+      }
+    },
+    "E. O. Wilson": {
+      "name": "E. O. Wilson",
+      "researcherId": "person-e-o-wilson",
+      "wikipedia": {
+        "title": "E. O. Wilson",
+        "url": "https://en.wikipedia.org/wiki/E._O._Wilson",
+        "description": "American biologist, naturalist, and writer (1929–2021)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 360
       }
     },
     "Eberhard Hopf": {
@@ -9254,6 +9814,20 @@
         "row": 224
       }
     },
+    "Eshel Ben-Jacob": {
+      "name": "Eshel Ben-Jacob",
+      "researcherId": "person-eshel-ben-jacob",
+      "wikipedia": {
+        "title": "Eshel Ben-Jacob",
+        "url": "https://en.wikipedia.org/wiki/Eshel_Ben-Jacob",
+        "description": "Israeli physicist (1952–2015)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 374
+      }
+    },
     "Eugene Odum": {
       "name": "Eugene Odum",
       "researcherId": "person-eugene-odum",
@@ -9294,6 +9868,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 70
+      }
+    },
+    "Francis Galton": {
+      "name": "Francis Galton",
+      "researcherId": "person-francis-galton",
+      "wikipedia": {
+        "title": "Francis Galton",
+        "url": "https://en.wikipedia.org/wiki/Francis_Galton",
+        "description": "British eugenicist, polymath, and behavioural geneticist (1822–1911)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 358
       }
     },
     "Frank Bass": {
@@ -9982,6 +10570,20 @@
         "row": 273
       }
     },
+    "J. C. R. Licklider": {
+      "name": "J. C. R. Licklider",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "J. C. R. Licklider",
+        "url": "https://en.wikipedia.org/wiki/J._C._R._Licklider",
+        "description": "American psychologist and computer scientist (1915-1990)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 363
+      }
+    },
     "J. William Costerton": {
       "name": "J. William Costerton",
       "researcherId": null,
@@ -10206,6 +10808,20 @@
         "row": 201
       }
     },
+    "James Surowiecki": {
+      "name": "James Surowiecki",
+      "researcherId": "person-james-surowiecki",
+      "wikipedia": {
+        "title": "James Surowiecki",
+        "url": "https://en.wikipedia.org/wiki/James_Surowiecki",
+        "description": "American journalist (b. 1967)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 359
+      }
+    },
     "James Yorke": {
       "name": "James Yorke",
       "researcherId": "person-james-yorke",
@@ -10274,6 +10890,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 318
+      }
+    },
+    "Jeff Howe": {
+      "name": "Jeff Howe",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jeff Howe",
+        "url": "https://en.wikipedia.org/wiki/Jeff_Howe",
+        "description": "American politician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 356
       }
     },
     "Jessica Flack": {
@@ -10540,6 +11170,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 91
+      }
+    },
+    "Karl von Frisch": {
+      "name": "Karl von Frisch",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Karl von Frisch",
+        "url": "https://en.wikipedia.org/wiki/Karl_von_Frisch",
+        "description": "German-Austrian ethologist (1886–1982)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 362
       }
     },
     "Kenneth Boulding": {
@@ -10878,6 +11522,20 @@
         "row": 286
       }
     },
+    "Luis von Ahn": {
+      "name": "Luis von Ahn",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Luis von Ahn",
+        "url": "https://en.wikipedia.org/wiki/Luis_von_Ahn",
+        "description": "Guatemalan-American entrepreneur and software developer"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 373
+      }
+    },
     "Lynn Margulis": {
       "name": "Lynn Margulis",
       "researcherId": "person-lynn-margulis",
@@ -11030,6 +11688,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 142
+      }
+    },
+    "Marquis de Condorcet": {
+      "name": "Marquis de Condorcet",
+      "researcherId": "person-marquis-de-condorcet",
+      "wikipedia": {
+        "title": "Marquis de Condorcet",
+        "url": "https://en.wikipedia.org/wiki/Marquis_de_Condorcet",
+        "description": "French philosopher and mathematician (1743–1794)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 365
       }
     },
     "Marshall Rosenbluth": {
@@ -11438,6 +12110,20 @@
         "row": 47
       }
     },
+    "Olaf Helmer": {
+      "name": "Olaf Helmer",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Olaf Helmer",
+        "url": "https://en.wikipedia.org/wiki/Olaf_Helmer",
+        "description": "German-American logician and futurologist (1910–2011)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 370
+      }
+    },
     "Olaf Sporns": {
       "name": "Olaf Sporns",
       "researcherId": "person-olaf-sporns",
@@ -11606,6 +12292,20 @@
         "row": 34
       }
     },
+    "Philip Tetlock": {
+      "name": "Philip Tetlock",
+      "researcherId": "person-philip-tetlock",
+      "wikipedia": {
+        "title": "Philip E. Tetlock",
+        "url": "https://en.wikipedia.org/wiki/Philip_E._Tetlock",
+        "description": "Canadian-American political scientist (born 1954)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 375
+      }
+    },
     "Philip W. Anderson": {
       "name": "Philip W. Anderson",
       "researcherId": "person-philip-w-anderson",
@@ -11632,6 +12332,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 303
+      }
+    },
+    "Pierre Lévy": {
+      "name": "Pierre Lévy",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Pierre Lévy",
+        "url": "https://en.wikipedia.org/wiki/Pierre_L%C3%A9vy",
+        "description": "French philosopher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 355
       }
     },
     "Pierre-François Verhulst": {
@@ -11956,6 +12670,20 @@
         "row": 299
       }
     },
+    "Robin Hanson": {
+      "name": "Robin Hanson",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Robin Hanson",
+        "url": "https://en.wikipedia.org/wiki/Robin_Hanson",
+        "description": "American economist and author (born 1959)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 357
+      }
+    },
     "Roger Sperry": {
       "name": "Roger Sperry",
       "researcherId": null,
@@ -12066,6 +12794,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 204
+      }
+    },
+    "Scott Page": {
+      "name": "Scott Page",
+      "researcherId": "person-scott-page",
+      "wikipedia": {
+        "title": "Scott E. Page",
+        "url": "https://en.wikipedia.org/wiki/Scott_E._Page",
+        "description": "American social scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 366
       }
     },
     "Sergey Brin": {
@@ -12768,6 +13510,20 @@
         "row": 126
       }
     },
+    "William Morton Wheeler": {
+      "name": "William Morton Wheeler",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "William Morton Wheeler",
+        "url": "https://en.wikipedia.org/wiki/William_Morton_Wheeler",
+        "description": "U.S. entomologist, myrmecologist and Harvard professor  (1865–1937)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 371
+      }
+    },
     "William Riker": {
       "name": "William Riker",
       "researcherId": null,
@@ -12794,6 +13550,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 61
+      }
+    },
+    "Yochai Benkler": {
+      "name": "Yochai Benkler",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Yochai Benkler",
+        "url": "https://en.wikipedia.org/wiki/Yochai_Benkler",
+        "description": "Israeli-American technology law expert, political economist, and author"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 369
       }
     },
     "Yoshiki Kuramoto": {

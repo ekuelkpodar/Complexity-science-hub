@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 316,
+  "conceptsWithContent": 335,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -45,11 +45,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Kolmogorov_complexity"
     },
     {
+      "concept": "Ant Colonies",
+      "originalUrl": "https://en.wikipedia.org/wiki/Ant_Colonies",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ant_colony"
+    },
+    {
       "concept": "Autocatalytic Organization",
       "originalUrl": "https://en.wikipedia.org/wiki/Autocatalytic_Organization",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Autocatalytic_set"
+    },
+    {
+      "concept": "Bird Flocking",
+      "originalUrl": "https://en.wikipedia.org/wiki/Bird_Flocking",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Flocking"
     },
     {
       "concept": "Brain Dynamics",
@@ -353,6 +367,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Holon_(philosophy)"
     },
     {
+      "concept": "Human Collective Intelligence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Human_Collective_Intelligence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Collective_intelligence"
+    },
+    {
+      "concept": "Human-AI Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Human-AI_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Intelligence_amplification"
+    },
+    {
       "concept": "Individual Agents",
       "originalUrl": "https://en.wikipedia.org/wiki/Individual_Agents",
       "originalStatus": "missing",
@@ -400,6 +428,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Intervention_theory"
+    },
+    {
+      "concept": "Knowledge Graphs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Knowledge_Graphs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Knowledge_graph"
     },
     {
       "concept": "Language Evolution",
@@ -591,6 +626,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Power_law"
     },
     {
+      "concept": "Scientific Collaboration",
+      "originalUrl": "https://en.wikipedia.org/wiki/Scientific_Collaboration",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Scientific_collaboration_network"
+    },
+    {
       "concept": "Shannon Information",
       "originalUrl": "https://en.wikipedia.org/wiki/Shannon_Information",
       "originalStatus": "missing",
@@ -687,9 +729,16 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Distribution_of_wealth"
+    },
+    {
+      "concept": "Wisdom of Crowds",
+      "originalUrl": "https://en.wikipedia.org/wiki/Wisdom_of_Crowds",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "The Wisdom of Crowds",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 353,
+  "peopleWithLinks": 374,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -749,7 +798,7 @@
       "domain": "Collective Intelligence",
       "order": 10,
       "concepts": 27,
-      "withContent": 1
+      "withContent": 20
     },
     {
       "domain": "Urban Complexity",

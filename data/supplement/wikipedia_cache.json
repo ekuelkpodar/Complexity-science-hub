@@ -260,6 +260,16 @@
       "url": "https://en.wikipedia.org/wiki/Alex_Bavelas",
       "fetched": "2026-12-16"
     },
+    "Alex Pentland": {
+      "status": "ok",
+      "title": "Alex Pentland",
+      "pageId": 7451513,
+      "revisionId": 1381709790,
+      "description": "American academic and entrepreneur (born 1951)",
+      "extract": "Alex Paul \"Sandy\" Pentland (born 1951) is an American computer scientist, HAI Fellow at Stanford, Toshiba Professor at MIT, and serial entrepreneur.",
+      "url": "https://en.wikipedia.org/wiki/Alex_Pentland",
+      "fetched": "2026-12-16"
+    },
     "Alexander Bogdanov": {
       "status": "ok",
       "title": "Alexander Bogdanov",
@@ -390,6 +400,10 @@
       "url": "https://en.wikipedia.org/wiki/Anderson_Gray_McKendrick",
       "fetched": "2026-12-16"
     },
+    "Andrea Cavagna": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Andrew Huxley": {
       "status": "ok",
       "title": "Andrew Huxley",
@@ -418,6 +432,24 @@
       "description": "Soviet mathematician (1903–1987)",
       "extract": "Andrey Nikolaevich Kolmogorov (Russian: Андре́й Никола́евич Колмого́ров, IPA: [ɐnˈdrʲej nʲɪkɐˈlajɪvʲɪtɕ kəlmɐˈɡorəf] ⓘ, 25 April 1903 – 20 October 1987) was a Soviet mathematician who played a central role in the creation of modern probability theory. He also gave fundamental contributions to the mathematics of topology, intuitionistic logic, turbulence, classical mechanics, functional analysis, algorithmic information theory and computational complexity.",
       "url": "https://en.wikipedia.org/wiki/Andrey_Kolmogorov",
+      "fetched": "2026-12-16"
+    },
+    "Anita Williams Woolley": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Ant Colonies": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Ant colony": {
+      "status": "ok",
+      "title": "Ant colony",
+      "pageId": 1056536,
+      "revisionId": 1391051019,
+      "description": "Underground lair where ants live, eat, and tend eggs",
+      "extract": "An ant colony is a population of ants, typically from a single species, capable of maintaining their complete lifecycle. Ant colonies are eusocial, communal, and efficiently organized and are very much like those found in other social Hymenoptera, though the various groups of these developed sociality independently through convergent evolution. The typical colony consists of one or more egg-laying queens, numerous sterile females (workers, soldiers) and, seasonally, many winged sexual males and females. In order to establish new colonies, ants undertake flights that occur at species-characteristic times of the day. Swarms of the winged sexuals (known as alates) depart the nest in search of other nests. The males die shortly thereafter, along with most of the females. A small percentage of the females survive to initiate new nests.",
+      "url": "https://en.wikipedia.org/wiki/Ant_colony",
       "fetched": "2026-12-16"
     },
     "Ant colony optimization algorithms": {
@@ -636,6 +668,26 @@
       "url": "https://en.wikipedia.org/wiki/Bass_diffusion_model",
       "fetched": "2026-12-16"
     },
+    "Bee colony": {
+      "status": "redirect",
+      "title": "Beehive",
+      "pageId": 223508,
+      "revisionId": 1386261450,
+      "description": "Structure housing a honey bee colony",
+      "extract": "A beehive is an enclosed structure in which honey bees raise their young and produce honey as part of their seasonal cycle. Although the word beehive is used to describe the nest of any bee colony, scientific and professional literature distinguishes nest from hive. Nest is used to discuss colonies that house themselves in natural or artificial cavities or in structures that are hanging and exposed. The term hive is used to describe a man made structure created to house a honey bee colony. While species of Apis live in colonies, the western (Apis mellifera) and eastern honey bees (Apis cerana) are the main species kept in artificial beehives.\nThe hive's internal structure is a densely packed group of hexagonal prismatic cells made of beeswax, called a honeycomb. The bees use the cells to store food (honey and pollen) and to house the brood (eggs, larvae, and pupae).\nBeehives are used by humans for producing honey, ensuring pollination of crops, housing bees for apitherapy treatment, and mitigating the effects of colony collapse disorder. In North America, hives are commonly transported between farms so bees can pollinate various crops during their specific blooming periods.\nSeveral patents have been issued for beehive designs.",
+      "url": "https://en.wikipedia.org/wiki/Beehive",
+      "fetched": "2026-12-16"
+    },
+    "Beehive": {
+      "status": "ok",
+      "title": "Beehive",
+      "pageId": 223508,
+      "revisionId": 1386261450,
+      "description": "Structure housing a honey bee colony",
+      "extract": "A beehive is an enclosed structure in which honey bees raise their young and produce honey as part of their seasonal cycle. Although the word beehive is used to describe the nest of any bee colony, scientific and professional literature distinguishes nest from hive. Nest is used to discuss colonies that house themselves in natural or artificial cavities or in structures that are hanging and exposed. The term hive is used to describe a man made structure created to house a honey bee colony. While species of Apis live in colonies, the western (Apis mellifera) and eastern honey bees (Apis cerana) are the main species kept in artificial beehives.\nThe hive's internal structure is a densely packed group of hexagonal prismatic cells made of beeswax, called a honeycomb. The bees use the cells to store food (honey and pollen) and to house the brood (eggs, larvae, and pupae).\nBeehives are used by humans for producing honey, ensuring pollination of crops, housing bees for apitherapy treatment, and mitigating the effects of colony collapse disorder. In North America, hives are commonly transported between farms so bees can pollinate various crops during their specific blooming periods.\nSeveral patents have been issued for beehive designs.",
+      "url": "https://en.wikipedia.org/wiki/Beehive",
+      "fetched": "2026-12-16"
+    },
     "Belousov–Zhabotinsky reaction": {
       "status": "ok",
       "title": "Belousov–Zhabotinsky reaction",
@@ -664,6 +716,16 @@
       "description": "French-American mathematician (1924–2010)",
       "extract": "Benoit B. Mandelbrot (20 November 1924 – 14 October 2010) was a Polish-born French-American mathematician and polymath with broad interests in the practical sciences, especially regarding what he labeled as \"the art of roughness\" of physical phenomena and \"the uncontrolled element in life\". He referred to himself as a \"fractalist\" and is recognized for his contribution to the field of fractal geometry, which included coining the word \"fractal\", as well as developing a theory of \"roughness and self-similarity\" in nature.\nIn 1936, at the age of 11, Mandelbrot and his family emigrated from Warsaw, Poland, to France. After World War II ended, Mandelbrot studied mathematics, graduating from universities in Paris and in the United States and receiving a master's degree in aeronautics from the California Institute of Technology. He spent most of his career in both the United States and France, having dual French and American citizenship. In 1958, he began a 35-year career at IBM, where he became an IBM Fellow, and periodically took leaves of absence to teach at Harvard University. At Harvard, following the publication of his study of U.S. commodity markets in relation to cotton futures, he taught economics and applied sciences.\nBecause of his access to IBM's computers, Mandelbrot was one of the first to use computer graphics to create and display fractal geometric images, leading to his discovery of the Mandelbrot set in 1979–1980. He showed how visual complexity can be created from simple rules. He said that things typically considered to be \"rough\", a \"mess\", or \"chaotic\", such as clouds or shorelines, actually had a \"degree of order\". His math- and geometry-centered research included contributions to such fields as statistical physics, meteorology, hydrology, geomorphology, anatomy, taxonomy, neurology, linguistics, information technology, computer graphics, economics, geology, medicine, physical cosmology, engineering, chaos theory, econophysics, metallurgy, and the social sciences.\nToward the end of his career, he was the Sterling Professor of Mathematical Sciences at Yale University, where he was the oldest professor in Yale's history to receive tenure. Mandelbrot also held positions at the Pacific Northwest National Laboratory, Université Lille Nord de France, Institute for Advanced Study and Centre National de la Recherche Scientifique. During his career he received over 15 honorary doctorates, served on many science journals, and won numerous awards. His autobiography, The Fractalist: Memoir of a Scientific Maverick, was published posthumously in 2012.",
       "url": "https://en.wikipedia.org/wiki/Benoit_Mandelbrot",
+      "fetched": "2026-12-16"
+    },
+    "Bert Hölldobler": {
+      "status": "ok",
+      "title": "Bert Hölldobler",
+      "pageId": 99468,
+      "revisionId": 1385345988,
+      "description": "German biologist (born 1936)",
+      "extract": "Berthold Karl Hölldobler BVO (born 25 June 1936) is a German zoologist, sociobiologist and evolutionary biologist who studies evolution and social organization in ants. He is the author of several books, including The Ants, for which he and his co-author, E. O. Wilson, received the Pulitzer Prize for non-fiction writing in 1991.",
+      "url": "https://en.wikipedia.org/wiki/Bert_H%C3%B6lldobler",
       "fetched": "2026-12-16"
     },
     "Bert Wang-Chak Chan": {
@@ -738,6 +800,10 @@
       "description": "Graph divided into two independent sets",
       "extract": "In the mathematical field of graph theory, a bipartite graph (or bigraph) is a graph whose vertices can be divided into two disjoint and independent sets U and V, that is, every edge connects a vertex in U to one in V. Vertex sets U and V are usually called the parts of the graph. Equivalently, a bipartite graph is a graph that does not contain any odd-length cycles.\nThe two sets U and V may be thought of as a coloring of the graph with two colors: if one colors all nodes in U blue, and all nodes in V red, each edge has endpoints of differing colors, as is required in the graph coloring problem. In contrast, such a coloring is impossible in the case of a non-bipartite graph, such as a triangle: after one node is colored blue and another red, the third vertex of the triangle is connected to vertices of both colors, preventing it from being assigned either color.\nOne often writes G=(U,V,E) to denote a bipartite graph whose partition has the parts U and V, with E denoting the edges of the graph. If a bipartite graph is not connected, it may have more than one bipartition; in this case, the (U,V,E) notation is helpful in specifying one particular bipartition that may be of importance in an application. If |U|=|V|, that is, if the two subsets have equal cardinality, then G is called a balanced bipartite graph. If all vertices on the same side of the bipartition have the same degree, then G is called biregular.",
       "url": "https://en.wikipedia.org/wiki/Bipartite_graph",
+      "fetched": "2026-12-16"
+    },
+    "Bird Flocking": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Blake LeBaron": {
@@ -1174,6 +1240,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Christopher Chabris": {
+      "status": "ok",
+      "title": "Christopher Chabris",
+      "pageId": 37285702,
+      "revisionId": 1384987848,
+      "description": "American psychologist (born 1966)",
+      "extract": "Christopher F. Chabris (/ʃəˈbriː/) is an American research psychologist, currently Senior Investigator (Professor) at Geisinger Health System, visiting fellow at the Institute for Advanced Study in Toulouse, France, and associate professor of Psychology and co-director of the Neuroscience Program at Union College in Schenectady, New York (on leave 2016–2017). He is best known as the co-author (with Daniel Simons) of the popular science book The Invisible Gorilla, which presents the results of research into attention and other cognitive illusions.",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Chabris",
+      "fetched": "2026-12-16"
+    },
     "Christopher Freeman": {
       "status": "ok",
       "title": "Christopher Freeman",
@@ -1202,6 +1278,16 @@
       "description": "Greek computer scientist",
       "extract": "Christos Faloutsos (Greek: Χρήστος Φαλούτσος) is a Greek computer scientist and a professor at Carnegie Mellon University. He has received the Presidential Young Investigator Award by the National Science Foundation (1989), 22 best paper awards, and several teaching awards. He has served as a member of the executive committee of SIGKDD. He has published over 300 refereed articles, one monograph, and holds five patents. His research interests include data mining for streams and networks, fractals, indexing for multimedia and bio-informatics data bases, and performance.\nHe also received the ACM 2010 SIGKDD Innovation Award and he was also named a Fellow of the ACM in 2010.",
       "url": "https://en.wikipedia.org/wiki/Christos_Faloutsos",
+      "fetched": "2026-12-16"
+    },
+    "Citizen science": {
+      "status": "ok",
+      "title": "Citizen science",
+      "pageId": 2155752,
+      "revisionId": 1391322606,
+      "description": "Amateur scientific research",
+      "extract": "Citizen science is research conducted with the participation of the general public, amateur or nonprofessional researchers, or participants from the fields of science, social science, and many other disciplines. The exact definition of \"citizen science\" varies, with different individuals and organizations having their own specific interpretations of its scope. Citizen science is employed in a wide range of areas of study, including ecology, biology, conservation, health and medical research, astronomy, media and communications, and information science.\nThe applications and functions of citizen science in research projects are multifaceted. Citizen science can be used as a methodology in which public volunteers help in data collection and classification, thereby improving the scientific community's capacity. Citizen science observations can be used to uncover general trends in native habitats across broad spatial and temporal scales, extending data collection beyond the capacity of individual researchers. These observations can then be integrated with findings from designed experiments to provide a more complete understanding of natural variation and ecological processes. Citizen science can also involve more direct involvement from the public, with communities initiating projects researching environment and health hazards within their own communities. Participation in citizen science projects also educates the public about the scientific process and increases awareness about different topics. Some schools incorporate citizen science projects as part of their teaching curricula for this very purpose. More recently, libraries have also emerged as community hubs for citizen science.",
+      "url": "https://en.wikipedia.org/wiki/Citizen_science",
       "fetched": "2026-12-16"
     },
     "Civil Wars": {
@@ -1266,6 +1352,10 @@
       "description": "Measure of how connected and clustered a node is in its graph",
       "extract": "In graph theory, a clustering coefficient is a measure of the degree to which nodes in a graph tend to cluster together. Evidence suggests that in most real-world networks, and in particular social networks, nodes tend to create tightly knit groups characterised by a relatively high density of ties; this likelihood tends to be greater than the average probability of a tie randomly established between two nodes (Holland and Leinhardt, 1971; Watts and Strogatz, 1998).\nTwo versions of this measure exist: the global and the local. The global version was designed to give an overall indication of the clustering in the network, whereas the local gives an indication of the extent of \"clustering\" of a single node.",
       "url": "https://en.wikipedia.org/wiki/Clustering_coefficient",
+      "fetched": "2026-12-16"
+    },
+    "Co-authorship network": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Coalition": {
@@ -1386,6 +1476,10 @@
       "url": "https://en.wikipedia.org/wiki/Collective_intelligence",
       "fetched": "2026-12-16"
     },
+    "Collective intelligence factor": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Collective motion": {
       "status": "ok",
       "title": "Collective motion",
@@ -1394,6 +1488,16 @@
       "description": "Spontaneous ordered movement of independent agents",
       "extract": "Collective motion is defined as the spontaneous emergence of ordered movement in a system consisting of many self-propelled agents. It can be observed in everyday life, for example in flocks of birds, schools of fish, herds of animals and also in crowds and car traffic. It also appears at the microscopic level: in colonies of bacteria, motility assays and artificial self-propelled particles.. The scientific community is trying to understand the universality of this phenomenon. In particular it is intensively investigated in statistical physics and in the field of active matter. Experiments on animals, biological and synthesized self-propelled particles, simulations and theories are conducted in parallel to study these phenomena. One of the most famous models that describes such behavior is the Vicsek model introduced by Tamás Vicsek et al. in 1995.",
       "url": "https://en.wikipedia.org/wiki/Collective_motion",
+      "fetched": "2026-12-16"
+    },
+    "Commons-based peer production": {
+      "status": "ok",
+      "title": "Commons-based peer production",
+      "pageId": 1673404,
+      "revisionId": 1388210717,
+      "description": "Method of producing value",
+      "extract": "Commons-based peer production (CBPP) is a term coined by Harvard Law School professor Yochai Benkler. It describes a model of socio-economic production in which large numbers of people work cooperatively; usually over the Internet. Commons-based projects generally have less rigid hierarchical structures than those under more traditional business models.\nOne of the major characteristics of commons-based peer production is that participation is not necessarily driven by direct financial incentives. Often—but not always—commons-based projects are designed without a need for financial compensation for contributors. For example, sharing STL files for 3D-printable objects freely on the Internet enables anyone with a 3D printer to digitally replicate the object, potentially reducing costs for users who own a 3D printer.\nRelated concepts include co-production, crowdsourcing, and collaborative media production..",
+      "url": "https://en.wikipedia.org/wiki/Commons-based_peer_production",
       "fetched": "2026-12-16"
     },
     "Communication Networks": {
@@ -1626,6 +1730,16 @@
       "url": "https://en.wikipedia.org/wiki/Computer_simulation",
       "fetched": "2026-12-16"
     },
+    "Condorcet's jury theorem": {
+      "status": "ok",
+      "title": "Condorcet's jury theorem",
+      "pageId": 2707511,
+      "revisionId": 1365511324,
+      "description": "Statistical theorem",
+      "extract": "Condorcet's jury theorem is a statistical theorem about the probability of a given group of individuals arriving at a correct decision. The theorem was first expressed by the Marquis de Condorcet in his 1785 work Essay on the Application of Analysis to the Probability of Majority Decisions.\nThe assumptions of the theorem are that a group wishes to reach a decision by majority vote. One of the two outcomes of the vote is correct, and each voter has an independent probability p of voting for the correct decision. The theorem asks how many voters we should include in the group. The result depends on whether p is greater than or less than 1/2:\nSince Condorcet, many other researchers have proved various other jury theorems, relaxing some or all of Condorcet's assumptions.",
+      "url": "https://en.wikipedia.org/wiki/Condorcet's_jury_theorem",
+      "fetched": "2026-12-16"
+    },
     "Configuration model": {
       "status": "ok",
       "title": "Configuration model",
@@ -1824,6 +1938,16 @@
       "url": "https://en.wikipedia.org/wiki/Crowd",
       "fetched": "2026-12-16"
     },
+    "Crowdsourcing": {
+      "status": "ok",
+      "title": "Crowdsourcing",
+      "pageId": 5292585,
+      "revisionId": 1391878820,
+      "description": "Sourcing services or funds from a group",
+      "extract": "Crowdsourcing involves a large group of dispersed participants contributing or producing goods or services—including ideas, votes, micro-tasks, and finances—for payment or as volunteers. Contemporary crowdsourcing often involves digital platforms to attract and divide work between participants to achieve a cumulative result. Crowdsourcing is not limited to online activity, however, and there are various historical examples of crowdsourcing. The word crowdsourcing is a portmanteau of \"crowd\" and \"outsourcing\". In contrast to outsourcing, crowdsourcing usually involves less specific and more public groups of participants.\nAdvantages of using crowdsourcing include lowered costs, expandable knowledge bases, improved speed, improved quality, increased flexibility, and/or increased scalability of the work, as well as promoting diversity. Crowdsourcing methods include competitions, virtual labor markets, open online collaboration and data donation. Crowdsourcing is also used by nonprofit organizations to develop common goods, such as Wikipedia. More recently, podcasting communities have leveraged crowdsourcing to try to solve cold cases and find missing persons.",
+      "url": "https://en.wikipedia.org/wiki/Crowdsourcing",
+      "fetched": "2026-12-16"
+    },
     "Cultural Evolution": {
       "status": "redirect",
       "title": "Cultural evolution",
@@ -1988,6 +2112,16 @@
       "url": "https://en.wikipedia.org/wiki/David_Sloan_Wilson",
       "fetched": "2026-12-16"
     },
+    "Deborah M. Gordon": {
+      "status": "ok",
+      "title": "Deborah M. Gordon",
+      "pageId": 4806911,
+      "revisionId": 1371986120,
+      "description": "American biologist",
+      "extract": "Deborah M. Gordon (born December 30, 1955) is an American biologist best known for her impactful research in the behavioral ecology of ants and her studies on the operations of ant colonies without a central control. In addition to overseeing The Gordon Lab, she is currently a Professor of Biology at Stanford University.",
+      "url": "https://en.wikipedia.org/wiki/Deborah_M._Gordon",
+      "fetched": "2026-12-16"
+    },
     "Degeneracy (biology)": {
       "status": "ok",
       "title": "Degeneracy (biology)",
@@ -2016,6 +2150,16 @@
       "description": "Concept in network science",
       "extract": "In the study of graphs and networks, the degree of a node in a network is the number of connections it has to other nodes and the degree distribution is the probability distribution of these degrees over the whole network.",
       "url": "https://en.wikipedia.org/wiki/Degree_distribution",
+      "fetched": "2026-12-16"
+    },
+    "Delphi method": {
+      "status": "ok",
+      "title": "Delphi method",
+      "pageId": 337523,
+      "revisionId": 1391417566,
+      "description": "Interactive forecasting method",
+      "extract": "The Delphi method, or Delphi technique (/ˈdɛlfaɪ/ DEL-fy; also known as Estimate–Talk–Estimate, or ETE), is a structured communication technique, or method, originally developed as a systematic, interactive forecasting method that relies on a panel of experts. Delphi has been widely used for business forecasting and has certain advantages over another structured forecasting approach, prediction markets.\nDelphi can also be used to help reach expert consensus and develop professional guidelines. It is used for such purposes in many health-related fields, including clinical medicine, public health, and research.\nDelphi is based on the principle that forecasts (or decisions) from a structured group of individuals are more accurate than those from unstructured groups. In classic applications, experts answer questionnaires in two or more discrete rounds. However, modern Real-Time Delphi formats often utilize a continuous, roundless interaction. After each round, a facilitator, or change agent, provides an anonymised summary of the experts' forecasts from the previous round as well as the reasons they provided for their judgments. Thus, experts are encouraged to revise their earlier answers in light of the replies of other members of their panel. It is believed that during this process the range of the answers will decrease and the group will converge towards the \"correct\" answer. Finally, the process is stopped after a predefined stopping criterion (e.g., number of rounds, achievement of consensus, stability of results), while traditional stopping criteria aimed for statistical convergence (e.g., mean or median scores), contemporary methodology prioritizes mapping the landscape of expert opinion, exploring qualitative reasoning, and identifying valid minority views rather than forcing an artificial consensus.\nIn a Delphi consensus and in research, reaching consensus does not necessarily show that the correct answer has been found but only that agreement has been reached among the experts. The method has been critiqued for emphasizing consensus in ways that may limit participant discussion and explanations. Alternative methods, such as focus groups, prioritize discussion and elaboration. In face-to-face discussions, there is always the disadvantage that strong personalities may influence or dictate the direction of the conversation. The Delphi method is often presented as a way to reduce individual control by collecting responses independently.\nSpecial attention has to be paid to the formulation of the Delphi theses and the definition and selection of the experts in order to avoid methodological weaknesses that severely threaten the validity and reliability of the results. For example, care must be taken to ensure that the panelists have the requisite subject-matter expertise and that the more domineering participants do not overwhelm weaker-willed participants—the former may be less inclined to change their minds, or the latter more motivated to fit in, and either case could inhibit reaching true consensus.",
+      "url": "https://en.wikipedia.org/wiki/Delphi_method",
       "fetched": "2026-12-16"
     },
     "Derek J. de Solla Price": {
@@ -2200,6 +2344,10 @@
       "url": "https://en.wikipedia.org/wiki/Distributed_computing",
       "fetched": "2026-12-16"
     },
+    "Distributed decision-making": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Distribution of wealth": {
       "status": "ok",
       "title": "Distribution of wealth",
@@ -2208,6 +2356,10 @@
       "description": "Spread of wealth in a society",
       "extract": "The distribution of wealth is a comparison of the wealth of various members or groups in a society. It shows one aspect of economic inequality or economic heterogeneity.\nThe distribution of wealth differs from the income distribution in that it looks at the economic distribution of ownership of the assets in a society, rather than the current income of members of that society. According to the International Association for Research in Income and Wealth, \"the world distribution of wealth is much more unequal than that of income.\"\nFor rankings regarding wealth, see List of sovereign states by wealth inequality or list of countries by wealth per adult.",
       "url": "https://en.wikipedia.org/wiki/Distribution_of_wealth",
+      "fetched": "2026-12-16"
+    },
+    "Diversity prediction theorem": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Donald O. Hebb": {
@@ -2238,6 +2390,16 @@
       "description": "Social psychologist (1915–2008)",
       "extract": "Dorwin Philip Cartwright (March 3, 1915 – July 18, 2008) was an American social psychologist, and considered one of the founders of the field of group dynamics. Cartwright's research and writing topics included the mathematical foundations of group dynamics, the sources of social power, the nature of group structure and the causes of risk taking in groups. He was a professor of psychology at the University of Michigan for 31 years.",
       "url": "https://en.wikipedia.org/wiki/Dorwin_Cartwright",
+      "fetched": "2026-12-16"
+    },
+    "Douglas Engelbart": {
+      "status": "ok",
+      "title": "Douglas Engelbart",
+      "pageId": 8081,
+      "revisionId": 1391279135,
+      "description": "American engineer and inventor (1925–2013)",
+      "extract": "Douglas Carl Engelbart (January 30, 1925 – July 2, 2013) was an American engineer, inventor, and a pioneer in many aspects of computer science. He is best known for his work on founding the field of human–computer interaction, particularly while at his Augmentation Research Center Lab in SRI International, which resulted in creation of the computer mouse, and the development of hypertext, networked computers, and precursors to graphical user interfaces. These were demonstrated at The Mother of All Demos in 1968. Engelbart's law, the observation that the intrinsic rate of human performance is exponential, is named after him.\nThe \"oN-Line System\" (NLS) developed by the Augmentation Research Center under Engelbart's guidance with funding mostly from the Advanced Research Projects Agency (ARPA), later renamed Defense Advanced Research Projects Agency (DARPA), demonstrated many technologies, most of which are now in widespread use; it included the computer mouse, bitmapped screens, word processing, and hypertext; all of which were displayed at \"The Mother of All Demos\" in 1968. The lab was transferred from SRI to Tymshare in the late 1970s, which was acquired by McDonnell Douglas in 1984, and NLS was renamed Augment (now the Doug Engelbart Institute). At both Tymshare and McDonnell Douglas, Engelbart was limited by a lack of interest in his ideas and funding to pursue them and retired in 1986.\nIn 1988, Engelbart and his daughter Christina launched the Bootstrap Institute – later known as The Doug Engelbart Institute – to promote his vision, especially at Stanford University; this effort did result in some DARPA funding to modernize the user interface of Augment.\nEngelbart won the 1997 ACM Turing Award. In December 2000, United States President Bill Clinton awarded Engelbart the National Medal of Technology, the U.S.'s highest technology award. In December 2008, he was honored by SRI at the 40th anniversary of the \"Mother of All Demos\".",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Engelbart",
       "fetched": "2026-12-16"
     },
     "Douglas Gale": {
@@ -2302,6 +2464,16 @@
       "description": "Branch of mathematical biology",
       "extract": "The dynamical systems approach to neuroscience is a branch of mathematical biology that utilizes nonlinear dynamics to understand and model the nervous system and its functions. In a dynamical system, all possible states are expressed by a phase space. Such systems can experience bifurcation (a qualitative change in behavior) as a function of its bifurcation parameters and often exhibit chaos. Dynamical neuroscience describes the non-linear dynamics at many levels of the brain from single neural cells to cognitive processes, sleep states and the behavior of neurons in large-scale neuronal simulation.\nNeurons have been modeled as nonlinear systems for decades, but dynamical systems are not constrained to neurons. Dynamical systems can emerge in other ways in the nervous system. Chemical species models, like the Gray–Scott model, can exhibit rich, chaotic dynamics. Intraneural communication is affected by dynamic interactions between extracellular fluid pathways. Information theory draws on thermodynamics in the development of infodynamics that can involve nonlinear systems, especially with regards to the brain.",
       "url": "https://en.wikipedia.org/wiki/Dynamical_neuroscience",
+      "fetched": "2026-12-16"
+    },
+    "E. O. Wilson": {
+      "status": "ok",
+      "title": "E. O. Wilson",
+      "pageId": 10313,
+      "revisionId": 1390814660,
+      "description": "American biologist, naturalist, and writer (1929–2021)",
+      "extract": "Edward Osborne Wilson (June 10, 1929 – December 26, 2021) was an American biologist, naturalist, ecologist, and entomologist who developed the field of sociobiology.\nBorn in Alabama, Wilson found an early interest in nature and frequented the outdoors. At age seven, he was partially blinded in a fishing accident; due to his reduced sight, Wilson resolved to study entomology. After graduating from the University of Alabama, he earned his doctorate at Harvard University, where he distinguished himself in multiple fields. In 1956, he co-authored a paper defining the theory of character displacement. In 1967, he developed the theory of island biogeography with Robert MacArthur.\nWilson was the Pellegrino University Research Professor Emeritus in Entomology for the Department of Organismic and Evolutionary Biology at Harvard University, a lecturer at Duke University, and a fellow of the Committee for Skeptical Inquiry. The Royal Swedish Academy awarded Wilson the Crafoord Prize. He was a humanist laureate of the International Academy of Humanism. He was a two-time winner of the Pulitzer Prize for General Nonfiction (for On Human Nature in 1979, and The Ants in 1991) and a New York Times bestselling author for The Social Conquest of Earth, Letters to a Young Scientist, and The Meaning of Human Existence.\nWilson's work received both praise and criticism during his lifetime. His 1975 book Sociobiology: The New Synthesis was a particular flashpoint for controversy, and drew criticism from the Sociobiology Study Group. Wilson's interpretation of the theory of evolution resulted in a widely reported dispute with Richard Dawkins about multilevel selection theory. Examinations of his letters after his death revealed that he had supported the psychologist J. Philippe Rushton, whose work on race and intelligence is widely regarded by the scientific community as deeply flawed and racist.",
+      "url": "https://en.wikipedia.org/wiki/E._O._Wilson",
       "fetched": "2026-12-16"
     },
     "Eberhard Hopf": {
@@ -2634,6 +2806,16 @@
       "url": "https://en.wikipedia.org/wiki/Ernst_Haeckel",
       "fetched": "2026-12-16"
     },
+    "Eshel Ben-Jacob": {
+      "status": "ok",
+      "title": "Eshel Ben-Jacob",
+      "pageId": 33064706,
+      "revisionId": 1372209683,
+      "description": "Israeli physicist (1952–2015)",
+      "extract": "Eshel Ben-Jacob (full name Eshel Refael Ben-Jacob Breslav; Hebrew: אשל רפאל בן-יעקב; 13 April 1952 – 5 June 2015), was a theoretical and experimental physicist at Tel Aviv University, holder of the Maguy-Glass Chair in Physics of Complex Systems, and Fellow of the Center for Theoretical Biological Physics (CTBP) at Rice University. During the 1980s he became a leader in the theory of self-organization and pattern formation in open systems, later extending this work to adaptive complex systems and biocomplexity. In the late 1980s, he turned to study of bacterial self-organization, He developed new pattern forming bacteria species, becoming a pioneer in the study of bacterial intelligence and social behaviors of bacteria.",
+      "url": "https://en.wikipedia.org/wiki/Eshel_Ben-Jacob",
+      "fetched": "2026-12-16"
+    },
     "Eugene Odum": {
       "status": "ok",
       "title": "Eugene Odum",
@@ -2890,6 +3072,26 @@
       "url": "https://en.wikipedia.org/wiki/Fitness_landscape",
       "fetched": "2026-12-16"
     },
+    "Flock (birds)": {
+      "status": "ok",
+      "title": "Flock (birds)",
+      "pageId": 8809081,
+      "revisionId": 1384610043,
+      "description": "Group of individual birds travelling together",
+      "extract": "A flock is a gathering of individual birds to forage or travel collectively. Avian flocks are typically associated with migration. Flocking also offers foraging benefits and protection from predators, although flocking can have costs for individual members.\nFlocks are often defined as groups consisting of individuals from the same species. However, mixed flocks consisting of two or more species are also common. Avian species that tend to flock together are typically similar in taxonomy and share morphological characteristics such as size and shape. Mixed flocks offer increased protection against predators, which is particularly important in closed habitats such as forests where early warning calls play a vital role in early recognition of danger. The result is the formation of many mixed-species feeding flocks.",
+      "url": "https://en.wikipedia.org/wiki/Flock_(birds)",
+      "fetched": "2026-12-16"
+    },
+    "Flocking": {
+      "status": "ok",
+      "title": "Flocking",
+      "pageId": 90021,
+      "revisionId": 1388291659,
+      "description": "Swarming behaviour of birds when flying or foraging",
+      "extract": "Flocking is the behavior exhibited when a group of birds, called a flock, are foraging or in flight. Sheep and goats also exhibit flocking behavior. Flocking by birds and mammals is similar to schooling in fish and these are often studied together.\nFlocking is generally believed to arise from the need for cover and protection from predators in animal behavior. This is an emergent behaviour governed by local rules that are followed by individuals and does not involve any central coordination.",
+      "url": "https://en.wikipedia.org/wiki/Flocking",
+      "fetched": "2026-12-16"
+    },
     "Floris Takens": {
       "status": "ok",
       "title": "Floris Takens",
@@ -2946,6 +3148,16 @@
       "description": "Mathematical technique in data science",
       "extract": "Fractal analysis is assessing fractal characteristics of data. It consists of several methods to assign a fractal dimension and other fractal characteristics to a dataset which may be a theoretical dataset, or a pattern or signal extracted from phenomena including topography, natural geometric objects, ecology and aquatic sciences, sound, market fluctuations, heart rates, frequency domain in electroencephalography signals, digital images, molecular motion, and data science. Fractal analysis is now widely used in all areas of science. An important limitation of fractal analysis is that arriving at an empirically determined fractal dimension does not necessarily prove that a pattern is fractal; rather, other essential characteristics have to be considered. Fractal analysis is valuable in expanding our knowledge of the structure and function of various systems, and as a potential tool to mathematically assess novel areas of study. Fractal calculus was formulated which is a generalization of ordinary calculus.",
       "url": "https://en.wikipedia.org/wiki/Fractal_analysis",
+      "fetched": "2026-12-16"
+    },
+    "Francis Galton": {
+      "status": "ok",
+      "title": "Francis Galton",
+      "pageId": 49072,
+      "revisionId": 1391913928,
+      "description": "British eugenicist, polymath, and behavioural geneticist (1822–1911)",
+      "extract": "Sir Francis Galton (/ˈɡɔːltən/; 16 February 1822 – 17 January 1911) was an English polymath active as a statistician, anthropologist, psychologist, meteorologist, explorer, and geographer who was the originator of eugenics during the Victorian era, contributing extensively to the foundations of behavioural genetics.\nGalton produced over 340 papers and books. He also developed the statistical concept of correlation and widely promoted regression toward the mean. He was the first to apply statistical methods to the study of human differences and inheritance of intelligence, and introduced the use of questionnaires and surveys for collecting data on human communities, which he needed for genealogical and biographical works and for his anthropometric studies. He popularised the phrase \"nature versus nurture\". His book Hereditary Genius (1869) was the first social scientific attempt to study genius and greatness.\nAs an investigator of the human mind, he founded psychometrics and differential psychology, as well as the lexical hypothesis of personality. He devised a method for classifying fingerprints that proved useful in forensic science. He also conducted research on the power of prayer, concluding it had none due to its null effects on the longevity of those prayed for. His quest for the scientific principles of diverse phenomena extended even to the optimal method for making tea. As the initiator of scientific meteorology, he devised the first weather map, proposed a theory of anticyclones, and was the first to establish a complete record of short-term climatic phenomena on a European scale. He also invented the Galton whistle for testing differential hearing ability. Galton was knighted in 1909 for his contributions to science. He was Charles Darwin's half-cousin.\nHe has received significant criticism for being a proponent of social Darwinism, eugenics, and biological racism; indeed he was a pioneer of eugenics, coining the term itself in 1883. Galton is credited with popularizing the phrase \"nature versus nurture\" to frame the academic discussion regarding the relative influence of heredity and environment on human ability and social advancement.",
+      "url": "https://en.wikipedia.org/wiki/Francis_Galton",
       "fetched": "2026-12-16"
     },
     "Frank Bass": {
@@ -3260,6 +3472,16 @@
       "description": "Italian neuroscientist, psychiatrist, and professor (born 1960)",
       "extract": "Giulio Tononi (Italian: [ˈdʒuːljo toˈnoːni]) is a neuroscientist and psychiatrist who holds the David P. White Chair in Sleep Medicine, as well as a Distinguished Chair in Consciousness Science, at the University of Wisconsin-Madison. He is best known for his Integrated Information Theory (IIT), a mathematical theory of consciousness, which he proposed in 2004.",
       "url": "https://en.wikipedia.org/wiki/Giulio_Tononi",
+      "fetched": "2026-12-16"
+    },
+    "Global brain": {
+      "status": "ok",
+      "title": "Global brain",
+      "pageId": 13305402,
+      "revisionId": 1388308569,
+      "description": "Futuristic concept of a global interconnected network",
+      "extract": "The global brain is a neuroscience-inspired and futurological vision of the planetary information and communications technology network that interconnects all humans and their technological artifacts. As this network stores ever more information, takes over ever more functions of coordination and communication from traditional organizations, and becomes increasingly intelligent, it increasingly plays the role of a brain for the planet Earth. In the philosophy of mind, global brain finds an analog in Averroes's theory of the unity of the intellect.",
+      "url": "https://en.wikipedia.org/wiki/Global_brain",
       "fetched": "2026-12-16"
     },
     "Global governance": {
@@ -3684,6 +3906,16 @@
       "url": "https://en.wikipedia.org/wiki/Holon_(philosophy)",
       "fetched": "2026-12-16"
     },
+    "Honey bee": {
+      "status": "ok",
+      "title": "Honey bee",
+      "pageId": 58261,
+      "revisionId": 1391213710,
+      "description": "Colonial flying insect",
+      "extract": "A honey bee (also spelled honeybee) is a eusocial flying insect from the genus Apis of the largest bee family, Apidae. Honey bees are known for their creation of perennial nests within cavities (i.e. beehives) containing hexagonal cells made of secreted wax, their large colony sizes, and their routine regurgitation of digested carbohydrates as surplus food storage in the form of honey, the lattermost of which distinguishes their hives as a prized foraging target of many mellivorous animals including honey badgers, bears and human hunter-gatherers.\nAlthough honey bees represent only a small fraction of the roughly 20,000 known species of bees, they are the bee clade most familiar to humans and are also the most valuable beneficial insects to agriculture and horticulture. The best-known honey bee species is the western honey bee (Apis mellifera), which was domesticated and farmed (i.e. beekeeping) for honey production and crop pollination. The only other domesticated species is the eastern honey bee (Apis cerana), which are raised in South, Southeast and East Asia.\nOnly members of the genus Apis are true honey bees, but some other bee species also produce and store honey and have been kept by humans for that purpose, including the stingless bees belonging to the genus Melipona and the Indian stingless or dammar bee Tetragonula iridipennis. In addition to harvesting honey, modern humans also use beeswax in making candles, soap, lip balms and various cosmetics, as a lubricant and in mould-making using the lost wax process. Other honey bee secretions such as royal jelly and bee venom are used pharmaceutically, especially in alternative medicine.",
+      "url": "https://en.wikipedia.org/wiki/Honey_bee",
+      "fetched": "2026-12-16"
+    },
     "Hopf bifurcation": {
       "status": "ok",
       "title": "Hopf bifurcation",
@@ -3724,12 +3956,54 @@
       "url": "https://en.wikipedia.org/wiki/Howard_T._Odum",
       "fetched": "2026-12-16"
     },
+    "Human Collective Intelligence": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Human mobility": {
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Human-AI Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Human-based computation": {
+      "status": "ok",
+      "title": "Human-based computation",
+      "pageId": 4253446,
+      "revisionId": 1391056359,
+      "description": "Computer science technique",
+      "extract": "Human-based computation (HBC), human-assisted computation, ubiquitous human computing or distributed thinking (by analogy to distributed computing) is a computer science technique in which a machine performs its function by outsourcing certain steps to humans, usually as microwork. This approach uses differences in abilities and alternative costs between humans and computer agents to achieve symbiotic human–computer interaction. For computationally difficult tasks such as image recognition, human-based computation plays a central role in training deep learning-based Artificial Intelligence systems. In this case, human-based computation has been referred to as human-aided artificial intelligence.\nIn traditional computation, a human employs a computer to solve a problem; a human provides a formalized problem description and an algorithm to a computer, and receives a solution to interpret. Human-based computation frequently reverses the roles; the computer asks a person or a large group of people to solve a problem, then collects, interprets, and integrates their solutions. This turns hybrid networks of humans and computers into \"large scale distributed computing networks\". where code is partially executed in human brains and on silicon based processors.",
+      "url": "https://en.wikipedia.org/wiki/Human-based_computation",
+      "fetched": "2026-12-16"
+    },
+    "Human–AI interaction": {
+      "status": "ok",
+      "title": "Human–AI interaction",
+      "pageId": 81558195,
+      "revisionId": 1389831142,
+      "description": "Interactions with artificial intelligence",
+      "extract": "Human–AI interaction is a field of research and a sub-field of human–computer interaction, focusing on user experience and psychological factors. With the proliferation of artificial intelligence (AI), there has developed a subsection of HCI research dedicated to artificial intelligence and how people interact with and are impacted by it.",
+      "url": "https://en.wikipedia.org/wiki/Human%E2%80%93AI_interaction",
+      "fetched": "2026-12-16"
+    },
     "Hybrid Models": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Hybrid intelligence": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Hybrid intelligent system": {
+      "status": "ok",
+      "title": "Hybrid intelligent system",
+      "pageId": 2932246,
+      "revisionId": 1379432015,
+      "description": "Software system combining multiple techniques",
+      "extract": "Hybrid intelligent system denotes a software system which employs, in parallel, a combination of methods and techniques from artificial intelligence subfields, such as:\nFrom the cognitive science perspective, every natural intelligent system is hybrid because it performs mental operations on both the symbolic and subsymbolic levels. For the past few years, there has been an increasing discussion of the importance of A.I. Systems Integration. Based on notions that there have already been created simple and specific AI systems (such as systems for computer vision, speech synthesis, etc., or software that employs some of the models mentioned above) and now is the time for integration to create broad AI systems. Proponents of this approach are researchers such as Marvin Minsky, Ron Sun, Aaron Sloman, Angelo Dalli and Michael A. Arbib.\nAn example hybrid is a hierarchical control system in which the lowest, reactive layers are sub-symbolic. The higher layers, having relaxed time constraints, are capable of reasoning from an abstract world model and performing planning (even by hybrid wisdom).\nIntelligent systems usually rely on hybrid reasoning processes, which include induction, deduction, abduction and reasoning by analogy.",
+      "url": "https://en.wikipedia.org/wiki/Hybrid_intelligent_system",
       "fetched": "2026-12-16"
     },
     "Hybrid model": {
@@ -3954,6 +4228,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Innovation network": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Innovation system": {
       "status": "ok",
       "title": "Innovation system",
@@ -4002,6 +4280,16 @@
       "description": "Structure or mechanism of social order",
       "extract": "An institution is a humanly devised structure of rules and norms that shape and constrain social behavior. All definitions of institutions generally entail that there is a level of persistence and continuity. Laws, rules, social conventions and norms are all examples of institutions. Institutions vary in their level of formality and informality. Institutions embody a great deal of knowledge of how to do things in society and have been described as the social science equivalent of theories in the natural sciences.\nInstitutions are a principal object of study in social sciences such as political science, anthropology, economics, and sociology (the latter described by Émile Durkheim as the \"science of institutions, their genesis and their functioning\"). Primary or meta-institutions are institutions such as the family or money that are broad enough to encompass sets of related institutions. Institutions are also a central concern for law, the formal mechanism for political rule-making and enforcement. Historians study and document the founding, growth, decay and development of institutions as part of political, economic and cultural history.",
       "url": "https://en.wikipedia.org/wiki/Institution",
+      "fetched": "2026-12-16"
+    },
+    "Intelligence amplification": {
+      "status": "ok",
+      "title": "Intelligence amplification",
+      "pageId": 3948917,
+      "revisionId": 1386032538,
+      "description": "Use of information technology to augment human intelligence",
+      "extract": "Intelligence amplification (IA), also known as augmented intelligence or cognitive augmentation, refers to the use of information technology to enhance human cognitive capabilities, such as reasoning, learning, problem-solving, and decision-making, rather than replacing human intelligence with autonomous artificial systems. The idea was first proposed in the 1950s and 1960s by cybernetics and early computer pioneers.\nIA is sometimes contrasted with AI (artificial intelligence), that is, the project of building a human-like intelligence in the form of an autonomous technological system such as a computer or robot. AI has encountered many fundamental obstacles, practical as well as theoretical, which for IA seem moot, as it needs technology merely as an extra support for an autonomous intelligence that has already proven to function. Moreover, IA has a long history of success, since all forms of information technology, from the abacus to writing to the Internet, have been developed basically to extend the information processing capabilities of the human mind (see extended mind and distributed cognition).",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_amplification",
       "fetched": "2026-12-16"
     },
     "Interactome": {
@@ -4126,6 +4414,16 @@
       "description": "German economist",
       "extract": "Ivo Welch is a German-born economist and finance academic, the J. Fred Weston Professor of Finance at UCLA Anderson School of Management.\nHis research, widely cited, has focused on financial economics and informational cascades. In addition to more than 50 journal articles, his works include a Corporate Finance textbook, (latterly self-published) as well as items in the popular press.\nWelch is an National Bureau of Economic Research (NBER) Research Associate, and has been editor of the Critical Finance Review since inception. He is a two-time recipient of the Michael Brennan Award, and a Humboldt Foundation 2015 fellow. He was previously on the faculties of the Yale School of Management (Professor of Economics and Finance) and Brown University's economics department (Professor of Financial Economics).\nWelch completed his BA in computer science in 1985 at Columbia University, and both his MBA and PhD in finance at the University of Chicago.",
       "url": "https://en.wikipedia.org/wiki/Ivo_Welch",
+      "fetched": "2026-12-16"
+    },
+    "J. C. R. Licklider": {
+      "status": "ok",
+      "title": "J. C. R. Licklider",
+      "pageId": 254150,
+      "revisionId": 1389657563,
+      "description": "American psychologist and computer scientist (1915-1990)",
+      "extract": "Joseph Carl Robnett Licklider (/ˈlɪklaɪdər/; March 11, 1915 – June 26, 1990), known simply as J. C. R. or \"Lick\", was an American psychologist and computer scientist who is considered to be among the most prominent figures in computer science development and general computing history.\nHe is particularly remembered for being one of the first to foresee modern-style interactive computing and its application to all manner of activities; and also as an Internet pioneer with an early vision of a worldwide computer network long before it was built. He did much to initiate this by funding research that led to significant advances in computing technology, including today's canonical graphical user interface, and the ARPANET, which is the direct predecessor of the Internet.\nRobert Taylor, founder of Xerox PARC's Computer Science Laboratory and Digital Equipment Corporation's Systems Research Center, noted that \"most of the significant advances in computer technology—including the work that my group did at Xerox PARC—were simply extrapolations of Lick's vision. They were not really new visions of their own. So he was really the father of it all\".",
+      "url": "https://en.wikipedia.org/wiki/J._C._R._Licklider",
       "fetched": "2026-12-16"
     },
     "J. William Costerton": {
@@ -4302,6 +4600,16 @@
       "url": "https://en.wikipedia.org/wiki/James_Samuel_Coleman",
       "fetched": "2026-12-16"
     },
+    "James Surowiecki": {
+      "status": "ok",
+      "title": "James Surowiecki",
+      "pageId": 919375,
+      "revisionId": 1371919690,
+      "description": "American journalist (b. 1967)",
+      "extract": "James Michael Surowiecki (/ˌsʊəroʊˈwɪkiː/ SOOR-oh-WIK-ee; born April 30, 1967) is an American journalist. He was a staff writer at The New Yorker, where he wrote a regular column on business and finance called \"The Financial Page\".",
+      "url": "https://en.wikipedia.org/wiki/James_Surowiecki",
+      "fetched": "2026-12-16"
+    },
     "Jan Smuts": {
       "status": "ok",
       "title": "Jan Smuts",
@@ -4336,6 +4644,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Jean-Louis Deneubourg": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Jean-Philippe Bouchaud": {
       "status": "ok",
       "title": "Jean-Philippe Bouchaud",
@@ -4344,6 +4656,16 @@
       "description": "French physicist (born 1962)",
       "extract": "Jean-Philippe Bouchaud (born 1962) is a French physicist. He is co-founder and chairman of Capital Fund Management (CFM), adjunct professor at École Normale Supérieure and co-director of the CFM-Polytechnique Chair of Econophysics and Complex Systems at Ecole Polytechnique. He is a member of the French Academy of Sciences, and held the Bettencourt Innovation Chair at Collège de France in 2020. In 2026, he was elected to the American Philosophical Society.",
       "url": "https://en.wikipedia.org/wiki/Jean-Philippe_Bouchaud",
+      "fetched": "2026-12-16"
+    },
+    "Jeff Howe": {
+      "status": "ok",
+      "title": "Jeff Howe",
+      "pageId": 39003429,
+      "revisionId": 1388532353,
+      "description": "American politician",
+      "extract": "Jeff Howe (/haʊ/ HOW; born June 15, 1959) is an American politician and member of the Minnesota Senate. A member of the Republican Party of Minnesota, he represents District 13 in central Minnesota. He is a former member of the Minnesota House of Representatives, representing District 13A.",
+      "url": "https://en.wikipedia.org/wiki/Jeff_Howe",
       "fetched": "2026-12-16"
     },
     "Jessica Flack": {
@@ -4550,6 +4872,16 @@
       "url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Moser",
       "fetched": "2026-12-16"
     },
+    "Karl von Frisch": {
+      "status": "ok",
+      "title": "Karl von Frisch",
+      "pageId": 188103,
+      "revisionId": 1391546718,
+      "description": "German-Austrian ethologist (1886–1982)",
+      "extract": "Karl Ritter von Frisch (20 November 1886 – 12 June 1982) was a German-Austrian ethologist who received the Nobel Prize in Physiology or Medicine in 1973, along with Nikolaas Tinbergen and Konrad Lorenz.\nHis work centered on investigations of the sensory perceptions of the honey bee and he was one of the first to translate the meaning of the waggle dance. His theory, described in his 1927 book Aus dem Leben der Bienen/ (English: \"From the Life of Bees\", published in the UK and United States as The Dancing Bees), was disputed by other scientists and met with widespread skepticism at the time, only decades later being appreciated as both zoologically accurate and an important step in development of animal behavioral study, and the wider history of biology.",
+      "url": "https://en.wikipedia.org/wiki/Karl_von_Frisch",
+      "fetched": "2026-12-16"
+    },
     "Kenneth E. Boulding": {
       "status": "ok",
       "title": "Kenneth E. Boulding",
@@ -4614,6 +4946,10 @@
       "url": "https://en.wikipedia.org/wiki/Kleiber's_law",
       "fetched": "2026-12-16"
     },
+    "Knowledge Graphs": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Knowledge Networks": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -4626,6 +4962,26 @@
       "description": "Type of knowledge base",
       "extract": "In knowledge representation and reasoning, a knowledge graph is a knowledge base that uses a graph-structured data model or topology to represent and operate on data. Knowledge graphs are often used to store interlinked descriptions of entities – objects, events, situations or abstract concepts – while also encoding the free-form semantics or relationships underlying these entities.\nSince the development of the Semantic Web, knowledge graphs have often been associated with linked open data projects, focusing on the connections between concepts and entities. They are also historically associated with and used by search engines such as Google, Bing, and Yahoo; knowledge engines and question-answering services such as WolframAlpha, Apple's Siri, and Amazon Alexa; and social networks such as LinkedIn and Facebook.\nRecent developments in data science and machine learning, particularly in graph neural networks, representation learning, and machine learning, have broadened the scope of knowledge graphs beyond their traditional use in search engines and recommender systems. They are increasingly used in scientific research, with notable applications in fields such as genomics, proteomics, and systems biology.",
       "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+      "fetched": "2026-12-16"
+    },
+    "Knowledge-based system": {
+      "status": "ok",
+      "title": "Knowledge-based system",
+      "pageId": 1377612,
+      "revisionId": 1384962262,
+      "description": "Computer program that uses a knowledge base and reasoning to solve problems",
+      "extract": "A knowledge-based system (KBS) is a computer program that reasons and uses a knowledge base to solve complex problems. Knowledge-based systems were the focus of early artificial intelligence researchers in the 1980s. The term can refer to a broad range of systems. However, all knowledge-based systems have two defining components: an attempt to represent knowledge explicitly, called a knowledge base, and a reasoning system that allows them to derive new knowledge, known as an inference engine.",
+      "url": "https://en.wikipedia.org/wiki/Knowledge-based_system",
+      "fetched": "2026-12-16"
+    },
+    "Knowledge-based systems": {
+      "status": "redirect",
+      "title": "Knowledge-based system",
+      "pageId": 1377612,
+      "revisionId": 1384962262,
+      "description": "Computer program that uses a knowledge base and reasoning to solve problems",
+      "extract": "A knowledge-based system (KBS) is a computer program that reasons and uses a knowledge base to solve complex problems. Knowledge-based systems were the focus of early artificial intelligence researchers in the 1980s. The term can refer to a broad range of systems. However, all knowledge-based systems have two defining components: an attempt to represent knowledge explicitly, called a knowledge base, and a reasoning system that allows them to derive new knowledge, known as an inference engine.",
+      "url": "https://en.wikipedia.org/wiki/Knowledge-based_system",
       "fetched": "2026-12-16"
     },
     "Kolmogorov Complexity": {
@@ -5096,6 +5452,16 @@
       "url": "https://en.wikipedia.org/wiki/Luigi_Luca_Cavalli-Sforza",
       "fetched": "2026-12-16"
     },
+    "Luis von Ahn": {
+      "status": "ok",
+      "title": "Luis von Ahn",
+      "pageId": 5648968,
+      "revisionId": 1386575143,
+      "description": "Guatemalan-American entrepreneur and software developer",
+      "extract": "Luis von Ahn (Spanish: [ˈlwis fon ˈan]; born 19 August 1978) is a Guatemalan-American entrepreneur and software developer. He is the founder of the company reCAPTCHA, which was sold to Google in 2009, and the co-founder and CEO of Duolingo. For these projects and others, von Ahn is known as one of the pioneers of crowdsourcing.\nVon Ahn was a professor in the Computer Science Department at Carnegie Mellon University.",
+      "url": "https://en.wikipedia.org/wiki/Luis_von_Ahn",
+      "fetched": "2026-12-16"
+    },
     "Lyapunov Exponents": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -5118,6 +5484,10 @@
       "description": "American evolutionary biologist (1938–2011)",
       "extract": "Lynn Margulis (born Lynn Petra Alexander; March 5, 1938 – November 22, 2011) was an American evolutionary biologist, who was the primary modern proponent for the significance of symbiosis in evolution. In particular, Margulis transformed and fundamentally framed biologists' understanding of the evolution of the eukaryotes, organisms with nuclei in their cells. She proposed that they came into being by symbiotic mergers of bacteria. Margulis was the co-developer of the Gaia hypothesis with the British chemist James Lovelock, proposing that the Earth functions as a unified self-regulating system, and the principal defender and promulgator of the five kingdom classification of Robert Whittaker.\nThroughout her career, Margulis' work could arouse intense objections, and her formative paper, \"On the Origin of Mitosing Cells\", appeared in 1967 after being rejected by about fifteen journals. Still a junior faculty member at Boston University at the time, her theory that cell organelles such as mitochondria and chloroplasts were once independent bacteria was largely ignored for another decade, becoming widely accepted only after it was powerfully substantiated through genetic evidence. Margulis was elected a member of the US National Academy of Sciences in 1983. President Bill Clinton presented her the National Medal of Science in 1999. The Linnean Society of London awarded her the Darwin-Wallace Medal in 2008.\nMargulis was a strong critic of neo-Darwinism. Her position sparked lifelong debate with leading neo-Darwinian biologists, including Richard Dawkins, George C. Williams, and John Maynard Smith. Margulis' work on symbiosis and her endosymbiotic theory had important predecessors, going back to the mid-19th century – notably Andreas Franz Wilhelm Schimper, Konstantin Mereschkowski, Boris Kozo-Polyansky, and Ivan Wallin – and Margulis not only promoted greater recognition for their contributions, but personally oversaw the first English translation of Kozo-Polyansky's Symbiogenesis: A New Principle of Evolution, which appeared the year before her death. Many of her major works, particularly those intended for a general readership, were collaboratively written with her son Dorion Sagan.\nIn 2002, Discover magazine recognized Margulis as one of the 50 most important women in science.",
       "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
+      "fetched": "2026-12-16"
+    },
+    "M. Ross Quillian": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Mancur Olson": {
@@ -5232,6 +5602,16 @@
     },
     "Market dynamics": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Marquis de Condorcet": {
+      "status": "ok",
+      "title": "Marquis de Condorcet",
+      "pageId": 37749,
+      "revisionId": 1391437194,
+      "description": "French philosopher and mathematician (1743–1794)",
+      "extract": "Marie Jean Antoine Nicolas de Caritat, Marquis of Condorcet (/kɒndɔːrˈseɪ/; French: [maʁi ʒɑ̃ ɑ̃twan nikɔla də kaʁita maʁki də kɔ̃dɔʁsɛ]; 17 September 1743 – 29 March 1794), known as Nicolas de Condorcet, was a French philosopher, political economist, politician, and mathematician. His ideas, including support for free markets, public education, constitutional government, and equal rights for women and people of all races, and a welfare state have been said to embody the ideals of the Age of Enlightenment, of which he has been called the \"last witness\", and Enlightenment rationalism. As he was a critic of the constitution proposed by Marie-Jean Hérault de Séchelles in 1793, the Convention Nationale – and the Jacobin faction in particular – voted to have Condorcet arrested. He died in prison after a period of hiding from the French Revolutionary authorities.\nIn the AI research community, there is renewed interest in his work, as some assert that he was the first to mathematically model and predict a recursively self-improving technological singularity.",
+      "url": "https://en.wikipedia.org/wiki/Marquis_de_Condorcet",
       "fetched": "2026-12-16"
     },
     "Marshall Rosenbluth": {
@@ -5950,6 +6330,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Norman Dalkey": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Observability": {
       "status": "ok",
       "title": "Observability",
@@ -5958,6 +6342,16 @@
       "description": "In control theory, visible state of a system",
       "extract": "Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs. In control theory, the observability and controllability of a linear system are mathematical duals.\nThe concept of observability was introduced by the Hungarian-American engineer Rudolf E. Kálmán for linear dynamic systems. A dynamical system designed to estimate the state of a system from measurements of the outputs is called a state observer for that system, such as Kalman filters.",
       "url": "https://en.wikipedia.org/wiki/Observability",
+      "fetched": "2026-12-16"
+    },
+    "Olaf Helmer": {
+      "status": "ok",
+      "title": "Olaf Helmer",
+      "pageId": 22911700,
+      "revisionId": 1380582222,
+      "description": "German-American logician and futurologist (1910–2011)",
+      "extract": "Olaf Helmer (June 4, 1910 – April 14, 2011) was a German-American logician and futurologist. He was a researcher at the RAND Corporation from 1946 to 1968 and a co-founder of the Institute for the Future.",
+      "url": "https://en.wikipedia.org/wiki/Olaf_Helmer",
       "fetched": "2026-12-16"
     },
     "Olaf Sporns": {
@@ -6204,6 +6598,20 @@
       "url": "https://en.wikipedia.org/wiki/Peter_J._Richerson",
       "fetched": "2026-12-16"
     },
+    "Peter Russell": {
+      "status": "disambiguation",
+      "title": "Peter Russell",
+      "pageId": 10203786,
+      "revisionId": 1308163126,
+      "description": "Topics referred to by the same term",
+      "extract": "Peter Russell may refer to:",
+      "url": "https://en.wikipedia.org/wiki/Peter_Russell",
+      "fetched": "2026-12-16"
+    },
+    "Peter Russell (author)": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Peter Schuster": {
       "status": "disambiguation",
       "title": "Peter Schuster",
@@ -6258,6 +6666,16 @@
       "url": "https://en.wikipedia.org/wiki/Phase_transition",
       "fetched": "2026-12-16"
     },
+    "Philip E. Tetlock": {
+      "status": "ok",
+      "title": "Philip E. Tetlock",
+      "pageId": 19045340,
+      "revisionId": 1384121556,
+      "description": "Canadian-American political scientist (born 1954)",
+      "extract": "Philip Eyrikson Tetlock (born March 2, 1954) is a Canadian-American political psychologist and writer, and is currently the Annenberg University Professor at the University of Pennsylvania, where he is cross-appointed at the Wharton School and the School of Arts and Sciences. He was elected a Member of the American Philosophical Society in 2019.\nHe has written several non-fiction books at the intersection of psychology, political science and organizational behavior, including Superforecasting: The Art and Science of Prediction; Expert Political Judgment: How Good Is It? How Can We Know?; Unmaking the West: What-if Scenarios that Rewrite World History; and Counterfactual Thought Experiments in World Politics. Tetlock is also co-principal investigator of The Good Judgment Project, a multi-year study of the feasibility of improving the accuracy of probability judgments of high-stakes, real-world events.",
+      "url": "https://en.wikipedia.org/wiki/Philip_E._Tetlock",
+      "fetched": "2026-12-16"
+    },
     "Philip W. Anderson": {
       "status": "ok",
       "title": "Philip W. Anderson",
@@ -6286,6 +6704,16 @@
       "description": "Belgian mathematician",
       "extract": "Pierre François Verhulst (28 October 1804 – 15 February 1849) was a Belgian mathematician and a doctor in number theory from the University of Ghent in 1825. He is best known for the logistic growth model.",
       "url": "https://en.wikipedia.org/wiki/Pierre_Fran%C3%A7ois_Verhulst",
+      "fetched": "2026-12-16"
+    },
+    "Pierre Lévy": {
+      "status": "ok",
+      "title": "Pierre Lévy",
+      "pageId": 6632824,
+      "revisionId": 1379602931,
+      "description": "French philosopher",
+      "extract": "Pierre Lévy (French: [levi]; born 2 July 1956) is a Tunisian-born French philosopher, cultural theorist and media scholar who specializes in the understanding of the cultural and cognitive implications of digital technologies and the phenomenon of human collective intelligence.\nLévy introduced the collective intelligence concept in his 1994 book L'intelligence collective: Pour une anthropologie du cyberspace (Collective Intelligence: Mankind's Emerging World in Cyberspace). Lévy's 1995 book, Qu'est-ce que le virtuel? (translated as Becoming Virtual: Reality in the Digital Age) develops philosopher Gilles Deleuze's conception of \"the virtual\" as a dimension of reality that subsists with the actual but is irreducible to it. In 2001, he wrote the book Cyberculture.\nFrom 2002 to 2019, Lévy was a professor at the communication department of the University of Ottawa, where he held a Canada Research Chair in Collective Intelligence. Lévy is fellow of the Royal Society of Canada and received several awards and academic distinctions. Pierre Lévy is currently retired and works on developing the Information Economy MetaLanguage (IEML).",
+      "url": "https://en.wikipedia.org/wiki/Pierre_L%C3%A9vy",
       "fetched": "2026-12-16"
     },
     "Poincaré map": {
@@ -6390,6 +6818,26 @@
       "description": "Ability to influence the behaviour of others",
       "extract": "In political science, power is the ability to direct the actions and conduct of others. Political power is usually exercised through government offices with authority, over political societies which are often termed states. Power does not exclusively refer to the threat or use of force (coercion) by one actor against another, but may also be exerted through diffuse means (such as institutions).\nThe term authority is often used for power that is perceived as legitimate or socially approved by the social structure. Scholars have distinguished between soft power and hard power.",
       "url": "https://en.wikipedia.org/wiki/Power_(political_science)",
+      "fetched": "2026-12-16"
+    },
+    "Prediction Markets": {
+      "status": "redirect",
+      "title": "Prediction market",
+      "pageId": 294496,
+      "revisionId": 1390526310,
+      "description": "Platforms for betting on events",
+      "extract": "Prediction markets, also known as betting markets, information markets, decision markets, idea futures, or event derivatives, are open markets that enable the prediction of specific outcomes using financial incentives. They are exchange-traded markets established for trading bets in the outcome of various events. The most common form of a prediction market is a binary option market, which will expire at the price of 0 or 100%.\nPrediction markets can be thought of as belonging to the more general concept of crowdsourcing which is specially designed to aggregate beliefs on particular topics of interest, where the market price can indicate what the crowd thinks the probability of the event is. Traders with different beliefs trade on contracts whose payoffs are related to the unknown future outcome and the market prices of the contracts are considered as the aggregated belief.\nPrediction markets are considered gambling by many governments, and are banned in some locations. Some users and researchers have reported that prediction markets are similar to gambling and can cause addiction.",
+      "url": "https://en.wikipedia.org/wiki/Prediction_market",
+      "fetched": "2026-12-16"
+    },
+    "Prediction market": {
+      "status": "ok",
+      "title": "Prediction market",
+      "pageId": 294496,
+      "revisionId": 1390526310,
+      "description": "Platforms for betting on events",
+      "extract": "Prediction markets, also known as betting markets, information markets, decision markets, idea futures, or event derivatives, are open markets that enable the prediction of specific outcomes using financial incentives. They are exchange-traded markets established for trading bets in the outcome of various events. The most common form of a prediction market is a binary option market, which will expire at the price of 0 or 100%.\nPrediction markets can be thought of as belonging to the more general concept of crowdsourcing which is specially designed to aggregate beliefs on particular topics of interest, where the market price can indicate what the crowd thinks the probability of the event is. Traders with different beliefs trade on contracts whose payoffs are related to the unknown future outcome and the market prices of the contracts are considered as the aggregated belief.\nPrediction markets are considered gambling by many governments, and are banned in some locations. Some users and researchers have reported that prediction markets are similar to gambling and can cause addiction.",
+      "url": "https://en.wikipedia.org/wiki/Prediction_market",
       "fetched": "2026-12-16"
     },
     "Predictive Models": {
@@ -6822,6 +7270,16 @@
       "url": "https://en.wikipedia.org/wiki/Robin_Dunbar",
       "fetched": "2026-12-16"
     },
+    "Robin Hanson": {
+      "status": "ok",
+      "title": "Robin Hanson",
+      "pageId": 568310,
+      "revisionId": 1386182752,
+      "description": "American economist and author (born 1959)",
+      "extract": "Robin Dale Hanson (born August 28, 1959) is an American economist and author. He is an associate professor of economics at George Mason University and a former research associate at the Future of Humanity Institute of Oxford University. Hanson is known for his work on idea futures and markets, and he was involved in the creation of the Foresight Institute's Foresight Exchange and DARPA's FutureMAP project. He invented market scoring rules like LMSR (Logarithmic Market Scoring Rule) used by prediction markets such as Consensus Point (where Hanson was Chief Scientist), and has conducted research on signalling. He also proposed the Great Filter hypothesis.",
+      "url": "https://en.wikipedia.org/wiki/Robin_Hanson",
+      "fetched": "2026-12-16"
+    },
     "Roger Wolcott Sperry": {
       "status": "ok",
       "title": "Roger Wolcott Sperry",
@@ -6847,6 +7305,10 @@
       "fetched": "2026-12-16"
     },
     "Rosario N. Mantegna": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Ross Quillian": {
       "status": "missing",
       "fetched": "2026-12-16"
     },
@@ -6978,6 +7440,30 @@
       "url": "https://en.wikipedia.org/wiki/Schelling's_model_of_segregation",
       "fetched": "2026-12-16"
     },
+    "Scientific Collaboration": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Scientific collaboration network": {
+      "status": "ok",
+      "title": "Scientific collaboration network",
+      "pageId": 42854748,
+      "revisionId": 1371830830,
+      "description": null,
+      "extract": "A scientific collaboration network is a social network where nodes are scientists and links are co-authorships, as the latter is one of the most well documented forms of scientific collaboration. It is an undirected, scale-free network where the degree distribution follows a power law with an exponential cutoff – most authors are sparsely connected while a few authors are intensively connected. The network has an assortative nature – hubs tend to link to other hubs and low-degree nodes tend to link to low-degree nodes. Assortativity is not structural, meaning that it is not a consequence of the degree distribution, but it is generated by some process that governs the network’s evolution.",
+      "url": "https://en.wikipedia.org/wiki/Scientific_collaboration_network",
+      "fetched": "2026-12-16"
+    },
+    "Scott E. Page": {
+      "status": "ok",
+      "title": "Scott E. Page",
+      "pageId": 34938038,
+      "revisionId": 1389683043,
+      "description": "American social scientist",
+      "extract": "Scott E. Page is an American social scientist and John Seely Brown Distinguished University Professor of Complexity, Social Science, and Management at the University of Michigan, where he has been working since 2000. He has also been director of the Center for the Study of Complex Systems at Michigan (2009–2014) and an external faculty member at the Santa Fe Institute (2000–2005 and 2007–present).\nPage is known for his research on and modeling of diversity and complexity in the social sciences. His specific research interests include path dependence, culture, collective wisdom, adaptation, and computational models of social life. His book, The Difference: How the Power of Diversity Creates Better Groups, Firms, Schools, and Societies, was designated a Princeton Classic in 2025. Also, Page helped launch the interdisciplinary journal Collective Intelligence in 2021, which he now serves as chief editor.\nIn addition to teaching at Michigan, Page also instructs the Teaching Company educational video series \"Understanding Complexity\" and the online \"Model Thinking\" course created by Coursera. He is an advisor to CrowdSmart AI, an artificial intelligence company focused on providing assistance to business managers.",
+      "url": "https://en.wikipedia.org/wiki/Scott_E._Page",
+      "fetched": "2026-12-16"
+    },
     "Scott Kirkpatrick": {
       "status": "ok",
       "title": "Scott Kirkpatrick",
@@ -6986,6 +7472,16 @@
       "description": "Israeli computer scientist",
       "extract": "Scott Kirkpatrick (Hebrew: סקוט קירקפטריק) is a computer scientist, and professor in the School of Engineering and Computer Science at the Hebrew University, Jerusalem. He has over 75,000 citations in the fields of information appliances design, statistical physics, and distributed computing.\nHe initially worked at IBM's Thomas J. Watson Research Center with Daniel Gelatt and Mario Cecchi researching computer design optimization. They argued for \"simulated annealing\" via the Metropolis–Hastings algorithm, whereas one can obtain iterative improvement to a fast cooling process by \"defining appropriate temperatures and energies\". Their research was published in Science and was an inflection point in heuristic algorithms.",
       "url": "https://en.wikipedia.org/wiki/Scott_Kirkpatrick",
+      "fetched": "2026-12-16"
+    },
+    "Scott Page": {
+      "status": "ok",
+      "title": "Scott Page",
+      "pageId": 6650984,
+      "revisionId": 1387196516,
+      "description": "American musician",
+      "extract": "Scott Page is an American musician, technologist and entrepreneur known for his saxophone and rhythm guitar work with Pink Floyd, Supertramp and Toto.",
+      "url": "https://en.wikipedia.org/wiki/Scott_Page",
       "fetched": "2026-12-16"
     },
     "Security dilemma": {
@@ -7046,6 +7542,16 @@
       "description": "Whole of an object being mathematically similar to part of itself",
       "extract": "In mathematics, a self-similar object is exactly or approximately similar to a part of itself (i.e., the whole has the same shape as one or more of the parts). Many objects in the real world, such as coastlines, are statistically self-similar: parts of them show the same statistical properties at many scales. Self-similarity is a typical property of fractals. Scale invariance is an exact form of self-similarity where at any magnification there is a smaller piece of the object that is similar to the whole. For instance, a side of the Koch snowflake is both symmetrical and scale-invariant; it can be continually magnified 3x without changing shape.\nPeitgen et al. explain the concept as such:\nSince mathematically, a fractal may show self-similarity under arbitrary magnification, it is impossible to recreate this physically. Peitgen et al. suggest studying self-similarity using approximations:\nThis vocabulary was introduced by Benoit Mandelbrot in 1964.",
       "url": "https://en.wikipedia.org/wiki/Self-similarity",
+      "fetched": "2026-12-16"
+    },
+    "Semantic network": {
+      "status": "ok",
+      "title": "Semantic network",
+      "pageId": 29109,
+      "revisionId": 1390467826,
+      "description": "Knowledge base that represents semantic relations between concepts in a network",
+      "extract": "A semantic network, or frame network is a knowledge base that represents semantic relations between concepts in a network. This is often used as a form of knowledge representation. It is a directed or undirected graph consisting of vertices, which represent concepts, and edges, which represent semantic relations between concepts, mapping or connecting semantic fields. A semantic network may be instantiated as, for example, a graph database or a concept map. Typical standardized semantic networks are expressed as semantic triples.\nSemantic networks are used in natural language processing applications such as semantic parsing and word-sense disambiguation. Semantic networks can also be used as a method to analyze large texts and identify the main themes and topics (e.g., of social media posts), to reveal biases (e.g., in news coverage), or even to map an entire research field.",
+      "url": "https://en.wikipedia.org/wiki/Semantic_network",
       "fetched": "2026-12-16"
     },
     "Sergey Brin": {
@@ -7606,6 +8112,26 @@
       "url": "https://en.wikipedia.org/wiki/Sugarscape",
       "fetched": "2026-12-16"
     },
+    "Superforecaster": {
+      "status": "ok",
+      "title": "Superforecaster",
+      "pageId": 63147144,
+      "revisionId": 1391064611,
+      "description": "Forecasters whose results are more accurate than average",
+      "extract": "A superforecaster is a person who makes forecasts that can be shown by statistical means to have been consistently more accurate than the general public or experts. Superforecasters sometimes use modern analytical and statistical methodologies to augment estimates of base rates of events; research finds that such forecasters are typically more accurate than experts in the field who do not use analytical and statistical techniques, though this has been overstated in some sources. The term \"superforecaster\" is a trademark of Good Judgment Inc.",
+      "url": "https://en.wikipedia.org/wiki/Superforecaster",
+      "fetched": "2026-12-16"
+    },
+    "Superorganism": {
+      "status": "ok",
+      "title": "Superorganism",
+      "pageId": 227053,
+      "revisionId": 1390232947,
+      "description": "Group of synergistic organisms",
+      "extract": "A superorganism, or supraorganism, is a group of synergetically interacting organisms of the same species. A community of synergetically interacting organisms of different species is called a holobiont. The origin of superorganisms is widely regarded as a major evolutionary transition, along with the origin of multicellular organisms, and the parallels between their points of no return are stressed.",
+      "url": "https://en.wikipedia.org/wiki/Superorganism",
+      "fetched": "2026-12-16"
+    },
     "Supply Chains": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -7642,6 +8168,16 @@
       "description": "Collective behavior of decentralized, self-organized systems",
       "extract": "Swarm intelligence (SI) is the collective behavior of decentralized, self-organized systems, natural or artificial. The concept is employed in work on artificial intelligence. The expression was introduced by Jing Wang and Gerardo Beni in 1989, in the context of cellular robotic systems.\nSwarm intelligence systems consist typically of a population of simple agents or boids interacting locally with one another and with their environment. The inspiration often comes from nature, especially biological systems. The agents follow very simple rules, and although there is no centralized control structure dictating how individual agents should behave, local, and to a certain degree random, interactions between such agents lead to the emergence of \"intelligent\" global behavior, unknown to the individual agents. Examples of swarm intelligence in natural systems include ant colonies, bee colonies, bird flocking, hawks hunting, animal herding, bacterial growth, fish schooling and microbial intelligence.\nThe application of swarm principles to robots is called swarm robotics while swarm intelligence refers to the more general set of algorithms. Swarm prediction has been used in the context of forecasting problems. Similar approaches to those proposed for swarm robotics are considered for genetically modified organisms in synthetic collective intelligence.",
       "url": "https://en.wikipedia.org/wiki/Swarm_intelligence",
+      "fetched": "2026-12-16"
+    },
+    "Swarm behaviour": {
+      "status": "ok",
+      "title": "Swarm behaviour",
+      "pageId": 207874,
+      "revisionId": 1390661559,
+      "description": "Collective behaviour of entities that swarm",
+      "extract": "Swarm behaviour, or swarming, is a collective behaviour exhibited by entities, particularly animals, of similar size which aggregate together, perhaps milling about the same spot, moving en masse, or migrating in some direction. It is a highly interdisciplinary topic.\nAs a term, swarming is applied particularly to insects, but can also be applied to any other entity or animal that exhibits swarm behaviour. The term flocking or murmuration can refer specifically to swarm behaviour in birds, herding to refer to swarm behaviour in tetrapods, and shoaling or schooling to refer to swarm behaviour in fish. Phytoplankton also gather in huge swarms called blooms, although these organisms are algae and are not self-propelled the way most animals are. By extension, the term \"swarm\" is applied also to inanimate entities which exhibit parallel behaviours, as in a robot swarm, an earthquake swarm or a star swarm.\nFrom a more abstract point of view, swarm behaviour is the collective motion of a large number of self-propelled entities. From the perspective of the mathematical modeller, it is an emergent behaviour arising from simple rules that are followed by individuals and does not involve any central coordination. Swarm behaviour is also studied by active matter physicists as a phenomenon which is not in thermodynamic equilibrium, and as such requires the development of tools beyond those available from the statistical physics of systems in thermodynamic equilibrium. In this regard, swarming has been compared to the mathematics of superfluids, specifically in the context of starling flocks (murmuration).\nSwarm behaviour was first simulated on a computer in 1986 with the simulation program boids. This program simulates simple agents (boids) that are allowed to move according to a set of basic rules. The model was originally designed to mimic the flocking behaviour of birds, but it can be applied also to schooling fish and other swarming entities.",
+      "url": "https://en.wikipedia.org/wiki/Swarm_behaviour",
       "fetched": "2026-12-16"
     },
     "Swarm intelligence": {
@@ -7846,6 +8382,10 @@
       "description": "Network whose links change over time",
       "extract": "A temporal network, also known as a time-varying network, is a network whose links are active only at certain points in time. Each link carries information on when it is active, along with other possible characteristics such as a weight. Time-varying networks are of particular relevance to spreading processes, like the spread of information and disease, since each link is a contact opportunity and the time ordering of contacts is included.\nExamples include communication networks with short-lived links, such as phone calls or emails. Information and some computer viruses spread over such networks. Networks of physical proximity, encoding who encounters whom and when, can be represented as time-varying networks. Some diseases, such as airborne pathogens, spread through physical proximity. Real-world data on time resolved physical proximity networks has been used to improve epidemic modeling. Neural networks and brain networks can be represented as time-varying networks since the activation of neurons are time-correlated.\nTime-varying networks are characterized by intermittent activation at the scale of individual links. This is in contrast to various models of network evolution, which may include an overall time dependence at the scale of the network as a whole.",
       "url": "https://en.wikipedia.org/wiki/Temporal_network",
+      "fetched": "2026-12-16"
+    },
+    "Thomas D. Seeley": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Thomas Dietz": {
@@ -8372,6 +8912,16 @@
       "url": "https://en.wikipedia.org/wiki/William_H._Riker",
       "fetched": "2026-12-16"
     },
+    "William Morton Wheeler": {
+      "status": "ok",
+      "title": "William Morton Wheeler",
+      "pageId": 330863,
+      "revisionId": 1372012751,
+      "description": "U.S. entomologist, myrmecologist and Harvard professor  (1865–1937)",
+      "extract": "William Morton Wheeler (March 19, 1865 – April 19, 1937) was an American entomologist, myrmecologist and professor at Harvard University.",
+      "url": "https://en.wikipedia.org/wiki/William_Morton_Wheeler",
+      "fetched": "2026-12-16"
+    },
     "William Ogilvy Kermack": {
       "status": "ok",
       "title": "William Ogilvy Kermack",
@@ -8392,6 +8942,26 @@
       "url": "https://en.wikipedia.org/wiki/William_T._Powers",
       "fetched": "2026-12-16"
     },
+    "Wisdom of Crowds": {
+      "status": "redirect",
+      "title": "The Wisdom of Crowds",
+      "pageId": 1728337,
+      "revisionId": 1384241915,
+      "description": "2004 book by James Surowiecki",
+      "extract": "The Wisdom of Crowds: Why the Many Are Smarter Than the Few and How Collective Wisdom Shapes Business, Economies, Societies and Nations, published in 2004, is a book written by James Surowiecki about the aggregation of information in groups, resulting in decisions that, he argues, are often better than could have been made by any single member of the group. The book presents numerous case studies and anecdotes to illustrate its argument, and touches on several fields, primarily economics and psychology.\nThe opening anecdote relates Francis Galton's surprise that the crowd at a county fair accurately guessed the weight of an ox when the median of their individual guesses was taken (the median was closer to the ox's true butchered weight than the estimates of most crowd members).\nThe book relates to diverse collections of independently deciding individuals, rather than crowd psychology as traditionally understood. Its central thesis, that a diverse collection of independently deciding individuals is likely to make certain types of decisions and predictions better than individuals or even experts, draws many parallels with statistical sampling; however, there is little overt discussion of statistics in the book.\nIts title is an allusion to Charles Mackay's Extraordinary Popular Delusions and the Madness of Crowds, published in 1841.",
+      "url": "https://en.wikipedia.org/wiki/The_Wisdom_of_Crowds",
+      "fetched": "2026-12-16"
+    },
+    "Wisdom of the crowd": {
+      "status": "ok",
+      "title": "Wisdom of the crowd",
+      "pageId": 13233189,
+      "revisionId": 1381022795,
+      "description": "Collective perception of a group of people",
+      "extract": "\"Wisdom of the crowd\" or \"wisdom of the majority\" expresses the notion that the collective opinion of a diverse and independent group of individuals (rather than that of a single expert) yields the best judgement. This concept, while not new to the Information Age, has been pushed into the spotlight by social information sites such as Quora, Reddit, Stack Exchange, Wikipedia, Yahoo! Answers, and other web resources which rely on collective human knowledge. An explanation for this supposition is that the idiosyncratic noise associated with each individual judgment is replaced by an average of that noise taken over a large number of responses, tempering the effect of the noise.\nTrial by jury can be understood as at least partly relying on wisdom of the crowd, compared to bench trial which relies on one or a few experts. In politics, sometimes sortition is held as an example of what wisdom of the crowd would look like. Decision-making would happen by a diverse group instead of by a fairly homogenous political group or party. Research in cognitive science has sought to model the relationship between wisdom of the crowd effects and individual cognition.\nA large group's aggregated answers to questions involving quantity estimation, general world knowledge, and spatial reasoning have generally been found to be as good as, but often superior to, the answers given by any of the individuals within the group.\nJury theorems from social choice theory provide formal arguments for wisdom of the crowd given a variety of more or less plausible assumptions. Both the assumptions and the conclusions remain controversial, even though the theorems themselves are not. The oldest and simplest is Condorcet's jury theorem (1785).",
+      "url": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd",
+      "fetched": "2026-12-16"
+    },
     "World-systems theory": {
       "status": "ok",
       "title": "World-systems theory",
@@ -8400,6 +8970,16 @@
       "description": "Approach emphasizing the world-system as the primary unit of social analysis",
       "extract": "World-systems theory (also known as world-systems analysis or the world-systems perspective) is a multidisciplinary approach to world history and social change which emphasizes the world-system (and not nation states) as the primary (but not exclusive) unit of social analysis. World-systems theorists argue that their theory explains the rise and fall of states, income inequality, social unrest, and imperialism.\nThe \"world-system\" refers to the inter-regional and transnational division of labor, which divides the world into core countries, semi-periphery countries, and periphery countries. Core countries have higher-skill, capital-intensive industries, and the rest of the world has low-skill, labor-intensive industries and extraction of raw materials. This constantly reinforces the dominance of the core countries. This structure is unified by the division of labour. It is a world-economy rooted in a capitalist economy. For a time, certain countries have become the world hegemon; during the last few centuries, as the world-system has extended geographically and intensified economically, this status has passed from the Netherlands, to the United Kingdom and (most recently) to the United States.\nImmanuel Wallerstein is the main proponent of world systems theory. Components of the world-systems analysis are longue durée by Fernand Braudel, \"development of underdevelopment\" by Andre Gunder Frank, and the single-society assumption. Longue durée is the concept of the gradual change through the day-to-day activities by which social systems are continually reproduced. \"Development of underdevelopment\" describes the economic processes in the periphery as the opposite of the development in the core. Poorer countries are impoverished to enable a few countries to get richer. Lastly, the single-society assumption opposes the multiple-society assumption and includes looking at the world as a whole.",
       "url": "https://en.wikipedia.org/wiki/World-systems_theory",
+      "fetched": "2026-12-16"
+    },
+    "Yochai Benkler": {
+      "status": "ok",
+      "title": "Yochai Benkler",
+      "pageId": 2268970,
+      "revisionId": 1372014511,
+      "description": "Israeli-American technology law expert, political economist, and author",
+      "extract": "Yochai Benkler (/ˈjoʊxaɪ/ YO-khai; born 1964) is an Israeli-American author and the Berkman Professor of Entrepreneurial Legal Studies at Harvard Law School. He is also a faculty co-director of the Berkman Klein Center for Internet & Society at Harvard University. In academia he is best known for coining the term commons-based peer production and his widely cited 2006 book The Wealth of Networks.",
+      "url": "https://en.wikipedia.org/wiki/Yochai_Benkler",
       "fetched": "2026-12-16"
     },
     "Yoshiki Kuramoto": {
