@@ -2426,6 +2426,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Complex Contagion": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Complex Networks": {
       "status": "ok",
       "title": "Complex Networks",
@@ -4840,6 +4844,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Error and Attack Tolerance": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Error threshold (evolution)": {
       "status": "ok",
       "title": "Error threshold (evolution)",
@@ -5114,6 +5122,16 @@
       "description": "Concept in decision-making",
       "extract": "The exploration–exploitation dilemma, also known as the explore–exploit tradeoff, is a fundamental concept in decision-making that arises in many domains. It is depicted as the balancing act between two opposing strategies. Exploitation involves choosing the best option based on current knowledge of the system (which may be incomplete or misleading), while exploration involves trying out new options that may lead to better outcomes in the future at the expense of an exploitation opportunity. Finding the optimal balance between these two strategies is a crucial challenge in many decision-making problems whose goal is to maximize long-term benefits.",
       "url": "https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma",
+      "fetched": "2026-12-16"
+    },
+    "Explosive percolation": {
+      "status": "ok",
+      "title": "Explosive percolation",
+      "pageId": 84556441,
+      "revisionId": 1389977895,
+      "description": null,
+      "extract": "Explosive percolation refers to the emergence of large-scale connectivity in a random network that grows under a rule designed to delay that connectivity. The emergence of a large macroscopic connected component is a commonly known phase transition in percolation theory and is also known as the formation of a giant component. In 2009, the work by Dimitris Achlioptas, Raissa D'Souza, and Joel Spencer proposed a variant of the Erdős–Rényi model (ER) known as the 'product rule'. In this work they introduce a small selection bias: sample two edges, for each candidate edge, take the product (a sum variant also exists) of the sizes of the two clusters that the edge would have joined, and then choose the edge with a smaller product. As a consequence of this selection bias, smaller clusters are favoured, causing the formation of the giant component to be delayed. The standard percolation result shows that the giant component forms when the number of links is roughly 0.5n whereas the product rule delayed this transition to 0.888n. Here n refers to the number of nodes in the network.\nA more surprising aspect of this transition apart from delaying the formation of giant components is the fact that once this transition occurs, it is extremely abrupt – a phenomenon they termed explosive percolation. The authors measured the number of time steps from the point when the size of the largest cluster is just smaller than n until the stage where the large cluster is of the size n/2. They measured how this Δt scales with n and found that while the ER model scales linearly (Δt∼n1), the product rule transition scales sublinearly (Δt∼n2/3). As the system size increases, the window relative to the system size (Δt/n) shrinks to zero, showing an abrupt jump in connectivity.",
+      "url": "https://en.wikipedia.org/wiki/Explosive_percolation",
       "fetched": "2026-12-16"
     },
     "Exponential family random graph models": {
@@ -5570,6 +5588,20 @@
       "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Jacob",
       "fetched": "2026-12-16"
     },
+    "Free Energy Principle": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Free energy principle": {
+      "status": "ok",
+      "title": "Free energy principle",
+      "pageId": 39403556,
+      "revisionId": 1386010596,
+      "description": "Hypothesis in neuroscience",
+      "extract": "The free energy principle is a variational principle of self-organization from information physics. Its application to neurobiology suggests that the brain reduces surprise or uncertainty by making predictions based on generative models and uses sensory input to minimize variational free energy or, equivalently, maximize model evidence. This casts perception as Bayesian inference and action-perception cycles as active inference, where sensory feedback refines prediction-guided actions. Wide-ranging applications of the principle have addressed brain function, perception, and action. Its general applicability to living systems has been pursued.",
+      "url": "https://en.wikipedia.org/wiki/Free_energy_principle",
+      "fetched": "2026-12-16"
+    },
     "Freeman Dyson": {
       "status": "ok",
       "title": "Freeman Dyson",
@@ -5598,6 +5630,20 @@
       "description": "Austrian economist and philosopher (1899–1992)",
       "extract": "Friedrich August von Hayek (8 May 1899 – 23 March 1992) was an Austrian economist and philosopher. He is known for his contributions to political economy, political philosophy and intellectual history. Hayek shared the 1974 Nobel Memorial Prize in Economic Sciences with Gunnar Myrdal for work on money and economic fluctuations, and the interdependence of economic, social and institutional phenomena. His account of how prices communicate information is widely regarded as an important contribution to economics that led to his receiving the prize. He was a notable member of the Austrian school of economics.\nDuring his teenage years, Hayek fought in World War I. He later said this experience, coupled with his desire to help avoid the mistakes that led to the war, drew him into economics. He earned doctoral degrees in law in 1921 and political studies in 1923 from the University of Vienna. He subsequently lived and worked in Austria, Great Britain, the United States and Germany. He became a British national in 1938. He studied and taught at the London School of Economics and later at the University of Chicago, before returning to Europe late in life to teach at the Universities of Salzburg and Freiburg.\nHayek had considerable influence on a variety of political and economic movements of the 20th century, and his ideas continue to influence thinkers from a variety of political and economic backgrounds today. Although sometimes described as a conservative, Hayek himself rejected this label and preferred to be thought of as a classical liberal or libertarian. His most popular work, The Road to Serfdom (1944), has been republished many times over the eight decades since its original publication.\nHayek was appointed a Member of the Order of the Companions of Honour in 1984 for his academic contributions to economics. He was the first recipient of the Hanns Martin Schleyer Prize in 1984. He also received the Presidential Medal of Freedom in 1991 from President George H. W. Bush. In 2011, his article \"The Use of Knowledge in Society\" (1945) was selected as one of the top 20 articles published in the American Economic Review during its first 100 years.",
       "url": "https://en.wikipedia.org/wiki/Friedrich_Hayek",
+      "fetched": "2026-12-16"
+    },
+    "Friendship Paradox": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Friendship paradox": {
+      "status": "ok",
+      "title": "Friendship paradox",
+      "pageId": 26221186,
+      "revisionId": 1388537993,
+      "description": "Phenomenon that most people have fewer friends than their friends have, on average",
+      "extract": "The friendship paradox is the phenomenon first observed by the sociologist Scott L. Feld in 1991 that typically, an individual's friends have more friends than that individual. It can be explained as a form of sampling bias in which people with more friends are more likely to be in one's own friend group. In other words, one is less likely to be friends with someone who has very few friends. In contradiction to this, most people believe that they have more friends than their friends have.\nThe same observation was also applied more generally to social networks defined by other relations than friendship: for instance, most people's sexual partners have had (on the average) a greater number of sexual partners than they have.\nThe friendship paradox is an example of how network structure can significantly distort an individual's local observations.",
+      "url": "https://en.wikipedia.org/wiki/Friendship_paradox",
       "fetched": "2026-12-16"
     },
     "Frigyes Karinthy": {
@@ -6796,6 +6842,16 @@
       "url": "https://en.wikipedia.org/wiki/Homeostat",
       "fetched": "2026-12-16"
     },
+    "Homophily": {
+      "status": "ok",
+      "title": "Homophily",
+      "pageId": 1411415,
+      "revisionId": 1383144670,
+      "description": "Process by which people befriend similar people",
+      "extract": "Homophily (from Ancient Greek ὁμός (homós) 'same, common' and φιλία (philía) 'friendship, love') is a concept in sociology describing the tendency of individuals to associate and bond with similar others, as in the proverb \"birds of a feather flock together\". The presence of homophily has been discovered in a vast array of network studies: over 100 studies have observed homophily in some form or another, and they establish that similarity is associated with connection. The categories on which homophily occurs include age, gender, class, and organizational role.\nThe opposite of homophily is heterophily or intermingling. Individuals in homophilic relationships share common characteristics (beliefs, values, education, etc.) that make communication and relationship formation easier. Homophily between mated pairs in animals has been extensively studied in the field of evolutionary biology, where it is known as assortative mating. Homophily between mated pairs is common within natural animal mating populations.\nHomophily has a variety of consequences for social and economic outcomes.",
+      "url": "https://en.wikipedia.org/wiki/Homophily",
+      "fetched": "2026-12-16"
+    },
     "Honey bee": {
       "status": "ok",
       "title": "Honey bee",
@@ -6988,6 +7044,16 @@
       "url": "https://en.wikipedia.org/wiki/Hybrid_warfare",
       "fetched": "2026-12-16"
     },
+    "Hyperbolic geometric graph": {
+      "status": "ok",
+      "title": "Hyperbolic geometric graph",
+      "pageId": 44132789,
+      "revisionId": 1314054230,
+      "description": null,
+      "extract": "A hyperbolic geometric graph (HGG) or hyperbolic geometric network (HGN) is a special type of spatial network where (1) latent coordinates of nodes are sprinkled according to a probability density function into a hyperbolic space of constant negative curvature and (2) an edge between two nodes is present if they are close according to a function of the metric (typically either a Heaviside step function resulting in deterministic connections between vertices closer than a certain threshold distance, or a decaying function of hyperbolic distance yielding the connection probability). A HGG generalizes a random geometric graph (RGG) whose embedding space is Euclidean.",
+      "url": "https://en.wikipedia.org/wiki/Hyperbolic_geometric_graph",
+      "fetched": "2026-12-16"
+    },
     "Hypercycle (chemistry)": {
       "status": "ok",
       "title": "Hypercycle (chemistry)",
@@ -7126,6 +7192,10 @@
       "url": "https://en.wikipedia.org/wiki/Doctor_Who:_The_Monthly_Adventures",
       "fetched": "2026-12-16"
     },
+    "Information Bottleneck": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Information Cascades": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -7158,6 +7228,16 @@
       "description": "Scientific study of digital information",
       "extract": "Information theory is the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information. The field was established and formalized by Claude Shannon in the 1940s, though early contributions were made in the 1920s through the works of Harry Nyquist and Ralph Hartley.\nInformation theory was initially formed in the context of telecommunication but soon found a wide range of other applications. It is now at the intersection of mathematics, statistics and computer science, and has applications in diverse fields ranging from electrical engineering and physics to neurobiology.\nAs a simple example of the concept, if one flips a fair coin and does not yet know the outcome (heads or tails), then one lacks a certain amount of information. After looking at the coin, one gains information about the outcome. For a fair coin, the probability of either heads or tails is 1/2 and the amount of information is expressed as −log2(1/2) = 1 bit of information.\nA key concept in information theory is entropy. In Shannon's formulation, entropy is equal to the lack of information about an event. In the coin flip example, the entropy in the case where the outcome is unknown is 1 bit. After the coin has landed and the outcome becomes known, the entropy is zero, with that one bit having been gained.\nInformation theory has been used in a wide range of applications, such as source coding/data compression (e.g. for ZIP files), and channel coding/error detection and correction (e.g. for DSL). Its impact has been crucial to the success of the Voyager missions to deep space, the invention of the compact disc, the feasibility of mobile phones and the development of the Internet and artificial intelligence. The theory has also found applications in other areas, including statistical inference, cryptography, neurobiology, perception, signal processing, linguistics, the evolution and function of molecular codes (bioinformatics), thermal physics, molecular dynamics, black holes, quantum computing, information retrieval, intelligence gathering, plagiarism detection, pattern recognition, anomaly detection, the analysis of music, art creation, imaging system design, study of outer space, the dimensionality of space, and epistemology.",
       "url": "https://en.wikipedia.org/wiki/Information_theory",
+      "fetched": "2026-12-16"
+    },
+    "Information bottleneck method": {
+      "status": "ok",
+      "title": "Information bottleneck method",
+      "pageId": 558462,
+      "revisionId": 1388400345,
+      "description": "Technique in information theory",
+      "extract": "The information bottleneck method is a technique in information theory introduced by Naftali Tishby, Fernando C. Pereira, and William Bialek. It is designed for finding the best tradeoff between accuracy and complexity (compression) when summarizing (e.g. clustering) a random variable X, given a joint probability distribution p(X,Y) between X and an observed relevant variable Y - and self-described as providing \"a surprisingly rich framework for discussing a variety of problems in signal processing and learning\".\nApplications include distributional clustering and dimension reduction, and more recently it has been suggested as a theoretical foundation for deep learning. It generalized the classical notion of minimal sufficient statistics from parametric statistics to arbitrary distributions, not necessarily of exponential form. It does so by relaxing the sufficiency condition to capture some fraction of the mutual information with the relevant variable Y.\nThe information bottleneck can also be viewed as a rate distortion problem, with a distortion function that measures how well Y is predicted from a compressed representation T compared to its direct prediction from X. This interpretation provides a general iterative algorithm for solving the information bottleneck trade-off and calculating the information curve from the distribution p(X,Y).\nLet the compressed representation be given by random variable T. The algorithm minimizes the following functional with respect to conditional distribution p(t|x): [equation omitted — see the article]\nwhere I(X;T) and I(T;Y) are the mutual information of X and T, and of T and Y, respectively, and β is a Lagrange multiplier.",
+      "url": "https://en.wikipedia.org/wiki/Information_bottleneck_method",
       "fetched": "2026-12-16"
     },
     "Information cascade": {
@@ -7330,6 +7410,26 @@
       "description": "Study of the ecology of isolated habitats",
       "extract": "Insular biogeography or island biogeography is a field within biogeography that examines the factors that affect the species richness and diversification of isolated natural communities. The theory was originally developed to explain the pattern of the species–area relationship occurring in oceanic islands. Under either name it is now used in reference to any ecosystem (present or past) that is isolated due to being surrounded by unlike ecosystems, and has been extended to mountain peaks, seamounts, oases, fragmented forests, and even natural habitats isolated by human land development. The field was started in the 1960s by the ecologists Robert H. MacArthur and E. O. Wilson, who coined the term island biogeography in their inaugural contribution to Princeton's Monograph in Population Biology series, which attempted to predict the number of species that would exist on a newly created island.",
       "url": "https://en.wikipedia.org/wiki/Insular_biogeography",
+      "fetched": "2026-12-16"
+    },
+    "Integrated Information Theory": {
+      "status": "redirect",
+      "title": "Integrated information theory",
+      "pageId": 27453461,
+      "revisionId": 1391269132,
+      "description": "Theory within consciousness research",
+      "extract": "Integrated information theory (IIT) proposes a mathematical model for the consciousness of a system. It comprises a framework ultimately intended to explain why some physical systems (such as human brains) are conscious, and to be capable of providing a concrete inference about whether any physical system is conscious, to what degree, and what particular experience it has; why they feel the particular way they do in particular states (e.g. why our visual field appears extended when we gaze out at the night sky), and what it would take for other physical systems to be conscious (Are other animals conscious? Might the whole universe be?). The theory inspired the development of new clinical techniques to empirically assess consciousness in unresponsive patients.\nAccording to IIT, integrated information (Φ) corresponds to the quantity of consciousness. That is, a system's consciousness (what it is like subjectively) is conjectured to be mathematically described by the system's causal structure (what it is like objectively). Therefore, it should be possible to account for the conscious experience of a physical system by unfolding its complete causal powers.\nIIT was proposed by neuroscientist Giulio Tononi in 2004. Despite significant interest, IIT remains controversial. In 2023, a number of scholars characterized it as unfalsifiable pseudoscience for lacking sufficient empirical support, a claim reiterated in a 2025 Nature Neuroscience commentary. A survey of researchers in the field found only a small minority fully endorsing the \"pseudoscience\" label. Other researchers have defended the theory in response.",
+      "url": "https://en.wikipedia.org/wiki/Integrated_information_theory",
+      "fetched": "2026-12-16"
+    },
+    "Integrated information theory": {
+      "status": "ok",
+      "title": "Integrated information theory",
+      "pageId": 27453461,
+      "revisionId": 1391269132,
+      "description": "Theory within consciousness research",
+      "extract": "Integrated information theory (IIT) proposes a mathematical model for the consciousness of a system. It comprises a framework ultimately intended to explain why some physical systems (such as human brains) are conscious, and to be capable of providing a concrete inference about whether any physical system is conscious, to what degree, and what particular experience it has; why they feel the particular way they do in particular states (e.g. why our visual field appears extended when we gaze out at the night sky), and what it would take for other physical systems to be conscious (Are other animals conscious? Might the whole universe be?). The theory inspired the development of new clinical techniques to empirically assess consciousness in unresponsive patients.\nAccording to IIT, integrated information (Φ) corresponds to the quantity of consciousness. That is, a system's consciousness (what it is like subjectively) is conjectured to be mathematically described by the system's causal structure (what it is like objectively). Therefore, it should be possible to account for the conscious experience of a physical system by unfolding its complete causal powers.\nIIT was proposed by neuroscientist Giulio Tononi in 2004. Despite significant interest, IIT remains controversial. In 2023, a number of scholars characterized it as unfalsifiable pseudoscience for lacking sufficient empirical support, a claim reiterated in a 2025 Nature Neuroscience commentary. A survey of researchers in the field found only a small minority fully endorsing the \"pseudoscience\" label. Other researchers have defended the theory in response.",
+      "url": "https://en.wikipedia.org/wiki/Integrated_information_theory",
       "fetched": "2026-12-16"
     },
     "Intelligence amplification": {
@@ -7898,6 +7998,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Jared Kaplan": {
+      "status": "ok",
+      "title": "Jared Kaplan",
+      "pageId": 82265813,
+      "revisionId": 1391269497,
+      "description": "American theoretical physicist and artificial intelligence researcher",
+      "extract": "Jared Daniel Kaplan is an American theoretical physicist and artificial intelligence researcher. He is an associate professor in the Johns Hopkins University Department of Physics & Astronomy, and a co-founder and chief science officer of Anthropic.",
+      "url": "https://en.wikipedia.org/wiki/Jared_Kaplan",
+      "fetched": "2026-12-16"
+    },
     "Jarzynski equality": {
       "status": "ok",
       "title": "Jarzynski equality",
@@ -8008,6 +8118,16 @@
       "description": "Sustainability scientist",
       "extract": "Jianguo Liu (Chinese: 刘建国; born 1963) is a Chinese American ecologist and sustainability scientist specializing in the human-environment and sustainability studies. He is University Distinguished Professor at Michigan State University.",
       "url": "https://en.wikipedia.org/wiki/Jianguo_Liu",
+      "fetched": "2026-12-16"
+    },
+    "Joel Spencer": {
+      "status": "ok",
+      "title": "Joel Spencer",
+      "pageId": 4244250,
+      "revisionId": 1372628386,
+      "description": "American mathematician (born 1946)",
+      "extract": "Joel Harold Spencer (born April 20, 1946) is an American mathematician. He is a combinatorialist who has worked on probabilistic methods in combinatorics and on Ramsey theory. He received his doctorate from Harvard University in 1970, under the supervision of Andrew Gleason. Spencer is currently (as of 2018) a professor at the Courant Institute of Mathematical Sciences of New York University. His work was heavily influenced by Paul Erdős, with whom Spencer co-authored many papers (giving him an Erdős number of 1).\nIn 1963, while studying at the Massachusetts Institute of Technology, Spencer became a Putnam Fellow. In 1984, he received a Lester R. Ford Award. He was an Erdős Lecturer at Hebrew University of Jerusalem in 2001. In 2012, he became a fellow of the American Mathematical Society. He was elected as a fellow of the Society for Industrial and Applied Mathematics in 2017, \"for contributions to discrete mathematics and theory of computing, particularly random graphs and networks, Ramsey theory, logic, and randomized algorithms\". In 2021, he received the Leroy P. Steele Prize for Mathematical Exposition with his coauthor Noga Alon for their book The Probabilistic Method.",
+      "url": "https://en.wikipedia.org/wiki/Joel_Spencer",
       "fetched": "2026-12-16"
     },
     "Johan Olsen": {
@@ -8228,6 +8348,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Jorma Rissanen": {
+      "status": "ok",
+      "title": "Jorma Rissanen",
+      "pageId": 13791173,
+      "revisionId": 1372582143,
+      "description": "Finnish information theorist (1932–2020)",
+      "extract": "Jorma Johannes Rissanen (October 20, 1932 – May 9, 2020) was an information theorist, known for originating the minimum description length (MDL) principle and practical approaches to arithmetic coding for lossless data compression. His work inspired the development of the theory of stochastic chains with memory of variable length.",
+      "url": "https://en.wikipedia.org/wiki/Jorma_Rissanen",
+      "fetched": "2026-12-16"
+    },
     "Joseph Lizier": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -8372,6 +8502,16 @@
       "description": "American organizational theorist (1936–2026)",
       "extract": "Karl Emmanuel Weick (October 31, 1936 – May 21, 2026) was an American organizational theorist who introduced the concepts of \"loose coupling\", \"mindfulness\", and \"sensemaking\" into organizational studies. He was the Rensis Likert Distinguished University Professor at the Ross School of Business at the University of Michigan.",
       "url": "https://en.wikipedia.org/wiki/Karl_E._Weick",
+      "fetched": "2026-12-16"
+    },
+    "Karl J. Friston": {
+      "status": "ok",
+      "title": "Karl J. Friston",
+      "pageId": 33853669,
+      "revisionId": 1391147363,
+      "description": "British neuroscientist (born 1959)",
+      "extract": "Karl John Friston (born 12 July 1959), FRS, is a British neuroscientist and theoretician at University College London. He is an authority on brain imaging and theoretical neuroscience, especially the use of physics-inspired statistical methods to model neuroimaging data and other random dynamical systems. Friston is a key architect of the free energy principle and active inference. In imaging neuroscience he is best known for statistical parametric mapping and dynamic causal modelling. Friston also acts as a scientific advisor to numerous groups in industry.\nFriston is one of the most highly cited living scientists and in 2016 was ranked No. 1 by Semantic Scholar in the list of top 10 most influential neuroscientists.",
+      "url": "https://en.wikipedia.org/wiki/Karl_J._Friston",
       "fetched": "2026-12-16"
     },
     "Karl Pearson": {
@@ -9662,6 +9802,16 @@
       "url": "https://en.wikipedia.org/wiki/Mathis_Wackernagel",
       "fetched": "2026-12-16"
     },
+    "Matthew Cook": {
+      "status": "ok",
+      "title": "Matthew Cook",
+      "pageId": 145310,
+      "revisionId": 1390340766,
+      "description": "American mathematician (born 1970)",
+      "extract": "Matthew Cook (born February 7, 1970) is a mathematician and computer scientist who is best known for having proved that the Rule 110 cellular automaton is Turing-complete.",
+      "url": "https://en.wikipedia.org/wiki/Matthew_Cook",
+      "fetched": "2026-12-16"
+    },
     "Matthew Effect": {
       "status": "redirect",
       "title": "Matthew effect",
@@ -10150,6 +10300,20 @@
       "url": "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment",
       "fetched": "2026-12-16"
     },
+    "Minimum Description Length": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Minimum description length": {
+      "status": "ok",
+      "title": "Minimum description length",
+      "pageId": 331325,
+      "revisionId": 1388840927,
+      "description": "Model selection principle",
+      "extract": "Minimum description length (MDL) is a model selection principle where the shortest description of the data is judged to be the best model. MDL methods learn through a data compression perspective and are sometimes described as mathematical applications of Occam's razor. The MDL principle can be extended to other forms of inductive inference and learning, for example to estimation and sequential prediction, without explicitly identifying a single model of the data.\nMDL has its origins mostly in information theory and has been further developed within the general fields of statistics, theoretical computer science and machine learning, and more narrowly computational learning theory.\nHistorically, there are different, yet interrelated, usages of the definite noun phrase \"the minimum description length principle\" that vary in what is meant by description:",
+      "url": "https://en.wikipedia.org/wiki/Minimum_description_length",
+      "fetched": "2026-12-16"
+    },
     "Miroslav Fiedler": {
       "status": "ok",
       "title": "Miroslav Fiedler",
@@ -10172,6 +10336,26 @@
     },
     "Mobility network": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Modularity": {
+      "status": "ok",
+      "title": "Modularity",
+      "pageId": 585648,
+      "revisionId": 1388487357,
+      "description": "Degree to which a system's components may be separated and recombined",
+      "extract": "Modularity is the degree to which a system's components may be separated and recombined, often with the benefit of flexibility and variety in use. The concept of modularity is used primarily to reduce complexity by breaking a system into varying degrees of interdependence and independence across and \"hide the complexity of each part behind an abstraction and interface\". However, the concept of modularity can be extended to multiple disciplines, each with their own nuances. Despite these nuances, consistent themes concerning modular systems can be identified.\nComposability is one of the tenets of functional programming. This makes functional programs modular.",
+      "url": "https://en.wikipedia.org/wiki/Modularity",
+      "fetched": "2026-12-16"
+    },
+    "Modularity (networks)": {
+      "status": "ok",
+      "title": "Modularity (networks)",
+      "pageId": 18396728,
+      "revisionId": 1366148978,
+      "description": "Measure of network community structure",
+      "extract": "Modularity is a measure of the structure of networks or graphs which measures the strength of division of a network into modules (also called groups, clusters or communities). Networks with high modularity have dense connections between the nodes within modules but sparse connections between nodes in different modules. Modularity is often used in optimization methods for detecting community structure in networks. Biological networks, including animal brains, exhibit a high degree of modularity. However, modularity maximization is not statistically consistent, and finds communities in its own null model, i.e. fully random graphs, and therefore it cannot be used to find statistically significant community structures in empirical networks. Furthermore, it has been shown that modularity suffers a resolution limit and, therefore, it is unable to detect small communities.",
+      "url": "https://en.wikipedia.org/wiki/Modularity_(networks)",
       "fetched": "2026-12-16"
     },
     "Monte Carlo Methods": {
@@ -10366,6 +10550,16 @@
       "url": "https://en.wikipedia.org/wiki/NK_model",
       "fetched": "2026-12-16"
     },
+    "Naftali Tishby": {
+      "status": "ok",
+      "title": "Naftali Tishby",
+      "pageId": 47548064,
+      "revisionId": 1389716186,
+      "description": "Israeli computer scientist (1952–2021)",
+      "extract": "Naftali \"Tali\" Tishby (Hebrew: נפתלי תשבי; 28 December 1952 – 9 August 2021) was a professor of computer science and computational neuroscientist at the Hebrew University of Jerusalem.",
+      "url": "https://en.wikipedia.org/wiki/Naftali_Tishby",
+      "fetched": "2026-12-16"
+    },
     "Nagel–Schreckenberg model": {
       "status": "ok",
       "title": "Nagel–Schreckenberg model",
@@ -10466,6 +10660,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Network Motifs": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Network controllability": {
       "status": "ok",
       "title": "Network controllability",
@@ -10504,6 +10702,16 @@
       "description": null,
       "extract": "Network formation is an aspect of network science that seeks to model how a network evolves by identifying which factors affect its structure and how these mechanisms operate. Network formation hypotheses are tested by using either a dynamic model with an increasing network size or by making an agent-based model to determine which network structure is the equilibrium in a fixed-size network.",
       "url": "https://en.wikipedia.org/wiki/Network_formation",
+      "fetched": "2026-12-16"
+    },
+    "Network motif": {
+      "status": "ok",
+      "title": "Network motif",
+      "pageId": 12499410,
+      "revisionId": 1389956704,
+      "description": "Type of sub-graph",
+      "extract": "Network motifs are recurrent and statistically significant subgraphs or patterns of a larger graph. All networks, including biological networks, social networks, technological networks (e.g., computer networks and electrical circuits) and more, can be represented as graphs, which include a wide variety of subgraphs.\nNetwork motifs are sub-graphs that repeat themselves in a specific network or even among various networks. Each of these sub-graphs, defined by a particular pattern of interactions between vertices, may reflect a framework in which particular functions are achieved efficiently. Indeed, motifs are of notable importance largely because they may reflect functional properties. They have recently gathered much attention as a useful concept to uncover structural design principles of complex networks. Although network motifs may provide a deep insight into the network's functional abilities, their detection is computationally challenging.",
+      "url": "https://en.wikipedia.org/wiki/Network_motif",
       "fetched": "2026-12-16"
     },
     "Network science": {
@@ -10546,6 +10754,10 @@
       "url": "https://en.wikipedia.org/wiki/Neural_network",
       "fetched": "2026-12-16"
     },
+    "Neural Scaling Laws": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Neural network (biology)": {
       "status": "ok",
       "title": "Neural network (biology)",
@@ -10564,6 +10776,16 @@
       "description": "Brainwaves, repetitive patterns of neural activity in the central nervous system",
       "extract": "Neural oscillations, or brainwaves, are rhythmic or repetitive patterns of neural activity in the central nervous system. Neural tissue can generate oscillatory activity in many ways, driven either by mechanisms within individual neurons or by interactions between neurons. In individual neurons, oscillations can appear either as oscillations in membrane potential or as rhythmic patterns of action potentials, which then produce oscillatory activation of post-synaptic neurons. At the level of neural ensembles, synchronized activity of large numbers of neurons can give rise to macroscopic oscillations, which can be observed in an electroencephalogram. Oscillatory activity in groups of neurons generally arises from feedback connections between the neurons that result in the synchronization of their firing patterns. The interaction between neurons can give rise to oscillations at a different frequency than the firing frequency of individual neurons. A well-known example of macroscopic neural oscillations is alpha activity.\nNeural oscillations in humans were observed by researchers as early as 1924 (by Hans Berger). More than 50 years later, intrinsic oscillatory behavior was encountered in vertebrate neurons, but its functional role is still not fully understood. The possible roles of neural oscillations include feature binding, information transfer mechanisms and the generation of rhythmic motor output. Over the last decades more insight has been gained, especially with advances in brain imaging. A major area of research in neuroscience involves determining how oscillations are generated and what their roles are. Oscillatory activity in the brain is widely observed at different levels of organization and is thought to play a key role in processing neural information. Numerous experimental studies support a functional role of neural oscillations; a unified interpretation, however, is still lacking.",
       "url": "https://en.wikipedia.org/wiki/Neural_oscillation",
+      "fetched": "2026-12-16"
+    },
+    "Neural scaling law": {
+      "status": "ok",
+      "title": "Neural scaling law",
+      "pageId": 73713333,
+      "revisionId": 1385242056,
+      "description": "Statistical law in machine learning",
+      "extract": "In machine learning, a neural scaling law is an empirical scaling law that describes how neural network performance changes as key factors are scaled up or down. These factors typically include the number of parameters, training dataset size, and training cost. Some models also exhibit performance gains by scaling inference through increased test-time compute (TTC), extending neural scaling laws beyond training to the deployment phase.",
+      "url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
       "fetched": "2026-12-16"
     },
     "Neural tangent kernel": {
@@ -10982,6 +11204,26 @@
       "url": "https://en.wikipedia.org/wiki/Pareto_distribution",
       "fetched": "2026-12-16"
     },
+    "Partial Information Decomposition": {
+      "status": "redirect",
+      "title": "Partial information decomposition",
+      "pageId": 77031966,
+      "revisionId": 1379824554,
+      "description": null,
+      "extract": "Partial Information Decomposition is an extension of information theory, that aims to generalize the pairwise relations described by information theory to the interaction of multiple variables.\nIt has been shown, however, that Partial Information Decomposition is mathematically not an extension of classical information theory as core properties/axioms of classical information theory can generally not be simultaneously fulfilled for Partial Information Decomposition.",
+      "url": "https://en.wikipedia.org/wiki/Partial_information_decomposition",
+      "fetched": "2026-12-16"
+    },
+    "Partial information decomposition": {
+      "status": "ok",
+      "title": "Partial information decomposition",
+      "pageId": 77031966,
+      "revisionId": 1379824554,
+      "description": null,
+      "extract": "Partial Information Decomposition is an extension of information theory, that aims to generalize the pairwise relations described by information theory to the interaction of multiple variables.\nIt has been shown, however, that Partial Information Decomposition is mathematically not an extension of classical information theory as core properties/axioms of classical information theory can generally not be simultaneously fulfilled for Partial Information Decomposition.",
+      "url": "https://en.wikipedia.org/wiki/Partial_information_decomposition",
+      "fetched": "2026-12-16"
+    },
     "Particle swarm optimization": {
       "status": "ok",
       "title": "Particle swarm optimization",
@@ -11128,6 +11370,16 @@
       "description": "French physicist (1872–1946)",
       "extract": "Paul Langevin (French: [pɔl lɑ̃ʒvɛ̃]; 23 January 1872 – 19 December 1946) was a French physicist who developed Langevin dynamics and the Langevin equation. He was one of the founders of the Comité de vigilance des intellectuels antifascistes, an anti-fascist organization created after the 6 February 1934 far right riots. Being a public opponent of fascism in the 1930s resulted in his arrest and being held under house arrest by the Vichy government for most of World War II. Langevin was also president of the Human Rights League (LDH) from 1944 to 1946, having recently joined the French Communist Party.\nHe was a doctoral student of Pierre Curie and later a lover of widowed Marie Curie. He is also known for his two US patents with Constantin Chilowsky in 1916 and 1917 involving ultrasonic submarine detection. He is entombed at the Panthéon.",
       "url": "https://en.wikipedia.org/wiki/Paul_Langevin",
+      "fetched": "2026-12-16"
+    },
+    "Paul Lazarsfeld": {
+      "status": "ok",
+      "title": "Paul Lazarsfeld",
+      "pageId": 427665,
+      "revisionId": 1386430130,
+      "description": "Austrian-American sociologist (1901–1976)",
+      "extract": "Paul Felix Lazarsfeld (February 13, 1901 – August 30, 1976) was an Austrian-American sociologist and mathematician. The founder of Columbia University's Bureau of Applied Social Research, he exerted influence over the techniques and the organization of social research. \"It is not so much that he was an American sociologist,\" one colleague said of him after his death, \"as it was that he determined what American sociology would be.\" Lazarsfeld said that his goal was \"to produce Paul Lazarsfelds\". He was a founding figure in 20th-century empirical sociology.",
+      "url": "https://en.wikipedia.org/wiki/Paul_Lazarsfeld",
       "fetched": "2026-12-16"
     },
     "Paul Longley": {
@@ -11468,6 +11720,16 @@
       "url": "https://en.wikipedia.org/wiki/Pierre-Gilles_de_Gennes",
       "fetched": "2026-12-16"
     },
+    "Pierre-Paul Grassé": {
+      "status": "ok",
+      "title": "Pierre-Paul Grassé",
+      "pageId": 11113150,
+      "revisionId": 1364126455,
+      "description": "French zoologist (1895–1985)",
+      "extract": "Pierre-Paul Grassé (November 27, 1895 in Périgueux (Dordogne) – July 9, 1985) was a French zoologist, writer of over 300 publications including the influential 52-volume Traité de Zoologie. He was an expert on termites who rejected Neo-Darwinism and was a proponent of Neo-Lamarckism.",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Paul_Grass%C3%A9",
+      "fetched": "2026-12-16"
+    },
     "Pieter Abbeel": {
       "status": "ok",
       "title": "Pieter Abbeel",
@@ -11746,6 +12008,20 @@
       "url": "https://en.wikipedia.org/wiki/Preference_falsification",
       "fetched": "2026-12-16"
     },
+    "Preferential Attachment": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Preferential attachment": {
+      "status": "ok",
+      "title": "Preferential attachment",
+      "pageId": 7915003,
+      "revisionId": 1390812768,
+      "description": "Stochastic process formalizing cumulative advantage",
+      "extract": "A preferential attachment process is any of a class of processes in which some quantity, typically some form of wealth or credit, is distributed among a number of individuals or objects according to how much they already have, so that those who are already wealthy receive more than those who are not.\n\"Preferential attachment\" is only the most recent of many names that have been given to such processes. They are also referred to under the names Yule process, cumulative advantage, the rich get richer, and the Matthew effect. They are also related to Gibrat's law.\nThe principal reason for scientific interest in preferential attachment is that it can, under suitable circumstances, generate power law distributions. If preferential attachment is non-linear, measured distributions may deviate from a power law. These mechanisms may generate distributions which are approximately power law over transient periods.",
+      "url": "https://en.wikipedia.org/wiki/Preferential_attachment",
+      "fetched": "2026-12-16"
+    },
     "Principle of maximum entropy": {
       "status": "ok",
       "title": "Principle of maximum entropy",
@@ -11920,6 +12196,16 @@
       "url": "https://en.wikipedia.org/wiki/RNA_world",
       "fetched": "2026-12-16"
     },
+    "Raissa D'Souza": {
+      "status": "ok",
+      "title": "Raissa D'Souza",
+      "pageId": 61715673,
+      "revisionId": 1381126829,
+      "description": "American computer scientist",
+      "extract": "Raissa M. D'Souza is the Associate Dean of Research for the College of Engineering and a Professor of Computer Science and Mechanical Engineering at the University of California, Davis as well as an External Professor and member of the Science Board at the Santa Fe Institute. She was elected a Fellow of the American Physical Society in 2016, Fellow of the Network Science Society in 2019, and Fellow of the American Association for the Advancement of Science in 2024. D'Souza works on theory and complex systems.",
+      "url": "https://en.wikipedia.org/wiki/Raissa_D'Souza",
+      "fetched": "2026-12-16"
+    },
     "Rajesh P. N. Rao": {
       "status": "ok",
       "title": "Rajesh P. N. Rao",
@@ -11948,6 +12234,16 @@
       "description": "American neuroscientist (1900–1974)",
       "extract": "Ralph Waldo Gerard (7 October 1900 – 17 February 1974) was an American neurophysiologist and behavioral scientist known for his wide-ranging research on the nervous system, nerve metabolism, psychopharmacology, and the biological basis of schizophrenia.",
       "url": "https://en.wikipedia.org/wiki/Ralph_W._Gerard",
+      "fetched": "2026-12-16"
+    },
+    "Randall Beer": {
+      "status": "ok",
+      "title": "Randall Beer",
+      "pageId": 30857625,
+      "revisionId": 1355471827,
+      "description": "American roboticist",
+      "extract": "Randall D. Beer is a professor of cognitive science, computer science, and informatics at Indiana University. He was previously at Case Western Reserve University. His primary research interest is in understanding how coordinated behavior arises from the neurodynamics of an animal's nervous system, its body and its environment. He works on the evolution and analysis of dynamical \"nervous systems\" for model agents, neuromechanical modeling of animals, biomorphic robotics, and dynamical systems approaches to behavior and cognition. More generally, he is interested in computational and theoretical biology, including models of metabolism, gene regulation and development. He also has a longstanding interest in the design and implementation of dynamic programming languages and their environments.",
+      "url": "https://en.wikipedia.org/wiki/Randall_Beer",
       "fetched": "2026-12-16"
     },
     "Random Graphs": {
@@ -12596,6 +12892,16 @@
       "url": "https://en.wikipedia.org/wiki/Robustness_(computer_science)",
       "fetched": "2026-12-16"
     },
+    "Robustness of complex networks": {
+      "status": "ok",
+      "title": "Robustness of complex networks",
+      "pageId": 44457082,
+      "revisionId": 1377429348,
+      "description": "Ability of a complex network to withstand failures and perturbations",
+      "extract": "Robustness, the ability to withstand failures and perturbations, is a critical attribute of many complex systems including complex networks.\nThe study of robustness in complex networks is important for many fields. In ecology, robustness is an important attribute of ecosystems, and can give insight into the reaction to disturbances such as the extinction of species. For biologists, network robustness can help the study of diseases and mutations, and how to recover from some mutations. In economics, network robustness principles can help understanding of the stability and risks of banking systems. And in engineering, network robustness can help to evaluate the resilience of infrastructure networks such as the Internet or power grids.",
+      "url": "https://en.wikipedia.org/wiki/Robustness_of_complex_networks",
+      "fetched": "2026-12-16"
+    },
     "Roger C. Conant": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -12642,6 +12948,16 @@
       "description": "American computer scientist",
       "extract": "Ronald James Williams (1945 – February 16, 2024) was an American mathematician and computer scientist who spent the majority of his career at Northeastern University. He is considered one of the pioneers of neural networks. In 1986, he co-authored the seminal paper in Nature on the backpropagation algorithm along with David Rumelhart and Geoffrey Hinton, which triggered a boom in neural network research.",
       "url": "https://en.wikipedia.org/wiki/Ronald_J._Williams",
+      "fetched": "2026-12-16"
+    },
+    "Ronald Stuart Burt": {
+      "status": "ok",
+      "title": "Ronald Stuart Burt",
+      "pageId": 6711886,
+      "revisionId": 1384746789,
+      "description": "American sociologist",
+      "extract": "Ronald Stuart Burt (born 1949) is an American sociologist. He is the Charles M. Harper Leadership Professor Emeritus of Sociology and Strategy at the University of Chicago Booth School of Business and a distinguished professor at Bocconi University. He is most notable for his research and writing on social networks and social capital, particularly the concept of structural holes. His work describes how networks create competitive advantage, with applications focusing on personal networks and the network structure of markets.",
+      "url": "https://en.wikipedia.org/wiki/Ronald_Stuart_Burt",
       "fetched": "2026-12-16"
     },
     "Root cause analysis": {
@@ -12700,6 +13016,20 @@
       "description": "Hungarian-American mathematician (1930–2016)",
       "extract": "Rudolf Emil Kálmán (May 19, 1930 – July 2, 2016) was a Hungarian-American electrical engineer, mathematician, and inventor. He is most noted for his co-invention and development of the Kalman filter, a mathematical algorithm that is widely used in signal processing, control systems, and guidance, navigation and control. For this work, U.S. President Barack Obama awarded Kálmán the National Medal of Science on October 7, 2009.",
       "url": "https://en.wikipedia.org/wiki/Rudolf_E._K%C3%A1lm%C3%A1n",
+      "fetched": "2026-12-16"
+    },
+    "Rule 110": {
+      "status": "ok",
+      "title": "Rule 110",
+      "pageId": 491028,
+      "revisionId": 1391681020,
+      "description": "Elementary cellular automaton",
+      "extract": "The Rule 110 cellular automaton (often called simply Rule 110) is an elementary cellular automaton with interesting behavior on the boundary between stability and chaos. In this respect, it is similar to Conway's Game of Life: like the Game of Life, Rule 110 with a particular repeating background pattern is known to be Turing complete. This implies that, in principle, any calculation or computer program can be simulated using this automaton.",
+      "url": "https://en.wikipedia.org/wiki/Rule_110",
+      "fetched": "2026-12-16"
+    },
+    "Rule 110 Universality": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Rule 30": {
@@ -13850,6 +14180,20 @@
       "url": "https://en.wikipedia.org/wiki/Steven_Strogatz",
       "fetched": "2026-12-16"
     },
+    "Stigmergy": {
+      "status": "ok",
+      "title": "Stigmergy",
+      "pageId": 60913,
+      "revisionId": 1364906770,
+      "description": "Social network mechanism of indirect coordination",
+      "extract": "Stigmergy (/ˈstɪɡmərdʒi/ STIG-mər-jee) is a mechanism of indirect coordination, through the environment, between agents or actions. The principle is that the trace left in the environment by an individual action stimulates the performance of a succeeding action by the same or different agent. Agents that respond to traces in the environment receive positive fitness benefits, reinforcing the likelihood of these behaviors' becoming fixed within a population over time.\nStigmergy is a form of self-organization. It produces complex, seemingly intelligent structures, without need for any planning, control, or even direct communication between the agents. As such it supports efficient collaboration between extremely simple agents, who may lack memory or individual awareness of one another. By offloading memory to the environment (as stigmergic traces), and computation to interaction between agents and traces, complex distributed cognition is performed by remarkably simple organisms. This form of cognition long predates neurons in evolutionary history.",
+      "url": "https://en.wikipedia.org/wiki/Stigmergy",
+      "fetched": "2026-12-16"
+    },
+    "Stochastic Block Models": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Stochastic Thermodynamics": {
       "status": "redirect",
       "title": "Stochastic thermodynamics",
@@ -13858,6 +14202,16 @@
       "description": "Field of statistical mechanics",
       "extract": "Stochastic thermodynamics is an emergent field of research in statistical mechanics that uses stochastic variables to better understand the non-equilibrium dynamics present in many microscopic systems such as colloidal particles, biopolymers (e.g. DNA, RNA, and proteins), enzymes, and molecular motors.",
       "url": "https://en.wikipedia.org/wiki/Stochastic_thermodynamics",
+      "fetched": "2026-12-16"
+    },
+    "Stochastic block model": {
+      "status": "ok",
+      "title": "Stochastic block model",
+      "pageId": 47845063,
+      "revisionId": 1385829869,
+      "description": "Concept in network science",
+      "extract": "The stochastic block model is a generative model for random graphs. This model tends to produce graphs containing communities, subsets of nodes characterized by being connected with one another with particular edge densities. For example, edges may be more common within communities than between communities. Its mathematical formulation was first introduced in 1983 in the field of social network analysis by Paul W. Holland et al. The stochastic block model is important in statistics, machine learning, and network science, where it serves as a useful benchmark for the task of recovering community structure in graph data.",
+      "url": "https://en.wikipedia.org/wiki/Stochastic_block_model",
       "fetched": "2026-12-16"
     },
     "Stochastic cellular automaton": {
@@ -13942,6 +14296,20 @@
       "description": "Unpredictable phenomenon in complex systems",
       "extract": "In philosophy, systems theory, science, and art, emergence occurs when a complex entity has properties or behaviors that its components do not have on their own, and emerge only when they interact in a wider whole.\nEmergence plays a central role in theories of integrative levels and of complex systems. For instance, the phenomenon of life as studied in biology is arguably an emergent property of chemistry and physics.",
       "url": "https://en.wikipedia.org/wiki/Emergence",
+      "fetched": "2026-12-16"
+    },
+    "Structural Holes": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Structural holes": {
+      "status": "ok",
+      "title": "Structural holes",
+      "pageId": 46899715,
+      "revisionId": 1388627974,
+      "description": "Gap between two individuals who have complementary sources to information",
+      "extract": "Structural holes is a concept from social network research, originally developed by Ronald Stuart Burt. A structural hole is understood as a gap between two individuals who have complementary sources to information. The study of structural holes spans the fields of sociology, economics, and computer science. Burt introduced this concept in an attempt to explain the origin of differences in social capital. Burt's theory suggests that individuals hold certain positional advantages/disadvantages from how they are embedded in neighborhoods or other social structures.",
+      "url": "https://en.wikipedia.org/wiki/Structural_holes",
       "fetched": "2026-12-16"
     },
     "Structural-Demographic Theory": {
@@ -15126,6 +15494,16 @@
       "url": "https://en.wikipedia.org/wiki/Urbanization",
       "fetched": "2026-12-16"
     },
+    "Uri Alon": {
+      "status": "ok",
+      "title": "Uri Alon",
+      "pageId": 32031819,
+      "revisionId": 1376837805,
+      "description": "Israeli biologist and academic",
+      "extract": "Uri Alon (Hebrew: אורי אלון; born 1969) is an Israeli systems biologist and professor at the Weizmann Institute of Science. His highly cited research investigates gene expression, network motifs and the design principles of biological networks in Escherichia coli and other organisms using both computational biology and traditional experimental wet laboratory techniques.",
+      "url": "https://en.wikipedia.org/wiki/Uri_Alon",
+      "fetched": "2026-12-16"
+    },
     "Uri Wilensky": {
       "status": "ok",
       "title": "Uri Wilensky",
@@ -15542,6 +15920,16 @@
       "description": "American economist (born 1941)",
       "extract": "William Allen \"Buz\" Brock (born October 23, 1941) is a mathematical economist and a professor at the University of Wisconsin–Madison since 1975. He is known for his application of a branch of mathematics known as chaos theory to economic theory and econometrics. In 1998, he was elected to the National Academy of Sciences in the Economics Section.\nIn a 1972 paper, co-authored with Leonard Mirman, Brock provided the first stochastic version of the neoclassical growth model, thereby paving the way for later developments such as real business cycle theory and DSGE models.",
       "url": "https://en.wikipedia.org/wiki/William_A._Brock",
+      "fetched": "2026-12-16"
+    },
+    "William Bialek": {
+      "status": "ok",
+      "title": "William Bialek",
+      "pageId": 28355672,
+      "revisionId": 1390786647,
+      "description": "American biophysicist (born 1960)",
+      "extract": "William Samuel Bialek (born 14 August 1960) is a theoretical biophysicist and a professor at Princeton University and The Graduate Center, CUNY. Much of his work, which has ranged over a wide variety of theoretical problems at the interface of physics and biology, centers around whether various functions of living beings are optimal, and (if so) whether a precise quantification of their performance approaches limits set by basic physical principles. Best known among these is an influential series of studies applying the principles of information theory to the analysis of the neural encoding of information in the nervous system, showing that aspects of brain function can be described as essentially optimal strategies for adapting to the complex dynamics of the world, making the most of the available signals in the face of fundamental physical constraints and limitations.\nBialek received his AB (1979) and PhD (1983) degrees in Biophysics from the University of California, Berkeley. After postdoctoral appointments at the Rijksuniversiteit Groningen in the Netherlands and at the Kavli Institute for Theoretical Physics in Santa Barbara, he returned to Berkeley to join the faculty in 1986. In late 1990 he moved to the newly formed NEC Research Institute (now the NEC Laboratories) in Princeton. He is currently the John Archibald Wheeler/Battelle Professor in Physics at Princeton University, and a member of the multidisciplinary Lewis–Sigler Institute. In addition, he serves as Visiting Presidential Professor of Physics at CUNY Graduate Center.",
+      "url": "https://en.wikipedia.org/wiki/William_Bialek",
       "fetched": "2026-12-16"
     },
     "William C. Clark": {

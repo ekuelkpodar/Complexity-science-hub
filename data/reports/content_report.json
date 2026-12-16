@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 635,
+  "conceptsWithContent": 654,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -218,6 +218,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Complex_adaptive_system"
+    },
+    {
+      "concept": "Complex Contagion",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complex_Contagion",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_contagion"
     },
     {
       "concept": "Complex Networks",
@@ -521,6 +528,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Error_threshold_(evolution)"
     },
     {
+      "concept": "Error and Attack Tolerance",
+      "originalUrl": "https://en.wikipedia.org/wiki/Error_and_Attack_Tolerance",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Robustness_of_complex_networks"
+    },
+    {
       "concept": "Evolutionary AI",
       "originalUrl": "https://en.wikipedia.org/wiki/Evolutionary_AI",
       "originalStatus": "missing",
@@ -533,6 +547,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma"
+    },
+    {
+      "concept": "Explosive Percolation",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Explosive_percolation"
     },
     {
       "concept": "Feedback Loops",
@@ -575,6 +596,20 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Fractal"
+    },
+    {
+      "concept": "Free Energy Principle",
+      "originalUrl": "https://en.wikipedia.org/wiki/Free_Energy_Principle",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Free_energy_principle"
+    },
+    {
+      "concept": "Friendship Paradox",
+      "originalUrl": "https://en.wikipedia.org/wiki/Friendship_Paradox",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Friendship_paradox"
     },
     {
       "concept": "Gene Regulatory Networks",
@@ -687,6 +722,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_model"
+    },
+    {
+      "concept": "Information Bottleneck",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Bottleneck",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Information_bottleneck_method"
     },
     {
       "concept": "Information Cascades",
@@ -878,6 +920,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Microbial_ecology"
     },
     {
+      "concept": "Minimum Description Length",
+      "originalUrl": "https://en.wikipedia.org/wiki/Minimum_Description_Length",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Minimum_description_length"
+    },
+    {
+      "concept": "Modularity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Modularity",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Modularity",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Modularity_(networks)"
+    },
+    {
       "concept": "Multi-Agent AI",
       "originalUrl": "https://en.wikipedia.org/wiki/Multi-Agent_AI",
       "originalStatus": "missing",
@@ -962,11 +1018,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Network_theory"
     },
     {
+      "concept": "Network Motifs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Motifs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_motif"
+    },
+    {
       "concept": "Neural Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Neural_Networks",
       "originalStatus": "redirect",
       "originalResolvedTitle": "Neural network",
       "correctedUrl": "https://en.wikipedia.org/wiki/Neural_network_(biology)"
+    },
+    {
+      "concept": "Neural Scaling Laws",
+      "originalUrl": "https://en.wikipedia.org/wiki/Neural_Scaling_Laws",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Neural_scaling_law"
     },
     {
       "concept": "Neutral Networks",
@@ -1074,6 +1144,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Elite_theory"
     },
     {
+      "concept": "Preferential Attachment",
+      "originalUrl": "https://en.wikipedia.org/wiki/Preferential_Attachment",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Preferential_attachment"
+    },
+    {
       "concept": "Probabilistic Automata",
       "originalUrl": "https://en.wikipedia.org/wiki/Probabilistic_Automata",
       "originalStatus": "missing",
@@ -1149,6 +1226,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Reversible_computing"
+    },
+    {
+      "concept": "Rule 110 Universality",
+      "originalUrl": "https://en.wikipedia.org/wiki/Rule_110_Universality",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Rule_110"
     },
     {
       "concept": "Scaling Laws",
@@ -1284,6 +1368,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Statistics_of_Deadly_Quarrels"
     },
     {
+      "concept": "Stochastic Block Models",
+      "originalUrl": "https://en.wikipedia.org/wiki/Stochastic_Block_Models",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Stochastic_block_model"
+    },
+    {
       "concept": "Strange Attractors",
       "originalUrl": "https://en.wikipedia.org/wiki/Strange_Attractors",
       "originalStatus": "ok",
@@ -1296,6 +1387,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Structural Holes",
+      "originalUrl": "https://en.wikipedia.org/wiki/Structural_Holes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Structural_holes"
     },
     {
       "concept": "Supply Chains",
@@ -1424,7 +1522,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 613,
+  "peopleWithLinks": 626,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1580,7 +1678,7 @@
       "domain": "Advanced Networks and Information",
       "order": 26,
       "concepts": 27,
-      "withContent": 0
+      "withContent": 19
     },
     {
       "domain": "Game Theory and Strategic Interaction",

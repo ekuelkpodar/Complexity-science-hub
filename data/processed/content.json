@@ -2363,6 +2363,35 @@
         "row": 55
       }
     },
+    "concept-complex-contagion": {
+      "conceptId": "concept-complex-contagion",
+      "summary": "Complex contagion is the phenomenon in social networks in which several sources of exposure to an innovation are needed before an individual adopts a change in behaviour. Unlike simple contagion, such as a disease, it may not spread after a single contact with an \"infected\" neighbour. How it spreads can depend on many social and economic factors, such as how many of one's friends adopt the idea, how many cannot influence the individual, and the individual's own readiness to change.",
+      "wikipedia": {
+        "title": "Complex contagion",
+        "url": "https://en.wikipedia.org/wiki/Complex_contagion",
+        "description": "Social networking phenomenon",
+        "extract": "Complex contagion is the phenomenon in social networks in which multiple sources of exposure to an innovation are required before an individual adopts the change of behavior. It differs from simple contagion in that unlike a disease, it may not be possible for the innovation to spread after only one incident of contact with an infected neighbor. The spread of complex contagion across a network of people may depend on many social and economic factors; for instance, how many of one's friends adopt the new idea as well as how many of them cannot influence the individual, as well as their own disposition in embracing change.",
+        "revisionId": 1383141857,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Complex_Contagion",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Complex_contagion"
+      },
+      "diagram": "network",
+      "people": [
+        "Damon Centola",
+        "Michael Macy"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 645
+      }
+    },
     "concept-complex-interdependence": {
       "conceptId": "concept-complex-interdependence",
       "summary": "Complex interdependence is a concept in international relations and international political economy put forward by Robert Keohane and Joseph Nye in the 1970s to describe the emerging global political economy. It holds that relations between states are becoming ever deeper and more complex, and that these webs of economic interdependence undermine state power and raise the influence of transnational non-state actors. It can be examined through both liberal and realist lenses.",
@@ -5115,6 +5144,35 @@
         "row": 76
       }
     },
+    "concept-error-and-attack-tolerance": {
+      "conceptId": "concept-error-and-attack-tolerance",
+      "summary": "Robustness — the ability to withstand failures and perturbations — is a critical attribute of many complex systems, including complex networks. Its study matters in many fields: in ecology for how ecosystems respond to disturbances such as species extinctions, in biology for diseases and mutations, in economics for the stability and risks of banking systems, and in engineering for the resilience of infrastructure networks such as the Internet and power grids.",
+      "wikipedia": {
+        "title": "Robustness of complex networks",
+        "url": "https://en.wikipedia.org/wiki/Robustness_of_complex_networks",
+        "description": "Ability of a complex network to withstand failures and perturbations",
+        "extract": "Robustness, the ability to withstand failures and perturbations, is a critical attribute of many complex systems including complex networks.\nThe study of robustness in complex networks is important for many fields. In ecology, robustness is an important attribute of ecosystems, and can give insight into the reaction to disturbances such as the extinction of species. For biologists, network robustness can help the study of diseases and mutations, and how to recover from some mutations. In economics, network robustness principles can help understanding of the stability and risks of banking systems. And in engineering, network robustness can help to evaluate the resilience of infrastructure networks such as the Internet or power grids.",
+        "revisionId": 1377429348,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Error_and_Attack_Tolerance",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Robustness_of_complex_networks"
+      },
+      "diagram": "network",
+      "people": [
+        "Réka Albert",
+        "Albert-László Barabási"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 638
+      }
+    },
     "concept-error-threshold": {
       "conceptId": "concept-error-threshold",
       "summary": "In evolutionary biology and population genetics, the error threshold, or critical mutation rate, is a limit on the number of base pairs a self-replicating molecule can have before mutation destroys its information over later generations. It is central to understanding \"Eigen's paradox\" and belongs to the study of the origins of life before DNA, when the first self-replicators may have been small, ribozyme-like RNA molecules.",
@@ -5430,6 +5488,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 604
+      }
+    },
+    "concept-explosive-percolation": {
+      "conceptId": "concept-explosive-percolation",
+      "summary": "Explosive percolation is the emergence of large-scale connectivity in a random network that grows under a rule designed to delay that connectivity. The appearance of a giant connected component is a well-known phase transition in percolation theory. In 2009 Dimitris Achlioptas, Raissa D'Souza and Joel Spencer proposed a variant of the Erdős–Rényi model, the \"product rule\", which adds a small selection bias: of two candidate edges, keep the one that would join smaller clusters.",
+      "wikipedia": {
+        "title": "Explosive percolation",
+        "url": "https://en.wikipedia.org/wiki/Explosive_percolation",
+        "description": null,
+        "extract": "Explosive percolation refers to the emergence of large-scale connectivity in a random network that grows under a rule designed to delay that connectivity. The emergence of a large macroscopic connected component is a commonly known phase transition in percolation theory and is also known as the formation of a giant component. In 2009, the work by Dimitris Achlioptas, Raissa D'Souza, and Joel Spencer proposed a variant of the Erdős–Rényi model (ER) known as the 'product rule'. In this work they introduce a small selection bias: sample two edges, for each candidate edge, take the product (a sum variant also exists) of the sizes of the two clusters that the edge would have joined, and then choose the edge with a smaller product. As a consequence of this selection bias, smaller clusters are favoured, causing the formation of the giant component to be delayed. The standard percolation result shows that the giant component forms when the number of links is roughly 0.5n whereas the product rule delayed this transition to 0.888n. Here n refers to the number of nodes in the network.\nA more surprising aspect of this transition apart from delaying the formation of giant components is the fact that once this transition occurs, it is extremely abrupt – a phenomenon they termed explosive percolation. The authors measured the number of time steps from the point when the size of the largest cluster is just smaller than n until the stage where the large cluster is of the size n/2. They measured how this Δt scales with n and found that while the ER model scales linearly (Δt∼n1), the product rule transition scales sublinearly (Δt∼n2/3). As the system size increases, the window relative to the system size (Δt/n) shrinks to zero, showing an abrupt jump in connectivity.",
+        "revisionId": 1389977895,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": null,
+        "originalStatus": "none",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Explosive_percolation"
+      },
+      "diagram": "phase-transition",
+      "people": [
+        "Raissa D'Souza",
+        "Joel Spencer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 654
       }
     },
     "concept-exponential-random-graph-models": {
@@ -5899,6 +5986,60 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 54
+      }
+    },
+    "concept-free-energy-principle": {
+      "conceptId": "concept-free-energy-principle",
+      "summary": "The free energy principle is a variational principle of self-organisation from information physics. Applied to neurobiology, it suggests that the brain reduces surprise or uncertainty by making predictions from generative models and using sensory input to minimise variational free energy — equivalently, to maximise model evidence. This casts perception as Bayesian inference and action–perception cycles as active inference, in which sensory feedback refines prediction-guided action.",
+      "wikipedia": {
+        "title": "Free energy principle",
+        "url": "https://en.wikipedia.org/wiki/Free_energy_principle",
+        "description": "Hypothesis in neuroscience",
+        "extract": "The free energy principle is a variational principle of self-organization from information physics. Its application to neurobiology suggests that the brain reduces surprise or uncertainty by making predictions based on generative models and uses sensory input to minimize variational free energy or, equivalently, maximize model evidence. This casts perception as Bayesian inference and action-perception cycles as active inference, where sensory feedback refines prediction-guided actions. Wide-ranging applications of the principle have addressed brain function, perception, and action. Its general applicability to living systems has been pursued.",
+        "revisionId": 1386010596,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Free_Energy_Principle",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Free_energy_principle"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "Karl Friston"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 650
+      }
+    },
+    "concept-friendship-paradox": {
+      "conceptId": "concept-friendship-paradox",
+      "summary": "The friendship paradox is the phenomenon, first observed by the sociologist Scott L. Feld in 1991, that an individual's friends typically have more friends than the individual does. It can be explained as a sampling bias: people with many friends are more likely to be in one's own friend group. Most people nevertheless believe they have more friends than their friends have.",
+      "wikipedia": {
+        "title": "Friendship paradox",
+        "url": "https://en.wikipedia.org/wiki/Friendship_paradox",
+        "description": "Phenomenon that most people have fewer friends than their friends have, on average",
+        "extract": "The friendship paradox is the phenomenon first observed by the sociologist Scott L. Feld in 1991 that typically, an individual's friends have more friends than that individual. It can be explained as a form of sampling bias in which people with more friends are more likely to be in one's own friend group. In other words, one is less likely to be friends with someone who has very few friends. In contradiction to this, most people believe that they have more friends than their friends have.\nThe same observation was also applied more generally to social networks defined by other relations than friendship: for instance, most people's sexual partners have had (on the average) a greater number of sexual partners than they have.\nThe friendship paradox is an example of how network structure can significantly distort an individual's local observations.",
+        "revisionId": 1388537993,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Friendship_Paradox",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Friendship_paradox"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 644
       }
     },
     "concept-fundamental-diagram-of-traffic-flow": {
@@ -6983,6 +7124,30 @@
         "row": 508
       }
     },
+    "concept-homophily": {
+      "conceptId": "concept-homophily",
+      "summary": "Homophily is the tendency of individuals to associate and bond with similar others, as in \"birds of a feather flock together\". Over a hundred network studies have observed it in some form, establishing that similarity is associated with connection, along dimensions such as age, gender, class and organisational role. Its opposite is heterophily.",
+      "wikipedia": {
+        "title": "Homophily",
+        "url": "https://en.wikipedia.org/wiki/Homophily",
+        "description": "Process by which people befriend similar people",
+        "extract": "Homophily (from Ancient Greek ὁμός (homós) 'same, common' and φιλία (philía) 'friendship, love') is a concept in sociology describing the tendency of individuals to associate and bond with similar others, as in the proverb \"birds of a feather flock together\". The presence of homophily has been discovered in a vast array of network studies: over 100 studies have observed homophily in some form or another, and they establish that similarity is associated with connection. The categories on which homophily occurs include age, gender, class, and organizational role.\nThe opposite of homophily is heterophily or intermingling. Individuals in homophilic relationships share common characteristics (beliefs, values, education, etc.) that make communication and relationship formation easier. Homophily between mated pairs in animals has been extensively studied in the field of evolutionary biology, where it is known as assortative mating. Homophily between mated pairs is common within natural animal mating populations.\nHomophily has a variety of consequences for social and economic outcomes.",
+        "revisionId": 1383144670,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Paul Lazarsfeld",
+        "Robert Merton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 643
+      }
+    },
     "concept-hopf-bifurcation": {
       "conceptId": "concept-hopf-bifurcation",
       "summary": "A Hopf bifurcation occurs when varying a parameter makes a system's trajectories switch from being attracted to (or repelled by) a fixed point to being attracted to (or repelled by) a periodic oscillation. It is seen in systems from radio oscillators to railway bogies and badly loaded trailers, where steady motion becomes oscillatory as a parameter changes, and in fluid flows that turn from steady to unsteady.",
@@ -7184,6 +7349,27 @@
         "row": 473
       }
     },
+    "concept-hyperbolic-network-geometry": {
+      "conceptId": "concept-hyperbolic-network-geometry",
+      "summary": "A hyperbolic geometric graph, or hyperbolic geometric network, is a spatial network whose nodes are scattered, according to a probability density, in a hyperbolic space of constant negative curvature, with an edge between two nodes if they are close under some function of the distance — either a deterministic threshold or a connection probability that decays with distance. It generalises the random geometric graph, whose embedding space is Euclidean.",
+      "wikipedia": {
+        "title": "Hyperbolic geometric graph",
+        "url": "https://en.wikipedia.org/wiki/Hyperbolic_geometric_graph",
+        "description": null,
+        "extract": "A hyperbolic geometric graph (HGG) or hyperbolic geometric network (HGN) is a special type of spatial network where (1) latent coordinates of nodes are sprinkled according to a probability density function into a hyperbolic space of constant negative curvature and (2) an edge between two nodes is present if they are close according to a function of the metric (typically either a Heaviside step function resulting in deterministic connections between vertices closer than a certain threshold distance, or a decaying function of hyperbolic distance yielding the connection probability). A HGG generalizes a random geometric graph (RGG) whose embedding space is Euclidean.",
+        "revisionId": 1314054230,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 655
+      }
+    },
     "concept-hypercycles": {
       "conceptId": "concept-hypercycles",
       "summary": "A hypercycle is an abstract model of the organisation of self-replicating molecules linked in a cyclic, autocatalytic way. Manfred Eigen introduced it in differential-equation form in 1967 and later extended it with Peter Schuster. It was proposed as a solution to the error threshold problem met when modelling replicating molecules on the primordial Earth, explaining how life could have begun with genetic sequences too short to store all essential information on their own.",
@@ -7329,6 +7515,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 167
+      }
+    },
+    "concept-information-bottleneck": {
+      "conceptId": "concept-information-bottleneck",
+      "summary": "The information bottleneck method is a technique in information theory introduced by Naftali Tishby, Fernando C. Pereira and William Bialek. It finds the best trade-off between accuracy and compression when summarising — for example clustering — a random variable X, given its joint distribution with an observed relevant variable Y. Its applications include distributional clustering and dimension reduction, and it has more recently been suggested as a theoretical foundation for deep learning.",
+      "wikipedia": {
+        "title": "Information bottleneck method",
+        "url": "https://en.wikipedia.org/wiki/Information_bottleneck_method",
+        "description": "Technique in information theory",
+        "extract": "The information bottleneck method is a technique in information theory introduced by Naftali Tishby, Fernando C. Pereira, and William Bialek. It is designed for finding the best tradeoff between accuracy and complexity (compression) when summarizing (e.g. clustering) a random variable X, given a joint probability distribution p(X,Y) between X and an observed relevant variable Y - and self-described as providing \"a surprisingly rich framework for discussing a variety of problems in signal processing and learning\".\nApplications include distributional clustering and dimension reduction, and more recently it has been suggested as a theoretical foundation for deep learning. It generalized the classical notion of minimal sufficient statistics from parametric statistics to arbitrary distributions, not necessarily of exponential form. It does so by relaxing the sufficiency condition to capture some fraction of the mutual information with the relevant variable Y.\nThe information bottleneck can also be viewed as a rate distortion problem, with a distortion function that measures how well Y is predicted from a compressed representation T compared to its direct prediction from X. This interpretation provides a general iterative algorithm for solving the information bottleneck trade-off and calculating the information curve from the distribution p(X,Y).\nLet the compressed representation be given by random variable T. The algorithm minimizes the following functional with respect to conditional distribution p(t|x): [equation omitted — see the article]\nwhere I(X;T) and I(T;Y) are the mutual information of X and T, and of T and Y, respectively, and β is a Lagrange multiplier.",
+        "revisionId": 1388400345,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Information_Bottleneck",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Information_bottleneck_method"
+      },
+      "diagram": "information-channel",
+      "people": [
+        "Naftali Tishby",
+        "William Bialek"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 647
       }
     },
     "concept-information-cascades": {
@@ -7638,6 +7853,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 265
+      }
+    },
+    "concept-integrated-information-theory": {
+      "conceptId": "concept-integrated-information-theory",
+      "summary": "Integrated information theory (IIT) proposes a mathematical model of the consciousness of a system. It is a framework meant ultimately to explain why some physical systems, such as human brains, are conscious; to infer whether any physical system is conscious, to what degree and with what experience; why experiences feel the way they do; and what it would take for other systems to be conscious.",
+      "wikipedia": {
+        "title": "Integrated information theory",
+        "url": "https://en.wikipedia.org/wiki/Integrated_information_theory",
+        "description": "Theory within consciousness research",
+        "extract": "Integrated information theory (IIT) proposes a mathematical model for the consciousness of a system. It comprises a framework ultimately intended to explain why some physical systems (such as human brains) are conscious, and to be capable of providing a concrete inference about whether any physical system is conscious, to what degree, and what particular experience it has; why they feel the particular way they do in particular states (e.g. why our visual field appears extended when we gaze out at the night sky), and what it would take for other physical systems to be conscious (Are other animals conscious? Might the whole universe be?). The theory inspired the development of new clinical techniques to empirically assess consciousness in unresponsive patients.\nAccording to IIT, integrated information (Φ) corresponds to the quantity of consciousness. That is, a system's consciousness (what it is like subjectively) is conjectured to be mathematically described by the system's causal structure (what it is like objectively). Therefore, it should be possible to account for the conscious experience of a physical system by unfolding its complete causal powers.\nIIT was proposed by neuroscientist Giulio Tononi in 2004. Despite significant interest, IIT remains controversial. In 2023, a number of scholars characterized it as unfalsifiable pseudoscience for lacking sufficient empirical support, a claim reiterated in a 2025 Nature Neuroscience commentary. A survey of researchers in the field found only a small minority fully endorsing the \"pseudoscience\" label. Other researchers have defended the theory in response.",
+        "revisionId": 1391269132,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Giulio Tononi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 649
       }
     },
     "concept-interdependent-networks": {
@@ -9590,6 +9828,62 @@
         "row": 584
       }
     },
+    "concept-minimum-description-length": {
+      "conceptId": "concept-minimum-description-length",
+      "summary": "Minimum description length (MDL) is a model-selection principle in which the shortest description of the data is judged to be the best model. MDL methods learn from a data-compression perspective and are sometimes described as mathematical applications of Occam's razor; the principle extends to other forms of inductive inference such as estimation and sequential prediction. It originates mostly in information theory and has been developed further in statistics, theoretical computer science and machine learning.",
+      "wikipedia": {
+        "title": "Minimum description length",
+        "url": "https://en.wikipedia.org/wiki/Minimum_description_length",
+        "description": "Model selection principle",
+        "extract": "Minimum description length (MDL) is a model selection principle where the shortest description of the data is judged to be the best model. MDL methods learn through a data compression perspective and are sometimes described as mathematical applications of Occam's razor. The MDL principle can be extended to other forms of inductive inference and learning, for example to estimation and sequential prediction, without explicitly identifying a single model of the data.\nMDL has its origins mostly in information theory and has been further developed within the general fields of statistics, theoretical computer science and machine learning, and more narrowly computational learning theory.\nHistorically, there are different, yet interrelated, usages of the definite noun phrase \"the minimum description length principle\" that vary in what is meant by description:",
+        "revisionId": 1388840927,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Minimum_Description_Length",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Minimum_description_length"
+      },
+      "diagram": "complexity-measure",
+      "people": [
+        "Jorma Rissanen"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 646
+      }
+    },
+    "concept-modularity": {
+      "conceptId": "concept-modularity",
+      "summary": "Modularity is a measure of how strongly a network divides into modules, also called groups, clusters or communities: networks with high modularity have dense connections within modules and sparse connections between them. It is often used in optimisation methods for detecting community structure, and biological networks, including animal brains, are highly modular. However, modularity maximisation is not statistically consistent — it finds communities even in fully random graphs — so it cannot by itself identify statistically significant community structure.",
+      "wikipedia": {
+        "title": "Modularity (networks)",
+        "url": "https://en.wikipedia.org/wiki/Modularity_(networks)",
+        "description": "Measure of network community structure",
+        "extract": "Modularity is a measure of the structure of networks or graphs which measures the strength of division of a network into modules (also called groups, clusters or communities). Networks with high modularity have dense connections between the nodes within modules but sparse connections between nodes in different modules. Modularity is often used in optimization methods for detecting community structure in networks. Biological networks, including animal brains, exhibit a high degree of modularity. However, modularity maximization is not statistically consistent, and finds communities in its own null model, i.e. fully random graphs, and therefore it cannot be used to find statistically significant community structures in empirical networks. Furthermore, it has been shown that modularity suffers a resolution limit and, therefore, it is unable to detect small communities.",
+        "revisionId": 1366148978,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Modularity",
+        "originalStatus": "ok",
+        "originalResolvedTitle": "Modularity",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Modularity_(networks)"
+      },
+      "diagram": "network",
+      "people": [
+        "Mark Newman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 640
+      }
+    },
     "concept-monte-carlo-methods": {
       "conceptId": "concept-monte-carlo-methods",
       "summary": "Monte Carlo methods are a broad class of algorithms that obtain numerical results by repeated random sampling — using randomness to solve problems that may be deterministic in principle. They were conceived by the mathematician Stanisław Ulam and are used mainly for optimisation, numerical integration and generating samples from probability distributions, for example in risk assessments with large input uncertainties.",
@@ -10139,6 +10433,34 @@
         "row": 448
       }
     },
+    "concept-network-motifs": {
+      "conceptId": "concept-network-motifs",
+      "summary": "Network motifs are recurrent, statistically significant subgraphs or patterns within a larger graph. Biological, social and technological networks can all be represented as graphs containing many kinds of subgraph, and motifs are those that repeat within a network or across networks. Each motif, defined by a particular pattern of interactions between nodes, may reflect a framework in which particular functions are achieved efficiently, which is why motifs are important.",
+      "wikipedia": {
+        "title": "Network motif",
+        "url": "https://en.wikipedia.org/wiki/Network_motif",
+        "description": "Type of sub-graph",
+        "extract": "Network motifs are recurrent and statistically significant subgraphs or patterns of a larger graph. All networks, including biological networks, social networks, technological networks (e.g., computer networks and electrical circuits) and more, can be represented as graphs, which include a wide variety of subgraphs.\nNetwork motifs are sub-graphs that repeat themselves in a specific network or even among various networks. Each of these sub-graphs, defined by a particular pattern of interactions between vertices, may reflect a framework in which particular functions are achieved efficiently. Indeed, motifs are of notable importance largely because they may reflect functional properties. They have recently gathered much attention as a useful concept to uncover structural design principles of complex networks. Although network motifs may provide a deep insight into the network's functional abilities, their detection is computationally challenging.",
+        "revisionId": 1389956704,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Network_Motifs",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Network_motif"
+      },
+      "diagram": "network",
+      "people": [
+        "Uri Alon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 639
+      }
+    },
     "concept-neural-darwinism": {
       "conceptId": "concept-neural-darwinism",
       "summary": "Neural Darwinism is a selectionist, neo-Darwinian approach to understanding global brain function, proposed by the American biologist and Nobel laureate Gerald Edelman. His 1987 book Neural Darwinism introduced the theory of neuronal group selection, which tries to explain global brain function and has roots in the 1978 book by Edelman and Mountcastle, The Mindful Brain.",
@@ -10213,6 +10535,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 238
+      }
+    },
+    "concept-neural-scaling-laws": {
+      "conceptId": "concept-neural-scaling-laws",
+      "summary": "In machine learning, a neural scaling law is an empirical scaling law describing how neural network performance changes as key factors are scaled up or down — typically the number of parameters, the size of the training dataset and the training cost. Some models also gain performance by scaling inference through more test-time compute, extending scaling laws from training to deployment.",
+      "wikipedia": {
+        "title": "Neural scaling law",
+        "url": "https://en.wikipedia.org/wiki/Neural_scaling_law",
+        "description": "Statistical law in machine learning",
+        "extract": "In machine learning, a neural scaling law is an empirical scaling law that describes how neural network performance changes as key factors are scaled up or down. These factors typically include the number of parameters, training dataset size, and training cost. Some models also exhibit performance gains by scaling inference through increased test-time compute (TTC), extending neural scaling laws beyond training to the deployment phase.",
+        "revisionId": 1385242056,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Neural_Scaling_Laws",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Neural_scaling_law"
+      },
+      "diagram": "scaling",
+      "people": [
+        "Jared Kaplan"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 653
       }
     },
     "concept-neural-tangent-kernel": {
@@ -10796,6 +11146,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 299
+      }
+    },
+    "concept-partial-information-decomposition": {
+      "conceptId": "concept-partial-information-decomposition",
+      "summary": "Partial information decomposition is an extension of information theory that aims to generalise the pairwise relations it describes to interactions among multiple variables. It has been shown, however, that it is not mathematically an extension of classical information theory, because the core properties of classical information theory generally cannot all be satisfied at once in a partial information decomposition.",
+      "wikipedia": {
+        "title": "Partial information decomposition",
+        "url": "https://en.wikipedia.org/wiki/Partial_information_decomposition",
+        "description": null,
+        "extract": "Partial Information Decomposition is an extension of information theory, that aims to generalize the pairwise relations described by information theory to the interaction of multiple variables.\nIt has been shown, however, that Partial Information Decomposition is mathematically not an extension of classical information theory as core properties/axioms of classical information theory can generally not be simultaneously fulfilled for Partial Information Decomposition.",
+        "revisionId": 1379824554,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "information-channel",
+      "people": [
+        "Randall Beer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 648
       }
     },
     "concept-particle-swarm-optimization": {
@@ -11515,6 +11888,37 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 277
+      }
+    },
+    "concept-preferential-attachment": {
+      "conceptId": "concept-preferential-attachment",
+      "summary": "A preferential attachment process is any of a class of processes in which some quantity, typically wealth or credit, is shared out among individuals or objects according to how much they already have, so the already wealthy receive more. It has also gone by the names Yule process, cumulative advantage, \"the rich get richer\" and the Matthew effect, and is related to Gibrat's law. Its main scientific interest is that, in suitable circumstances, it can generate power-law distributions.",
+      "wikipedia": {
+        "title": "Preferential attachment",
+        "url": "https://en.wikipedia.org/wiki/Preferential_attachment",
+        "description": "Stochastic process formalizing cumulative advantage",
+        "extract": "A preferential attachment process is any of a class of processes in which some quantity, typically some form of wealth or credit, is distributed among a number of individuals or objects according to how much they already have, so that those who are already wealthy receive more than those who are not.\n\"Preferential attachment\" is only the most recent of many names that have been given to such processes. They are also referred to under the names Yule process, cumulative advantage, the rich get richer, and the Matthew effect. They are also related to Gibrat's law.\nThe principal reason for scientific interest in preferential attachment is that it can, under suitable circumstances, generate power law distributions. If preferential attachment is non-linear, measured distributions may deviate from a power law. These mechanisms may generate distributions which are approximately power law over transient periods.",
+        "revisionId": 1390812768,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Preferential_Attachment",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Preferential_attachment"
+      },
+      "diagram": "network",
+      "people": [
+        "Herbert Simon",
+        "Derek de Solla Price",
+        "Albert-László Barabási",
+        "Réka Albert"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 637
       }
     },
     "concept-probabilistic-automata": {
@@ -12480,6 +12884,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 90
+      }
+    },
+    "concept-rule-110-universality": {
+      "conceptId": "concept-rule-110-universality",
+      "summary": "Rule 110 is an elementary cellular automaton whose behaviour lies on the boundary between stability and chaos. Like Conway's Game of Life, Rule 110 with a particular repeating background pattern is known to be Turing complete, which means that in principle any calculation or computer program can be simulated with it.",
+      "wikipedia": {
+        "title": "Rule 110",
+        "url": "https://en.wikipedia.org/wiki/Rule_110",
+        "description": "Elementary cellular automaton",
+        "extract": "The Rule 110 cellular automaton (often called simply Rule 110) is an elementary cellular automaton with interesting behavior on the boundary between stability and chaos. In this respect, it is similar to Conway's Game of Life: like the Game of Life, Rule 110 with a particular repeating background pattern is known to be Turing complete. This implies that, in principle, any calculation or computer program can be simulated using this automaton.",
+        "revisionId": 1391681020,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Rule_110_Universality",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Rule_110"
+      },
+      "diagram": "cellular-automaton",
+      "people": [
+        "Matthew Cook"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 652
       }
     },
     "concept-rule-30": {
@@ -13909,6 +14341,55 @@
         "row": 316
       }
     },
+    "concept-stigmergy": {
+      "conceptId": "concept-stigmergy",
+      "summary": "Stigmergy is a mechanism of indirect coordination between agents or actions through the environment: the trace an action leaves in the environment stimulates a following action by the same or another agent. It is a form of self-organisation that produces complex, seemingly intelligent structures without planning, control or even direct communication. By offloading memory to the environment and computation to the interaction between agents and traces, very simple organisms can perform complex distributed cognition.",
+      "wikipedia": {
+        "title": "Stigmergy",
+        "url": "https://en.wikipedia.org/wiki/Stigmergy",
+        "description": "Social network mechanism of indirect coordination",
+        "extract": "Stigmergy (/ˈstɪɡmərdʒi/ STIG-mər-jee) is a mechanism of indirect coordination, through the environment, between agents or actions. The principle is that the trace left in the environment by an individual action stimulates the performance of a succeeding action by the same or different agent. Agents that respond to traces in the environment receive positive fitness benefits, reinforcing the likelihood of these behaviors' becoming fixed within a population over time.\nStigmergy is a form of self-organization. It produces complex, seemingly intelligent structures, without need for any planning, control, or even direct communication between the agents. As such it supports efficient collaboration between extremely simple agents, who may lack memory or individual awareness of one another. By offloading memory to the environment (as stigmergic traces), and computation to interaction between agents and traces, complex distributed cognition is performed by remarkably simple organisms. This form of cognition long predates neurons in evolutionary history.",
+        "revisionId": 1364906770,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Pierre-Paul Grassé"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 651
+      }
+    },
+    "concept-stochastic-block-models": {
+      "conceptId": "concept-stochastic-block-models",
+      "summary": "The stochastic block model is a generative model for random graphs that tends to produce graphs with communities — subsets of nodes connected to one another with particular edge densities, for example with edges more common within communities than between them. Its mathematical formulation was first introduced in 1983 in social network analysis by Paul W. Holland and colleagues. It is important in statistics, machine learning and network science as a benchmark for recovering community structure from graph data.",
+      "wikipedia": {
+        "title": "Stochastic block model",
+        "url": "https://en.wikipedia.org/wiki/Stochastic_block_model",
+        "description": "Concept in network science",
+        "extract": "The stochastic block model is a generative model for random graphs. This model tends to produce graphs containing communities, subsets of nodes characterized by being connected with one another with particular edge densities. For example, edges may be more common within communities than between communities. Its mathematical formulation was first introduced in 1983 in the field of social network analysis by Paul W. Holland et al. The stochastic block model is important in statistics, machine learning, and network science, where it serves as a useful benchmark for the task of recovering community structure in graph data.",
+        "revisionId": 1385829869,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Stochastic_Block_Models",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Stochastic_block_model"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 641
+      }
+    },
     "concept-stochastic-resonance": {
       "conceptId": "concept-stochastic-resonance",
       "summary": "Stochastic resonance is a behaviour of nonlinear systems in which random fluctuations produce deterministic changes at the macroscopic level. The system's nonlinearity amplifies certain resonant parts of background noise, so that, immersed in the right amount of noise, the system becomes sensitive to external signals too weak to affect it on their own. It was first proposed in the context of climate.",
@@ -14086,6 +14567,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 601
+      }
+    },
+    "concept-structural-holes": {
+      "conceptId": "concept-structural-holes",
+      "summary": "Structural holes is a concept from social network research, originally developed by Ronald Stuart Burt: a structural hole is a gap between two individuals who have complementary sources of information. Burt introduced it to explain the origin of differences in social capital, suggesting that individuals gain positional advantages or disadvantages from how they are embedded in neighbourhoods and other social structures. Its study spans sociology, economics and computer science.",
+      "wikipedia": {
+        "title": "Structural holes",
+        "url": "https://en.wikipedia.org/wiki/Structural_holes",
+        "description": "Gap between two individuals who have complementary sources to information",
+        "extract": "Structural holes is a concept from social network research, originally developed by Ronald Stuart Burt. A structural hole is understood as a gap between two individuals who have complementary sources to information. The study of structural holes spans the fields of sociology, economics, and computer science. Burt introduced this concept in an attempt to explain the origin of differences in social capital. Burt's theory suggests that individuals hold certain positional advantages/disadvantages from how they are embedded in neighborhoods or other social structures.",
+        "revisionId": 1388627974,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Structural_Holes",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Structural_holes"
+      },
+      "diagram": "network",
+      "people": [
+        "Ronald Burt"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 642
       }
     },
     "concept-stylized-facts": {
@@ -19867,6 +20376,20 @@
         "row": 376
       }
     },
+    "Jared Kaplan": {
+      "name": "Jared Kaplan",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jared Kaplan",
+        "url": "https://en.wikipedia.org/wiki/Jared_Kaplan",
+        "description": "American theoretical physicist and artificial intelligence researcher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 625
+      }
+    },
     "Jay Forrester": {
       "name": "Jay Forrester",
       "researcherId": "person-jay-forrester",
@@ -19977,6 +20500,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 405
+      }
+    },
+    "Joel Spencer": {
+      "name": "Joel Spencer",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Joel Spencer",
+        "url": "https://en.wikipedia.org/wiki/Joel_Spencer",
+        "description": "American mathematician (born 1946)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 627
       }
     },
     "Johan Olsen": {
@@ -20231,6 +20768,20 @@
         "row": 146
       }
     },
+    "Jorma Rissanen": {
+      "name": "Jorma Rissanen",
+      "researcherId": "person-jorma-rissanen",
+      "wikipedia": {
+        "title": "Jorma Rissanen",
+        "url": "https://en.wikipedia.org/wiki/Jorma_Rissanen",
+        "description": "Finnish information theorist (1932–2020)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 618
+      }
+    },
     "Joseph Nye": {
       "name": "Joseph Nye",
       "researcherId": null,
@@ -20369,6 +20920,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 447
+      }
+    },
+    "Karl Friston": {
+      "name": "Karl Friston",
+      "researcherId": "person-karl-friston",
+      "wikipedia": {
+        "title": "Karl J. Friston",
+        "url": "https://en.wikipedia.org/wiki/Karl_J._Friston",
+        "description": "British neuroscientist (born 1959)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 622
       }
     },
     "Karl Pearson": {
@@ -21365,6 +21930,20 @@
         "row": 410
       }
     },
+    "Matthew Cook": {
+      "name": "Matthew Cook",
+      "researcherId": "person-matthew-cook",
+      "wikipedia": {
+        "title": "Matthew Cook",
+        "url": "https://en.wikipedia.org/wiki/Matthew_Cook",
+        "description": "American mathematician (born 1970)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 624
+      }
+    },
     "Matthew Jackson": {
       "name": "Matthew Jackson",
       "researcherId": null,
@@ -21741,6 +22320,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 276
+      }
+    },
+    "Naftali Tishby": {
+      "name": "Naftali Tishby",
+      "researcherId": "person-naftali-tishby",
+      "wikipedia": {
+        "title": "Naftali Tishby",
+        "url": "https://en.wikipedia.org/wiki/Naftali_Tishby",
+        "description": "Israeli computer scientist (1952–2021)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 619
       }
     },
     "Nancy Leveson": {
@@ -22135,6 +22728,20 @@
         "row": 479
       }
     },
+    "Paul Lazarsfeld": {
+      "name": "Paul Lazarsfeld",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Paul Lazarsfeld",
+        "url": "https://en.wikipedia.org/wiki/Paul_Lazarsfeld",
+        "description": "Austrian-American sociologist (1901–1976)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 617
+      }
+    },
     "Paul Longley": {
       "name": "Paul Longley",
       "researcherId": null,
@@ -22387,6 +22994,20 @@
         "row": 534
       }
     },
+    "Pierre-Paul Grassé": {
+      "name": "Pierre-Paul Grassé",
+      "researcherId": "person-pierre-paul-grasse",
+      "wikipedia": {
+        "title": "Pierre-Paul Grassé",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Paul_Grass%C3%A9",
+        "description": "French zoologist (1895–1985)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 623
+      }
+    },
     "Pieter Abbeel": {
       "name": "Pieter Abbeel",
       "researcherId": null,
@@ -22399,6 +23020,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 462
+      }
+    },
+    "Raissa D'Souza": {
+      "name": "Raissa D'Souza",
+      "researcherId": "person-raissa-dsouza",
+      "wikipedia": {
+        "title": "Raissa D'Souza",
+        "url": "https://en.wikipedia.org/wiki/Raissa_D'Souza",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 626
       }
     },
     "Rajesh Rao": {
@@ -22441,6 +23076,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 296
+      }
+    },
+    "Randall Beer": {
+      "name": "Randall Beer",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Randall Beer",
+        "url": "https://en.wikipedia.org/wiki/Randall_Beer",
+        "description": "American roboticist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 621
       }
     },
     "Ray Solomonoff": {
@@ -22903,6 +23552,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 515
+      }
+    },
+    "Ronald Burt": {
+      "name": "Ronald Burt",
+      "researcherId": "person-ronald-burt",
+      "wikipedia": {
+        "title": "Ronald Stuart Burt",
+        "url": "https://en.wikipedia.org/wiki/Ronald_Stuart_Burt",
+        "description": "American sociologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 616
       }
     },
     "Ronald Fisher": {
@@ -23815,6 +24478,20 @@
         "row": 423
       }
     },
+    "Uri Alon": {
+      "name": "Uri Alon",
+      "researcherId": "person-uri-alon",
+      "wikipedia": {
+        "title": "Uri Alon",
+        "url": "https://en.wikipedia.org/wiki/Uri_Alon",
+        "description": "Israeli biologist and academic"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 615
+      }
+    },
     "Uri Wilensky": {
       "name": "Uri Wilensky",
       "researcherId": "person-uri-wilensky",
@@ -24135,6 +24812,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 414
+      }
+    },
+    "William Bialek": {
+      "name": "William Bialek",
+      "researcherId": "person-william-bialek",
+      "wikipedia": {
+        "title": "William Bialek",
+        "url": "https://en.wikipedia.org/wiki/William_Bialek",
+        "description": "American biophysicist (born 1960)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 620
       }
     },
     "William Brock": {
