@@ -1083,6 +1083,30 @@
         "row": 225
       }
     },
+    "concept-brownian-motion": {
+      "conceptId": "concept-brownian-motion",
+      "summary": "Brownian motion is the random motion of particles suspended in a liquid or gas. Its traditional mathematical formulation is the Wiener process, itself often called Brownian motion. The motion typically consists of random fluctuations in a particle's position within a small region of the fluid, followed by relocation to another region, and so on — a pattern that describes a fluid at thermal equilibrium.",
+      "wikipedia": {
+        "title": "Brownian motion",
+        "url": "https://en.wikipedia.org/wiki/Brownian_motion",
+        "description": "Random motion of particles suspended in a fluid",
+        "extract": "Brownian motion is the random motion of particles suspended in a medium (a liquid or a gas). The traditional mathematical formulation of Brownian motion is that of the Wiener process, which is often itself called \"Brownian motion\", even in mathematical sources.\nThis motion pattern typically consists of random fluctuations in a particle's position inside a fluid sub-domain, followed by a relocation to another sub-domain. Each relocation is followed by more fluctuations within the new closed volume. This pattern describes a fluid at thermal equilibrium, defined by a given temperature. Within such a fluid, there exists no preferential direction of flow (as in transport phenomena). More specifically, the fluid's overall linear and angular momenta remain null over time. The kinetic energies of the molecular Brownian motions, together with those of molecular rotations and vibrations, sum up to the caloric component of a fluid's internal energy (the equipartition theorem).\nThis motion is named after the Scottish botanist Robert Brown, who first described the phenomenon in 1827, while looking through a microscope at pollen of the plant Clarkia pulchella immersed in water. In 1900, the French mathematician Louis Bachelier modeled the stochastic process now called Brownian motion in his doctoral thesis, The Theory of Speculation (Théorie de la spéculation), prepared under the supervision of Henri Poincaré. Then, in 1905, theoretical physicist Albert Einstein published a paper in which he modelled the motion of the pollen particles as being moved by individual water molecules, making one of his first major scientific contributions.\nThe direction of the force of atomic bombardment is constantly changing, and at different times the particle is hit more on one side than another, leading to the seemingly random nature of the motion. This explanation of Brownian motion served as convincing evidence that atoms and molecules exist and was further verified experimentally by Jean Perrin in 1908. Perrin was awarded the Nobel Prize in Physics in 1926 \"for his work on the discontinuous structure of matter\".\nThe many-body interactions that yield the Brownian pattern cannot be solved by a model accounting for every involved molecule. Consequently, only probabilistic models applied to molecular populations can be employed to describe it. Two such models of the statistical mechanics, due to Einstein and Smoluchowski, are presented below. Another, pure probabilistic class of models is the class of the stochastic process models. There exist sequences of both simpler and more complicated stochastic processes which converge (in the limit) to Brownian motion (see random walk and Donsker's theorem).",
+        "revisionId": 1385461922,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Albert Einstein",
+        "Norbert Wiener"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 459
+      }
+    },
     "concept-bullwhip-effect": {
       "conceptId": "concept-bullwhip-effect",
       "summary": "The bullwhip effect is a supply-chain phenomenon in which orders to suppliers vary more than sales to buyers, so that demand variability is amplified upstream and inventory swings grow the further one moves up the chain. The concept first appeared in Jay Forrester's Industrial Dynamics (1961) and is also known as the Forrester effect.",
@@ -2116,6 +2140,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 257
+      }
+    },
+    "concept-computational-topology": {
+      "conceptId": "concept-computational-topology",
+      "summary": "Computational, or algorithmic, topology is a subfield of topology that overlaps with computer science, particularly computational geometry and computational complexity theory. Its main concern is developing efficient algorithms for problems that arise naturally in fields such as computational geometry, graphics, robotics, social science, structural biology and chemistry, using methods from computable topology.",
+      "wikipedia": {
+        "title": "Computational topology",
+        "url": "https://en.wikipedia.org/wiki/Computational_topology",
+        "description": "Subfield of mathematical topology",
+        "extract": "Algorithmic topology, or computational topology, is a subfield of topology with an overlap with areas of computer science, in particular, computational geometry and computational complexity theory.\nA primary concern of algorithmic topology, as its name suggests, is to develop efficient algorithms for solving problems that arise naturally in fields such as computational geometry, graphics, robotics, social science, structural biology, and chemistry, using methods from computable topology.",
+        "revisionId": 1383141872,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Computational_Topology",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Computational_topology"
+      },
+      "diagram": null,
+      "people": [
+        "Herbert Edelsbrunner"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 455
       }
     },
     "concept-condorcet-jury-theorem": {
@@ -3187,7 +3239,7 @@
     },
     "concept-echo-state-networks": {
       "conceptId": "concept-echo-state-networks",
-      "summary": "An echo state network is a type of reservoir computer that uses a recurrent neural network with a sparsely connected hidden layer, typically about 1% connectivity, whose connections and weights are fixed and randomly assigned. Only the weights to the output neurons are learned, so the network can produce or reproduce specific temporal patterns; although its behaviour is nonlinear, the error function is quadratic in the trained parameters and so easy to minimise.",
+      "summary": "An echo state network is a type of reservoir computer that uses a recurrent neural network with a sparsely connected hidden layer, typically about 1% connectivity, whose connections and weights are fixed and randomly assigned. Only the weights to the output neurons are learned, so the network can produce or reproduce specific temporal patterns; although its behaviour is nonlinear, the error function is quadratic in the trained parameters and can easily be differentiated to a linear system.",
       "wikipedia": {
         "title": "Echo state network",
         "url": "https://en.wikipedia.org/wiki/Echo_state_network",
@@ -3666,6 +3718,34 @@
         "row": 140
       }
     },
+    "concept-entropy-measures": {
+      "conceptId": "concept-entropy-measures",
+      "summary": "In information theory, the entropy of a random variable quantifies the average level of uncertainty, or information, associated with its possible outcomes — the expected amount of information needed to describe its state, given the probabilities of all possible states. For a discrete random variable it is the negative sum, over all outcomes, of each outcome's probability times the logarithm of that probability.",
+      "wikipedia": {
+        "title": "Entropy (information theory)",
+        "url": "https://en.wikipedia.org/wiki/Entropy_(information_theory)",
+        "description": "Average uncertainty in variable's states",
+        "extract": "In information theory, the entropy of a random variable quantifies the average level of uncertainty or information associated with the variable's potential states or possible outcomes. This measures the expected amount of information needed to describe the state of the variable, considering the distribution of probabilities across all potential states. Given a discrete random variable X, which may be any member x within the set 𝒳 and is distributed according to p:𝒳→[0,1], the entropy is H(X):=−∑x∈𝒳p(x)log⁡p(x), where Σ denotes the sum over the variable's possible values. The choice of base for log, the logarithm, varies for different applications. Base 2 gives the unit of bits (or \"shannons\"), while base e gives \"natural units\" nat, and base 10 gives units of \"dits\", \"bans\", or \"hartleys\". An equivalent definition of entropy is the expected value of the self-information of a variable.\nThe concept of information entropy was introduced by Claude Shannon in his 1948 paper \"A Mathematical Theory of Communication\", and is also referred to as Shannon entropy. Shannon's theory defines a data communication system composed of five elements: an information source, a transmitter, a communication channel, a receiver, and a destination. The \"fundamental problem of communication\" – as expressed by Shannon – is for the receiver to be able to identify what data was generated by the source, based on the signal it receives through the channel. Shannon considered various ways to encode, compress, and transmit messages from a data source, and proved in his source coding theorem that the entropy represents an absolute mathematical limit on how well data from the source can be losslessly compressed onto a perfectly noiseless channel. Shannon strengthened this result considerably for noisy channels in his noisy-channel coding theorem.\nEntropy in information theory is directly analogous to the entropy in statistical thermodynamics. The analogy results when the values of the random variable designate energies of microstates, so Gibbs's formula for the entropy is formally identical to Shannon's formula. Entropy has relevance to other areas of mathematics such as combinatorics and machine learning. The definition can be derived from a set of axioms establishing that entropy should be a measure of how informative the average outcome of a variable is. For a continuous random variable, differential entropy is analogous to entropy. The definition 𝔼[−log⁡p(X)] generalizes the above.",
+        "revisionId": 1384576852,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Entropy_Measures",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Entropy_(information_theory)"
+      },
+      "diagram": "information-channel",
+      "people": [
+        "Alfréd Rényi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 451
+      }
+    },
     "concept-epidemic-spreading": {
       "conceptId": "concept-epidemic-spreading",
       "summary": "Mathematical models of infectious disease project how an epidemic is likely to progress and help inform public-health and plant-health interventions. They combine assumptions or collected statistics with mathematics to estimate parameters for a disease and calculate the effects of interventions such as mass vaccination, helping decide which interventions to use and which to avoid.",
@@ -4029,6 +4109,32 @@
         "row": 408
       }
     },
+    "concept-extreme-value-theory": {
+      "conceptId": "concept-extreme-value-theory",
+      "summary": "Extreme value theory, or extreme value analysis, is the study of extremes in statistical distributions. It is widely used in structural engineering, finance, actuarial science, economics, earth sciences, traffic prediction and geological engineering — for example, to estimate the probability of an unusually large flood, such as the 100-year flood, or the 50-year wave a breakwater must withstand.",
+      "wikipedia": {
+        "title": "Extreme value theory",
+        "url": "https://en.wikipedia.org/wiki/Extreme_value_theory",
+        "description": "Branch of statistics focusing on large deviations",
+        "extract": "Extreme value theory or extreme value analysis (EVA) is the study of extremes in statistical distributions.\nIt is widely used in many disciplines, such as structural engineering, finance, actuarial science, economics, earth sciences, traffic prediction, and geological engineering. For example, EVA might be used in the field of hydrology to estimate the probability of an unusually large flooding event, such as the 100-year flood. Similarly, for the design of a breakwater, a coastal engineer would seek to estimate the 50 year wave and design the structure accordingly.",
+        "revisionId": 1384652219,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [
+        "Ronald Fisher",
+        "Leonard Tippett",
+        "Boris Gnedenko",
+        "Emil Gumbel"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 469
+      }
+    },
     "concept-feigenbaum-constants": {
       "conceptId": "concept-feigenbaum-constants",
       "summary": "The Feigenbaum constants δ and α are two mathematical constants from bifurcation theory that express ratios in the bifurcation diagram of a non-linear map — how quickly successive period-doubling bifurcations crowd together and how the branches shrink. They are named after the physicist Mitchell J. Feigenbaum.",
@@ -4198,6 +4304,30 @@
         "row": 248
       }
     },
+    "concept-fokker-planck-equation": {
+      "conceptId": "concept-fokker-planck-equation",
+      "summary": "The Fokker–Planck equation is a partial differential equation, used in statistical mechanics and information theory, that describes how the probability density of a particle's position or velocity evolves over time under drag forces and random forces, as in Brownian motion. It can be generalised to other observables and is applied in information theory, graph theory, data science, finance and economics. It is named after Adriaan Fokker and Max Planck.",
+      "wikipedia": {
+        "title": "Fokker–Planck equation",
+        "url": "https://en.wikipedia.org/wiki/Fokker%E2%80%93Planck_equation",
+        "description": "Partial differential equation",
+        "extract": "In statistical mechanics and information theory, the Fokker–Planck equation is a partial differential equation that describes the time evolution of the probability density function of the position or velocity of a particle under the influence of drag forces and random forces, as in Brownian motion. The equation can be generalized to other observables as well. The Fokker–Planck equation has multiple applications in information theory, graph theory, data science, finance, economics, etc.\nIt is named after Adriaan Fokker and Max Planck, who described it in 1914 and 1917. It is also known as the Kolmogorov forward equation, after Andrey Kolmogorov, who independently discovered it in 1931. When applied to particle position distributions, it is better known as the Smoluchowski equation (after Marian Smoluchowski), and in this context it is equivalent to the convection–diffusion equation. When applied to particle position and momentum distributions, it is known as the Klein–Kramers equation. The case with zero diffusion is the continuity equation. The Fokker–Planck equation is obtained from the master equation through Kramers–Moyal expansion.\nThe first consistent microscopic derivation of the Fokker–Planck equation in the single scheme of classical and quantum mechanics was performed by Nikolay Bogoliubov and Nikolay Krylov in 1939.",
+        "revisionId": 1389247475,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Adriaan Fokker",
+        "Max Planck"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 462
+      }
+    },
     "concept-food-webs": {
       "conceptId": "concept-food-webs",
       "summary": "A food web, or trophic web, is the natural interconnection of food chains and a graphical representation of what eats what in an ecological community. An organism's position in the web, its trophic level, broadly classifies it as an autotroph or heterotroph — a non-binary classification, since some organisms are mixotrophs. The links of a food web trace feeding pathways, such as where heterotrophs obtain organic matter.",
@@ -4246,6 +4376,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 425
+      }
+    },
+    "concept-fractal-dimensions": {
+      "conceptId": "concept-fractal-dimensions",
+      "summary": "In geometric measure theory, fractal dimensions are consistent statistical indexes of the complexity of patterns: since fractal patterns can vary with scale, their space-filling capacity can be measured in non-integer dimensions. The idea of \"fractured\" dimensions has a long history in mathematics, but the term was brought to prominence by Benoit Mandelbrot after his 1967 paper on self-similarity, which cited earlier work by Lewis Fry Richardson.",
+      "wikipedia": {
+        "title": "Fractal dimension",
+        "url": "https://en.wikipedia.org/wiki/Fractal_dimension",
+        "description": "Real-valued number of spatial dimensions",
+        "extract": "In geometric measure theory, fractal dimensions enable consistent statistical indexes of complexity in patterns. Since fractal patterns can be scale-variant, measuring space-filling capacity should be possible in non-integer (fractal) dimensions.\nThe main idea of \"fractured\" dimensions has a long history in mathematics, but the term itself was brought to the fore by Benoit Mandelbrot based on his 1967 paper on self-similarity, where he discusses fractional dimensions. In that paper, Mandelbrot cited previous work by Lewis Fry Richardson describing the counter-intuitive notion that a coastline's measured length changes with the length of the measuring stick used (see Fig. 1). In terms of that notion, the fractal dimension of a coastline quantifies how the number of scaled measuring sticks required to measure the coastline changes with the scale applied to the stick. There are several formal mathematical definitions of fractal dimension that build on this basic concept of change in detail with change in scale, see § Examples below.\nUltimately, the term fractal dimension became the phrase with which Mandelbrot himself became most comfortable with respect to encapsulating the meaning of the word fractal, a term he created. After several iterations over years, Mandelbrot settled on this use of the language: \"to use fractal without a pedantic definition, to use fractal dimension as a generic term applicable to all the variants\".\nOne non-trivial example is the fractal dimension of a Koch snowflake. It has a topological dimension of 1, but it is by no means rectifiable: the length of the curve between any two points on the Koch snowflake is infinite. No small piece of it is line-like, but rather it is composed of an infinite number of segments joined at different angles. The fractal dimension of a curve can be explained intuitively by thinking of a fractal line as an object too detailed to be one-dimensional, but too simple to be two-dimensional. Therefore, its dimension might best be described not by its usual topological dimension of 1 but by its fractal dimension, which is often a number between one and two; in the case of the Koch snowflake, it is approximately 1.2619.",
+        "revisionId": 1387197378,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Fractal_Dimensions",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Fractal_dimension"
+      },
+      "diagram": "fractal",
+      "people": [
+        "Felix Hausdorff",
+        "Benoit Mandelbrot"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 452
       }
     },
     "concept-fractal-dynamics": {
@@ -4633,6 +4792,30 @@
         "row": 94
       }
     },
+    "concept-graphons": {
+      "conceptId": "concept-graphons",
+      "summary": "A graphon, or graph limit, is a symmetric measurable function from the unit square to the unit interval that is important in the study of dense graphs. Graphons arise both as the natural limit of a sequence of dense graphs and as the defining objects of exchangeable random graph models: the random graphs they define are almost surely dense, and, by the regularity lemma, graphons capture the structure of arbitrarily large dense graphs.",
+      "wikipedia": {
+        "title": "Graphon",
+        "url": "https://en.wikipedia.org/wiki/Graphon",
+        "description": "Function type in graph theory",
+        "extract": "In graph theory and statistics, a graphon (also known as a graph limit) is a symmetric measurable function W:[0,1]2→[0,1], that is important in the study of dense graphs. Graphons arise both as a natural notion for the limit of a sequence of dense graphs, and as the fundamental defining objects of exchangeable random graph models. Graphons are tied to dense graphs by the following pair of observations: the random graph models defined by graphons give rise to dense graphs almost surely, and, by the regularity lemma, graphons capture the structure of arbitrary large dense graphs.",
+        "revisionId": 1387261964,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "László Lovász",
+        "Balázs Szegedy"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 472
+      }
+    },
     "concept-gravity-model-of-trade": {
       "conceptId": "concept-gravity-model-of-trade",
       "summary": "The gravity model of trade predicts, in its traditional form, the bilateral trade flows between two economies from their economic sizes and the distance between them; there is overwhelming evidence that trade falls with distance. The article traces the model's first introduction to Walter Isard in 1954, building on John Quincy Stewart's idea of demographic gravitation from 1941.",
@@ -4698,6 +4881,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 256
+      }
+    },
+    "concept-hausdorff-dimension": {
+      "conceptId": "concept-hausdorff-dimension",
+      "summary": "The Hausdorff dimension is a measure of roughness — more specifically, a fractal dimension — introduced by the mathematician Felix Hausdorff in 1918. For a point it is 0, for a line segment 1, for a square 2 and for a cube 3: for the smooth shapes of traditional geometry it is an integer that agrees with the usual, topological dimension.",
+      "wikipedia": {
+        "title": "Hausdorff dimension",
+        "url": "https://en.wikipedia.org/wiki/Hausdorff_dimension",
+        "description": "Invariant measure of fractal dimension",
+        "extract": "In mathematics, the Hausdorff dimension is a measure of roughness, or more specifically, fractal dimension, that was introduced in 1918 by mathematician Felix Hausdorff. For instance, the Hausdorff dimension of a single point is zero, of a line segment is 1, of a square is 2, and of a cube is 3. That is, for sets of points that define a smooth shape or a shape that has a small number of corners—the shapes of traditional geometry and science—the Hausdorff dimension is an integer agreeing with the usual sense of dimension, also known as the topological dimension. However, formulas have also been developed that allow calculation of the dimension of other less simple objects, where, solely on the basis of their properties of scaling and self-similarity, one is led to the conclusion that particular objects—including fractals—have non-integer Hausdorff dimensions. Because of the significant technical advances made by Abram Samoilovitch Besicovitch allowing computation of dimensions for highly irregular or \"rough\" sets, this dimension is also commonly referred to as the Hausdorff–Besicovitch dimension.\nMore specifically, the Hausdorff dimension is a dimensional number associated with a metric space, i.e. a set where the distances between all members are defined. The dimension is drawn from the extended real numbers, ℝ‾, as opposed to the more intuitive notion of dimension, which is not associated to general metric spaces, and only takes values in the non-negative integers.\nIn mathematical terms, the Hausdorff dimension generalizes the notion of the dimension of a real vector space. That is, the Hausdorff dimension of an n-dimensional inner product space equals n. This underlies the earlier statement that the Hausdorff dimension of a point is zero, of a line is one, etc., and that irregular sets can have noninteger Hausdorff dimensions. For instance, the Koch snowflake shown at right is constructed from an equilateral triangle; in each iteration, its component line segments are divided into 3 segments of unit length, the newly created middle segment is used as the base of a new equilateral triangle that points outward, and this base segment is then deleted to leave a final object from the iteration of unit length of 4. That is, after the first iteration, each original line segment has been replaced with N=4, where each self-similar copy is 1/S = 1/3 as long as the original. Stated another way, we have taken an object with Euclidean dimension, D, and reduced its linear scale by 1/3 in each direction, so that its length increases to N=SD. This equation is easily solved for D, yielding the ratio of logarithms (or natural logarithms) appearing in the figures, and giving—in the Koch and other fractal cases—non-integer dimensions for these objects.\nThe Hausdorff dimension is a successor to the simpler, but usually equivalent, box-counting or Minkowski–Bouligand dimension.",
+        "revisionId": 1386486943,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fractal",
+      "people": [
+        "Felix Hausdorff"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 465
       }
     },
     "concept-hebbian-learning": {
@@ -5837,6 +6043,29 @@
         "row": 203
       }
     },
+    "concept-langevin-equation": {
+      "conceptId": "concept-langevin-equation",
+      "summary": "A Langevin equation, named after Paul Langevin, is a stochastic differential equation describing how a system evolves under a combination of deterministic and fluctuating, random forces. Its variables are typically collective, macroscopic variables that change slowly compared with the system's microscopic variables, whose fast motion gives the equation its stochastic character. One application is Brownian motion.",
+      "wikipedia": {
+        "title": "Langevin equation",
+        "url": "https://en.wikipedia.org/wiki/Langevin_equation",
+        "description": "Stochastic differential equation",
+        "extract": "In physics, a Langevin equation (named after Paul Langevin) is a stochastic differential equation describing how a system evolves when subjected to a combination of deterministic and fluctuating (\"random\") forces. The dependent variables in a Langevin equation typically are collective (macroscopic) variables changing only slowly in comparison to the other (microscopic) variables of the system. The fast (microscopic) variables are responsible for the stochastic nature of the Langevin equation. One application is to Brownian motion, which models the fluctuating motion of a small particle in a fluid.",
+        "revisionId": 1378645731,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Paul Langevin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 463
+      }
+    },
     "concept-langtons-ant": {
       "conceptId": "concept-langtons-ant",
       "summary": "Langton's ant is a two-dimensional Turing machine with very simple rules but complex emergent behaviour. Invented by Chris Langton in 1986, it moves on a square lattice of black and white cells. It has been generalised in several ways, for example to turmites with more colours and states.",
@@ -5888,6 +6117,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 262
+      }
+    },
+    "concept-large-deviations-theory": {
+      "conceptId": "concept-large-deviations-theory",
+      "summary": "Large deviations theory concerns the asymptotic behaviour of the remote tails of sequences of probability distributions. It generalises the fluctuation theory first proposed by Albert Einstein in 1907; some of its mathematical ideas go back to Laplace, its formalisation was begun by Cramér and Lundberg, and a unified formalisation was developed in 1966 in a paper by S. R. Srinivasa Varadhan.",
+      "wikipedia": {
+        "title": "Large deviations theory",
+        "url": "https://en.wikipedia.org/wiki/Large_deviations_theory",
+        "description": "Branch of probability theory",
+        "extract": "In probability theory, the theory of large deviations concerns the asymptotic behaviour of remote tails of sequences of probability distributions. The large deviation theory is simply a generalization of the Einstein fluctuation theory, first proposed by Albert Einstein in 1907. While some basic ideas of the mathematics can be traced to Laplace, the mathematical formalization of Einstein's theory was initiated by Cramér and Lundberg. A unified formalization of large deviation theory was developed in 1966, in a paper by S. R. Srinivasa Varadhan. Large deviations theory formalizes the heuristic ideas of concentration of measures and widely generalizes the notion of convergence of probability measures.\nRoughly speaking, large deviations theory concerns itself with the exponential decline of the probability measures of certain kinds of extreme or tail events.",
+        "revisionId": 1380199579,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Harald Cramér",
+        "S. R. Srinivasa Varadhan"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 468
       }
     },
     "concept-large-language-models": {
@@ -6075,6 +6328,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 302
+      }
+    },
+    "concept-levy-flights": {
+      "conceptId": "concept-levy-flights",
+      "summary": "A Lévy flight is a random walk whose step lengths follow a stable distribution, a heavy-tailed probability distribution; in more than one dimension the steps go in isotropic random directions. Later researchers extended the term to random walks on a discrete grid. Benoît Mandelbrot coined the term after Paul Lévy.",
+      "wikipedia": {
+        "title": "Lévy flight",
+        "url": "https://en.wikipedia.org/wiki/L%C3%A9vy_flight",
+        "description": "Random walk with heavy-tailed step lengths",
+        "extract": "A Lévy flight is a random walk in which the step-lengths have a stable distribution, a probability distribution that is heavy-tailed. When defined as a walk in a space of dimension greater than one, the steps made are in isotropic random directions. Later researchers have extended the use of the term \"Lévy flight\" to also include cases where the random walk takes place on a discrete grid rather than on a continuous space.\nThe term \"Lévy flight\" was coined after Paul Lévy by Benoît Mandelbrot, who used this for one specific definition of the distribution of step sizes. He used the term Cauchy flight for the case where the distribution of step sizes is a Cauchy distribution, and Rayleigh flight for when the distribution is a normal distribution (which is not an example of a heavy-tailed probability distribution).\nThe particular case for which Mandelbrot used the term \"Lévy flight\" is defined by the survival function of the distribution of step-sizes, U, being [equation omitted — see the article]\nHere D is a parameter related to the fractal dimension and the distribution is a particular case of the Pareto distribution.",
+        "revisionId": 1369113468,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [
+        "Paul Lévy",
+        "Benoit Mandelbrot"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 456
       }
     },
     "concept-limit-cycles": {
@@ -6372,6 +6649,73 @@
         "row": 53
       }
     },
+    "concept-mandelbrot-set": {
+      "conceptId": "concept-mandelbrot-set",
+      "summary": "The Mandelbrot set is a two-dimensional set in the complex plane: the complex numbers c for which the function f(z) = z² + c does not diverge to infinity when iterated from z = 0, so that the sequence f(0), f(f(0)), … stays bounded. It was first defined and drawn by Robert W. Brooks and Peter Matelski in 1978, in a study of Kleinian groups; in 1980 Benoit Mandelbrot obtained high-quality visualisations of it.",
+      "wikipedia": {
+        "title": "Mandelbrot set",
+        "url": "https://en.wikipedia.org/wiki/Mandelbrot_set",
+        "description": "Fractal named after mathematician Benoit Mandelbrot",
+        "extract": "The Mandelbrot set (/ˈmændəlbroʊt, -brɒt/) is a two-dimensional set. It is defined in the complex plane as the complex numbers c for which the function fc(z)=z2+c does not diverge to infinity when iterated starting at z=0. In other words, it is the set of c for which the sequence fc(0), fc(fc(0)), and so on, remains bounded in absolute value.\nThis set was first defined and drawn by Robert W. Brooks and Peter Matelski in 1978, as part of a study of Kleinian groups. Afterwards, in 1980, Benoit Mandelbrot obtained high-quality visualizations of the set while working at IBM's Thomas J. Watson Research Center in Yorktown Heights, New York.\nImages of the Mandelbrot set exhibit an infinitely complicated boundary that reveals progressively ever-finer recursive detail at increasing magnifications; mathematically, the boundary of the Mandelbrot set is a fractal curve. The \"style\" of this recursive detail depends on the region of the set boundary being examined. Images of the Mandelbrot set are created by determining whether the sequence fc(0),fc(fc(0)),fc(fc(fc(0))),… goes to infinity for each sampled complex number c. The real and imaginary parts of c are mapped as image coordinates on the complex plane and colored based on the point at which the sequence |fc(0)|,|fc(fc(0))|,… crosses an arbitrary threshold. If c is held constant and the initial value of z is varied instead, the corresponding Julia set for the point c is obtained.\nThe Mandelbrot set is well-known, even outside mathematics, for how it exhibits complex fractal structures when visualized and magnified, despite having a relatively simple definition, and is commonly cited as an example of mathematical beauty.",
+        "revisionId": 1391032672,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fractal",
+      "people": [
+        "Benoit Mandelbrot"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 464
+      }
+    },
+    "concept-markov-chains": {
+      "conceptId": "concept-markov-chains",
+      "summary": "A Markov chain, or Markov process, is a stochastic process describing a sequence of possible events in which the probability of each event depends only on the state reached in the previous one. A chain that changes state at discrete time steps is a discrete-time Markov chain; a continuous-time process is a continuous-time Markov chain. Markov processes are named after the Russian mathematician Andrey Markov.",
+      "wikipedia": {
+        "title": "Markov chain",
+        "url": "https://en.wikipedia.org/wiki/Markov_chain",
+        "description": "Random process independent of past history",
+        "extract": "In probability theory and statistics, a Markov chain or Markov process is a stochastic process describing a sequence of possible events in which the probability of each event depends only on the state attained in the previous event. A countably infinite sequence, in which the chain moves state at discrete time steps, gives a discrete-time Markov chain (DTMC). A continuous-time process is called a continuous-time Markov chain (CTMC). Markov processes are named in honor of the Russian mathematician Andrey Markov.\nMarkov chains have many applications as statistical models of real-world processes. They provide the basis for general stochastic simulation methods known as Markov chain Monte Carlo, which are used for simulating sampling from complex probability distributions, and have found application in areas including Bayesian statistics, biology, chemistry, economics, finance, information theory, physics, signal processing, and speech processing.\nThe adjectives Markovian and Markov are used to describe something that is related to a Markov process.",
+        "revisionId": 1390050381,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Andrey Markov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 458
+      }
+    },
+    "concept-master-equation": {
+      "conceptId": "concept-master-equation",
+      "summary": "Master equations describe the time evolution of a system that can be modelled as a probabilistic combination of states at any moment, with switching between states governed by a transition-rate matrix. They are a set of differential equations, over time, for the probabilities that the system occupies each of its states, and are used in physics, chemistry and related fields.",
+      "wikipedia": {
+        "title": "Master equation",
+        "url": "https://en.wikipedia.org/wiki/Master_equation",
+        "description": "Equations governing time evolution of physical systems",
+        "extract": "In physics, chemistry, and related fields, master equations are used to describe the time evolution of a system that can be modeled as being in a probabilistic combination of states at any given time, and the switching between states is determined by a transition rate matrix. The equations are a set of differential equations – over time – of the probabilities that the system occupies each of the different states.",
+        "revisionId": 1364035825,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 461
+      }
+    },
     "concept-maximum-power-principle": {
       "conceptId": "concept-maximum-power-principle",
       "summary": "The maximum power principle, or Lotka's principle, has been proposed as the fourth principle of energetics in open-system thermodynamics, a biological cell being an example of an open system. In Howard T. Odum's words, during self-organisation, system designs develop and prevail that maximise power intake, energy transformation and the uses that reinforce production and efficiency.",
@@ -6418,6 +6762,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 158
+      }
+    },
+    "concept-mean-field-theory": {
+      "conceptId": "concept-mean-field-theory",
+      "summary": "Mean-field theory, or self-consistent field theory, studies high-dimensional random models of many interacting components through a simpler model that approximates the original by averaging over degrees of freedom. Its main idea is to replace all the interactions acting on any one body with an average, or effective, interaction.",
+      "wikipedia": {
+        "title": "Mean-field theory",
+        "url": "https://en.wikipedia.org/wiki/Mean-field_theory",
+        "description": "Approximation of physical behavior",
+        "extract": "In physics and probability theory, mean-field theory (MFT) or self-consistent field theory studies the behavior of high-dimensional random (stochastic) models by studying a simpler model that approximates the original by averaging over degrees of freedom (the number of values in the final calculation of a statistic that are free to vary). Such models consider many individual components that interact with each other.\nThe main idea of MFT is to replace all interactions to any one body with an average or effective interaction, sometimes called a molecular field. This reduces any many-body problem into an effective one-body problem. The ease of solving MFT problems means that some insight into the behavior of the system can be obtained at a lower computational cost.\nMFT has since been applied to a wide range of fields outside of physics, including statistical inference, graphical models, neuroscience, artificial intelligence, epidemic models, queueing theory, computer-network performance and game theory, as in the quantal response equilibrium.",
+        "revisionId": 1388473733,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Pierre Weiss"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 467
       }
     },
     "concept-mechanistic-interpretability": {
@@ -6830,6 +7197,29 @@
         "row": 25
       }
     },
+    "concept-multifractals": {
+      "conceptId": "concept-multifractals",
+      "summary": "A multifractal system generalises a fractal system: a single exponent, the fractal dimension, is not enough to describe its dynamics, and a continuous spectrum of exponents, the singularity spectrum, is needed instead. Multifractal systems are common in nature — coastlines, mountain topography, fully developed turbulence and natural luminosity time series — and models have been proposed for contexts from fluid turbulence to internet traffic and finance.",
+      "wikipedia": {
+        "title": "Multifractal system",
+        "url": "https://en.wikipedia.org/wiki/Multifractal_system",
+        "description": "System with multiple fractal dimensions",
+        "extract": "A multifractal system is a generalization of a fractal system in which a single exponent (the fractal dimension) is not enough to describe its dynamics; instead, a continuous spectrum of exponents (the so-called singularity spectrum) is needed.\nMultifractal systems are common in nature. They include the length of coastlines, mountain topography, fully developed turbulence, natural luminosity time series, and real-world scenes. Models have been proposed in various contexts ranging from turbulence in fluid dynamics to internet traffic, finance, image modeling, texture synthesis, meteorology, geophysics and more. The origin of multifractality in sequential (time series) data has been attributed to mathematical convergence effects related to the central limit theorem that have as foci of convergence the family of statistical distributions known as the Tweedie exponential dispersion models, as well as the geometric Tweedie models. The first convergence effect yields monofractal sequences, and the second convergence effect is responsible for variation in the fractal dimension of the monofractal sequences.\nMultifractal analysis is used to investigate datasets, often in conjunction with other methods of fractal and lacunarity analysis. The technique entails distorting datasets extracted from patterns to generate multifractal spectra that illustrate how scaling varies over the dataset. Multifractal analysis has been used to decipher the generating rules and functionalities of complex networks. Multifractal analysis techniques have been applied in a variety of practical situations, such as predicting earthquakes and interpreting medical images.",
+        "revisionId": 1369641800,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fractal",
+      "people": [
+        "Benoit Mandelbrot"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 466
+      }
+    },
     "concept-multilevel-selection": {
       "conceptId": "concept-multilevel-selection",
       "summary": "Group selection is a proposed mechanism of evolution in which natural selection acts at the level of the group rather than the individual or gene. Early authors such as V. C. Wynne-Edwards and Konrad Lorenz argued that animal behaviour could affect the survival and reproduction of groups, speaking of actions for the good of the species.",
@@ -7071,6 +7461,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 300
+      }
+    },
+    "concept-network-mathematics": {
+      "conceptId": "concept-network-mathematics",
+      "summary": "Network theory is a part of graph theory, used in mathematics, computer science and network science, that defines networks as graphs whose vertices or edges have attributes, and analyses them through the symmetric or asymmetric relations between their discrete components. Through network science it is applied in many disciplines, including statistical and particle physics, computer science, electrical engineering, biology, archaeology and linguistics.",
+      "wikipedia": {
+        "title": "Network theory",
+        "url": "https://en.wikipedia.org/wiki/Network_theory",
+        "description": "Study of graphs as a representation of relations between discrete objects",
+        "extract": "In mathematics, computer science, and network science, network theory is a part of graph theory. It defines networks as graphs where the vertices or edges possess attributes. Network theory analyses these networks over the symmetric relations or asymmetric relations between their (discrete) components.\nNetwork theory has applications in many disciplines through network science; some of the applications include statistical physics, particle physics, computer science, electrical engineering, biology (including network biology), archaeology, linguistics, economics, finance, operations research, climatology, ecology, public health, sociology, psychology, and neuroscience. Applications of network theory include logistical networks, the World Wide Web, Internet, gene regulatory networks, metabolic networks, social networks, epistemological networks, etc.; see List of network theory topics for more examples.\nEuler's solution of the Seven Bridges of Königsberg problem is considered to be the first true proof in the theory of networks.",
+        "revisionId": 1390466429,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Network_Mathematics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Network_theory"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 448
       }
     },
     "concept-neural-darwinism": {
@@ -7566,6 +7982,29 @@
         "row": 427
       }
     },
+    "concept-percolation": {
+      "conceptId": "concept-percolation",
+      "summary": "Percolation, in physics, chemistry and materials science, is the movement and filtering of fluids through porous materials; the term comes from the Latin for \"to filter, trickle through\". Broader applications have since been developed covering the connectivity of many systems modelled as lattices or graphs, analogous to the connectivity of lattice components that governs whether a fluid can percolate.",
+      "wikipedia": {
+        "title": "Percolation",
+        "url": "https://en.wikipedia.org/wiki/Percolation",
+        "description": "Filtration of fluids through porous materials",
+        "extract": "In physics, chemistry, and materials science, percolation (from Latin percolare 'to filter, trickle through', coined in the 1840s by Edward Loysel) refers to the movement and filtering of fluids through porous materials. It is not described by Darcy's law. Broader applications have since been developed that cover connectivity of many systems modeled as lattices or graphs, analogous to connectivity of lattice components in the filtration problem that modulates capacity for percolation.",
+        "revisionId": 1375685991,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [
+        "John Hammersley"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 446
+      }
+    },
     "concept-period-doubling-bifurcation": {
       "conceptId": "concept-period-doubling-bifurcation",
       "summary": "A period-doubling bifurcation occurs when a slight change in a system's parameters makes a new periodic trajectory emerge with twice the period of the original, so values take twice as long to repeat. An infinite sequence of such bifurcations, a period-doubling cascade, is one route by which dynamical systems become chaotic, and in hydrodynamics one route to turbulence.",
@@ -7587,6 +8026,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 69
+      }
+    },
+    "concept-persistent-homology": {
+      "conceptId": "concept-persistent-homology",
+      "summary": "Persistent homology is a method in topological data analysis for computing the topological features of a space at different spatial resolutions. Features that persist over a wide range of scales are deemed more likely to be true features of the underlying space than artefacts of sampling, noise or parameter choice. To compute it, the space is first represented as a simplicial complex, and a distance function on the space gives a filtration of that complex.",
+      "wikipedia": {
+        "title": "Persistent homology",
+        "url": "https://en.wikipedia.org/wiki/Persistent_homology",
+        "description": "Method for computing topological features of a space at different spatial resolutions",
+        "extract": "In topological data analysis, persistent homology is a method for computing topological features of a space at different spatial resolutions. More persistent features are detected over a wide range of spatial scales and are deemed more likely to represent true features of the underlying space rather than artifacts of sampling, noise, or particular choice of parameters.\nTo find the persistent homology of a space, the space must first be represented as a simplicial complex. A distance function on the underlying space corresponds to a filtration of the simplicial complex, that is a nested sequence of increasing subsets. One common method of doing this is via taking the sublevel filtration of the distance to a point cloud, or equivalently, the offset filtration on the point cloud and taking its nerve in order to get the simplicial filtration known as Čech filtration. A similar construction uses a nested sequence of Vietoris–Rips complexes known as the Vietoris–Rips filtration.",
+        "revisionId": 1379868286,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Persistent_Homology",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Persistent_homology"
+      },
+      "diagram": null,
+      "people": [
+        "Herbert Edelsbrunner",
+        "Gunnar Carlsson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 454
       }
     },
     "concept-phase-space": {
@@ -8149,6 +8617,111 @@
         "row": 95
       }
     },
+    "concept-random-matrix-theory": {
+      "conceptId": "concept-random-matrix-theory",
+      "summary": "A random matrix is a matrix-valued random variable — a matrix some or all of whose entries are sampled from a probability distribution. Random matrix theory studies the properties of such matrices, often as they become large, using techniques such as mean-field theory, diagrammatic methods, the cavity method and the replica method to compute quantities like traces, spectral densities or scalar products between eigenvectors.",
+      "wikipedia": {
+        "title": "Random matrix",
+        "url": "https://en.wikipedia.org/wiki/Random_matrix",
+        "description": "Matrix-valued random variable",
+        "extract": "In probability theory and mathematical physics, a random matrix is a matrix-valued random variable—that is, a matrix in which some or all of its entries are sampled randomly from a probability distribution. Random matrix theory (RMT) is the study of properties of random matrices, often as they become large. RMT provides techniques like mean-field theory, diagrammatic methods, the cavity method, or the replica method to compute quantities like traces, spectral densities, or scalar products between eigenvectors. Many physical phenomena, such as the spectrum of nuclei of heavy atoms, the thermal conductivity of a lattice, or the emergence of quantum chaos, can be modeled mathematically as problems concerning large, random matrices.",
+        "revisionId": 1391646397,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Eugene Wigner",
+        "Freeman Dyson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 457
+      }
+    },
+    "concept-random-network-theory": {
+      "conceptId": "concept-random-network-theory",
+      "summary": "A random graph is a probability distribution over graphs, described either directly or by a random process that generates graphs. The theory of random graphs lies between graph theory and probability theory, and is used to answer questions about the properties of typical graphs. Its practical applications are found wherever complex networks need to be modelled.",
+      "wikipedia": {
+        "title": "Random graph",
+        "url": "https://en.wikipedia.org/wiki/Random_graph",
+        "description": "Graph generated by a random process",
+        "extract": "In mathematics, random graph is the general term to refer to probability distributions over graphs. Random graphs may be described simply by a probability distribution, or by a random process which generates them. The theory of random graphs lies at the intersection between graph theory and probability theory. From a mathematical perspective, random graphs are used to answer questions about the properties of typical graphs. Its practical applications are found in all areas in which complex networks need to be modeled – many random graph models are thus known, mirroring the diverse types of complex networks encountered in different areas. In a mathematical context, random graph refers almost exclusively to the Erdős–Rényi random graph model. In other contexts, any graph model may be referred to as a random graph.",
+        "revisionId": 1390560142,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Random_Network_Theory",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Random_graph"
+      },
+      "diagram": "network",
+      "people": [
+        "Paul Erdős",
+        "Alfréd Rényi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 450
+      }
+    },
+    "concept-random-processes": {
+      "conceptId": "concept-random-processes",
+      "summary": "A stochastic, or random, process is a mathematical object usually defined as a family of random variables in a probability space, whose index is often interpreted as time. Stochastic processes are widely used as models of systems and phenomena that appear to vary randomly, such as the growth of a bacterial population, an electrical current fluctuating with thermal noise, or the movement of a gas molecule.",
+      "wikipedia": {
+        "title": "Stochastic process",
+        "url": "https://en.wikipedia.org/wiki/Stochastic_process",
+        "description": "Collection of random variables",
+        "extract": "In probability theory and related fields a stochastic (/stəˈkæstɪk/) or random process is a mathematical object usually defined as a family of random variables in a probability space, where the index of the family often has the interpretation of time. Stochastic processes are widely used as mathematical models of systems and phenomena that appear to vary in a random manner. Examples include the growth of a bacterial population, an electrical current fluctuating due to thermal noise, or the movement of a gas molecule. Stochastic processes have applications in many disciplines such as biology, chemistry, ecology, neuroscience, physics, image processing, signal processing, control theory, information theory, computer science, and telecommunications. Furthermore, seemingly random changes in financial markets have motivated the extensive use of stochastic processes in finance.\nApplications and real-world phenomena have repeatedly motivated mathematicians to propose new stochastic processes. Two classic examples are the Wiener process (also called the Brownian motion process) and the Poisson process. Louis Bachelier used the Wiener process to model price changes on the Paris Bourse, while A. K. Erlang used the Poisson process to model the number of phone calls occurring in a given period of time. These two processes are widely treated as central to the theory of stochastic processes, and they were invented repeatedly and independently, both before and after Bachelier and Erlang, in different settings and countries.\nThe term random function is also used to refer to a stochastic or random process, because a stochastic process can also be interpreted as a random element in a function space. The terms stochastic process and random process are used interchangeably, often with no specific mathematical space for the set that indexes the random variables. But often these two terms are used when the random variables are indexed by the integers or an interval of the real line. If the random variables are indexed by the Cartesian plane or some higher-dimensional Euclidean space, then the collection of random variables is usually called a random field instead. The values of a stochastic process are not always numbers and can be vectors or other mathematical objects.\nBased on their mathematical properties, stochastic processes can be grouped into various categories, which include random walks, martingales, Markov processes, Lévy processes, Gaussian processes, random fields, renewal processes, and branching processes. The study of stochastic processes uses mathematical knowledge and techniques from probability, calculus, linear algebra, set theory, and topology as well as branches of mathematical analysis such as real analysis, measure theory, Fourier analysis, and functional analysis. The theory of stochastic processes is considered to be an important contribution to mathematics and it continues to be an active topic of research for both theoretical reasons and applications.",
+        "revisionId": 1390799482,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Random_Processes",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Stochastic_process"
+      },
+      "diagram": null,
+      "people": [
+        "Norbert Wiener",
+        "Andrei Kolmogorov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 447
+      }
+    },
+    "concept-random-walks": {
+      "conceptId": "concept-random-walks",
+      "summary": "A random walk is a stochastic process describing a path made of a succession of random steps in some mathematical space. An elementary example starts at 0 on the integer number line and moves +1 or −1 with equal probability at each step; other examples include the path of a molecule in a liquid or gas, the search path of a foraging animal, and the price of a fluctuating stock or a gambler's fortune.",
+      "wikipedia": {
+        "title": "Random walk",
+        "url": "https://en.wikipedia.org/wiki/Random_walk",
+        "description": "Process forming a path from many random steps",
+        "extract": "In mathematics, a random walk is a stochastic process that describes a path that consists of a succession of random steps on some mathematical space.\nAn elementary example of a random walk is one on the integer number line ℤ which starts at 0, and at each step moves +1 or −1 with equal probability. Other examples include the path traced by a molecule as it travels in a liquid or a gas (see Brownian motion), the search path of a foraging animal, or the price of a fluctuating stock and the financial status of a gambler. Random walks have applications to engineering and many scientific fields including ecology, psychology, computer science, physics, chemistry, biology, economics, and sociology. The term random walk was first introduced by Karl Pearson in 1905.\nRealizations of random walks can be obtained by Monte Carlo simulation.\nIn certain text, random walk is sometimes known as a drunkard's walk.",
+        "revisionId": 1390836044,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Karl Pearson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 460
+      }
+    },
     "concept-rank-size-rule": {
       "conceptId": "concept-rank-size-rule",
       "summary": "A rank–size distribution lists sizes by rank, in decreasing order — for sizes 5, 100, 5 and 8 it is 100, 8, 5, 5. When the data come from a frequency distribution it is also called a rank–frequency distribution. Such distributions are of particular interest when data vary greatly in scale, as with city sizes or word frequencies, and they frequently follow a power law, at least approximately over some range.",
@@ -8355,6 +8928,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 163
+      }
+    },
+    "concept-replica-method": {
+      "conceptId": "concept-replica-method",
+      "summary": "The replica trick is a mathematical technique used in the statistical physics of spin glasses and other systems with quenched disorder. It computes the expected value of the logarithm of the partition function by taking a limit involving its n-th power, reducing the problem to computing the disorder average of that power for integer n — physically equivalent to averaging over n copies, or replicas, of the system.",
+      "wikipedia": {
+        "title": "Replica trick",
+        "url": "https://en.wikipedia.org/wiki/Replica_trick",
+        "description": "Mathematical limit applied in statistical physics",
+        "extract": "In the statistical physics of spin glasses and other systems with quenched disorder, the replica trick is a mathematical technique based on the application of the formula: ln⁡Z=limn→0Zn−1n or: ln⁡Z=limn→0∂Zn∂n where Z is most commonly the partition function, or a similar thermodynamic function.\nIt is typically used to simplify the calculation of ln⁡Z‾, the expected value of ln⁡Z, reducing the problem to calculating the disorder average Zn‾ where n is assumed to be an integer. This is physically equivalent to averaging over n copies or replicas of the system, hence the name.\nThe crux of the replica trick is that while the disorder averaging is done assuming n to be an integer, to recover the disorder-averaged logarithm one must send n continuously to zero. This apparent contradiction at the heart of the replica trick has never been formally resolved, however in all cases where the replica method can be compared with other exact solutions, the methods lead to the same results. (A natural sufficient rigorous proof that the replica trick works would be to check that the assumptions of Carlson's theorem hold, especially that the ratio (Zn−1)/n is of exponential type less than π.)\nIt is occasionally necessary to require the additional property of replica symmetry breaking (RSB) in order to obtain physical results, which is associated with the breakdown of ergodicity.",
+        "revisionId": 1362284777,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Sam Edwards",
+        "Philip W. Anderson",
+        "Giorgio Parisi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 471
       }
     },
     "concept-resilience": {
@@ -9388,6 +9986,66 @@
         "row": 129
       }
     },
+    "concept-spectral-networks": {
+      "conceptId": "concept-spectral-networks",
+      "summary": "Spectral graph theory studies the properties of a graph through the characteristic polynomial, eigenvalues and eigenvectors of matrices associated with it, such as its adjacency or Laplacian matrix. The adjacency matrix of a simple undirected graph is real and symmetric, so it can be orthogonally diagonalised and its eigenvalues are real algebraic integers; its spectrum is a graph invariant, though not a complete one.",
+      "wikipedia": {
+        "title": "Spectral graph theory",
+        "url": "https://en.wikipedia.org/wiki/Spectral_graph_theory",
+        "description": "Linear algebra aspects of graph theory",
+        "extract": "In mathematics, spectral graph theory is the study of the properties of a graph in relationship to the characteristic polynomial, eigenvalues, and eigenvectors of matrices associated with the graph, such as its adjacency matrix or Laplacian matrix.\nThe adjacency matrix of a simple undirected graph is a real symmetric matrix and is therefore orthogonally diagonalizable; its eigenvalues are real algebraic integers.\nWhile the adjacency matrix depends on the vertex labeling, its spectrum is a graph invariant, although not a complete one.\nSpectral graph theory is also concerned with graph parameters that are defined via multiplicities of eigenvalues of matrices associated to the graph, such as the Colin de Verdière number.",
+        "revisionId": 1366291461,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Spectral_Networks",
+        "originalStatus": "redirect",
+        "originalResolvedTitle": "Spectral network",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Spectral_graph_theory"
+      },
+      "diagram": "network",
+      "people": [
+        "Miroslav Fiedler"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 449
+      }
+    },
+    "concept-spin-glasses": {
+      "conceptId": "concept-spin-glasses",
+      "summary": "A spin glass is a magnetic state characterised by randomness, although its spins freeze cooperatively at a \"freezing temperature\". Whereas in a ferromagnet all the atoms' magnetic spins align in the same direction, a spin glass is a \"disordered\" magnetic state in which spins are aligned and coupled without any regular pattern.",
+      "wikipedia": {
+        "title": "Spin glass",
+        "url": "https://en.wikipedia.org/wiki/Spin_glass",
+        "description": "Disordered magnetic state",
+        "extract": "In condensed matter physics, a spin glass is a magnetic state characterized by randomness, despite cooperative behavior in freezing of spins at a temperature called the \"freezing temperature,\" Tf. In ferromagnetic solids, component atoms' magnetic spins all align in the same direction. When contrasted with a ferromagnet, a spin glass is defined as a \"disordered\" magnetic state in which spins are aligned and coupled without a regular pattern. A spin glass should not be confused with a \"spin-on glass.\" The latter is a thin film which is applied via spin coating, and is usually based on SiO2.\nThe term \"glass\" comes from an analogy between the magnetic disorder in a spin glass and the positional disorder of a conventional, chemical glass (e.g., a window glass). In any amorphous solid, such as window glass, the atomic bond structure is highly irregular; in contrast, a crystal has a uniform pattern of atomic bonds. In ferromagnetic solids, magnetic spins all align in the same direction; this is analogous to a crystal's lattice-based structure.\nThe individual atomic bonds in a spin glass are a mixture of roughly equal numbers of ferromagnetic bonds (where neighbors have the same orientation) and antiferromagnetic bonds (where neighbors have exactly the opposite orientation, where north and south poles are flipped 180 degrees). These patterns of aligned and misaligned atomic magnets create what are known as frustrated interactions – distortions in the geometry of atomic bonds compared to what would be seen in a regular, fully aligned solid. They may also create situations where more than one geometric arrangement of atoms is stable.\nThere are two main aspects of spin glass. On the physical side, spin glasses are real materials with distinctive properties, a review of which was published in 1982. On the mathematical side, models from statistical mechanics inform the study of both real spin glasses and analogous systems (e.g., human social systems).\nSpin glasses and the complex internal structures that arise within them are termed \"metastable\" because they are \"stuck\" in stable configurations other than the lowest-energy configuration (which would be aligned and ferromagnetic). While difficult, the study of spin glasses has yielded valuable results in fields outside of physics, including chemistry, computer science and neural networks, pure mathematics, complex systems science, and even sociology.",
+        "revisionId": 1378465572,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Spin_Glasses",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Spin_glass"
+      },
+      "diagram": "order-chaos",
+      "people": [
+        "Sam Edwards",
+        "Philip W. Anderson",
+        "David Sherrington",
+        "Scott Kirkpatrick",
+        "Giorgio Parisi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 445
+      }
+    },
     "concept-spontaneous-order": {
       "conceptId": "concept-spontaneous-order",
       "summary": "In economics and the social sciences, spontaneous order is the emergence of large-scale patterns of social coordination from the actions of many individuals, none of whom intends or designs the overall result. Friedrich Hayek is its best-known modern exponent, drawing on Adam Ferguson's description of such order as \"the result of human action but not of human design\". Language, money, markets, common law and the Internet are standard examples.",
@@ -9446,6 +10104,29 @@
         "row": 47
       }
     },
+    "concept-stable-distributions": {
+      "conceptId": "concept-stable-distributions",
+      "summary": "A probability distribution is stable if a linear combination of two independent random variables with that distribution has the same distribution, up to location and scale. The family of stable distributions is also called the Lévy alpha-stable distribution, after Paul Lévy, the first mathematician to study it. Of its four parameters, most attention has focused on the stability parameter, α.",
+      "wikipedia": {
+        "title": "Stable distribution",
+        "url": "https://en.wikipedia.org/wiki/Stable_distribution",
+        "description": "Distribution of variables which satisfies a stability property under linear combinations",
+        "extract": "In probability theory, a distribution is said to be stable if a linear combination of two independent random variables with this distribution has the same distribution, up to location and scale parameters. A random variable is said to be stable if its distribution is stable. The stable distribution family is also sometimes referred to as the Lévy alpha-stable distribution, after Paul Lévy, the first mathematician to have studied it.\nOf the four parameters defining the family, most attention has been focused on the stability parameter, α (see panel). Stable distributions have 0<α≤2, with the upper bound corresponding to the normal distribution, and approaches the Dirac delta function in the limit as α→0. The distributions have undefined variance for α<2, and undefined mean for α≤1.\nThe importance of stable probability distributions is that they are \"attractors\" for properly normed sums of independent and identically distributed (iid) random variables. The normal distribution defines a family of stable distributions. By the classical central limit theorem, the properly normed sum of a set of random variables, each with finite variance, will tend toward a normal distribution as the number of variables increases. Without the finite variance assumption, the limit may be a stable distribution that is not normal. Mandelbrot referred to such distributions as \"stable Paretian distributions\", after Vilfredo Pareto. In particular, he referred to those maximally skewed in the positive direction with 1<α<2 as \"Pareto–Lévy distributions\", which he regarded as better descriptions of stock and commodity prices than normal distributions.",
+        "revisionId": 1386217014,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [
+        "Paul Lévy"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 470
+      }
+    },
     "concept-statistical-complexity": {
       "conceptId": "concept-statistical-complexity",
       "summary": "Statistical complexity is a measure of complexity first proposed by the physicist Peter Grassberger under the name forecasting complexity, and later renamed statistical complexity by James P. Crutchfield and Karl Young.",
@@ -9473,6 +10154,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 8
+      }
+    },
+    "concept-statistical-physics-of-complexity": {
+      "conceptId": "concept-statistical-physics-of-complexity",
+      "summary": "Statistical mechanics, also called statistical physics, is a mathematical framework that applies statistical methods and probability theory to large assemblies of microscopic entities. Its main purpose is to explain the properties of matter in aggregate from the physical laws governing atomic motion, and its applications extend to many fields, including biology, neuroscience, computer science, information theory and sociology.",
+      "wikipedia": {
+        "title": "Statistical mechanics",
+        "url": "https://en.wikipedia.org/wiki/Statistical_mechanics",
+        "description": "Physics of many interacting particles",
+        "extract": "In physics, statistical mechanics is a mathematical framework that applies statistical methods and probability theory to large assemblies of microscopic entities. Sometimes called statistical physics or statistical thermodynamics, its applications include many problems in a wide variety of fields such as biology, neuroscience, computer science, information theory and sociology. Its main purpose is to clarify the properties of matter in aggregate, in terms of physical laws governing atomic motion.\nStatistical mechanics arose out of the development of classical thermodynamics, a field for which it was successful in explaining macroscopic physical properties—such as temperature, pressure, and heat capacity—in terms of microscopic parameters that fluctuate about average values and are characterized by probability distributions.\nWhile classical thermodynamics is primarily concerned with thermodynamic equilibrium, statistical mechanics has been applied in non-equilibrium statistical mechanics to the issues of microscopically modeling the speed of irreversible processes that are driven by imbalances. Examples of such processes include chemical reactions and flows of particles and heat. The fluctuation–dissipation theorem is the basic knowledge obtained from applying non-equilibrium statistical mechanics to study the simplest non-equilibrium situation of a steady state current flow in a system of many particles.",
+        "revisionId": 1390736492,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Statistical_Physics_of_Complexity",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Statistical_mechanics"
+      },
+      "diagram": null,
+      "people": [
+        "Giorgio Parisi",
+        "Philip W. Anderson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 444
       }
     },
     "concept-statistics-of-deadly-quarrels": {
@@ -10318,6 +11028,30 @@
         "row": 275
       }
     },
+    "concept-topological-data-analysis": {
+      "conceptId": "concept-topological-data-analysis",
+      "summary": "Topological data analysis is an approach to analysing datasets with techniques from topology. Extracting information from high-dimensional, incomplete and noisy data is generally hard; topological data analysis provides a general framework that is insensitive to the particular metric chosen and offers dimensionality reduction and robustness to noise.",
+      "wikipedia": {
+        "title": "Topological data analysis",
+        "url": "https://en.wikipedia.org/wiki/Topological_data_analysis",
+        "description": "Analysis of datasets using techniques from topology",
+        "extract": "In applied mathematics, topological data analysis (TDA) is an approach to the analysis of datasets using techniques from topology. Extraction of information from datasets that are high-dimensional, incomplete and noisy is generally challenging. TDA provides a general framework to analyze such data in a manner that is insensitive to the particular metric chosen and provides dimensionality reduction and robustness to noise. The topological foundation bestows functoriality—the consistent translation of objects and relationships among them, making it amenable to other modern mathematical tools.\nThe initial motivation is to study the shape of data. TDA has combined algebraic topology and other tools from pure mathematics to allow mathematically rigorous study of \"shape\". The main tool is persistent homology, an adaptation of homology to point cloud data. Persistent homology has been applied to many types of data across many fields. Moreover, its mathematical foundation is also of theoretical importance. The unique features of TDA make it a promising bridge between topology and geometry.",
+        "revisionId": 1388649132,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Gunnar Carlsson",
+        "Herbert Edelsbrunner"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 453
+      }
+    },
     "concept-traffic-flow": {
       "conceptId": "concept-traffic-flow",
       "summary": "In transportation engineering, traffic flow is the study of interactions between travellers — pedestrians, cyclists, drivers and their vehicles — and infrastructure such as highways, signage and traffic control devices, with the aim of developing transport networks with efficient movement and minimal congestion. Modern traffic flow analysis goes back to Frank Knight's analysis of traffic equilibrium in the 1920s, developed further by Wardrop in 1952; there is still no universally satisfactory theory for real-world conditions.",
@@ -11064,6 +11798,20 @@
         "row": 124
       }
     },
+    "Adriaan Fokker": {
+      "name": "Adriaan Fokker",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Adriaan Fokker",
+        "url": "https://en.wikipedia.org/wiki/Adriaan_Fokker",
+        "description": "Dutch physicist (1887–1972)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 477
+      }
+    },
     "Alan Hodgkin": {
       "name": "Alan Hodgkin",
       "researcherId": "person-alan-hodgkin",
@@ -11386,6 +12134,20 @@
         "row": 398
       }
     },
+    "Andrey Markov": {
+      "name": "Andrey Markov",
+      "researcherId": "person-andrey-markov",
+      "wikipedia": {
+        "title": "Andrey Markov",
+        "url": "https://en.wikipedia.org/wiki/Andrey_Markov",
+        "description": "Russian mathematician (1856–1922)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 475
+      }
+    },
     "Andy Clark": {
       "name": "Andy Clark",
       "researcherId": "person-andy-clark",
@@ -11526,6 +12288,20 @@
         "row": 87
       }
     },
+    "Balázs Szegedy": {
+      "name": "Balázs Szegedy",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Balázs Szegedy",
+        "url": "https://en.wikipedia.org/wiki/Bal%C3%A1zs_Szegedy",
+        "description": "Hungarian mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 487
+      }
+    },
     "Bengt-Åke Lundvall": {
       "name": "Bengt-Åke Lundvall",
       "researcherId": null,
@@ -11594,6 +12370,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 97
+      }
+    },
+    "Boris Gnedenko": {
+      "name": "Boris Gnedenko",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Boris Vladimirovich Gnedenko",
+        "url": "https://en.wikipedia.org/wiki/Boris_Vladimirovich_Gnedenko",
+        "description": "Soviet-Russian mathematician (1912–1995)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 484
       }
     },
     "Brian Enquist": {
@@ -12324,6 +13114,20 @@
         "row": 451
       }
     },
+    "David Sherrington": {
+      "name": "David Sherrington",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "David Sherrington (physicist)",
+        "url": "https://en.wikipedia.org/wiki/David_Sherrington_(physicist)",
+        "description": "British theoretical physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 466
+      }
+    },
     "David Sloan Wilson": {
       "name": "David Sloan Wilson",
       "researcherId": null,
@@ -12688,6 +13492,20 @@
         "row": 254
       }
     },
+    "Emil Gumbel": {
+      "name": "Emil Gumbel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Emil Julius Gumbel",
+        "url": "https://en.wikipedia.org/wiki/Emil_Julius_Gumbel",
+        "description": "German mathematician and political writer"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 485
+      }
+    },
     "Endel Tulving": {
       "name": "Endel Tulving",
       "researcherId": null,
@@ -12786,6 +13604,20 @@
         "row": 403
       }
     },
+    "Eugene Wigner": {
+      "name": "Eugene Wigner",
+      "researcherId": "person-eugene-wigner",
+      "wikipedia": {
+        "title": "Eugene Wigner",
+        "url": "https://en.wikipedia.org/wiki/Eugene_Wigner",
+        "description": "Hungarian-American physicist and mathematician (1902–1995)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 473
+      }
+    },
     "Evan Thompson": {
       "name": "Evan Thompson",
       "researcherId": "person-evan-thompson",
@@ -12826,6 +13658,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 383
+      }
+    },
+    "Felix Hausdorff": {
+      "name": "Felix Hausdorff",
+      "researcherId": "person-felix-hausdorff",
+      "wikipedia": {
+        "title": "Felix Hausdorff",
+        "url": "https://en.wikipedia.org/wiki/Felix_Hausdorff",
+        "description": "German mathematician (1868–1942)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 469
       }
     },
     "Fikret Berkes": {
@@ -12980,6 +13826,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 216
+      }
+    },
+    "Freeman Dyson": {
+      "name": "Freeman Dyson",
+      "researcherId": "person-freeman-dyson",
+      "wikipedia": {
+        "title": "Freeman Dyson",
+        "url": "https://en.wikipedia.org/wiki/Freeman_Dyson",
+        "description": "British theoretical physicist and mathematician (1923–2020)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 474
       }
     },
     "Friedrich Hayek": {
@@ -13220,6 +14080,20 @@
         "row": 162
       }
     },
+    "Giorgio Parisi": {
+      "name": "Giorgio Parisi",
+      "researcherId": "person-giorgio-parisi",
+      "wikipedia": {
+        "title": "Giorgio Parisi",
+        "url": "https://en.wikipedia.org/wiki/Giorgio_Parisi",
+        "description": "Italian physicist (born 1948)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 463
+      }
+    },
     "Giulio Tononi": {
       "name": "Giulio Tononi",
       "researcherId": "person-giulio-tononi",
@@ -13288,6 +14162,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 323
+      }
+    },
+    "Gunnar Carlsson": {
+      "name": "Gunnar Carlsson",
+      "researcherId": "person-gunnar-carlsson",
+      "wikipedia": {
+        "title": "Gunnar Carlsson",
+        "url": "https://en.wikipedia.org/wiki/Gunnar_Carlsson",
+        "description": "Mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 471
       }
     },
     "Gustav Hedlund": {
@@ -13374,6 +14262,20 @@
         "row": 196
       }
     },
+    "Harald Cramér": {
+      "name": "Harald Cramér",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Harald Cramér",
+        "url": "https://en.wikipedia.org/wiki/Harald_Cram%C3%A9r",
+        "description": "Swedish mathematician (1893–1985)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 481
+      }
+    },
     "Harrison White": {
       "name": "Harrison White",
       "researcherId": "person-harrison-white",
@@ -13456,6 +14358,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 234
+      }
+    },
+    "Herbert Edelsbrunner": {
+      "name": "Herbert Edelsbrunner",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Herbert Edelsbrunner",
+        "url": "https://en.wikipedia.org/wiki/Herbert_Edelsbrunner",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 470
       }
     },
     "Herbert Kelman": {
@@ -14158,6 +15074,20 @@
         "row": 336
       }
     },
+    "John Hammersley": {
+      "name": "John Hammersley",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "John Hammersley",
+        "url": "https://en.wikipedia.org/wiki/John_Hammersley",
+        "description": "British mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 467
+      }
+    },
     "John Herz": {
       "name": "John Herz",
       "researcherId": null,
@@ -14424,6 +15354,20 @@
         "row": 447
       }
     },
+    "Karl Pearson": {
+      "name": "Karl Pearson",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Karl Pearson",
+        "url": "https://en.wikipedia.org/wiki/Karl_Pearson",
+        "description": "English eugenicist and polymath (1857–1936)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 476
+      }
+    },
     "Karl von Frisch": {
       "name": "Karl von Frisch",
       "researcherId": null,
@@ -14646,6 +15590,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 170
+      }
+    },
+    "Leonard Tippett": {
+      "name": "Leonard Tippett",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "L. H. C. Tippett",
+        "url": "https://en.wikipedia.org/wiki/L._H._C._Tippett",
+        "description": "British statistician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 483
       }
     },
     "Leonhard Euler": {
@@ -14872,6 +15830,20 @@
         "row": 251
       }
     },
+    "László Lovász": {
+      "name": "László Lovász",
+      "researcherId": "person-laszlo-lovasz",
+      "wikipedia": {
+        "title": "László Lovász",
+        "url": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Lov%C3%A1sz",
+        "description": "Hungarian mathematician (born 1948)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 486
+      }
+    },
     "Mancur Olson": {
       "name": "Mancur Olson",
       "researcherId": "person-mancur-olson",
@@ -14926,6 +15898,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 145
+      }
+    },
+    "Marc Mézard": {
+      "name": "Marc Mézard",
+      "researcherId": "person-marc-mezard",
+      "wikipedia": {
+        "title": "Marc Mézard",
+        "url": "https://en.wikipedia.org/wiki/Marc_M%C3%A9zard",
+        "description": "French physicist and academic administrator"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 488
       }
     },
     "Marco Dorigo": {
@@ -15166,6 +16152,20 @@
         "row": 77
       }
     },
+    "Max Planck": {
+      "name": "Max Planck",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Max Planck",
+        "url": "https://en.wikipedia.org/wiki/Max_Planck",
+        "description": "German physicist (1858–1947)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 478
+      }
+    },
     "Max Welling": {
       "name": "Max Welling",
       "researcherId": null,
@@ -15346,6 +16346,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 213
+      }
+    },
+    "Miroslav Fiedler": {
+      "name": "Miroslav Fiedler",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Miroslav Fiedler",
+        "url": "https://en.wikipedia.org/wiki/Miroslav_Fiedler",
+        "description": "Czech mathematician (1926–2015)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 468
       }
     },
     "Mitchell Feigenbaum": {
@@ -15726,6 +16740,20 @@
         "row": 112
       }
     },
+    "Paul Langevin": {
+      "name": "Paul Langevin",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Paul Langevin",
+        "url": "https://en.wikipedia.org/wiki/Paul_Langevin",
+        "description": "French physicist (1872–1946)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 479
+      }
+    },
     "Paul Longley": {
       "name": "Paul Longley",
       "researcherId": null,
@@ -15738,6 +16766,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 386
+      }
+    },
+    "Paul Lévy": {
+      "name": "Paul Lévy",
+      "researcherId": "person-paul-levy",
+      "wikipedia": {
+        "title": "Paul Lévy (mathematician)",
+        "url": "https://en.wikipedia.org/wiki/Paul_L%C3%A9vy_(mathematician)",
+        "description": "French mathematician (1886-1971)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 472
       }
     },
     "Paul Werbos": {
@@ -15878,6 +16920,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 355
+      }
+    },
+    "Pierre Weiss": {
+      "name": "Pierre Weiss",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Pierre Weiss",
+        "url": "https://en.wikipedia.org/wiki/Pierre_Weiss",
+        "description": "French physicist (1865–1940)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 480
       }
     },
     "Pierre-François Verhulst": {
@@ -16410,6 +17466,48 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 120
+      }
+    },
+    "S. R. Srinivasa Varadhan": {
+      "name": "S. R. Srinivasa Varadhan",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "S. R. Srinivasa Varadhan",
+        "url": "https://en.wikipedia.org/wiki/S._R._Srinivasa_Varadhan",
+        "description": "Indian American mathematician (born 1940)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 482
+      }
+    },
+    "Sam Edwards": {
+      "name": "Sam Edwards",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Sam Edwards (physicist)",
+        "url": "https://en.wikipedia.org/wiki/Sam_Edwards_(physicist)",
+        "description": "Welsh physicist (1928–2015)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 464
+      }
+    },
+    "Samuel Edwards": {
+      "name": "Samuel Edwards",
+      "researcherId": "person-samuel-edwards",
+      "wikipedia": {
+        "title": "Sam Edwards (physicist)",
+        "url": "https://en.wikipedia.org/wiki/Sam_Edwards_(physicist)",
+        "description": "Welsh physicist (1928–2015)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 465
       }
     },
     "Santiago Ramón y Cajal": {

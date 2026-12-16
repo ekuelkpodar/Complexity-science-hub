@@ -188,6 +188,16 @@
       "url": "https://en.wikipedia.org/wiki/Adolf_Eugen_Fick",
       "fetched": "2026-12-16"
     },
+    "Adriaan Fokker": {
+      "status": "ok",
+      "title": "Adriaan Fokker",
+      "pageId": 3213571,
+      "revisionId": 1384110930,
+      "description": "Dutch physicist (1887–1972)",
+      "extract": "Adriaan Daniël Fokker (Dutch: [ˈaːdrijaːn ˈdaːnijɛl ˈfɔkər]; 17 August 1887 – 24 September 1972) was a Dutch physicist and musicologist who worked in the fields of special relativity and statistical mechanics. He is the inventor of the Fokker organ, a 31-tone equal-tempered (31-TET) organ.",
+      "url": "https://en.wikipedia.org/wiki/Adriaan_Fokker",
+      "fetched": "2026-12-16"
+    },
     "Affordance": {
       "status": "ok",
       "title": "Affordance",
@@ -196,6 +206,10 @@
       "description": "Possibility of an action on an object or environment",
       "extract": "In psychology, affordance is what the environment offers the individual. In design, affordance has a narrower meaning; it refers to possible actions that an actor can readily perceive.\nAmerican psychologist James J. Gibson coined the term in his 1966 book, The Senses Considered as Perceptual Systems, and it occurs in many of his earlier essays. His best-known definition is from his 1979 book, The Ecological Approach to Visual Perception:\nThe word is used in a variety of fields: perceptual psychology; cognitive psychology; environmental psychology; evolutionary psychology; criminology; industrial design; human–computer interaction (HCI); interaction design; user-centered design; communication studies; instructional design; science, technology, and society (STS); sports science; and artificial intelligence.",
       "url": "https://en.wikipedia.org/wiki/Affordance",
+      "fetched": "2026-12-16"
+    },
+    "Afra Zomorodian": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Agent-Based Economics": {
@@ -538,6 +552,16 @@
       "url": "https://en.wikipedia.org/wiki/Andrey_Kolmogorov",
       "fetched": "2026-12-16"
     },
+    "Andrey Markov": {
+      "status": "ok",
+      "title": "Andrey Markov",
+      "pageId": 915,
+      "revisionId": 1384487830,
+      "description": "Russian mathematician (1856–1922)",
+      "extract": "Andrey Andreyevich Markov (14 June [O.S. 2 June] 1856 – 20 July 1922) was a Russian mathematician celebrated for his pioneering work in stochastic processes. He extended foundational results—such as the law of large numbers and the central limit theorem—to sequences of dependent random variables, laying the groundwork for what would become known as Markov chains. To illustrate his methods, he analyzed the distribution of vowels and consonants in Alexander Pushkin's Eugene Onegin, treating letters purely as abstract categories and stripping away any poetic or semantic content.\nHe was also a strong chess player.\nMarkov and his younger brother Vladimir Andreyevich Markov (1871–1897) proved the Markov brothers' inequality. His son, another Andrey Andreyevich Markov (1903–1979), was also a notable mathematician, making contributions to constructive mathematics and recursive function theory.",
+      "url": "https://en.wikipedia.org/wiki/Andrey_Markov",
+      "fetched": "2026-12-16"
+    },
     "Andy Clark": {
       "status": "disambiguation",
       "title": "Andrew Clark",
@@ -602,6 +626,16 @@
       "description": "Proposed geologic epoch",
       "extract": "Anthropocene is a term that has been used to refer to the period of time during which humanity has become a planetary force of change. It appears in scientific social discourse, especially with respect to accelerating geophysical and biochemical changes that characterize the 20th and 21st centuries on Earth. Originally a proposal for a new geological epoch following the Holocene, it was rejected as such in 2024 by the International Commission on Stratigraphy (ICS) and the International Union of Geological Sciences (IUGS).\nThe term has been used in sophisticated research relating to Earth's water and salt, geology, geomorphology, landscape, limnology, hydrology, ecosystems and climate. The effects of human activities on Earth can be seen, for example, in regards to biodiversity loss, and climate change. Various start dates for the Anthropocene have been proposed, ranging from the beginning of the Neolithic Revolution (12,000–15,000 years ago), to as recently as the 1960s. The biologist Eugene F. Stoermer is credited with first coining and using the term anthropocene informally in the 1980s; Paul J. Crutzen re-invented and popularized the term.\nThe Anthropocene Working Group (AWG) of the Subcommission on Quaternary Stratigraphy (SQS) of the ICS voted in 2016 to proceed towards a formal golden spike (GSSP) proposal to define an Anthropocene epoch in the geologic time scale. Later that year, the group presented the proposal to the International Geological Congress.\nIn 2019, the AWG voted in favour of submitting a formal proposal to the ICS by 2021. The proposal located potential stratigraphic markers to the mid-20th century, a post-World War II time period during which global population growth, economic growth, pollution and exploitation of natural resources have all increased at a dramatic rate. The Atomic Age also started around the mid-20th century, when the risks of nuclear wars, nuclear terrorism, and nuclear accidents increased.\nTwelve candidate sites were selected for the GSSP; the sediments of Crawford Lake (Halton Region), Canada were finally proposed, in 2023, to mark the lower boundary of the Anthropocene, starting with the Crawfordian stage/age in 1950.\nIn 2024, after 15 years of deliberation, the Anthropocene Epoch proposal of the AWG was voted down by a wide margin by the SQS, owing largely to its shallow sedimentary record and extremely recent proposed start date. The ICS and the IUGS later formally confirmed, by a near unanimous vote, the rejection of the AWG's Anthropocene Epoch proposal for inclusion in the Geologic Time Scale. The IUGS statement on the rejection concluded: \"Despite its rejection as a formal unit of the Geologic Time Scale, Anthropocene will nevertheless continue to be used not only by Earth and environmental scientists, but also by social scientists, politicians and economists, as well as by the public at large. It will remain an invaluable descriptor of human impact on the Earth system.\"",
       "url": "https://en.wikipedia.org/wiki/Anthropocene",
+      "fetched": "2026-12-16"
+    },
+    "Approximate entropy": {
+      "status": "ok",
+      "title": "Approximate entropy",
+      "pageId": 34073649,
+      "revisionId": 1357198942,
+      "description": "Concept in statistics",
+      "extract": "In statistics, an approximate entropy (ApEn) is a technique used to quantify the amount of regularity and the unpredictability of fluctuations over time-series data. For example, consider two series of data:\nMoment statistics, such as mean and variance, will not distinguish between these two series. Nor will rank order statistics distinguish between these series. Yet series A is perfectly regular: knowing a term has the value of 1 enables one to predict with certainty that the next term will have the value of 0. In contrast, series B is randomly valued: knowing a term has the value of 1 gives no insight into what value the next term will have.\nRegularity was originally measured by exact regularity statistics, which has mainly centered on various entropy measures. However, accurate entropy calculation requires vast amounts of data, and the results will be greatly influenced by system noise, therefore it is not practical to apply these methods to experimental data. ApEn was first proposed (under a different name) by Aviad Cohen and Itamar Procaccia, as an approximate algorithm to compute an exact regularity statistic, Kolmogorov–Sinai entropy, and later popularized by Steve M. Pincus. ApEn was initially used to analyze chaotic dynamics and medical data, such as heart rate, and later spread its applications in finance, physiology, human factors engineering, and climate sciences.",
+      "url": "https://en.wikipedia.org/wiki/Approximate_entropy",
       "fetched": "2026-12-16"
     },
     "Arianna W. Rosenbluth": {
@@ -852,6 +886,16 @@
       "description": "Dutch physicist (1889–1959)",
       "extract": "Balthasar van der Pol (27 January 1889 – 6 October 1959) was a Dutch physicist known for the van der Pol oscillator.",
       "url": "https://en.wikipedia.org/wiki/Balthasar_van_der_Pol",
+      "fetched": "2026-12-16"
+    },
+    "Balázs Szegedy": {
+      "status": "ok",
+      "title": "Balázs Szegedy",
+      "pageId": 45719120,
+      "revisionId": 1356057881,
+      "description": "Hungarian mathematician",
+      "extract": "Balázs Szegedy is a Hungarian mathematician whose research concerns combinatorics and graph theory.\nSzegedy earned a master's degree in 1998 and a PhD in 2003 from Eötvös Loránd University in Budapest. His dissertation, supervised by Péter Pál Pálfy, was about group theory and was entitled \"On the Sylow and Borel subgroups of classical groups\". After temporary positions at the Alfréd Rényi Institute of Mathematics, Microsoft Research, and the Institute for Advanced Study, he joined the faculty of the University of Toronto Scarborough in 2006. He returned to the Rényi Institute in 2013.\nSzegedy won the Géza Grünwald Commemorative Prize for young researchers of the János Bolyai Mathematical Society in 2002. He was one of two winners of the 2009 European Prize in Combinatorics, and in 2010 he became a Sloan Fellow. With László Lovász, he was one of the winners of the 2012 Fulkerson Prize, for their joint work on graph limits. He was the 2013 winner of the Coxeter–James Prize of the Canadian Mathematical Society.\nIn 2018, Szegedy was an invited speaker at the International Congress of Mathematicians in Rio de Janeiro.",
+      "url": "https://en.wikipedia.org/wiki/Bal%C3%A1zs_Szegedy",
       "fetched": "2026-12-16"
     },
     "Barabási–Albert model": {
@@ -1132,6 +1176,16 @@
       "url": "https://en.wikipedia.org/wiki/Boris_Belousov_(chemist)",
       "fetched": "2026-12-16"
     },
+    "Boris Gnedenko": {
+      "status": "redirect",
+      "title": "Boris Vladimirovich Gnedenko",
+      "pageId": 1526742,
+      "revisionId": 1381651148,
+      "description": "Soviet-Russian mathematician (1912–1995)",
+      "extract": "Boris Vladimirovich Gnedenko (Russian: Бори́с Влади́мирович Гнеде́нко; January 1, 1912 – December 27, 1995) was a Soviet mathematician and a student of Andrey Kolmogorov. He was born in Simbirsk (now Ulyanovsk), Russia, and died in Moscow. He is perhaps best known for his work with Kolmogorov, and his contributions to the study of probability theory, particularly extreme value theory, with such results as the Fisher–Tippett–Gnedenko theorem. Gnedenko was appointed as Head of the Physics, Mathematics and Chemistry Section of the Ukrainian Academy of Sciences in 1949, and became Director of the NASU Institute of Mathematics in 1955.\nGnedenko was a leading member of the Russian school of probability theory and statistics. He also worked on applications of statistics to reliability and quality control in manufacturing. He wrote a history of mathematics in Russia (published 1946), and with O. B. Sheynin the section on the history of probability theory in the history of mathematics by Kolmogorov and Adolph P. Yushkevich (published 1992). In 1958, he was a plenary speaker at the International Congress of Mathematicians in Edinburgh with a talk entitled \"Limit theorems of probability theory\".",
+      "url": "https://en.wikipedia.org/wiki/Boris_Vladimirovich_Gnedenko",
+      "fetched": "2026-12-16"
+    },
     "Braess's paradox": {
       "status": "ok",
       "title": "Braess's paradox",
@@ -1178,6 +1232,16 @@
       "description": "American theoretical physicist (1941–2005)",
       "extract": "Brosl Hasslacher (May 13, 1941 – November 11, 2005) was an American theoretical physicist.\nBrosl Hasslacher was born in New York City in 1941 and obtained a bachelor's in physics from Harvard University in 1962. He did his Ph.D. with D.Z. Freeman and C.N. Yang at the State University of New York at Stony Brook. After having several postdoctoral and research positions at Institute for Advanced Study in Princeton, New Jersey, Caltech, ENS in Paris, and CERN, he settled for more than twenty years at the Theoretical Division of the Los Alamos National Laboratory. There he was involved in theoretical, experimental, and numerical work in theoretical physics, high-energy physics, nonlinear dynamics, fluid dynamics, nanotechnology, and robotics.\nIn the 1970s, he worked on the extended hadron model, collaborating with A. Neveu.\nDuring the 1980s, Hasslacher pioneered with Uriel Frisch and Yves Pomeau the lattice-gas method for discrete simulation of fluid flow.\nAs part of the Los Alamos National Laboratory's Center for Nonlinear Studies, Hasslacher worked with Mitchell Feigenbaum and contributed ideas to chaos theory.\nIn the 1990s, Hasslacher worked with Mark Tilden on several papers concerning Biomorphic engineering. He is largely credited for using nonlinear dynamics to describe and design Tilden's BEAM robotics.\nIn 1994, Hasslacher's UNIX account (bhass) at Los Alamos National Laboratory was used by hacker Kevin Mitnick to break into computer security expert Tsutomu Shimomura's computers.\nHe retired from Los Alamos National Laboratory in 2003.",
       "url": "https://en.wikipedia.org/wiki/Brosl_Hasslacher",
+      "fetched": "2026-12-16"
+    },
+    "Brownian motion": {
+      "status": "ok",
+      "title": "Brownian motion",
+      "pageId": 4436,
+      "revisionId": 1385461922,
+      "description": "Random motion of particles suspended in a fluid",
+      "extract": "Brownian motion is the random motion of particles suspended in a medium (a liquid or a gas). The traditional mathematical formulation of Brownian motion is that of the Wiener process, which is often itself called \"Brownian motion\", even in mathematical sources.\nThis motion pattern typically consists of random fluctuations in a particle's position inside a fluid sub-domain, followed by a relocation to another sub-domain. Each relocation is followed by more fluctuations within the new closed volume. This pattern describes a fluid at thermal equilibrium, defined by a given temperature. Within such a fluid, there exists no preferential direction of flow (as in transport phenomena). More specifically, the fluid's overall linear and angular momenta remain null over time. The kinetic energies of the molecular Brownian motions, together with those of molecular rotations and vibrations, sum up to the caloric component of a fluid's internal energy (the equipartition theorem).\nThis motion is named after the Scottish botanist Robert Brown, who first described the phenomenon in 1827, while looking through a microscope at pollen of the plant Clarkia pulchella immersed in water. In 1900, the French mathematician Louis Bachelier modeled the stochastic process now called Brownian motion in his doctoral thesis, The Theory of Speculation (Théorie de la spéculation), prepared under the supervision of Henri Poincaré. Then, in 1905, theoretical physicist Albert Einstein published a paper in which he modelled the motion of the pollen particles as being moved by individual water molecules, making one of his first major scientific contributions.\nThe direction of the force of atomic bombardment is constantly changing, and at different times the particle is hit more on one side than another, leading to the seemingly random nature of the motion. This explanation of Brownian motion served as convincing evidence that atoms and molecules exist and was further verified experimentally by Jean Perrin in 1908. Perrin was awarded the Nobel Prize in Physics in 1926 \"for his work on the discontinuous structure of matter\".\nThe many-body interactions that yield the Brownian pattern cannot be solved by a model accounting for every involved molecule. Consequently, only probabilistic models applied to molecular populations can be employed to describe it. Two such models of the statistical mechanics, due to Einstein and Smoluchowski, are presented below. Another, pure probabilistic class of models is the class of the stochastic process models. There exist sequences of both simpler and more complicated stochastic processes which converge (in the limit) to Brownian motion (see random walk and Donsker's theorem).",
+      "url": "https://en.wikipedia.org/wiki/Brownian_motion",
       "fetched": "2026-12-16"
     },
     "Bruce Greenshields": {
@@ -2100,6 +2164,10 @@
       "url": "https://en.wikipedia.org/wiki/Computational_social_science",
       "fetched": "2026-12-16"
     },
+    "Computational Topology": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Computational complexity": {
       "status": "ok",
       "title": "Computational complexity",
@@ -2142,6 +2210,16 @@
       "description": "Academic sub-disciplines",
       "extract": "Computational social science is an interdisciplinary academic sub-field concerned with computational approaches to the social sciences. This means that computers are used to model, simulate, and analyze social phenomena. It has been applied in areas such as computational economics, computational sociology, computational media analysis, cliodynamics, culturomics, nonprofit studies. It focuses on investigating social and behavioral relationships and interactions using data science approaches (such as machine learning or rule-based analysis), network analysis, social simulation and studies using interactive systems.",
       "url": "https://en.wikipedia.org/wiki/Computational_social_science",
+      "fetched": "2026-12-16"
+    },
+    "Computational topology": {
+      "status": "ok",
+      "title": "Computational topology",
+      "pageId": 1248833,
+      "revisionId": 1383141872,
+      "description": "Subfield of mathematical topology",
+      "extract": "Algorithmic topology, or computational topology, is a subfield of topology with an overlap with areas of computer science, in particular, computational geometry and computational complexity theory.\nA primary concern of algorithmic topology, as its name suggests, is to develop efficient algorithms for solving problems that arise naturally in fields such as computational geometry, graphics, robotics, social science, structural biology, and chemistry, using methods from computable topology.",
+      "url": "https://en.wikipedia.org/wiki/Computational_topology",
       "fetched": "2026-12-16"
     },
     "Computer simulation": {
@@ -2676,6 +2754,16 @@
       "description": "American psychologist (1942–2011)",
       "extract": "David Everett Rumelhart (June 12, 1942 – March 13, 2011) was an American psychologist who made many contributions to the formal analysis of human cognition, working primarily within the frameworks of mathematical psychology, symbolic artificial intelligence, and parallel distributed processing. He also admired formal linguistic approaches to cognition, and explored the possibility of formulating a formal grammar to capture the structure of stories.",
       "url": "https://en.wikipedia.org/wiki/David_Rumelhart",
+      "fetched": "2026-12-16"
+    },
+    "David Sherrington (physicist)": {
+      "status": "ok",
+      "title": "David Sherrington (physicist)",
+      "pageId": 60588974,
+      "revisionId": 1380305505,
+      "description": "British theoretical physicist",
+      "extract": "David Sherrington FRS is a British theoretical physicist and Wykeham Professor of Physics Emeritus at the University of Oxford. He is known for his work in condensed matter and statistical physics, and particularly for the invention of the Sherrington-Kirkpatrick model, an exactly solvable mean-field model of a spin glass.",
+      "url": "https://en.wikipedia.org/wiki/David_Sherrington_(physicist)",
       "fetched": "2026-12-16"
     },
     "David Sloan Wilson": {
@@ -3600,6 +3688,16 @@
       "url": "https://en.wikipedia.org/wiki/Emergy",
       "fetched": "2026-12-16"
     },
+    "Emil Julius Gumbel": {
+      "status": "ok",
+      "title": "Emil Julius Gumbel",
+      "pageId": 73689,
+      "revisionId": 1372365079,
+      "description": "German mathematician and political writer",
+      "extract": "Emil Julius Gumbel (18 July 1891 – 10 September 1966) was a German mathematician and political writer.\nGumbel specialised in mathematical statistics and, along with Leonard Tippett and Ronald Fisher, was instrumental in the development of extreme value theory, which has practical applications in many fields, including engineering and finance. In 1958, Gumbel published a key book, Statistics of Extremes, in which he derived and analyzed the probability distribution that is now known as the Gumbel distribution in his honor.\nIn the 1920s and early 1930s, Gumbel was considered unusual and highly controversial in German academic circles for his vocal support of left-wing politics and pacifism, and his opposition to Fascism. His influential writings about the politically motivated Feme murders made the case that the Weimar Republic was corruptly anti-leftist and anti-republican. Gumbel publicly opposed the Nazi Party and, in 1932, he was one of the 33 prominent signers of the Urgent Call for Unity.",
+      "url": "https://en.wikipedia.org/wiki/Emil_Julius_Gumbel",
+      "fetched": "2026-12-16"
+    },
     "Enactivism": {
       "status": "ok",
       "title": "Enactivism",
@@ -3652,6 +3750,20 @@
       "description": "Property of a thermodynamic system",
       "extract": "Entropy is a thermodynamic state variable that quantifies the probabilistic distribution of accessible microstates in a system. The term and the concept are used in diverse fields, from classical thermodynamics (where it was first recognized), to the microscopic description of nature in statistical physics, and the principles of information theory. It has far-ranging applications in chemistry and physics, in biological systems and their relation to life, in cosmology, economics, actuarial science, and information systems including the transmission of information in telecommunication.\nEntropy is central to the second law of thermodynamics, which states that the entropy of an isolated system left to spontaneous evolution cannot decrease with time. As a result, isolated systems evolve toward thermodynamic equilibrium, where the entropy is highest. \"High\" entropy means that energy is more uniformly distributed or dispersed within a system, while \"low\" entropy means that energy is more unevenly distributed or concentrated at a specific point or points within a system. A consequence of the second law of thermodynamics is that certain processes are irreversible.\nThe thermodynamic concept was referred to by Scottish scientist and engineer William Rankine in 1850 with the names thermodynamic function and heat-potential. In 1865, German physicist Rudolf Clausius, one of the leading founders of the field of thermodynamics, defined it as the quotient of an infinitesimal amount of heat to the instantaneous temperature. He initially described it as transformation-content, in German Verwandlungsinhalt, and later coined the term entropy from a Greek word for transformation.\nAustrian physicist Ludwig Boltzmann explained entropy as the measure of the number of possible microscopic arrangements or states of individual atoms and molecules of a system that comply with the macroscopic condition of the system. He thereby introduced the concept of statistical disorder and probability distributions into a new field of thermodynamics, called statistical mechanics, and found the link between the microscopic interactions, which fluctuate about an average configuration, to the macroscopically observable behaviour, in the form of a simple logarithmic law, with a proportionality constant, the Boltzmann constant, which has become one of the defining universal constants for the modern International System of Units.",
       "url": "https://en.wikipedia.org/wiki/Entropy",
+      "fetched": "2026-12-16"
+    },
+    "Entropy (information theory)": {
+      "status": "ok",
+      "title": "Entropy (information theory)",
+      "pageId": 15445,
+      "revisionId": 1384576852,
+      "description": "Average uncertainty in variable's states",
+      "extract": "In information theory, the entropy of a random variable quantifies the average level of uncertainty or information associated with the variable's potential states or possible outcomes. This measures the expected amount of information needed to describe the state of the variable, considering the distribution of probabilities across all potential states. Given a discrete random variable X, which may be any member x within the set 𝒳 and is distributed according to p:𝒳→[0,1], the entropy is H(X):=−∑x∈𝒳p(x)log⁡p(x), where Σ denotes the sum over the variable's possible values. The choice of base for log, the logarithm, varies for different applications. Base 2 gives the unit of bits (or \"shannons\"), while base e gives \"natural units\" nat, and base 10 gives units of \"dits\", \"bans\", or \"hartleys\". An equivalent definition of entropy is the expected value of the self-information of a variable.\nThe concept of information entropy was introduced by Claude Shannon in his 1948 paper \"A Mathematical Theory of Communication\", and is also referred to as Shannon entropy. Shannon's theory defines a data communication system composed of five elements: an information source, a transmitter, a communication channel, a receiver, and a destination. The \"fundamental problem of communication\" – as expressed by Shannon – is for the receiver to be able to identify what data was generated by the source, based on the signal it receives through the channel. Shannon considered various ways to encode, compress, and transmit messages from a data source, and proved in his source coding theorem that the entropy represents an absolute mathematical limit on how well data from the source can be losslessly compressed onto a perfectly noiseless channel. Shannon strengthened this result considerably for noisy channels in his noisy-channel coding theorem.\nEntropy in information theory is directly analogous to the entropy in statistical thermodynamics. The analogy results when the values of the random variable designate energies of microstates, so Gibbs's formula for the entropy is formally identical to Shannon's formula. Entropy has relevance to other areas of mathematics such as combinatorics and machine learning. The definition can be derived from a set of axioms establishing that entropy should be a measure of how informative the average outcome of a variable is. For a continuous random variable, differential entropy is analogous to entropy. The definition 𝔼[−log⁡p(X)] generalizes the above.",
+      "url": "https://en.wikipedia.org/wiki/Entropy_(information_theory)",
+      "fetched": "2026-12-16"
+    },
+    "Entropy Measures": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Epidemic Spreading": {
@@ -3782,6 +3894,16 @@
       "description": "American biologist and systems ecologist (1913–2002)",
       "extract": "Eugene Pleasants Odum (September 17, 1913 – August 10, 2002) was an American biologist at the University of Georgia known for his pioneering work on ecosystem ecology. He and his brother Howard T. Odum wrote the popular ecology textbook, Fundamentals of Ecology (1953). The Odum School of Ecology is named in his honor.",
       "url": "https://en.wikipedia.org/wiki/Eugene_Odum",
+      "fetched": "2026-12-16"
+    },
+    "Eugene Wigner": {
+      "status": "ok",
+      "title": "Eugene Wigner",
+      "pageId": 10101,
+      "revisionId": 1389723434,
+      "description": "Hungarian-American physicist and mathematician (1902–1995)",
+      "extract": "Eugene Paul Wigner (Hungarian: Wigner Jenő Pál, pronounced [ˈviɡnɛr ˈjɛnøː ˈpaːl]; November 17, 1902 – January 1, 1995) was a Hungarian-American theoretical physicist and chemical engineer who contributed to mathematical physics. He received the Nobel Prize in Physics in 1963 \"for his contributions to the theory of the atomic nucleus and the elementary particles, particularly through the discovery and application of fundamental symmetry principles\".\nA graduate of the Technical Hochschule Berlin (now Technische Universität Berlin), Wigner worked as an assistant to Karl Weissenberg and Richard Becker at the Kaiser Wilhelm Institute in Berlin, and David Hilbert at the University of Göttingen. Wigner and Hermann Weyl were responsible for introducing group theory into physics, particularly the theory of symmetry in physics. Along the way he performed ground-breaking work in pure mathematics, in which he authored a number of mathematical theorems. In particular, Wigner's theorem is a cornerstone in the mathematical formulation of quantum mechanics. He is also known for his research into the structure of the atomic nucleus. In 1930, Princeton University recruited Wigner, along with John von Neumann, and he moved to the United States, where he obtained citizenship in 1937.\nWigner participated in a meeting with Leo Szilard and Albert Einstein that resulted in the Einstein–Szilard letter, which prompted President Franklin D. Roosevelt to authorize the creation of the Advisory Committee on Uranium with the purpose of investigating the feasibility of nuclear weapons. Wigner was afraid that the German nuclear weapon project would develop an atomic bomb first. During the Manhattan Project, he led a team whose task was to design nuclear reactors to convert uranium into weapons grade plutonium. At the time, reactors existed only on paper, and no reactor had yet gone critical. Wigner was disappointed that DuPont was given responsibility for the detailed design of the reactors, not just their construction. He became director of research and development at the Clinton Laboratory (now the Oak Ridge National Laboratory) in early 1946, but became frustrated with bureaucratic interference by the Atomic Energy Commission, and returned to Princeton.\nIn the postwar period, he served on government bodies, including the National Bureau of Standards from 1947 to 1951, the mathematics panel of the National Research Council from 1951 to 1954, the physics panel of the National Science Foundation, and the influential General Advisory Committee of the Atomic Energy Commission from 1952 to 1957 and again from 1959 to 1964. In later life, he became more philosophical, and published \"The Unreasonable Effectiveness of Mathematics in the Natural Sciences\", his best-known work outside technical mathematics and physics.",
+      "url": "https://en.wikipedia.org/wiki/Eugene_Wigner",
       "fetched": "2026-12-16"
     },
     "Evan Thompson": {
@@ -3986,6 +4108,16 @@
       "url": "https://en.wikipedia.org/wiki/Extended_mind_thesis",
       "fetched": "2026-12-16"
     },
+    "Extreme value theory": {
+      "status": "ok",
+      "title": "Extreme value theory",
+      "pageId": 50732,
+      "revisionId": 1384652219,
+      "description": "Branch of statistics focusing on large deviations",
+      "extract": "Extreme value theory or extreme value analysis (EVA) is the study of extremes in statistical distributions.\nIt is widely used in many disciplines, such as structural engineering, finance, actuarial science, economics, earth sciences, traffic prediction, and geological engineering. For example, EVA might be used in the field of hydrology to estimate the probability of an unusually large flooding event, such as the 100-year flood. Similarly, for the design of a breakwater, a coastal engineer would seek to estimate the 50 year wave and design the structure accordingly.",
+      "url": "https://en.wikipedia.org/wiki/Extreme_value_theory",
+      "fetched": "2026-12-16"
+    },
     "Feigenbaum constants": {
       "status": "ok",
       "title": "Feigenbaum constants",
@@ -4004,6 +4136,16 @@
       "description": "German physicist (1856–1933)",
       "extract": "Felix Auerbach (12 November 1856 – 26 February 1933) was a German physicist.",
       "url": "https://en.wikipedia.org/wiki/Felix_Auerbach",
+      "fetched": "2026-12-16"
+    },
+    "Felix Hausdorff": {
+      "status": "ok",
+      "title": "Felix Hausdorff",
+      "pageId": 10989,
+      "revisionId": 1371993350,
+      "description": "German mathematician (1868–1942)",
+      "extract": "Felix Hausdorff (/ˈhaʊsdɔːrf/ HOWS-dorf, /ˈhaʊzdɔːrf/ HOWZ-dorf; November 8, 1868 – January 26, 1942) was a German mathematician, pseudonym Paul Mongré (à mon gré (Fr.) = \"according to my taste\"), who is considered to be one of the founders of modern topology and who contributed significantly to set theory, descriptive set theory, measure theory, and functional analysis.\nHausdorff was Jewish, and life became difficult for him and his family after the Kristallnacht of 1938. The next year he initiated efforts to emigrate to the United States, but was unable to make arrangements to receive a research fellowship. On 26 January 1942, Hausdorff, along with his wife and his sister-in-law, died by suicide by taking an overdose of veronal, rather than comply with German orders to move to a concentration camp in Endenich.",
+      "url": "https://en.wikipedia.org/wiki/Felix_Hausdorff",
       "fetched": "2026-12-16"
     },
     "Fikret Berkes": {
@@ -4124,6 +4266,16 @@
       "url": "https://en.wikipedia.org/wiki/Flux_balance_analysis",
       "fetched": "2026-12-16"
     },
+    "Fokker–Planck equation": {
+      "status": "ok",
+      "title": "Fokker–Planck equation",
+      "pageId": 166896,
+      "revisionId": 1389247475,
+      "description": "Partial differential equation",
+      "extract": "In statistical mechanics and information theory, the Fokker–Planck equation is a partial differential equation that describes the time evolution of the probability density function of the position or velocity of a particle under the influence of drag forces and random forces, as in Brownian motion. The equation can be generalized to other observables as well. The Fokker–Planck equation has multiple applications in information theory, graph theory, data science, finance, economics, etc.\nIt is named after Adriaan Fokker and Max Planck, who described it in 1914 and 1917. It is also known as the Kolmogorov forward equation, after Andrey Kolmogorov, who independently discovered it in 1931. When applied to particle position distributions, it is better known as the Smoluchowski equation (after Marian Smoluchowski), and in this context it is equivalent to the convection–diffusion equation. When applied to particle position and momentum distributions, it is known as the Klein–Kramers equation. The case with zero diffusion is the continuity equation. The Fokker–Planck equation is obtained from the master equation through Kramers–Moyal expansion.\nThe first consistent microscopic derivation of the Fokker–Planck equation in the single scheme of classical and quantum mechanics was performed by Nikolay Bogoliubov and Nikolay Krylov in 1939.",
+      "url": "https://en.wikipedia.org/wiki/Fokker%E2%80%93Planck_equation",
+      "fetched": "2026-12-16"
+    },
     "Food Webs": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -4162,6 +4314,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Fractal Dimensions": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Fractal Dynamics": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -4174,6 +4330,16 @@
       "description": "Mathematical technique in data science",
       "extract": "Fractal analysis is assessing fractal characteristics of data. It consists of several methods to assign a fractal dimension and other fractal characteristics to a dataset which may be a theoretical dataset, or a pattern or signal extracted from phenomena including topography, natural geometric objects, ecology and aquatic sciences, sound, market fluctuations, heart rates, frequency domain in electroencephalography signals, digital images, molecular motion, and data science. Fractal analysis is now widely used in all areas of science. An important limitation of fractal analysis is that arriving at an empirically determined fractal dimension does not necessarily prove that a pattern is fractal; rather, other essential characteristics have to be considered. Fractal analysis is valuable in expanding our knowledge of the structure and function of various systems, and as a potential tool to mathematically assess novel areas of study. Fractal calculus was formulated which is a generalization of ordinary calculus.",
       "url": "https://en.wikipedia.org/wiki/Fractal_analysis",
+      "fetched": "2026-12-16"
+    },
+    "Fractal dimension": {
+      "status": "ok",
+      "title": "Fractal dimension",
+      "pageId": 285907,
+      "revisionId": 1387197378,
+      "description": "Real-valued number of spatial dimensions",
+      "extract": "In geometric measure theory, fractal dimensions enable consistent statistical indexes of complexity in patterns. Since fractal patterns can be scale-variant, measuring space-filling capacity should be possible in non-integer (fractal) dimensions.\nThe main idea of \"fractured\" dimensions has a long history in mathematics, but the term itself was brought to the fore by Benoit Mandelbrot based on his 1967 paper on self-similarity, where he discusses fractional dimensions. In that paper, Mandelbrot cited previous work by Lewis Fry Richardson describing the counter-intuitive notion that a coastline's measured length changes with the length of the measuring stick used (see Fig. 1). In terms of that notion, the fractal dimension of a coastline quantifies how the number of scaled measuring sticks required to measure the coastline changes with the scale applied to the stick. There are several formal mathematical definitions of fractal dimension that build on this basic concept of change in detail with change in scale, see § Examples below.\nUltimately, the term fractal dimension became the phrase with which Mandelbrot himself became most comfortable with respect to encapsulating the meaning of the word fractal, a term he created. After several iterations over years, Mandelbrot settled on this use of the language: \"to use fractal without a pedantic definition, to use fractal dimension as a generic term applicable to all the variants\".\nOne non-trivial example is the fractal dimension of a Koch snowflake. It has a topological dimension of 1, but it is by no means rectifiable: the length of the curve between any two points on the Koch snowflake is infinite. No small piece of it is line-like, but rather it is composed of an infinite number of segments joined at different angles. The fractal dimension of a curve can be explained intuitively by thinking of a fractal line as an object too detailed to be one-dimensional, but too simple to be two-dimensional. Therefore, its dimension might best be described not by its usual topological dimension of 1 but by its fractal dimension, which is often a number between one and two; in the case of the Koch snowflake, it is approximately 1.2619.",
+      "url": "https://en.wikipedia.org/wiki/Fractal_dimension",
       "fetched": "2026-12-16"
     },
     "Francis Bretherton": {
@@ -4268,6 +4434,16 @@
       "description": "French biologist (1920–2013)",
       "extract": "François Jacob (French: [fʁɑ̃swa ʒakɔb]; 17 June 1920 – 19 April 2013) was a French biologist. He shared the 1965 Nobel Prize in Physiology or Medicine with Jacques Monod and André Lwoff \"for their discoveries concerning genetic control of enzyme and virus synthesis\". He and Monod originated the idea that control of enzyme levels in all cells occurs through regulation of transcription. For his work in the French Resistance, he received the Cross of Liberation, the Légion d'honneur and Croix de guerre.\nHe wrote popular science, and in 1994 received the inaugural Lewis Thomas Prize.",
       "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Jacob",
+      "fetched": "2026-12-16"
+    },
+    "Freeman Dyson": {
+      "status": "ok",
+      "title": "Freeman Dyson",
+      "pageId": 11397,
+      "revisionId": 1391846443,
+      "description": "British theoretical physicist and mathematician (1923–2020)",
+      "extract": "Freeman John Dyson (15 December 1923 – 28 February 2020) was a British-American theoretical physicist and mathematician who worked in quantum field theory, astrophysics, random matrices, mathematical formulation of quantum mechanics, condensed matter physics, nuclear physics, and engineering. He was professor emeritus in the Institute for Advanced Study in Princeton and a member of the board of sponsors of the Bulletin of the Atomic Scientists.\nDyson originated several concepts that bear his name, such as Dyson's transform, a fundamental technique in additive number theory, which he developed as part of his proof of Mann's theorem; the Dyson tree, a hypothetical genetically engineered plant capable of growing in a comet; the Dyson series, a perturbative series where each term is represented by Feynman diagrams; the Dyson sphere, a thought experiment that attempts to explain how a space-faring civilization would meet its energy requirements with a hypothetical megastructure that completely encompasses a star and captures a large percentage of its power output; and Dyson's eternal intelligence, a means by which an immortal society of intelligent beings in an open universe could escape the prospect of the heat death of the universe by extending subjective time to infinity while expending only a finite amount of energy. Drawing on Niels Bohr's principle of complementarity, he argued that science and spirituality were compatible. Dyson was a regular contributor to The New York Review of Books and published a memoir, Disturbing the Universe (1979). This was bookended by Maker of Patterns: An Autobiography Through Letters (2018).\nHe disagreed with the scientific consensus on climate change. He believed that some of the effects of increased CO2 levels are favourable and not taken into account by climate scientists, such as increased agricultural yield, and further that the positive benefits of CO2 likely outweigh the negative effects. He was skeptical about the simulation models used to predict climate change, arguing that political efforts to reduce causes of climate change distract from other global problems that should take priority. He was awarded the 1996 Lewis Thomas Prize and the 2000 Templeton Prize. He wrote, \"As we look out into the Universe and identify the many accidents of physics and astronomy that have worked together to our benefit, it almost seems as if the Universe must in some sense have known that we were coming.\"",
+      "url": "https://en.wikipedia.org/wiki/Freeman_Dyson",
       "fetched": "2026-12-16"
     },
     "French flag model": {
@@ -4568,6 +4744,16 @@
       "url": "https://en.wikipedia.org/wiki/Gillespie_algorithm",
       "fetched": "2026-12-16"
     },
+    "Giorgio Parisi": {
+      "status": "ok",
+      "title": "Giorgio Parisi",
+      "pageId": 7245485,
+      "revisionId": 1390322438,
+      "description": "Italian physicist (born 1948)",
+      "extract": "Giorgio Parisi (Italian: [ˈdʒordʒo paˈriːzi]; born 4 August 1948) is an Italian theoretical physicist, whose research has focused on quantum field theory, statistical mechanics and complex systems. His best known contributions are the QCD evolution equations for parton densities, obtained with Guido Altarelli, known as the Altarelli–Parisi or DGLAP equations, the exact solution of the Sherrington–Kirkpatrick model of spin glasses, the Kardar–Parisi–Zhang equation describing dynamic scaling of growing interfaces, and the study of whirling flocks of birds. He was awarded the 2021 Nobel Prize in Physics jointly with Klaus Hasselmann and Syukuro Manabe for groundbreaking contributions to theory of complex systems, in particular \"for the discovery of the interplay of disorder and fluctuations in physical systems from atomic to planetary scales\".",
+      "url": "https://en.wikipedia.org/wiki/Giorgio_Parisi",
+      "fetched": "2026-12-16"
+    },
     "Giulio Tononi": {
       "status": "ok",
       "title": "Giulio Tononi",
@@ -4710,6 +4896,16 @@
       "url": "https://en.wikipedia.org/wiki/Graph_theory",
       "fetched": "2026-12-16"
     },
+    "Graphon": {
+      "status": "ok",
+      "title": "Graphon",
+      "pageId": 26987628,
+      "revisionId": 1387261964,
+      "description": "Function type in graph theory",
+      "extract": "In graph theory and statistics, a graphon (also known as a graph limit) is a symmetric measurable function W:[0,1]2→[0,1], that is important in the study of dense graphs. Graphons arise both as a natural notion for the limit of a sequence of dense graphs, and as the fundamental defining objects of exchangeable random graph models. Graphons are tied to dense graphs by the following pair of observations: the random graph models defined by graphons give rise to dense graphs almost surely, and, by the regularity lemma, graphons capture the structure of arbitrary large dense graphs.",
+      "url": "https://en.wikipedia.org/wiki/Graphon",
+      "fetched": "2026-12-16"
+    },
     "Gravity model of trade": {
       "status": "ok",
       "title": "Gravity model of trade",
@@ -4810,6 +5006,16 @@
       "url": "https://en.wikipedia.org/wiki/Guido_Caldarelli",
       "fetched": "2026-12-16"
     },
+    "Gunnar Carlsson": {
+      "status": "ok",
+      "title": "Gunnar Carlsson",
+      "pageId": 35054518,
+      "revisionId": 1391712738,
+      "description": "Mathematician",
+      "extract": "Gunnar E. Carlsson (born August 22, 1952, in Stockholm, Sweden) is an American mathematician, working in algebraic topology. He is known for his work on the Segal conjecture, and for his work on applied algebraic topology, especially topological data analysis. He is a Professor Emeritus in the Department of Mathematics at Stanford University. He is the founder and president of the predictive technology company Ayasdi.",
+      "url": "https://en.wikipedia.org/wiki/Gunnar_Carlsson",
+      "fetched": "2026-12-16"
+    },
     "Gustav A. Hedlund": {
       "status": "ok",
       "title": "Gustav A. Hedlund",
@@ -4884,6 +5090,16 @@
       "url": "https://en.wikipedia.org/wiki/Hans-Paul_Schwefel",
       "fetched": "2026-12-16"
     },
+    "Harald Cramér": {
+      "status": "ok",
+      "title": "Harald Cramér",
+      "pageId": 223129,
+      "revisionId": 1390252633,
+      "description": "Swedish mathematician (1893–1985)",
+      "extract": "Harald Cramér (/krəˈmɪər/; Swedish: [kraˈmeːr]; 25 September 1893 – 5 October 1985) was a Swedish mathematician, actuary, and statistician, specializing in mathematical statistics and probabilistic number theory. John Kingman described him as \"one of the giants of statistical theory\".",
+      "url": "https://en.wikipedia.org/wiki/Harald_Cram%C3%A9r",
+      "fetched": "2026-12-16"
+    },
     "Harrison White": {
       "status": "ok",
       "title": "Harrison White",
@@ -4892,6 +5108,16 @@
       "description": "American sociologist (1930–2024)",
       "extract": "Harrison Colyar White (March 21, 1930 – May 18, 2024) was an American sociologist who was the Giddings Professor of Sociology at Columbia University. White played an influential role in the “Harvard Revolution” in social networks and the New York School of relational sociology. He is credited with the development of a number of mathematical models of social structure including vacancy chains and blockmodels. He has been a leader of a revolution in sociology that is still in process, using models of social structure that are based on patterns of relations instead of the attributes and attitudes of individuals.\nAmong social network researchers, White is widely respected. For instance, at the 1997 International Network of Social Network Analysis conference, the organizer held a special “White Tie” event, dedicated to White. Social network researcher Emmanuel Lazega refers to him as both “Copernicus and Galileo” because he invented both the vision and the tools.\nThe most comprehensive documentation of his theories can be found in the book Identity and Control, first published in 1992. A major rewrite of the book appeared in June 2008. In 2011, White received the W.E.B. DuBois Career of Distinguished Scholarship Award from the American Sociological Association, which honors \"scholars who have shown outstanding commitment to the profession of sociology and whose cumulative work has contributed in important ways to the advancement of the discipline.\" Before his retirement to live in Tucson, Arizona, White was interested in sociolinguistics and business strategy as well as sociology.",
       "url": "https://en.wikipedia.org/wiki/Harrison_White",
+      "fetched": "2026-12-16"
+    },
+    "Hausdorff dimension": {
+      "status": "ok",
+      "title": "Hausdorff dimension",
+      "pageId": 14294,
+      "revisionId": 1386486943,
+      "description": "Invariant measure of fractal dimension",
+      "extract": "In mathematics, the Hausdorff dimension is a measure of roughness, or more specifically, fractal dimension, that was introduced in 1918 by mathematician Felix Hausdorff. For instance, the Hausdorff dimension of a single point is zero, of a line segment is 1, of a square is 2, and of a cube is 3. That is, for sets of points that define a smooth shape or a shape that has a small number of corners—the shapes of traditional geometry and science—the Hausdorff dimension is an integer agreeing with the usual sense of dimension, also known as the topological dimension. However, formulas have also been developed that allow calculation of the dimension of other less simple objects, where, solely on the basis of their properties of scaling and self-similarity, one is led to the conclusion that particular objects—including fractals—have non-integer Hausdorff dimensions. Because of the significant technical advances made by Abram Samoilovitch Besicovitch allowing computation of dimensions for highly irregular or \"rough\" sets, this dimension is also commonly referred to as the Hausdorff–Besicovitch dimension.\nMore specifically, the Hausdorff dimension is a dimensional number associated with a metric space, i.e. a set where the distances between all members are defined. The dimension is drawn from the extended real numbers, ℝ‾, as opposed to the more intuitive notion of dimension, which is not associated to general metric spaces, and only takes values in the non-negative integers.\nIn mathematical terms, the Hausdorff dimension generalizes the notion of the dimension of a real vector space. That is, the Hausdorff dimension of an n-dimensional inner product space equals n. This underlies the earlier statement that the Hausdorff dimension of a point is zero, of a line is one, etc., and that irregular sets can have noninteger Hausdorff dimensions. For instance, the Koch snowflake shown at right is constructed from an equilateral triangle; in each iteration, its component line segments are divided into 3 segments of unit length, the newly created middle segment is used as the base of a new equilateral triangle that points outward, and this base segment is then deleted to leave a final object from the iteration of unit length of 4. That is, after the first iteration, each original line segment has been replaced with N=4, where each self-similar copy is 1/S = 1/3 as long as the original. Stated another way, we have taken an object with Euclidean dimension, D, and reduced its linear scale by 1/3 in each direction, so that its length increases to N=SD. This equation is easily solved for D, yielding the ratio of logarithms (or natural logarithms) appearing in the figures, and giving—in the Koch and other fractal cases—non-integer dimensions for these objects.\nThe Hausdorff dimension is a successor to the simpler, but usually equivalent, box-counting or Minkowski–Bouligand dimension.",
+      "url": "https://en.wikipedia.org/wiki/Hausdorff_dimension",
       "fetched": "2026-12-16"
     },
     "Hawoong Jeong": {
@@ -4970,6 +5196,16 @@
       "description": "American sociologist (1900–1987)",
       "extract": "Herbert George Blumer (March 7, 1900 – April 13, 1987) was an American sociologist whose main scholarly interests were symbolic interactionism and methods of social research. Believing that individuals create social reality through collective and individual action, he was an avid interpreter and proponent of George Herbert Mead's social psychology, which he labeled symbolic interactionism. Blumer elaborated and developed this line of thought in a series of articles, many of which were brought together in the book Symbolic Interactionism. An ongoing theme throughout his work, he argued that the creation of social reality is a continuous process. Blumer was also a vociferous critic of positivistic methodological ideas in sociology.",
       "url": "https://en.wikipedia.org/wiki/Herbert_Blumer",
+      "fetched": "2026-12-16"
+    },
+    "Herbert Edelsbrunner": {
+      "status": "ok",
+      "title": "Herbert Edelsbrunner",
+      "pageId": 19001598,
+      "revisionId": 1357342010,
+      "description": "American computer scientist",
+      "extract": "Herbert Edelsbrunner (born March 14, 1958) is a computer scientist working in the field of computational geometry. He is professor at the Institute of Science and Technology Austria (ISTA), and the co-founder of Geomagic, Inc. He was the first of only three computer scientists to win the National Science Foundation's Alan T. Waterman Award.",
+      "url": "https://en.wikipedia.org/wiki/Herbert_Edelsbrunner",
       "fetched": "2026-12-16"
     },
     "Herbert Jaeger": {
@@ -6088,6 +6324,20 @@
       "url": "https://en.wikipedia.org/wiki/John_H._Herz",
       "fetched": "2026-12-16"
     },
+    "John Hammersley": {
+      "status": "ok",
+      "title": "John Hammersley",
+      "pageId": 656531,
+      "revisionId": 1372371055,
+      "description": "British mathematician",
+      "extract": "John Michael Hammersley, FRS (21 March 1920 – 2 May 2004) was a British mathematician best known for his foundational work in the theory of self-avoiding walks and percolation theory.",
+      "url": "https://en.wikipedia.org/wiki/John_Hammersley",
+      "fetched": "2026-12-16"
+    },
+    "John Harer": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "John Henry Holland": {
       "status": "ok",
       "title": "John Henry Holland",
@@ -6296,6 +6546,16 @@
     },
     "Kai Nagel": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Karl Pearson": {
+      "status": "ok",
+      "title": "Karl Pearson",
+      "pageId": 164695,
+      "revisionId": 1388395551,
+      "description": "English eugenicist and polymath (1857–1936)",
+      "extract": "Karl Pearson (/ˈpɪərsən/; 27 March 1857 – 27 April 1936) was an English biostatistician and mathematician. He has been credited with establishing the discipline of mathematical statistics. He founded the world's first university statistics department at University College London in 1911, and contributed significantly to the field of biometrics. Pearson was also a proponent of Social Darwinism and eugenics, and his thought is an example of what is today described as scientific racism. Pearson was a protégé and biographer of Sir Francis Galton. He edited and completed both William Kingdon Clifford's Common Sense of the Exact Sciences (1885) and Isaac Todhunter's History of the Theory of Elasticity, Vol. 1 (1886–1893) and Vol. 2 (1893), following their deaths.",
+      "url": "https://en.wikipedia.org/wiki/Karl_Pearson",
       "fetched": "2026-12-16"
     },
     "Karl von Frisch": {
@@ -6534,6 +6794,26 @@
       "url": "https://en.wikipedia.org/wiki/L-system",
       "fetched": "2026-12-16"
     },
+    "L. H. C. Tippett": {
+      "status": "ok",
+      "title": "L. H. C. Tippett",
+      "pageId": 9168194,
+      "revisionId": 1376525963,
+      "description": "British statistician",
+      "extract": "Leonard Henry Caleb Tippett (8 May 1902 – 9 November 1985), known professionally as L. H. C. Tippett, was an English statistician.\nTippett was born in London but spent most of his early life in Cornwall and attended St Austell County Grammar School, where his contemporaries included the historian A. L. Rowse. Tippett graduated in physics in the early 1920s from Imperial College London. He studied for his Master of Science in statistics under Karl Pearson at the Galton Laboratory, University College London and R. A. Fisher at Rothamsted. He spent his entire career, 1925 to 1965, on the staff of the Shirley Institute, Manchester becoming in 1952 one of the first assistant directors. Along with R.A. Fisher and Emil Gumbel, he pioneered extreme value theory. The Fisher–Tippett distribution is named after him.\nAt the Shirley Institute he applied statistics to the problem of yarn breakage rates in weaving. In the late 1920s and 1930s, he became known for his 'snap-reading' method of observation which led to improved production efficiency and operative utilization. As a result of his work in the textile industry, he was awarded the Shewart Medal of the American Society for Quality Control.\nTippett published \"Random Sampling Numbers\" in 1927 and thus invented the random number table.\nIn 1965 he retired to St Austell, Cornwall and in this period became an UNIDO consultant, being active in India. He died in 1985 after being hit by a van whilst walking from his home to the St. Austell Choral Society to sing in the St. Matthew Passion.",
+      "url": "https://en.wikipedia.org/wiki/L._H._C._Tippett",
+      "fetched": "2026-12-16"
+    },
+    "Langevin equation": {
+      "status": "ok",
+      "title": "Langevin equation",
+      "pageId": 166890,
+      "revisionId": 1378645731,
+      "description": "Stochastic differential equation",
+      "extract": "In physics, a Langevin equation (named after Paul Langevin) is a stochastic differential equation describing how a system evolves when subjected to a combination of deterministic and fluctuating (\"random\") forces. The dependent variables in a Langevin equation typically are collective (macroscopic) variables changing only slowly in comparison to the other (microscopic) variables of the system. The fast (microscopic) variables are responsible for the stochastic nature of the Langevin equation. One application is to Brownian motion, which models the fluctuating motion of a small particle in a fluid.",
+      "url": "https://en.wikipedia.org/wiki/Langevin_equation",
+      "fetched": "2026-12-16"
+    },
     "Langton's ant": {
       "status": "ok",
       "title": "Langton's ant",
@@ -6546,6 +6826,16 @@
     },
     "Language Evolution": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Large deviations theory": {
+      "status": "ok",
+      "title": "Large deviations theory",
+      "pageId": 3772909,
+      "revisionId": 1380199579,
+      "description": "Branch of probability theory",
+      "extract": "In probability theory, the theory of large deviations concerns the asymptotic behaviour of remote tails of sequences of probability distributions. The large deviation theory is simply a generalization of the Einstein fluctuation theory, first proposed by Albert Einstein in 1907. While some basic ideas of the mathematics can be traced to Laplace, the mathematical formalization of Einstein's theory was initiated by Cramér and Lundberg. A unified formalization of large deviation theory was developed in 1966, in a paper by S. R. Srinivasa Varadhan. Large deviations theory formalizes the heuristic ideas of concentration of measures and widely generalizes the notion of convergence of probability measures.\nRoughly speaking, large deviations theory concerns itself with the exponential decline of the probability measures of certain kinds of extreme or tail events.",
+      "url": "https://en.wikipedia.org/wiki/Large_deviations_theory",
       "fetched": "2026-12-16"
     },
     "Large language model": {
@@ -7006,6 +7296,26 @@
       "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
       "fetched": "2026-12-16"
     },
+    "László Lovász": {
+      "status": "ok",
+      "title": "László Lovász",
+      "pageId": 1623938,
+      "revisionId": 1390023959,
+      "description": "Hungarian mathematician (born 1948)",
+      "extract": "László Lovász (Hungarian: [ˈlovaːs ˈlaːsloː]; born March 9, 1948) is a Hungarian mathematician and professor emeritus at Eötvös Loránd University, best known for his work in combinatorics, for which he was awarded the 2021 Abel Prize jointly with Avi Wigderson. He was the president of the International Mathematical Union from 2007 to 2010 and the president of the Hungarian Academy of Sciences from 2014 to 2020.\nIn graph theory, Lovász's notable contributions include the proofs of Kneser's conjecture and the Lovász local lemma, as well as the formulation of the Erdős–Faber–Lovász conjecture. He is also one of the eponymous authors of the LLL lattice reduction algorithm.",
+      "url": "https://en.wikipedia.org/wiki/L%C3%A1szl%C3%B3_Lov%C3%A1sz",
+      "fetched": "2026-12-16"
+    },
+    "Lévy flight": {
+      "status": "ok",
+      "title": "Lévy flight",
+      "pageId": 370874,
+      "revisionId": 1369113468,
+      "description": "Random walk with heavy-tailed step lengths",
+      "extract": "A Lévy flight is a random walk in which the step-lengths have a stable distribution, a probability distribution that is heavy-tailed. When defined as a walk in a space of dimension greater than one, the steps made are in isotropic random directions. Later researchers have extended the use of the term \"Lévy flight\" to also include cases where the random walk takes place on a discrete grid rather than on a continuous space.\nThe term \"Lévy flight\" was coined after Paul Lévy by Benoît Mandelbrot, who used this for one specific definition of the distribution of step sizes. He used the term Cauchy flight for the case where the distribution of step sizes is a Cauchy distribution, and Rayleigh flight for when the distribution is a normal distribution (which is not an example of a heavy-tailed probability distribution).\nThe particular case for which Mandelbrot used the term \"Lévy flight\" is defined by the survival function of the distribution of step-sizes, U, being [equation omitted — see the article]\nHere D is a parameter related to the fractal dimension and the distribution is a particular case of the Pareto distribution.",
+      "url": "https://en.wikipedia.org/wiki/L%C3%A9vy_flight",
+      "fetched": "2026-12-16"
+    },
     "M. Ross Quillian": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -7028,6 +7338,16 @@
       "description": "American economist and political scientist (1932–1998)",
       "extract": "Mancur Lloyd Olson Jr. (/ˈmænsər/; January 22, 1932 – February 19, 1998) was an American economist and political scientist who taught at the University of Maryland, College Park. His most influential contributions were to new institutional economics, and focused on the role played by private property, taxation, public goods, collective action, and contract rights in economic development.",
       "url": "https://en.wikipedia.org/wiki/Mancur_Olson",
+      "fetched": "2026-12-16"
+    },
+    "Mandelbrot set": {
+      "status": "ok",
+      "title": "Mandelbrot set",
+      "pageId": 19562,
+      "revisionId": 1391032672,
+      "description": "Fractal named after mathematician Benoit Mandelbrot",
+      "extract": "The Mandelbrot set (/ˈmændəlbroʊt, -brɒt/) is a two-dimensional set. It is defined in the complex plane as the complex numbers c for which the function fc(z)=z2+c does not diverge to infinity when iterated starting at z=0. In other words, it is the set of c for which the sequence fc(0), fc(fc(0)), and so on, remains bounded in absolute value.\nThis set was first defined and drawn by Robert W. Brooks and Peter Matelski in 1978, as part of a study of Kleinian groups. Afterwards, in 1980, Benoit Mandelbrot obtained high-quality visualizations of the set while working at IBM's Thomas J. Watson Research Center in Yorktown Heights, New York.\nImages of the Mandelbrot set exhibit an infinitely complicated boundary that reveals progressively ever-finer recursive detail at increasing magnifications; mathematically, the boundary of the Mandelbrot set is a fractal curve. The \"style\" of this recursive detail depends on the region of the set boundary being examined. Images of the Mandelbrot set are created by determining whether the sequence fc(0),fc(fc(0)),fc(fc(fc(0))),… goes to infinity for each sampled complex number c. The real and imaginary parts of c are mapped as image coordinates on the complex plane and colored based on the point at which the sequence |fc(0)|,|fc(fc(0))|,… crosses an arbitrary threshold. If c is held constant and the initial value of z is varied instead, the corresponding Julia set for the point c is obtained.\nThe Mandelbrot set is well-known, even outside mathematics, for how it exhibits complex fractal structures when visualized and magnified, despite having a relatively simple definition, and is commonly cited as an example of mathematical beauty.",
+      "url": "https://en.wikipedia.org/wiki/Mandelbrot_set",
       "fetched": "2026-12-16"
     },
     "Manfred Eigen": {
@@ -7058,6 +7378,16 @@
       "description": "Physicist",
       "extract": "Marc Barthelemy is a French theoretical physicist at the Institute of Theoretical Physics (IPhT) in Paris-Saclay (CEA/CNRS). He worked on complex and spatial networks, theoretical epidemiology, and urban dynamics. His work addresses issues at the intersection of physics and various disciplines such as geography, urban planning, epidemiology, and demography. By leveraging tools and concepts from statistical physics, he has analyzed empirical data and modeled diverse systems, tackling crucial challenges such as virus propagation, mobility and congestion in cities, the historical evolution of infrastructures, and the dynamics of urban populations.\nMarc Barthelemy is known for his studies on spatial networks and infrastructures, the structure of cities, transportation systems, and the urban population evolution and Zipf's law. The city growth equation reveals that urban population evolution is governed by a stochastic model incorporating two types of fluctuations: those related to interurban migrations and those due to natural growth.",
       "url": "https://en.wikipedia.org/wiki/Marc_Barthelemy",
+      "fetched": "2026-12-16"
+    },
+    "Marc Mézard": {
+      "status": "ok",
+      "title": "Marc Mézard",
+      "pageId": 52131917,
+      "revisionId": 1389733738,
+      "description": "French physicist and academic administrator",
+      "extract": "Marc Mézard (born 29 August 1957) is a French physicist and academic administrator. He was, from 2012 to 2022, the director of the École normale supérieure (ENS). He is the co-author of two books.",
+      "url": "https://en.wikipedia.org/wiki/Marc_M%C3%A9zard",
       "fetched": "2026-12-16"
     },
     "Marco Dorigo": {
@@ -7148,6 +7478,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Markov chain": {
+      "status": "ok",
+      "title": "Markov chain",
+      "pageId": 60876,
+      "revisionId": 1390050381,
+      "description": "Random process independent of past history",
+      "extract": "In probability theory and statistics, a Markov chain or Markov process is a stochastic process describing a sequence of possible events in which the probability of each event depends only on the state attained in the previous event. A countably infinite sequence, in which the chain moves state at discrete time steps, gives a discrete-time Markov chain (DTMC). A continuous-time process is called a continuous-time Markov chain (CTMC). Markov processes are named in honor of the Russian mathematician Andrey Markov.\nMarkov chains have many applications as statistical models of real-world processes. They provide the basis for general stochastic simulation methods known as Markov chain Monte Carlo, which are used for simulating sampling from complex probability distributions, and have found application in areas including Bayesian statistics, biology, chemistry, economics, finance, information theory, physics, signal processing, and speech processing.\nThe adjectives Markovian and Markov are used to describe something that is related to a Markov process.",
+      "url": "https://en.wikipedia.org/wiki/Markov_chain",
+      "fetched": "2026-12-16"
+    },
     "Marquis de Condorcet": {
       "status": "ok",
       "title": "Marquis de Condorcet",
@@ -7226,6 +7566,16 @@
       "url": "https://en.wikipedia.org/wiki/Mason_Porter",
       "fetched": "2026-12-16"
     },
+    "Master equation": {
+      "status": "ok",
+      "title": "Master equation",
+      "pageId": 840106,
+      "revisionId": 1364035825,
+      "description": "Equations governing time evolution of physical systems",
+      "extract": "In physics, chemistry, and related fields, master equations are used to describe the time evolution of a system that can be modeled as being in a probabilistic combination of states at any given time, and the switching between states is determined by a transition rate matrix. The equations are a set of differential equations – over time – of the probabilities that the system occupies each of the different states.",
+      "url": "https://en.wikipedia.org/wiki/Master_equation",
+      "fetched": "2026-12-16"
+    },
     "Mathematical modelling of infectious diseases": {
       "status": "ok",
       "title": "Mathematical modelling of infectious diseases",
@@ -7270,6 +7620,16 @@
       "url": "https://en.wikipedia.org/wiki/Max_Kleiber",
       "fetched": "2026-12-16"
     },
+    "Max Planck": {
+      "status": "ok",
+      "title": "Max Planck",
+      "pageId": 19848,
+      "revisionId": 1391816731,
+      "description": "German physicist (1858–1947)",
+      "extract": "Max Karl Ernst Ludwig Planck (/plɑːŋk/, UK also /plæŋk/; German: [ˈmaks ˈplaŋk] ⓘ; 23 April 1858 – 4 October 1947) was a German theoretical physicist. Planck made many contributions to theoretical physics, primarily in his role as the originator of quantum theory and one of the founders of modern physics, which revolutionized understanding of atomic and subatomic processes. He is known for the Planck constant, h, which is of foundational importance for quantum physics, and which he used to derive a set of units, now called Planck units, expressed in terms of physical constants. The Planck relation, E=hν, states that the energy of a photon is proportional to its frequency.\nPlanck was twice President of the Kaiser Wilhelm Society. In 1948 it was renamed the Max Planck Society in his honor, and today includes 83 institutions representing a wide range of scientific disciplines. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy quanta\".",
+      "url": "https://en.wikipedia.org/wiki/Max_Planck",
+      "fetched": "2026-12-16"
+    },
     "Max Welling": {
       "status": "ok",
       "title": "Max Welling",
@@ -7298,6 +7658,16 @@
       "description": "Thought experiment of 1867",
       "extract": "Maxwell's demon is a thought experiment that appears to disprove the second law of thermodynamics. It was proposed by the physicist James Clerk Maxwell in 1867. In his first letter, Maxwell referred to the entity as a \"finite being\" or a \"being who can play a game of skill with the molecules\". Lord Kelvin would later call it a \"demon\".\nIn the thought experiment, a demon controls a door between two chambers containing gas. As individual gas molecules (or atoms) approach the door, the demon quickly opens and closes the door to allow only fast-moving molecules to pass through in one direction, and only slow-moving molecules to pass through in the other. Because the kinetic temperature of a gas depends on the velocities of its constituent molecules, the demon's actions cause one chamber to warm up and the other to cool down. This would decrease the total entropy of the system, seemingly without applying any work, thereby violating the second law of thermodynamics.\nThe concept of Maxwell's demon has provoked substantial debate in the philosophy of science and theoretical physics, which continues to the present day. It stimulated work on the relationship between thermodynamics and information theory. Most scientists argue that, on theoretical grounds, no device can violate the second law in this way. Other researchers have implemented forms of Maxwell's demon in experiments, though they all differ from the thought experiment to some extent and none have been shown to violate the second law.",
       "url": "https://en.wikipedia.org/wiki/Maxwell's_demon",
+      "fetched": "2026-12-16"
+    },
+    "Mean-field theory": {
+      "status": "ok",
+      "title": "Mean-field theory",
+      "pageId": 555768,
+      "revisionId": 1388473733,
+      "description": "Approximation of physical behavior",
+      "extract": "In physics and probability theory, mean-field theory (MFT) or self-consistent field theory studies the behavior of high-dimensional random (stochastic) models by studying a simpler model that approximates the original by averaging over degrees of freedom (the number of values in the final calculation of a statistic that are free to vary). Such models consider many individual components that interact with each other.\nThe main idea of MFT is to replace all interactions to any one body with an average or effective interaction, sometimes called a molecular field. This reduces any many-body problem into an effective one-body problem. The ease of solving MFT problems means that some insight into the behavior of the system can be obtained at a lower computational cost.\nMFT has since been applied to a wide range of fields outside of physics, including statistical inference, graphical models, neuroscience, artificial intelligence, epidemic models, queueing theory, computer-network performance and game theory, as in the quantal response equilibrium.",
+      "url": "https://en.wikipedia.org/wiki/Mean-field_theory",
       "fetched": "2026-12-16"
     },
     "Mechanistic interpretability": {
@@ -7580,6 +7950,16 @@
       "url": "https://en.wikipedia.org/wiki/Military_alliance",
       "fetched": "2026-12-16"
     },
+    "Miroslav Fiedler": {
+      "status": "ok",
+      "title": "Miroslav Fiedler",
+      "pageId": 5539109,
+      "revisionId": 1372333018,
+      "description": "Czech mathematician (1926–2015)",
+      "extract": "Miroslav Fiedler (7 April 1926 – 20 November 2015) was a Czech mathematician known for his contributions to linear algebra, graph theory and algebraic graph theory.\nHis article, \"Algebraic Connectivity of Graphs\", published in the Czechoslovak Math Journal in 1973, established the use of the eigenvalues of the Laplacian matrix of a graph to create tools for measuring algebraic connectivity in algebraic graph theory. Fiedler is honored by the Fiedler eigenvalue (the second smallest eigenvalue of the graph Laplacian), with its associated Fiedler eigenvector, as the names for the quantities that characterize algebraic connectivity. Since Fiedler's original contribution, this structure has become essential to large areas of research in network theory, flocking, distributed control, clustering, multi-robot applications and image segmentation.",
+      "url": "https://en.wikipedia.org/wiki/Miroslav_Fiedler",
+      "fetched": "2026-12-16"
+    },
     "Mitchell Feigenbaum": {
       "status": "ok",
       "title": "Mitchell Feigenbaum",
@@ -7678,6 +8058,16 @@
       "description": "Networks with multiple kinds of relations",
       "extract": "In network theory, multidimensional networks, a special type of multilayer network, are networks with multiple kinds of relations. Increasingly sophisticated attempts to model real-world systems as multidimensional networks have yielded valuable insight in the fields of social network analysis, economics, urban and international transport, ecology, psychology, medicine, biology, commerce, climatology, physics, computational neuroscience, operations management, and finance.",
       "url": "https://en.wikipedia.org/wiki/Multidimensional_network",
+      "fetched": "2026-12-16"
+    },
+    "Multifractal system": {
+      "status": "ok",
+      "title": "Multifractal system",
+      "pageId": 6498864,
+      "revisionId": 1369641800,
+      "description": "System with multiple fractal dimensions",
+      "extract": "A multifractal system is a generalization of a fractal system in which a single exponent (the fractal dimension) is not enough to describe its dynamics; instead, a continuous spectrum of exponents (the so-called singularity spectrum) is needed.\nMultifractal systems are common in nature. They include the length of coastlines, mountain topography, fully developed turbulence, natural luminosity time series, and real-world scenes. Models have been proposed in various contexts ranging from turbulence in fluid dynamics to internet traffic, finance, image modeling, texture synthesis, meteorology, geophysics and more. The origin of multifractality in sequential (time series) data has been attributed to mathematical convergence effects related to the central limit theorem that have as foci of convergence the family of statistical distributions known as the Tweedie exponential dispersion models, as well as the geometric Tweedie models. The first convergence effect yields monofractal sequences, and the second convergence effect is responsible for variation in the fractal dimension of the monofractal sequences.\nMultifractal analysis is used to investigate datasets, often in conjunction with other methods of fractal and lacunarity analysis. The technique entails distorting datasets extracted from patterns to generate multifractal spectra that illustrate how scaling varies over the dataset. Multifractal analysis has been used to decipher the generating rules and functionalities of complex networks. Multifractal analysis techniques have been applied in a variety of practical situations, such as predicting earthquakes and interpreting medical images.",
+      "url": "https://en.wikipedia.org/wiki/Multifractal_system",
       "fetched": "2026-12-16"
     },
     "Multilayer network": {
@@ -7827,6 +8217,10 @@
       "fetched": "2026-12-16"
     },
     "Network Dynamics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Network Mathematics": {
       "status": "missing",
       "fetched": "2026-12-16"
     },
@@ -8304,6 +8698,16 @@
       "url": "https://en.wikipedia.org/wiki/Paul_J._Crutzen",
       "fetched": "2026-12-16"
     },
+    "Paul Langevin": {
+      "status": "ok",
+      "title": "Paul Langevin",
+      "pageId": 681413,
+      "revisionId": 1390254541,
+      "description": "French physicist (1872–1946)",
+      "extract": "Paul Langevin (French: [pɔl lɑ̃ʒvɛ̃]; 23 January 1872 – 19 December 1946) was a French physicist who developed Langevin dynamics and the Langevin equation. He was one of the founders of the Comité de vigilance des intellectuels antifascistes, an anti-fascist organization created after the 6 February 1934 far right riots. Being a public opponent of fascism in the 1930s resulted in his arrest and being held under house arrest by the Vichy government for most of World War II. Langevin was also president of the Human Rights League (LDH) from 1944 to 1946, having recently joined the French Communist Party.\nHe was a doctoral student of Pierre Curie and later a lover of widowed Marie Curie. He is also known for his two US patents with Constantin Chilowsky in 1916 and 1917 involving ultrasonic submarine detection. He is entombed at the Panthéon.",
+      "url": "https://en.wikipedia.org/wiki/Paul_Langevin",
+      "fetched": "2026-12-16"
+    },
     "Paul Longley": {
       "status": "ok",
       "title": "Paul Longley",
@@ -8312,6 +8716,16 @@
       "description": "British geographer (born 1959)",
       "extract": "Paul A. Longley is a British geographer. He is professor of Geographic Information Science (GIS) at University College London (UCL), UK, where he also directs the ESRC/Smart Data UK Geographic Data Service (GeoDS). Prior to joining UCL in July 2000, he was the professor of geography at the University of Bristol.\nHis research interests are developed around socioeconomic applications of GIScience, and have included projects based on topics such as: geo-temporal demographics and social media usage, fractal analysis of cities, geo-genealogy of family names, retail geography analytics and the effectiveness of public service delivery (specifically health, education and policing). His publications include 18 books and over 150 contributions to refereed journal articles, edited collections and book chapters. He is past editor-in-chief of the academic journal Computers, Environment and Urban Systems and a past co-editor of Environment and Planning B., alongside five current editorial board memberships.\nHe led the Consumer Data Research Centre, the forerunner to GeoDS, from 2013 to 2025, and he has been involved in over 61 research grants, totaling over £31 million, including the £6.5 million award for GeoDS in 2025.\nHe teaches Geographic Information Science and Systems and is a co-author of the best-selling book of that name. He has been involved in the postgraduate supervision of over 50 Ph.D. students. He is a regular contributor to internationally conferences and has held eleven externally funded visiting appointments, and has many extensive teaching commitments.\nIn 2013 he was awarded the Royal Geographical Society Victoria Medal.",
       "url": "https://en.wikipedia.org/wiki/Paul_Longley",
+      "fetched": "2026-12-16"
+    },
+    "Paul Lévy (mathematician)": {
+      "status": "ok",
+      "title": "Paul Lévy (mathematician)",
+      "pageId": 556462,
+      "revisionId": 1386313501,
+      "description": "French mathematician (1886-1971)",
+      "extract": "Paul Pierre Lévy (French pronunciation: [pɔl pjɛʁ levi]; 15 September 1886 – 15 December 1971) was a French mathematician who was active especially in probability theory, introducing fundamental concepts such as local time, stable distributions and characteristic functions. Lévy processes, Lévy flights, Lévy measures, Lévy's constant, the Lévy distribution, the Lévy area, the Lévy arcsine law, and the fractal Lévy C curve are named after him.",
+      "url": "https://en.wikipedia.org/wiki/Paul_L%C3%A9vy_(mathematician)",
       "fetched": "2026-12-16"
     },
     "Paul Manneville": {
@@ -8358,6 +8772,16 @@
       "url": "https://en.wikipedia.org/wiki/Perceptron",
       "fetched": "2026-12-16"
     },
+    "Percolation": {
+      "status": "ok",
+      "title": "Percolation",
+      "pageId": 299184,
+      "revisionId": 1375685991,
+      "description": "Filtration of fluids through porous materials",
+      "extract": "In physics, chemistry, and materials science, percolation (from Latin percolare 'to filter, trickle through', coined in the 1840s by Edward Loysel) refers to the movement and filtering of fluids through porous materials. It is not described by Darcy's law. Broader applications have since been developed that cover connectivity of many systems modeled as lattices or graphs, analogous to connectivity of lattice components in the filtration problem that modulates capacity for percolation.",
+      "url": "https://en.wikipedia.org/wiki/Percolation",
+      "fetched": "2026-12-16"
+    },
     "Period-doubling bifurcation": {
       "status": "ok",
       "title": "Period-doubling bifurcation",
@@ -8370,6 +8794,20 @@
     },
     "Permutation entropy": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Persistent Homology": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Persistent homology": {
+      "status": "ok",
+      "title": "Persistent homology",
+      "pageId": 31069689,
+      "revisionId": 1379868286,
+      "description": "Method for computing topological features of a space at different spatial resolutions",
+      "extract": "In topological data analysis, persistent homology is a method for computing topological features of a space at different spatial resolutions. More persistent features are detected over a wide range of spatial scales and are deemed more likely to represent true features of the underlying space rather than artifacts of sampling, noise, or particular choice of parameters.\nTo find the persistent homology of a space, the space must first be represented as a simplicial complex. A distance function on the underlying space corresponds to a filtration of the simplicial complex, that is a nested sequence of increasing subsets. One common method of doing this is via taking the sublevel filtration of the distance to a point cloud, or equivalently, the offset filtration on the point cloud and taking its nerve in order to get the simplicial filtration known as Čech filtration. A similar construction uses a nested sequence of Vietoris–Rips complexes known as the Vietoris–Rips filtration.",
+      "url": "https://en.wikipedia.org/wiki/Persistent_homology",
       "fetched": "2026-12-16"
     },
     "Peter Clifford (mathematician)": {
@@ -8546,6 +8984,16 @@
       "description": "French philosopher",
       "extract": "Pierre Lévy (French: [levi]; born 2 July 1956) is a Tunisian-born French philosopher, cultural theorist and media scholar who specializes in the understanding of the cultural and cognitive implications of digital technologies and the phenomenon of human collective intelligence.\nLévy introduced the collective intelligence concept in his 1994 book L'intelligence collective: Pour une anthropologie du cyberspace (Collective Intelligence: Mankind's Emerging World in Cyberspace). Lévy's 1995 book, Qu'est-ce que le virtuel? (translated as Becoming Virtual: Reality in the Digital Age) develops philosopher Gilles Deleuze's conception of \"the virtual\" as a dimension of reality that subsists with the actual but is irreducible to it. In 2001, he wrote the book Cyberculture.\nFrom 2002 to 2019, Lévy was a professor at the communication department of the University of Ottawa, where he held a Canada Research Chair in Collective Intelligence. Lévy is fellow of the Royal Society of Canada and received several awards and academic distinctions. Pierre Lévy is currently retired and works on developing the Information Economy MetaLanguage (IEML).",
       "url": "https://en.wikipedia.org/wiki/Pierre_L%C3%A9vy",
+      "fetched": "2026-12-16"
+    },
+    "Pierre-Ernest Weiss": {
+      "status": "redirect",
+      "title": "Pierre Weiss",
+      "pageId": 13712284,
+      "revisionId": 1375597103,
+      "description": "French physicist (1865–1940)",
+      "extract": "Pierre-Ernest Weiss (25 March 1865 – 24 October 1940) was a French physicist who specialized in magnetism. He developed the domain theory of ferromagnetism in 1907. Weiss domains and the Weiss magneton are named after him. Weiss also developed the molecular or mean field theory, which is often called Weiss-mean-field theory, that led to the discovery of the Curie–Weiss law. Alongside Auguste Piccard, Pierre Weiss is considered one of the first discoverers of the magnetocaloric effect in 1917.\nPierre Weiss made several experimental discoveries that led to the development of the strongest electromagnets of the beginning of the 20th century. He worked at the universities of Rennes, Lyon, ETH Zurich where he was raised, and finally at Strasbourg. In these academic institutions he founded several renown laboratories.\nDuring his lifetime, Weiss was nominated 23 times for the Nobel Prize in Physics.",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Weiss",
       "fetched": "2026-12-16"
     },
     "Pieter Abbeel": {
@@ -8880,6 +9328,14 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Random Network Theory": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Random Processes": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Random graph": {
       "status": "ok",
       "title": "Random graph",
@@ -8888,6 +9344,26 @@
       "description": "Graph generated by a random process",
       "extract": "In mathematics, random graph is the general term to refer to probability distributions over graphs. Random graphs may be described simply by a probability distribution, or by a random process which generates them. The theory of random graphs lies at the intersection between graph theory and probability theory. From a mathematical perspective, random graphs are used to answer questions about the properties of typical graphs. Its practical applications are found in all areas in which complex networks need to be modeled – many random graph models are thus known, mirroring the diverse types of complex networks encountered in different areas. In a mathematical context, random graph refers almost exclusively to the Erdős–Rényi random graph model. In other contexts, any graph model may be referred to as a random graph.",
       "url": "https://en.wikipedia.org/wiki/Random_graph",
+      "fetched": "2026-12-16"
+    },
+    "Random matrix": {
+      "status": "ok",
+      "title": "Random matrix",
+      "pageId": 1648765,
+      "revisionId": 1391646397,
+      "description": "Matrix-valued random variable",
+      "extract": "In probability theory and mathematical physics, a random matrix is a matrix-valued random variable—that is, a matrix in which some or all of its entries are sampled randomly from a probability distribution. Random matrix theory (RMT) is the study of properties of random matrices, often as they become large. RMT provides techniques like mean-field theory, diagrammatic methods, the cavity method, or the replica method to compute quantities like traces, spectral densities, or scalar products between eigenvectors. Many physical phenomena, such as the spectrum of nuclei of heavy atoms, the thermal conductivity of a lattice, or the emergence of quantum chaos, can be modeled mathematically as problems concerning large, random matrices.",
+      "url": "https://en.wikipedia.org/wiki/Random_matrix",
+      "fetched": "2026-12-16"
+    },
+    "Random walk": {
+      "status": "ok",
+      "title": "Random walk",
+      "pageId": 235451,
+      "revisionId": 1390836044,
+      "description": "Process forming a path from many random steps",
+      "extract": "In mathematics, a random walk is a stochastic process that describes a path that consists of a succession of random steps on some mathematical space.\nAn elementary example of a random walk is one on the integer number line ℤ which starts at 0, and at each step moves +1 or −1 with equal probability. Other examples include the path traced by a molecule as it travels in a liquid or a gas (see Brownian motion), the search path of a foraging animal, or the price of a fluctuating stock and the financial status of a gambler. Random walks have applications to engineering and many scientific fields including ecology, psychology, computer science, physics, chemistry, biology, economics, and sociology. The term random walk was first introduced by Karl Pearson in 1905.\nRealizations of random walks can be obtained by Monte Carlo simulation.\nIn certain text, random walk is sometimes known as a drunkard's walk.",
+      "url": "https://en.wikipedia.org/wiki/Random_walk",
       "fetched": "2026-12-16"
     },
     "Rank–size distribution": {
@@ -9008,6 +9484,16 @@
       "description": "Belgian mathematician",
       "extract": "Renaud Lambiotte is a Belgian mathematician and physicist who is currently the Professor of Networks and Nonlinear Systems at the Mathematical Institute, University of Oxford, and a tutorial fellow at Somerville College, University of Oxford. He has contributed to the field of complex networks. He became a fellow of the Network Science Society in 2025.",
       "url": "https://en.wikipedia.org/wiki/Renaud_Lambiotte",
+      "fetched": "2026-12-16"
+    },
+    "Replica trick": {
+      "status": "ok",
+      "title": "Replica trick",
+      "pageId": 3885155,
+      "revisionId": 1362284777,
+      "description": "Mathematical limit applied in statistical physics",
+      "extract": "In the statistical physics of spin glasses and other systems with quenched disorder, the replica trick is a mathematical technique based on the application of the formula: ln⁡Z=limn→0Zn−1n or: ln⁡Z=limn→0∂Zn∂n where Z is most commonly the partition function, or a similar thermodynamic function.\nIt is typically used to simplify the calculation of ln⁡Z‾, the expected value of ln⁡Z, reducing the problem to calculating the disorder average Zn‾ where n is assumed to be an integer. This is physically equivalent to averaging over n copies or replicas of the system, hence the name.\nThe crux of the replica trick is that while the disorder averaging is done assuming n to be an integer, to recover the disorder-averaged logarithm one must send n continuously to zero. This apparent contradiction at the heart of the replica trick has never been formally resolved, however in all cases where the replica method can be compared with other exact solutions, the methods lead to the same results. (A natural sufficient rigorous proof that the replica trick works would be to check that the assumptions of Carlson's theorem hold, especially that the ratio (Zn−1)/n is of exponential type less than π.)\nIt is occasionally necessary to require the additional property of replica symmetry breaking (RSB) in order to obtain physical results, which is associated with the breakdown of ergodicity.",
+      "url": "https://en.wikipedia.org/wiki/Replica_trick",
       "fetched": "2026-12-16"
     },
     "Resilience": {
@@ -9210,6 +9696,14 @@
       "description": "American anthropologist (born 1948)",
       "extract": "Robert Turner Boyd (born February 11, 1948) is an American anthropologist. He is professor of the School of Human Evolution and Social Change (SHESC) at Arizona State University (ASU). His research interests include evolutionary psychology and in particular the evolutionary roots of culture. Together with his primatologist wife, Joan B. Silk (who is also a professor in SHESC at ASU), he wrote the textbook How Humans Evolved.",
       "url": "https://en.wikipedia.org/wiki/Robert_Boyd_(anthropologist)",
+      "fetched": "2026-12-16"
+    },
+    "Robert Brooks (mathematician)": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Robert Brown (botanist": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Robert Costanza": {
@@ -9466,6 +9960,26 @@
       "description": "Attractor for chaotic Rössler system",
       "extract": "The Rössler attractor (/ˈrɒslər/) is the attractor for the Rössler system, a system of three non-linear ordinary differential equations originally studied by Otto Rössler in the 1970s. These differential equations define a continuous-time dynamical system that exhibits chaotic dynamics associated with the fractal properties of the attractor. Rössler interpreted it as a formalization of a taffy-pulling machine.\nSome properties of the Rössler system can be deduced via linear methods such as eigenvectors, but the main features of the system require non-linear methods such as Poincaré maps and bifurcation diagrams. The original Rössler paper states the Rössler attractor was intended to behave similarly to the Lorenz attractor, but also be easier to analyze qualitatively. An orbit within the attractor follows an outward spiral close to the x,y plane around an unstable fixed point. Once the graph spirals out enough, a second fixed point influences the graph, causing a rise and twist in the z-dimension. In the time domain, it becomes apparent that although each variable is oscillating within a fixed range of values, the oscillations are chaotic. This attractor has some similarities to the Lorenz attractor, but is simpler and has only one manifold. Otto Rössler designed the Rössler attractor in 1976, but the originally theoretical equations were later found to be useful in modeling equilibrium in chemical reactions.",
       "url": "https://en.wikipedia.org/wiki/R%C3%B6ssler_attractor",
+      "fetched": "2026-12-16"
+    },
+    "S. R. Srinivasa Varadhan": {
+      "status": "ok",
+      "title": "S. R. Srinivasa Varadhan",
+      "pageId": 9638038,
+      "revisionId": 1387650147,
+      "description": "Indian American mathematician (born 1940)",
+      "extract": "Sathamangalam Ranga Srinivasa Varadhan, FRS (born 2 January 1940) is an Indian American mathematician and statistician. He is known for his fundamental contributions to probability theory and in particular for creating a unified theory of large deviations. He is regarded as one of the fundamental contributors to the theory of diffusion processes with an orientation towards the refinement and further development of Itô’s stochastic calculus. In the year 2007, he won the Abel Prize.",
+      "url": "https://en.wikipedia.org/wiki/S._R._Srinivasa_Varadhan",
+      "fetched": "2026-12-16"
+    },
+    "Sam Edwards (physicist)": {
+      "status": "ok",
+      "title": "Sam Edwards (physicist)",
+      "pageId": 1059817,
+      "revisionId": 1371993811,
+      "description": "Welsh physicist (1928–2015)",
+      "extract": "Sir Samuel Frederick Edwards FRS FLSW (1 February 1928 – 7 May 2015) was a Welsh physicist. The Sam Edwards Medal and Prize is named in his honour.",
+      "url": "https://en.wikipedia.org/wiki/Sam_Edwards_(physicist)",
       "fetched": "2026-12-16"
     },
     "Santa Fe Artificial Stock Market": {
@@ -9772,6 +10286,10 @@
       "description": "American economist",
       "extract": "Sidney Graham Winter (born 1935, in Iowa City, Iowa) is an American economist and professor emeritus of management at the Wharton School, University of Pennsylvania. He is recognized as a leading figure in the revival of evolutionary economics.\nIn 1982, he co-published with Richard R. Nelson An Evolutionary Theory of Economic Change, a book which has since been cited more than 50,000 times.\nWinter was Chief Economist of the US General Accounting Office (1989–1993). He won the Viipuri Prize for Strategic Management in 2008.\nWinter was the second husband and widower of economist Alice Mitchell Rivlin.",
       "url": "https://en.wikipedia.org/wiki/Sidney_G._Winter",
+      "fetched": "2026-12-16"
+    },
+    "Simon Broadbent": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Simulated annealing": {
@@ -10086,6 +10604,40 @@
       "url": "https://en.wikipedia.org/wiki/Spatial_network",
       "fetched": "2026-12-16"
     },
+    "Spectral Networks": {
+      "status": "redirect",
+      "title": "Spectral network",
+      "pageId": 31605552,
+      "revisionId": 1271564942,
+      "description": null,
+      "extract": "In mathematics and supersymmetric gauge theory, spectral networks are \"networks of trajectories on Riemann surfaces obeying certain local rules. Spectral networks arise naturally in four-dimensional N = 2 theories coupled to surface defects, particularly the theories of class S.\"",
+      "url": "https://en.wikipedia.org/wiki/Spectral_network",
+      "fetched": "2026-12-16"
+    },
+    "Spectral graph theory": {
+      "status": "ok",
+      "title": "Spectral graph theory",
+      "pageId": 534914,
+      "revisionId": 1366291461,
+      "description": "Linear algebra aspects of graph theory",
+      "extract": "In mathematics, spectral graph theory is the study of the properties of a graph in relationship to the characteristic polynomial, eigenvalues, and eigenvectors of matrices associated with the graph, such as its adjacency matrix or Laplacian matrix.\nThe adjacency matrix of a simple undirected graph is a real symmetric matrix and is therefore orthogonally diagonalizable; its eigenvalues are real algebraic integers.\nWhile the adjacency matrix depends on the vertex labeling, its spectrum is a graph invariant, although not a complete one.\nSpectral graph theory is also concerned with graph parameters that are defined via multiplicities of eigenvalues of matrices associated to the graph, such as the Colin de Verdière number.",
+      "url": "https://en.wikipedia.org/wiki/Spectral_graph_theory",
+      "fetched": "2026-12-16"
+    },
+    "Spin Glasses": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Spin glass": {
+      "status": "ok",
+      "title": "Spin glass",
+      "pageId": 148555,
+      "revisionId": 1378465572,
+      "description": "Disordered magnetic state",
+      "extract": "In condensed matter physics, a spin glass is a magnetic state characterized by randomness, despite cooperative behavior in freezing of spins at a temperature called the \"freezing temperature,\" Tf. In ferromagnetic solids, component atoms' magnetic spins all align in the same direction. When contrasted with a ferromagnet, a spin glass is defined as a \"disordered\" magnetic state in which spins are aligned and coupled without a regular pattern. A spin glass should not be confused with a \"spin-on glass.\" The latter is a thin film which is applied via spin coating, and is usually based on SiO2.\nThe term \"glass\" comes from an analogy between the magnetic disorder in a spin glass and the positional disorder of a conventional, chemical glass (e.g., a window glass). In any amorphous solid, such as window glass, the atomic bond structure is highly irregular; in contrast, a crystal has a uniform pattern of atomic bonds. In ferromagnetic solids, magnetic spins all align in the same direction; this is analogous to a crystal's lattice-based structure.\nThe individual atomic bonds in a spin glass are a mixture of roughly equal numbers of ferromagnetic bonds (where neighbors have the same orientation) and antiferromagnetic bonds (where neighbors have exactly the opposite orientation, where north and south poles are flipped 180 degrees). These patterns of aligned and misaligned atomic magnets create what are known as frustrated interactions – distortions in the geometry of atomic bonds compared to what would be seen in a regular, fully aligned solid. They may also create situations where more than one geometric arrangement of atoms is stable.\nThere are two main aspects of spin glass. On the physical side, spin glasses are real materials with distinctive properties, a review of which was published in 1982. On the mathematical side, models from statistical mechanics inform the study of both real spin glasses and analogous systems (e.g., human social systems).\nSpin glasses and the complex internal structures that arise within them are termed \"metastable\" because they are \"stuck\" in stable configurations other than the lowest-energy configuration (which would be aligned and ferromagnetic). While difficult, the study of spin glasses has yielded valuable results in fields outside of physics, including chemistry, computer science and neural networks, pure mathematics, complex systems science, and even sociology.",
+      "url": "https://en.wikipedia.org/wiki/Spin_glass",
+      "fetched": "2026-12-16"
+    },
     "Spontaneous Order": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -10112,6 +10664,16 @@
       "description": "Part of mathematics that addresses the stability of solutions",
       "extract": "In mathematics, stability theory addresses the stability of solutions of differential equations and of trajectories of dynamical systems under small perturbations of initial conditions. The heat equation, for example, is a stable partial differential equation because small perturbations of initial data lead to small variations in temperature at a later time as a result of the maximum principle. In partial differential equations one may measure the distances between functions using Lp norms or the sup norm, while in differential geometry one may measure the distance between spaces using the Gromov–Hausdorff distance.\nIn dynamical systems, an orbit is called Lyapunov stable if the forward orbit of any point is in a small enough neighborhood or it stays in a small (but perhaps, larger) neighborhood. Various criteria have been developed to prove stability or instability of an orbit. Under favorable circumstances, the question may be reduced to a well-studied problem involving eigenvalues of matrices. A more general method involves Lyapunov functions. In practice, any one of a number of different stability criteria are applied.",
       "url": "https://en.wikipedia.org/wiki/Stability_theory",
+      "fetched": "2026-12-16"
+    },
+    "Stable distribution": {
+      "status": "ok",
+      "title": "Stable distribution",
+      "pageId": 1117869,
+      "revisionId": 1386217014,
+      "description": "Distribution of variables which satisfies a stability property under linear combinations",
+      "extract": "In probability theory, a distribution is said to be stable if a linear combination of two independent random variables with this distribution has the same distribution, up to location and scale parameters. A random variable is said to be stable if its distribution is stable. The stable distribution family is also sometimes referred to as the Lévy alpha-stable distribution, after Paul Lévy, the first mathematician to have studied it.\nOf the four parameters defining the family, most attention has been focused on the stability parameter, α (see panel). Stable distributions have 0<α≤2, with the upper bound corresponding to the normal distribution, and approaches the Dirac delta function in the limit as α→0. The distributions have undefined variance for α<2, and undefined mean for α≤1.\nThe importance of stable probability distributions is that they are \"attractors\" for properly normed sums of independent and identically distributed (iid) random variables. The normal distribution defines a family of stable distributions. By the classical central limit theorem, the properly normed sum of a set of random variables, each with finite variance, will tend toward a normal distribution as the number of variables increases. Without the finite variance assumption, the limit may be a stable distribution that is not normal. Mandelbrot referred to such distributions as \"stable Paretian distributions\", after Vilfredo Pareto. In particular, he referred to those maximally skewed in the positive direction with 1<α<2 as \"Pareto–Lévy distributions\", which he regarded as better descriptions of stock and commodity prices than normal distributions.",
+      "url": "https://en.wikipedia.org/wiki/Stable_distribution",
       "fetched": "2026-12-16"
     },
     "Stafford Beer": {
@@ -10178,6 +10740,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Statistical Physics of Complexity": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Statistical complexity": {
       "status": "redirect",
       "title": "Forecasting complexity",
@@ -10186,6 +10752,26 @@
       "description": null,
       "extract": "Forecasting complexity is a measure of complexity put forward (under the original name of) by the physicist Peter Grassberger.\nIt was later renamed \"statistical complexity\" by James P. Crutchfield and Karl Young.",
       "url": "https://en.wikipedia.org/wiki/Forecasting_complexity",
+      "fetched": "2026-12-16"
+    },
+    "Statistical mechanics": {
+      "status": "ok",
+      "title": "Statistical mechanics",
+      "pageId": 28481,
+      "revisionId": 1390736492,
+      "description": "Physics of many interacting particles",
+      "extract": "In physics, statistical mechanics is a mathematical framework that applies statistical methods and probability theory to large assemblies of microscopic entities. Sometimes called statistical physics or statistical thermodynamics, its applications include many problems in a wide variety of fields such as biology, neuroscience, computer science, information theory and sociology. Its main purpose is to clarify the properties of matter in aggregate, in terms of physical laws governing atomic motion.\nStatistical mechanics arose out of the development of classical thermodynamics, a field for which it was successful in explaining macroscopic physical properties—such as temperature, pressure, and heat capacity—in terms of microscopic parameters that fluctuate about average values and are characterized by probability distributions.\nWhile classical thermodynamics is primarily concerned with thermodynamic equilibrium, statistical mechanics has been applied in non-equilibrium statistical mechanics to the issues of microscopically modeling the speed of irreversible processes that are driven by imbalances. Examples of such processes include chemical reactions and flows of particles and heat. The fluctuation–dissipation theorem is the basic knowledge obtained from applying non-equilibrium statistical mechanics to study the simplest non-equilibrium situation of a steady state current flow in a system of many particles.",
+      "url": "https://en.wikipedia.org/wiki/Statistical_mechanics",
+      "fetched": "2026-12-16"
+    },
+    "Statistical physics": {
+      "status": "redirect",
+      "title": "Statistical mechanics",
+      "pageId": 28481,
+      "revisionId": 1390736492,
+      "description": "Physics of many interacting particles",
+      "extract": "In physics, statistical mechanics is a mathematical framework that applies statistical methods and probability theory to large assemblies of microscopic entities. Sometimes called statistical physics or statistical thermodynamics, its applications include many problems in a wide variety of fields such as biology, neuroscience, computer science, information theory and sociology. Its main purpose is to clarify the properties of matter in aggregate, in terms of physical laws governing atomic motion.\nStatistical mechanics arose out of the development of classical thermodynamics, a field for which it was successful in explaining macroscopic physical properties—such as temperature, pressure, and heat capacity—in terms of microscopic parameters that fluctuate about average values and are characterized by probability distributions.\nWhile classical thermodynamics is primarily concerned with thermodynamic equilibrium, statistical mechanics has been applied in non-equilibrium statistical mechanics to the issues of microscopically modeling the speed of irreversible processes that are driven by imbalances. Examples of such processes include chemical reactions and flows of particles and heat. The fluctuation–dissipation theorem is the basic knowledge obtained from applying non-equilibrium statistical mechanics to study the simplest non-equilibrium situation of a steady state current flow in a system of many particles.",
+      "url": "https://en.wikipedia.org/wiki/Statistical_mechanics",
       "fetched": "2026-12-16"
     },
     "Statistics of Deadly Quarrels": {
@@ -10280,6 +10866,16 @@
       "description": "Cellular automaton with probabilistic rules",
       "extract": "A stochastic cellular automaton (SCA), also known as a probabilistic cellular automaton (PCA), is a type of computational model. It consists of a grid of cells, where each cell has a particular state (e.g., \"on\" or \"off\"). The states of all cells evolve in discrete time steps according to a set of rules.\nUnlike a standard cellular automaton where the rules are deterministic (fixed), the rules in a stochastic cellular automaton are probabilistic. This means a cell's next state is determined by chance, according to a set of probabilities that depend on the states of neighboring cells.\nDespite the simple, local, and random nature of the rules, these models can produce complex global patterns through processes like emergence and self-organization. They are used to model a wide variety of real-world phenomena where randomness is a factor, such as the spread of forest fires, the dynamics of disease epidemics, or the simulation of ferromagnetism in physics (see Ising model).\nAs a mathematical object, a stochastic cellular automaton is a discrete-time random dynamical system. It is often analyzed within the frameworks of interacting particle systems and Markov chains, where it may be called a system of locally interacting Markov chains. See for a more detailed introduction.",
       "url": "https://en.wikipedia.org/wiki/Stochastic_cellular_automaton",
+      "fetched": "2026-12-16"
+    },
+    "Stochastic process": {
+      "status": "ok",
+      "title": "Stochastic process",
+      "pageId": 47895,
+      "revisionId": 1390799482,
+      "description": "Collection of random variables",
+      "extract": "In probability theory and related fields a stochastic (/stəˈkæstɪk/) or random process is a mathematical object usually defined as a family of random variables in a probability space, where the index of the family often has the interpretation of time. Stochastic processes are widely used as mathematical models of systems and phenomena that appear to vary in a random manner. Examples include the growth of a bacterial population, an electrical current fluctuating due to thermal noise, or the movement of a gas molecule. Stochastic processes have applications in many disciplines such as biology, chemistry, ecology, neuroscience, physics, image processing, signal processing, control theory, information theory, computer science, and telecommunications. Furthermore, seemingly random changes in financial markets have motivated the extensive use of stochastic processes in finance.\nApplications and real-world phenomena have repeatedly motivated mathematicians to propose new stochastic processes. Two classic examples are the Wiener process (also called the Brownian motion process) and the Poisson process. Louis Bachelier used the Wiener process to model price changes on the Paris Bourse, while A. K. Erlang used the Poisson process to model the number of phone calls occurring in a given period of time. These two processes are widely treated as central to the theory of stochastic processes, and they were invented repeatedly and independently, both before and after Bachelier and Erlang, in different settings and countries.\nThe term random function is also used to refer to a stochastic or random process, because a stochastic process can also be interpreted as a random element in a function space. The terms stochastic process and random process are used interchangeably, often with no specific mathematical space for the set that indexes the random variables. But often these two terms are used when the random variables are indexed by the integers or an interval of the real line. If the random variables are indexed by the Cartesian plane or some higher-dimensional Euclidean space, then the collection of random variables is usually called a random field instead. The values of a stochastic process are not always numbers and can be vectors or other mathematical objects.\nBased on their mathematical properties, stochastic processes can be grouped into various categories, which include random walks, martingales, Markov processes, Lévy processes, Gaussian processes, random fields, renewal processes, and branching processes. The study of stochastic processes uses mathematical knowledge and techniques from probability, calculus, linear algebra, set theory, and topology as well as branches of mathematical analysis such as real analysis, measure theory, Fourier analysis, and functional analysis. The theory of stochastic processes is considered to be an important contribution to mathematics and it continues to be an active topic of research for both theoretical reasons and applications.",
+      "url": "https://en.wikipedia.org/wiki/Stochastic_process",
       "fetched": "2026-12-16"
     },
     "Stochastic resonance": {
@@ -10924,6 +11520,26 @@
       "description": "German-American cell biologist (born 1947)",
       "extract": "Tom Abraham Rapoport (born June 17, 1947) is a German-American cell biologist who studies protein transport in cells. Currently, he is the Don W. Fawcett Professor of Cell Biology at Harvard Medical School and a Howard Hughes Medical Institute investigator. Born in Cincinnati, Ohio, he grew up in East Germany. In 1995, he accepted an offer to become a professor at Harvard Medical School. In 1997, he became an investigator of the Howard Hughes Medical Institute. He is a member of the American and German National Academies of Science, a fellow of the American Academy of Arts and Sciences, a fellow of the American Society for Cell Biology and a fellow of the American Association for the Advancement of Science.",
       "url": "https://en.wikipedia.org/wiki/Tom_Rapoport",
+      "fetched": "2026-12-16"
+    },
+    "Topological Data Analysis": {
+      "status": "redirect",
+      "title": "Topological data analysis",
+      "pageId": 17740009,
+      "revisionId": 1388649132,
+      "description": "Analysis of datasets using techniques from topology",
+      "extract": "In applied mathematics, topological data analysis (TDA) is an approach to the analysis of datasets using techniques from topology. Extraction of information from datasets that are high-dimensional, incomplete and noisy is generally challenging. TDA provides a general framework to analyze such data in a manner that is insensitive to the particular metric chosen and provides dimensionality reduction and robustness to noise. The topological foundation bestows functoriality—the consistent translation of objects and relationships among them, making it amenable to other modern mathematical tools.\nThe initial motivation is to study the shape of data. TDA has combined algebraic topology and other tools from pure mathematics to allow mathematically rigorous study of \"shape\". The main tool is persistent homology, an adaptation of homology to point cloud data. Persistent homology has been applied to many types of data across many fields. Moreover, its mathematical foundation is also of theoretical importance. The unique features of TDA make it a promising bridge between topology and geometry.",
+      "url": "https://en.wikipedia.org/wiki/Topological_data_analysis",
+      "fetched": "2026-12-16"
+    },
+    "Topological data analysis": {
+      "status": "ok",
+      "title": "Topological data analysis",
+      "pageId": 17740009,
+      "revisionId": 1388649132,
+      "description": "Analysis of datasets using techniques from topology",
+      "extract": "In applied mathematics, topological data analysis (TDA) is an approach to the analysis of datasets using techniques from topology. Extraction of information from datasets that are high-dimensional, incomplete and noisy is generally challenging. TDA provides a general framework to analyze such data in a manner that is insensitive to the particular metric chosen and provides dimensionality reduction and robustness to noise. The topological foundation bestows functoriality—the consistent translation of objects and relationships among them, making it amenable to other modern mathematical tools.\nThe initial motivation is to study the shape of data. TDA has combined algebraic topology and other tools from pure mathematics to allow mathematically rigorous study of \"shape\". The main tool is persistent homology, an adaptation of homology to point cloud data. Persistent homology has been applied to many types of data across many fields. Moreover, its mathematical foundation is also of theoretical importance. The unique features of TDA make it a promising bridge between topology and geometry.",
+      "url": "https://en.wikipedia.org/wiki/Topological_data_analysis",
       "fetched": "2026-12-16"
     },
     "Torsten Hägerstrand": {

@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 442,
+  "conceptsWithContent": 471,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -227,6 +227,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Data_compression"
     },
     {
+      "concept": "Computational Topology",
+      "originalUrl": "https://en.wikipedia.org/wiki/Computational_Topology",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Computational_topology"
+    },
+    {
       "concept": "Contagion Models",
       "originalUrl": "https://en.wikipedia.org/wiki/Contagion_Models",
       "originalStatus": "missing",
@@ -388,6 +395,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Energy_system"
     },
     {
+      "concept": "Entropy Measures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Entropy_Measures",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Entropy_(information_theory)"
+    },
+    {
       "concept": "Epidemic Spreading",
       "originalUrl": "https://en.wikipedia.org/wiki/Epidemic_Spreading",
       "originalStatus": "missing",
@@ -421,6 +435,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Food_web"
+    },
+    {
+      "concept": "Fractal Dimensions",
+      "originalUrl": "https://en.wikipedia.org/wiki/Fractal_Dimensions",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Fractal_dimension"
     },
     {
       "concept": "Fractal Dynamics",
@@ -689,6 +710,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Network_dynamics"
     },
     {
+      "concept": "Network Mathematics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Mathematics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_theory"
+    },
+    {
       "concept": "Neural Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Neural_Networks",
       "originalStatus": "redirect",
@@ -731,6 +759,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Kuramoto_model"
     },
     {
+      "concept": "Persistent Homology",
+      "originalUrl": "https://en.wikipedia.org/wiki/Persistent_Homology",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Persistent_homology"
+    },
+    {
       "concept": "Political Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Political_Networks",
       "originalStatus": "missing",
@@ -771,6 +806,20 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Random_graph"
+    },
+    {
+      "concept": "Random Network Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Random_Network_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Random_graph"
+    },
+    {
+      "concept": "Random Processes",
+      "originalUrl": "https://en.wikipedia.org/wiki/Random_Processes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Stochastic_process"
     },
     {
       "concept": "Resilience",
@@ -843,6 +892,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Socio-ecological_system"
     },
     {
+      "concept": "Spectral Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Spectral_Networks",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "Spectral network",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Spectral_graph_theory"
+    },
+    {
+      "concept": "Spin Glasses",
+      "originalUrl": "https://en.wikipedia.org/wiki/Spin_Glasses",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Spin_glass"
+    },
+    {
       "concept": "Spontaneous Order",
       "originalUrl": "https://en.wikipedia.org/wiki/Spontaneous_Order",
       "originalStatus": "missing",
@@ -862,6 +925,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Forecasting_complexity"
+    },
+    {
+      "concept": "Statistical Physics of Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Statistical_Physics_of_Complexity",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Statistical_mechanics"
     },
     {
       "concept": "Statistics of Deadly Quarrels",
@@ -983,7 +1053,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 461,
+  "peopleWithLinks": 487,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1085,7 +1155,7 @@
       "domain": "Mathematical Complexity Science",
       "order": 17,
       "concepts": 30,
-      "withContent": 0
+      "withContent": 29
     },
     {
       "domain": "Complexity Applications",
