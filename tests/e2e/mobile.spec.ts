@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-const PAGES = ["/", "/concepts/", "/concepts/chaos-theory/", "/domains/network-science/", "/researchers/", "/history/", "/originators/", "/graph/", "/simulations/game-of-life/", "/simulations/network-contagion/", "/simulations/cascading-failures/", "/simulations/minority-game/", "/simulations/percolation/", "/learning/network-science/", "/resources/", "/about/"];
+const PAGES = ["/", "/concepts/", "/concepts/chaos-theory/", "/concepts/complexity-theory/", "/domains/network-science/", "/researchers/", "/history/", "/originators/", "/graph/", "/simulations/game-of-life/", "/simulations/network-contagion/", "/simulations/cascading-failures/", "/simulations/minority-game/", "/simulations/percolation/", "/learning/network-science/", "/resources/", "/about/"];
 
 test.describe("mobile layout", () => {
   for (const path of PAGES) {

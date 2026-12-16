@@ -7,6 +7,7 @@ import historyJson from "@data/history.json";
 import originatorsJson from "@data/originators.json";
 import tracksJson from "@data/tracks.json";
 import metadataJson from "@data/metadata.json";
+import contentJson from "@data/content.json";
 import * as s from "./schemas";
 import type { Concept, Domain, HistoricalContribution, OriginatorRecord, Researcher, Track } from "@/types";
 
@@ -23,6 +24,12 @@ export const history: HistoricalContribution[] = z.array(s.historySchema).parse(
 export const originators: OriginatorRecord[] = z.array(s.originatorSchema).parse(originatorsJson);
 export const tracks: Track[] = z.array(s.trackSchema).parse(tracksJson);
 export const metadata = s.metadataSchema.parse(metadataJson);
+/** Editorial summaries, cached Wikipedia leads and verified person links (data/supplement/concept_content.csv). */
+export const content = s.contentSchema.parse(contentJson);
+export type ConceptContent = z.infer<typeof s.conceptContentSchema>;
+export type PersonLink = z.infer<typeof s.personLinkSchema>;
+export const contentForConcept = (id: string): ConceptContent | undefined => content.concepts[id];
+export const personLink = (name: string): PersonLink | undefined => content.people[name];
 
 function index<T extends { id: string }>(items: T[]): Map<string, T> {
   return new Map(items.map((item) => [item.id, item]));

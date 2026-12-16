@@ -34,3 +34,29 @@ export function plural(count: number, one: string, many = `${one}s`): string {
 export function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value));
 }
+
+/**
+ * Leading paragraphs of a Wikipedia lead section, cut at a paragraph boundary
+ * (or, for a single long paragraph, a sentence boundary) so no more than about `max` characters show.
+ */
+export function leadExcerpt(text: string, max = 1100): string[] {
+  const paragraphs = text.split(/\n+/).map((p) => p.trim()).filter(Boolean);
+  const out: string[] = [];
+  let used = 0;
+  for (const p of paragraphs) {
+    if (out.length > 0 && used + p.length > max) break;
+    if (p.length > max) {
+      const sentences = p.match(/[^.!?]+[.!?]+(\s|$)/g) ?? [p];
+      let cut = "";
+      for (const s of sentences) {
+        if (cut && cut.length + s.length > max) break;
+        cut += s;
+      }
+      out.push(cut.trim());
+      break;
+    }
+    out.push(p);
+    used += p.length;
+  }
+  return out;
+}

@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, Network } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, Network, TriangleAlert } from "lucide-react";
+import { CanonicalDiagram } from "@/components/concepts/canonical-diagrams";
+import { ConceptMap, type MapNode } from "@/components/concepts/concept-map";
 import { HistoryCard } from "@/components/history/history-card";
 import { PageHeader, PageShell } from "@/components/layout/page-header";
 import { Badge } from "@/components/ui/badge";
@@ -11,6 +13,8 @@ import { ProvenanceList, ReferenceLink, SourceBadge, formatProvenance } from "@/
 import {
   concepts,
   conceptsSharingResearchers,
+  contentForConcept,
+  personLink,
   domainById,
   domainNeighbors,
   getConcept,
@@ -25,7 +29,7 @@ import { simulationsForConcept } from "@/lib/data/editorial";
 import { LINK_METHOD_LABEL } from "@/lib/labels";
 import { JsonLdScript, pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
-import { plural, wikipediaSearchUrl } from "@/lib/utils";
+import { leadExcerpt, plural, safeExternalUrl, wikipediaSearchUrl } from "@/lib/utils";
 
 export const dynamicParams = false;
 
@@ -56,6 +60,32 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
   const sims = simulationsForConcept(concept);
   const primaryDomain = conceptDomains[0];
   const unresolved = concept.references.some((r) => r.status === "missing" || r.status === "disambiguation");
+  const content = contentForConcept(concept.id);
+  const excerpt = content ? leadExcerpt(content.wikipedia.extract) : [];
+  const articleHref = content ? safeExternalUrl(content.wikipedia.url) : null;
+
+  // Concept map, built only from data recorded for this concept.
+  const linkedResearchers = pick(researcherById, concept.researcherIds);
+  const mapPeople: MapNode[] = [];
+  for (const name of content?.people ?? []) {
+    const r = personLink(name)?.researcherId;
+    const researcher = r ? researcherById.get(r) : undefined;
+    mapPeople.push({ label: name, href: researcher ? `/researchers/${researcher.slug}` : null });
+  }
+  for (const r of linkedResearchers) {
+    if (!mapPeople.some((p) => p.label === r.name)) mapPeople.push({ label: r.name, href: `/researchers/${r.slug}` });
+  }
+  const mapRelated: MapNode[] = sharing.length
+    ? sharing.slice(0, 6).map((x) => ({ label: x.concept.name, href: `/concepts/${x.concept.slug}`, note: "shares a researcher" }))
+    : conceptDomains
+        .flatMap((d) => Object.values(domainNeighbors(concept, d)))
+        .filter((c): c is NonNullable<typeof c> => c !== undefined)
+        .filter((c, i, all) => all.findIndex((x) => x.id === c.id) === i)
+        .map((c) => ({ label: c.name, href: `/concepts/${c.slug}`, note: "adjacent in domain" }));
+  const mapEras: MapNode[] = [...new Set(historyRecords.map((h) => h.era).filter((e): e is string => Boolean(e)))]
+    .slice(0, 3)
+    .map((e) => ({ label: e, href: null }));
+  const mapDomains: MapNode[] = conceptDomains.map((d) => ({ label: d.name, href: `/domains/${d.slug}` }));
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -108,10 +138,50 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
       <div className="grid gap-10 [&>*]:min-w-0 lg:grid-cols-[minmax(0,1fr)_320px]">
         <div className="space-y-10">
           <Section id="definition" title="Definition and scientific explanation">
+            {content ? (
+              <div className="space-y-6">
+                <div data-testid="editorial-summary">
+                  <p className="mb-2 flex flex-wrap items-center gap-2">
+                    <Badge variant="warn">Editorial summary · unverified</Badge>
+                    <span className="text-xs text-muted">Written for this site from the Wikipedia article cited below; check it against the article and primary sources.</span>
+                  </p>
+                  <p className="max-w-prose text-[1.02rem] leading-relaxed text-ink">{content.summary}</p>
+                </div>
+                {content.diagram ? <CanonicalDiagram kind={content.diagram} /> : null}
+                <figure className="rounded-lg border border-line bg-panel p-4" data-testid="wikipedia-excerpt">
+                  <figcaption className="eyebrow mb-2">From Wikipedia — “{content.wikipedia.title}”</figcaption>
+                  <blockquote className="space-y-3 border-l-2 border-accent-2/50 pl-4 text-[0.95rem] leading-relaxed text-muted">
+                    {excerpt.map((para, i) => (
+                      <p key={i}>{para}</p>
+                    ))}
+                  </blockquote>
+                  <p className="mt-3 text-xs leading-relaxed text-muted">
+                    Excerpt from the lead of{" "}
+                    {articleHref ? (
+                      <a href={articleHref} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
+                        “{content.wikipedia.title}”<span className="sr-only"> (opens in a new tab)</span>
+                      </a>
+                    ) : (
+                      `“${content.wikipedia.title}”`
+                    )}{" "}
+                    on Wikipedia{content.wikipedia.revisionId ? `, revision ${content.wikipedia.revisionId}` : ""}, retrieved {content.wikipedia.fetched}, by Wikipedia contributors. Text available under{" "}
+                    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
+                      CC BY-SA 4.0<span className="sr-only"> (opens in a new tab)</span>
+                    </a>
+                    .
+                  </p>
+                </figure>
+              </div>
+            ) : (
             <AwaitingContent>
               The {concept.source === "supplement" ? "supplement" : "source workbook"} records this concept&apos;s name, domain placement, attribution notes and a reference link, but no definition or explanation. None is shown here rather
               than generating one.
             </AwaitingContent>
+            )}
+          </Section>
+
+          <Section id="concept-map" title="Concept map" description="How this concept connects to people, domains, eras and other concepts in the atlas.">
+            <ConceptMap concept={concept.name} people={mapPeople} domains={mapDomains} related={mapRelated} eras={mapEras} />
           </Section>
 
           <Section
@@ -123,7 +193,15 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
                 : "Attribution notes as recorded in the workbook's Concept Originators sheet, which describes them as general knowledge rather than content from the source map. Discoveries usually have several contributors; the notes are reproduced without correction or independent verification."
             }
           >
-            {originatorRecords.length === 0 ? (
+            {originatorRecords.length === 0 && content?.originatorNote ? (
+              <div className="rounded-lg border border-line bg-panel p-4" data-testid="editorial-originator-note">
+                <p className="mb-2">
+                  <Badge variant="warn">Editorial note · unverified</Badge>
+                </p>
+                <p className="text-[0.95rem] leading-relaxed text-ink">{content.originatorNote}</p>
+                <ProvenanceList items={[content.provenance]} className="mt-3" />
+              </div>
+            ) : originatorRecords.length === 0 ? (
               <AwaitingContent>No originator note is recorded for this concept.</AwaitingContent>
             ) : (
               originatorRecords.map((record) => (
@@ -146,6 +224,40 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
               ))
             )}
           </Section>
+
+          {content && content.people.length > 0 ? (
+            <Section
+              id="originators"
+              title="Originators and reference articles"
+              description="People this site credits with originating or shaping the concept, each with a Wikipedia biography checked to resolve to that person. Editorial selection, grounded in the articles; not from the source workbook."
+            >
+              <ul className="grid gap-3 sm:grid-cols-2" data-testid="originator-people">
+                {content.people.map((name) => {
+                  const link = personLink(name);
+                  const researcher = link?.researcherId ? researcherById.get(link.researcherId) : undefined;
+                  const href = safeExternalUrl(link?.wikipedia?.url);
+                  return (
+                    <li key={name} className="rounded-lg border border-line bg-panel p-4">
+                      {researcher ? (
+                        <Link href={`/researchers/${researcher.slug}`} className="font-semibold text-ink hover:text-accent hover:underline">
+                          {name}
+                        </Link>
+                      ) : (
+                        <span className="font-semibold text-ink">{name}</span>
+                      )}
+                      {link?.wikipedia?.description ? <p className="text-xs text-muted">{link.wikipedia.description}</p> : null}
+                      {href ? (
+                        <a href={href} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1.5 text-xs text-accent hover:underline">
+                          <ExternalLink aria-hidden className="size-3" /> Wikipedia: {link?.wikipedia?.title}
+                          <span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                      ) : null}
+                    </li>
+                  );
+                })}
+              </ul>
+            </Section>
+          ) : null}
 
           <Section
             id="researchers"
@@ -276,12 +388,32 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
         <aside className="space-y-6 lg:sticky lg:top-28 lg:self-start">
           <div className="rounded-lg border border-line bg-panel p-4">
             <h2 className="eyebrow mb-3">Wikipedia reference</h2>
+            {content?.linkCorrection && articleHref ? (
+              <div className="mb-4 border-b border-line pb-4 text-sm" data-testid="link-correction">
+                <a href={articleHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-start gap-1.5 break-all font-semibold text-accent underline-offset-4 hover:underline">
+                  <ExternalLink aria-hidden className="mt-0.5 size-3.5 shrink-0" />
+                  {content.wikipedia.title}
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </a>
+                <p className="mt-1 flex items-start gap-1 text-xs leading-relaxed text-warn">
+                  <TriangleAlert aria-hidden className="mt-0.5 size-3 shrink-0" />
+                  {content.linkCorrection.originalUrl
+                    ? content.linkCorrection.originalStatus === "disambiguation"
+                      ? "Corrected link: the recorded link below leads to a disambiguation page."
+                      : content.linkCorrection.originalStatus === "missing"
+                        ? "Corrected link: the recorded link below has no article."
+                        : `Corrected link: the recorded link below resolves to a different article${content.linkCorrection.originalResolvedTitle ? ` (“${content.linkCorrection.originalResolvedTitle}”)` : ""}.`
+                    : "Added link: no article link is recorded for this concept."}{" "}
+                  The recorded link is kept unchanged.
+                </p>
+              </div>
+            ) : null}
             <div className="space-y-4">
               {concept.references.map((ref) => (
                 <ReferenceLink key={ref.url} reference={ref} />
               ))}
             </div>
-            {unresolved || concept.references.length === 0 ? (
+            {!content && (unresolved || concept.references.length === 0) ? (
               <p className="mt-4 border-t border-line pt-3 text-xs leading-relaxed text-muted">
                 {concept.references.length === 0 ? "No article link is recorded for this concept." : "The recorded link did not resolve to an article when checked. It is shown unchanged."} As an
                 alternative, you can{" "}
@@ -295,7 +427,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
           <div className="rounded-lg border border-line bg-panel p-4">
             <h2 className="eyebrow mb-3">Not yet in the atlas</h2>
             <ul className="space-y-1.5 text-sm text-muted">
-              <li>Definition and explanation</li>
+              {content ? null : <li>Definition and explanation</li>}
               <li>Mathematical formulation</li>
               <li>Real-world applications</li>
               <li>Peer-reviewed scientific references</li>

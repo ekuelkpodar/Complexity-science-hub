@@ -106,15 +106,44 @@ test.describe("concept atlas", () => {
     await expect(page.getByTestId("atlas-grid").locator("article").first()).toContainText("Adaptability");
   });
 
-  test("concept page groups repeated entries and shows provenance without invented content", async ({ page }) => {
+  test("concept page groups repeated entries and shows provenance", async ({ page }) => {
     await page.goto("/concepts/coevolution/");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Coevolution");
     await expect(page.getByRole("list", { name: "Scientific domains" }).first().getByRole("link")).toHaveCount(3);
     await expect(page.locator("#sources tbody tr")).toHaveCount(3);
-    await expect(page.locator("#definition")).toContainText("Awaiting verified content");
+    await expect(page.locator("#definition").getByTestId("editorial-summary")).toContainText("Editorial summary · unverified");
     await expect(page.locator("#origin")).toContainText("Paul Ehrlich & Peter Raven (1964)");
     await expect(page.locator('script[type="application/ld+json"]').first()).toBeAttached();
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/concepts\/coevolution\/$/);
+  });
+
+  test("concept page shows an editorial summary, an attributed Wikipedia excerpt, diagrams and originator links", async ({ page }) => {
+    await page.goto("/concepts/complexity-theory/");
+    const definition = page.locator("#definition");
+    await expect(definition.getByTestId("editorial-summary")).toContainText("A complex system is made of many components");
+    const excerpt = definition.getByTestId("wikipedia-excerpt");
+    await expect(excerpt).toContainText("From Wikipedia — “Complex system”");
+    await expect(excerpt.getByRole("link", { name: /CC BY-SA 4\.0/ })).toHaveAttribute("rel", "noopener noreferrer");
+    await expect(definition.getByTestId("canonical-diagram").getByRole("img")).toBeVisible();
+    await expect(page.getByTestId("concept-map")).toContainText("Warren Weaver");
+    const people = page.getByTestId("originator-people");
+    await expect(people.getByRole("link", { name: /Wikipedia: Herbert A\. Simon/ })).toHaveAttribute("href", "https://en.wikipedia.org/wiki/Herbert_A._Simon");
+    await people.getByRole("link", { name: "Herbert Simon", exact: true }).click();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Herbert Simon");
+  });
+
+  test("a corrected Wikipedia link keeps the recorded link visible", async ({ page }) => {
+    await page.goto("/concepts/complexity-theory/");
+    const correction = page.getByTestId("link-correction");
+    await expect(correction.getByRole("link", { name: /Complex system/ })).toHaveAttribute("href", "https://en.wikipedia.org/wiki/Complex_system");
+    await expect(correction).toContainText("disambiguation page");
+    await expect(page.getByRole("link", { name: /wiki\/Complexity_theory/ })).toBeVisible();
+  });
+
+  test("a concept without verified content still says so", async ({ page }) => {
+    await page.goto("/concepts/distributed-coordination/");
+    await expect(page.locator("#definition")).toContainText("Awaiting verified content");
+    await expect(page.getByTestId("concept-map")).toBeVisible();
   });
 
   test("concept page links to researchers, history and simulations", async ({ page }) => {

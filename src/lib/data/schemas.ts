@@ -184,3 +184,51 @@ export const graphSchema = z.looseObject({
   edges: z.array(graphEdgeSchema),
   stats: z.looseObject({ nodes: z.number(), edges: z.number() }),
 });
+
+/** data/processed/content.json, written by scripts/build_content.py from data/supplement/concept_content.csv. */
+export const DIAGRAM_KEYS = [
+  "feedback-loop", "emergence", "hierarchy", "phase-transition", "network", "power-law", "bifurcation",
+  "cellular-automaton", "black-box", "order-chaos", "attractor", "adaptive-agents", "fractal", "self-organization",
+  "information-channel", "scaling", "fitness-landscape", "tipping-point", "regulation", "complexity-measure",
+] as const;
+
+export const wikipediaArticleSchema = z.object({
+  title: z.string(),
+  url: z.string().regex(/^https:\/\/en\.wikipedia\.org\/wiki\//),
+  description: z.string().nullish(),
+});
+
+export const conceptContentSchema = z.object({
+  conceptId: z.string(),
+  summary: z.string().min(80),
+  wikipedia: wikipediaArticleSchema.extend({
+    extract: z.string(),
+    revisionId: z.number().int().nullish(),
+    fetched: z.string(),
+  }),
+  linkCorrection: z
+    .object({
+      originalUrl: z.string().nullable(),
+      originalStatus: z.string(),
+      originalResolvedTitle: z.string().nullish(),
+      correctedUrl: z.string(),
+    })
+    .nullable(),
+  diagram: z.enum(DIAGRAM_KEYS).nullable(),
+  people: z.array(z.string()),
+  originatorNote: z.string().nullable(),
+  provenance: provenanceSchema,
+});
+
+export const personLinkSchema = z.object({
+  name: z.string(),
+  researcherId: z.string().nullable(),
+  wikipedia: wikipediaArticleSchema.nullable(),
+  provenance: provenanceSchema,
+});
+
+export const contentSchema = z.object({
+  license: z.string(),
+  concepts: z.record(z.string(), conceptContentSchema),
+  people: z.record(z.string(), personLinkSchema),
+});

@@ -1,0 +1,335 @@
+{
+  "conceptsWithContent": 43,
+  "totalConcepts": 889,
+  "linkCorrections": [
+    {
+      "concept": "Adaptive Landscapes",
+      "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Landscapes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Fitness_landscape"
+    },
+    {
+      "concept": "Algorithmic Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Algorithmic_complexity",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Algorithmic complexity",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Kolmogorov_complexity"
+    },
+    {
+      "concept": "Autocatalytic Organization",
+      "originalUrl": "https://en.wikipedia.org/wiki/Autocatalytic_Organization",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Autocatalytic_set"
+    },
+    {
+      "concept": "Complexity Measures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Halstead_complexity_measures",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Halstead complexity measures",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complexity"
+    },
+    {
+      "concept": "Complexity Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complexity_theory",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Complexity theory",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_system"
+    },
+    {
+      "concept": "Downward Causation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Downward_Causation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Downward_causation"
+    },
+    {
+      "concept": "Emergence Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Emergence_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Hierarchical Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Hierarchical_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy_theory"
+    },
+    {
+      "concept": "Hierarchy Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Hierarchy_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy_theory"
+    },
+    {
+      "concept": "Holarchies",
+      "originalUrl": "https://en.wikipedia.org/wiki/Holarchies",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Holon_(philosophy)"
+    },
+    {
+      "concept": "Learning Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Learning_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Learning"
+    },
+    {
+      "concept": "Logical Depth",
+      "originalUrl": "https://en.wikipedia.org/wiki/Logical_Depth",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Logical_depth"
+    },
+    {
+      "concept": "Multi-Level Emergence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multi-Level_Emergence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Multi-Scale Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multi-Scale_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Multiscale_modeling"
+    },
+    {
+      "concept": "Nested Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Nested_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy"
+    },
+    {
+      "concept": "Spontaneous Order",
+      "originalUrl": "https://en.wikipedia.org/wiki/Spontaneous_Order",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Spontaneous_order"
+    },
+    {
+      "concept": "Statistical Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Statistical_Complexity",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Forecasting_complexity"
+    },
+    {
+      "concept": "Strong Emergence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Strong_Emergence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Viable Systems Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Viable_Systems_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Viable_system_model"
+    },
+    {
+      "concept": "Weak Emergence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Weak_Emergence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    }
+  ],
+  "peopleWithLinks": 60,
+  "coverage": [
+    {
+      "domain": "Foundations of Complex Systems",
+      "order": 1,
+      "concepts": 44,
+      "withContent": 43
+    },
+    {
+      "domain": "Dynamical Systems and Complexity",
+      "order": 2,
+      "concepts": 52,
+      "withContent": 2
+    },
+    {
+      "domain": "Network Science",
+      "order": 3,
+      "concepts": 49,
+      "withContent": 0
+    },
+    {
+      "domain": "Information and Complexity",
+      "order": 4,
+      "concepts": 34,
+      "withContent": 1
+    },
+    {
+      "domain": "Computational Complexity Science",
+      "order": 5,
+      "concepts": 44,
+      "withContent": 0
+    },
+    {
+      "domain": "Biological Complexity",
+      "order": 6,
+      "concepts": 47,
+      "withContent": 2
+    },
+    {
+      "domain": "Social Complexity",
+      "order": 7,
+      "concepts": 38,
+      "withContent": 0
+    },
+    {
+      "domain": "Economic Complexity",
+      "order": 8,
+      "concepts": 30,
+      "withContent": 0
+    },
+    {
+      "domain": "Political Complexity",
+      "order": 9,
+      "concepts": 22,
+      "withContent": 0
+    },
+    {
+      "domain": "Collective Intelligence",
+      "order": 10,
+      "concepts": 27,
+      "withContent": 0
+    },
+    {
+      "domain": "Urban Complexity",
+      "order": 11,
+      "concepts": 20,
+      "withContent": 0
+    },
+    {
+      "domain": "Infrastructure Complexity",
+      "order": 12,
+      "concepts": 15,
+      "withContent": 0
+    },
+    {
+      "domain": "Environmental Complexity",
+      "order": 13,
+      "concepts": 23,
+      "withContent": 0
+    },
+    {
+      "domain": "Resilience Science",
+      "order": 14,
+      "concepts": 15,
+      "withContent": 0
+    },
+    {
+      "domain": "Cognitive Complexity",
+      "order": 15,
+      "concepts": 23,
+      "withContent": 1
+    },
+    {
+      "domain": "Complexity and Machine Learning",
+      "order": 16,
+      "concepts": 31,
+      "withContent": 0
+    },
+    {
+      "domain": "Mathematical Complexity Science",
+      "order": 17,
+      "concepts": 30,
+      "withContent": 0
+    },
+    {
+      "domain": "Complexity Applications",
+      "order": 18,
+      "concepts": 24,
+      "withContent": 0
+    },
+    {
+      "domain": "Grand Unified Complexity Science",
+      "order": 19,
+      "concepts": 12,
+      "withContent": 1
+    },
+    {
+      "domain": "Control, Regulation and Cybernetics",
+      "order": 20,
+      "concepts": 25,
+      "withContent": 0
+    },
+    {
+      "domain": "Physics of Complexity",
+      "order": 21,
+      "concepts": 31,
+      "withContent": 0
+    },
+    {
+      "domain": "Prediction, Transitions and Data-Driven Dynamics",
+      "order": 22,
+      "concepts": 26,
+      "withContent": 0
+    },
+    {
+      "domain": "Origins of Life and Major Transitions",
+      "order": 23,
+      "concepts": 31,
+      "withContent": 0
+    },
+    {
+      "domain": "Societies, History and Institutions",
+      "order": 24,
+      "concepts": 43,
+      "withContent": 0
+    },
+    {
+      "domain": "Safety and Socio-Technical Systems",
+      "order": 25,
+      "concepts": 25,
+      "withContent": 0
+    },
+    {
+      "domain": "Advanced Networks and Information",
+      "order": 26,
+      "concepts": 27,
+      "withContent": 0
+    },
+    {
+      "domain": "Game Theory and Strategic Interaction",
+      "order": 27,
+      "concepts": 19,
+      "withContent": 0
+    },
+    {
+      "domain": "Complexity in Medicine and Physiology",
+      "order": 28,
+      "concepts": 15,
+      "withContent": 0
+    },
+    {
+      "domain": "Philosophy of Complexity",
+      "order": 29,
+      "concepts": 16,
+      "withContent": 0
+    },
+    {
+      "domain": "Modelling, Inference and Methods",
+      "order": 30,
+      "concepts": 18,
+      "withContent": 0
+    },
+    {
+      "domain": "Institutions and Landmark Works",
+      "order": 31,
+      "concepts": 48,
+      "withContent": 0
+    }
+  ]
+}

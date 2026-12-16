@@ -1,0 +1,1959 @@
+{
+  "license": "Wikipedia excerpts: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Summaries: editorial, unverified.",
+  "concepts": {
+    "concept-adaptation": {
+      "conceptId": "concept-adaptation",
+      "summary": "In biology, adaptation means three related things: the evolutionary process of natural selection that fits organisms to their environment, the state a population reaches through that process, and an individual trait with a functional role that has evolved and is maintained by natural selection. Charles Darwin and Alfred Russel Wallace explained adaptation by natural selection. Species can also co-adapt, evolving interlocking adaptations such as those of flowering plants and pollinating insects.",
+      "wikipedia": {
+        "title": "Adaptation",
+        "url": "https://en.wikipedia.org/wiki/Adaptation",
+        "description": "Evolutionary process",
+        "extract": "In biology, adaptation has three related meanings. Firstly, it is the dynamic evolutionary process of natural selection that fits organisms to their environment, enhancing their evolutionary fitness. Secondly, it is a state reached by the population during that process. Thirdly, it is a phenotypic trait or adaptive trait, with a functional role in each individual organism, that is maintained and has evolved through natural selection.\nHistorically, adaptation has been described from the time of the ancient Greek philosophers such as Empedocles and Aristotle. In 18th and 19th-century natural theology, adaptation was taken as evidence for the existence of a deity. Charles Darwin and Alfred Russel Wallace proposed instead that it was explained by natural selection.\nAdaptation is related to biological fitness, which governs the rate of evolution as measured by changes in allele frequencies. Often, two or more species co-adapt and co-evolve as they develop adaptations that interlock with those of the other species, such as with flowering plants and pollinating insects. In mimicry, species evolve to resemble other species; in mimicry this is a mutually beneficial co-evolution as each of a group of strongly defended species (such as wasps able to sting) come to advertise their defences in the same way. Features evolved for one purpose may be co-opted for a different one, as when the insulating feathers of dinosaurs were co-opted for bird flight.\nAdaptation is a major topic in the philosophy of biology, as it concerns function and purpose (teleology). Some biologists try to avoid terms which imply purpose in adaptation, not least because they suggest a deity's intentions, but others note that adaptation is necessarily purposeful.",
+        "revisionId": 1390375860,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fitness-landscape",
+      "people": [
+        "Charles Darwin",
+        "Alfred Russel Wallace"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 18
+      }
+    },
+    "concept-adaptive-landscapes": {
+      "conceptId": "concept-adaptive-landscapes",
+      "summary": "Fitness (or adaptive) landscapes visualise the relationship between genotypes and reproductive success. Each genotype is given a fitness — its replication rate — as a height, and similar genotypes are placed close together, so evolution can be pictured as movement over hills and valleys. The idea was introduced by Sewall Wright in 1932, and the same picture is used in optimisation, where the landscape is the fitness function evaluated over all candidate solutions.",
+      "wikipedia": {
+        "title": "Fitness landscape",
+        "url": "https://en.wikipedia.org/wiki/Fitness_landscape",
+        "description": "Model used to visualise relationship between genotypes and reproductive success",
+        "extract": "In evolutionary biology, fitness landscapes or adaptive landscapes (types of evolutionary landscapes) are used to visualize the relationship between genotypes and reproductive success. It is assumed that every genotype has a well-defined replication rate (often referred to as fitness). This fitness is the height of the landscape. Genotypes which are similar are said to be close to each other, while those that are very different are far from each other. The set of all possible genotypes, their degree of similarity, and their related fitness values is then called a fitness landscape.\nThe idea of studying evolution by visualizing the distribution of fitness values as a kind of landscape was first introduced by Sewall Wright in 1932.\nIn evolutionary optimization problems, fitness landscapes are evaluations of a fitness function for all candidate solutions (see below).",
+        "revisionId": 1385823332,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Landscapes",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Fitness_landscape"
+      },
+      "diagram": "fitness-landscape",
+      "people": [
+        "Sewall Wright"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 20
+      }
+    },
+    "concept-adaptive-systems": {
+      "conceptId": "concept-adaptive-systems",
+      "summary": "An adaptive system is a set of interacting or interdependent entities that together form a whole able to respond to changes in its environment or in its own parts, in a way analogous to physiological homeostasis or evolutionary adaptation. Feedback loops are a key feature of adaptive systems such as ecosystems, organisms, communities and organisations, and adaptive systems can be organised into hierarchies. Robots that use negative feedback to maintain desired states are artificial examples.",
+      "wikipedia": {
+        "title": "Adaptive system",
+        "url": "https://en.wikipedia.org/wiki/Adaptive_system",
+        "description": "System that can adapt to the environment",
+        "extract": "An adaptive system is a set of interacting or interdependent entities, real or abstract, forming an integrated whole that together are able to respond to environmental changes or changes in the interacting parts, in a way analogous to either continuous physiological homeostasis or evolutionary adaptation in biology. Feedback loops represent a key feature of adaptive systems, such as ecosystems and individual organisms; or in the human world, communities, organizations, and families. Adaptive systems can be organized into a hierarchy.\nArtificial adaptive systems include robots with control systems that utilize negative feedback to maintain desired states.",
+        "revisionId": 1381101494,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "W. Ross Ashby",
+        "John Holland"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 19
+      }
+    },
+    "concept-algorithmic-complexity": {
+      "conceptId": "concept-algorithmic-complexity",
+      "summary": "The algorithmic (Kolmogorov) complexity of an object, such as a string of text, is the length of the shortest computer program that produces it as output. It measures how much information is needed to specify the object and is also called Solomonoff–Kolmogorov–Chaitin complexity, program-size complexity or algorithmic entropy. A central result is that it cannot in general be computed: no program can certify large lower bounds on it, an impossibility result akin to Gödel's incompleteness theorem and Turing's halting problem.",
+      "wikipedia": {
+        "title": "Kolmogorov complexity",
+        "url": "https://en.wikipedia.org/wiki/Kolmogorov_complexity",
+        "description": "Measure of algorithmic complexity",
+        "extract": "In algorithmic information theory (a subfield of computer science and mathematics), the Kolmogorov complexity of an object, such as a piece of text, is the length of a shortest computer program (in a predetermined programming language) that produces the object as output. It is a measure of the computational resources needed to specify the object, and is also known as algorithmic complexity, Solomonoff–Kolmogorov–Chaitin complexity, program-size complexity, descriptive complexity, or algorithmic entropy. It is named after Andrey Kolmogorov, who first published on the subject in 1963 and is a generalization of classical information theory.\nThe notion of Kolmogorov complexity can be used to state and prove impossibility results akin to Cantor's diagonal argument, Gödel's incompleteness theorem, and Turing's halting problem. In particular, no program P computing a lower bound for each text's Kolmogorov complexity can return a value essentially larger than P's own length (see section § Chaitin's incompleteness theorem); hence no single program can compute the exact Kolmogorov complexity for infinitely many texts.",
+        "revisionId": 1383504791,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Algorithmic_complexity",
+        "originalStatus": "disambiguation",
+        "originalResolvedTitle": "Algorithmic complexity",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Kolmogorov_complexity"
+      },
+      "diagram": null,
+      "people": [
+        "Ray Solomonoff",
+        "Andrei Kolmogorov",
+        "Gregory Chaitin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 4
+      }
+    },
+    "concept-autocatalytic-organization": {
+      "conceptId": "concept-autocatalytic-organization",
+      "summary": "An autocatalytic set is a collection of entities each of which can be produced catalytically by other members of the set, so that the set as a whole catalyses its own production. First defined for molecules, the idea has been extended metaphorically to sociology, ecology and economics. Computer models show that such sets can reproduce when split, which makes autocatalysis a candidate foundational mechanism for the origin of complex evolution.",
+      "wikipedia": {
+        "title": "Autocatalytic set",
+        "url": "https://en.wikipedia.org/wiki/Autocatalytic_set",
+        "description": "Collection of chemical entities",
+        "extract": "An autocatalytic set is a collection of entities, each of which can be created catalytically by other entities within the set, such that as a whole, the set is able to catalyze its own production. In this way the set as a whole is said to be autocatalytic. Autocatalytic sets were originally and most concretely defined in terms of molecular entities, but have more recently been metaphorically extended to the study of systems in sociology, ecology, and economics.\nAutocatalytic sets also have the ability to replicate themselves if they are split apart into two physically separated spaces. Computer models illustrate that split autocatalytic sets will reproduce all of the reactions of the original set in each half, much like cellular mitosis. In effect, using the principles of autocatalysis, a small metabolism can replicate itself with very little high level organization. This property is why autocatalysis is a contender as the foundational mechanism for complex evolution.\nBefore Watson and Crick, biologists considered autocatalytic sets the way metabolism functions in principle, i.e. one protein helps to synthesize another protein and so on. After the discovery of the double helix, the central dogma of molecular biology was formulated, which is that DNA is transcribed to RNA which is translated to protein. The molecular structure of DNA and RNA, as well as the metabolism that maintains their reproduction, are believed to be too complex to have arisen spontaneously in one step from a soup of chemistry.\nSeveral models of the origin of life are based on the notion that life may have arisen through the development of an initial molecular autocatalytic set which evolved over time. Most of these models which have emerged from the studies of complex systems predict that life arose not from a molecule with any particular trait (such as self-replicating RNA) but from an autocatalytic set. The first empirical support came from Lincoln and Joyce, who obtained autocatalytic sets in which \"two [RNA] enzymes catalyze each other's synthesis from a total of four component substrates.\" Furthermore, an evolutionary process that began with a population of these self-replicators yielded a population dominated by recombinant replicators.\nModern life has the traits of an autocatalytic set, since no particular molecule, nor any class of molecules, is able to replicate itself. There are several models based on autocatalytic sets, including those of Stuart Kauffman and others.",
+        "revisionId": 1388821345,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Autocatalytic_Organization",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Autocatalytic_set"
+      },
+      "diagram": null,
+      "people": [
+        "Stuart Kauffman",
+        "Manfred Eigen",
+        "Peter Schuster"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 17
+      }
+    },
+    "concept-coevolution": {
+      "conceptId": "concept-coevolution",
+      "summary": "Coevolution occurs when two or more species reciprocally affect each other's evolution through natural selection; the term is also used for traits within one species, and for gene–culture coevolution. Darwin described evolutionary interactions between flowering plants and insects in On the Origin of Species (1859). Crop breeding offers a human-driven example: resistant plant varieties favour fast-evolving pathogens, which in turn require new resistant varieties.",
+      "wikipedia": {
+        "title": "Coevolution",
+        "url": "https://en.wikipedia.org/wiki/Coevolution",
+        "description": "Two or more species influencing each other's evolution",
+        "extract": "In biology, coevolution occurs when two or more species reciprocally affect each other's evolution through the process of natural selection. The term sometimes is used for two traits in the same species affecting each other's evolution, as well as gene-culture coevolution.\nCharles Darwin mentioned evolutionary interactions between flowering plants and insects in On the Origin of Species (1859). He used the similar word coadaptation and suggested how plants and insects could evolve through reciprocal evolutionary changes. Naturalists in the late 1800s studied other examples of how interactions among species could result in reciprocal evolutionary change. Beginning in the 1940s, plant pathologists developed breeding programs that were examples of human-induced coevolution. Development of new crop plant varieties that were resistant to some diseases favored rapid evolution in pathogen populations to overcome those plant defenses. That, in turn, required the development of yet new resistant crop plant varieties, producing an ongoing cycle of reciprocal evolution in crop plants and diseases that continues to this day.\nCoevolution as a major topic for study in nature expanded rapidly from the 1960s, when Daniel H. Janzen showed coevolution between acacias and ants (see below) and Paul R. Ehrlich and Peter H. Raven suggested how coevolution between plants and butterflies may have contributed to the diversification of species in both groups. The theoretical underpinnings of coevolution are now well-developed (e.g., the geographic mosaic theory of coevolution), and demonstrate that coevolution can play an important role in driving major evolutionary transitions such as the evolution of sexual reproduction or shifts in ploidy. More recently, it has also been demonstrated that coevolution can influence the structure and function of ecological communities, the evolution of groups of mutualists such as plants and their pollinators, and the dynamics of infectious disease.\nEach party in a coevolutionary relationship exerts selective pressures on the other, thereby affecting each other's evolution. Coevolution includes many forms of mutualism, host-parasite, and predator-prey relationships between species, as well as competition within or between species. In many cases, the selective pressures drive an evolutionary arms race between the species involved. Pairwise or specific coevolution, between exactly two species, is not the only possibility; in multi-species coevolution, which is sometimes called guild or diffuse coevolution, several to many species may evolve a trait or a group of traits in reciprocity with a set of traits in another species, as has happened between the flowering plants and pollinating insects such as bees, flies, and beetles. There are a suite of specific hypotheses on the mechanisms by which groups of species coevolve with each other.\nCoevolution is primarily a biological concept, but researchers have applied it by analogy to fields such as computer science, sociology, and astronomy.",
+        "revisionId": 1381096903,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Paul Ehrlich",
+        "Peter Raven",
+        "Charles Darwin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 21
+      }
+    },
+    "concept-complexity-measures": {
+      "conceptId": "concept-complexity-measures",
+      "summary": "Complexity describes systems or models whose components interact in many ways and follow local rules, producing non-linearity, randomness, collective dynamics, hierarchy and emergence. An intuitive criterion is that a system is more complex the more parts can be distinguished and the more connections exist between them. There is no single scientific definition, so many different measures and approaches to characterising complexity are in use.",
+      "wikipedia": {
+        "title": "Complexity",
+        "url": "https://en.wikipedia.org/wiki/Complexity",
+        "description": "Feature of systems that defy description",
+        "extract": "Complexity characterizes the behavior of a system or model whose components interact in multiple ways and follow local rules, leading to non-linearity, randomness, collective dynamics, hierarchy, and emergence.\nThe term is generally used to characterize something with many parts where those parts interact with each other in multiple ways, culminating in a higher order of emergence greater than the sum of its parts. The study of these complex linkages at various scales is the main goal of complex systems theory.\nThe intuitive criterion of complexity can be formulated as follows: a system would be more complex if more parts could be distinguished, and if more connections between them existed.\nAs of 2010, a number of approaches to characterizing complexity have been used in science; Zayed et al. reflect many of these. Neil Johnson states that \"even among scientists, there is no unique definition of complexity – and the scientific notion has traditionally been conveyed using particular examples...\" Ultimately Johnson adopts the definition of \"complexity science\" as \"the study of the phenomena which emerge from a collection of interacting objects\".",
+        "revisionId": 1384254133,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Halstead_complexity_measures",
+        "originalStatus": "ok",
+        "originalResolvedTitle": "Halstead complexity measures",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Complexity"
+      },
+      "diagram": "complexity-measure",
+      "people": [
+        "Seth Lloyd"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 3
+      }
+    },
+    "concept-complexity-theory": {
+      "conceptId": "concept-complexity-theory",
+      "summary": "A complex system is made of many components that interact, where the results of those interactions are typically non-linear: small changes can have very large effects, and large changes can have little effect. Examples range from the global climate, organisms and the brain to power grids, cities, economies and ecosystems. Because of the dependencies and competition among their parts, such systems are intrinsically hard to model, and they show characteristic properties such as nonlinearity, emergence, spontaneous order and adaptation.",
+      "wikipedia": {
+        "title": "Complex system",
+        "url": "https://en.wikipedia.org/wiki/Complex_system",
+        "description": "System composed of many interacting components",
+        "extract": "A complex system is a system composed of many components that interact with one another. This definition, though, would describe any system. For a system to be complex, most definitions require that the result of interactions are likely to be non-linear or asymmetrical—where small changes can lead to very large system change or large changes lead to little or no change in the system. Examples of complex systems are Earth's global climate, organisms, the human brain, infrastructure such as a power grid, transportation or communication systems, complex software and electronic systems, social and economic organizations (like cities), an ecosystem, a living cell, and, ultimately, for some authors, the entire universe.\nThe behavior of a complex system is intrinsically difficult to model due to the dependencies, competitions, relationships, and other types of interactions between their parts or between a given system and its environment. Systems that are \"complex\" have distinct properties that arise from these relationships, such as nonlinearity, emergence, spontaneous order, adaptation, and feedback loops, among others. Because such systems appear in a wide variety of fields, the commonalities among them have become the topic of their independent area of research. In many cases, it is useful to represent such a system as a network (graph) where the nodes represent the components and links represent their interactions.\nThe term complex systems often refers to the study of complex systems, which is an approach to science that investigates how relationships between a system's parts give rise to its collective behaviors and how the system interacts and forms relationships with its environment. The study of complex systems regards collective, or system-wide, behaviors as the fundamental object of study; for this reason, complex systems can be understood as an alternative paradigm to reductionism, which attempts to explain systems in terms of their constituent parts and the individual interactions between them.\nAs an interdisciplinary domain, complex systems draw contributions from many different fields, such as the study of self-organization and critical phenomena from physics, of spontaneous order from the social sciences, chaos from mathematics, adaptation from biology, and many others. Complex systems is therefore often used as a broad term encompassing a research approach to problems in many diverse disciplines, including statistical physics, information theory, nonlinear dynamics, anthropology, computer science, meteorology, sociology, economics, psychology, biology and philosophy.",
+        "revisionId": 1391222386,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Complexity_theory",
+        "originalStatus": "disambiguation",
+        "originalResolvedTitle": "Complexity theory",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Complex_system"
+      },
+      "diagram": "emergence",
+      "people": [
+        "Warren Weaver",
+        "Herbert Simon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 2
+      }
+    },
+    "concept-computational-complexity": {
+      "conceptId": "concept-computational-complexity",
+      "summary": "In computer science, the computational complexity of an algorithm is the amount of resources, chiefly time (number of elementary operations) and memory, needed to run it; the complexity of a problem is that of the best algorithms that solve it. Studying the complexity of given algorithms is the analysis of algorithms, while studying the complexity of problems is computational complexity theory. A known algorithm always gives an upper bound on the complexity of the problem it solves.",
+      "wikipedia": {
+        "title": "Computational complexity",
+        "url": "https://en.wikipedia.org/wiki/Computational_complexity",
+        "description": "Amount of resources to perform an algorithm",
+        "extract": "In computer science, the computational complexity or simply complexity of an algorithm is the amount of resources required to run it. Particular focus is given to computation time (generally measured by the number of needed elementary operations) and memory storage requirements. The complexity of a problem is the complexity of the best algorithms that allow solving the problem.\nThe study of the complexity of explicitly given algorithms is called analysis of algorithms, while the study of the complexity of problems is called computational complexity theory. Both areas are highly related, as the complexity of an algorithm is always an upper bound on the complexity of the problem solved by this algorithm. Moreover, for designing efficient algorithms, it is often fundamental to compare the complexity of a specific algorithm to the complexity of the problem to be solved. Also, in most cases, the only thing that is known about the complexity of a problem is that it is no higher than the complexity of the most efficient known algorithms. Therefore, there is a large overlap between analysis of algorithms and complexity theory.\nAs the amount of resources required to run an algorithm generally varies with the size of the input, the complexity is typically expressed as a function n ↦ f(n), where n is the size of the input and f(n) is either the worst-case complexity (the maximum of the amount of resources that are needed over all inputs of size n) or the average-case complexity (the average of the amount of resources over all inputs of size n). Time complexity is generally expressed as the number of required elementary operations on an input of size n, where elementary operations are assumed to take a constant amount of time on a given computer and change only by a constant factor when run on a different computer. Space complexity is generally expressed as the amount of memory required by an algorithm on an input of size n.",
+        "revisionId": 1388716121,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Juris Hartmanis",
+        "Richard Stearns",
+        "Stephen Cook",
+        "Richard Karp",
+        "Leonid Levin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 5
+      }
+    },
+    "concept-cybernetics": {
+      "conceptId": "concept-cybernetics",
+      "summary": "Cybernetics is the transdisciplinary study of circular causal processes such as feedback and recursion, in which the outcomes of actions return as inputs for further actions. It looks for general principles that apply across engineering, ecological, economic, biological, cognitive and social systems, and in designing, learning and managing. Its name refers to steering a ship, where the rudder is continually adjusted in response to its observed effect, keeping a steady course despite wind and tide.",
+      "wikipedia": {
+        "title": "Cybernetics",
+        "url": "https://en.wikipedia.org/wiki/Cybernetics",
+        "description": "Study of circular causal processes",
+        "extract": "Cybernetics is the transdisciplinary study of circular causal processes such as feedback and recursion, where the outcomes of actions return as inputs for subsequent actions. It is concerned with general principles that are relevant across multiple contexts, including engineering, ecological, economic, biological, cognitive and social systems and also in practical activities such as designing, learning, and managing. Cybernetics' transdisciplinary character means that it intersects with a number of other fields, resulting in a wide influence and diverse interpretations.\nThe field is named after an example of circular causal feedback—that of steering a ship (the ancient Greek κυβερνήτης (kybernḗtēs) refers to the person who steers a ship). In steering a ship, the position of the rudder is adjusted in continual response to the effect it is observed as having, forming a feedback loop through which a steady course can be maintained in a changing environment, responding to disturbances from cross winds and tide.\nCybernetics has its origins in exchanges between numerous disciplines during the 1940s. Initial developments were consolidated through meetings such as the Macy conferences and the Ratio Club. Early focuses included purposeful behaviour, neural networks, heterarchy, information theory, and self-organisation. As cybernetics developed, it became broader in scope to include work in design, family therapy, management and organisation, pedagogy, sociology, the creative arts and the counterculture.",
+        "revisionId": 1391814512,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "Norbert Wiener",
+        "Warren McCulloch",
+        "Heinz von Foerster",
+        "Gregory Bateson",
+        "Margaret Mead"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 30
+      }
+    },
+    "concept-degeneracy": {
+      "conceptId": "concept-degeneracy",
+      "summary": "In biological systems, degeneracy is the ability of structurally different components or pathways to perform similar functions under some conditions while performing distinct functions under others. It is a relational property: a degenerate pair of components looks functionally redundant in some conditions and functionally distinct in others.",
+      "wikipedia": {
+        "title": "Degeneracy (biology)",
+        "url": "https://en.wikipedia.org/wiki/Degeneracy_(biology)",
+        "description": "Process in biology",
+        "extract": "Within biological systems, degeneracy occurs when structurally dissimilar components/pathways can perform similar functions (i.e. are effectively interchangeable) under certain conditions, but perform distinct functions in other conditions. Degeneracy is thus a relational property that requires comparing the behavior of two or more components. In particular, if degeneracy is present in a pair of components, then there will exist conditions where the pair will appear functionally redundant but other conditions where they will appear functionally distinct.\nThis use of the term has practically no relevance to the questionably meaningful concept of evolutionarily degenerate populations that have lost ancestral functions.",
+        "revisionId": 1339203909,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Gerald Edelman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 39
+      }
+    },
+    "concept-downward-causation": {
+      "conceptId": "concept-downward-causation",
+      "summary": "Downward causation is a causal relationship running from higher levels of a system to its lower-level parts — for example, mental events causing physical events. The term was coined in 1974 by Donald T. Campbell. In complex systems it describes how an emergent phenomenon, once formed by interacting components, can in turn influence the behaviour of those components and draw in others, as in clustering, condensation or crystallisation.",
+      "wikipedia": {
+        "title": "Downward causation",
+        "url": "https://en.wikipedia.org/wiki/Downward_causation",
+        "description": "Causal relationship in philosophy",
+        "extract": "In philosophy, downward causation is a causal relationship from higher levels of a system to lower-level parts of that system: for example, mental events acting to cause physical events. The term was originally coined in 1974 by the philosopher and social scientist Donald T. Campbell.\nIn science, downward causation is considered to be a causal interaction between two or more components that, in turn, influences the origin of that interaction. Cause and effect are thus reversed in an essentially recursive process. However, because it deals with the same interaction, this reversal is often more a function of the chosen perspective. The difference becomes clearer if there is any complex interaction of multiple components, leading to a new, emergent phenomenon: the emergent phenomenon itself can also conversely influence the behavior of its components. The emergent phenomenon then forms an attractor for neighboring components that are not yet involved in the interaction (for instance: clustering, condensation, crystallization). This is certainly the case with weak emergence. Whether this is also the case with strong emergence is a matter of philosophical debate.\nIn open, complex systems, downward causation is achieved through feedback from the environment. This is a very common phenomenon, especially in biological systems, such as an ecosystem and herd behavior. Adaptation is a similar phenomenon, often leading to a form of homeostasis.",
+        "revisionId": 1363394915,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Downward_Causation",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Downward_causation"
+      },
+      "diagram": "emergence",
+      "people": [
+        "Donald T. Campbell",
+        "Roger Sperry"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 12
+      }
+    },
+    "concept-effective-complexity": {
+      "conceptId": "concept-effective-complexity",
+      "summary": "Effective complexity is a measure introduced by Murray Gell-Mann and Seth Lloyd in 1996 that tries to quantify the amount of non-random information in a system — its regularities rather than its randomness. It has been criticised because the result depends on subjective decisions about which parts of a system's information are set aside as random.",
+      "wikipedia": {
+        "title": "Effective complexity",
+        "url": "https://en.wikipedia.org/wiki/Effective_complexity",
+        "description": null,
+        "extract": "Effective complexity is a measure of complexity defined in a 1996 paper by Murray Gell-Mann and Seth Lloyd that attempts to measure the amount of non-random information in a system. It has been criticised as being dependent on the subjective decisions made as to which parts of the information in the system are to be discounted as random.",
+        "revisionId": 1273106181,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "complexity-measure",
+      "people": [
+        "Murray Gell-Mann",
+        "Seth Lloyd"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 6
+      }
+    },
+    "concept-emergence-theory": {
+      "conceptId": "concept-emergence-theory",
+      "summary": "Emergence occurs when a complex entity has properties or behaviours that its components do not have on their own and that appear only when the components interact as a wider whole. The idea is used in philosophy, systems theory, science and art, and it plays a central role in theories of integrative levels and of complex systems; life, for example, is arguably an emergent property of chemistry and physics.",
+      "wikipedia": {
+        "title": "Emergence",
+        "url": "https://en.wikipedia.org/wiki/Emergence",
+        "description": "Unpredictable phenomenon in complex systems",
+        "extract": "In philosophy, systems theory, science, and art, emergence occurs when a complex entity has properties or behaviors that its components do not have on their own, and emerge only when they interact in a wider whole.\nEmergence plays a central role in theories of integrative levels and of complex systems. For instance, the phenomenon of life as studied in biology is arguably an emergent property of chemistry and physics.",
+        "revisionId": 1391741742,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Emergence_Theory",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+      },
+      "diagram": "emergence",
+      "people": [
+        "George Henry Lewes",
+        "C. D. Broad",
+        "Philip W. Anderson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 9
+      }
+    },
+    "concept-equifinality": {
+      "conceptId": "concept-equifinality",
+      "summary": "Equifinality is the principle that in open systems the same end state can be reached by many different means and from different starting conditions. The term is due to the developmental biologist Hans Driesch and was later applied by Ludwig von Bertalanffy in general systems theory and by William T. Powers in perceptual control theory. It contrasts with closed systems, where the final state follows directly from the initial condition.",
+      "wikipedia": {
+        "title": "Equifinality",
+        "url": "https://en.wikipedia.org/wiki/Equifinality",
+        "description": "Principle in systems theory",
+        "extract": "Equifinality is the principle that in open systems a given end state can be reached by many potential means. The term and concept is due to the German Hans Driesch, the developmental biologist, later applied by the Austrian Ludwig von Bertalanffy, the founder of general systems theory, and by William T. Powers, the founder of perceptual control theory. Driesch and von Bertalanffy prefer this term, in contrast to \"goal\", in describing complex systems' similar or convergent behavior. Powers simply emphasised the flexibility of response, since it emphasizes that the same end state may be achieved via many different paths or trajectories.\nIn closed systems, a direct cause-and-effect relationship exists between the initial condition and the final state of the system: When a computer's 'on' switch is pushed, the system powers up. Open systems (such as biological and social systems), however, operate quite differently. The idea of equifinality suggests that similar results may be achieved with different initial conditions and in many different ways. This phenomenon has also been referred to as isotelesis (from Greek ἴσος isos \"equal\" and τέλεσις telesis: \"the intelligent direction of effort toward the achievement of an end\") when in games involving superrationality.",
+        "revisionId": 1359543979,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Hans Driesch",
+        "Ludwig von Bertalanffy",
+        "William T. Powers"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 36
+      }
+    },
+    "concept-general-systems-theory": {
+      "conceptId": "concept-general-systems-theory",
+      "summary": "General systems theory sought principles common to systems of every kind. The cited article on systems theory describes this transdisciplinary study of cohesive groups of interrelated, interdependent components, natural or artificial: how a system is bounded, shaped by its context and structure, related to other systems, and \"more than the sum of its parts\" when it shows synergy or emergent behaviour, with the aim of finding principles that apply at every level of nesting.",
+      "wikipedia": {
+        "title": "Systems theory",
+        "url": "https://en.wikipedia.org/wiki/Systems_theory",
+        "description": "Interdisciplinary study of systems",
+        "extract": "Systems theory is the transdisciplinary study of systems, i.e., cohesive groups of interrelated, interdependent components that can be natural or artificial. Every system has causal boundaries, is influenced by its context, defined by its structure, function and role, and expressed through its relations with other systems. A system is \"more than the sum of its parts\" when it expresses synergy or emergent behavior.\nChanging one component of a system may affect other components or the whole system. It may be possible to predict these changes in patterns of behavior. For systems that learn and adapt, the growth and the degree of adaptation depend upon how well the system is engaged with its environment and other contexts influencing its organization. Some systems support other systems, maintaining the other system to prevent failure. The goals of systems theory are to model a system's dynamics, constraints, conditions, and relations; and to elucidate principles (such as purpose, measure, methods, tools) that can be discerned and applied to other systems at every level of nesting, and in a wide range of fields for achieving optimized equifinality.\nGeneral systems theory is about developing broadly applicable concepts and principles, as opposed to concepts and principles specific to one domain of knowledge. It distinguishes dynamic or active systems from static or passive systems. Active systems are activity structures or components that interact in behaviours and processes or interrelate through formal contextual boundary conditions (attractors). Passive systems are structures and components that are being processed. For example, a computer program is passive when it is a file stored on the hard drive and active when it runs in memory. The field is related to systems thinking, machine logic, and systems engineering.",
+        "revisionId": 1391536122,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ludwig von Bertalanffy",
+        "Kenneth Boulding",
+        "Anatol Rapoport",
+        "Ralph Gerard"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 29
+      }
+    },
+    "concept-heterarchy": {
+      "conceptId": "concept-heterarchy",
+      "summary": "A heterarchy is a system of organisation whose elements are unranked, or can be ranked in several different ways. In the social and information sciences it is a network in which each element holds the same horizontal position of authority. Heterarchy and hierarchy are not mutually exclusive: a heterarchy can contain hierarchies, and each level of a hierarchy may itself be heterarchical. The concept was first used in a modern context by the cybernetician Warren McCulloch.",
+      "wikipedia": {
+        "title": "Heterarchy",
+        "url": "https://en.wikipedia.org/wiki/Heterarchy",
+        "description": "System of organization where the elements of the organization are unranked",
+        "extract": "A heterarchy is a system of organization where the elements of the organization are unranked (non-hierarchical) or where they possess the potential to be ranked a number of different ways. Definitions of the term vary among the disciplines: in social and information sciences, heterarchies are networks of elements in which each element shares the same \"horizontal\" position of power and authority, each playing a theoretically equal role. In biological taxonomy, however, the requisite features of heterarchy involve, for example, a species sharing, with a species in a different family, a common ancestor which it does not share with members of its own family. This is theoretically possible under principles of \"horizontal gene transfer\".\nA heterarchy may be orthogonal to a hierarchy, subsumed to a hierarchy, or it may contain hierarchies; the two kinds of structure are not mutually exclusive. In fact, each level in a hierarchical system is composed of a potentially heterarchical group.\nThe concept of heterarchy was first employed in a modern context by cybernetician Warren McCulloch in 1945. As Carole L. Crumley has summarised, \"[h]e examined alternative cognitive structure(s), the collective organization of which he termed heterarchy. He demonstrated that the human brain, while reasonably orderly was not organized hierarchically. This understanding revolutionized the neural study of the brain and solved major problems in the fields of artificial intelligence and computer design.\"",
+        "revisionId": 1388372506,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Warren McCulloch"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 40
+      }
+    },
+    "concept-hierarchical-dynamics": {
+      "conceptId": "concept-hierarchical-dynamics",
+      "summary": "Hierarchical dynamics concerns how processes at different levels of organisation interact. Hierarchy theory, the framework cited here, studies complex systems through their levels of organisation and issues of scale, analysing the hierarchical levels and the interactions between them rather than the whole structure at once, and stressing that how levels are distinguished depends on the observer.",
+      "wikipedia": {
+        "title": "Hierarchy theory",
+        "url": "https://en.wikipedia.org/wiki/Hierarchy_theory",
+        "description": "Means of studying complex ecological systems",
+        "extract": "Hierarchy theory is a means of studying ecological systems in which the relationship between all of the components is of great complexity. Hierarchy theory focuses on levels of organization and issues of scale, with a specific focus on the role of the observer in the definition of the system. Complexity in this context does not refer to an intrinsic property of the system but to the possibility of representing the systems in a plurality of non-equivalent ways depending on the pre-analytical choices of the observer. Instead of analyzing the whole structure, hierarchy theory refers to the analysis of hierarchical levels, and the interactions between them.",
+        "revisionId": 1385474210,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Hierarchical_Dynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy_theory"
+      },
+      "diagram": "hierarchy",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 27
+      }
+    },
+    "concept-hierarchy-theory": {
+      "conceptId": "concept-hierarchy-theory",
+      "summary": "Hierarchy theory is a way of studying highly complex ecological systems by focusing on levels of organisation and issues of scale, rather than analysing the whole structure at once. It stresses the role of the observer: complexity is treated not as an intrinsic property of the system but as the possibility of representing it in several non-equivalent ways, depending on the observer's choices. The analysis concerns the hierarchical levels and the interactions between them.",
+      "wikipedia": {
+        "title": "Hierarchy theory",
+        "url": "https://en.wikipedia.org/wiki/Hierarchy_theory",
+        "description": "Means of studying complex ecological systems",
+        "extract": "Hierarchy theory is a means of studying ecological systems in which the relationship between all of the components is of great complexity. Hierarchy theory focuses on levels of organization and issues of scale, with a specific focus on the role of the observer in the definition of the system. Complexity in this context does not refer to an intrinsic property of the system but to the possibility of representing the systems in a plurality of non-equivalent ways depending on the pre-analytical choices of the observer. Instead of analyzing the whole structure, hierarchy theory refers to the analysis of hierarchical levels, and the interactions between them.",
+        "revisionId": 1385474210,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Hierarchy_Theory",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy_theory"
+      },
+      "diagram": "hierarchy",
+      "people": [
+        "Herbert Simon",
+        "Howard Pattee"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 23
+      }
+    },
+    "concept-holarchies": {
+      "conceptId": "concept-holarchies",
+      "summary": "A holon is something that is simultaneously a whole in itself and a part of a larger whole; a holarchy is a hierarchy built of such holons. Each holon is made of parts, is a self-contained whole, and belongs to something larger, so it can be seen as a subsystem within a hierarchical system. The idea is a way to overcome the opposition between parts and wholes, and between reductionism and seeing a thing only as part of something larger.",
+      "wikipedia": {
+        "title": "Holon (philosophy)",
+        "url": "https://en.wikipedia.org/wiki/Holon_(philosophy)",
+        "description": "Something that is simultaneously a whole and a part",
+        "extract": "A holon is something that is simultaneously a whole in and of itself, as well as a part of a larger whole. In this way, a holon can be considered a subsystem within a larger hierarchical system. An individual holon is also made up of constituent parts. In this way holons can be seen as having three aspects: (1) the whole self-contained thing itself,(2) it is made up of parts, and (3) it is also a part of something larger. A bias of only seeing what parts a thing is made up of in order to understand its nature is at the heart of reductionism. A bias of seeing only what a thing is a part of is gaiaism. A holon can be seen as an object within a recursive field, a whole, made of parts, and part of something larger.\nThe holon represents a way to overcome the dichotomy between parts and wholes, as well as a way to account for both the self-assertive and the integrative tendencies of organisms.\nHolons are sometimes discussed in the context of self-organizing holarchic open (SOHO) systems.",
+        "revisionId": 1384081055,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Holarchies",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Holon_(philosophy)"
+      },
+      "diagram": "hierarchy",
+      "people": [
+        "Arthur Koestler"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 26
+      }
+    },
+    "concept-holism": {
+      "conceptId": "concept-holism",
+      "summary": "Holism is the idea that systems have properties as wholes, apart from the properties of their parts — often summarised as \"the whole is greater than the sum of its parts\". Properties of a whole that go beyond those of its parts are called emergent properties. Holism is usually contrasted with reductionism, the view that a system made of parts has no unique properties beyond those parts.",
+      "wikipedia": {
+        "title": "Holism",
+        "url": "https://en.wikipedia.org/wiki/Holism",
+        "description": "Philosophical theory",
+        "extract": "Holism is the interdisciplinary idea that systems possess properties as wholes apart from the properties of their component parts. The aphorism \"The whole is greater than the sum of its parts\", is often given as a summary of this proposal. The concept of holism can inform the methodology for a broad array of scientific fields and lifestyle practices. When applications of holism are said to reveal properties of a whole system beyond those of its parts, these qualities are referred to as emergent properties of that system. Holism in all contexts is often placed in opposition to reductionism, a dominant notion in the philosophy of science that systems containing parts contain no unique properties beyond those parts. Proponents of holism consider the search for emergent properties within systems to be demonstrative of their perspective.",
+        "revisionId": 1371765634,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "emergence",
+      "people": [
+        "Jan Smuts"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 35
+      }
+    },
+    "concept-learning-systems": {
+      "conceptId": "concept-learning-systems",
+      "summary": "Learning is the process of acquiring new understanding, knowledge, behaviour, skills, values or preferences. Humans, other animals and some machines can learn, and there is evidence for some kind of learning in certain plants. Some learning happens from a single event, but much accumulates through repeated experience, and its effects can last a lifetime.",
+      "wikipedia": {
+        "title": "Learning",
+        "url": "https://en.wikipedia.org/wiki/Learning",
+        "description": "Process of acquiring new knowledge",
+        "extract": "Learning is the process of acquiring new understanding, knowledge, behavior, skills, values, attitudes, and preferences. The ability to learn is possessed by humans, other animals, and some machines. There is also evidence for some kind of learning in certain plants. Some learning is immediate, induced by a single event (e.g. being burned by a hot stove), but much skill and knowledge accumulate from repeated experiences. The changes induced by learning often last a lifetime, and it is hard to distinguish learned material that seems to be \"lost\" from that which cannot be retrieved.\nHuman learning begins at birth and may even start before birth and continues until death as a consequence of ongoing interactions between people and their environment. The nature and processes involved in learning are studied in many established fields (including educational psychology, neuropsychology, experimental psychology, Cognitive science, and pedagogy), as well as emerging fields of knowledge (e.g. with a shared interest in the topic of learning from safety events such as incidents or accidents, or in collaborative learning health systems). Research in such fields has led to the significant identification of various sorts of learning. For example, learning may occur as a result of habituation, or classical conditioning, operant conditioning or as a result of more complex activities such as play, seen only in more cognitively complex animals. Learning may occur consciously or without conscious awareness. Learning that an aversive event cannot be avoided or escaped may result in a condition called learned helplessness. There is evidence for human behavioral learning prenatally, in which habituation has been observed as early as 32 weeks into gestation, indicating that the central nervous system is sufficiently developed and primed for learning and memory to occur very early on in development.\nPlay has been approached by several theorists as a form of learning. Children experiment with the world, learn the rules, and learn to interact through play. Lev Vygotsky agrees that play is pivotal for children's development, since they make meaning of their environment through playing educational games. For Vygotsky, however, play is the first form of learning language and communication, and the stage where a child begins to understand rules and symbols. This has led to a view that learning in organisms is always related to semiosis, and is often associated with representational systems/activity.",
+        "revisionId": 1386100354,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Learning_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Learning"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 22
+      }
+    },
+    "concept-living-systems-theory": {
+      "conceptId": "concept-living-systems-theory",
+      "summary": "Living systems are life forms treated as systems: open, self-organising, interacting with their environment and maintained by flows of information, energy and matter. Several theories of living systems have been proposed, each trying to map general principles for how all living systems work.",
+      "wikipedia": {
+        "title": "Living systems",
+        "url": "https://en.wikipedia.org/wiki/Living_systems",
+        "description": "Multiple interactions and regulation of life forms with their environment",
+        "extract": "Living systems are life forms (or, more colloquially known as living things) treated as a system. They are said to be open self-organizing and said to interact with their environment. These systems are maintained by flows of information, energy and matter. Multiple theories of living systems have been proposed. Such theories attempt to map general principles for how all living systems work.",
+        "revisionId": 1390119722,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "James Grier Miller"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 38
+      }
+    },
+    "concept-logical-depth": {
+      "conceptId": "concept-logical-depth",
+      "summary": "Logical depth is a measure of the complexity of an individual string devised by Charles H. Bennett. Instead of the length of the shortest program that produces the string (its Kolmogorov complexity), it considers how long a nearly shortest program takes to run: informally, the computation time needed to generate the string from a description no more than a few bits longer than the minimal one. Deep objects are those that are cheap to describe but expensive to compute.",
+      "wikipedia": {
+        "title": "Logical depth",
+        "url": "https://en.wikipedia.org/wiki/Logical_depth",
+        "description": "Measure in information theory",
+        "extract": "Logical depth is a measure of complexity for individual strings devised by Charles H. Bennett based on the computational complexity of an algorithm that can recreate a given piece of information. It differs from Kolmogorov complexity in that it considers the computation time of the algorithm with nearly minimal length, rather than the length of the minimal algorithm.\nInformally, the logical depth of a string x to a significance level s is the time required to compute x by a program no more than s bits longer than the shortest program that computes x.\nFormally, let p∗ be the shortest program that computes a string x on some universal computer U. Then the logical depth of x to the significance level s is given by min{T(p):(|p|−|p∗|<s)∧(U(p)=x)}, where T(p) is the number of computation steps that p made on U to produce x and halt.",
+        "revisionId": 1379973245,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Logical_Depth",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Logical_depth"
+      },
+      "diagram": null,
+      "people": [
+        "Charles H. Bennett"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 7
+      }
+    },
+    "concept-multi-level-emergence": {
+      "conceptId": "concept-multi-level-emergence",
+      "summary": "Multi-level emergence refers to emergence occurring across several levels of organisation. The cited article describes emergence as a whole having properties or behaviours that its components lack on their own and that appear only when they interact, and notes the idea's central role in theories of integrative levels — for instance, life as an emergent property of chemistry and physics.",
+      "wikipedia": {
+        "title": "Emergence",
+        "url": "https://en.wikipedia.org/wiki/Emergence",
+        "description": "Unpredictable phenomenon in complex systems",
+        "extract": "In philosophy, systems theory, science, and art, emergence occurs when a complex entity has properties or behaviors that its components do not have on their own, and emerge only when they interact in a wider whole.\nEmergence plays a central role in theories of integrative levels and of complex systems. For instance, the phenomenon of life as studied in biology is arguably an emergent property of chemistry and physics.",
+        "revisionId": 1391741742,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Multi-Level_Emergence",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+      },
+      "diagram": "emergence",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 13
+      }
+    },
+    "concept-multi-scale-systems": {
+      "conceptId": "concept-multi-scale-systems",
+      "summary": "Multi-scale systems have important features at several scales of time or space at once. Multiscale modelling is the field that solves such problems — for example in fluids, solids, polymers, proteins and chemical reactions — and increasingly uses statistical methods to pass information between atomistic, mesoscale and continuum descriptions and to quantify uncertainty in complex systems.",
+      "wikipedia": {
+        "title": "Multiscale modeling",
+        "url": "https://en.wikipedia.org/wiki/Multiscale_modeling",
+        "description": "Mathematical field",
+        "extract": "Multiscale modeling or multiscale mathematics is the field of solving problems that have important features at multiple scales of time and/or space. Important problems include multiscale modeling of fluids, solids, polymers, proteins, nucleic acids as well as various physical and chemical phenomena (like adsorption, chemical reactions, diffusion). Statistical modeling techniques are increasingly integrated into multiscale modeling frameworks to bridge information between scales and quantify uncertainty. These approaches allow researchers to combine atomistic, mesoscale, and continuum data using probabilistic methods, improving predictive accuracy in complex systems.\nAn example of such problems involve the Navier–Stokes equations for incompressible fluid flow.\nρ0(∂t𝐮+(𝐮⋅∇)𝐮)=∇⋅τ,∇⋅𝐮=0.\nIn a wide variety of applications, the stress tensor τ is given as a linear function of the gradient ∇u. Such a choice for τ has been proven to be sufficient for describing the dynamics of a broad range of fluids. However, its use for more complex fluids such as polymers is dubious. In such a case, it may be necessary to use multiscale modeling to accurately model the system such that the stress tensor can be extracted without requiring the computational cost of a full microscale simulation.",
+        "revisionId": 1367481833,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Multi-Scale_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Multiscale_modeling"
+      },
+      "diagram": "hierarchy",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 25
+      }
+    },
+    "concept-nested-systems": {
+      "conceptId": "concept-nested-systems",
+      "summary": "A hierarchy arranges items as being above, below or at the same level as one another, and is an important idea in systems theory, biology, computer science, organisation theory and the social sciences. In a nested arrangement, each item contains the items below it, so a system is made of subsystems that are themselves made of smaller parts. Elements are linked vertically to their immediate superior or subordinate, and horizontally through a common superior.",
+      "wikipedia": {
+        "title": "Hierarchy",
+        "url": "https://en.wikipedia.org/wiki/Hierarchy",
+        "description": "System of elements that are subordinated to each other",
+        "extract": "A hierarchy (from Ancient Greek ἱεραρχία (hierarkhía) 'rule of a high priest', from ἱεράρχης (hierárkhēs) 'president of sacred rites') is an arrangement of items (objects, names, values, categories, etc.) that are represented as being \"above\", \"below\", or \"at the same level as\" one another. Hierarchy is an important concept in a wide variety of fields, such as architecture, philosophy, design, church, mathematics, computer science, organizational theory, systems theory, systematic biology, and the social sciences (especially political science).\nA hierarchy can link entities either directly or indirectly, and either vertically or diagonally. The only direct links in a hierarchy are to one's immediate superior or subordinate. Hierarchical links can extend \"vertically\" upwards or downwards via multiple links in the same direction, following a path. All parts of the hierarchy that are not linked vertically to one another can also be \"horizontally\" linked through a path by traveling up the hierarchy to find a common direct or indirect superior, and then down again. This is a system of co-workers or colleagues; each reports to a common superior, but they have the same relative amount of authority. Organizational forms exist that are both alternative and complementary to hierarchy. Heterarchy is one such form.",
+        "revisionId": 1387444225,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Nested_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy"
+      },
+      "diagram": "hierarchy",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 24
+      }
+    },
+    "concept-open-systems": {
+      "conceptId": "concept-open-systems",
+      "summary": "An open system is a system that interacts with its environment by exchanging information, energy or matter across its boundary; it contrasts with an isolated system, which exchanges none of these. A viable open system keeps its identity through regulated, semi-permeable boundaries while allowing adaptive flows. The concept was formalised to connect the theory of the organism with thermodynamics and evolutionary theory, and was later extended by information theory and systems theory.",
+      "wikipedia": {
+        "title": "Open system (systems theory)",
+        "url": "https://en.wikipedia.org/wiki/Open_system_(systems_theory)",
+        "description": "Systems with external interactions",
+        "extract": "An open system (also known as a flow system) is a system that has external interactions. Such interactions can take the form of information, energy, or material transfers into or out of the system boundary, depending on the discipline which defines the concept. An open system is contrasted with the concept of an isolated system which exchanges neither energy, matter, nor information with its environment. A viable open system exchanges energy, matter, and/or information with its surroundings through semi-permeable, regulated, or established boundaries that preserve identity while enabling adaptive flow.\nThe concept of an open system was formalized within a framework that enabled one to interrelate the theory of the organism, thermodynamics, and evolutionary theory. This concept was expanded upon with the advent of information theory and subsequently systems theory. Today the concept has its applications in the natural and social sciences.\nIn the natural sciences an open system is one whose border is permeable to both energy and mass. By contrast, a closed system is permeable to energy but not to matter.\nThe definition of an open system assumes that there are supplies of energy that cannot be depleted; in practice, this energy is supplied from some source in the surrounding environment, which can be treated as infinite for the purposes of study. One type of open system is the radiant energy system, which receives its energy from solar radiation – an energy source that can be regarded as inexhaustible for all practical purposes.",
+        "revisionId": 1373958783,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ludwig von Bertalanffy"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 37
+      }
+    },
+    "concept-pattern-formation": {
+      "conceptId": "concept-pattern-formation",
+      "summary": "Pattern formation studies the visible, statistically orderly outcomes of self-organisation and the common principles behind similar patterns in nature. In developmental biology it refers to how complex arrangements of cell fates are generated in space and time — part of morphogenesis, studied for example in the body patterning of fruit-fly embryos and the eyespots of butterflies.",
+      "wikipedia": {
+        "title": "Pattern formation",
+        "url": "https://en.wikipedia.org/wiki/Pattern_formation",
+        "description": "Study of how patterns form by self-organization in nature",
+        "extract": "The science of pattern formation deals with the visible, (statistically) orderly outcomes of self-organization and the common principles behind similar patterns in nature.\nIn developmental biology, pattern formation refers to the generation of complex organizations of cell fates in space and time. The role of genes in pattern formation is an aspect of morphogenesis, the creation of diverse anatomies from similar genes, now being explored in the science of evolutionary developmental biology or evo-devo. The mechanisms involved are well seen in the anterior-posterior patterning of embryos from the model organism Drosophila melanogaster (a fruit fly), one of the first organisms to have its morphogenesis studied, and in the eyespots of butterflies, whose development is a variant of the standard (fruit fly) mechanism.",
+        "revisionId": 1385828365,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Alan Turing"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 16
+      }
+    },
+    "concept-scale-invariance": {
+      "conceptId": "concept-scale-invariance",
+      "summary": "Scale invariance is a feature of objects or laws that do not change when scales of length, energy or other variables are multiplied by a common factor, and so represent a universality. The transformation involved is called a dilatation, and it can form part of a larger conformal symmetry.",
+      "wikipedia": {
+        "title": "Scale invariance",
+        "url": "https://en.wikipedia.org/wiki/Scale_invariance",
+        "description": "Features that do not change if length or energy scales are multiplied by a common factor",
+        "extract": "In physics, mathematics and statistics, scale invariance is a feature of objects or laws that do not change if scales of length, energy, or other variables, are multiplied by a common factor, and thus represent a universality.\nThe technical term for this transformation is a dilatation (also known as dilation). Dilatations can form part of a larger conformal symmetry.",
+        "revisionId": 1381874314,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 44
+      }
+    },
+    "concept-self-organization": {
+      "conceptId": "concept-self-organization",
+      "summary": "Self-organisation is a process in which overall order arises from local interactions between the parts of an initially disordered system, without control by an external agent. It is often triggered by random fluctuations amplified by positive feedback, and the resulting organisation is decentralised, distributed over all components, and typically robust to perturbation. Examples include crystallisation, thermal convection, chemical oscillations, animal swarming and neural circuits.",
+      "wikipedia": {
+        "title": "Self-organization",
+        "url": "https://en.wikipedia.org/wiki/Self-organization",
+        "description": "Process of forming order by local interactions",
+        "extract": "Self-organization, also called spontaneous order in the social sciences, is a process where some form of overall order arises from local interactions between parts of an initially disordered system. The process can be spontaneous when sufficient energy is available, not needing control by any external agent. It is often triggered by seemingly random fluctuations, amplified by positive feedback. The resulting organization is wholly decentralized, distributed over all the components of the system. As such, the organization is typically robust and able to survive or self-repair substantial perturbation. Chaos theory discusses self-organization in terms of islands of predictability in a sea of chaotic unpredictability.\nSelf-organization is a phenomenon that occurs across various fields, including physics, chemistry, biology, collective behavior, ecology, communication networks, robotics, artificial intelligence, linguistics, social science, urbanism, philosophy, and engineering. Examples of self-organization include crystallization, thermal convection of fluids, chemical oscillation, animal swarming, neural circuits, and black markets.",
+        "revisionId": 1370244345,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "W. Ross Ashby",
+        "Heinz von Foerster",
+        "Ilya Prigogine",
+        "Hermann Haken"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 14
+      }
+    },
+    "concept-self-similarity": {
+      "conceptId": "concept-self-similarity",
+      "summary": "A self-similar object is exactly or approximately similar to a part of itself: the whole has the same shape as one or more of its parts. Many real objects, such as coastlines, are statistically self-similar, showing the same statistical properties at many scales. Self-similarity is a typical property of fractals; the terminology was introduced by Benoit Mandelbrot.",
+      "wikipedia": {
+        "title": "Self-similarity",
+        "url": "https://en.wikipedia.org/wiki/Self-similarity",
+        "description": "Whole of an object being mathematically similar to part of itself",
+        "extract": "In mathematics, a self-similar object is exactly or approximately similar to a part of itself (i.e., the whole has the same shape as one or more of the parts). Many objects in the real world, such as coastlines, are statistically self-similar: parts of them show the same statistical properties at many scales. Self-similarity is a typical property of fractals. Scale invariance is an exact form of self-similarity where at any magnification there is a smaller piece of the object that is similar to the whole. For instance, a side of the Koch snowflake is both symmetrical and scale-invariant; it can be continually magnified 3x without changing shape.\nPeitgen et al. explain the concept as such:\nSince mathematically, a fractal may show self-similarity under arbitrary magnification, it is impossible to recreate this physically. Peitgen et al. suggest studying self-similarity using approximations:\nThis vocabulary was introduced by Benoit Mandelbrot in 1964.",
+        "revisionId": 1376888850,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fractal",
+      "people": [
+        "Benoit Mandelbrot"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 43
+      }
+    },
+    "concept-spontaneous-order": {
+      "conceptId": "concept-spontaneous-order",
+      "summary": "In economics and the social sciences, spontaneous order is the emergence of large-scale patterns of social coordination from the actions of many individuals, none of whom intends or designs the overall result. Friedrich Hayek is its best-known modern exponent, drawing on Adam Ferguson's description of such order as \"the result of human action but not of human design\". Language, money, markets, common law and the Internet are standard examples.",
+      "wikipedia": {
+        "title": "Spontaneous order",
+        "url": "https://en.wikipedia.org/wiki/Spontaneous_order",
+        "description": "Theory of economy and sociology",
+        "extract": "In economics and the social sciences, spontaneous order is the emergence of large-scale patterns of social coordination from the actions of many individuals, none of whom intends or designs the overall results. The Austrian economist Friedrich Hayek is the best known modern exponent of the idea, borrowing from the Scottish Enlightenment philosopher Adam Ferguson, he characterizes spontaneous order as \"the result of human action but not of human design\". Common examples of spontaneous order include language, morality, common law system, money, markets, evolution of life on Earth, crystal structure, the Internet, Wikipedia, and free market economy.",
+        "revisionId": 1391334097,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Spontaneous_Order",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Spontaneous_order"
+      },
+      "diagram": "self-organization",
+      "people": [
+        "Michael Polanyi",
+        "Friedrich Hayek",
+        "Adam Ferguson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 15
+      }
+    },
+    "concept-statistical-complexity": {
+      "conceptId": "concept-statistical-complexity",
+      "summary": "Statistical complexity is a measure of complexity first proposed by the physicist Peter Grassberger under the name forecasting complexity, and later renamed statistical complexity by James P. Crutchfield and Karl Young.",
+      "wikipedia": {
+        "title": "Forecasting complexity",
+        "url": "https://en.wikipedia.org/wiki/Forecasting_complexity",
+        "description": null,
+        "extract": "Forecasting complexity is a measure of complexity put forward (under the original name of) by the physicist Peter Grassberger.\nIt was later renamed \"statistical complexity\" by James P. Crutchfield and Karl Young.",
+        "revisionId": 1068738892,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Statistical_Complexity",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Forecasting_complexity"
+      },
+      "diagram": "complexity-measure",
+      "people": [
+        "Peter Grassberger",
+        "James Crutchfield"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 8
+      }
+    },
+    "concept-strong-emergence": {
+      "conceptId": "concept-strong-emergence",
+      "summary": "Strong emergence is the stronger reading of emergence, in which a whole has properties or behaviours that its components do not have on their own and that are not merely the product of those components' interactions. The cited article introduces emergence in general: properties that appear only when components interact in a wider whole, a notion central to theories of integrative levels and of complex systems.",
+      "wikipedia": {
+        "title": "Emergence",
+        "url": "https://en.wikipedia.org/wiki/Emergence",
+        "description": "Unpredictable phenomenon in complex systems",
+        "extract": "In philosophy, systems theory, science, and art, emergence occurs when a complex entity has properties or behaviors that its components do not have on their own, and emerge only when they interact in a wider whole.\nEmergence plays a central role in theories of integrative levels and of complex systems. For instance, the phenomenon of life as studied in biology is arguably an emergent property of chemistry and physics.",
+        "revisionId": 1391741742,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Strong_Emergence",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+      },
+      "diagram": "emergence",
+      "people": [
+        "C. D. Broad",
+        "David Chalmers"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 11
+      }
+    },
+    "concept-symmetry-breaking": {
+      "conceptId": "concept-symmetry-breaking",
+      "summary": "In physics, symmetry breaking is a phenomenon in which a disordered but symmetric state collapses into an ordered but less symmetric one, often as a system moves to a lower energy state; which of the possible outcomes occurs can appear arbitrary. It is fundamental to modern physics, including the electroweak part of the Standard Model, and is divided into explicit and spontaneous symmetry breaking.",
+      "wikipedia": {
+        "title": "Symmetry breaking",
+        "url": "https://en.wikipedia.org/wiki/Symmetry_breaking",
+        "description": "Physical process transitioning a system from a symmetric state to a more ordered state",
+        "extract": "In physics, symmetry breaking is a phenomenon where a disordered but symmetric state collapses into an ordered, but less symmetric state. This collapse is often one of many possible bifurcations that a particle can take as it approaches a lower energy state. Due to the many possibilities, an observer may assume the result of the collapse to be arbitrary. This phenomenon is fundamental to quantum field theory (QFT), and further, contemporary understandings of physics. Specifically, it plays a central role in the Glashow–Weinberg–Salam model which forms part of the Standard Model modelling the electroweak sector.\nIn an infinite system (Minkowski spacetime) symmetry breaking occurs, however in a finite system (that is, any real super-condensed system), the system is less predictable, but in many cases quantum tunneling occurs. Symmetry breaking and tunneling relate through the collapse of a particle into non-symmetric state as it seeks a lower energy.\nSymmetry breaking can be distinguished into two types, explicit and spontaneous. They are characterized by whether the equations of motion fail to be invariant, or the ground state fails to be invariant.",
+        "revisionId": 1387461013,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [
+        "Philip W. Anderson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 42
+      }
+    },
+    "concept-synergetics": {
+      "conceptId": "concept-synergetics",
+      "summary": "Synergetics is an interdisciplinary science that explains how patterns and structures form and self-organise in open systems far from thermodynamic equilibrium. It was founded by Hermann Haken at the end of the 1960s, inspired by his interpretation of the laser as self-organisation of a non-equilibrium system. Self-organisation requires a macroscopic system of many nonlinearly interacting subsystems and depends on external control parameters such as energy flows.",
+      "wikipedia": {
+        "title": "Synergetics (Haken)",
+        "url": "https://en.wikipedia.org/wiki/Synergetics_(Haken)",
+        "description": "Interdisciplinary science",
+        "extract": "Synergetics is an interdisciplinary science explaining the formation and self-organization of patterns and structures in open systems far from thermodynamic equilibrium. It was founded by Hermann Haken, inspired by the laser theory. Haken's interpretation of the laser principles as self-organization of non-equilibrium systems paved the way at the end of the 1960s to the development of synergetics. One of his books is Erfolgsgeheimnisse der Natur, translated into English as The Science of Structure: Synergetics.\nSelf-organization requires a 'macroscopic' system consisting of many nonlinearly interacting subsystems. Self-organization takes place depending on the external control parameters (environment, energy fluxes).",
+        "revisionId": 1390609770,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [
+        "Hermann Haken"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 33
+      }
+    },
+    "concept-systems-dynamics": {
+      "conceptId": "concept-systems-dynamics",
+      "summary": "System dynamics is an approach to understanding the nonlinear behaviour of complex systems over time. Models are built from stocks, flows, internal feedback loops, table functions and time delays, and are simulated to see how the structure of a system produces its behaviour.",
+      "wikipedia": {
+        "title": "System dynamics",
+        "url": "https://en.wikipedia.org/wiki/System_dynamics",
+        "description": "Study of non-linear complex systems",
+        "extract": "System dynamics (SD) is an approach to understanding the nonlinear behaviour of complex systems over time using stocks, flows, internal feedback loops, table functions and time delays.",
+        "revisionId": 1389579107,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Jay Forrester"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 32
+      }
+    },
+    "concept-systems-theory": {
+      "conceptId": "concept-systems-theory",
+      "summary": "Systems theory is the transdisciplinary study of systems: cohesive groups of interrelated, interdependent natural or artificial components. A system has boundaries, is shaped by its context, structure and function, and is expressed through its relations with other systems; it is \"more than the sum of its parts\" when it shows synergy or emergent behaviour. Changing one part can affect the others and the whole, and systems theory aims to model a system's dynamics, constraints and relations and to find principles that apply at every level of nesting.",
+      "wikipedia": {
+        "title": "Systems theory",
+        "url": "https://en.wikipedia.org/wiki/Systems_theory",
+        "description": "Interdisciplinary study of systems",
+        "extract": "Systems theory is the transdisciplinary study of systems, i.e., cohesive groups of interrelated, interdependent components that can be natural or artificial. Every system has causal boundaries, is influenced by its context, defined by its structure, function and role, and expressed through its relations with other systems. A system is \"more than the sum of its parts\" when it expresses synergy or emergent behavior.\nChanging one component of a system may affect other components or the whole system. It may be possible to predict these changes in patterns of behavior. For systems that learn and adapt, the growth and the degree of adaptation depend upon how well the system is engaged with its environment and other contexts influencing its organization. Some systems support other systems, maintaining the other system to prevent failure. The goals of systems theory are to model a system's dynamics, constraints, conditions, and relations; and to elucidate principles (such as purpose, measure, methods, tools) that can be discerned and applied to other systems at every level of nesting, and in a wide range of fields for achieving optimized equifinality.\nGeneral systems theory is about developing broadly applicable concepts and principles, as opposed to concepts and principles specific to one domain of knowledge. It distinguishes dynamic or active systems from static or passive systems. Active systems are activity structures or components that interact in behaviours and processes or interrelate through formal contextual boundary conditions (attractors). Passive systems are structures and components that are being processed. For example, a computer program is passive when it is a file stored on the hard drive and active when it runs in memory. The field is related to systems thinking, machine logic, and systems engineering.",
+        "revisionId": 1391536122,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "black-box",
+      "people": [
+        "Alexander Bogdanov",
+        "Ludwig von Bertalanffy"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 28
+      }
+    },
+    "concept-tektology": {
+      "conceptId": "concept-tektology",
+      "summary": "Tektology was Alexander Bogdanov's name for a proposed universal science that would unify the social, biological and physical sciences by treating them all as systems of relationships and seeking the organisational principles underlying every system. It is now regarded as a precursor of systems theory and of related ideas in synergetics. The word had earlier been introduced by Ernst Haeckel for a different purpose.",
+      "wikipedia": {
+        "title": "Tektology",
+        "url": "https://en.wikipedia.org/wiki/Tektology",
+        "description": "Precursor of systems theory",
+        "extract": "Tektology (sometimes transliterated as tectology) is a term used by Alexander Bogdanov to describe a new universal science that consisted of unifying all social, biological and physical sciences by considering them as systems of relationships and by seeking the organizational principles that underlie all systems. Tektology is now regarded as a precursor of systems theory and related aspects of synergetics. The word \"tectology\" was introduced by Ernst Haeckel, but Bogdanov used it for a different purpose.",
+        "revisionId": 1358642472,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alexander Bogdanov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 34
+      }
+    },
+    "concept-teleonomy": {
+      "conceptId": "concept-teleonomy",
+      "summary": "Teleonomy is the apparent purposefulness and goal-directedness of structures and functions in living organisms when it is brought about by natural processes such as natural selection. It is thought to derive from evolutionary history, adaptation for reproductive success or the operation of a program, and is related to the programmatic or computational aspects of purpose. The word combines the Greek for \"end\" or \"goal\" and \"law\".",
+      "wikipedia": {
+        "title": "Teleonomy",
+        "url": "https://en.wikipedia.org/wiki/Teleonomy",
+        "description": "Apparent purposefulness brought about by natural processes",
+        "extract": "Teleonomy is the quality of exhibiting purposefulness and of goal-directedness of structures and functions in living organisms brought about and causing natural processes like natural selection. The term derives from two Greek words, τέλος, from τελε-, (\"end\", \"goal\", \"purpose\") and νόμος nomos (\"law\"). Teleonomy is thought to derive from evolutionary history, adaptation for reproductive success, and/or the operation of a program. Teleonomy is related to programmatic or computational aspects of purpose.",
+        "revisionId": 1389288631,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Colin Pittendrigh"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 41
+      }
+    },
+    "concept-viable-systems-theory": {
+      "conceptId": "concept-viable-systems-theory",
+      "summary": "The viable system model is a model of the organisational structure of any autonomous system capable of producing itself; at the biological level it corresponds to autopoiesis. A viable system is organised to survive in a changing environment, and adaptability is one of its prime features. The model gives an abstract cybernetic (regulation-theory) description claimed to apply to any organisation that is viable and capable of autonomy.",
+      "wikipedia": {
+        "title": "Viable system model",
+        "url": "https://en.wikipedia.org/wiki/Viable_system_model",
+        "description": "Theoretical framework of management cybernetics",
+        "extract": "The viable system model (VSM) is a model of the organizational structure of any autonomous system capable of producing itself. It is an implementation of viable system theory. At the biological level, this model is correspondent to autopoiesis.\nA viable system is any system organised in such a way as to meet the demands of surviving in the changing environment. One of the prime features of systems that survive is that they are adaptable. The VSM expresses a model for a viable system, which is an abstracted cybernetic (regulation theory) description that is claimed to be applicable to any organisation that is a viable system and capable of autonomy.",
+        "revisionId": 1369223474,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Viable_Systems_Theory",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Viable_system_model"
+      },
+      "diagram": "regulation",
+      "people": [
+        "Stafford Beer"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 31
+      }
+    },
+    "concept-weak-emergence": {
+      "conceptId": "concept-weak-emergence",
+      "summary": "Weak emergence is the form of emergence in which a whole has properties its parts lack on their own, yet those properties arise from the interactions of the parts. In the terms of the cited article, emergence occurs when a complex entity shows properties or behaviours that appear only when its components interact in a wider whole; weak emergence is the reading on which such properties, though often surprising, are produced by those interactions.",
+      "wikipedia": {
+        "title": "Emergence",
+        "url": "https://en.wikipedia.org/wiki/Emergence",
+        "description": "Unpredictable phenomenon in complex systems",
+        "extract": "In philosophy, systems theory, science, and art, emergence occurs when a complex entity has properties or behaviors that its components do not have on their own, and emerge only when they interact in a wider whole.\nEmergence plays a central role in theories of integrative levels and of complex systems. For instance, the phenomenon of life as studied in biology is arguably an emergent property of chemistry and physics.",
+        "revisionId": 1391741742,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Weak_Emergence",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+      },
+      "diagram": "emergence",
+      "people": [
+        "Mark Bedau"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 10
+      }
+    }
+  },
+  "people": {
+    "Adam Ferguson": {
+      "name": "Adam Ferguson",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Adam Ferguson",
+        "url": "https://en.wikipedia.org/wiki/Adam_Ferguson",
+        "description": "Scottish philosopher and historian (1723–1816)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 29
+      }
+    },
+    "Alan Turing": {
+      "name": "Alan Turing",
+      "researcherId": "person-alan-turing",
+      "wikipedia": {
+        "title": "Alan Turing",
+        "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+        "description": "English computer scientist (1912–1954)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 30
+      }
+    },
+    "Alexander Bogdanov": {
+      "name": "Alexander Bogdanov",
+      "researcherId": "person-alexander-bogdanov",
+      "wikipedia": {
+        "title": "Alexander Bogdanov",
+        "url": "https://en.wikipedia.org/wiki/Alexander_Bogdanov",
+        "description": "Russian physician, philosopher, and revolutionary (1873–1928)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 42
+      }
+    },
+    "Alfred Russel Wallace": {
+      "name": "Alfred Russel Wallace",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Alfred Russel Wallace",
+        "url": "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace",
+        "description": "English naturalist (1823–1913)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 60
+      }
+    },
+    "Anatol Rapoport": {
+      "name": "Anatol Rapoport",
+      "researcherId": "person-anatol-rapoport",
+      "wikipedia": {
+        "title": "Anatol Rapoport",
+        "url": "https://en.wikipedia.org/wiki/Anatol_Rapoport",
+        "description": "Russian-born American mathematical psychologist (1911–2007)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 45
+      }
+    },
+    "Andrei Kolmogorov": {
+      "name": "Andrei Kolmogorov",
+      "researcherId": "person-andrei-kolmogorov",
+      "wikipedia": {
+        "title": "Andrey Kolmogorov",
+        "url": "https://en.wikipedia.org/wiki/Andrey_Kolmogorov",
+        "description": "Soviet mathematician (1903–1987)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 7
+      }
+    },
+    "Arthur Koestler": {
+      "name": "Arthur Koestler",
+      "researcherId": "person-arthur-koestler",
+      "wikipedia": {
+        "title": "Arthur Koestler",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Koestler",
+        "description": "Hungarian-British author and journalist (1905–1983)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 41
+      }
+    },
+    "Benoit Mandelbrot": {
+      "name": "Benoit Mandelbrot",
+      "researcherId": "person-benoit-mandelbrot",
+      "wikipedia": {
+        "title": "Benoit Mandelbrot",
+        "url": "https://en.wikipedia.org/wiki/Benoit_Mandelbrot",
+        "description": "French-American mathematician (1924–2010)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 58
+      }
+    },
+    "C. D. Broad": {
+      "name": "C. D. Broad",
+      "researcherId": "person-c-d-broad",
+      "wikipedia": {
+        "title": "C. D. Broad",
+        "url": "https://en.wikipedia.org/wiki/C._D._Broad",
+        "description": "English philosopher (1887–1971)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 18
+      }
+    },
+    "Charles Darwin": {
+      "name": "Charles Darwin",
+      "researcherId": "person-charles-darwin",
+      "wikipedia": {
+        "title": "Charles Darwin",
+        "url": "https://en.wikipedia.org/wiki/Charles_Darwin",
+        "description": "English naturalist and biologist (1809–1882)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 35
+      }
+    },
+    "Charles H. Bennett": {
+      "name": "Charles H. Bennett",
+      "researcherId": "person-charles-h-bennett",
+      "wikipedia": {
+        "title": "Charles H. Bennett (physicist)",
+        "url": "https://en.wikipedia.org/wiki/Charles_H._Bennett_(physicist)",
+        "description": "American physicist, information theorist, and IBM Research fellow"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 15
+      }
+    },
+    "Colin Pittendrigh": {
+      "name": "Colin Pittendrigh",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Colin Pittendrigh",
+        "url": "https://en.wikipedia.org/wiki/Colin_Pittendrigh",
+        "description": "English biologist (1918–1996)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 57
+      }
+    },
+    "David Chalmers": {
+      "name": "David Chalmers",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "David Chalmers",
+        "url": "https://en.wikipedia.org/wiki/David_Chalmers",
+        "description": "Australian philosopher and cognitive scientist (born 1966)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 20
+      }
+    },
+    "Donald T. Campbell": {
+      "name": "Donald T. Campbell",
+      "researcherId": "person-donald-t-campbell",
+      "wikipedia": {
+        "title": "Donald T. Campbell",
+        "url": "https://en.wikipedia.org/wiki/Donald_T._Campbell",
+        "description": "American social scientist (1916–1996)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 21
+      }
+    },
+    "Friedrich Hayek": {
+      "name": "Friedrich Hayek",
+      "researcherId": "person-friedrich-hayek",
+      "wikipedia": {
+        "title": "Friedrich Hayek",
+        "url": "https://en.wikipedia.org/wiki/Friedrich_Hayek",
+        "description": "Austrian economist and philosopher (1899–1992)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 28
+      }
+    },
+    "George Henry Lewes": {
+      "name": "George Henry Lewes",
+      "researcherId": "person-george-henry-lewes",
+      "wikipedia": {
+        "title": "George Henry Lewes",
+        "url": "https://en.wikipedia.org/wiki/George_Henry_Lewes",
+        "description": "British philosopher (1817–1878)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 17
+      }
+    },
+    "Gerald Edelman": {
+      "name": "Gerald Edelman",
+      "researcherId": "person-gerald-edelman",
+      "wikipedia": {
+        "title": "Gerald Edelman",
+        "url": "https://en.wikipedia.org/wiki/Gerald_Edelman",
+        "description": "American biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 56
+      }
+    },
+    "Gregory Bateson": {
+      "name": "Gregory Bateson",
+      "researcherId": "person-gregory-bateson",
+      "wikipedia": {
+        "title": "Gregory Bateson",
+        "url": "https://en.wikipedia.org/wiki/Gregory_Bateson",
+        "description": "British-American psychological anthropologist (1904–1980)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 49
+      }
+    },
+    "Gregory Chaitin": {
+      "name": "Gregory Chaitin",
+      "researcherId": "person-gregory-chaitin",
+      "wikipedia": {
+        "title": "Gregory Chaitin",
+        "url": "https://en.wikipedia.org/wiki/Gregory_Chaitin",
+        "description": "Argentine-American mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 8
+      }
+    },
+    "Hans Driesch": {
+      "name": "Hans Driesch",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Hans Driesch",
+        "url": "https://en.wikipedia.org/wiki/Hans_Driesch",
+        "description": "German biologist and philosopher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 54
+      }
+    },
+    "Heinz von Foerster": {
+      "name": "Heinz von Foerster",
+      "researcherId": "person-heinz-von-foerster",
+      "wikipedia": {
+        "title": "Heinz von Foerster",
+        "url": "https://en.wikipedia.org/wiki/Heinz_von_Foerster",
+        "description": "Austrian-American scientist and cybernetician (1911–2002)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 24
+      }
+    },
+    "Herbert Simon": {
+      "name": "Herbert Simon",
+      "researcherId": "person-herbert-simon",
+      "wikipedia": {
+        "title": "Herbert A. Simon",
+        "url": "https://en.wikipedia.org/wiki/Herbert_A._Simon",
+        "description": "American academic and Nobel Laureate (1916–2001)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 3
+      }
+    },
+    "Hermann Haken": {
+      "name": "Hermann Haken",
+      "researcherId": "person-hermann-haken",
+      "wikipedia": {
+        "title": "Hermann Haken",
+        "url": "https://en.wikipedia.org/wiki/Hermann_Haken",
+        "description": "German physicist (1927–2024)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 26
+      }
+    },
+    "Howard Pattee": {
+      "name": "Howard Pattee",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Howard H. Pattee",
+        "url": "https://en.wikipedia.org/wiki/Howard_H._Pattee",
+        "description": "American biologist (1926–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 40
+      }
+    },
+    "Ilya Prigogine": {
+      "name": "Ilya Prigogine",
+      "researcherId": "person-ilya-prigogine",
+      "wikipedia": {
+        "title": "Ilya Prigogine",
+        "url": "https://en.wikipedia.org/wiki/Ilya_Prigogine",
+        "description": "Belgian physical chemist (1917–2003)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 25
+      }
+    },
+    "James Crutchfield": {
+      "name": "James Crutchfield",
+      "researcherId": "person-james-crutchfield",
+      "wikipedia": {
+        "title": "James P. Crutchfield",
+        "url": "https://en.wikipedia.org/wiki/James_P._Crutchfield",
+        "description": "American physicist and mathematician (born 1955)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 16
+      }
+    },
+    "James Grier Miller": {
+      "name": "James Grier Miller",
+      "researcherId": "person-james-grier-miller",
+      "wikipedia": {
+        "title": "James Grier Miller",
+        "url": "https://en.wikipedia.org/wiki/James_Grier_Miller",
+        "description": "American biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 55
+      }
+    },
+    "Jan Smuts": {
+      "name": "Jan Smuts",
+      "researcherId": "person-jan-smuts",
+      "wikipedia": {
+        "title": "Jan Smuts",
+        "url": "https://en.wikipedia.org/wiki/Jan_Smuts",
+        "description": "South African statesman and military officer (1870–1950)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 53
+      }
+    },
+    "Jay Forrester": {
+      "name": "Jay Forrester",
+      "researcherId": "person-jay-forrester",
+      "wikipedia": {
+        "title": "Jay Wright Forrester",
+        "url": "https://en.wikipedia.org/wiki/Jay_Wright_Forrester",
+        "description": "American operations researcher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 52
+      }
+    },
+    "John Holland": {
+      "name": "John Holland",
+      "researcherId": "person-john-holland",
+      "wikipedia": {
+        "title": "John Henry Holland",
+        "url": "https://en.wikipedia.org/wiki/John_Henry_Holland",
+        "description": "American researcher in genetic algorithms (1929–2015)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 36
+      }
+    },
+    "Juris Hartmanis": {
+      "name": "Juris Hartmanis",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Juris Hartmanis",
+        "url": "https://en.wikipedia.org/wiki/Juris_Hartmanis",
+        "description": "American computer scientist (1928–2022)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 9
+      }
+    },
+    "Kenneth Boulding": {
+      "name": "Kenneth Boulding",
+      "researcherId": "person-kenneth-boulding",
+      "wikipedia": {
+        "title": "Kenneth E. Boulding",
+        "url": "https://en.wikipedia.org/wiki/Kenneth_E._Boulding",
+        "description": "British-American economist (1910–1993)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 44
+      }
+    },
+    "Leonid Levin": {
+      "name": "Leonid Levin",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Leonid Levin",
+        "url": "https://en.wikipedia.org/wiki/Leonid_Levin",
+        "description": "Soviet-American mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 13
+      }
+    },
+    "Ludwig von Bertalanffy": {
+      "name": "Ludwig von Bertalanffy",
+      "researcherId": "person-ludwig-von-bertalanffy",
+      "wikipedia": {
+        "title": "Ludwig von Bertalanffy",
+        "url": "https://en.wikipedia.org/wiki/Ludwig_von_Bertalanffy",
+        "description": "Austrian biologist and systems theorist (1901–1972)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 43
+      }
+    },
+    "Manfred Eigen": {
+      "name": "Manfred Eigen",
+      "researcherId": "person-manfred-eigen",
+      "wikipedia": {
+        "title": "Manfred Eigen",
+        "url": "https://en.wikipedia.org/wiki/Manfred_Eigen",
+        "description": "German biophysical chemist (1927–2019)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 33
+      }
+    },
+    "Margaret Mead": {
+      "name": "Margaret Mead",
+      "researcherId": "person-margaret-mead",
+      "wikipedia": {
+        "title": "Margaret Mead",
+        "url": "https://en.wikipedia.org/wiki/Margaret_Mead",
+        "description": "American cultural anthropologist (1901–1978)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 50
+      }
+    },
+    "Mark Bedau": {
+      "name": "Mark Bedau",
+      "researcherId": "person-mark-bedau",
+      "wikipedia": {
+        "title": "Mark Bedau",
+        "url": "https://en.wikipedia.org/wiki/Mark_Bedau",
+        "description": "American philosopher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 19
+      }
+    },
+    "Michael Polanyi": {
+      "name": "Michael Polanyi",
+      "researcherId": "person-michael-polanyi",
+      "wikipedia": {
+        "title": "Michael Polanyi",
+        "url": "https://en.wikipedia.org/wiki/Michael_Polanyi",
+        "description": "Hungarian-British polymath (1891–1976)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 27
+      }
+    },
+    "Murray Gell-Mann": {
+      "name": "Murray Gell-Mann",
+      "researcherId": "person-murray-gell-mann",
+      "wikipedia": {
+        "title": "Murray Gell-Mann",
+        "url": "https://en.wikipedia.org/wiki/Murray_Gell-Mann",
+        "description": "American theoretical physicist (1929–2019)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 14
+      }
+    },
+    "Norbert Wiener": {
+      "name": "Norbert Wiener",
+      "researcherId": "person-norbert-wiener",
+      "wikipedia": {
+        "title": "Norbert Wiener",
+        "url": "https://en.wikipedia.org/wiki/Norbert_Wiener",
+        "description": "American mathematician and philosopher (1894–1964)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 47
+      }
+    },
+    "Paul Ehrlich": {
+      "name": "Paul Ehrlich",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Paul R. Ehrlich",
+        "url": "https://en.wikipedia.org/wiki/Paul_R._Ehrlich",
+        "description": "American biologist (1932–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 38
+      }
+    },
+    "Peter Grassberger": {
+      "name": "Peter Grassberger",
+      "researcherId": "person-peter-grassberger",
+      "wikipedia": {
+        "title": "Peter Grassberger",
+        "url": "https://en.wikipedia.org/wiki/Peter_Grassberger",
+        "description": "Austrian physicist (born 1940)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 59
+      }
+    },
+    "Peter Raven": {
+      "name": "Peter Raven",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Peter H. Raven",
+        "url": "https://en.wikipedia.org/wiki/Peter_H._Raven",
+        "description": "American botanist (1936–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 39
+      }
+    },
+    "Peter Schuster": {
+      "name": "Peter Schuster",
+      "researcherId": "person-peter-schuster",
+      "wikipedia": {
+        "title": "Peter Schuster (theoretical chemist)",
+        "url": "https://en.wikipedia.org/wiki/Peter_Schuster_(theoretical_chemist)",
+        "description": "Austrian theoretical chemist (1941–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 34
+      }
+    },
+    "Philip W. Anderson": {
+      "name": "Philip W. Anderson",
+      "researcherId": "person-philip-w-anderson",
+      "wikipedia": {
+        "title": "Philip W. Anderson",
+        "url": "https://en.wikipedia.org/wiki/Philip_W._Anderson",
+        "description": "American theoretical physicist (1923–2020)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 4
+      }
+    },
+    "Ralph Gerard": {
+      "name": "Ralph Gerard",
+      "researcherId": "person-ralph-gerard",
+      "wikipedia": {
+        "title": "Ralph W. Gerard",
+        "url": "https://en.wikipedia.org/wiki/Ralph_W._Gerard",
+        "description": "American neuroscientist (1900–1974)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 46
+      }
+    },
+    "Ray Solomonoff": {
+      "name": "Ray Solomonoff",
+      "researcherId": "person-ray-solomonoff",
+      "wikipedia": {
+        "title": "Ray Solomonoff",
+        "url": "https://en.wikipedia.org/wiki/Ray_Solomonoff",
+        "description": "American inventor of algorithmic probability and  artificial intelligence researcher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 6
+      }
+    },
+    "Richard Karp": {
+      "name": "Richard Karp",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Richard M. Karp",
+        "url": "https://en.wikipedia.org/wiki/Richard_M._Karp",
+        "description": "American mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 12
+      }
+    },
+    "Richard Stearns": {
+      "name": "Richard Stearns",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Richard E. Stearns",
+        "url": "https://en.wikipedia.org/wiki/Richard_E._Stearns",
+        "description": "American computer scientist (1936–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 10
+      }
+    },
+    "Roger Sperry": {
+      "name": "Roger Sperry",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Roger Wolcott Sperry",
+        "url": "https://en.wikipedia.org/wiki/Roger_Wolcott_Sperry",
+        "description": "American neuropsychologist, neurobiologist and Nobel laureate"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 22
+      }
+    },
+    "Seth Lloyd": {
+      "name": "Seth Lloyd",
+      "researcherId": "person-seth-lloyd",
+      "wikipedia": {
+        "title": "Seth Lloyd",
+        "url": "https://en.wikipedia.org/wiki/Seth_Lloyd",
+        "description": "American quantum information scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 5
+      }
+    },
+    "Sewall Wright": {
+      "name": "Sewall Wright",
+      "researcherId": "person-sewall-wright",
+      "wikipedia": {
+        "title": "Sewall Wright",
+        "url": "https://en.wikipedia.org/wiki/Sewall_Wright",
+        "description": "American geneticist (1889–1988)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 37
+      }
+    },
+    "Stafford Beer": {
+      "name": "Stafford Beer",
+      "researcherId": "person-stafford-beer",
+      "wikipedia": {
+        "title": "Stafford Beer",
+        "url": "https://en.wikipedia.org/wiki/Stafford_Beer",
+        "description": "British cyberneticist (1926–2002)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 51
+      }
+    },
+    "Stephen Cook": {
+      "name": "Stephen Cook",
+      "researcherId": "person-stephen-cook",
+      "wikipedia": {
+        "title": "Stephen Cook",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Cook",
+        "description": "American-Canadian computer scientist, contributor to complexity theory"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 11
+      }
+    },
+    "Stuart Kauffman": {
+      "name": "Stuart Kauffman",
+      "researcherId": "person-stuart-kauffman",
+      "wikipedia": {
+        "title": "Stuart Kauffman",
+        "url": "https://en.wikipedia.org/wiki/Stuart_Kauffman",
+        "description": "American medical doctor & academic"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 32
+      }
+    },
+    "Thomas Malone": {
+      "name": "Thomas Malone",
+      "researcherId": "person-thomas-malone",
+      "wikipedia": {
+        "title": "Thomas W. Malone",
+        "url": "https://en.wikipedia.org/wiki/Thomas_W._Malone",
+        "description": "American business theorist (born 1952)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 31
+      }
+    },
+    "W. Ross Ashby": {
+      "name": "W. Ross Ashby",
+      "researcherId": "person-w-ross-ashby",
+      "wikipedia": {
+        "title": "W. Ross Ashby",
+        "url": "https://en.wikipedia.org/wiki/W._Ross_Ashby",
+        "description": "English psychiatrist (1903–1972)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 23
+      }
+    },
+    "Warren McCulloch": {
+      "name": "Warren McCulloch",
+      "researcherId": "person-warren-mcculloch",
+      "wikipedia": {
+        "title": "Warren Sturgis McCulloch",
+        "url": "https://en.wikipedia.org/wiki/Warren_Sturgis_McCulloch",
+        "description": "American neurophysiologist and cybernetician (1898–1969)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 48
+      }
+    },
+    "Warren Weaver": {
+      "name": "Warren Weaver",
+      "researcherId": "person-warren-weaver",
+      "wikipedia": {
+        "title": "Warren Weaver",
+        "url": "https://en.wikipedia.org/wiki/Warren_Weaver",
+        "description": "American mathematician (1894–1978)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 2
+      }
+    },
+    "William T. Powers": {
+      "name": "William T. Powers",
+      "researcherId": "person-william-t-powers",
+      "wikipedia": {
+        "title": "William T. Powers",
+        "url": "https://en.wikipedia.org/wiki/William_T._Powers",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 61
+      }
+    }
+  }
+}

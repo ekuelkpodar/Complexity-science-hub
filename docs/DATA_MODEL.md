@@ -77,10 +77,18 @@ A name that occurs in several Sheet1 rows (14 names, 29 rows) becomes one concep
 
 Not done on purpose: fuzzy name matching, splitting multi-person cells ("Paul Erdős & Alfréd Rényi"), matching hyphen or initial variants ("Tien Yien Li" vs "Tien-Yien Li", "Charles Bennett" vs "Charles H. Bennett"). Near matches are listed in the report and on the pages.
 
+### Concept content (`content.json`)
+
+Built by `scripts/build_content.py` from `data/supplement/concept_content.csv`, `person_links.csv` and `wikipedia_cache.json`; never changes `concepts.json`.
+
+`concepts[conceptId]`: `summary` (editorial, unverified), `wikipedia { title, url, description, extract, revisionId, fetched }`, `linkCorrection { originalUrl, originalStatus, originalResolvedTitle, correctedUrl } | null`, `diagram | null`, `people[]` (names), `originatorNote | null`, `provenance`.
+`people[name]`: `researcherId | null` (identical-name match only), `wikipedia { title, url, description } | null`, `provenance`.
+
 ## Reports (`data/reports/`)
 
 - `import_report.json` — counts, duplicate concept names, missing fields, unmatched originator and historical records, map rows without a matching concept, ambiguous researcher matches, exact-name merges, stale formula values, skipped rows.
 - `url_check.json` — per-URL Wikipedia status (optional).
+- `content_report.json` — concepts with content, link corrections, coverage per domain.
 - `validation_report.{json,md}` — independent recount, 28 integrity checks, invalid URLs, graph integrity violations.
 
 Current findings: 0 unmatched originator records, 0 graph violations, 1 missing field (Map Originators row 105 names no person), 2 ambiguous name pairs, 273 concept URLs with no article.
