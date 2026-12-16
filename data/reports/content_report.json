@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 471,
+  "conceptsWithContent": 483,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -339,6 +339,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Disaster"
     },
     {
+      "concept": "Disease Spread",
+      "originalUrl": "https://en.wikipedia.org/wiki/Disease_Spread",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases"
+    },
+    {
       "concept": "Downward Causation",
       "originalUrl": "https://en.wikipedia.org/wiki/Downward_Causation",
       "originalStatus": "missing",
@@ -386,6 +393,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Energy Markets",
+      "originalUrl": "https://en.wikipedia.org/wiki/Energy_Markets",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Energy_market"
     },
     {
       "concept": "Energy Systems",
@@ -456,6 +470,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Gene_regulatory_network"
+    },
+    {
+      "concept": "Global Trade Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Global_Trade_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/International_trade"
     },
     {
       "concept": "Governance Systems",
@@ -626,6 +647,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Lyapunov_exponent"
     },
     {
+      "concept": "Market Stability",
+      "originalUrl": "https://en.wikipedia.org/wiki/Market_Stability",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Financial_stability"
+    },
+    {
       "concept": "Meme Dynamics",
       "originalUrl": "https://en.wikipedia.org/wiki/Meme_Dynamics",
       "originalStatus": "missing",
@@ -780,6 +808,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Population_dynamics"
     },
     {
+      "concept": "Power Grids",
+      "originalUrl": "https://en.wikipedia.org/wiki/Power_Grids",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Electrical_grid"
+    },
+    {
       "concept": "Power Structures",
       "originalUrl": "https://en.wikipedia.org/wiki/Power_Structures",
       "originalStatus": "missing",
@@ -820,6 +855,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Stochastic_process"
+    },
+    {
+      "concept": "Renewable Integration",
+      "originalUrl": "https://en.wikipedia.org/wiki/Renewable_Integration",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Variable_renewable_energy"
     },
     {
       "concept": "Resilience",
@@ -1053,7 +1095,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 487,
+  "peopleWithLinks": 489,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1161,7 +1203,7 @@
       "domain": "Complexity Applications",
       "order": 18,
       "concepts": 24,
-      "withContent": 1
+      "withContent": 13
     },
     {
       "domain": "Grand Unified Complexity Science",
