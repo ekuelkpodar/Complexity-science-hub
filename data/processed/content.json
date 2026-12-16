@@ -107,6 +107,31 @@
         "row": 4
       }
     },
+    "concept-algorithmic-information-theory": {
+      "conceptId": "concept-algorithmic-information-theory",
+      "summary": "Algorithmic information theory is a branch of theoretical computer science that studies the relationship between computation and the information content of computably generated objects such as strings. It shows that computational incompressibility mirrors, up to a constant depending on the programming language, the relations found in Shannon's information theory. Gregory Chaitin described it as the result of putting Shannon's information theory and Turing's computability theory together.",
+      "wikipedia": {
+        "title": "Algorithmic information theory",
+        "url": "https://en.wikipedia.org/wiki/Algorithmic_information_theory",
+        "description": "Subfield of information theory and computer science",
+        "extract": "Algorithmic information theory (AIT) is a branch of theoretical computer science that concerns itself with the relationship between computation and information of computably generated objects (as opposed to stochastically generated), such as strings or any other data structure. In other words, it is shown within algorithmic information theory that computational incompressibility \"mimics\" (except for a constant that only depends on the chosen universal programming language) the relations or inequalities found in information theory. According to Gregory Chaitin, it is \"the result of putting Shannon's information theory and Turing's computability theory into a cocktail shaker and shaking vigorously.\"\nBesides the formalization of a universal measure for irreducible information content of computably generated objects, some main achievements of AIT were to show that: in fact algorithmic complexity follows (in the self-delimited case) the same inequalities (except for a constant) that entropy does, as in classical information theory; randomness is incompressibility; and, within the realm of randomly generated software, the probability of occurrence of any data structure is of the order of the shortest program that generates it when running on a universal machine.\nAIT principally studies measures of irreducible information content of strings (or other data structures). Because most mathematical objects can be described in terms of strings, or as the limit of a sequence of strings, it can be used to study a wide variety of mathematical objects, including integers. One of the main motivations behind AIT is the very study of the information carried by mathematical objects as in the field of metamathematics, e.g., as shown by the incompleteness results mentioned below. Other main motivations came from surpassing the limitations of classical information theory for single and fixed objects, formalizing the concept of randomness, and finding a meaningful probabilistic inference without prior knowledge of the probability distribution (e.g., whether it is independent and identically distributed, Markovian, or even stationary). In this way, AIT is known to be basically founded upon three main mathematical concepts and the relations between them: algorithmic complexity, algorithmic randomness, and algorithmic probability.",
+        "revisionId": 1391354827,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ray Solomonoff",
+        "Andrei Kolmogorov",
+        "Gregory Chaitin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 143
+      }
+    },
     "concept-assortativity": {
       "conceptId": "concept-assortativity",
       "summary": "Assortativity, or assortative mixing, is a tendency of a network's nodes to attach to others that are similar to them, most often measured by degree. Social networks tend to be assortative, with well-connected nodes linking to other well-connected nodes, while technological and biological networks often show the opposite, disassortative pattern. Including this property makes network models closer to real networks.",
@@ -375,6 +400,52 @@
         "row": 115
       }
     },
+    "concept-chaitin-complexity": {
+      "conceptId": "concept-chaitin-complexity",
+      "summary": "Chaitin complexity is another name for program-size (Kolmogorov) complexity, studied independently by Gregory Chaitin: the length of the shortest computer program that outputs a given object. The cited article records the names Solomonoff–Kolmogorov–Chaitin complexity and program-size complexity for it, and the related result, Chaitin's incompleteness theorem, that no single program can compute it exactly for infinitely many texts.",
+      "wikipedia": {
+        "title": "Kolmogorov complexity",
+        "url": "https://en.wikipedia.org/wiki/Kolmogorov_complexity",
+        "description": "Measure of algorithmic complexity",
+        "extract": "In algorithmic information theory (a subfield of computer science and mathematics), the Kolmogorov complexity of an object, such as a piece of text, is the length of a shortest computer program (in a predetermined programming language) that produces the object as output. It is a measure of the computational resources needed to specify the object, and is also known as algorithmic complexity, Solomonoff–Kolmogorov–Chaitin complexity, program-size complexity, descriptive complexity, or algorithmic entropy. It is named after Andrey Kolmogorov, who first published on the subject in 1963 and is a generalization of classical information theory.\nThe notion of Kolmogorov complexity can be used to state and prove impossibility results akin to Cantor's diagonal argument, Gödel's incompleteness theorem, and Turing's halting problem. In particular, no program P computing a lower bound for each text's Kolmogorov complexity can return a value essentially larger than P's own length (see section § Chaitin's incompleteness theorem); hence no single program can compute the exact Kolmogorov complexity for infinitely many texts.",
+        "revisionId": 1383504791,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Gregory Chaitin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 145
+      }
+    },
+    "concept-channel-capacity": {
+      "conceptId": "concept-channel-capacity",
+      "summary": "Channel capacity is the theoretical maximum rate at which information can be reliably sent over a communication channel. By the noisy-channel coding theorem, it is the highest rate achievable with an arbitrarily small probability of error. Claude Shannon's information theory of 1948 defined the notion and gave a way to compute it.",
+      "wikipedia": {
+        "title": "Channel capacity",
+        "url": "https://en.wikipedia.org/wiki/Channel_capacity",
+        "description": "Information-theoretical limit on transmission rate in a communication channel",
+        "extract": "Channel capacity, in electrical engineering, computer science, and information theory, is the theoretical maximum rate at which information can be reliably transmitted over a communication channel.\nFollowing the terms of the noisy-channel coding theorem, the channel capacity of a given channel is the highest information rate (in units of information per unit time) that can be achieved with arbitrarily small error probability.\nInformation theory, developed by Claude E. Shannon in 1948, defines the notion of channel capacity and provides a mathematical model by which it may be computed. The key result states that the capacity of the channel, as defined above, is given by the maximum of the mutual information between the input and output of the channel, where the maximization is with respect to the input distribution.\nThe notion of channel capacity has been central to the development of modern wireline and wireless communication systems, with the advent of novel error correction coding mechanisms that have resulted in achieving performance very close to the limits promised by channel capacity.",
+        "revisionId": 1383999960,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "information-channel",
+      "people": [
+        "Claude Shannon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 157
+      }
+    },
     "concept-chaos-theory": {
       "conceptId": "concept-chaos-theory",
       "summary": "Chaos theory studies deterministic dynamical systems that are highly sensitive to initial conditions and were once thought to behave randomly. It holds that within apparent randomness lie underlying patterns, feedback loops, repetition, self-similarity, fractals and self-organisation. Its emblem is the butterfly effect: a small change in the state of a deterministic nonlinear system can lead to large differences later, as in the metaphor of a butterfly in Brazil setting off a tornado in Texas.",
@@ -477,6 +548,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 65
+      }
+    },
+    "concept-collective-information-processing": {
+      "conceptId": "concept-collective-information-processing",
+      "summary": "Collective information processing is how groups pool and transform information. Collective intelligence, the cited article, is the emergent ability of groups — of humans, animals, or humans and artificial agents — to solve problems, make decisions or generate knowledge better than individuals alone, through cooperation or by aggregating diverse information and behaviour. Swarm intelligence is one instance of it.",
+      "wikipedia": {
+        "title": "Collective intelligence",
+        "url": "https://en.wikipedia.org/wiki/Collective_intelligence",
+        "description": "Group intelligence that emerges from collective efforts",
+        "extract": "Collective intelligence (CI) or group intelligence (GI) is the emergent ability of groups, whether composed of humans alone, animals, or networks of humans and artificial agents, to solve problems, make decisions, or generate knowledge more effectively than individuals alone, through either cooperation or by aggregation of diverse information, perspectives, and behaviors. The term swarm intelligence (SI) is sometimes used interchangeably with collective intelligence but is simply one instance of it.\nCollective intelligence encompasses not only complex adaptive systems, which self-organize and adapt in dynamic environments, but also creative and cognitive processes observed in social groups, which are often referred to as the wisdom of crowds. In this context, collective judgments, sometimes from non-experts, often exceed the accuracy of expert predictions, as illustrated by Francis Galton's famous experiment on estimating the weight of an ox. Contemporary theorists have posited that intelligence can be interpreted as an emergent collective process that manifests across various biological and social scales, including neural, organismal, and group levels.\nThe term appears in sociobiology, political science and in the context of mass peer review and crowdsourcing applications. It may involve consensus decision-making, social capital and formalisms such as voting systems, social media and other means of quantifying mass activity. Collective intelligence should not be conflated with metaphysical theories of panpsychism or with claims about group consciousness. These concern the fundamental nature of the mind, and the possibility that consciousness is a ubiquitous or emergent property. The empirical study of collective intelligence, however, focuses on observable mechanisms by which groups coordinate information, tasks or problem-solving.\nThe term group intelligence is sometimes used interchangeably with the term collective intelligence. Anita Woolley presents collective intelligence as a measure of group intelligence and group creativity. The idea is that a measure of collective intelligence covers a broad range of features of the group, mainly group composition and group interaction. The features of composition that lead to increased levels of collective intelligence in groups include criteria such as higher numbers of women in the group as well as increased diversity of the group.\nCollective intelligence is attributed to bacteria and animals, but also algorithmic governance. It can be understood as an emergent property from the synergies among:\nOr it can be more narrowly understood as an emergent property between people and ways of processing information. This notion of collective intelligence is referred to as \"symbiotic intelligence\" by Norman Lee Johnson. The concept is used in sociology, business, computer science and mass communications: it also appears in science fiction.\nPierre Lévy defines collective intelligence as \"a form of universally distributed intelligence, constantly enhanced, coordinated in real time, and resulting in the effective mobilization of skills. (...) The basis and goal of collective intelligence is mutual recognition and enrichment of individuals rather than the cult of fetishized or hypostatized communities.\"\nAccording to Lévy and Derrick de Kerckhove, it refers to capacity of networked ICTs (Information communication technologies) to enhance the collective pool of social knowledge by simultaneously expanding the extent of human interactions.\nA broader definition was provided by Geoff Mulgan in a series of lectures and reports from 2006 onwards and in the book Big Mind, which proposed a framework for analysing any thinking system, including both human and machine intelligence, in terms of functional elements (observation, prediction, creativity, judgement etc.), learning loops and forms of organisation. The aim was to provide a way to diagnose, and improve, the collective intelligence of a city, business, NGO or parliament.\nCollective intelligence strongly contributes to the shift of knowledge and power from the individual to the collective. According to Eric S. Raymond in 1998 and JC Herz in 2005, open-source intelligence will eventually generate superior outcomes to knowledge generated by proprietary software developed within corporations. Media theorist Henry Jenkins sees collective intelligence as an 'alternative source of media power', related to convergence culture. He draws attention to education and the way people are learning to participate in knowledge cultures outside formal learning settings. Henry Jenkins criticizes schools which promote 'autonomous problem solvers and self-contained learners' while remaining hostile to learning through the means of collective intelligence. Both Pierre Lévy and Henry Jenkins support the claim that collective intelligence is important for democratization, as it is interlinked with knowledge-based culture and sustained by collective idea sharing, and thus contributes to a better understanding of diverse society.\nSimilar to the g factor (g) for general individual intelligence, a new scientific understanding of collective intelligence aims to extract a general collective intelligence factor c factor for groups indicating a group's ability to perform a wide range of tasks, although the score is not a quotient per se.\nCollective intelligence is often facilitated by digital communication platforms and collaborative technologies.",
+        "revisionId": 1388222636,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Collective_Information_Processing",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Collective_intelligence"
+      },
+      "diagram": "adaptive-agents",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 151
       }
     },
     "concept-communication-networks": {
@@ -617,6 +714,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 2
+      }
+    },
+    "concept-compressibility": {
+      "conceptId": "concept-compressibility",
+      "summary": "Compressibility is how far data can be encoded in fewer bits than its original representation. Data compression is either lossless — removing statistical redundancy so that nothing is lost — or lossy — discarding less important information.",
+      "wikipedia": {
+        "title": "Data compression",
+        "url": "https://en.wikipedia.org/wiki/Data_compression",
+        "description": "Compact encoding of digital data",
+        "extract": "In information theory, data compression, source coding, or bit-rate reduction is the process of encoding information using fewer bits than the original representation. Any particular compression is either lossy or lossless. Lossless compression reduces bits by identifying and eliminating statistical redundancy. No information is lost in lossless compression. Lossy compression reduces bits by removing unnecessary or less important information. Typically, a device that performs data compression is referred to as an encoder, and one that performs the reversal of the process (decompression) as a decoder.\nThe process of reducing the size of a data file is often referred to as data compression. In the context of data transmission, it is called source coding: encoding is done at the source of the data before it is stored or transmitted. Source coding should not be confused with channel coding, for error detection and correction or line coding, the means for mapping data onto a signal.\nData compression algorithms present a space–time complexity trade-off between the bytes needed to store or transmit information, and the computational resources needed to perform the encoding and decoding. The design of data compression schemes involves balancing the degree of compression, the amount of distortion introduced (when using lossy data compression), and the computational resources or time required to compress and decompress the data.",
+        "revisionId": 1390643295,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Compressibility",
+        "originalStatus": "ok",
+        "originalResolvedTitle": "Compressibility",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Data_compression"
+      },
+      "diagram": "complexity-measure",
+      "people": [
+        "Abraham Lempel",
+        "Jacob Ziv"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 146
       }
     },
     "concept-computational-complexity": {
@@ -982,6 +1108,29 @@
         "row": 96
       }
     },
+    "concept-distributed-cognition": {
+      "conceptId": "concept-distributed-cognition",
+      "summary": "Distributed cognition is an approach to cognitive science developed by the cognitive anthropologist Edwin Hutchins in the 1990s. Hutchins argues that mental representations, which classical cognitive science placed inside the individual brain, are distributed across sociocultural systems: cognition involves not only the brain but external artefacts, teams of several people and cultural systems.",
+      "wikipedia": {
+        "title": "Distributed cognition",
+        "url": "https://en.wikipedia.org/wiki/Distributed_cognition",
+        "description": "Psychologic theory",
+        "extract": "Distributed cognition is an approach to cognitive science research that was developed by cognitive anthropologist Edwin Hutchins during the 1990s.\nHutchins argues that mental representations, which classical cognitive science held are within the individual brain, are actually distributed in sociocultural systems that constitute the tools to think and perceive the world. Thus, an individual can perceive the specific environment and organize his perceptions following typical mental representations of his sociocultural system. According to Hutchins, cognition involves not only the brain but also external artifacts, work teams made up of several people, and cultural systems for interpreting reality (mythical, scientific, or otherwise). Hutchins' distributed cognition theory explains mental processes by taking as the fundamental unit of analysis \"a collection of individuals and artifacts and their relations to each other in a particular work practice\". Distributed cognition theory is part of the interdisciplinary field of embodied cognitive science, also called embodied cognition.\nHutchins' distributed cognition theory influenced philosopher Andy Clark, who shortly after proposed his own version of the theory, calling it \"extended cognition\" (see, for example, the paper The Extended Mind).",
+        "revisionId": 1391873771,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Edwin Hutchins"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 153
+      }
+    },
     "concept-downward-causation": {
       "conceptId": "concept-downward-causation",
       "summary": "Downward causation is a causal relationship running from higher levels of a system to its lower-level parts — for example, mental events causing physical events. The term was coined in 1974 by Donald T. Campbell. In complex systems it describes how an emergent phenomenon, once formed by interacting components, can in turn influence the behaviour of those components and draw in others, as in clustering, condensation or crystallisation.",
@@ -1063,6 +1212,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 9
+      }
+    },
+    "concept-entropy": {
+      "conceptId": "concept-entropy",
+      "summary": "Entropy is a thermodynamic state variable that quantifies how a system is distributed over its accessible microstates. First recognised in classical thermodynamics, the concept is also used in statistical physics and in information theory, and it has applications in chemistry, biology, cosmology, economics and telecommunication. It is central to the second law of thermodynamics.",
+      "wikipedia": {
+        "title": "Entropy",
+        "url": "https://en.wikipedia.org/wiki/Entropy",
+        "description": "Property of a thermodynamic system",
+        "extract": "Entropy is a thermodynamic state variable that quantifies the probabilistic distribution of accessible microstates in a system. The term and the concept are used in diverse fields, from classical thermodynamics (where it was first recognized), to the microscopic description of nature in statistical physics, and the principles of information theory. It has far-ranging applications in chemistry and physics, in biological systems and their relation to life, in cosmology, economics, actuarial science, and information systems including the transmission of information in telecommunication.\nEntropy is central to the second law of thermodynamics, which states that the entropy of an isolated system left to spontaneous evolution cannot decrease with time. As a result, isolated systems evolve toward thermodynamic equilibrium, where the entropy is highest. \"High\" entropy means that energy is more uniformly distributed or dispersed within a system, while \"low\" entropy means that energy is more unevenly distributed or concentrated at a specific point or points within a system. A consequence of the second law of thermodynamics is that certain processes are irreversible.\nThe thermodynamic concept was referred to by Scottish scientist and engineer William Rankine in 1850 with the names thermodynamic function and heat-potential. In 1865, German physicist Rudolf Clausius, one of the leading founders of the field of thermodynamics, defined it as the quotient of an infinitesimal amount of heat to the instantaneous temperature. He initially described it as transformation-content, in German Verwandlungsinhalt, and later coined the term entropy from a Greek word for transformation.\nAustrian physicist Ludwig Boltzmann explained entropy as the measure of the number of possible microscopic arrangements or states of individual atoms and molecules of a system that comply with the macroscopic condition of the system. He thereby introduced the concept of statistical disorder and probability distributions into a new field of thermodynamics, called statistical mechanics, and found the link between the microscopic interactions, which fluctuate about an average configuration, to the macroscopically observable behaviour, in the form of a simple logarithmic law, with a proportionality constant, the Boltzmann constant, which has become one of the defining universal constants for the modern International System of Units.",
+        "revisionId": 1389938329,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "complexity-measure",
+      "people": [
+        "Rudolf Clausius",
+        "Ludwig Boltzmann",
+        "Claude Shannon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 140
       }
     },
     "concept-epidemic-spreading": {
@@ -1262,6 +1436,29 @@
         "row": 70
       }
     },
+    "concept-fisher-information": {
+      "conceptId": "concept-fisher-information",
+      "summary": "Fisher information measures how much information an observable random variable carries about an unknown parameter of the distribution that models it; formally, it is the variance of the score. Its role in the theory of maximum-likelihood estimation was emphasised by the statistician Ronald Fisher, and the Fisher information matrix is used to compute the covariances of maximum-likelihood estimates.",
+      "wikipedia": {
+        "title": "Fisher information",
+        "url": "https://en.wikipedia.org/wiki/Fisher_information",
+        "description": "Notion in statistics",
+        "extract": "In mathematical statistics, the Fisher information is a way of measuring the amount of information that an observable random variable X carries about an unknown parameter θ of a distribution that models X. Formally, it is the variance of the score, or the expected value of the observed information.\nThe role of the Fisher information in the asymptotic theory of maximum-likelihood estimation was emphasized and explored by the statistician Sir Ronald Fisher (following some initial results by Francis Ysidro Edgeworth). The Fisher information matrix is used to calculate the covariance matrices associated with maximum-likelihood estimates. It can also be used in the formulation of test statistics, such as the Wald test.\nIn Bayesian statistics, the Fisher information plays a role in the derivation of non-informative prior distributions according to Jeffreys' rule. It also appears as the large-sample covariance of the posterior distribution, provided that the prior is sufficiently smooth (a result known as Bernstein–von Mises theorem, which was anticipated by Laplace for exponential families). The same result is used when approximating the posterior with Laplace's approximation, where the Fisher information appears as the covariance of the fitted Gaussian.\nStatistical systems of a scientific nature (physical, biological, etc.) whose likelihood functions obey shift invariance have been shown to obey maximum Fisher information. The level of the maximum depends upon the nature of the system constraints.",
+        "revisionId": 1388290930,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ronald Fisher"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 156
+      }
+    },
     "concept-fractal-dynamics": {
       "conceptId": "concept-fractal-dynamics",
       "summary": "A fractal is a geometric shape with detailed structure at arbitrarily small scales, usually with a fractal dimension larger than its topological dimension. Many fractals look similar at different magnifications — self-similarity — as in successive zooms of the Mandelbrot set. Fractals scale differently from ordinary shapes, and fractal geometry is linked to measure theory through the Hausdorff dimension.",
@@ -1338,6 +1535,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 122
+      }
+    },
+    "concept-granger-causality": {
+      "conceptId": "concept-granger-causality",
+      "summary": "The Granger causality test, first proposed in 1969, is a statistical hypothesis test of whether one time series helps forecast another. Clive Granger argued that causality in economics could be tested by measuring whether past values of one series improve predictions of another. Because true causation is a deep philosophical question, econometricians say the test establishes only predictive causality.",
+      "wikipedia": {
+        "title": "Granger causality",
+        "url": "https://en.wikipedia.org/wiki/Granger_causality",
+        "description": "Statistical hypothesis test for forecasting",
+        "extract": "The Granger causality test is a statistical hypothesis test for determining whether one time series is useful in forecasting another, first proposed in 1969. Ordinarily, regressions reflect \"mere\" correlations, but Clive Granger argued that causality in economics could be tested for by measuring the ability to predict the future values of a time series using prior values of another time series. Since the question of \"true causality\" is deeply philosophical, and because of the post hoc ergo propter hoc fallacy of assuming that one thing preceding another can be used as a proof of causation, econometricians assert that the Granger test finds only \"predictive causality\". Using the term \"causality\" alone is a misnomer, as Granger-causality is better described as \"precedence\", or, as Granger himself later claimed in 1977, \"temporally related\". Rather than testing whether X causes Y, the Granger causality tests whether X forecasts Y.\nA time series X is said to Granger-cause Y if it can be shown, usually through a series of t-tests and F-tests on lagged values of X (and with lagged values of Y also included), that those X values provide statistically significant information about future values of Y.\nGranger also stressed that some studies using \"Granger causality\" testing in areas outside economics reached \"ridiculous\" conclusions. \"Of course, many ridiculous papers appeared\", he said in his Nobel lecture. However, it remains a popular method for causality analysis in time series due to its computational simplicity. The original definition of Granger causality does not account for latent confounding effects and does not capture instantaneous and non-linear causal relationships, though several extensions have been proposed to address these issues.",
+        "revisionId": 1388313020,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Clive Granger"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 162
       }
     },
     "concept-graph-theory-foundations": {
@@ -1591,6 +1811,163 @@
         "row": 86
       }
     },
+    "concept-information-cascades": {
+      "conceptId": "concept-information-cascades",
+      "summary": "An information cascade is a phenomenon described in behavioural economics and network theory in which people make the same decision one after another, each influenced by observing the choices of those before them. It is similar to, but distinct from, herd behaviour. A cascade starts when an individual faces a decision, typically binary, and outside factors — such as others' observed choices and their apparent outcomes — influence it.",
+      "wikipedia": {
+        "title": "Information cascade",
+        "url": "https://en.wikipedia.org/wiki/Information_cascade",
+        "description": "Behavioral phenomenon",
+        "extract": "An information cascade or informational cascade is a phenomenon described in behavioral economics and network theory in which a number of people make the same decision in a sequential fashion. It is similar to, but distinct from herd behavior.\nAn information cascade is generally accepted as a two-step process. For a cascade to begin an individual must encounter a scenario with a decision, typically a binary one. Second, outside factors can influence this decision, such as the individual observing others' choices and the apparent outcomes.\nThe two-step process of an informational cascade can be broken down into five basic components:\nSocial perspectives of cascades, which suggest that agents may act irrationally (e.g., against what they think is optimal) when social pressures are great, exist as complements to the concept of information cascades. More often the problem is that the concept of an information cascade is confused with ideas that do not match the two key conditions of the process, such as social proof, information diffusion, and social influence. Indeed, the term information cascade has even been used to refer to such processes.",
+        "revisionId": 1379872243,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Information_Cascades",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Information_cascade"
+      },
+      "diagram": null,
+      "people": [
+        "David Hirshleifer",
+        "Ivo Welch",
+        "Abhijit Banerjee"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 147
+      }
+    },
+    "concept-information-diffusion": {
+      "conceptId": "concept-information-diffusion",
+      "summary": "Diffusion of innovations is a theory of how, why and at what rate new ideas and technologies spread. It was popularised by Everett Rogers in his 1962 book Diffusion of Innovations, which describes diffusion as the process by which an innovation is communicated through certain channels over time among the members of a social system. Rogers identifies five main elements that influence the spread of a new idea, beginning with the innovation itself.",
+      "wikipedia": {
+        "title": "Diffusion of innovations",
+        "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
+        "description": "Theory on how and why new ideas spread",
+        "extract": "Diffusion of innovations is a theory that seeks to explain how, why, and at what rate new ideas and technology spread. The theory was popularized by Everett Rogers in his book Diffusion of Innovations, first published in 1962. Rogers argues that diffusion is the process by which an innovation is communicated through certain channels over time among the participants in a social system. The origins of the diffusion of innovations theory are varied and span multiple disciplines. This concept has also influenced modern design and human-computer interaction.\nRogers proposes that five main elements influence the spread of a new idea: the innovation itself, adopters, communication channels, time, and a social system. This process relies heavily on social capital. The innovation must be widely adopted in order to self-sustain. Within the rate of adoption, there is a point at which an innovation reaches critical mass. In 1989, management consultants working at the consulting firm Regis McKenna, Inc. theorized that this point lies at the boundary between the early adopters and the early majority. This gap between niche appeal and mass (self-sustained) adoption was originally labeled \"the marketing chasm\".\nThe categories of adopters are innovators, early adopters, early majority, late majority, and laggards. Diffusion manifests itself in different ways and is highly subject to the type of adopters and innovation-decision process. The criterion for the adopter categorization is innovativeness, defined as the degree to which an individual adopts a new idea.",
+        "revisionId": 1387323530,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Information_Diffusion",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Diffusion_of_innovations"
+      },
+      "diagram": null,
+      "people": [
+        "Everett Rogers"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 148
+      }
+    },
+    "concept-information-flow": {
+      "conceptId": "concept-information-flow",
+      "summary": "Information flow between parts of a system can be measured by transfer entropy, a non-parametric statistic of the directed, time-asymmetric transfer of information between two random processes. The transfer entropy from X to Y is the reduction in uncertainty about the future of Y gained by knowing the past of X, given the past of Y itself; it is defined using Shannon entropy.",
+      "wikipedia": {
+        "title": "Transfer entropy",
+        "url": "https://en.wikipedia.org/wiki/Transfer_entropy",
+        "description": "Non-parametric statistic on information transfer",
+        "extract": "Transfer entropy is a non-parametric statistic measuring the amount of directed (time-asymmetric) transfer of information between two random processes. Transfer entropy from a process X to another process Y is the amount of uncertainty reduced in future values of Y by knowing the past values of X given past values of Y. More specifically, if Xt and Yt for t∈ℕ denote two random processes and the amount of information is measured using Shannon's entropy, the transfer entropy can be written as: [equation omitted — see the article]\nwhere H(X) is Shannon's entropy of X. The above definition of transfer entropy has been extended by other types of entropy measures such as Rényi entropy.\nTransfer entropy is conditional mutual information, with the history of the influenced variable Yt−1:t−L in the condition: [equation omitted — see the article]\nTransfer entropy reduces to Granger causality for vector auto-regressive processes. Hence, it is advantageous when the model assumption of Granger causality doesn't hold, for example, analysis of non-linear signals. However, it usually requires more samples for accurate estimation. The probabilities in the entropy formula can be estimated using different approaches (binning, nearest neighbors) or, in order to reduce complexity, using a non-uniform embedding. While it was originally defined for bivariate analysis, transfer entropy has been extended to multivariate forms, either conditioning on other potential source variables or considering transfer from a collection of sources, although these forms require more samples again.\nTransfer entropy has been used for estimation of functional connectivity of neurons, social influence in social networks and statistical causality between armed conflict events. Transfer entropy is a finite version of the directed information which was defined in 1990 by James Massey as I(Xn→Yn)=∑i=1nI(Xi;Yi|Yi−1), where Xn denotes the vector X1,X2,...,Xn and Yn denotes Y1,Y2,...,Yn. The directed information places an important role in characterizing the fundamental limits (channel capacity) of communication channels with or without feedback and gambling with causal side information.",
+        "revisionId": 1388650484,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Information_Flow",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Transfer_entropy"
+      },
+      "diagram": "information-channel",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 142
+      }
+    },
+    "concept-information-geometry": {
+      "conceptId": "concept-information-geometry",
+      "summary": "Information geometry applies the techniques of differential geometry to probability theory and statistics. It studies statistical manifolds: Riemannian manifolds whose points are probability distributions. A computational branch uses these ideas together with geometric algorithms to process large collections of digital information, for example in image and signal processing.",
+      "wikipedia": {
+        "title": "Information geometry",
+        "url": "https://en.wikipedia.org/wiki/Information_geometry",
+        "description": "Technique in statistics",
+        "extract": "Information geometry is an interdisciplinary field that applies the techniques of differential geometry to study probability theory and statistics. It studies statistical manifolds, which are Riemannian manifolds whose points correspond to probability distributions.\nComputational information geometry (CIG) is a specialization of both information geometry and computational geometry that aims to use techniques belonging to information geometry and geometric algorithms to process and interpret large databases of digital information (e.g., for image processing and signal processing).",
+        "revisionId": 1390093297,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "C. R. Rao",
+        "Shun'ichi Amari"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 165
+      }
+    },
+    "concept-information-propagation": {
+      "conceptId": "concept-information-propagation",
+      "summary": "Social contagion is the spontaneous spread of knowledge, behaviour, emotions or conditions through a group or network. Social scientists have discussed it since the late 19th century, but definitions vary because much of the work rested on unclear or contradictory ideas of what it is; some count the unplanned spread of ideas as social contagion, while others class it as memetics.",
+      "wikipedia": {
+        "title": "Social contagion",
+        "url": "https://en.wikipedia.org/wiki/Social_contagion",
+        "description": "Spontaneous spread of knowledge, behavior or emotions among a group",
+        "extract": "Social contagion involves knowledge, behaviour, emotions, or conditions spreading spontaneously through a group or network. The phenomenon has been discussed by social scientists since the late 19th century, although much work on the subject was based on unclear or even contradictory conceptions of what social contagion is, so exact definitions vary. Some scholars include the unplanned spread of ideas through a population as social contagion, though others prefer to class that as memetics. Generally social contagion is understood to be separate from the collective behaviour which results from a direct attempt to exert social influence.\nTwo broad divisions of social contagion are behavioural contagion and emotional contagion. The study of social contagion has intensified in the 21st century. Much recent work involves academics from social psychology, sociology, and network science investigating online social networks. Studies in the 20th century typically focused on negative effects such as violent mob behaviour, whereas those of the 21st century, while sometimes looking at harmful effects, have often focused on relatively neutral or positive effects like the tendency for people to take action on climate change once a sufficient number of their neighbours do. Throughout history all social contagions have had a single thing in common: the people who follow them genuinely believe their group is only doing positive effects, and cannot rationalize negative effects from within their group.",
+        "revisionId": 1389586518,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Information_Propagation",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Social_contagion"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 149
+      }
+    },
+    "concept-information-theory": {
+      "conceptId": "concept-information-theory",
+      "summary": "Information theory is the mathematical study of how a precisely defined kind of information can be quantified, stored and communicated. It was established and formalised by Claude Shannon in the 1940s, building on earlier work by Harry Nyquist and Ralph Hartley in the 1920s. Born in telecommunications, it now sits at the meeting point of mathematics, statistics and computer science, with applications from electrical engineering and physics to neurobiology.",
+      "wikipedia": {
+        "title": "Information theory",
+        "url": "https://en.wikipedia.org/wiki/Information_theory",
+        "description": "Scientific study of digital information",
+        "extract": "Information theory is the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information. The field was established and formalized by Claude Shannon in the 1940s, though early contributions were made in the 1920s through the works of Harry Nyquist and Ralph Hartley.\nInformation theory was initially formed in the context of telecommunication but soon found a wide range of other applications. It is now at the intersection of mathematics, statistics and computer science, and has applications in diverse fields ranging from electrical engineering and physics to neurobiology.\nAs a simple example of the concept, if one flips a fair coin and does not yet know the outcome (heads or tails), then one lacks a certain amount of information. After looking at the coin, one gains information about the outcome. For a fair coin, the probability of either heads or tails is 1/2 and the amount of information is expressed as −log2(1/2) = 1 bit of information.\nA key concept in information theory is entropy. In Shannon's formulation, entropy is equal to the lack of information about an event. In the coin flip example, the entropy in the case where the outcome is unknown is 1 bit. After the coin has landed and the outcome becomes known, the entropy is zero, with that one bit having been gained.\nInformation theory has been used in a wide range of applications, such as source coding/data compression (e.g. for ZIP files), and channel coding/error detection and correction (e.g. for DSL). Its impact has been crucial to the success of the Voyager missions to deep space, the invention of the compact disc, the feasibility of mobile phones and the development of the Internet and artificial intelligence. The theory has also found applications in other areas, including statistical inference, cryptography, neurobiology, perception, signal processing, linguistics, the evolution and function of molecular codes (bioinformatics), thermal physics, molecular dynamics, black holes, quantum computing, information retrieval, intelligence gathering, plagiarism detection, pattern recognition, anomaly detection, the analysis of music, art creation, imaging system design, study of outer space, the dimensionality of space, and epistemology.",
+        "revisionId": 1391405099,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "information-channel",
+      "people": [
+        "Claude Shannon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 138
+      }
+    },
     "concept-interdependent-networks": {
       "conceptId": "concept-interdependent-networks",
       "summary": "The study of interdependent networks is a subfield of network science concerned with phenomena caused by interactions between networks, particularly dependency: nodes in one network require support from nodes in another.",
@@ -1712,6 +2089,55 @@
         "row": 75
       }
     },
+    "concept-kolmogorov-complexity": {
+      "conceptId": "concept-kolmogorov-complexity",
+      "summary": "The Kolmogorov complexity of an object, such as a piece of text, is the length of the shortest computer program, in a fixed language, that produces it. It measures the resources needed to specify the object and is also called algorithmic complexity, program-size complexity or algorithmic entropy. It is named after Andrey Kolmogorov, who first published on it in 1963, and generalises classical information theory; it cannot in general be computed.",
+      "wikipedia": {
+        "title": "Kolmogorov complexity",
+        "url": "https://en.wikipedia.org/wiki/Kolmogorov_complexity",
+        "description": "Measure of algorithmic complexity",
+        "extract": "In algorithmic information theory (a subfield of computer science and mathematics), the Kolmogorov complexity of an object, such as a piece of text, is the length of a shortest computer program (in a predetermined programming language) that produces the object as output. It is a measure of the computational resources needed to specify the object, and is also known as algorithmic complexity, Solomonoff–Kolmogorov–Chaitin complexity, program-size complexity, descriptive complexity, or algorithmic entropy. It is named after Andrey Kolmogorov, who first published on the subject in 1963 and is a generalization of classical information theory.\nThe notion of Kolmogorov complexity can be used to state and prove impossibility results akin to Cantor's diagonal argument, Gödel's incompleteness theorem, and Turing's halting problem. In particular, no program P computing a lower bound for each text's Kolmogorov complexity can return a value essentially larger than P's own length (see section § Chaitin's incompleteness theorem); hence no single program can compute the exact Kolmogorov complexity for infinitely many texts.",
+        "revisionId": 1383504791,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Andrei Kolmogorov",
+        "Ray Solomonoff",
+        "Gregory Chaitin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 144
+      }
+    },
+    "concept-kullback-leibler-divergence": {
+      "conceptId": "concept-kullback-leibler-divergence",
+      "summary": "The Kullback–Leibler divergence, or relative entropy, measures how much an approximating probability distribution Q differs from a true distribution P: D(P‖Q) = Σ P(x) log(P(x)/Q(x)). It can be read as the expected extra surprise from using Q when the truth is P. Although it measures how different two distributions are, it is not a true metric: it is not symmetric and does not satisfy the triangle inequality.",
+      "wikipedia": {
+        "title": "Kullback–Leibler divergence",
+        "url": "https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence",
+        "description": "Mathematical statistics distance measure",
+        "extract": "In mathematical statistics, the Kullback–Leibler (KL) divergence (also called relative entropy and I-divergence), denoted DKL(P∥Q), is a type of statistical distance: a measure of how much an approximating probability distribution Q is different from a true probability distribution P. Mathematically, it is defined as DKL(P∥Q)=∑x∈𝒳P(x)log⁡P(x)Q(x).\nA simple interpretation of the KL divergence of P from Q is the expected excess surprisal from using the approximation Q instead of P when the actual is P. While it is a measure of how different two distributions are and is thus a distance in some sense, it is not actually a metric, which is the most familiar and formal type of distance. In particular, it is not symmetric in the two distributions (in contrast to variation of information) and does not satisfy the triangle inequality. Instead, in terms of information geometry, it is a type of divergence, a generalization of squared distance, and for certain classes of distributions (notably an exponential family), it satisfies a generalized Pythagorean theorem (which applies to squared distances).\nKL divergence is always a non-negative real number, with value 0 if and only if the two distributions in question are identical. It has diverse applications, both theoretical, such as characterizing the relative (Shannon) entropy in information systems, randomness in continuous time series, and information gain when comparing statistical models of inference; and practical, such as applied statistics, fluid mechanics, neuroscience, bioinformatics, and machine learning.",
+        "revisionId": 1388626546,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Solomon Kullback",
+        "Richard Leibler"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 155
+      }
+    },
     "concept-kuramoto-model": {
       "conceptId": "concept-kuramoto-model",
       "summary": "The Kuramoto model, first proposed by Yoshiki Kuramoto, is a mathematical model of synchronisation in a large set of coupled oscillators. It assumes weak coupling, identical or nearly identical oscillators, and interactions that depend sinusoidally on the phase difference between each pair. Motivated by chemical and biological oscillators, it is used widely, for example in neuroscience and flame dynamics.",
@@ -1780,6 +2206,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 22
+      }
+    },
+    "concept-lempel-ziv-complexity": {
+      "conceptId": "concept-lempel-ziv-complexity",
+      "summary": "Lempel–Ziv complexity is a measure of the complexity of finite sequences presented in 1976 by the Israeli computer scientists Abraham Lempel and Jacob Ziv. Related to Kolmogorov complexity, it uses only recursive copying of earlier parts of the sequence. Its underlying mechanism is the starting point of lossless compression algorithms such as LZ77, LZ78 and LZW.",
+      "wikipedia": {
+        "title": "Lempel–Ziv complexity",
+        "url": "https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv_complexity",
+        "description": "Complexity measure in computer science",
+        "extract": "The Lempel–Ziv complexity is a measure that was first presented in the article On the Complexity of Finite Sequences (IEEE Trans. On IT-22,1 1976), by two Israeli computer scientists, Abraham Lempel and Jacob Ziv. This complexity measure is related to Kolmogorov complexity, but the only function it uses is the recursive copy (i.e., the shallow copy).\nThe underlying mechanism in this complexity measure is the starting point for some algorithms for lossless data compression, like LZ77, LZ78 and LZW. Even though it is based on an elementary principle of words copying, this complexity measure is not too restrictive in the sense that it satisfies the main qualities expected by such a measure: sequences with a certain regularity do not have a too large complexity, and the complexity grows as the sequence grows in length and irregularity.\nThe Lempel–Ziv complexity can be used to measure the repetitiveness of binary sequences and text, like song lyrics or prose. Fractal dimension estimates of real-world data have also been shown to correlate with Lempel–Ziv complexity.",
+        "revisionId": 1328762688,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "complexity-measure",
+      "people": [
+        "Abraham Lempel",
+        "Jacob Ziv"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 160
       }
     },
     "concept-limit-cycles": {
@@ -2005,6 +2455,30 @@
         "row": 53
       }
     },
+    "concept-maxwells-demon": {
+      "conceptId": "concept-maxwells-demon",
+      "summary": "Maxwell's demon is a thought experiment, proposed by James Clerk Maxwell in 1867, that appears to violate the second law of thermodynamics. A being controls a door between two chambers of gas, letting only fast molecules through one way and slow molecules the other, so one side heats and the other cools without work apparently being done. Lord Kelvin later named the being a demon.",
+      "wikipedia": {
+        "title": "Maxwell's demon",
+        "url": "https://en.wikipedia.org/wiki/Maxwell's_demon",
+        "description": "Thought experiment of 1867",
+        "extract": "Maxwell's demon is a thought experiment that appears to disprove the second law of thermodynamics. It was proposed by the physicist James Clerk Maxwell in 1867. In his first letter, Maxwell referred to the entity as a \"finite being\" or a \"being who can play a game of skill with the molecules\". Lord Kelvin would later call it a \"demon\".\nIn the thought experiment, a demon controls a door between two chambers containing gas. As individual gas molecules (or atoms) approach the door, the demon quickly opens and closes the door to allow only fast-moving molecules to pass through in one direction, and only slow-moving molecules to pass through in the other. Because the kinetic temperature of a gas depends on the velocities of its constituent molecules, the demon's actions cause one chamber to warm up and the other to cool down. This would decrease the total entropy of the system, seemingly without applying any work, thereby violating the second law of thermodynamics.\nThe concept of Maxwell's demon has provoked substantial debate in the philosophy of science and theoretical physics, which continues to the present day. It stimulated work on the relationship between thermodynamics and information theory. Most scientists argue that, on theoretical grounds, no device can violate the second law in this way. Other researchers have implemented forms of Maxwell's demon in experiments, though they all differ from the thought experiment to some extent and none have been shown to violate the second law.",
+        "revisionId": 1388472501,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "James Clerk Maxwell",
+        "Leo Szilard"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 158
+      }
+    },
     "concept-multi-level-emergence": {
       "conceptId": "concept-multi-level-emergence",
       "summary": "Multi-level emergence refers to emergence occurring across several levels of organisation. The cited article describes emergence as a whole having properties or behaviours that its components lack on their own and that appear only when they interact, and notes the idea's central role in theories of integrative levels — for instance, life as an emergent property of chemistry and physics.",
@@ -2104,6 +2578,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 85
+      }
+    },
+    "concept-mutual-information": {
+      "conceptId": "concept-mutual-information",
+      "summary": "The mutual information of two random variables measures how much they depend on each other: the amount of information, in bits or other units, that observing one gives about the other. It is closely linked to entropy, the expected information content of a single random variable, and unlike correlation it is not limited to real-valued variables or linear dependence.",
+      "wikipedia": {
+        "title": "Mutual information",
+        "url": "https://en.wikipedia.org/wiki/Mutual_information",
+        "description": "Measure of dependence between two variables",
+        "extract": "In probability theory and information theory, the mutual information (MI) of two random variables is a measure of the mutual dependence between the two variables. More specifically, it quantifies the \"amount of information\" (in units such as shannons (bits), nats or hartleys) obtained about one random variable by observing the other random variable. The concept of mutual information is intimately linked to that of entropy of a random variable, a fundamental notion in information theory that quantifies the expected \"amount of information\" held in a random variable.\nNot limited to real-valued random variables and linear dependence like the correlation coefficient, MI is more general and determines how different the joint distribution of the pair (X,Y) is from the product of the marginal distributions of X and Y. MI is the expected value of the pointwise mutual information (PMI).\nThe quantity was defined and analyzed by Claude Shannon in his landmark paper \"A Mathematical Theory of Communication\", although he did not call it \"mutual information\". This term was coined later by Robert Fano. Mutual Information is also known as information gain.",
+        "revisionId": 1391666819,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Claude Shannon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 141
       }
     },
     "concept-nested-systems": {
@@ -2451,6 +2948,27 @@
         "row": 73
       }
     },
+    "concept-predictive-models": {
+      "conceptId": "concept-predictive-models",
+      "summary": "Predictive modelling is the use of statistics to predict outcomes. The event predicted is usually in the future but can be any unknown event, even one in the past, such as identifying a suspect after a crime. Predictive models can output the probability of an event, as in binary regression, or a numerical value, as in linear regression.",
+      "wikipedia": {
+        "title": "Predictive modelling",
+        "url": "https://en.wikipedia.org/wiki/Predictive_modelling",
+        "description": "Form of modelling that uses statistics to predict outcomes",
+        "extract": "In finance and mathematics, predictive modelling is the use of statistics to predict outcomes. Most often the event one wants to predict is in the future, but predictive modelling can be applied to any type of unknown event, regardless of when it occurred. For example, predictive models are often used to detect crimes and identify suspects, after the crime has taken place.\nThe output of predictive models can come in multiple forms, such as an estimated probability of a certain event occurring (e.g. Binary regression), or a scalar response variable (e.g. Linear regression). The usage of predictive modelling in business decision making is often referred to as predictive analytics.\nPredictive modelling is often contrasted with causal modelling. In the former, one may be entirely satisfied to make use of indicators of, or proxies for, the outcome of interest. In the latter, one seeks to determine true cause-and-effect relationships. This distinction has given rise to a burgeoning literature in the fields of research methods and statistics and to the common statement that \"correlation does not imply causation\".\nDepending on definitional boundaries, predictive modelling is synonymous with, or largely overlapping with, the field of machine learning, as it is more commonly referred to in academic or research and development contexts. This growing field has been made more accessible through increases in computing power and new data architectures that allow for more efficient model training techniques (see Attention Is All You Need).\nAs the power and complexity of predictive modelling continue to grow, fairness in predictive models has become a growing field of study, particularly given the applications of predictive modelling within areas such as healthcare, insurance, and lending.",
+        "revisionId": 1380663822,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 150
+      }
+    },
     "concept-random-graphs": {
       "conceptId": "concept-random-graphs",
       "summary": "A random graph is a probability distribution over graphs, described either directly or by a random process that generates them. The theory sits between graph theory and probability theory and asks what properties typical graphs have. In practice random graph models are used wherever complex networks need to be modelled, and many models exist to mirror the variety of real networks.",
@@ -2481,6 +2999,29 @@
         "row": 95
       }
     },
+    "concept-rate-distortion-theory": {
+      "conceptId": "concept-rate-distortion-theory",
+      "summary": "Rate–distortion theory is a major branch of information theory that provides the foundations of lossy data compression. It asks for the minimum number of bits per symbol — the rate R — that must be sent over a channel so that the receiver can reconstruct the source approximately without exceeding an expected distortion D.",
+      "wikipedia": {
+        "title": "Rate–distortion theory",
+        "url": "https://en.wikipedia.org/wiki/Rate%E2%80%93distortion_theory",
+        "description": "Theory about lossy data compression",
+        "extract": "Rate–distortion theory is a major branch of information theory which provides the theoretical foundations for lossy data compression; it addresses the problem of determining the minimal number of bits per symbol, as measured by the rate R, that should be communicated over a channel, so that the source (input signal) can be approximately reconstructed at the receiver (output signal) without exceeding an expected distortion D.",
+        "revisionId": 1385600910,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "information-channel",
+      "people": [
+        "Claude Shannon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 159
+      }
+    },
     "concept-reaction-diffusion-systems": {
       "conceptId": "concept-reaction-diffusion-systems",
       "summary": "Reaction–diffusion systems are mathematical models of quantities that change through local reactions and spread through diffusion — most commonly the concentrations of chemicals that transform into one another and diffuse across space. They also describe non-chemical processes in biology, geology, physics and ecology. Mathematically they are semi-linear parabolic partial differential equations.",
@@ -2502,6 +3043,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 81
+      }
+    },
+    "concept-renyi-entropy": {
+      "conceptId": "concept-renyi-entropy",
+      "summary": "The Rényi entropy generalises several notions of entropy, including Hartley, Shannon, collision and min-entropy, in a single family. It is named after Alfréd Rényi, who sought the most general way to quantify information while keeping additivity for independent events. It underlies the generalised dimensions used to estimate fractal dimension, serves as a diversity index in ecology and statistics, and measures entanglement in quantum information.",
+      "wikipedia": {
+        "title": "Rényi entropy",
+        "url": "https://en.wikipedia.org/wiki/R%C3%A9nyi_entropy",
+        "description": "Concept in information theory",
+        "extract": "In information theory, the Rényi entropy is a quantity that generalizes various notions of entropy, including Hartley entropy, Shannon entropy, collision entropy, and min-entropy. The Rényi entropy is named after Alfréd Rényi, who looked for the most general way to quantify information while preserving additivity for independent events. In the context of fractal dimension estimation, the Rényi entropy forms the basis of the concept of generalized dimensions.\nThe Rényi entropy is important in ecology and statistics as index of diversity. The Rényi entropy is also important in quantum information, where it can be used as a measure of entanglement. In the Heisenberg XY spin chain model, the Rényi entropy as a function of α can be calculated explicitly because it is an automorphic function with respect to a particular subgroup of the modular group. In theoretical computer science, the min-entropy is used in the context of randomness extractors.",
+        "revisionId": 1388571149,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alfréd Rényi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 163
       }
     },
     "concept-rich-club-phenomenon": {
@@ -2698,6 +3262,34 @@
         "row": 43
       }
     },
+    "concept-shannon-information": {
+      "conceptId": "concept-shannon-information",
+      "summary": "Shannon information — also called information content, self-information or surprisal — is a basic quantity computed from the probability of a particular outcome of a random variable. It can be read as the level of \"surprise\" of the outcome: rare events carry more information than common ones. It is another way of expressing probability, like odds, with convenient mathematical properties, and appears for instance as the length of message needed to transmit the event with an optimal code.",
+      "wikipedia": {
+        "title": "Information content",
+        "url": "https://en.wikipedia.org/wiki/Information_content",
+        "description": "Quantity in information theory",
+        "extract": "In information theory, the information content, self-information, surprisal, or Shannon information is a basic quantity derived from the probability of a particular event occurring from a random variable. It can be thought of as an alternative way of expressing probability, much like odds or log-odds, but which has particular mathematical advantages in the setting of information theory.\nThe Shannon information can be interpreted as quantifying the level of \"surprise\" of a particular outcome. As it is such a basic quantity, it also appears in several other settings, such as the length of a message needed to transmit the event given an optimal source coding of the random variable.\nThe Shannon information is closely related to entropy, which is the expected value of the self-information of a random variable, quantifying how surprising the random variable is \"on average\". This is the average amount of self-information an observer would expect to gain about a random variable when measuring it.\nThe information content can be expressed in various units of information, of which the most common is the \"bit\" (more formally called the shannon), as explained below.\nThe term 'perplexity' has been used in language modelling to quantify the uncertainty inherent in a set of prospective events.",
+        "revisionId": 1384624780,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Shannon_Information",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Information_content"
+      },
+      "diagram": "information-channel",
+      "people": [
+        "Claude Shannon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 139
+      }
+    },
     "concept-sir-model": {
       "conceptId": "concept-sir-model",
       "summary": "Compartmental models simulate how a population moves between states, or compartments, and are fundamental to the mathematical modelling of infectious disease. The population is divided into compartments labelled with letters — most commonly S, I and R for susceptible, infectious and removed — and the sequence of letters gives the flows between them: in the SIR model people move from susceptible to infectious to removed.",
@@ -2820,6 +3412,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 134
+      }
+    },
+    "concept-solomonoff-induction": {
+      "conceptId": "concept-solomonoff-induction",
+      "summary": "Solomonoff's theory of inductive inference evaluates scientific models by their description length: the best possible model is the shortest algorithm that generates the observed data. It assumes that the programming language is chosen before seeing the data, to avoid post-hoc reasoning, and that the observed environment is produced by an unknown algorithm. It is grounded in algorithmic information theory.",
+      "wikipedia": {
+        "title": "Solomonoff's theory of inductive inference",
+        "url": "https://en.wikipedia.org/wiki/Solomonoff's_theory_of_inductive_inference",
+        "description": "Mathematical theory",
+        "extract": "Solomonoff's theory of inductive inference in philosophy is a method of evaluating scientific models according to their description length. According to the theory, the best possible model is the shortest algorithm that generates the empirical data under consideration. In addition to the choice of data, other assumptions are that, to avoid the post-hoc fallacy, the programming language must be chosen prior to the data and that the environment being observed is generated by an unknown algorithm. This is also called a theory of induction. Due to its basis in the dynamical (state-space model) character of Algorithmic Information Theory, it encompasses statistical as well as dynamical information criteria for model selection. It was introduced by Ray Solomonoff, based on probability theory and theoretical computer science. In essence, Solomonoff's induction derives the posterior probability of any computable theory, given a sequence of observed data. This posterior probability is derived from Bayes' rule and some universal prior, that is, a prior that assigns a positive probability to any computable theory.\nSolomonoff proved that this induction is incomputable (or more precisely, lower semi-computable), but noted that \"this incomputability is of a very benign kind\", and that it \"in no way inhibits its use for practical prediction\" (as it can be approximated from below more accurately with more computational resources). It is only \"incomputable\" in the benign sense that no scientific consensus is able to prove that the best current scientific theory is the best of all possible theories. However, Solomonoff's theory does provide an objective criterion for deciding among the current scientific theories explaining a given set of observations.\nSolomonoff's induction naturally formalizes Occam's razor by assigning larger prior credences to theories that require a shorter algorithmic description.",
+        "revisionId": 1388617177,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ray Solomonoff"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 161
       }
     },
     "concept-spatial-networks": {
@@ -3062,6 +3677,29 @@
         "row": 136
       }
     },
+    "concept-swarm-intelligence": {
+      "conceptId": "concept-swarm-intelligence",
+      "summary": "Swarm intelligence is the collective behaviour of decentralised, self-organised systems, natural or artificial. The term was introduced by Jing Wang and Gerardo Beni in 1989 for cellular robotic systems. Such systems usually consist of many simple agents following simple rules and interacting locally with one another and their environment; with no central control, intelligent global behaviour emerges from these interactions, often inspired by biological examples.",
+      "wikipedia": {
+        "title": "Swarm intelligence",
+        "url": "https://en.wikipedia.org/wiki/Swarm_intelligence",
+        "description": "Collective behavior of decentralized, self-organized systems",
+        "extract": "Swarm intelligence (SI) is the collective behavior of decentralized, self-organized systems, natural or artificial. The concept is employed in work on artificial intelligence. The expression was introduced by Jing Wang and Gerardo Beni in 1989, in the context of cellular robotic systems.\nSwarm intelligence systems consist typically of a population of simple agents or boids interacting locally with one another and with their environment. The inspiration often comes from nature, especially biological systems. The agents follow very simple rules, and although there is no centralized control structure dictating how individual agents should behave, local, and to a certain degree random, interactions between such agents lead to the emergence of \"intelligent\" global behavior, unknown to the individual agents. Examples of swarm intelligence in natural systems include ant colonies, bee colonies, bird flocking, hawks hunting, animal herding, bacterial growth, fish schooling and microbial intelligence.\nThe application of swarm principles to robots is called swarm robotics while swarm intelligence refers to the more general set of algorithms. Swarm prediction has been used in the context of forecasting problems. Similar approaches to those proposed for swarm robotics are considered for genetically modified organisms in synthetic collective intelligence.",
+        "revisionId": 1390026374,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Gerardo Beni"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 152
+      }
+    },
     "concept-symbolic-dynamics": {
       "conceptId": "concept-symbolic-dynamics",
       "summary": "Symbolic dynamics studies dynamical systems whose states are infinite sequences of abstract symbols, evolving by a simple shift of the sequence. Such systems are relatively easy to analyse, and they are a key tool for studying more general dynamical systems: dividing the state space into a finite set of regions (a Markov partition) turns a trajectory into the sequence of regions it visits.",
@@ -3301,6 +3939,27 @@
         "row": 88
       }
     },
+    "concept-transfer-entropy": {
+      "conceptId": "concept-transfer-entropy",
+      "summary": "Transfer entropy is a non-parametric statistic that measures the directed, time-asymmetric transfer of information between two random processes. The transfer entropy from X to Y is the amount by which knowing the past of X reduces uncertainty about the future of Y, given Y's own past. It is defined with Shannon entropy and has been extended to other kinds of entropy.",
+      "wikipedia": {
+        "title": "Transfer entropy",
+        "url": "https://en.wikipedia.org/wiki/Transfer_entropy",
+        "description": "Non-parametric statistic on information transfer",
+        "extract": "Transfer entropy is a non-parametric statistic measuring the amount of directed (time-asymmetric) transfer of information between two random processes. Transfer entropy from a process X to another process Y is the amount of uncertainty reduced in future values of Y by knowing the past values of X given past values of Y. More specifically, if Xt and Yt for t∈ℕ denote two random processes and the amount of information is measured using Shannon's entropy, the transfer entropy can be written as: [equation omitted — see the article]\nwhere H(X) is Shannon's entropy of X. The above definition of transfer entropy has been extended by other types of entropy measures such as Rényi entropy.\nTransfer entropy is conditional mutual information, with the history of the influenced variable Yt−1:t−L in the condition: [equation omitted — see the article]\nTransfer entropy reduces to Granger causality for vector auto-regressive processes. Hence, it is advantageous when the model assumption of Granger causality doesn't hold, for example, analysis of non-linear signals. However, it usually requires more samples for accurate estimation. The probabilities in the entropy formula can be estimated using different approaches (binning, nearest neighbors) or, in order to reduce complexity, using a non-uniform embedding. While it was originally defined for bivariate analysis, transfer entropy has been extended to multivariate forms, either conditioning on other potential source variables or considering transfer from a collection of sources, although these forms require more samples again.\nTransfer entropy has been used for estimation of functional connectivity of neurons, social influence in social networks and statistical causality between armed conflict events. Transfer entropy is a finite version of the directed information which was defined in 1990 by James Massey as I(Xn→Yn)=∑i=1nI(Xi;Yi|Yi−1), where Xn denotes the vector X1,X2,...,Xn and Yn denotes Y1,Y2,...,Yn. The directed information places an important role in characterizing the fundamental limits (channel capacity) of communication channels with or without feedback and gambling with causal side information.",
+        "revisionId": 1388650484,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "information-channel",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 154
+      }
+    },
     "concept-triadic-closure": {
       "conceptId": "concept-triadic-closure",
       "summary": "Triadic closure is the tendency, among three people A, B and C, for a link between B and C to form when A is linked to both. The idea was first suggested by the sociologist Georg Simmel in his 1908 book Soziologie. It helps explain and predict how networks grow, although it is only one of many mechanisms by which new connections form.",
@@ -3323,6 +3982,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 135
+      }
+    },
+    "concept-tsallis-entropy": {
+      "conceptId": "concept-tsallis-entropy",
+      "summary": "Tsallis entropy is a generalisation of the standard Boltzmann–Gibbs entropy of statistical physics. It is proportional to the expectation of the q-logarithm of a probability distribution.",
+      "wikipedia": {
+        "title": "Tsallis entropy",
+        "url": "https://en.wikipedia.org/wiki/Tsallis_entropy",
+        "description": "Generalization of the standard Boltzmann–Gibbs entropy",
+        "extract": "In physics, the Tsallis entropy is a generalization of the standard Boltzmann–Gibbs entropy. It is proportional to the expectation of the q-logarithm of a distribution.",
+        "revisionId": 1371336802,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Constantino Tsallis"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 164
       }
     },
     "concept-turing-patterns": {
@@ -3430,6 +4112,34 @@
     }
   },
   "people": {
+    "Abhijit Banerjee": {
+      "name": "Abhijit Banerjee",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Abhijit Banerjee",
+        "url": "https://en.wikipedia.org/wiki/Abhijit_Banerjee",
+        "description": "Indian-American economist (born 1961)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 159
+      }
+    },
+    "Abraham Lempel": {
+      "name": "Abraham Lempel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Abraham Lempel",
+        "url": "https://en.wikipedia.org/wiki/Abraham_Lempel",
+        "description": "Israeli computer scientist (1936–2023)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 155
+      }
+    },
     "Adam Ferguson": {
       "name": "Adam Ferguson",
       "researcherId": null,
@@ -3822,6 +4532,20 @@
         "row": 18
       }
     },
+    "C. R. Rao": {
+      "name": "C. R. Rao",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "C. R. Rao",
+        "url": "https://en.wikipedia.org/wiki/C._R._Rao",
+        "description": "Indian-American mathematician (1920–2023)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 173
+      }
+    },
     "Chao Tang": {
       "name": "Chao Tang",
       "researcherId": "person-chao-tang",
@@ -3920,6 +4644,34 @@
         "row": 117
       }
     },
+    "Claude Shannon": {
+      "name": "Claude Shannon",
+      "researcherId": "person-claude-shannon",
+      "wikipedia": {
+        "title": "Claude Shannon",
+        "url": "https://en.wikipedia.org/wiki/Claude_Shannon",
+        "description": "American mathematician (1916–2001)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 153
+      }
+    },
+    "Clive Granger": {
+      "name": "Clive Granger",
+      "researcherId": "person-clive-granger",
+      "wikipedia": {
+        "title": "Clive Granger",
+        "url": "https://en.wikipedia.org/wiki/Clive_Granger",
+        "description": "British economist and Nobel laureate (1934–2009)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 171
+      }
+    },
     "Colin Pittendrigh": {
       "name": "Colin Pittendrigh",
       "researcherId": null,
@@ -3932,6 +4684,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 57
+      }
+    },
+    "Constantino Tsallis": {
+      "name": "Constantino Tsallis",
+      "researcherId": "person-constantino-tsallis",
+      "wikipedia": {
+        "title": "Constantino Tsallis",
+        "url": "https://en.wikipedia.org/wiki/Constantino_Tsallis",
+        "description": "Brazilian physicist of Greek descent"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 172
+      }
+    },
+    "Cosma Shalizi": {
+      "name": "Cosma Shalizi",
+      "researcherId": "person-cosma-shalizi",
+      "wikipedia": {
+        "title": "Cosma Shalizi",
+        "url": "https://en.wikipedia.org/wiki/Cosma_Shalizi",
+        "description": "American physicist and statistician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 161
       }
     },
     "Damon Centola": {
@@ -3974,6 +4754,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 20
+      }
+    },
+    "David Hirshleifer": {
+      "name": "David Hirshleifer",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "David Hirshleifer",
+        "url": "https://en.wikipedia.org/wiki/David_Hirshleifer",
+        "description": "American economist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 157
+      }
+    },
+    "David Krakauer": {
+      "name": "David Krakauer",
+      "researcherId": "person-david-krakauer",
+      "wikipedia": {
+        "title": "David Krakauer (scientist)",
+        "url": "https://en.wikipedia.org/wiki/David_Krakauer_(scientist)",
+        "description": "American evolutionary biologist (born 1967)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 165
       }
     },
     "David Ruelle": {
@@ -4086,6 +4894,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 65
+      }
+    },
+    "Edwin Hutchins": {
+      "name": "Edwin Hutchins",
+      "researcherId": "person-edwin-hutchins",
+      "wikipedia": {
+        "title": "Edwin Hutchins",
+        "url": "https://en.wikipedia.org/wiki/Edwin_Hutchins",
+        "description": "American cognitive scientist (born 1948)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 163
+      }
+    },
+    "Everett Rogers": {
+      "name": "Everett Rogers",
+      "researcherId": "person-everett-rogers",
+      "wikipedia": {
+        "title": "Everett Rogers",
+        "url": "https://en.wikipedia.org/wiki/Everett_Rogers",
+        "description": "American communication theorist and sociologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 160
       }
     },
     "Floris Takens": {
@@ -4226,6 +5062,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 56
+      }
+    },
+    "Gerardo Beni": {
+      "name": "Gerardo Beni",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Gerardo Beni",
+        "url": "https://en.wikipedia.org/wiki/Gerardo_Beni",
+        "description": "American academic"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 162
       }
     },
     "Gregory Bateson": {
@@ -4396,6 +5246,34 @@
         "row": 104
       }
     },
+    "Ivo Welch": {
+      "name": "Ivo Welch",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Ivo Welch",
+        "url": "https://en.wikipedia.org/wiki/Ivo_Welch",
+        "description": "German economist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 158
+      }
+    },
+    "Jacob Ziv": {
+      "name": "Jacob Ziv",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jacob Ziv",
+        "url": "https://en.wikipedia.org/wiki/Jacob_Ziv",
+        "description": "Israeli electrical engineer (1931–2023)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 156
+      }
+    },
     "Jacques Hadamard": {
       "name": "Jacques Hadamard",
       "researcherId": null,
@@ -4422,6 +5300,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 102
+      }
+    },
+    "James Clerk Maxwell": {
+      "name": "James Clerk Maxwell",
+      "researcherId": "person-james-clerk-maxwell",
+      "wikipedia": {
+        "title": "James Clerk Maxwell",
+        "url": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
+        "description": "Scottish physicist and mathematician (1831–1879)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 169
       }
     },
     "James Crutchfield": {
@@ -4492,6 +5384,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 52
+      }
+    },
+    "Jessica Flack": {
+      "name": "Jessica Flack",
+      "researcherId": "person-jessica-flack",
+      "wikipedia": {
+        "title": "Jessica Flack",
+        "url": "https://en.wikipedia.org/wiki/Jessica_Flack",
+        "description": "Data scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 164
       }
     },
     "John Holland": {
@@ -4632,6 +5538,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 138
+      }
+    },
+    "Leo Szilard": {
+      "name": "Leo Szilard",
+      "researcherId": "person-leo-szilard",
+      "wikipedia": {
+        "title": "Leo Szilard",
+        "url": "https://en.wikipedia.org/wiki/Leo_Szilard",
+        "description": "Hungarian-American physicist and inventor (1898–1964)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 170
       }
     },
     "Leonhard Euler": {
@@ -5138,6 +6058,20 @@
         "row": 12
       }
     },
+    "Richard Leibler": {
+      "name": "Richard Leibler",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Richard Leibler",
+        "url": "https://en.wikipedia.org/wiki/Richard_Leibler",
+        "description": "American mathematician and cryptanalyst (1914 - 2003)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 167
+      }
+    },
     "Richard Stearns": {
       "name": "Richard Stearns",
       "researcherId": null,
@@ -5192,6 +6126,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 22
+      }
+    },
+    "Ronald Fisher": {
+      "name": "Ronald Fisher",
+      "researcherId": "person-ronald-fisher",
+      "wikipedia": {
+        "title": "Ronald Fisher",
+        "url": "https://en.wikipedia.org/wiki/Ronald_Fisher",
+        "description": "British polymath (1890–1962)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 168
+      }
+    },
+    "Rudolf Clausius": {
+      "name": "Rudolf Clausius",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Rudolf Clausius",
+        "url": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+        "description": "German physicist and mathematician (1822–1888)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 154
       }
     },
     "Rudolf Kálmán": {
@@ -5276,6 +6238,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 152
+      }
+    },
+    "Shun'ichi Amari": {
+      "name": "Shun'ichi Amari",
+      "researcherId": "person-shunichi-amari",
+      "wikipedia": {
+        "title": "Shun'ichi Amari",
+        "url": "https://en.wikipedia.org/wiki/Shun'ichi_Amari",
+        "description": "Japanese scholar (born 1936)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 174
+      }
+    },
+    "Solomon Kullback": {
+      "name": "Solomon Kullback",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Solomon Kullback",
+        "url": "https://en.wikipedia.org/wiki/Solomon_Kullback",
+        "description": "American cryptanalyst and mathematician (1907–1994)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 166
       }
     },
     "Stafford Beer": {

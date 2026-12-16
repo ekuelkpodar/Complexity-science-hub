@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 136,
+  "conceptsWithContent": 164,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -38,6 +38,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Collective_motion"
     },
     {
+      "concept": "Collective Information Processing",
+      "originalUrl": "https://en.wikipedia.org/wiki/Collective_Information_Processing",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Collective_intelligence"
+    },
+    {
       "concept": "Complex Adaptive Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Complex_Adaptive_Systems",
       "originalStatus": "missing",
@@ -64,6 +71,13 @@
       "originalStatus": "disambiguation",
       "originalResolvedTitle": "Complexity theory",
       "correctedUrl": "https://en.wikipedia.org/wiki/Complex_system"
+    },
+    {
+      "concept": "Compressibility",
+      "originalUrl": "https://en.wikipedia.org/wiki/Compressibility",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Compressibility",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Data_compression"
     },
     {
       "concept": "Contagion Models",
@@ -171,6 +185,34 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Holon_(philosophy)"
     },
     {
+      "concept": "Information Cascades",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Cascades",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Information_cascade"
+    },
+    {
+      "concept": "Information Diffusion",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Diffusion",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Diffusion_of_innovations"
+    },
+    {
+      "concept": "Information Flow",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Flow",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Transfer_entropy"
+    },
+    {
+      "concept": "Information Propagation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Propagation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_contagion"
+    },
+    {
       "concept": "Intervention Theory",
       "originalUrl": "https://en.wikipedia.org/wiki/Intervention_Theory",
       "originalStatus": "missing",
@@ -262,6 +304,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Power_law"
     },
     {
+      "concept": "Shannon Information",
+      "originalUrl": "https://en.wikipedia.org/wiki/Shannon_Information",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Information_content"
+    },
+    {
       "concept": "Small World Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Small_World_Networks",
       "originalStatus": "missing",
@@ -325,7 +374,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     }
   ],
-  "peopleWithLinks": 151,
+  "peopleWithLinks": 173,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -349,7 +398,7 @@
       "domain": "Information and Complexity",
       "order": 4,
       "concepts": 34,
-      "withContent": 1
+      "withContent": 29
     },
     {
       "domain": "Computational Complexity Science",
@@ -385,7 +434,7 @@
       "domain": "Collective Intelligence",
       "order": 10,
       "concepts": 27,
-      "withContent": 0
+      "withContent": 1
     },
     {
       "domain": "Urban Complexity",

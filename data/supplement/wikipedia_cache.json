@@ -2,6 +2,26 @@
   "source": "https://en.wikipedia.org/wiki/",
   "license": "Text from Wikipedia, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
   "pages": {
+    "Abhijit Banerjee": {
+      "status": "ok",
+      "title": "Abhijit Banerjee",
+      "pageId": 18961973,
+      "revisionId": 1389914171,
+      "description": "Indian-American economist (born 1961)",
+      "extract": "Abhijit Vinayak Banerjee (Bengali pronunciation: [obʱid͡ʒit̪ binae̯ɔk bɔnd̪opad̪ʱːae̯]; born 21 February 1961) is an Indian American economist who is currently the Lemann Foundation Professor in Economics at the University of Zurich (UZH). He is co-founder and co-director of the Abdul Latif Jameel Poverty Action Lab (J-PAL), an MIT based global research center promoting the use of scientific evidence to inform poverty alleviation strategies. In 2019, Banerjee shared the Nobel Memorial Prize in Economic Sciences with Esther Duflo and Michael Kremer, \"for their experimental approach to alleviating global poverty.\" He and Esther Duflo are married, and became the sixth married couple to jointly win a Nobel or Nobel Memorial Prize. In July 2026, Banerjee and Duflo joined the faculty of the UZH School of Business, Economics, and Informatics where they launched the Lemann Collaborative.\nBanerjee's academic appointments include being a fellow of the Econometric Society, a member of the National Academy of Sciences, and a fellow of the American Academy of Arts and Sciences. In 1994, he received a Sloan Research Fellowship, awarded annually to early career researchers with the \"potential to revolutionize their fields.\" According to Research Papers in Economics, Banerjee is among the most productive development economists in the world, ranking in the top 75 researchers by total research output.",
+      "url": "https://en.wikipedia.org/wiki/Abhijit_Banerjee",
+      "fetched": "2026-12-16"
+    },
+    "Abraham Lempel": {
+      "status": "ok",
+      "title": "Abraham Lempel",
+      "pageId": 1924307,
+      "revisionId": 1371960976,
+      "description": "Israeli computer scientist (1936–2023)",
+      "extract": "Abraham Lempel (Hebrew: אברהם למפל; 10 February 1936 – 4 February 2023) was an Israeli computer scientist and one of the fathers of the LZ family of lossless data compression algorithms.",
+      "url": "https://en.wikipedia.org/wiki/Abraham_Lempel",
+      "fetched": "2026-12-16"
+    },
     "Adam Ferguson": {
       "status": "ok",
       "title": "Adam Ferguson",
@@ -176,6 +196,16 @@
       "url": "https://en.wikipedia.org/wiki/Alfr%C3%A9d_R%C3%A9nyi",
       "fetched": "2026-12-16"
     },
+    "Algorithmic Information Theory": {
+      "status": "redirect",
+      "title": "Algorithmic information theory",
+      "pageId": 2829647,
+      "revisionId": 1391354827,
+      "description": "Subfield of information theory and computer science",
+      "extract": "Algorithmic information theory (AIT) is a branch of theoretical computer science that concerns itself with the relationship between computation and information of computably generated objects (as opposed to stochastically generated), such as strings or any other data structure. In other words, it is shown within algorithmic information theory that computational incompressibility \"mimics\" (except for a constant that only depends on the chosen universal programming language) the relations or inequalities found in information theory. According to Gregory Chaitin, it is \"the result of putting Shannon's information theory and Turing's computability theory into a cocktail shaker and shaking vigorously.\"\nBesides the formalization of a universal measure for irreducible information content of computably generated objects, some main achievements of AIT were to show that: in fact algorithmic complexity follows (in the self-delimited case) the same inequalities (except for a constant) that entropy does, as in classical information theory; randomness is incompressibility; and, within the realm of randomly generated software, the probability of occurrence of any data structure is of the order of the shortest program that generates it when running on a universal machine.\nAIT principally studies measures of irreducible information content of strings (or other data structures). Because most mathematical objects can be described in terms of strings, or as the limit of a sequence of strings, it can be used to study a wide variety of mathematical objects, including integers. One of the main motivations behind AIT is the very study of the information carried by mathematical objects as in the field of metamathematics, e.g., as shown by the incompleteness results mentioned below. Other main motivations came from surpassing the limitations of classical information theory for single and fixed objects, formalizing the concept of randomness, and finding a meaningful probabilistic inference without prior knowledge of the probability distribution (e.g., whether it is independent and identically distributed, Markovian, or even stationary). In this way, AIT is known to be basically founded upon three main mathematical concepts and the relations between them: algorithmic complexity, algorithmic randomness, and algorithmic probability.",
+      "url": "https://en.wikipedia.org/wiki/Algorithmic_information_theory",
+      "fetched": "2026-12-16"
+    },
     "Algorithmic complexity": {
       "status": "disambiguation",
       "title": "Algorithmic complexity",
@@ -184,6 +214,16 @@
       "description": "Topics referred to by the same term",
       "extract": "Algorithmic complexity may refer to:",
       "url": "https://en.wikipedia.org/wiki/Algorithmic_complexity",
+      "fetched": "2026-12-16"
+    },
+    "Algorithmic information theory": {
+      "status": "ok",
+      "title": "Algorithmic information theory",
+      "pageId": 2829647,
+      "revisionId": 1391354827,
+      "description": "Subfield of information theory and computer science",
+      "extract": "Algorithmic information theory (AIT) is a branch of theoretical computer science that concerns itself with the relationship between computation and information of computably generated objects (as opposed to stochastically generated), such as strings or any other data structure. In other words, it is shown within algorithmic information theory that computational incompressibility \"mimics\" (except for a constant that only depends on the chosen universal programming language) the relations or inequalities found in information theory. According to Gregory Chaitin, it is \"the result of putting Shannon's information theory and Turing's computability theory into a cocktail shaker and shaking vigorously.\"\nBesides the formalization of a universal measure for irreducible information content of computably generated objects, some main achievements of AIT were to show that: in fact algorithmic complexity follows (in the self-delimited case) the same inequalities (except for a constant) that entropy does, as in classical information theory; randomness is incompressibility; and, within the realm of randomly generated software, the probability of occurrence of any data structure is of the order of the shortest program that generates it when running on a universal machine.\nAIT principally studies measures of irreducible information content of strings (or other data structures). Because most mathematical objects can be described in terms of strings, or as the limit of a sequence of strings, it can be used to study a wide variety of mathematical objects, including integers. One of the main motivations behind AIT is the very study of the information carried by mathematical objects as in the field of metamathematics, e.g., as shown by the incompleteness results mentioned below. Other main motivations came from surpassing the limitations of classical information theory for single and fixed objects, formalizing the concept of randomness, and finding a meaningful probabilistic inference without prior knowledge of the probability distribution (e.g., whether it is independent and identically distributed, Markovian, or even stationary). In this way, AIT is known to be basically founded upon three main mathematical concepts and the relations between them: algorithmic complexity, algorithmic randomness, and algorithmic probability.",
+      "url": "https://en.wikipedia.org/wiki/Algorithmic_information_theory",
       "fetched": "2026-12-16"
     },
     "Allometry": {
@@ -470,6 +510,16 @@
       "url": "https://en.wikipedia.org/wiki/C._D._Broad",
       "fetched": "2026-12-16"
     },
+    "C. R. Rao": {
+      "status": "ok",
+      "title": "C. R. Rao",
+      "pageId": 1418009,
+      "revisionId": 1387677558,
+      "description": "Indian-American mathematician (1920–2023)",
+      "extract": "Prof. Calyampudi Radhakrishna Rao FRS (10 September 1920 – 22 August 2023) was an Indian-American mathematician and statistician. He was professor emeritus at Pennsylvania State University and research professor at the University at Buffalo. Rao was honoured by numerous colloquia, honorary degrees, and festschrifts and was awarded the US National Medal of Science in 2002. The American Statistical Association has described him as \"a living legend\" whose work has influenced not just statistics, but has had far reaching implications for fields as varied as economics, genetics, anthropology, geology, national planning, demography, biometry, and medicine.\" The Times of India listed Rao as one of the top 10 Indian scientists of all time.\nIn 2023, Rao was awarded the International Prize in Statistics, an award often touted as the \"statistics' equivalent of the Nobel Prize\". Rao was also a Senior Policy and Statistics advisor for the Indian Heart Association non-profit focused on raising South Asian cardiovascular disease awareness.",
+      "url": "https://en.wikipedia.org/wiki/C._R._Rao",
+      "fetched": "2026-12-16"
+    },
     "Cascading Failures": {
       "status": "ok",
       "title": "Cascading Failures",
@@ -490,6 +540,14 @@
       "url": "https://en.wikipedia.org/wiki/Cascading_failure",
       "fetched": "2026-12-16"
     },
+    "Causal States": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Causal state": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Centrality": {
       "status": "ok",
       "title": "Centrality",
@@ -498,6 +556,36 @@
       "description": "Degree of connectedness within a graph",
       "extract": "In graph theory and network analysis, indicators of centrality assign numbers or rankings to nodes within a graph corresponding to their network position. Applications include identifying the most influential person(s) in a social network, key infrastructure nodes in the Internet or urban networks, super-spreaders of disease, and brain networks. Centrality concepts were first developed in social network analysis, and many of the terms used to measure centrality reflect their sociological origin. Over time, the concept has expanded substantially, leading to the development of hundreds of distinct centrality measures, the most comprehensive listing of which is documented in the CentralityZoo online catalogue.",
       "url": "https://en.wikipedia.org/wiki/Centrality",
+      "fetched": "2026-12-16"
+    },
+    "Chaitin Complexity": {
+      "status": "redirect",
+      "title": "Kolmogorov complexity",
+      "pageId": 1635,
+      "revisionId": 1383504791,
+      "description": "Measure of algorithmic complexity",
+      "extract": "In algorithmic information theory (a subfield of computer science and mathematics), the Kolmogorov complexity of an object, such as a piece of text, is the length of a shortest computer program (in a predetermined programming language) that produces the object as output. It is a measure of the computational resources needed to specify the object, and is also known as algorithmic complexity, Solomonoff–Kolmogorov–Chaitin complexity, program-size complexity, descriptive complexity, or algorithmic entropy. It is named after Andrey Kolmogorov, who first published on the subject in 1963 and is a generalization of classical information theory.\nThe notion of Kolmogorov complexity can be used to state and prove impossibility results akin to Cantor's diagonal argument, Gödel's incompleteness theorem, and Turing's halting problem. In particular, no program P computing a lower bound for each text's Kolmogorov complexity can return a value essentially larger than P's own length (see section § Chaitin's incompleteness theorem); hence no single program can compute the exact Kolmogorov complexity for infinitely many texts.",
+      "url": "https://en.wikipedia.org/wiki/Kolmogorov_complexity",
+      "fetched": "2026-12-16"
+    },
+    "Chaitin's constant": {
+      "status": "ok",
+      "title": "Chaitin's constant",
+      "pageId": 6205,
+      "revisionId": 1384934621,
+      "description": "Halting probability of  a random computer program",
+      "extract": "In the computer science subfield of algorithmic information theory, a Chaitin constant, Chaitin omega number, or halting probability is a real number that, informally speaking, represents the probability that a randomly constructed program will halt. These numbers are formed from a construction due to Gregory Chaitin.\nAlthough there are infinitely many halting probabilities, one for each (universal, see below) method of encoding programs, it is common to use the letter Ω to refer to them as if there were only one. Because Ω depends on the program encoding used, it is sometimes called Chaitin's construction when not referring to any specific encoding.\nEach halting probability is a normal and transcendental real number that is not computable, which means that there is no algorithm to compute its digits. Each halting probability is Martin-Löf random, meaning there is not even any algorithm which can reliably guess its digits.",
+      "url": "https://en.wikipedia.org/wiki/Chaitin's_constant",
+      "fetched": "2026-12-16"
+    },
+    "Channel capacity": {
+      "status": "ok",
+      "title": "Channel capacity",
+      "pageId": 231204,
+      "revisionId": 1383999960,
+      "description": "Information-theoretical limit on transmission rate in a communication channel",
+      "extract": "Channel capacity, in electrical engineering, computer science, and information theory, is the theoretical maximum rate at which information can be reliably transmitted over a communication channel.\nFollowing the terms of the noisy-channel coding theorem, the channel capacity of a given channel is the highest information rate (in units of information per unit time) that can be achieved with arbitrarily small error probability.\nInformation theory, developed by Claude E. Shannon in 1948, defines the notion of channel capacity and provides a mathematical model by which it may be computed. The key result states that the capacity of the channel, as defined above, is given by the maximum of the mutual information between the input and output of the channel, where the maximization is with respect to the input distribution.\nThe notion of channel capacity has been central to the development of modern wireline and wireless communication systems, with the advent of novel error correction coding mechanisms that have resulted in achieving performance very close to the limits promised by channel capacity.",
+      "url": "https://en.wikipedia.org/wiki/Channel_capacity",
       "fetched": "2026-12-16"
     },
     "Chao Tang": {
@@ -574,6 +662,10 @@
       "url": "https://en.wikipedia.org/wiki/Christiaan_Huygens",
       "fetched": "2026-12-16"
     },
+    "Christoph Bandt": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Christos Faloutsos": {
       "status": "ok",
       "title": "Christos Faloutsos",
@@ -592,6 +684,26 @@
       "description": "French mathematician (1926–2002)",
       "extract": "Claude Jacques Berge (5 June 1926 – 30 June 2002) was a French mathematician, recognized as one of the modern founders of combinatorics and graph theory.",
       "url": "https://en.wikipedia.org/wiki/Claude_Berge",
+      "fetched": "2026-12-16"
+    },
+    "Claude Shannon": {
+      "status": "ok",
+      "title": "Claude Shannon",
+      "pageId": 5693,
+      "revisionId": 1391265072,
+      "description": "American mathematician (1916–2001)",
+      "extract": "Claude Elwood Shannon (April 30, 1916 – February 24, 2001) was an American polymath who was a mathematician, electrical engineer, computer scientist, cryptographer, and inventor known as the \"father of information theory\" and is generally credited with laying the foundations of the Information Age.\nShannon was among the first to describe the use of Boolean algebra—essential to all digital electronic circuits—and helped found the field of artificial intelligence. The roboticist Rodney Brooks declared Shannon the 20th century engineer who contributed the most to 21st century technologies, and the mathematician Solomon W. Golomb described his intellectual achievement as \"one of the greatest of the twentieth century\".\nAt the University of Michigan, Shannon graduated with Bachelor of Science degrees in electrical engineering and mathematics, both in 1936. The following year, in his MIT electrical engineering master's thesis \"A Symbolic Analysis of Relay and Switching Circuits\", he demonstrated that electrical applications of Boolean algebra could construct any logical numerical relationship, thereby establishing the theory behind digital computing and digital circuits. Called by some the most important master's thesis of all time, it is the \"birth certificate of the digital revolution\", and started him in a lifetime of work that led him to win a Kyoto Prize in 1985. He graduated from MIT in 1940 with a PhD in mathematics; his thesis, which focused on genetics, contained important results though it remained unpublished and relatively unknown until recently.\nShannon contributed to the field of cryptanalysis for national defense of the United States during World War II, including his fundamental work on codebreaking and secure telecommunications, writing a paper which is considered one of the foundational pieces of modern cryptography, with his work described as \"a turning point, and marked the closure of classical cryptography and the beginning of modern cryptography\". His work was foundational for symmetric-key cryptography, including the work of Horst Feistel, the Data Encryption Standard (DES), and the Advanced Encryption Standard (AES). As a result, Shannon has been called the \"founding father of modern cryptography\".\nHis 1948 paper \"A Mathematical Theory of Communication\" laid the foundations for the field of information theory, referred to as a \"blueprint for the digital era\" by electrical engineer Robert G. Gallager and \"the Magna Carta of the Information Age\" by Scientific American. Golomb compared Shannon's influence on the digital age to that which \"the inventor of the alphabet has had on literature\". Shannon is also regarded as the most important post-1948 contributor to the theory. Advancements across multiple scientific disciplines utilized Shannon's theory—including the invention of the compact disc, the development of the Internet, the commercialization of mobile telephony, and the understanding of black holes. He formally introduced the term \"bit\", and was a co-inventor of both pulse-code modulation and the first wearable computer. He also invented the concept of a signal-flow graph and evaluation of the graph determinant.\nShannon joined the Central Intelligence Agency's Special Cryptologic Advisory Group in 1951. From 1956 to 1978, he was a professor at MIT. He also made numerous contributions to the field of artificial intelligence, including co-organizing the 1956 Dartmouth workshop, considered to be the discipline's founding event, and papers on the programming of chess computers. His Theseus machine was the first electrical device to learn by trial and error, being one of the first examples of artificial intelligence.",
+      "url": "https://en.wikipedia.org/wiki/Claude_Shannon",
+      "fetched": "2026-12-16"
+    },
+    "Clive Granger": {
+      "status": "ok",
+      "title": "Clive Granger",
+      "pageId": 480148,
+      "revisionId": 1368881537,
+      "description": "British economist and Nobel laureate (1934–2009)",
+      "extract": "Sir Clive William John Granger (/ˈɡreɪndʒər/; 4 September 1934 – 27 May 2009) was a British econometrician known for his contributions to nonlinear time series analysis. He taught in Britain, at the University of Nottingham and in the United States, at the University of California, San Diego. Granger was awarded the Nobel Memorial Prize in Economic Sciences in 2003 in recognition of the contributions that he and his co-winner, Robert F. Engle, had made to the analysis of time series data. This work fundamentally changed the way in which economists analyse financial and macroeconomic data.",
+      "url": "https://en.wikipedia.org/wiki/Clive_Granger",
       "fetched": "2026-12-16"
     },
     "Clustering coefficient": {
@@ -624,8 +736,30 @@
       "url": "https://en.wikipedia.org/wiki/Colin_Pittendrigh",
       "fetched": "2026-12-16"
     },
+    "Collective Computation": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Collective Dynamics": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Collective Information Processing": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Collective computation": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Collective intelligence": {
+      "status": "ok",
+      "title": "Collective intelligence",
+      "pageId": 20756850,
+      "revisionId": 1388222636,
+      "description": "Group intelligence that emerges from collective efforts",
+      "extract": "Collective intelligence (CI) or group intelligence (GI) is the emergent ability of groups, whether composed of humans alone, animals, or networks of humans and artificial agents, to solve problems, make decisions, or generate knowledge more effectively than individuals alone, through either cooperation or by aggregation of diverse information, perspectives, and behaviors. The term swarm intelligence (SI) is sometimes used interchangeably with collective intelligence but is simply one instance of it.\nCollective intelligence encompasses not only complex adaptive systems, which self-organize and adapt in dynamic environments, but also creative and cognitive processes observed in social groups, which are often referred to as the wisdom of crowds. In this context, collective judgments, sometimes from non-experts, often exceed the accuracy of expert predictions, as illustrated by Francis Galton's famous experiment on estimating the weight of an ox. Contemporary theorists have posited that intelligence can be interpreted as an emergent collective process that manifests across various biological and social scales, including neural, organismal, and group levels.\nThe term appears in sociobiology, political science and in the context of mass peer review and crowdsourcing applications. It may involve consensus decision-making, social capital and formalisms such as voting systems, social media and other means of quantifying mass activity. Collective intelligence should not be conflated with metaphysical theories of panpsychism or with claims about group consciousness. These concern the fundamental nature of the mind, and the possibility that consciousness is a ubiquitous or emergent property. The empirical study of collective intelligence, however, focuses on observable mechanisms by which groups coordinate information, tasks or problem-solving.\nThe term group intelligence is sometimes used interchangeably with the term collective intelligence. Anita Woolley presents collective intelligence as a measure of group intelligence and group creativity. The idea is that a measure of collective intelligence covers a broad range of features of the group, mainly group composition and group interaction. The features of composition that lead to increased levels of collective intelligence in groups include criteria such as higher numbers of women in the group as well as increased diversity of the group.\nCollective intelligence is attributed to bacteria and animals, but also algorithmic governance. It can be understood as an emergent property from the synergies among:\nOr it can be more narrowly understood as an emergent property between people and ways of processing information. This notion of collective intelligence is referred to as \"symbiotic intelligence\" by Norman Lee Johnson. The concept is used in sociology, business, computer science and mass communications: it also appears in science fiction.\nPierre Lévy defines collective intelligence as \"a form of universally distributed intelligence, constantly enhanced, coordinated in real time, and resulting in the effective mobilization of skills. (...) The basis and goal of collective intelligence is mutual recognition and enrichment of individuals rather than the cult of fetishized or hypostatized communities.\"\nAccording to Lévy and Derrick de Kerckhove, it refers to capacity of networked ICTs (Information communication technologies) to enhance the collective pool of social knowledge by simultaneously expanding the extent of human interactions.\nA broader definition was provided by Geoff Mulgan in a series of lectures and reports from 2006 onwards and in the book Big Mind, which proposed a framework for analysing any thinking system, including both human and machine intelligence, in terms of functional elements (observation, prediction, creativity, judgement etc.), learning loops and forms of organisation. The aim was to provide a way to diagnose, and improve, the collective intelligence of a city, business, NGO or parliament.\nCollective intelligence strongly contributes to the shift of knowledge and power from the individual to the collective. According to Eric S. Raymond in 1998 and JC Herz in 2005, open-source intelligence will eventually generate superior outcomes to knowledge generated by proprietary software developed within corporations. Media theorist Henry Jenkins sees collective intelligence as an 'alternative source of media power', related to convergence culture. He draws attention to education and the way people are learning to participate in knowledge cultures outside formal learning settings. Henry Jenkins criticizes schools which promote 'autonomous problem solvers and self-contained learners' while remaining hostile to learning through the means of collective intelligence. Both Pierre Lévy and Henry Jenkins support the claim that collective intelligence is important for democratization, as it is interlinked with knowledge-based culture and sustained by collective idea sharing, and thus contributes to a better understanding of diverse society.\nSimilar to the g factor (g) for general individual intelligence, a new scientific understanding of collective intelligence aims to extract a general collective intelligence factor c factor for groups indicating a group's ability to perform a wide range of tasks, although the score is not a quotient per se.\nCollective intelligence is often facilitated by digital communication platforms and collaborative technologies.",
+      "url": "https://en.wikipedia.org/wiki/Collective_intelligence",
       "fetched": "2026-12-16"
     },
     "Collective motion": {
@@ -742,6 +876,26 @@
       "url": "https://en.wikipedia.org/wiki/Complexity_theory_and_organizations",
       "fetched": "2026-12-16"
     },
+    "Compressibility": {
+      "status": "ok",
+      "title": "Compressibility",
+      "pageId": 166084,
+      "revisionId": 1355034281,
+      "description": "Parameter used to calculate the volume change of a fluid or solid in response to pressure",
+      "extract": "In thermodynamics and fluid mechanics, the compressibility (also known as the coefficient of compressibility or, if the temperature is held constant, the isothermal compressibility) is a measure of the instantaneous relative volume change of a fluid or solid as a response to a pressure (or mean stress) change. In its simple form, the compressibility κ (denoted β in some fields) may be expressed as [equation omitted — see the article]\nwhere V is volume and p is pressure. The choice to define compressibility as the negative of the fraction makes compressibility positive in the (usual) case that an increase in pressure induces a reduction in volume. The reciprocal of compressibility at fixed temperature is called the isothermal bulk modulus.",
+      "url": "https://en.wikipedia.org/wiki/Compressibility",
+      "fetched": "2026-12-16"
+    },
+    "Computational Mechanics": {
+      "status": "redirect",
+      "title": "Computational mechanics",
+      "pageId": 5205878,
+      "revisionId": 1373953718,
+      "description": "Application of mechanics using computational methods",
+      "extract": "Computational mechanics is the discipline concerned with the use of computational methods to study phenomena governed by the principles of mechanics. Before the emergence of computational science (also called scientific computing) as a \"third way\" besides theoretical and experimental sciences, computational mechanics was widely considered to be a sub-discipline of applied mechanics. It is now considered to be a sub-discipline within computational science.",
+      "url": "https://en.wikipedia.org/wiki/Computational_mechanics",
+      "fetched": "2026-12-16"
+    },
     "Computational complexity": {
       "status": "ok",
       "title": "Computational complexity",
@@ -772,6 +926,10 @@
       "url": "https://en.wikipedia.org/wiki/Computational_mechanics",
       "fetched": "2026-12-16"
     },
+    "Computational mechanics (complexity)": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Configuration model": {
       "status": "ok",
       "title": "Configuration model",
@@ -780,6 +938,16 @@
       "description": "Family of random graph models",
       "extract": "In network science, the Configuration Model is a family of random graph models designed to generate networks from a given degree sequence. Unlike simpler models such as the Erdős–Rényi model, Configuration Models preserve the degree of each vertex as a pre-defined property. This flexibility allows the modeler to construct networks with arbitrary degree distributions, making it widely used as a reference model for real-life networks, particularly in social, biological, and technological domains. The concept of \"Configuration Model\" was first introduced by Béla Bollobás, who laid the foundation for its application in graph theory and network science.",
       "url": "https://en.wikipedia.org/wiki/Configuration_model",
+      "fetched": "2026-12-16"
+    },
+    "Constantino Tsallis": {
+      "status": "ok",
+      "title": "Constantino Tsallis",
+      "pageId": 3592142,
+      "revisionId": 1377318286,
+      "description": "Brazilian physicist of Greek descent",
+      "extract": "Constantino Tsallis (/ˈsælɪs/; Greek: Κωνσταντίνος Τσάλλης [ˈtsalis]; born 4 November 1943) is a naturalized Brazilian physicist of Greek descent, working in Rio de Janeiro at Centro Brasileiro de Pesquisas Físicas (CBPF), Brazil. He is known for the development of Tsallis statistics used in non-equilibrium thermodynamics.",
+      "url": "https://en.wikipedia.org/wiki/Constantino_Tsallis",
       "fetched": "2026-12-16"
     },
     "Contagion (sociology)": {
@@ -802,6 +970,16 @@
     },
     "Coordination theory": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Cosma Shalizi": {
+      "status": "ok",
+      "title": "Cosma Shalizi",
+      "pageId": 6307285,
+      "revisionId": 1385690193,
+      "description": "American physicist and statistician",
+      "extract": "Cosma Rohilla Shalizi (born February 28, 1974) is an associate professor in the Department of Statistics at Carnegie Mellon University in Pittsburgh.",
+      "url": "https://en.wikipedia.org/wiki/Cosma_Shalizi",
       "fetched": "2026-12-16"
     },
     "Coupled Systems": {
@@ -892,6 +1070,16 @@
       "url": "https://en.wikipedia.org/wiki/S._Daniel_Abraham",
       "fetched": "2026-12-16"
     },
+    "Data compression": {
+      "status": "ok",
+      "title": "Data compression",
+      "pageId": 8013,
+      "revisionId": 1390643295,
+      "description": "Compact encoding of digital data",
+      "extract": "In information theory, data compression, source coding, or bit-rate reduction is the process of encoding information using fewer bits than the original representation. Any particular compression is either lossy or lossless. Lossless compression reduces bits by identifying and eliminating statistical redundancy. No information is lost in lossless compression. Lossy compression reduces bits by removing unnecessary or less important information. Typically, a device that performs data compression is referred to as an encoder, and one that performs the reversal of the process (decompression) as a decoder.\nThe process of reducing the size of a data file is often referred to as data compression. In the context of data transmission, it is called source coding: encoding is done at the source of the data before it is stored or transmitted. Source coding should not be confused with channel coding, for error detection and correction or line coding, the means for mapping data onto a signal.\nData compression algorithms present a space–time complexity trade-off between the bytes needed to store or transmit information, and the computational resources needed to perform the encoding and decoding. The design of data compression schemes involves balancing the degree of compression, the amount of distortion introduced (when using lossy data compression), and the computational resources or time required to compress and decompress the data.",
+      "url": "https://en.wikipedia.org/wiki/Data_compression",
+      "fetched": "2026-12-16"
+    },
     "David Chalmers": {
       "status": "ok",
       "title": "David Chalmers",
@@ -900,6 +1088,36 @@
       "description": "Australian philosopher and cognitive scientist (born 1966)",
       "extract": "David John Chalmers (/ˈtʃɑːmərz/ CHAH-mərz; born 20 April 1966) is an Australian philosopher and cognitive scientist, specializing in philosophy of mind and philosophy of language. He is a professor of philosophy and neural science at New York University (NYU), as well as co-director of NYU's Center for Mind, Brain and Consciousness (along with Ned Block). In 2006, he was elected a fellow of the Australian Academy of the Humanities. In 2013, he was elected as a fellow of the American Academy of Arts and Sciences.\nChalmers is best known for formulating the hard problem of consciousness, and for popularizing the philosophical zombie thought experiment.\nChalmers and David Bourget, a philosopher from Québec, co-founded PhilPapers; a database of journal articles for philosophers.",
       "url": "https://en.wikipedia.org/wiki/David_Chalmers",
+      "fetched": "2026-12-16"
+    },
+    "David Hirshleifer": {
+      "status": "ok",
+      "title": "David Hirshleifer",
+      "pageId": 15665430,
+      "revisionId": 1390372078,
+      "description": "American economist",
+      "extract": "David Hirshleifer is an American economist who is currently the David G. Kirby Professor of Behavior Economics at the University of Southern California Marshall School of Business. From 2006 to 2021 he was a Distinguished Professor of Finance and Economics at the University of California, Irvine, where he also held the Merage Chair in Business Growth. From 2018 to 2019, he served as President of the American Finance Association, and is an associate at the NBER. Previously, he was a professor at UCLA, the University of Michigan, and Ohio State University. His research is mostly related to behavioral finance and informational cascades. In 2007, he was listed as one of the 100 most-cited economists in the world by Web of Science. On Google Scholar, he has more than 60,000 citations.",
+      "url": "https://en.wikipedia.org/wiki/David_Hirshleifer",
+      "fetched": "2026-12-16"
+    },
+    "David Krakauer": {
+      "status": "disambiguation",
+      "title": "David Krakauer",
+      "pageId": 71224873,
+      "revisionId": 1096474562,
+      "description": "Topics referred to by the same term",
+      "extract": "David Krakauer may refer to:",
+      "url": "https://en.wikipedia.org/wiki/David_Krakauer",
+      "fetched": "2026-12-16"
+    },
+    "David Krakauer (scientist)": {
+      "status": "ok",
+      "title": "David Krakauer (scientist)",
+      "pageId": 54905946,
+      "revisionId": 1320798741,
+      "description": "American evolutionary biologist (born 1967)",
+      "extract": "David C. Krakauer (born December 28, 1967) is an American evolutionary biologist. He is the president and William H. Miller Professor of Complex Systems at the Santa Fe Institute.",
+      "url": "https://en.wikipedia.org/wiki/David_Krakauer_(scientist)",
       "fetched": "2026-12-16"
     },
     "David Ruelle": {
@@ -966,8 +1184,28 @@
       "url": "https://en.wikipedia.org/wiki/Chaos_theory",
       "fetched": "2026-12-16"
     },
+    "Diffusion (business)": {
+      "status": "ok",
+      "title": "Diffusion (business)",
+      "pageId": 242495,
+      "revisionId": 1276796479,
+      "description": "Process by which the market accepts a new idea or product",
+      "extract": "In business, diffusion is the process by which a new idea or new product is accepted by the market. The rate of diffusion is the speed with which the new idea spreads from one consumer to the next. Adoption is the reciprocal process as viewed from a consumer perspective rather than distributor; it is similar to diffusion except that it deals with the psychological processes an individual goes through, rather than an aggregate market process.",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_(business)",
+      "fetched": "2026-12-16"
+    },
     "Diffusion Processes": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Diffusion of innovations": {
+      "status": "ok",
+      "title": "Diffusion of innovations",
+      "pageId": 1123434,
+      "revisionId": 1387323530,
+      "description": "Theory on how and why new ideas spread",
+      "extract": "Diffusion of innovations is a theory that seeks to explain how, why, and at what rate new ideas and technology spread. The theory was popularized by Everett Rogers in his book Diffusion of Innovations, first published in 1962. Rogers argues that diffusion is the process by which an innovation is communicated through certain channels over time among the participants in a social system. The origins of the diffusion of innovations theory are varied and span multiple disciplines. This concept has also influenced modern design and human-computer interaction.\nRogers proposes that five main elements influence the spread of a new idea: the innovation itself, adopters, communication channels, time, and a social system. This process relies heavily on social capital. The innovation must be widely adopted in order to self-sustain. Within the rate of adoption, there is a point at which an innovation reaches critical mass. In 1989, management consultants working at the consulting firm Regis McKenna, Inc. theorized that this point lies at the boundary between the early adopters and the early majority. This gap between niche appeal and mass (self-sustained) adoption was originally labeled \"the marketing chasm\".\nThe categories of adopters are innovators, early adopters, early majority, late majority, and laggards. Diffusion manifests itself in different ways and is highly subject to the type of adopters and innovation-decision process. The criterion for the adopter categorization is innovativeness, defined as the degree to which an individual adopts a new idea.",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_of_innovations",
       "fetched": "2026-12-16"
     },
     "Diffusion process": {
@@ -994,8 +1232,38 @@
       "url": "https://en.wikipedia.org/wiki/Directed_graph",
       "fetched": "2026-12-16"
     },
+    "Distributed Cognition": {
+      "status": "redirect",
+      "title": "Distributed cognition",
+      "pageId": 989154,
+      "revisionId": 1391873771,
+      "description": "Psychologic theory",
+      "extract": "Distributed cognition is an approach to cognitive science research that was developed by cognitive anthropologist Edwin Hutchins during the 1990s.\nHutchins argues that mental representations, which classical cognitive science held are within the individual brain, are actually distributed in sociocultural systems that constitute the tools to think and perceive the world. Thus, an individual can perceive the specific environment and organize his perceptions following typical mental representations of his sociocultural system. According to Hutchins, cognition involves not only the brain but also external artifacts, work teams made up of several people, and cultural systems for interpreting reality (mythical, scientific, or otherwise). Hutchins' distributed cognition theory explains mental processes by taking as the fundamental unit of analysis \"a collection of individuals and artifacts and their relations to each other in a particular work practice\". Distributed cognition theory is part of the interdisciplinary field of embodied cognitive science, also called embodied cognition.\nHutchins' distributed cognition theory influenced philosopher Andy Clark, who shortly after proposed his own version of the theory, calling it \"extended cognition\" (see, for example, the paper The Extended Mind).",
+      "url": "https://en.wikipedia.org/wiki/Distributed_cognition",
+      "fetched": "2026-12-16"
+    },
     "Distributed Coordination": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Distributed cognition": {
+      "status": "ok",
+      "title": "Distributed cognition",
+      "pageId": 989154,
+      "revisionId": 1391873771,
+      "description": "Psychologic theory",
+      "extract": "Distributed cognition is an approach to cognitive science research that was developed by cognitive anthropologist Edwin Hutchins during the 1990s.\nHutchins argues that mental representations, which classical cognitive science held are within the individual brain, are actually distributed in sociocultural systems that constitute the tools to think and perceive the world. Thus, an individual can perceive the specific environment and organize his perceptions following typical mental representations of his sociocultural system. According to Hutchins, cognition involves not only the brain but also external artifacts, work teams made up of several people, and cultural systems for interpreting reality (mythical, scientific, or otherwise). Hutchins' distributed cognition theory explains mental processes by taking as the fundamental unit of analysis \"a collection of individuals and artifacts and their relations to each other in a particular work practice\". Distributed cognition theory is part of the interdisciplinary field of embodied cognitive science, also called embodied cognition.\nHutchins' distributed cognition theory influenced philosopher Andy Clark, who shortly after proposed his own version of the theory, calling it \"extended cognition\" (see, for example, the paper The Extended Mind).",
+      "url": "https://en.wikipedia.org/wiki/Distributed_cognition",
+      "fetched": "2026-12-16"
+    },
+    "Distributed computing": {
+      "status": "ok",
+      "title": "Distributed computing",
+      "pageId": 8501,
+      "revisionId": 1382756877,
+      "description": "System with multiple networked computers",
+      "extract": "Distributed computing is a field of computer science that studies distributed systems, defined as computer systems whose inter-communicating components are located on different networked computers.\nThe components of a distributed system communicate and coordinate their actions by passing messages to one another in order to achieve a common goal. Three challenges of distributed systems are: maintaining concurrency of components, overcoming the lack of a global clock, and managing the independent failure of components. When a component of one system fails, the entire system does not fail. Examples of distributed systems vary from SOA-based systems to microservices to massively multiplayer online games to peer-to-peer applications. Distributed systems cost more than monolithic architectures, primarily due to increased needs for additional hardware, servers, gateways, firewalls, new subnets, proxies, and so on. Distributed systems can also suffer from fallacies of distributed computing. Conversely, a well-designed distributed system is more scalable, more durable, more changeable, and more fine-tuned than a monolithic application deployed on a single machine. According to Marc Brooker: \"a system is scalable in the range where marginal cost of additional workload is nearly constant.\" Serverless technologies fit this definition but the total cost of ownership, and not just the infrastructure cost must be considered.\nA computer program that runs within a distributed system is called a distributed program, and distributed programming is the process of writing such programs. There are many types of implementations for the message-passing mechanism, including pure HTTP, RPC-like connectors, and message queues.\nDistributed computing also refers to the use of distributed systems to solve computational problems. In distributed computing, a problem is divided into many tasks, each of which is solved by one or more computers, which communicate with each other via message passing.",
+      "url": "https://en.wikipedia.org/wiki/Distributed_computing",
       "fetched": "2026-12-16"
     },
     "Donald T. Campbell": {
@@ -1072,6 +1340,16 @@
       "url": "https://en.wikipedia.org/wiki/Edward_Norton_Lorenz",
       "fetched": "2026-12-16"
     },
+    "Edwin Hutchins": {
+      "status": "ok",
+      "title": "Edwin Hutchins",
+      "pageId": 989158,
+      "revisionId": 1361205513,
+      "description": "American cognitive scientist (born 1948)",
+      "extract": "Edwin Hutchins (born 1948) is an American cognitive scientist. He is a professor and former department head of cognitive science at the University of California, San Diego. Hutchins is one of the main developers of distributed cognition.",
+      "url": "https://en.wikipedia.org/wiki/Edwin_Hutchins",
+      "fetched": "2026-12-16"
+    },
     "Effective complexity": {
       "status": "ok",
       "title": "Effective complexity",
@@ -1094,6 +1372,16 @@
     },
     "Emergence Theory": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Entropy": {
+      "status": "ok",
+      "title": "Entropy",
+      "pageId": 9891,
+      "revisionId": 1389938329,
+      "description": "Property of a thermodynamic system",
+      "extract": "Entropy is a thermodynamic state variable that quantifies the probabilistic distribution of accessible microstates in a system. The term and the concept are used in diverse fields, from classical thermodynamics (where it was first recognized), to the microscopic description of nature in statistical physics, and the principles of information theory. It has far-ranging applications in chemistry and physics, in biological systems and their relation to life, in cosmology, economics, actuarial science, and information systems including the transmission of information in telecommunication.\nEntropy is central to the second law of thermodynamics, which states that the entropy of an isolated system left to spontaneous evolution cannot decrease with time. As a result, isolated systems evolve toward thermodynamic equilibrium, where the entropy is highest. \"High\" entropy means that energy is more uniformly distributed or dispersed within a system, while \"low\" entropy means that energy is more unevenly distributed or concentrated at a specific point or points within a system. A consequence of the second law of thermodynamics is that certain processes are irreversible.\nThe thermodynamic concept was referred to by Scottish scientist and engineer William Rankine in 1850 with the names thermodynamic function and heat-potential. In 1865, German physicist Rudolf Clausius, one of the leading founders of the field of thermodynamics, defined it as the quotient of an infinitesimal amount of heat to the instantaneous temperature. He initially described it as transformation-content, in German Verwandlungsinhalt, and later coined the term entropy from a Greek word for transformation.\nAustrian physicist Ludwig Boltzmann explained entropy as the measure of the number of possible microscopic arrangements or states of individual atoms and molecules of a system that comply with the macroscopic condition of the system. He thereby introduced the concept of statistical disorder and probability distributions into a new field of thermodynamics, called statistical mechanics, and found the link between the microscopic interactions, which fluctuate about an average configuration, to the macroscopically observable behaviour, in the form of a simple logarithmic law, with a proportionality constant, the Boltzmann constant, which has become one of the defining universal constants for the modern International System of Units.",
+      "url": "https://en.wikipedia.org/wiki/Entropy",
       "fetched": "2026-12-16"
     },
     "Epidemic Spreading": {
@@ -1121,6 +1409,10 @@
       "fetched": "2026-12-16"
     },
     "Epidemic threshold": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Epsilon machine": {
       "status": "missing",
       "fetched": "2026-12-16"
     },
@@ -1152,6 +1444,20 @@
       "description": "Branch of mathematics that studies dynamical systems",
       "extract": "Ergodic theory is a branch of mathematics that studies statistical properties of deterministic dynamical systems; it is the study of ergodicity. In this context, \"statistical properties\" refers to properties which are expressed through the behavior of time averages of various functions along trajectories of dynamical systems. The notion of deterministic dynamical systems assumes that the equations determining the dynamics do not contain any random perturbations, noise, etc. Thus, the statistics with which we are concerned are properties of the dynamics.\nErgodic theory, like probability theory, is based on general notions of measure theory. Its initial development was motivated by problems of statistical physics.\nA central concern of ergodic theory is the behavior of a dynamical system when it is allowed to run for a long time. The first result in this direction is the Poincaré recurrence theorem, which claims that almost all points in any subset of the phase space eventually revisit the set. Systems for which the Poincaré recurrence theorem holds are conservative systems; thus all ergodic systems are conservative.\nMore precise information is provided by various ergodic theorems which assert that, under certain conditions, the time average of a function along the trajectories exists almost everywhere and is related to the space average. Two of the most important theorems are those of Birkhoff (1931) and von Neumann which assert the existence of a time average along each trajectory. For the special class of ergodic systems, this time average is the same for almost all initial points: statistically speaking, the system that evolves for a long time \"forgets\" its initial state. Stronger properties, such as mixing and equidistribution, have also been extensively studied.\nThe problem of metric classification of systems is another important part of the abstract ergodic theory. An outstanding role in ergodic theory and its applications to stochastic processes is played by the various notions of entropy for dynamical systems.\nThe concepts of ergodicity and the ergodic hypothesis are central to applications of ergodic theory. The underlying idea is that for certain systems the time average of their properties is equal to the average over the entire space. Applications of ergodic theory to other parts of mathematics usually involve establishing ergodicity properties for systems of special kind. In geometry, methods of ergodic theory have been used to study the geodesic flow on Riemannian manifolds, starting with the results of Eberhard Hopf for Riemann surfaces of negative curvature. Markov chains form a common context for applications in probability theory. Ergodic theory has fruitful connections with harmonic analysis, Lie theory (representation theory, lattices in algebraic groups), and number theory (the theory of diophantine approximations, L-functions).",
       "url": "https://en.wikipedia.org/wiki/Ergodic_theory",
+      "fetched": "2026-12-16"
+    },
+    "Eric Bonabeau": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Everett Rogers": {
+      "status": "ok",
+      "title": "Everett Rogers",
+      "pageId": 1123401,
+      "revisionId": 1389705245,
+      "description": "American communication theorist and sociologist",
+      "extract": "Everett M. \"Ev\" Rogers (March 6, 1931 – October 21, 2004) was an American communication theorist and sociologist, who originated the diffusion of innovations theory and introduced the term early adopter. He was distinguished professor emeritus in the department of communication and journalism at the University of New Mexico.",
+      "url": "https://en.wikipedia.org/wiki/Everett_Rogers",
       "fetched": "2026-12-16"
     },
     "Evolution": {
@@ -1192,6 +1498,16 @@
       "description": "Mathematical constants related to chaotic behavior",
       "extract": "In mathematics, specifically bifurcation theory, the Feigenbaum constants /ˈfaɪɡənbaʊm/ δ and α are two mathematical constants which both express ratios in a bifurcation diagram for a non-linear map. They are named after the physicist Mitchell J. Feigenbaum.",
       "url": "https://en.wikipedia.org/wiki/Feigenbaum_constants",
+      "fetched": "2026-12-16"
+    },
+    "Fisher information": {
+      "status": "ok",
+      "title": "Fisher information",
+      "pageId": 598971,
+      "revisionId": 1388290930,
+      "description": "Notion in statistics",
+      "extract": "In mathematical statistics, the Fisher information is a way of measuring the amount of information that an observable random variable X carries about an unknown parameter θ of a distribution that models X. Formally, it is the variance of the score, or the expected value of the observed information.\nThe role of the Fisher information in the asymptotic theory of maximum-likelihood estimation was emphasized and explored by the statistician Sir Ronald Fisher (following some initial results by Francis Ysidro Edgeworth). The Fisher information matrix is used to calculate the covariance matrices associated with maximum-likelihood estimates. It can also be used in the formulation of test statistics, such as the Wald test.\nIn Bayesian statistics, the Fisher information plays a role in the derivation of non-informative prior distributions according to Jeffreys' rule. It also appears as the large-sample covariance of the posterior distribution, provided that the prior is sufficiently smooth (a result known as Bernstein–von Mises theorem, which was anticipated by Laplace for exponential families). The same result is used when approximating the posterior with Laplace's approximation, where the Fisher information appears as the covariance of the fitted Gaussian.\nStatistical systems of a scientific nature (physical, biological, etc.) whose likelihood functions obey shift invariance have been shown to obey maximum Fisher information. The level of the maximum depends upon the nature of the system constraints.",
+      "url": "https://en.wikipedia.org/wiki/Fisher_information",
       "fetched": "2026-12-16"
     },
     "Fitness landscape": {
@@ -1338,6 +1654,16 @@
       "url": "https://en.wikipedia.org/wiki/Gerald_Edelman",
       "fetched": "2026-12-16"
     },
+    "Gerardo Beni": {
+      "status": "ok",
+      "title": "Gerardo Beni",
+      "pageId": 13316795,
+      "revisionId": 1391055524,
+      "description": "American academic",
+      "extract": "Gerardo Beni (born Florence, Italy 21 February 1946) is a professor of electrical engineering at University of California, Riverside who, with Jing Wang, is known as the originator of the term swarm intelligence in the context of cellular robotics and the concept of electrowetting, with Susan Hackwood. He also devised, with Xuan-Li Xie, the Xie–Beni index for measuring the validity of fuzzy clustering.\nHe is the author of \"From Swarm Intelligence to Swarm Robotics\" in the book Swarm Robotics\nBeni is married to Susan Hackwood. They have two children.",
+      "url": "https://en.wikipedia.org/wiki/Gerardo_Beni",
+      "fetched": "2026-12-16"
+    },
     "Giant component": {
       "status": "ok",
       "title": "Giant component",
@@ -1356,6 +1682,16 @@
       "description": null,
       "extract": "This is a glossary of graph theory. Graph theory is the study of graphs, systems of nodes or vertices connected in pairs by lines or edges.",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_graph_theory",
+      "fetched": "2026-12-16"
+    },
+    "Granger causality": {
+      "status": "ok",
+      "title": "Granger causality",
+      "pageId": 1648224,
+      "revisionId": 1388313020,
+      "description": "Statistical hypothesis test for forecasting",
+      "extract": "The Granger causality test is a statistical hypothesis test for determining whether one time series is useful in forecasting another, first proposed in 1969. Ordinarily, regressions reflect \"mere\" correlations, but Clive Granger argued that causality in economics could be tested for by measuring the ability to predict the future values of a time series using prior values of another time series. Since the question of \"true causality\" is deeply philosophical, and because of the post hoc ergo propter hoc fallacy of assuming that one thing preceding another can be used as a proof of causation, econometricians assert that the Granger test finds only \"predictive causality\". Using the term \"causality\" alone is a misnomer, as Granger-causality is better described as \"precedence\", or, as Granger himself later claimed in 1977, \"temporally related\". Rather than testing whether X causes Y, the Granger causality tests whether X forecasts Y.\nA time series X is said to Granger-cause Y if it can be shown, usually through a series of t-tests and F-tests on lagged values of X (and with lagged values of Y also included), that those X values provide statistically significant information about future values of Y.\nGranger also stressed that some studies using \"Granger causality\" testing in areas outside economics reached \"ridiculous\" conclusions. \"Of course, many ridiculous papers appeared\", he said in his Nobel lecture. However, it remains a popular method for causality analysis in time series due to its computational simplicity. The original definition of Granger causality does not account for latent confounding effects and does not capture instantaneous and non-linear causal relationships, though several extensions have been proposed to address these issues.",
+      "url": "https://en.wikipedia.org/wiki/Granger_causality",
       "fetched": "2026-12-16"
     },
     "Graph (discrete mathematics)": {
@@ -1628,8 +1964,76 @@
       "url": "https://en.wikipedia.org/wiki/Ilya_Prigogine",
       "fetched": "2026-12-16"
     },
+    "Information Cascades": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Information Diffusion": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Information Dynamics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Information Flow": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Information Networks": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Information Propagation": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Information Theory": {
+      "status": "redirect",
+      "title": "Information theory",
+      "pageId": 14773,
+      "revisionId": 1391405099,
+      "description": "Scientific study of digital information",
+      "extract": "Information theory is the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information. The field was established and formalized by Claude Shannon in the 1940s, though early contributions were made in the 1920s through the works of Harry Nyquist and Ralph Hartley.\nInformation theory was initially formed in the context of telecommunication but soon found a wide range of other applications. It is now at the intersection of mathematics, statistics and computer science, and has applications in diverse fields ranging from electrical engineering and physics to neurobiology.\nAs a simple example of the concept, if one flips a fair coin and does not yet know the outcome (heads or tails), then one lacks a certain amount of information. After looking at the coin, one gains information about the outcome. For a fair coin, the probability of either heads or tails is 1/2 and the amount of information is expressed as −log2(1/2) = 1 bit of information.\nA key concept in information theory is entropy. In Shannon's formulation, entropy is equal to the lack of information about an event. In the coin flip example, the entropy in the case where the outcome is unknown is 1 bit. After the coin has landed and the outcome becomes known, the entropy is zero, with that one bit having been gained.\nInformation theory has been used in a wide range of applications, such as source coding/data compression (e.g. for ZIP files), and channel coding/error detection and correction (e.g. for DSL). Its impact has been crucial to the success of the Voyager missions to deep space, the invention of the compact disc, the feasibility of mobile phones and the development of the Internet and artificial intelligence. The theory has also found applications in other areas, including statistical inference, cryptography, neurobiology, perception, signal processing, linguistics, the evolution and function of molecular codes (bioinformatics), thermal physics, molecular dynamics, black holes, quantum computing, information retrieval, intelligence gathering, plagiarism detection, pattern recognition, anomaly detection, the analysis of music, art creation, imaging system design, study of outer space, the dimensionality of space, and epistemology.",
+      "url": "https://en.wikipedia.org/wiki/Information_theory",
+      "fetched": "2026-12-16"
+    },
+    "Information cascade": {
+      "status": "ok",
+      "title": "Information cascade",
+      "pageId": 726587,
+      "revisionId": 1379872243,
+      "description": "Behavioral phenomenon",
+      "extract": "An information cascade or informational cascade is a phenomenon described in behavioral economics and network theory in which a number of people make the same decision in a sequential fashion. It is similar to, but distinct from herd behavior.\nAn information cascade is generally accepted as a two-step process. For a cascade to begin an individual must encounter a scenario with a decision, typically a binary one. Second, outside factors can influence this decision, such as the individual observing others' choices and the apparent outcomes.\nThe two-step process of an informational cascade can be broken down into five basic components:\nSocial perspectives of cascades, which suggest that agents may act irrationally (e.g., against what they think is optimal) when social pressures are great, exist as complements to the concept of information cascades. More often the problem is that the concept of an information cascade is confused with ideas that do not match the two key conditions of the process, such as social proof, information diffusion, and social influence. Indeed, the term information cascade has even been used to refer to such processes.",
+      "url": "https://en.wikipedia.org/wiki/Information_cascade",
+      "fetched": "2026-12-16"
+    },
+    "Information content": {
+      "status": "ok",
+      "title": "Information content",
+      "pageId": 542447,
+      "revisionId": 1384624780,
+      "description": "Quantity in information theory",
+      "extract": "In information theory, the information content, self-information, surprisal, or Shannon information is a basic quantity derived from the probability of a particular event occurring from a random variable. It can be thought of as an alternative way of expressing probability, much like odds or log-odds, but which has particular mathematical advantages in the setting of information theory.\nThe Shannon information can be interpreted as quantifying the level of \"surprise\" of a particular outcome. As it is such a basic quantity, it also appears in several other settings, such as the length of a message needed to transmit the event given an optimal source coding of the random variable.\nThe Shannon information is closely related to entropy, which is the expected value of the self-information of a random variable, quantifying how surprising the random variable is \"on average\". This is the average amount of self-information an observer would expect to gain about a random variable when measuring it.\nThe information content can be expressed in various units of information, of which the most common is the \"bit\" (more formally called the shannon), as explained below.\nThe term 'perplexity' has been used in language modelling to quantify the uncertainty inherent in a set of prospective events.",
+      "url": "https://en.wikipedia.org/wiki/Information_content",
+      "fetched": "2026-12-16"
+    },
+    "Information diffusion": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Information dynamics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Information geometry": {
+      "status": "ok",
+      "title": "Information geometry",
+      "pageId": 487312,
+      "revisionId": 1390093297,
+      "description": "Technique in statistics",
+      "extract": "Information geometry is an interdisciplinary field that applies the techniques of differential geometry to study probability theory and statistics. It studies statistical manifolds, which are Riemannian manifolds whose points correspond to probability distributions.\nComputational information geometry (CIG) is a specialization of both information geometry and computational geometry that aims to use techniques belonging to information geometry and geometric algorithms to process and interpret large databases of digital information (e.g., for image processing and signal processing).",
+      "url": "https://en.wikipedia.org/wiki/Information_geometry",
       "fetched": "2026-12-16"
     },
     "Information network": {
@@ -1640,6 +2044,20 @@
       "description": "Network that allows computers to share resources and communicate with each other",
       "extract": "In computer science, computer engineering, and telecommunications, a computer network is a group of communicating computers and peripherals called hosts, which communicate data to other hosts via communication protocols, as facilitated by networking hardware.\nWithin a computer network, hosts are identified by network addresses, which allow networking hardware to locate and identify hosts. Hosts may also have hostnames, memorable labels for the host nodes, which can be mapped to a network address using a hosts file or a name server such as Domain Name Service. The physical medium that supports information exchange includes wired media like copper cables, optical fibers, and wireless radio-frequency media. The arrangement of hosts and hardware within a network architecture is called the network topology.\nThe first computer network was created in 1940 when George Stibitz connected a terminal at Dartmouth to his Complex Number Calculator at Bell Labs in New York. Today, almost all computers are connected to a computer network, such as the global Internet or embedded networks such as those found in many modern electronic devices. Many applications have only limited functionality unless they are connected to a network. Networks support applications and services, such as access to the World Wide Web, digital video and audio, application and storage servers, printers, and email and instant messaging applications.",
       "url": "https://en.wikipedia.org/wiki/Computer_network",
+      "fetched": "2026-12-16"
+    },
+    "Information propagation": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Information theory": {
+      "status": "ok",
+      "title": "Information theory",
+      "pageId": 14773,
+      "revisionId": 1391405099,
+      "description": "Scientific study of digital information",
+      "extract": "Information theory is the mathematical study of the quantification, storage, and communication of a particular type of mathematically defined information. The field was established and formalized by Claude Shannon in the 1940s, though early contributions were made in the 1920s through the works of Harry Nyquist and Ralph Hartley.\nInformation theory was initially formed in the context of telecommunication but soon found a wide range of other applications. It is now at the intersection of mathematics, statistics and computer science, and has applications in diverse fields ranging from electrical engineering and physics to neurobiology.\nAs a simple example of the concept, if one flips a fair coin and does not yet know the outcome (heads or tails), then one lacks a certain amount of information. After looking at the coin, one gains information about the outcome. For a fair coin, the probability of either heads or tails is 1/2 and the amount of information is expressed as −log2(1/2) = 1 bit of information.\nA key concept in information theory is entropy. In Shannon's formulation, entropy is equal to the lack of information about an event. In the coin flip example, the entropy in the case where the outcome is unknown is 1 bit. After the coin has landed and the outcome becomes known, the entropy is zero, with that one bit having been gained.\nInformation theory has been used in a wide range of applications, such as source coding/data compression (e.g. for ZIP files), and channel coding/error detection and correction (e.g. for DSL). Its impact has been crucial to the success of the Voyager missions to deep space, the invention of the compact disc, the feasibility of mobile phones and the development of the Internet and artificial intelligence. The theory has also found applications in other areas, including statistical inference, cryptography, neurobiology, perception, signal processing, linguistics, the evolution and function of molecular codes (bioinformatics), thermal physics, molecular dynamics, black holes, quantum computing, information retrieval, intelligence gathering, plagiarism detection, pattern recognition, anomaly detection, the analysis of music, art creation, imaging system design, study of outer space, the dimensionality of space, and epistemology.",
+      "url": "https://en.wikipedia.org/wiki/Information_theory",
       "fetched": "2026-12-16"
     },
     "Interdependent networks": {
@@ -1716,6 +2134,26 @@
       "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
       "fetched": "2026-12-16"
     },
+    "Ivo Welch": {
+      "status": "ok",
+      "title": "Ivo Welch",
+      "pageId": 15665504,
+      "revisionId": 1372014095,
+      "description": "German economist",
+      "extract": "Ivo Welch is a German-born economist and finance academic, the J. Fred Weston Professor of Finance at UCLA Anderson School of Management.\nHis research, widely cited, has focused on financial economics and informational cascades. In addition to more than 50 journal articles, his works include a Corporate Finance textbook, (latterly self-published) as well as items in the popular press.\nWelch is an National Bureau of Economic Research (NBER) Research Associate, and has been editor of the Critical Finance Review since inception. He is a two-time recipient of the Michael Brennan Award, and a Humboldt Foundation 2015 fellow. He was previously on the faculties of the Yale School of Management (Professor of Economics and Finance) and Brown University's economics department (Professor of Financial Economics).\nWelch completed his BA in computer science in 1985 at Columbia University, and both his MBA and PhD in finance at the University of Chicago.",
+      "url": "https://en.wikipedia.org/wiki/Ivo_Welch",
+      "fetched": "2026-12-16"
+    },
+    "Jacob Ziv": {
+      "status": "ok",
+      "title": "Jacob Ziv",
+      "pageId": 2147217,
+      "revisionId": 1372015002,
+      "description": "Israeli electrical engineer (1931–2023)",
+      "extract": "Jacob Ziv (Hebrew: יעקב זיו; 27 November 1931 – 25 March 2023) was an Israeli electrical engineer and information theorist who developed the LZ family of lossless data compression algorithms alongside Abraham Lempel. He is also a namesake of the Ziv–Zakai bound in estimation theory, with Moshe Zakai.",
+      "url": "https://en.wikipedia.org/wiki/Jacob_Ziv",
+      "fetched": "2026-12-16"
+    },
     "Jacques Hadamard": {
       "status": "ok",
       "title": "Jacques Hadamard",
@@ -1748,6 +2186,16 @@
     },
     "James Brown (biologist)": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "James Clerk Maxwell": {
+      "status": "ok",
+      "title": "James Clerk Maxwell",
+      "pageId": 28989696,
+      "revisionId": 1389151030,
+      "description": "Scottish physicist and mathematician (1831–1879)",
+      "extract": "James Clerk Maxwell FRS FRSE (13 June 1831 – 5 November 1879) was a Scottish physicist and mathematician who was responsible for the classical theory of electromagnetic radiation, which was the first theory to describe electricity, magnetism and light as different manifestations of the same phenomenon. Maxwell's equations for electromagnetism achieved the second great unification in physics, where the first one had been realised by Isaac Newton. Maxwell was also key in the creation of statistical mechanics.\nMaxwell graduated from Trinity College, Cambridge, in 1854, where he earned distinction in mathematics and the Smith's Prize. He remained at Cambridge briefly, publishing early mathematical work and investigations into optics, particularly the principles of colour combination and colour-blindness. He later held the Chair of Natural Philosophy at Marischal College in Aberdeen, where he studied the rings of Saturn and correctly proposed that they were composed of numerous small particles, work that earned him the Adams Prize in 1859. During this time he married Katherine Mary Dewar, who assisted him in his laboratory work. From 1860 to 1865, he served as the Professor of Natural Philosophy at King's College London, where he developed his theory of electromagnetic fields. His publication of \"A Dynamical Theory of the Electromagnetic Field\" in 1865 demonstrated that electric and magnetic fields travel through space as waves moving at the speed of light, proposing that light is an undulation in the same medium that is the cause of electric and magnetic phenomena. His unification of light and electrical phenomena led to his prediction of the existence of radio waves.\nMaxwell was the first to derive the Maxwell–Boltzmann distribution, a statistical means of describing aspects of the kinetic theory of gases, which he worked on sporadically throughout his career. He presented the first durable colour photograph in 1861, and showed that any colour can be produced with a mixture of any three primary colours, those being red, green, and blue, the basis for colour television. He worked on analysing the rigidity of rod-and-joint frameworks (trusses) like those in many bridges. He devised modern dimensional analysis and helped to establish the CGS system of measurement. He was the first to recognize chaos, and the first to emphasize the butterfly effect. His 1863 paper On Governors serves as an important foundation for control theory and cybernetics, and was also the earliest mathematical analysis on control systems. In 1867, he proposed the thought experiment known as Maxwell's demon, which challenges how information affects entropy in thermodynamics. In his seminal 1867 paper On the Dynamical Theory of Gases he introduced the Maxwell model for describing the behavior of a viscoelastic material and originated the Maxwell-Cattaneo equation for describing the transport of heat in a medium.\nIn 1871, Maxwell returned to Cambridge as the first Cavendish Professor of Physics, overseeing the construction of the Cavendish Laboratory. As a result of his work he is regarded as a founder of the modern field of electrical engineering.\nHis discoveries helped usher in the era of modern physics, laying the foundations for such fields as relativity (he was the one to introduce the term into physics) and quantum mechanics.",
+      "url": "https://en.wikipedia.org/wiki/James_Clerk_Maxwell",
       "fetched": "2026-12-16"
     },
     "James Grier Miller": {
@@ -1794,6 +2242,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Jessica Flack": {
+      "status": "ok",
+      "title": "Jessica Flack",
+      "pageId": 66133800,
+      "revisionId": 1385825250,
+      "description": "Data scientist",
+      "extract": "Jessica C. Flack is a data scientist, evolutionary biologist, and former professor at the Santa Fe Institute.",
+      "url": "https://en.wikipedia.org/wiki/Jessica_Flack",
+      "fetched": "2026-12-16"
+    },
     "John Henry Holland": {
       "status": "ok",
       "title": "John Henry Holland",
@@ -1822,6 +2280,10 @@
       "description": "American computer scientist (born 1971)",
       "extract": "Jon Michael Kleinberg (born 1971) is an American computer scientist and the Tisch University Professor of Computer Science and Information Science at Cornell University known for his work in algorithms and networks. He is a recipient of the Nevanlinna Prize by the International Mathematical Union.",
       "url": "https://en.wikipedia.org/wiki/Jon_Kleinberg",
+      "fetched": "2026-12-16"
+    },
+    "Joseph Lizier": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Josiah Willard Gibbs": {
@@ -1898,6 +2360,16 @@
       "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
       "fetched": "2026-12-16"
     },
+    "Kolmogorov Complexity": {
+      "status": "redirect",
+      "title": "Kolmogorov complexity",
+      "pageId": 1635,
+      "revisionId": 1383504791,
+      "description": "Measure of algorithmic complexity",
+      "extract": "In algorithmic information theory (a subfield of computer science and mathematics), the Kolmogorov complexity of an object, such as a piece of text, is the length of a shortest computer program (in a predetermined programming language) that produces the object as output. It is a measure of the computational resources needed to specify the object, and is also known as algorithmic complexity, Solomonoff–Kolmogorov–Chaitin complexity, program-size complexity, descriptive complexity, or algorithmic entropy. It is named after Andrey Kolmogorov, who first published on the subject in 1963 and is a generalization of classical information theory.\nThe notion of Kolmogorov complexity can be used to state and prove impossibility results akin to Cantor's diagonal argument, Gödel's incompleteness theorem, and Turing's halting problem. In particular, no program P computing a lower bound for each text's Kolmogorov complexity can return a value essentially larger than P's own length (see section § Chaitin's incompleteness theorem); hence no single program can compute the exact Kolmogorov complexity for infinitely many texts.",
+      "url": "https://en.wikipedia.org/wiki/Kolmogorov_complexity",
+      "fetched": "2026-12-16"
+    },
     "Kolmogorov complexity": {
       "status": "ok",
       "title": "Kolmogorov complexity",
@@ -1916,6 +2388,16 @@
       "description": "Result in dynamical systems",
       "extract": "The Kolmogorov–Arnold–Moser (KAM) theorem is a result in dynamical systems about the persistence of quasiperiodic motions under small perturbations. The theorem partly resolves the small-divisor problem that arises in the perturbation theory of classical mechanics.\nThe problem is whether or not a small perturbation of a conservative dynamical system results in a lasting quasiperiodic orbit. The original breakthrough to this problem was given by Andrey Kolmogorov in 1954. This was proved and extended by Jürgen Moser in 1962 (for smooth twist maps) and Vladimir Arnold in 1963 (for analytic Hamiltonian systems), and the general result is known as the KAM theorem.\nArnold originally thought that this theorem could apply to the motions of the Solar System or other instances of the n-body problem, but it turned out to work only for the three-body problem because of a degeneracy in his formulation of the problem for larger numbers of bodies. Later, Gabriella Pinzari showed how to eliminate this degeneracy by developing a rotation-invariant version of the theorem.",
       "url": "https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Arnold%E2%80%93Moser_theorem",
+      "fetched": "2026-12-16"
+    },
+    "Kullback–Leibler divergence": {
+      "status": "ok",
+      "title": "Kullback–Leibler divergence",
+      "pageId": 1115052,
+      "revisionId": 1388626546,
+      "description": "Mathematical statistics distance measure",
+      "extract": "In mathematical statistics, the Kullback–Leibler (KL) divergence (also called relative entropy and I-divergence), denoted DKL(P∥Q), is a type of statistical distance: a measure of how much an approximating probability distribution Q is different from a true probability distribution P. Mathematically, it is defined as DKL(P∥Q)=∑x∈𝒳P(x)log⁡P(x)Q(x).\nA simple interpretation of the KL divergence of P from Q is the expected excess surprisal from using the approximation Q instead of P when the actual is P. While it is a measure of how different two distributions are and is thus a distance in some sense, it is not actually a metric, which is the most familiar and formal type of distance. In particular, it is not symmetric in the two distributions (in contrast to variation of information) and does not satisfy the triangle inequality. Instead, in terms of information geometry, it is a type of divergence, a generalization of squared distance, and for certain classes of distributions (notably an exponential family), it satisfies a generalized Pythagorean theorem (which applies to squared distances).\nKL divergence is always a non-negative real number, with value 0 if and only if the two distributions in question are identical. It has diverse applications, both theoretical, such as characterizing the relative (Shannon) entropy in information systems, randomness in continuous time series, and information gain when comparing statistical models of inference; and practical, such as applied statistics, fluid mechanics, neuroscience, bioinformatics, and machine learning.",
+      "url": "https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence",
       "fetched": "2026-12-16"
     },
     "Kunihiko Kaneko": {
@@ -1968,6 +2450,26 @@
     },
     "Learning system": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Lempel–Ziv complexity": {
+      "status": "ok",
+      "title": "Lempel–Ziv complexity",
+      "pageId": 54061907,
+      "revisionId": 1328762688,
+      "description": "Complexity measure in computer science",
+      "extract": "The Lempel–Ziv complexity is a measure that was first presented in the article On the Complexity of Finite Sequences (IEEE Trans. On IT-22,1 1976), by two Israeli computer scientists, Abraham Lempel and Jacob Ziv. This complexity measure is related to Kolmogorov complexity, but the only function it uses is the recursive copy (i.e., the shallow copy).\nThe underlying mechanism in this complexity measure is the starting point for some algorithms for lossless data compression, like LZ77, LZ78 and LZW. Even though it is based on an elementary principle of words copying, this complexity measure is not too restrictive in the sense that it satisfies the main qualities expected by such a measure: sequences with a certain regularity do not have a too large complexity, and the complexity grows as the sequence grows in length and irregularity.\nThe Lempel–Ziv complexity can be used to measure the repetitiveness of binary sequences and text, like song lyrics or prose. Fractal dimension estimates of real-world data have also been shown to correlate with Lempel–Ziv complexity.",
+      "url": "https://en.wikipedia.org/wiki/Lempel%E2%80%93Ziv_complexity",
+      "fetched": "2026-12-16"
+    },
+    "Leo Szilard": {
+      "status": "ok",
+      "title": "Leo Szilard",
+      "pageId": 56359,
+      "revisionId": 1391169681,
+      "description": "Hungarian-American physicist and inventor (1898–1964)",
+      "extract": "Leo Szilard (/ˈsɪlɑːrd/; Hungarian: Leó Szilárd [ˈlɛoː ˈsilaːrd]; born Leó Spitz; February 11, 1898 – May 30, 1964) was a Hungarian-born American physicist, biologist, and inventor who made numerous important discoveries in nuclear physics and the biological sciences. He conceived the nuclear chain reaction in 1933, and patented the idea in 1936. In late 1939 he wrote the Einstein–Szilard letter for Albert Einstein's signature that resulted in the Manhattan Project that built the atomic bomb, and then in 1945 wrote the Szilard petition asking president Harry S. Truman to demonstrate the bomb without dropping it on civilians. According to György Marx, he was one of the Hungarian scientists known as The Martians.\nSzilard initially attended Palatine Joseph Technical University in Budapest, but his engineering studies were interrupted by service in the Austro-Hungarian Army during World War I. He left Hungary for Germany in 1919, enrolling at Technische Hochschule (Institute of Technology) in Berlin-Charlottenburg (now Technische Universität Berlin), but due to annoyance with engineering transferred to Friedrich Wilhelm University, where he studied physics. He wrote his doctoral thesis on Maxwell's demon, a long-standing puzzle in the philosophy of thermal and statistical physics. Szilard was the first scientist of note to recognize the connection between thermodynamics and information theory.\nSzilard coined and submitted the earliest known patent applications and the first publications for the concept of the electron microscope (1928), the cyclotron (1929), and also contributed to the development of the linear accelerator (1928) in Germany. Between 1926 and 1930, he worked with Einstein on the development of the Einstein refrigerator. After Adolf Hitler became chancellor of Germany in 1933, Szilard urged his family and friends to flee Europe while they still could. He moved to England, where he helped found the Academic Assistance Council, an organization dedicated to helping refugee scholars find new jobs. While in England, he discovered a means of isotope separation known as the Szilard–Chalmers effect, alongside Thomas A. Chalmers.\nForeseeing another war in Europe, Szilard moved to the United States in 1938, where he worked with Enrico Fermi and Walter Zinn on means of creating a nuclear chain reaction. He was present when this was achieved within the Chicago Pile-1 on December 2, 1942. He worked for the Manhattan Project's Metallurgical Laboratory at the University of Chicago on aspects of nuclear reactor design, where he was the chief physicist. He drafted the Szilard petition advocating a non-lethal demonstration of the atomic bomb, but the Interim Committee chose to use them in a military strike instead.\nTogether with Enrico Fermi, he applied for a nuclear reactor patent in 1944. He publicly sounded the alarm against the possible development of salted thermonuclear bombs, a new kind of nuclear weapon that might annihilate mankind. His inventions, discoveries, and contributions related to biological science are also equally important; they include the discovery of feedback inhibition and the invention of the chemostat. According to Theodore Puck and Philip I. Marcus, Szilard gave essential advice which made the earliest cloning of the human cell a reality.\nDiagnosed with bladder cancer in 1960, he underwent a cobalt-60 treatment that he had designed. He helped found the Salk Institute for Biological Studies, where he became a resident fellow. Szilard founded Council for a Livable World in 1962 to deliver \"the sweet voice of reason\" about nuclear weapons to Congress, the White House, and the American public. He died in his sleep of a heart attack in 1964.",
+      "url": "https://en.wikipedia.org/wiki/Leo_Szilard",
       "fetched": "2026-12-16"
     },
     "Leonhard Euler": {
@@ -2072,6 +2574,16 @@
       "description": "Chaotic model of atmospheric convection",
       "extract": "The Lorenz system is a set of three ordinary differential equations, first developed by the meteorologist Edward Lorenz while studying atmospheric convection. It is a classic example of a system that can exhibit chaotic behavior, meaning that its output can be highly sensitive to small changes in its starting conditions.\nFor certain values of its parameters, the system's solutions form a complex, looping pattern known as the Lorenz attractor. The shape of this attractor, when graphed, is famously said to resemble a butterfly. The system's extreme sensitivity to initial conditions gave rise to the popular concept of the butterfly effect—the idea that a small event, like the flap of a butterfly's wings, could ultimately alter large-scale weather patterns. While the system is deterministic—its future behavior is fully determined by its initial conditions—its chaotic nature makes long-term prediction practically impossible.\nThe behavior of the system depends on the choice of parameters. For some ranges of parameters, the system is predictable: trajectories settle into fixed points or simple periodic orbits, making the long-term behavior easy to describe. For example, when ρ < 1, all solutions converge to the origin, and for certain moderate values of ρ, σ, and β, solutions converge to symmetric steady states.\nIn contrast, for other parameter ranges, the system becomes chaotic. With the well-known parameters σ = 10, ρ = 28, and β = 8/3, the solutions never settle down but instead trace out the butterfly-shaped Lorenz attractor. In this regime, small differences in initial conditions grow exponentially.",
       "url": "https://en.wikipedia.org/wiki/Lorenz_system",
+      "fetched": "2026-12-16"
+    },
+    "Lossless compression": {
+      "status": "ok",
+      "title": "Lossless compression",
+      "pageId": 18209,
+      "revisionId": 1391058266,
+      "description": "Data compression approach allowing perfect reconstruction of the original data",
+      "extract": "Lossless compression is a class of data compression that allows the original data to be perfectly reconstructed from the compressed data with no loss of information. Lossless compression is possible because most real-world data exhibits statistical redundancy. By contrast, lossy compression permits reconstruction only of an approximation of the original data, though usually with greatly improved compression rates (and therefore reduced media sizes).\nBy operation of the pigeonhole principle, no lossless compression algorithm can shrink the size of all possible data: Some data will get longer by at least one symbol or bit.\nCompression algorithms are usually effective for human- and machine-readable documents and cannot shrink the size of random data that contain no redundancy. Different algorithms exist that are designed either with a specific type of input data in mind or with specific assumptions about what kinds of redundancy the uncompressed data are likely to contain.\nLossless data compression is used in many applications. For example, it is used in the ZIP file format and in the GNU tool gzip. It is also often used as a component within lossy data compression technologies (e.g. lossless mid/side joint stereo preprocessing by MP3 encoders and other lossy audio encoders).\nLossless compression is used in cases where it is important that the original and the decompressed data be identical, or where deviations from the original data would be unfavourable. Common examples are executable programs, text documents, and source code. Some image file formats, like PNG or GIF, use only lossless compression, while others like TIFF and MNG may use either lossless or lossy methods. Lossless audio formats are most often used for archiving or production purposes, while smaller lossy audio files are typically used on portable players and in other cases where storage space is limited or exact replication of the audio is unnecessary.",
+      "url": "https://en.wikipedia.org/wiki/Lossless_compression",
       "fetched": "2026-12-16"
     },
     "Lotka–Volterra equations": {
@@ -2236,6 +2748,16 @@
       "url": "https://en.wikipedia.org/wiki/Max_Kleiber",
       "fetched": "2026-12-16"
     },
+    "Maxwell's demon": {
+      "status": "ok",
+      "title": "Maxwell's demon",
+      "pageId": 96558,
+      "revisionId": 1388472501,
+      "description": "Thought experiment of 1867",
+      "extract": "Maxwell's demon is a thought experiment that appears to disprove the second law of thermodynamics. It was proposed by the physicist James Clerk Maxwell in 1867. In his first letter, Maxwell referred to the entity as a \"finite being\" or a \"being who can play a game of skill with the molecules\". Lord Kelvin would later call it a \"demon\".\nIn the thought experiment, a demon controls a door between two chambers containing gas. As individual gas molecules (or atoms) approach the door, the demon quickly opens and closes the door to allow only fast-moving molecules to pass through in one direction, and only slow-moving molecules to pass through in the other. Because the kinetic temperature of a gas depends on the velocities of its constituent molecules, the demon's actions cause one chamber to warm up and the other to cool down. This would decrease the total entropy of the system, seemingly without applying any work, thereby violating the second law of thermodynamics.\nThe concept of Maxwell's demon has provoked substantial debate in the philosophy of science and theoretical physics, which continues to the present day. It stimulated work on the relationship between thermodynamics and information theory. Most scientists argue that, on theoretical grounds, no device can violate the second law in this way. Other researchers have implemented forms of Maxwell's demon in experiments, though they all differ from the thought experiment to some extent and none have been shown to violate the second law.",
+      "url": "https://en.wikipedia.org/wiki/Maxwell's_demon",
+      "fetched": "2026-12-16"
+    },
     "Michael Macy": {
       "status": "ok",
       "title": "Michael Macy",
@@ -2268,6 +2790,10 @@
       "description": "French mathematician and astronomer (1931–2013)",
       "extract": "Michel Hénon (French: [enɔ̃]; 23 July 1931, Paris – 7 April 2013, Nice) was a French mathematician and astronomer. He worked for a long time at the Nice Observatory.\nIn astronomy, Hénon is well known for his contributions to stellar dynamics. In the late 1960s and early 1970s he made important contributions on the dynamical evolution of star clusters, in particular globular clusters. He developed a numerical technique using Monte Carlo methods to follow the dynamical evolution of a spherical star cluster much faster than the so-called n-body methods.\nIn mathematics, he is well known for the Hénon map, a simple discrete dynamical system that exhibits chaotic behavior. He published a two-volume work on the restricted three-body problem.\nIn 1978 he was awarded the Prix Jean Ricard.\nThe European Space Agency's HENON spacecraft is named after him and will use a type of orbit he developed.",
       "url": "https://en.wikipedia.org/wiki/Michel_H%C3%A9non",
+      "fetched": "2026-12-16"
+    },
+    "Mikhail Prokopenko": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Mitchell Feigenbaum": {
@@ -2334,6 +2860,26 @@
       "description": "American theoretical physicist (1929–2019)",
       "extract": "Murray Gell-Mann (/ˈmʌri ˈɡɛl ˈmæn/; September 15, 1929 – May 24, 2019) was an American theoretical physicist who played a preeminent role in the development of the theory of elementary particles. Gell-Mann introduced the concept of quarks as the fundamental building blocks of the strongly interacting particles, and the renormalization group as a foundational element of quantum field theory and statistical mechanics. He received the 1969 Nobel Prize in Physics for his contributions and discoveries concerning the classification of elementary particles and their interactions.\nGell-Mann played key roles in developing the concept of chirality in the theory of the weak interactions and spontaneous chiral symmetry breaking in the strong interactions, which controls the physics of the light mesons. In the 1970s he was a co-inventor of quantum chromodynamics (QCD) which explains the confinement of quarks in mesons and baryons and forms a large part of the Standard Model of elementary particles and forces.",
       "url": "https://en.wikipedia.org/wiki/Murray_Gell-Mann",
+      "fetched": "2026-12-16"
+    },
+    "Mutual Information": {
+      "status": "redirect",
+      "title": "Mutual information",
+      "pageId": 427282,
+      "revisionId": 1391666819,
+      "description": "Measure of dependence between two variables",
+      "extract": "In probability theory and information theory, the mutual information (MI) of two random variables is a measure of the mutual dependence between the two variables. More specifically, it quantifies the \"amount of information\" (in units such as shannons (bits), nats or hartleys) obtained about one random variable by observing the other random variable. The concept of mutual information is intimately linked to that of entropy of a random variable, a fundamental notion in information theory that quantifies the expected \"amount of information\" held in a random variable.\nNot limited to real-valued random variables and linear dependence like the correlation coefficient, MI is more general and determines how different the joint distribution of the pair (X,Y) is from the product of the marginal distributions of X and Y. MI is the expected value of the pointwise mutual information (PMI).\nThe quantity was defined and analyzed by Claude Shannon in his landmark paper \"A Mathematical Theory of Communication\", although he did not call it \"mutual information\". This term was coined later by Robert Fano. Mutual Information is also known as information gain.",
+      "url": "https://en.wikipedia.org/wiki/Mutual_information",
+      "fetched": "2026-12-16"
+    },
+    "Mutual information": {
+      "status": "ok",
+      "title": "Mutual information",
+      "pageId": 427282,
+      "revisionId": 1391666819,
+      "description": "Measure of dependence between two variables",
+      "extract": "In probability theory and information theory, the mutual information (MI) of two random variables is a measure of the mutual dependence between the two variables. More specifically, it quantifies the \"amount of information\" (in units such as shannons (bits), nats or hartleys) obtained about one random variable by observing the other random variable. The concept of mutual information is intimately linked to that of entropy of a random variable, a fundamental notion in information theory that quantifies the expected \"amount of information\" held in a random variable.\nNot limited to real-valued random variables and linear dependence like the correlation coefficient, MI is more general and determines how different the joint distribution of the pair (X,Y) is from the product of the marginal distributions of X and Y. MI is the expected value of the pointwise mutual information (PMI).\nThe quantity was defined and analyzed by Claude Shannon in his landmark paper \"A Mathematical Theory of Communication\", although he did not call it \"mutual information\". This term was coined later by Robert Fano. Mutual Information is also known as information gain.",
+      "url": "https://en.wikipedia.org/wiki/Mutual_information",
       "fetched": "2026-12-16"
     },
     "Nested Systems": {
@@ -2566,6 +3112,10 @@
       "url": "https://en.wikipedia.org/wiki/Period-doubling_bifurcation",
       "fetched": "2026-12-16"
     },
+    "Permutation entropy": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Peter Grassberger": {
       "status": "ok",
       "title": "Peter Grassberger",
@@ -2684,6 +3234,26 @@
       "url": "https://en.wikipedia.org/wiki/Power_law",
       "fetched": "2026-12-16"
     },
+    "Predictive Models": {
+      "status": "redirect",
+      "title": "Predictive modelling",
+      "pageId": 2538775,
+      "revisionId": 1380663822,
+      "description": "Form of modelling that uses statistics to predict outcomes",
+      "extract": "In finance and mathematics, predictive modelling is the use of statistics to predict outcomes. Most often the event one wants to predict is in the future, but predictive modelling can be applied to any type of unknown event, regardless of when it occurred. For example, predictive models are often used to detect crimes and identify suspects, after the crime has taken place.\nThe output of predictive models can come in multiple forms, such as an estimated probability of a certain event occurring (e.g. Binary regression), or a scalar response variable (e.g. Linear regression). The usage of predictive modelling in business decision making is often referred to as predictive analytics.\nPredictive modelling is often contrasted with causal modelling. In the former, one may be entirely satisfied to make use of indicators of, or proxies for, the outcome of interest. In the latter, one seeks to determine true cause-and-effect relationships. This distinction has given rise to a burgeoning literature in the fields of research methods and statistics and to the common statement that \"correlation does not imply causation\".\nDepending on definitional boundaries, predictive modelling is synonymous with, or largely overlapping with, the field of machine learning, as it is more commonly referred to in academic or research and development contexts. This growing field has been made more accessible through increases in computing power and new data architectures that allow for more efficient model training techniques (see Attention Is All You Need).\nAs the power and complexity of predictive modelling continue to grow, fairness in predictive models has become a growing field of study, particularly given the applications of predictive modelling within areas such as healthcare, insurance, and lending.",
+      "url": "https://en.wikipedia.org/wiki/Predictive_modelling",
+      "fetched": "2026-12-16"
+    },
+    "Predictive modelling": {
+      "status": "ok",
+      "title": "Predictive modelling",
+      "pageId": 2538775,
+      "revisionId": 1380663822,
+      "description": "Form of modelling that uses statistics to predict outcomes",
+      "extract": "In finance and mathematics, predictive modelling is the use of statistics to predict outcomes. Most often the event one wants to predict is in the future, but predictive modelling can be applied to any type of unknown event, regardless of when it occurred. For example, predictive models are often used to detect crimes and identify suspects, after the crime has taken place.\nThe output of predictive models can come in multiple forms, such as an estimated probability of a certain event occurring (e.g. Binary regression), or a scalar response variable (e.g. Linear regression). The usage of predictive modelling in business decision making is often referred to as predictive analytics.\nPredictive modelling is often contrasted with causal modelling. In the former, one may be entirely satisfied to make use of indicators of, or proxies for, the outcome of interest. In the latter, one seeks to determine true cause-and-effect relationships. This distinction has given rise to a burgeoning literature in the fields of research methods and statistics and to the common statement that \"correlation does not imply causation\".\nDepending on definitional boundaries, predictive modelling is synonymous with, or largely overlapping with, the field of machine learning, as it is more commonly referred to in academic or research and development contexts. This growing field has been made more accessible through increases in computing power and new data architectures that allow for more efficient model training techniques (see Attention Is All You Need).\nAs the power and complexity of predictive modelling continue to grow, fairness in predictive models has become a growing field of study, particularly given the applications of predictive modelling within areas such as healthcare, insurance, and lending.",
+      "url": "https://en.wikipedia.org/wiki/Predictive_modelling",
+      "fetched": "2026-12-16"
+    },
     "Ralph W. Gerard": {
       "status": "ok",
       "title": "Ralph W. Gerard",
@@ -2706,6 +3276,16 @@
       "description": "Graph generated by a random process",
       "extract": "In mathematics, random graph is the general term to refer to probability distributions over graphs. Random graphs may be described simply by a probability distribution, or by a random process which generates them. The theory of random graphs lies at the intersection between graph theory and probability theory. From a mathematical perspective, random graphs are used to answer questions about the properties of typical graphs. Its practical applications are found in all areas in which complex networks need to be modeled – many random graph models are thus known, mirroring the diverse types of complex networks encountered in different areas. In a mathematical context, random graph refers almost exclusively to the Erdős–Rényi random graph model. In other contexts, any graph model may be referred to as a random graph.",
       "url": "https://en.wikipedia.org/wiki/Random_graph",
+      "fetched": "2026-12-16"
+    },
+    "Rate–distortion theory": {
+      "status": "ok",
+      "title": "Rate–distortion theory",
+      "pageId": 192842,
+      "revisionId": 1385600910,
+      "description": "Theory about lossy data compression",
+      "extract": "Rate–distortion theory is a major branch of information theory which provides the theoretical foundations for lossy data compression; it addresses the problem of determining the minimal number of bits per symbol, as measured by the rate R, that should be communicated over a channel, so that the source (input signal) can be approximately reconstructed at the receiver (output signal) without exceeding an expected distortion D.",
+      "url": "https://en.wikipedia.org/wiki/Rate%E2%80%93distortion_theory",
       "fetched": "2026-12-16"
     },
     "Ray Solomonoff": {
@@ -2758,6 +3338,16 @@
       "url": "https://en.wikipedia.org/wiki/Richard_E._Stearns",
       "fetched": "2026-12-16"
     },
+    "Richard Leibler": {
+      "status": "ok",
+      "title": "Richard Leibler",
+      "pageId": 4869853,
+      "revisionId": 1372459359,
+      "description": "American mathematician and cryptanalyst (1914 - 2003)",
+      "extract": "Richard A. Leibler (/laɪblər/; March 18, 1914 – October 25, 2003) was an American mathematician and cryptanalyst. Richard Leibler was born in March 1914. He received his A.M. in mathematics from Northwestern University and his Ph.D. from the University of Illinois in 1939. While working at the National Security Agency, he and Solomon Kullback formulated the Kullback–Leibler divergence, a measure of similarity between probability distributions which has found important applications in information theory and cryptology. Leibler is also credited by the NSA as having opened up \"new methods of attack\" in the celebrated VENONA code-breaking project during 1949-1950; this may be a reference to his joint paper with Kullback, which was published in the open literature in 1951 and was immediately noted by Soviet cryptologists.\nHe was director of the Communications Research Division at the Institute for Defense Analyses from 1962 to 1977, during which he was the boss of Jim Simons. He was inducted into the NSA Hall of Honor for his efforts against the VENONA code.",
+      "url": "https://en.wikipedia.org/wiki/Richard_Leibler",
+      "fetched": "2026-12-16"
+    },
     "Richard M. Karp": {
       "status": "ok",
       "title": "Richard M. Karp",
@@ -2802,6 +3392,26 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Ronald Fisher": {
+      "status": "ok",
+      "title": "Ronald Fisher",
+      "pageId": 140824,
+      "revisionId": 1391280510,
+      "description": "British polymath (1890–1962)",
+      "extract": "Sir Ronald Aylmer Fisher (17 February 1890 – 29 July 1962) was an English polymath who was active as a mathematician, statistician, biologist, geneticist, eugenecist, and academic. He has been described as \"a genius who almost single-handedly created the foundations for modern statistical science\" and \"the single most important figure in 20th century statistics\". In genetics, Fisher was the one to most comprehensively combine the ideas of Gregor Mendel and Charles Darwin, as his work used mathematics to combine Mendelian genetics and natural selection; this contributed to the revival of Darwinism in the early 20th-century revision of the theory of evolution known as the modern synthesis. For his contributions to biology, Richard Dawkins declared Fisher to be the greatest of Darwin's successors. He is also considered one of the founding fathers of neo-Darwinism. According to statistician Jeffrey T. Leek, Fisher is the most influential scientist of all time on the basis of the number of citations of his contributions.\nFrom 1919, he worked at the Rothamsted Experimental Station for 14 years; there, he analyzed its immense body of data from crop experiments since the 1840s, and developed the analysis of variance (ANOVA). He established his reputation there in the following years as a biostatistician. Fisher also made fundamental contributions to multivariate statistics.\nFisher founded quantitative genetics, and, together with J. B. S. Haldane and Sewall Wright, is known as one of the three principal founders of population genetics. Fisher outlined Fisher's principle, the Fisherian runaway, the sexy son hypothesis theories of sexual selection, parental investment, and also pioneered linkage analysis and gene mapping. On the other hand, as the founder of modern statistics, Fisher made countless contributions, including creating the modern method of maximum likelihood and deriving the properties of maximum likelihood estimators, fiducial inference, the derivation of various sampling distributions, founding the principles of the design of experiments, and much more. Fisher's famous 1921 paper alone has been described as \"arguably the most influential article\" on mathematical statistics in the twentieth century, and equivalent to \"Darwin on evolutionary biology, Gauss on number theory, Kolmogorov on probability, and Adam Smith on economics\", and is credited with completely revolutionizing statistics. For his influence and numerous fundamental contributions, he has been described as \"the most original evolutionary biologist of the twentieth century\" and as \"the greatest statistician of all time\". His work is further credited with later initiating the Human Genome Project. Fisher also contributed to the understanding of human blood groups.\nFisher has also been praised as a pioneer of the Information Age. His work on a mathematical theory of information ran parallel to the work of Claude Shannon and Norbert Wiener, though based on statistical theory. A concept to have come out of his work is that of Fisher information. He also had ideas about social sciences, which have been described as a \"foundation for evolutionary social sciences\".\nFisher held strong views on race and eugenics, insisting on racial differences, although there is debate as to whether Fisher supported scientific racism (see § Views on race). He was the Galton Professor of Eugenics at University College London and editor of the Annals of Eugenics. Due to Fisher's association with eugenics, a number of institutions – including his alma mater Gonville and Caius College and his former employer University College London – have removed commemorations of their links to him.",
+      "url": "https://en.wikipedia.org/wiki/Ronald_Fisher",
+      "fetched": "2026-12-16"
+    },
+    "Rudolf Clausius": {
+      "status": "ok",
+      "title": "Rudolf Clausius",
+      "pageId": 175146,
+      "revisionId": 1391815593,
+      "description": "German physicist and mathematician (1822–1888)",
+      "extract": "Rudolf Julius Emanuel Clausius (German pronunciation: [ˈʁuːdɔlf ˈklaʊzi̯ʊs]; 2 January 1822 – 24 August 1888) was a German physicist and mathematician and is considered one of the central founding fathers of the science of thermodynamics. By his restatement of Sadi Carnot's principle known as the Carnot cycle, he gave the theory of heat a truer and sounder basis. His most important paper, \"On the Moving Force of Heat\", published in 1850, first stated the basic ideas of the second law of thermodynamics. In 1865 he introduced the concept of entropy. In 1870 he introduced the virial theorem, which applied to heat.",
+      "url": "https://en.wikipedia.org/wiki/Rudolf_Clausius",
+      "fetched": "2026-12-16"
+    },
     "Rudolf E. Kálmán": {
       "status": "ok",
       "title": "Rudolf E. Kálmán",
@@ -2820,6 +3430,16 @@
       "description": "Romanian-Hungarian scientist",
       "extract": "Réka Albert (born 2 March 1972) is a Romanian-Hungarian scientist. She is a distinguished professor of physics and adjunct professor of biology at Pennsylvania State University and is noted for the Barabási–Albert model and research into scale-free networks and Boolean modeling of biological systems. She was elected a Member of the National Academy of Sciences in 2025.",
       "url": "https://en.wikipedia.org/wiki/R%C3%A9ka_Albert",
+      "fetched": "2026-12-16"
+    },
+    "Rényi entropy": {
+      "status": "ok",
+      "title": "Rényi entropy",
+      "pageId": 1731689,
+      "revisionId": 1388571149,
+      "description": "Concept in information theory",
+      "extract": "In information theory, the Rényi entropy is a quantity that generalizes various notions of entropy, including Hartley entropy, Shannon entropy, collision entropy, and min-entropy. The Rényi entropy is named after Alfréd Rényi, who looked for the most general way to quantify information while preserving additivity for independent events. In the context of fractal dimension estimation, the Rényi entropy forms the basis of the concept of generalized dimensions.\nThe Rényi entropy is important in ecology and statistics as index of diversity. The Rényi entropy is also important in quantum information, where it can be used as a measure of entanglement. In the Heisenberg XY spin chain model, the Rényi entropy as a function of α can be calculated explicitly because it is an automorphic function with respect to a particular subgroup of the modular group. In theoretical computer science, the min-entropy is used in the context of randomness extractors.",
+      "url": "https://en.wikipedia.org/wiki/R%C3%A9nyi_entropy",
       "fetched": "2026-12-16"
     },
     "Rössler attractor": {
@@ -2946,6 +3566,10 @@
       "url": "https://en.wikipedia.org/wiki/Sewall_Wright",
       "fetched": "2026-12-16"
     },
+    "Shannon Information": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Shlomo Havlin": {
       "status": "ok",
       "title": "Shlomo Havlin",
@@ -2954,6 +3578,16 @@
       "description": "Israeli physicist",
       "extract": "Shlomo Havlin (Hebrew: שלמה הבלין; born July 21, 1942) is a professor in the Department of Physics at Bar-Ilan University, Ramat-Gan, Israel. He served as President of the Israel Physical Society (1996–1999), Dean of Faculty of Exact Sciences (1999–2001), chairman, Department of Physics (1984–1988).\nIn 2018 he won the Israel Prize for his accomplishments in physics.",
       "url": "https://en.wikipedia.org/wiki/Shlomo_Havlin",
+      "fetched": "2026-12-16"
+    },
+    "Shun'ichi Amari": {
+      "status": "ok",
+      "title": "Shun'ichi Amari",
+      "pageId": 23406915,
+      "revisionId": 1383729783,
+      "description": "Japanese scholar (born 1936)",
+      "extract": "Shun'ichi Amari (甘利 俊一, Amari Shun'ichi) (born 1936) is a Japanese engineer and neuroscientist, known as a pioneer of information geometry and artificial intelligence.",
+      "url": "https://en.wikipedia.org/wiki/Shun'ichi_Amari",
       "fetched": "2026-12-16"
     },
     "Six degrees of separation": {
@@ -2998,6 +3632,36 @@
       "description": "Routing methods for networks with short node paths",
       "extract": "In network theory, small-world routing refers to routing methods for small-world networks. Networks of this type are peculiar in that relatively short paths exist between any two nodes. Determining these paths, however, can be a difficult problem from the perspective of an individual routing node in the network if no further information is known about the network as a whole.",
       "url": "https://en.wikipedia.org/wiki/Small-world_routing",
+      "fetched": "2026-12-16"
+    },
+    "Social contagion": {
+      "status": "ok",
+      "title": "Social contagion",
+      "pageId": 26513284,
+      "revisionId": 1389586518,
+      "description": "Spontaneous spread of knowledge, behavior or emotions among a group",
+      "extract": "Social contagion involves knowledge, behaviour, emotions, or conditions spreading spontaneously through a group or network. The phenomenon has been discussed by social scientists since the late 19th century, although much work on the subject was based on unclear or even contradictory conceptions of what social contagion is, so exact definitions vary. Some scholars include the unplanned spread of ideas through a population as social contagion, though others prefer to class that as memetics. Generally social contagion is understood to be separate from the collective behaviour which results from a direct attempt to exert social influence.\nTwo broad divisions of social contagion are behavioural contagion and emotional contagion. The study of social contagion has intensified in the 21st century. Much recent work involves academics from social psychology, sociology, and network science investigating online social networks. Studies in the 20th century typically focused on negative effects such as violent mob behaviour, whereas those of the 21st century, while sometimes looking at harmful effects, have often focused on relatively neutral or positive effects like the tendency for people to take action on climate change once a sufficient number of their neighbours do. Throughout history all social contagions have had a single thing in common: the people who follow them genuinely believe their group is only doing positive effects, and cannot rationalize negative effects from within their group.",
+      "url": "https://en.wikipedia.org/wiki/Social_contagion",
+      "fetched": "2026-12-16"
+    },
+    "Solomon Kullback": {
+      "status": "ok",
+      "title": "Solomon Kullback",
+      "pageId": 506420,
+      "revisionId": 1372446338,
+      "description": "American cryptanalyst and mathematician (1907–1994)",
+      "extract": "Solomon Kullback (April 3, 1907 – August 5, 1994) was an American cryptanalyst and mathematician, who was one of the first three employees hired by William F. Friedman at the US Army's Signal Intelligence Service (SIS) in the 1930s, along with Frank Rowlett and Abraham Sinkov. He went on to a long and distinguished career at SIS and its eventual successor, the National Security Agency (NSA). Kullback was the Chief Scientist at the NSA until his retirement in 1962, whereupon he took a position at the George Washington University.\nThe Kullback–Leibler divergence is named after Kullback and Richard Leibler.",
+      "url": "https://en.wikipedia.org/wiki/Solomon_Kullback",
+      "fetched": "2026-12-16"
+    },
+    "Solomonoff's theory of inductive inference": {
+      "status": "ok",
+      "title": "Solomonoff's theory of inductive inference",
+      "pageId": 405562,
+      "revisionId": 1388617177,
+      "description": "Mathematical theory",
+      "extract": "Solomonoff's theory of inductive inference in philosophy is a method of evaluating scientific models according to their description length. According to the theory, the best possible model is the shortest algorithm that generates the empirical data under consideration. In addition to the choice of data, other assumptions are that, to avoid the post-hoc fallacy, the programming language must be chosen prior to the data and that the environment being observed is generated by an unknown algorithm. This is also called a theory of induction. Due to its basis in the dynamical (state-space model) character of Algorithmic Information Theory, it encompasses statistical as well as dynamical information criteria for model selection. It was introduced by Ray Solomonoff, based on probability theory and theoretical computer science. In essence, Solomonoff's induction derives the posterior probability of any computable theory, given a sequence of observed data. This posterior probability is derived from Bayes' rule and some universal prior, that is, a prior that assigns a positive probability to any computable theory.\nSolomonoff proved that this induction is incomputable (or more precisely, lower semi-computable), but noted that \"this incomputability is of a very benign kind\", and that it \"in no way inhibits its use for practical prediction\" (as it can be approximated from below more accurately with more computational resources). It is only \"incomputable\" in the benign sense that no scientific consensus is able to prove that the best current scientific theory is the best of all possible theories. However, Solomonoff's theory does provide an objective criterion for deciding among the current scientific theories explaining a given set of observations.\nSolomonoff's induction naturally formalizes Occam's razor by assigning larger prior credences to theories that require a shorter algorithmic description.",
+      "url": "https://en.wikipedia.org/wiki/Solomonoff's_theory_of_inductive_inference",
       "fetched": "2026-12-16"
     },
     "Spatial network": {
@@ -3156,6 +3820,30 @@
       "url": "https://en.wikipedia.org/wiki/Stuart_Kauffman",
       "fetched": "2026-12-16"
     },
+    "Sushil Bikhchandani": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Swarm Intelligence": {
+      "status": "redirect",
+      "title": "Swarm intelligence",
+      "pageId": 762988,
+      "revisionId": 1390026374,
+      "description": "Collective behavior of decentralized, self-organized systems",
+      "extract": "Swarm intelligence (SI) is the collective behavior of decentralized, self-organized systems, natural or artificial. The concept is employed in work on artificial intelligence. The expression was introduced by Jing Wang and Gerardo Beni in 1989, in the context of cellular robotic systems.\nSwarm intelligence systems consist typically of a population of simple agents or boids interacting locally with one another and with their environment. The inspiration often comes from nature, especially biological systems. The agents follow very simple rules, and although there is no centralized control structure dictating how individual agents should behave, local, and to a certain degree random, interactions between such agents lead to the emergence of \"intelligent\" global behavior, unknown to the individual agents. Examples of swarm intelligence in natural systems include ant colonies, bee colonies, bird flocking, hawks hunting, animal herding, bacterial growth, fish schooling and microbial intelligence.\nThe application of swarm principles to robots is called swarm robotics while swarm intelligence refers to the more general set of algorithms. Swarm prediction has been used in the context of forecasting problems. Similar approaches to those proposed for swarm robotics are considered for genetically modified organisms in synthetic collective intelligence.",
+      "url": "https://en.wikipedia.org/wiki/Swarm_intelligence",
+      "fetched": "2026-12-16"
+    },
+    "Swarm intelligence": {
+      "status": "ok",
+      "title": "Swarm intelligence",
+      "pageId": 762988,
+      "revisionId": 1390026374,
+      "description": "Collective behavior of decentralized, self-organized systems",
+      "extract": "Swarm intelligence (SI) is the collective behavior of decentralized, self-organized systems, natural or artificial. The concept is employed in work on artificial intelligence. The expression was introduced by Jing Wang and Gerardo Beni in 1989, in the context of cellular robotic systems.\nSwarm intelligence systems consist typically of a population of simple agents or boids interacting locally with one another and with their environment. The inspiration often comes from nature, especially biological systems. The agents follow very simple rules, and although there is no centralized control structure dictating how individual agents should behave, local, and to a certain degree random, interactions between such agents lead to the emergence of \"intelligent\" global behavior, unknown to the individual agents. Examples of swarm intelligence in natural systems include ant colonies, bee colonies, bird flocking, hawks hunting, animal herding, bacterial growth, fish schooling and microbial intelligence.\nThe application of swarm principles to robots is called swarm robotics while swarm intelligence refers to the more general set of algorithms. Swarm prediction has been used in the context of forecasting problems. Similar approaches to those proposed for swarm robotics are considered for genetically modified organisms in synthetic collective intelligence.",
+      "url": "https://en.wikipedia.org/wiki/Swarm_intelligence",
+      "fetched": "2026-12-16"
+    },
     "Symbolic dynamics": {
       "status": "ok",
       "title": "Symbolic dynamics",
@@ -3290,6 +3978,20 @@
       "url": "https://en.wikipedia.org/wiki/Temporal_network",
       "fetched": "2026-12-16"
     },
+    "Thomas Schreiber": {
+      "status": "disambiguation",
+      "title": "Thomas Schreiber",
+      "pageId": 68654406,
+      "revisionId": 1042609768,
+      "description": "Topics referred to by the same term",
+      "extract": "Thomas Schreiber may refer to:",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Schreiber",
+      "fetched": "2026-12-16"
+    },
+    "Thomas Schreiber (physicist)": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Thomas W. Malone": {
       "status": "ok",
       "title": "Thomas W. Malone",
@@ -3320,6 +4022,16 @@
       "url": "https://en.wikipedia.org/wiki/Tien-Yien_Li",
       "fetched": "2026-12-16"
     },
+    "Transfer entropy": {
+      "status": "ok",
+      "title": "Transfer entropy",
+      "pageId": 39563860,
+      "revisionId": 1388650484,
+      "description": "Non-parametric statistic on information transfer",
+      "extract": "Transfer entropy is a non-parametric statistic measuring the amount of directed (time-asymmetric) transfer of information between two random processes. Transfer entropy from a process X to another process Y is the amount of uncertainty reduced in future values of Y by knowing the past values of X given past values of Y. More specifically, if Xt and Yt for t∈ℕ denote two random processes and the amount of information is measured using Shannon's entropy, the transfer entropy can be written as: [equation omitted — see the article]\nwhere H(X) is Shannon's entropy of X. The above definition of transfer entropy has been extended by other types of entropy measures such as Rényi entropy.\nTransfer entropy is conditional mutual information, with the history of the influenced variable Yt−1:t−L in the condition: [equation omitted — see the article]\nTransfer entropy reduces to Granger causality for vector auto-regressive processes. Hence, it is advantageous when the model assumption of Granger causality doesn't hold, for example, analysis of non-linear signals. However, it usually requires more samples for accurate estimation. The probabilities in the entropy formula can be estimated using different approaches (binning, nearest neighbors) or, in order to reduce complexity, using a non-uniform embedding. While it was originally defined for bivariate analysis, transfer entropy has been extended to multivariate forms, either conditioning on other potential source variables or considering transfer from a collection of sources, although these forms require more samples again.\nTransfer entropy has been used for estimation of functional connectivity of neurons, social influence in social networks and statistical causality between armed conflict events. Transfer entropy is a finite version of the directed information which was defined in 1990 by James Massey as I(Xn→Yn)=∑i=1nI(Xi;Yi|Yi−1), where Xn denotes the vector X1,X2,...,Xn and Yn denotes Y1,Y2,...,Yn. The directed information places an important role in characterizing the fundamental limits (channel capacity) of communication channels with or without feedback and gambling with causal side information.",
+      "url": "https://en.wikipedia.org/wiki/Transfer_entropy",
+      "fetched": "2026-12-16"
+    },
     "Triadic closure": {
       "status": "ok",
       "title": "Triadic closure",
@@ -3328,6 +4040,16 @@
       "description": "Concept in social network theory",
       "extract": "Triadic closure is a concept in social network theory, first suggested by German sociologist Georg Simmel in his 1908 book Soziologie (Sociology: Inquiries into the Construction of Social Forms). Triadic closure is the property among three nodes A, B, and C (representing people, for instance), that if the connections A-B and A-C exist, there is a tendency for the new connection B-C to be formed. Triadic closure can be used to understand and predict the growth of networks, although it is only one of many mechanisms by which new connections are formed in complex networks.",
       "url": "https://en.wikipedia.org/wiki/Triadic_closure",
+      "fetched": "2026-12-16"
+    },
+    "Tsallis entropy": {
+      "status": "ok",
+      "title": "Tsallis entropy",
+      "pageId": 3573165,
+      "revisionId": 1371336802,
+      "description": "Generalization of the standard Boltzmann–Gibbs entropy",
+      "extract": "In physics, the Tsallis entropy is a generalization of the standard Boltzmann–Gibbs entropy. It is proportional to the expectation of the q-logarithm of a distribution.",
+      "url": "https://en.wikipedia.org/wiki/Tsallis_entropy",
       "fetched": "2026-12-16"
     },
     "Turing pattern": {
