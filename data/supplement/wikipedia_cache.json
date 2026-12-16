@@ -184,6 +184,16 @@
       "url": "https://en.wikipedia.org/wiki/Adolf_Eugen_Fick",
       "fetched": "2026-12-16"
     },
+    "Affordance": {
+      "status": "ok",
+      "title": "Affordance",
+      "pageId": 657858,
+      "revisionId": 1382113978,
+      "description": "Possibility of an action on an object or environment",
+      "extract": "In psychology, affordance is what the environment offers the individual. In design, affordance has a narrower meaning; it refers to possible actions that an actor can readily perceive.\nAmerican psychologist James J. Gibson coined the term in his 1966 book, The Senses Considered as Perceptual Systems, and it occurs in many of his earlier essays. His best-known definition is from his 1979 book, The Ecological Approach to Visual Perception:\nThe word is used in a variety of fields: perceptual psychology; cognitive psychology; environmental psychology; evolutionary psychology; criminology; industrial design; human–computer interaction (HCI); interaction design; user-centered design; communication studies; instructional design; science, technology, and society (STS); sports science; and artificial intelligence.",
+      "url": "https://en.wikipedia.org/wiki/Affordance",
+      "fetched": "2026-12-16"
+    },
     "Agent-Based Economics": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -420,6 +430,16 @@
       "url": "https://en.wikipedia.org/wiki/Alternative_stable_state",
       "fetched": "2026-12-16"
     },
+    "Amos Tversky": {
+      "status": "ok",
+      "title": "Amos Tversky",
+      "pageId": 165494,
+      "revisionId": 1388626229,
+      "description": "Israeli psychologist (1937–1996)",
+      "extract": "Amos Nathan Tversky (Hebrew: עמוס טברסקי; March 16, 1937 – June 2, 1996) was an Israeli cognitive and mathematical psychologist and a key figure in the discovery of systematic human cognitive bias and handling of risk.\nMuch of his early work concerned the foundations of measurement. He was co-author of a three-volume treatise, Foundations of Measurement. His early work with Daniel Kahneman focused on the psychology of prediction and probability judgment; later they worked together to develop prospect theory, which aims to explain irrational human economic choices and is considered one of the seminal works of behavioral economics.\nSix years after Tversky's death, Kahneman received the 2002 Nobel Memorial Prize in Economic Sciences for work he did in collaboration with Amos Tversky. While Nobel Prizes are not awarded posthumously, Kahneman has commented that he feels \"it is a joint prize. We were twinned for more than a decade.\"\nTversky also collaborated with many leading researchers including Thomas Gilovich, Itamar Simonson, Paul Slovic and Richard Thaler. A Review of General Psychology survey, published in 2002, ranked Tversky as the 93rd most cited psychologist of the 20th century, tied with Edwin Boring, John Dewey, and Wilhelm Wundt.",
+      "url": "https://en.wikipedia.org/wiki/Amos_Tversky",
+      "fetched": "2026-12-16"
+    },
     "Anatol Rapoport": {
       "status": "ok",
       "title": "Anatol Rapoport",
@@ -502,6 +522,26 @@
       "description": "Soviet mathematician (1903–1987)",
       "extract": "Andrey Nikolaevich Kolmogorov (Russian: Андре́й Никола́евич Колмого́ров, IPA: [ɐnˈdrʲej nʲɪkɐˈlajɪvʲɪtɕ kəlmɐˈɡorəf] ⓘ, 25 April 1903 – 20 October 1987) was a Soviet mathematician who played a central role in the creation of modern probability theory. He also gave fundamental contributions to the mathematics of topology, intuitionistic logic, turbulence, classical mechanics, functional analysis, algorithmic information theory and computational complexity.",
       "url": "https://en.wikipedia.org/wiki/Andrey_Kolmogorov",
+      "fetched": "2026-12-16"
+    },
+    "Andy Clark": {
+      "status": "disambiguation",
+      "title": "Andrew Clark",
+      "pageId": 3640508,
+      "revisionId": 1381890600,
+      "description": "Topics referred to by the same term",
+      "extract": "Andrew Clark may refer to:",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Clark",
+      "fetched": "2026-12-16"
+    },
+    "Andy Clark (philosopher)": {
+      "status": "ok",
+      "title": "Andy Clark (philosopher)",
+      "pageId": 684801,
+      "revisionId": 1381890680,
+      "description": "British philosopher (born 1957)",
+      "extract": "Andy Clark (born 1957) is a British philosopher. He is professor of cognitive philosophy at the University of Sussex. Prior to this, he was a professor of philosophy and chair in logic and metaphysics at the University of Edinburgh, director of the cognitive science program at Indiana University Bloomington, and rhetorical director of the philosophy-psychology-neuroscience program at Washington University in St. Louis.\nClark is one of the founding members of the CONTACT collaborative research project, whose aim is to investigate the role environment plays in shaping the nature of conscious experience. Clark's papers and books deal with the philosophy of mind and he is considered a leading scholar on the subject of mind extension. He has also written extensively on connectionism, robotics and the role and nature of mental representation.",
+      "url": "https://en.wikipedia.org/wiki/Andy_Clark_(philosopher)",
       "fetched": "2026-12-16"
     },
     "Anita Williams Woolley": {
@@ -610,6 +650,16 @@
       "url": "https://en.wikipedia.org/wiki/Arthur_Winfree",
       "fetched": "2026-12-16"
     },
+    "Artificial Intelligence": {
+      "status": "redirect",
+      "title": "Artificial intelligence",
+      "pageId": 1164,
+      "revisionId": 1391436063,
+      "description": "Intelligence in machines",
+      "extract": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.\nProminent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).\nThe traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human.\nArtificial intelligence was founded as an academic discipline in 1956. The field went through multiple cycles of optimism throughout its history, alternating with periods of disappointment and loss of funding known as AI winters. Funding and interest increased substantially after 2012, when graphics processing units (GPUs) started being used to accelerate neural networks, and deep learning outperformed previous AI techniques. This growth accelerated further after 2017 with transformer architecture. The 2020s AI boom was spurred on largely by advances in generative AI, which can create and modify media. In addition to AI safety and unintended consequences and harms from the use of AI, ethical concerns, AI's long-term effects, environmental effects, and potential existential risks have prompted discussions of AI regulation.",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+      "fetched": "2026-12-16"
+    },
     "Artificial Life": {
       "status": "redirect",
       "title": "Artificial life",
@@ -618,6 +668,16 @@
       "description": "Field of study",
       "extract": "Artificial life, also referred to as ALife, is a field of study wherein researchers examine systems related to natural life, its processes, and its evolution, through the use of simulations with computer models, robotics, and biochemistry. The discipline was named by Christopher Langton, an American computer scientist, in 1986. In 1987, Langton organized the first conference on the field, in Los Alamos, New Mexico. There are three main kinds of artificial life, named for their approaches: soft, from software; hard, from hardware; and wet, from biochemistry. Artificial life researchers study traditional biology by trying to replicate aspects of biological phenomena.",
       "url": "https://en.wikipedia.org/wiki/Artificial_life",
+      "fetched": "2026-12-16"
+    },
+    "Artificial intelligence": {
+      "status": "ok",
+      "title": "Artificial intelligence",
+      "pageId": 1164,
+      "revisionId": 1391436063,
+      "description": "Intelligence in machines",
+      "extract": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.\nProminent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).\nThe traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human.\nArtificial intelligence was founded as an academic discipline in 1956. The field went through multiple cycles of optimism throughout its history, alternating with periods of disappointment and loss of funding known as AI winters. Funding and interest increased substantially after 2012, when graphics processing units (GPUs) started being used to accelerate neural networks, and deep learning outperformed previous AI techniques. This growth accelerated further after 2017 with transformer architecture. The 2020s AI boom was spurred on largely by advances in generative AI, which can create and modify media. In addition to AI safety and unintended consequences and harms from the use of AI, ethical concerns, AI's long-term effects, environmental effects, and potential existential risks have prompted discussions of AI regulation.",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
       "fetched": "2026-12-16"
     },
     "Artificial life": {
@@ -828,6 +888,16 @@
       "description": "French-American mathematician (1924–2010)",
       "extract": "Benoit B. Mandelbrot (20 November 1924 – 14 October 2010) was a Polish-born French-American mathematician and polymath with broad interests in the practical sciences, especially regarding what he labeled as \"the art of roughness\" of physical phenomena and \"the uncontrolled element in life\". He referred to himself as a \"fractalist\" and is recognized for his contribution to the field of fractal geometry, which included coining the word \"fractal\", as well as developing a theory of \"roughness and self-similarity\" in nature.\nIn 1936, at the age of 11, Mandelbrot and his family emigrated from Warsaw, Poland, to France. After World War II ended, Mandelbrot studied mathematics, graduating from universities in Paris and in the United States and receiving a master's degree in aeronautics from the California Institute of Technology. He spent most of his career in both the United States and France, having dual French and American citizenship. In 1958, he began a 35-year career at IBM, where he became an IBM Fellow, and periodically took leaves of absence to teach at Harvard University. At Harvard, following the publication of his study of U.S. commodity markets in relation to cotton futures, he taught economics and applied sciences.\nBecause of his access to IBM's computers, Mandelbrot was one of the first to use computer graphics to create and display fractal geometric images, leading to his discovery of the Mandelbrot set in 1979–1980. He showed how visual complexity can be created from simple rules. He said that things typically considered to be \"rough\", a \"mess\", or \"chaotic\", such as clouds or shorelines, actually had a \"degree of order\". His math- and geometry-centered research included contributions to such fields as statistical physics, meteorology, hydrology, geomorphology, anatomy, taxonomy, neurology, linguistics, information technology, computer graphics, economics, geology, medicine, physical cosmology, engineering, chaos theory, econophysics, metallurgy, and the social sciences.\nToward the end of his career, he was the Sterling Professor of Mathematical Sciences at Yale University, where he was the oldest professor in Yale's history to receive tenure. Mandelbrot also held positions at the Pacific Northwest National Laboratory, Université Lille Nord de France, Institute for Advanced Study and Centre National de la Recherche Scientifique. During his career he received over 15 honorary doctorates, served on many science journals, and won numerous awards. His autobiography, The Fractalist: Memoir of a Scientific Maverick, was published posthumously in 2012.",
       "url": "https://en.wikipedia.org/wiki/Benoit_Mandelbrot",
+      "fetched": "2026-12-16"
+    },
+    "Bernard Baars": {
+      "status": "ok",
+      "title": "Bernard Baars",
+      "pageId": 1176116,
+      "revisionId": 1359480206,
+      "description": "Dutch neurobiologist (born 1946)",
+      "extract": "Bernard J. Baars also known as Bernie Baars (born 1946, Amsterdam, Netherlands) is a cognitive neuroscientist, best known as the originator of global workspace theory (GWT), a concept of human cognitive architecture and consciousness.",
+      "url": "https://en.wikipedia.org/wiki/Bernard_Baars",
       "fetched": "2026-12-16"
     },
     "Bernard C. Patten": {
@@ -1668,6 +1738,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Cognitive Systems": {
+      "status": "redirect",
+      "title": "Artificial intelligence",
+      "pageId": 1164,
+      "revisionId": 1391436063,
+      "description": "Intelligence in machines",
+      "extract": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.\nProminent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).\nThe traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human.\nArtificial intelligence was founded as an academic discipline in 1956. The field went through multiple cycles of optimism throughout its history, alternating with periods of disappointment and loss of funding known as AI winters. Funding and interest increased substantially after 2012, when graphics processing units (GPUs) started being used to accelerate neural networks, and deep learning outperformed previous AI techniques. This growth accelerated further after 2017 with transformer architecture. The 2020s AI boom was spurred on largely by advances in generative AI, which can create and modify media. In addition to AI safety and unintended consequences and harms from the use of AI, ethical concerns, AI's long-term effects, environmental effects, and potential existential risks have prompted discussions of AI regulation.",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+      "fetched": "2026-12-16"
+    },
     "Cognitive complexity": {
       "status": "ok",
       "title": "Cognitive complexity",
@@ -1676,6 +1756,16 @@
       "description": "Concept in psychology",
       "extract": "Cognitive complexity describes cognition along a simplicity-complexity axis. It is the subject of academic study in fields including personal construct psychology, organisational theory and human–computer interaction.",
       "url": "https://en.wikipedia.org/wiki/Cognitive_complexity",
+      "fetched": "2026-12-16"
+    },
+    "Cognitive system": {
+      "status": "redirect",
+      "title": "Cognitive computing",
+      "pageId": 42581062,
+      "revisionId": 1386170809,
+      "description": "Concept of \"brainlike\" computing",
+      "extract": "Cognitive computing refers to technology platforms that, broadly speaking, are based on the scientific disciplines of artificial intelligence and signal processing. These platforms encompass machine learning, reasoning, natural language processing, speech recognition and vision (object recognition), human–computer interaction, dialog and narrative generation, among other technologies.",
+      "url": "https://en.wikipedia.org/wiki/Cognitive_computing",
       "fetched": "2026-12-16"
     },
     "Colin Pittendrigh": {
@@ -1690,6 +1780,16 @@
     },
     "Collective Behavior": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Collective Cognition": {
+      "status": "redirect",
+      "title": "Collective intelligence",
+      "pageId": 20756850,
+      "revisionId": 1388222636,
+      "description": "Group intelligence that emerges from collective efforts",
+      "extract": "Collective intelligence (CI) or group intelligence (GI) is the emergent ability of groups, whether composed of humans alone, animals, or networks of humans and artificial agents, to solve problems, make decisions, or generate knowledge more effectively than individuals alone, through either cooperation or by aggregation of diverse information, perspectives, and behaviors. The term swarm intelligence (SI) is sometimes used interchangeably with collective intelligence but is simply one instance of it.\nCollective intelligence encompasses not only complex adaptive systems, which self-organize and adapt in dynamic environments, but also creative and cognitive processes observed in social groups, which are often referred to as the wisdom of crowds. In this context, collective judgments, sometimes from non-experts, often exceed the accuracy of expert predictions, as illustrated by Francis Galton's famous experiment on estimating the weight of an ox. Contemporary theorists have posited that intelligence can be interpreted as an emergent collective process that manifests across various biological and social scales, including neural, organismal, and group levels.\nThe term appears in sociobiology, political science and in the context of mass peer review and crowdsourcing applications. It may involve consensus decision-making, social capital and formalisms such as voting systems, social media and other means of quantifying mass activity. Collective intelligence should not be conflated with metaphysical theories of panpsychism or with claims about group consciousness. These concern the fundamental nature of the mind, and the possibility that consciousness is a ubiquitous or emergent property. The empirical study of collective intelligence, however, focuses on observable mechanisms by which groups coordinate information, tasks or problem-solving.\nThe term group intelligence is sometimes used interchangeably with the term collective intelligence. Anita Woolley presents collective intelligence as a measure of group intelligence and group creativity. The idea is that a measure of collective intelligence covers a broad range of features of the group, mainly group composition and group interaction. The features of composition that lead to increased levels of collective intelligence in groups include criteria such as higher numbers of women in the group as well as increased diversity of the group.\nCollective intelligence is attributed to bacteria and animals, but also algorithmic governance. It can be understood as an emergent property from the synergies among:\nOr it can be more narrowly understood as an emergent property between people and ways of processing information. This notion of collective intelligence is referred to as \"symbiotic intelligence\" by Norman Lee Johnson. The concept is used in sociology, business, computer science and mass communications: it also appears in science fiction.\nPierre Lévy defines collective intelligence as \"a form of universally distributed intelligence, constantly enhanced, coordinated in real time, and resulting in the effective mobilization of skills. (...) The basis and goal of collective intelligence is mutual recognition and enrichment of individuals rather than the cult of fetishized or hypostatized communities.\"\nAccording to Lévy and Derrick de Kerckhove, it refers to capacity of networked ICTs (Information communication technologies) to enhance the collective pool of social knowledge by simultaneously expanding the extent of human interactions.\nA broader definition was provided by Geoff Mulgan in a series of lectures and reports from 2006 onwards and in the book Big Mind, which proposed a framework for analysing any thinking system, including both human and machine intelligence, in terms of functional elements (observation, prediction, creativity, judgement etc.), learning loops and forms of organisation. The aim was to provide a way to diagnose, and improve, the collective intelligence of a city, business, NGO or parliament.\nCollective intelligence strongly contributes to the shift of knowledge and power from the individual to the collective. According to Eric S. Raymond in 1998 and JC Herz in 2005, open-source intelligence will eventually generate superior outcomes to knowledge generated by proprietary software developed within corporations. Media theorist Henry Jenkins sees collective intelligence as an 'alternative source of media power', related to convergence culture. He draws attention to education and the way people are learning to participate in knowledge cultures outside formal learning settings. Henry Jenkins criticizes schools which promote 'autonomous problem solvers and self-contained learners' while remaining hostile to learning through the means of collective intelligence. Both Pierre Lévy and Henry Jenkins support the claim that collective intelligence is important for democratization, as it is interlinked with knowledge-based culture and sustained by collective idea sharing, and thus contributes to a better understanding of diverse society.\nSimilar to the g factor (g) for general individual intelligence, a new scientific understanding of collective intelligence aims to extract a general collective intelligence factor c factor for groups indicating a group's ability to perform a wide range of tasks, although the score is not a quotient per se.\nCollective intelligence is often facilitated by digital communication platforms and collaborative technologies.",
+      "url": "https://en.wikipedia.org/wiki/Collective_intelligence",
       "fetched": "2026-12-16"
     },
     "Collective Computation": {
@@ -1732,6 +1832,10 @@
       "description": "Sociological theory",
       "extract": "Collective behavior constitutes social processes and events which do not reflect existing social structure (laws, conventions, and institutions), but which emerge in a \"spontaneous\" way. More broadly, it can include the behavior of cells, social animals like birds and fish, and insects including ants.\nCollective behavior takes many forms but generally violates societal norms. Collective behavior can be destructive, as with riots or mob violence, silly, as with fads, or anywhere in between. Collective behavior is always driven by group dynamics, encouraging people to engage in acts they might consider unthinkable under typical social circumstances.",
       "url": "https://en.wikipedia.org/wiki/Collective_behavior",
+      "fetched": "2026-12-16"
+    },
+    "Collective cognition": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Collective computation": {
@@ -2102,6 +2206,16 @@
       "url": "https://en.wikipedia.org/wiki/Conway's_Game_of_Life",
       "fetched": "2026-12-16"
     },
+    "Coordination dynamics": {
+      "status": "redirect",
+      "title": "Metastability in the brain",
+      "pageId": 2671056,
+      "revisionId": 1388822412,
+      "description": null,
+      "extract": "In the field of computational neuroscience, the theory of metastability refers to the human brain's ability to integrate several functional parts and to produce neural oscillations in a cooperative and coordinated manner, providing the basis for conscious activity.\nMetastability, a state in which signals (such as oscillatory waves) fall outside their natural equilibrium state but persist for an extended period of time, is a principle that describes the brain's ability to make sense out of seemingly random environmental cues. In the past 25 years, interest in metastability and the underlying framework of nonlinear dynamics has been fueled by advancements in the methods by which computers model brain activity.",
+      "url": "https://en.wikipedia.org/wiki/Metastability_in_the_brain",
+      "fetched": "2026-12-16"
+    },
     "Coordination theory": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -2378,6 +2492,16 @@
       "url": "https://en.wikipedia.org/wiki/Damon_Centola",
       "fetched": "2026-12-16"
     },
+    "Dana H. Ballard": {
+      "status": "ok",
+      "title": "Dana H. Ballard",
+      "pageId": 30968392,
+      "revisionId": 1335366044,
+      "description": "American computer scientist (1946–2022)",
+      "extract": "Dana Harry Ballard (October 15, 1946– November 3, 2022) was a professor of computer science at the University of Texas at Austin and formerly with the University of Rochester.\nBallard attended MIT and graduated in 1967 with his bachelor's degree in aeronautics and astronautics. He then attended the University of Michigan for his masters in information and control engineering in 1970. He received his Ph.D. from the University of California, Irvine in information engineering in 1974. He did research in artificial intelligence and human cognition and perception with a focus on the human visual system. In 1982, with Christopher M. Brown he authored a pioneering textbook in the field of computer vision, titled Computer Vision. He also popularized the use of the generalised hough transform in computer vision in his paper \"Generalizing the Hough Transform to Detect Arbitrary Shapes.\" He is also known as a proponent of active vision techniques for computer vision systems as well as approaches to understanding human vision.\nWritten with Rajesh Rao, his paper \"Predictive coding in the visual cortex: a functional interpretation of some extra-classical receptive-field effects\" helped spark the rise of predictive coding as an influential framework for thinking about the brain and vision.\nBallard's textbook titled \"An Introduction to Natural Computation\" (1997) combines introductory material on varied subjects relevant to computing in the brain, such as neural networks, reinforcement learning, and genetic learning. His last book, \"Brain Computation as Hierarchical Abstraction,\" describes a multilevel approach to understanding neural computation.",
+      "url": "https://en.wikipedia.org/wiki/Dana_H._Ballard",
+      "fetched": "2026-12-16"
+    },
     "Daniel Abrams": {
       "status": "redirect",
       "title": "S. Daniel Abraham",
@@ -2388,8 +2512,28 @@
       "url": "https://en.wikipedia.org/wiki/S._Daniel_Abraham",
       "fetched": "2026-12-16"
     },
+    "Daniel Kahneman": {
+      "status": "ok",
+      "title": "Daniel Kahneman",
+      "pageId": 165492,
+      "revisionId": 1390417957,
+      "description": "Israeli-American psychologist and economist (1934–2024)",
+      "extract": "Daniel Kahneman (/ˈkɑːnəmən/; Hebrew: דניאל כהנמן; March 5, 1934 – March 27, 2024) was an Israeli-American psychologist best known for his work on the psychology of judgment and decision-making as well as behavioral economics, for which he was awarded the 2002 Nobel Memorial Prize in Economic Sciences together with Vernon L. Smith. Kahneman's published empirical findings challenge the assumption of human rationality prevailing in modern economic theory. Kahneman became known as the \"grandfather of behavioral economics.\"\nWith Amos Tversky and others, Kahneman established a cognitive basis for common human errors that arise from heuristics and biases, and developed prospect theory. In 2011, Kahneman was named by Foreign Policy magazine in its list of top global thinkers. In the same year, his book Thinking, Fast and Slow, which summarizes much of his research, was published and became a best seller.\nKahneman was professor emeritus of psychology and public affairs at Princeton University's Princeton School of Public and International Affairs. Kahneman was a founding partner of TGG Group, a business and philanthropy consulting company. He was married to cognitive psychologist and Royal Society Fellow Anne Treisman, who died in 2018.",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman",
+      "fetched": "2026-12-16"
+    },
     "Daniel T. Gillespie": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Daniel Wegner": {
+      "status": "ok",
+      "title": "Daniel Wegner",
+      "pageId": 11545330,
+      "revisionId": 1376427699,
+      "description": "American psychologist (1948–2013)",
+      "extract": "Daniel Merton Wegner (June 28, 1948 – July 5, 2013) was an American social psychologist. He was a professor of psychology at Harvard University, Trinity University, and a fellow of both the American Association for the Advancement of Science and the American Academy of Arts and Sciences. He was known for applying experimental psychology to the topics of mental control (for example ironic process theory) and conscious will, and for originating the study of transactive memory and action identification. In The Illusion of Conscious Will and other works, he argued that the human sense of free will is an illusion.",
+      "url": "https://en.wikipedia.org/wiki/Daniel_Wegner",
       "fetched": "2026-12-16"
     },
     "Data compression": {
@@ -2494,6 +2638,20 @@
       "description": "American biologist",
       "extract": "Deborah M. Gordon (born December 30, 1955) is an American biologist best known for her impactful research in the behavioral ecology of ants and her studies on the operations of ant colonies without a central control. In addition to overseeing The Gordon Lab, she is currently a Professor of Biology at Stanford University.",
       "url": "https://en.wikipedia.org/wiki/Deborah_M._Gordon",
+      "fetched": "2026-12-16"
+    },
+    "Decision Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Decision-making": {
+      "status": "ok",
+      "title": "Decision-making",
+      "pageId": 265752,
+      "revisionId": 1391450929,
+      "description": "Process to choose a course of action",
+      "extract": "In psychology, decision-making (also spelled decision making and decisionmaking) is regarded as the cognitive process resulting in the selection of a belief or a course of action among several possible alternative options. It could be either rational or irrational. The decision-making process is a reasoning process based on assumptions of values, preferences and beliefs of the decision-maker. Every decision-making process produces a final choice, which may or may not prompt action.\nResearch about decision-making is also published under the label problem solving, particularly in European psychological research.",
+      "url": "https://en.wikipedia.org/wiki/Decision-making",
       "fetched": "2026-12-16"
     },
     "Degeneracy (biology)": {
@@ -3154,6 +3312,16 @@
       "url": "https://en.wikipedia.org/wiki/Eduard_Suess",
       "fetched": "2026-12-16"
     },
+    "Eduardo Salas": {
+      "status": "ok",
+      "title": "Eduardo Salas",
+      "pageId": 67436679,
+      "revisionId": 1379886206,
+      "description": "American and Peruvian psychologist",
+      "extract": "Eduardo Alejandro Salas Garcia is an American and Peruvian industrial and organizational psychologist and human factors researcher. He is the Allyn R. & Gladys M. Cline Chair Professor in the Department of Psychological Sciences at Rice University. Salas was a senior research psychologist and head of the training technology development branch of the Naval Air Warfare Center's Training Systems Division.",
+      "url": "https://en.wikipedia.org/wiki/Eduardo_Salas",
+      "fetched": "2026-12-16"
+    },
     "Edward Norton Lorenz": {
       "status": "ok",
       "title": "Edward Norton Lorenz",
@@ -3192,6 +3360,16 @@
       "description": null,
       "extract": "Effective complexity is a measure of complexity defined in a 1996 paper by Murray Gell-Mann and Seth Lloyd that attempts to measure the amount of non-random information in a system. It has been criticised as being dependent on the subjective decisions made as to which parts of the information in the system are to be discounted as random.",
       "url": "https://en.wikipedia.org/wiki/Effective_complexity",
+      "fetched": "2026-12-16"
+    },
+    "Eleanor Rosch": {
+      "status": "ok",
+      "title": "Eleanor Rosch",
+      "pageId": 1047366,
+      "revisionId": 1388264330,
+      "description": "Professor of psychology",
+      "extract": "Eleanor Rosch (once known as Eleanor Rosch Heider; born 9 July 1938) is an American psychologist. She is a professor of psychology at the University of California, Berkeley, specializing in cognitive psychology and primarily known for her work on categorization, in particular her prototype theory, which has profoundly influenced the field of cognitive psychology.\nThroughout her work Rosch has conducted extensive research focusing on a range of topics, including semantic categorization, mental representation of concepts, and linguistics. Her research interests include cognition, concepts, causality, thinking, memory, and cross-cultural, and Eastern and religious psychology. Her more recent work in the psychology of religion has sought to show the implications of Buddhism and contemplative aspects of Western religions for modern psychology.",
+      "url": "https://en.wikipedia.org/wiki/Eleanor_Rosch",
       "fetched": "2026-12-16"
     },
     "Elementary Automata": {
@@ -3248,6 +3426,16 @@
       "url": "https://en.wikipedia.org/wiki/Elliott_Sober",
       "fetched": "2026-12-16"
     },
+    "Embodied cognition": {
+      "status": "ok",
+      "title": "Embodied cognition",
+      "pageId": 33034640,
+      "revisionId": 1388266850,
+      "description": "Interdisciplinary theory",
+      "extract": "Embodied cognition represents a diverse group of theories which investigate how cognition is shaped by the bodily state and capacities of the organism. These embodied factors include the motor system, the perceptual system, bodily interactions with the environment (situatedness), and the assumptions about the world that shape the functional structure of the brain and body of the organism. Embodied cognition suggests that these elements are essential to a wide spectrum of cognitive functions, such as perception biases, memory recall, comprehension and high-level mental constructs (such as meaning attribution and categories) and performance on various cognitive tasks (reasoning or judgment).\nThe embodied mind thesis challenges other theories, such as cognitivism, computationalism, and Cartesian dualism. It is closely related to the extended mind thesis, situated cognition, and enactivism. The modern version depends on understandings drawn from up-to-date research in psychology, linguistics, cognitive science, dynamical systems, artificial intelligence, robotics, animal cognition, plant cognition, and neurobiology.",
+      "url": "https://en.wikipedia.org/wiki/Embodied_cognition",
+      "fetched": "2026-12-16"
+    },
     "Emergence": {
       "status": "ok",
       "title": "Emergence",
@@ -3258,8 +3446,22 @@
       "url": "https://en.wikipedia.org/wiki/Emergence",
       "fetched": "2026-12-16"
     },
+    "Emergence (artificial intelligence)": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Emergence Theory": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Emergent abilities of large language models": {
+      "status": "redirect",
+      "title": "Large language model",
+      "pageId": 73248112,
+      "revisionId": 1391701782,
+      "description": "Type of machine learning model",
+      "extract": "A large language model (LLM) is a machine learning model (typically a neural network) trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts. They are the basis for many modern chatbots such as ChatGPT, Claude and Gemini. Some LLMs like Qwen and DeepSeek are open-weight, meaning that they are publicly available for download.\nLLMs are typically based on the transformer neural network architecture. Generative pre-trained transformers (GPTs) are a type of LLM that is pre-trained to predict the next word. GPTs are then often fine-tuned to follow instructions and to behave as assistants.\nBiased or inaccurate training data can make an LLM's output less reliable. A software harness can provide LLMs with memory and access to tools such as web search. Benchmark evaluations for LLMs attempt to measure model reasoning, factual accuracy, alignment, and safety.",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
       "fetched": "2026-12-16"
     },
     "Emergy": {
@@ -3270,6 +3472,26 @@
       "description": "Total energy consumed, directly and indirectly, to make a product or service",
       "extract": "Emergy is the amount of energy consumed in direct and indirect transformations to make a product or service. Emergy is a measure of quality differences between different forms of energy. Emergy is an expression of all the energy used in the work processes that generate a product or service in units of one type of energy. Emergy is measured in units of emjoules, a unit referring to the available energy consumed in transformations. Emergy accounts for different forms of energy and resources (e.g. sunlight, water, fossil fuels, minerals, etc.) Each form is generated by transformation processes in nature and each has a different ability to support work in natural and in human systems. The recognition of these quality differences is a key concept.",
       "url": "https://en.wikipedia.org/wiki/Emergy",
+      "fetched": "2026-12-16"
+    },
+    "Enactivism": {
+      "status": "ok",
+      "title": "Enactivism",
+      "pageId": 7082881,
+      "revisionId": 1388269674,
+      "description": "Philosophical concept",
+      "extract": "Enactivism is a theory in cognitive science that argues that cognition arises through interaction between an acting organism and its environment, with historical roots in Buddhism, phenomenology, and the cognitive sciences. It claims that the environment of an organism is brought about, or enacted, by the active exercise of that organism's sensorimotor processes. \"The key point, then, is that the species brings forth and specifies its own domain of problems...this domain does not exist \"out there\" in an environment that acts as a landing pad for organisms that somehow drop or parachute into the world. Instead, living beings and their environments stand in relation to each other through mutual specification or codetermination\" (p. 198). \"Organisms do not passively receive information from their environments, which they then translate into internal representations. Natural cognitive systems...participate in the generation of meaning...engaging in transformational and not merely informational interactions: they enact a world.\" These authors suggest that the increasing emphasis upon enactive terminology presages a new era in thinking about cognitive science. How the actions involved in enactivism relate to age-old questions about free will remains a topic of active debate.\nThe term 'enactivism' is close in meaning to 'enaction', defined as \"the manner in which a subject of perception creatively matches its actions to the requirements of its situation\". The introduction of the term enaction in this context is attributed to Francisco Varela, Evan Thompson, and Eleanor Rosch in The Embodied Mind (1991), who proposed the name to \"emphasize the growing conviction that cognition is not the representation of a pre-given world by a pre-given mind but is rather the enactment of a world and a mind on the basis of a history of the variety of actions that a being in the world performs\". This was further developed by Thompson and others, to place emphasis upon the idea that experience of the world is a result of mutual interaction between the sensorimotor capacities of the organism and its environment. However, some writers maintain that there remains a need for some degree of the mediating function of representation in this new approach to the science of the mind.\nThe initial emphasis of enactivism upon sensorimotor skills has been criticized as \"cognitively marginal\", but it has been extended to apply to higher level cognitive activities, such as social interactions. \"In the enactive view,... knowledge is constructed: it is constructed by an agent through its sensorimotor interactions with its environment, co-constructed between and within living species through their meaningful interaction with each other. In its most abstract form, knowledge is co-constructed between human individuals in socio-linguistic interactions...Science is a particular form of social knowledge construction...[that] allows us to perceive and predict events beyond our immediate cognitive grasp...and also to construct further, even more powerful scientific knowledge.\"\nEnactivism is closely related to situated cognition and embodied cognition, and is presented as an alternative to cognitivism, computationalism, and Cartesian dualism.",
+      "url": "https://en.wikipedia.org/wiki/Enactivism",
+      "fetched": "2026-12-16"
+    },
+    "Endel Tulving": {
+      "status": "ok",
+      "title": "Endel Tulving",
+      "pageId": 1623866,
+      "revisionId": 1388269951,
+      "description": "Canadian experimental psychologist (1927–2023)",
+      "extract": "Endel Tulving OC FRSC (May 26, 1927 – September 11, 2023) was an Estonian-born Canadian experimental psychologist and cognitive neuroscientist. In his research on human memory he proposed the distinction between semantic and episodic memory. Tulving was a professor at the University of Toronto. He joined the Rotman Research Institute at Baycrest Health Sciences in 1992 as the first Anne and Max Tanenbaum Chair in Cognitive Neuroscience and remained there until his retirement in 2010. In 2006, he was named an Officer of the Order of Canada (OC), Canada's highest civilian honour. A Review of General Psychology survey, published in 2002, ranked him as the 36th most cited psychologist of the 20th century",
+      "url": "https://en.wikipedia.org/wiki/Endel_Tulving",
       "fetched": "2026-12-16"
     },
     "Energy Systems": {
@@ -3434,6 +3656,16 @@
       "description": "American biologist and systems ecologist (1913–2002)",
       "extract": "Eugene Pleasants Odum (September 17, 1913 – August 10, 2002) was an American biologist at the University of Georgia known for his pioneering work on ecosystem ecology. He and his brother Howard T. Odum wrote the popular ecology textbook, Fundamentals of Ecology (1953). The Odum School of Ecology is named in his honor.",
       "url": "https://en.wikipedia.org/wiki/Eugene_Odum",
+      "fetched": "2026-12-16"
+    },
+    "Evan Thompson": {
+      "status": "ok",
+      "title": "Evan Thompson",
+      "pageId": 25599185,
+      "revisionId": 1384017256,
+      "description": "Canadian professor of philosophy (born 1962)",
+      "extract": "Evan Timothy Thompson (born November 1, 1962) is a professor of philosophy at the University of British Columbia, specializing in cognitive science, phenomenology, philosophy of mind, and cross-cultural philosophy, particularly Buddhist philosophy in dialogue with Western philosophy of mind and cognitive science.",
+      "url": "https://en.wikipedia.org/wiki/Evan_Thompson",
       "fetched": "2026-12-16"
     },
     "Everett Rogers": {
@@ -3612,6 +3844,16 @@
       "description": "Statistical models for network analysis",
       "extract": "Exponential family random graph models (ERGMs) are a set of statistical models used to study the structure and patterns within networks, such as those in social, organizational, or scientific contexts. They analyze how connections (edges) form between individuals or entities (nodes) by modeling the likelihood of network features, like clustering or centrality, across diverse examples including knowledge networks, organizational networks, colleague networks, social media networks, networks of scientific collaboration, and more. Part of the exponential family of distributions, ERGMs help researchers understand and predict network behavior in fields ranging from sociology to data science.",
       "url": "https://en.wikipedia.org/wiki/Exponential_family_random_graph_models",
+      "fetched": "2026-12-16"
+    },
+    "Extended mind thesis": {
+      "status": "ok",
+      "title": "Extended mind thesis",
+      "pageId": 45456836,
+      "revisionId": 1391574305,
+      "description": "Philosophy of mind where the mind resides beyond the brain and body",
+      "extract": "In philosophy of mind, the extended mind thesis (EMT) says that the mind does not exclusively reside in the brain or even the body but extends into the physical world. The thesis proposes that some objects in the external environment can be part of a cognitive process and in that way function as extensions of the mind itself. Examples of such objects are written calculations, a diary, or a personal computer; in general, it concerns objects that store information. The hypothesis considers the mind to encompass every level of cognition, including the physical level.\nIt was proposed by Andy Clark and David Chalmers in their 1998 paper \"The Extended Mind\". They describe the idea as \"active externalism, based on the active role of the environment in driving cognitive processes.\"\nFor the matter of personal identity (and the philosophy of self), the EMT has the implication that some parts of a person's identity can be determined by their environment.",
+      "url": "https://en.wikipedia.org/wiki/Extended_mind_thesis",
       "fetched": "2026-12-16"
     },
     "Feigenbaum constants": {
@@ -3812,6 +4054,16 @@
       "description": "British eugenicist, polymath, and behavioural geneticist (1822–1911)",
       "extract": "Sir Francis Galton (/ˈɡɔːltən/; 16 February 1822 – 17 January 1911) was an English polymath active as a statistician, anthropologist, psychologist, meteorologist, explorer, and geographer who was the originator of eugenics during the Victorian era, contributing extensively to the foundations of behavioural genetics.\nGalton produced over 340 papers and books. He also developed the statistical concept of correlation and widely promoted regression toward the mean. He was the first to apply statistical methods to the study of human differences and inheritance of intelligence, and introduced the use of questionnaires and surveys for collecting data on human communities, which he needed for genealogical and biographical works and for his anthropometric studies. He popularised the phrase \"nature versus nurture\". His book Hereditary Genius (1869) was the first social scientific attempt to study genius and greatness.\nAs an investigator of the human mind, he founded psychometrics and differential psychology, as well as the lexical hypothesis of personality. He devised a method for classifying fingerprints that proved useful in forensic science. He also conducted research on the power of prayer, concluding it had none due to its null effects on the longevity of those prayed for. His quest for the scientific principles of diverse phenomena extended even to the optimal method for making tea. As the initiator of scientific meteorology, he devised the first weather map, proposed a theory of anticyclones, and was the first to establish a complete record of short-term climatic phenomena on a European scale. He also invented the Galton whistle for testing differential hearing ability. Galton was knighted in 1909 for his contributions to science. He was Charles Darwin's half-cousin.\nHe has received significant criticism for being a proponent of social Darwinism, eugenics, and biological racism; indeed he was a pioneer of eugenics, coining the term itself in 1883. Galton is credited with popularizing the phrase \"nature versus nurture\" to frame the academic discussion regarding the relative influence of heredity and environment on human ability and social advancement.",
       "url": "https://en.wikipedia.org/wiki/Francis_Galton",
+      "fetched": "2026-12-16"
+    },
+    "Francisco Varela": {
+      "status": "ok",
+      "title": "Francisco Varela",
+      "pageId": 76989,
+      "revisionId": 1378461984,
+      "description": "Chilean scientist and philosopher (1946–2001)",
+      "extract": "Francisco Javier Varela García (7 September 1946 – 28 May 2001) was a Chilean biologist, philosopher, cybernetician, and neuroscientist who, together with his mentor Humberto Maturana, is best known for introducing the concept of autopoiesis to biology, and for co-founding the Mind and Life Institute to promote dialog between science and Buddhism.",
+      "url": "https://en.wikipedia.org/wiki/Francisco_Varela",
       "fetched": "2026-12-16"
     },
     "Frank Bass": {
@@ -4192,6 +4444,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Global workspace theory": {
+      "status": "ok",
+      "title": "Global workspace theory",
+      "pageId": 1456765,
+      "revisionId": 1374992096,
+      "description": "Model of consciousness",
+      "extract": "Global workspace theory (GWT) is a cognitive architecture and theoretical framework for understanding consciousness and was first introduced in 1988 by cognitive scientist Bernard Baars. It was developed to qualitatively explain a large set of matched pairs of conscious and unconscious processes. GWT has been influential in modeling consciousness and higher-order cognition as emerging from competition and integrated flows of information across widespread, parallel neural processes.\nBernard Baars derived inspiration for the theory as the cognitive analog of the blackboard system of early artificial intelligence system architectures, where independent programs shared information.\nGlobal workspace theory is one of the leading models of consciousness.",
+      "url": "https://en.wikipedia.org/wiki/Global_workspace_theory",
+      "fetched": "2026-12-16"
+    },
     "Glossary of graph theory": {
       "status": "ok",
       "title": "Glossary of graph theory",
@@ -4370,6 +4632,10 @@
       "url": "https://en.wikipedia.org/wiki/H._Eugene_Stanley",
       "fetched": "2026-12-16"
     },
+    "Haken–Kelso–Bunz model": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Halstead complexity measures": {
       "status": "ok",
       "title": "Halstead complexity measures",
@@ -4536,6 +4802,16 @@
       "description": "System of organization where the elements of the organization are unranked",
       "extract": "A heterarchy is a system of organization where the elements of the organization are unranked (non-hierarchical) or where they possess the potential to be ranked a number of different ways. Definitions of the term vary among the disciplines: in social and information sciences, heterarchies are networks of elements in which each element shares the same \"horizontal\" position of power and authority, each playing a theoretically equal role. In biological taxonomy, however, the requisite features of heterarchy involve, for example, a species sharing, with a species in a different family, a common ancestor which it does not share with members of its own family. This is theoretically possible under principles of \"horizontal gene transfer\".\nA heterarchy may be orthogonal to a hierarchy, subsumed to a hierarchy, or it may contain hierarchies; the two kinds of structure are not mutually exclusive. In fact, each level in a hierarchical system is composed of a potentially heterarchical group.\nThe concept of heterarchy was first employed in a modern context by cybernetician Warren McCulloch in 1945. As Carole L. Crumley has summarised, \"[h]e examined alternative cognitive structure(s), the collective organization of which he termed heterarchy. He demonstrated that the human brain, while reasonably orderly was not organized hierarchically. This understanding revolutionized the neural study of the brain and solved major problems in the fields of artificial intelligence and computer design.\"",
       "url": "https://en.wikipedia.org/wiki/Heterarchy",
+      "fetched": "2026-12-16"
+    },
+    "Heuristic (psychology)": {
+      "status": "ok",
+      "title": "Heuristic (psychology)",
+      "pageId": 27988760,
+      "revisionId": 1391400172,
+      "description": "Simple strategies or mental processes involved in making quick decisions",
+      "extract": "Heuristics (from Ancient Greek εὑρίσκω (heurískō) 'to find, discover') is the process by which humans use mental shortcuts to arrive at decisions. Heuristics are simple strategies that humans, animals, organizations, and even machines use to quickly form judgments, make decisions, and find solutions to complex problems. Often this involves focusing on the most relevant aspects of a problem or situation to formulate a solution. While heuristic processes are used to find the answers and solutions that are most likely to work or be correct, they are not always right or the most accurate. Judgments and decisions based on heuristics are simply good enough to satisfy a pressing need in situations of uncertainty, where information is incomplete. In that sense they can differ from answers given by logic and probability.\nThe economist and cognitive psychologist Herbert A. Simon introduced the concept of heuristics in the 1950s, suggesting there were limitations to rational decision making. In the 1970s, psychologists Amos Tversky and Daniel Kahneman added to the field with their research on cognitive bias. It was their work that introduced specific heuristic models, a field which has only expanded since. While some argue that pure laziness is behind the heuristics process, this could just be a simplified explanation for why people don't act the way we expected them to. Other theories argue that it can be more accurate than decisions based on every known factor and consequence, such as the less-is-more effect.",
+      "url": "https://en.wikipedia.org/wiki/Heuristic_(psychology)",
       "fetched": "2026-12-16"
     },
     "Hierarchical Dynamics": {
@@ -5170,6 +5446,16 @@
       "url": "https://en.wikipedia.org/wiki/Ivo_Welch",
       "fetched": "2026-12-16"
     },
+    "J. A. Scott Kelso": {
+      "status": "ok",
+      "title": "J. A. Scott Kelso",
+      "pageId": 2938828,
+      "revisionId": 1383874976,
+      "description": "Northern Irish scientist (born 1947)",
+      "extract": "J. A. Scott Kelso (born 1947 in Derry, Northern Ireland) is an American neuroscientist, and Professor of Complex Systems and Brain Sciences, Professor of Psychology, Biological Sciences and Biomedical Science at Florida Atlantic University (FAU) in Boca Raton, Florida and The University of Ulster (Magee Campus) in Derry, N. Ireland.\nKelso has worked on coordination dynamics, the science of coordination and on fundamental mechanisms underlying voluntary movements and their relation to the large-scale coordination dynamics of the human brain.\nHis experimental research in the late 1970s and early 1980s led to the HKB model (Haken–Kelso–Bunz), a mathematical formulation that quantitatively describes and predicts how elementary forms of coordinated behavior arise and change adaptively as a result of nonlinear interactions among components.",
+      "url": "https://en.wikipedia.org/wiki/J._A._Scott_Kelso",
+      "fetched": "2026-12-16"
+    },
     "J. C. R. Licklider": {
       "status": "ok",
       "title": "J. C. R. Licklider",
@@ -5324,6 +5610,16 @@
       "url": "https://en.wikipedia.org/wiki/James_J._Collins",
       "fetched": "2026-12-16"
     },
+    "James J. Gibson": {
+      "status": "ok",
+      "title": "James J. Gibson",
+      "pageId": 989026,
+      "revisionId": 1388412573,
+      "description": "American psychologist (1904–1979)",
+      "extract": "James Jerome Gibson (/ˈɡɪbsən/; January 27, 1904 – December 11, 1979) was an American psychologist and is considered to be one of the most important contributors to the field of visual perception. Gibson challenged the idea that the nervous system actively constructs conscious visual perception, and instead promoted ecological psychology, in which the mind directly perceives environmental stimuli without additional cognitive construction or processing. A Review of General Psychology survey, published in 2002, ranked him as the 88th most cited psychologist of the 20th century, tied with John Garcia, David Rumelhart, Louis Leon Thurstone, Margaret Floy Washburn, and Robert S. Woodworth.",
+      "url": "https://en.wikipedia.org/wiki/James_J._Gibson",
+      "fetched": "2026-12-16"
+    },
     "James Kennedy (social psychologist)": {
       "status": "ok",
       "title": "James Kennedy (social psychologist)",
@@ -5412,6 +5708,10 @@
       "description": "American–Canadian journalist, author, and activist (1916–2006)",
       "extract": "Jane Isabel Jacobs (née Butzner; 4 May 1916 – 25 April 2006) was an American-Canadian journalist, author, theorist, and activist who influenced urban studies, sociology, and economics. Her book The Death and Life of Great American Cities (1961) argued that \"urban renewal\" and \"slum clearance\" did not respect the needs of city-dwellers.\nJacobs organized grassroots efforts to protect neighborhoods from urban renewal and slum clearance, in particular plans by Robert Moses to overhaul her own Greenwich Village neighborhood. She was instrumental in the eventual cancellation of the Lower Manhattan Expressway, which would have passed directly through the area of Manhattan that would later become known as SoHo, as well as part of Little Italy and Chinatown. She was arrested in 1968 for inciting a crowd at a public hearing on that project. After moving to Toronto in 1968, she joined the opposition to the Spadina Expressway and the associated network of expressways in Toronto that were planned and under construction.\nJacobs was often criticized as a woman and a writer who criticized experts in the male-dominated field of urban planning. Routinely, she was described first as a housewife, as she did not have a college degree or any formal training in urban planning; as a result, her lack of credentials was seized upon as grounds for criticism. The influence of her concepts eventually was acknowledged by highly respected professionals, such as Richard Florida and Robert Lucas.",
       "url": "https://en.wikipedia.org/wiki/Jane_Jacobs",
+      "fetched": "2026-12-16"
+    },
+    "Janis Cannon-Bowers": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Jay Wright Forrester": {
@@ -5590,6 +5890,16 @@
       "description": "English biologist and geneticist (1920–2004)",
       "extract": "John Maynard Smith (6 January 1920 – 19 April 2004) was a British theoretical and mathematical evolutionary biologist and geneticist. Originally an aeronautical engineer during the Second World War, he took a second degree in genetics under the biologist J. B. S. Haldane. Maynard Smith was instrumental in the application of game theory to evolution with George R. Price, and theorised on other problems such as the evolution of sex and signalling theory.",
       "url": "https://en.wikipedia.org/wiki/John_Maynard_Smith",
+      "fetched": "2026-12-16"
+    },
+    "John McCarthy (computer scientist)": {
+      "status": "ok",
+      "title": "John McCarthy (computer scientist)",
+      "pageId": 308362,
+      "revisionId": 1385694682,
+      "description": "American scientist (1927–2011)",
+      "extract": "John McCarthy (September 4, 1927 – October 24, 2011) was an American computer scientist and cognitive scientist. He was one of the founders of the discipline of artificial intelligence, and part of just a small group of artificial intelligence researchers in the 1950s and 1960s. He co-authored the proposal for the Dartmouth workshop which coined the term \"artificial intelligence\" (AI), led the development of the symbolic programming language family Lisp and had a large influence in the language ALGOL, popularized time-sharing, and created garbage collection.\nMcCarthy spent most of his career at Stanford University. He received many accolades and honors, such as the 1971 Turing Award for his contributions to the topic of AI, the United States National Medal of Science, and the Kyoto Prize.",
+      "url": "https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)",
       "fetched": "2026-12-16"
     },
     "John Urry (sociologist)": {
@@ -5978,6 +6288,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Large language model": {
+      "status": "ok",
+      "title": "Large language model",
+      "pageId": 73248112,
+      "revisionId": 1391701782,
+      "description": "Type of machine learning model",
+      "extract": "A large language model (LLM) is a machine learning model (typically a neural network) trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts. They are the basis for many modern chatbots such as ChatGPT, Claude and Gemini. Some LLMs like Qwen and DeepSeek are open-weight, meaning that they are publicly available for download.\nLLMs are typically based on the transformer neural network architecture. Generative pre-trained transformers (GPTs) are a type of LLM that is pre-trained to predict the next word. GPTs are then often fine-tuned to follow instructions and to behave as assistants.\nBiased or inaccurate training data can make an LLM's output less reliable. A software harness can provide LLMs with memory and access to tools such as web search. Benchmark evaluations for LLMs attempt to measure model reasoning, factual accuracy, alignment, and safety.",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
+      "fetched": "2026-12-16"
+    },
     "Large-Scale Simulation": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -6004,6 +6324,16 @@
       "description": "American businessman (born 1973)",
       "extract": "Lawrence Edward Page (born March 26, 1973) is an American businessman and computer scientist who co-founded Google with Sergey Brin. Page is a centibillionaire and among the richest people in the world. As of 2026, the Bloomberg Billionaires Index and Forbes estimated his net worth at US$334.1 billion, positioning him as the second-wealthiest individual in the world.\nPage was chief executive officer of Google from 1997 until August 2001 when he was succeeded by Eric Schmidt, and then again from April 2011 until July 2015 when he became CEO of its newly formed parent organization Alphabet Inc. He held that post until December 4, 2019, when he and Brin stepped down from all executive positions and day-to-day roles within the company. He remains an Alphabet board member, employee, and one of two controlling shareholders.\nPage is the co-creator and namesake of PageRank, a search ranking algorithm for Google for which he received the Marconi Prize in 2004 along with co-writer Brin.",
       "url": "https://en.wikipedia.org/wiki/Larry_Page",
+      "fetched": "2026-12-16"
+    },
+    "Larry Squire": {
+      "status": "ok",
+      "title": "Larry Squire",
+      "pageId": 21767427,
+      "revisionId": 1372629421,
+      "description": "American psychologist",
+      "extract": "Larry Ryan Squire (born May 4, 1941) is an American neuroscientist. He is a professor of psychiatry, neurosciences, and psychology at the University of California, San Diego, and a Senior Research Career Scientist at the Veterans Affairs Medical Center, San Diego. He is an investigator of the neurological bases of memory, which he studies using animal models and human patients with memory impairment.",
+      "url": "https://en.wikipedia.org/wiki/Larry_Squire",
       "fetched": "2026-12-16"
     },
     "Lattice gas automaton": {
@@ -6390,6 +6720,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Machine learning": {
+      "status": "ok",
+      "title": "Machine learning",
+      "pageId": 233488,
+      "revisionId": 1391271016,
+      "description": "Subset of artificial intelligence",
+      "extract": "Machine learning (ML) is a process in the field of artificial intelligence where a computer system uses statistical algorithms, often neural networks, to encode underlying patterns from data and becomes able to generalize to unseen data, thus able to perform tasks without explicit programming or instructions.\nStatistics and mathematical optimisation methods compose the foundations of machine learning. Data mining is a related field of study, focusing on exploratory data analysis (EDA) through unsupervised learning.\nFrom a theoretical viewpoint, probably approximately correct learning provides a mathematical and statistical framework for describing machine learning. Most traditional machine learning and deep learning algorithms can be described as empirical risk minimisation under this framework.\nAdvances in the field of deep learning have allowed neural networks, a class of statistical algorithms, to surpass many previous machine learning approaches in performance. The resulting dominance of machine learning within the field of AI from the late 2000s and early 2010s onwards was such that the terms \"machine learning\" and \"artificial intelligence\" are now often used interchangeably, even though they are not synonymous.",
+      "url": "https://en.wikipedia.org/wiki/Machine_learning",
+      "fetched": "2026-12-16"
+    },
     "Mancur Olson": {
       "status": "ok",
       "title": "Mancur Olson",
@@ -6562,6 +6902,16 @@
       "url": "https://en.wikipedia.org/wiki/Martin_Nowak",
       "fetched": "2026-12-16"
     },
+    "Marvin Minsky": {
+      "status": "ok",
+      "title": "Marvin Minsky",
+      "pageId": 19639,
+      "revisionId": 1388469064,
+      "description": "American cognitive scientist (1927–2016)",
+      "extract": "Marvin Lee Minsky (August 9, 1927 – January 24, 2016) was an American mathematician who conducted research in the cognitive and computational aspects of artificial intelligence (AI), such as computational linguistics and cognitive computing. After three years as a Junior Fellow of the Harvard Society of Fellows, Minsky joined the faculty at the Massachusetts Institute of Technology (MIT) in 1958 and spent the rest of his career at that institution. There, he co-founded MIT's AI laboratory, among other initiatives, and wrote extensively about AI and philosophy. Minsky, Claude Shannon, Nathaniel Rochester, and John McCarthy have been called the \"fathers of AI\" due to their participation in the Dartmouth workshop. At the time he was made emeritus, Minsky was the Toshiba Professor of Media Art & Sciences at MIT.\nMinsky received many accolades and honors for his work, including the ACM Turing Award in 1969, the Golden Plate Award of the American Academy of Achievement in 1982, the Japan Prize in 1990, the Benjamin Franklin Medal in 2001, and of the past-present-future trio of Dan David Prizes in 2014, the \"Future\"-oriented prize for \"Artificial Intelligence, the Digital Mind\". He was elected to the U.S. National Academy of Sciences in 1973 and the U.S. National Academy of Engineering in 1989, and was inducted into IEEE Intelligent Systems' AI Hall of Fame for contributions to AI and intelligent systems in 2011.",
+      "url": "https://en.wikipedia.org/wiki/Marvin_Minsky",
+      "fetched": "2026-12-16"
+    },
     "Mason A. Porter": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -6654,6 +7004,24 @@
       "url": "https://en.wikipedia.org/wiki/Memetics",
       "fetched": "2026-12-16"
     },
+    "Memory": {
+      "status": "ok",
+      "title": "Memory",
+      "pageId": 31217535,
+      "revisionId": 1391614866,
+      "description": "Faculty of mind to store and retrieve data",
+      "extract": "Memory is the faculty of the mind by which data or information is encoded, stored, and retrieved when needed. It is the retention of information over time for the purpose of influencing future action. If past events could not be remembered, it would be impossible for language, relationships, or personal identity to develop. Memory loss is usually described as forgetfulness or a disorder such as amnesia.\nMemory is often understood as an information processing system with explicit and implicit functioning that is made up of a sensory processor, short-term (or working) memory, and long-term memory. This can be related to the neuron. The sensory processor allows information from the outside world to be sensed in the form of chemical and physical stimuli, and is attended to by various levels of focus and intent. Working memory serves as an encoding and retrieval processor. Information in the form of stimuli is encoded in accordance with explicit or implicit functions by the working memory processor. The working memory also retrieves information from previously stored material. Finally, the function of long-term memory is to store information through various categorical models or systems.\nDeclarative, or explicit memory, is the conscious storage and recollection of data. Under declarative memory resides semantic and episodic memory. Semantic memory refers to memory that is encoded with specific meaning. Meanwhile, episodic memory refers to information that is encoded along a spatial and temporal plane. Declarative memory is usually the primary process of thought when referencing memory. Non-declarative, or implicit memory, is the unconscious storage and recollection of information. An example of a non-declarative process would be the unconscious learning or retrieval of information by way of procedural memory, or a priming phenomenon. Priming is the process of subliminally arousing specific responses from memory and shows that not all memory is consciously activated, whereas procedural memory is the slow and gradual learning of skills that often occurs without conscious attention to learning.\nMemory is not a perfect processor and is affected by many factors. The ways by which information is encoded, stored, and retrieved can all be corrupted. Pain, for example, has been identified as a physical condition that impairs memory, and has been noted in animal models as well as chronic pain patients. The amount of attention given new stimuli can diminish the amount of information that becomes encoded for storage. Also, the storage process can become corrupted by physical damage to areas of the brain that are associated with memory storage, such as the hippocampus. Finally, the retrieval of information from long-term memory can be disrupted because of decay within long-term memory. Normal functioning, decay over time, and brain damage all affect the accuracy and capacity of the memory.",
+      "url": "https://en.wikipedia.org/wiki/Memory",
+      "fetched": "2026-12-16"
+    },
+    "Memory Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Memory systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Metabolic Networks": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -6676,6 +7044,16 @@
       "description": "Set of biological pathways",
       "extract": "A metabolic network is the complete set of metabolic and physical processes that determine the physiological and biochemical properties of a cell. As such, these networks comprise the chemical reactions of metabolism, the metabolic pathways, as well as the regulatory interactions that guide these reactions.\nWith the sequencing of complete genomes, it is now possible to reconstruct the network of biochemical reactions in many organisms, from bacteria to human. Several of these networks are available online: Kyoto Encyclopedia of Genes and Genomes (KEGG), EcoCyc, BioCyc and metaTIGER. Metabolic networks are powerful tools for studying and modelling metabolism.",
       "url": "https://en.wikipedia.org/wiki/Metabolic_network",
+      "fetched": "2026-12-16"
+    },
+    "Metastability in the brain": {
+      "status": "ok",
+      "title": "Metastability in the brain",
+      "pageId": 2671056,
+      "revisionId": 1388822412,
+      "description": null,
+      "extract": "In the field of computational neuroscience, the theory of metastability refers to the human brain's ability to integrate several functional parts and to produce neural oscillations in a cooperative and coordinated manner, providing the basis for conscious activity.\nMetastability, a state in which signals (such as oscillatory waves) fall outside their natural equilibrium state but persist for an extended period of time, is a principle that describes the brain's ability to make sense out of seemingly random environmental cues. In the past 25 years, interest in metastability and the underlying framework of nonlinear dynamics has been fueled by advancements in the methods by which computers model brain activity.",
+      "url": "https://en.wikipedia.org/wiki/Metastability_in_the_brain",
       "fetched": "2026-12-16"
     },
     "Metropolis–Hastings algorithm": {
@@ -6922,6 +7300,10 @@
       "url": "https://en.wikipedia.org/wiki/Morton_Grodzins",
       "fetched": "2026-12-16"
     },
+    "Multi-Agent AI": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Multi-Agent Systems": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -7052,6 +7434,16 @@
       "url": "https://en.wikipedia.org/wiki/Nassim_Nicholas_Taleb",
       "fetched": "2026-12-16"
     },
+    "Nathaniel Rochester (computer scientist)": {
+      "status": "ok",
+      "title": "Nathaniel Rochester (computer scientist)",
+      "pageId": 13884794,
+      "revisionId": 1388692754,
+      "description": "American computer scientist (1919–2001)",
+      "extract": "Nathaniel Rochester (January 14, 1919 – June 8, 2001) was an American computer scientist. He was the principal architect of the IBM 701, the first mass-produced scientific computer, and of the prototype of its first commercial version, the IBM 702. He created an early assembler and helped found the field of artificial intelligence.",
+      "url": "https://en.wikipedia.org/wiki/Nathaniel_Rochester_(computer_scientist)",
+      "fetched": "2026-12-16"
+    },
     "Nelson Hairston": {
       "status": "ok",
       "title": "Nelson Hairston",
@@ -7142,6 +7534,16 @@
       "description": "Study of graphs as a representation of relations between discrete objects",
       "extract": "In mathematics, computer science, and network science, network theory is a part of graph theory. It defines networks as graphs where the vertices or edges possess attributes. Network theory analyses these networks over the symmetric relations or asymmetric relations between their (discrete) components.\nNetwork theory has applications in many disciplines through network science; some of the applications include statistical physics, particle physics, computer science, electrical engineering, biology (including network biology), archaeology, linguistics, economics, finance, operations research, climatology, ecology, public health, sociology, psychology, and neuroscience. Applications of network theory include logistical networks, the World Wide Web, Internet, gene regulatory networks, metabolic networks, social networks, epistemological networks, etc.; see List of network theory topics for more examples.\nEuler's solution of the Seven Bridges of Königsberg problem is considered to be the first true proof in the theory of networks.",
       "url": "https://en.wikipedia.org/wiki/Network_theory",
+      "fetched": "2026-12-16"
+    },
+    "Neural Darwinism": {
+      "status": "ok",
+      "title": "Neural Darwinism",
+      "pageId": 22000,
+      "revisionId": 1385492607,
+      "description": "Theory in neurology",
+      "extract": "Neural Darwinism is a biological, and more specifically Neo-Darwinist and selectionist, approach to understanding global brain function, originally proposed by American biologist, researcher and Nobel-Prize recipient Gerald Maurice Edelman (July 1, 1929 – May 17, 2014). Edelman's 1987 book Neural Darwinism introduced the public to the theory of neuronal group selection (TNGS), a theory that attempts to explain global brain function.\nTNGS (also referred to as the theory of neural Darwinism) has roots going back to Edelman and Mountcastle's 1978 book, The Mindful Brain – Cortical Organization and the Group-selective Theory of Higher Brain Function, which describes the columnar structure of the cortical groups within the neocortex, and argues for selective processes operating among degenerate primary repertoires of neuronal groups. The development of neural Darwinism was deeply influenced by work in the fields of immunology, embryology, and neuroscience, as well as Edelman's methodological commitment to the idea of selection as the unifying foundation of the biological sciences.",
+      "url": "https://en.wikipedia.org/wiki/Neural_Darwinism",
       "fetched": "2026-12-16"
     },
     "Neural Networks": {
@@ -7916,6 +8318,16 @@
       "url": "https://en.wikipedia.org/wiki/Predictive_modelling",
       "fetched": "2026-12-16"
     },
+    "Predictive coding": {
+      "status": "ok",
+      "title": "Predictive coding",
+      "pageId": 53953041,
+      "revisionId": 1387330263,
+      "description": "Theory of brain function",
+      "extract": "In neuroscience, psychology and cognitive science, predictive coding (also known as predictive processing) is a theory of brain function which postulates that the brain is constantly generating and updating a \"mental model\" of the environment. According to the theory, such a mental model is used to predict input signals from the senses that are then compared with the actual input signals from those senses. Predictive coding is one member of a wider set of theories that follow the Bayesian brain hypothesis.",
+      "url": "https://en.wikipedia.org/wiki/Predictive_coding",
+      "fetched": "2026-12-16"
+    },
     "Predictive modelling": {
       "status": "ok",
       "title": "Predictive modelling",
@@ -7958,6 +8370,16 @@
       "description": "Topology on Cartesian products of topological spaces",
       "extract": "In topology and related areas of mathematics, a product space is the Cartesian product of a family of topological spaces equipped with a natural topology called the product topology. This topology differs from another, perhaps more natural-seeming, topology called the box topology, which can also be given to a product space and which agrees with the product topology when the product is over only finitely many spaces. However, the product topology is \"correct\" in that it makes the product space a categorical product of its factors, whereas the box topology is too fine; in that sense the product topology is the natural topology on the Cartesian product.",
       "url": "https://en.wikipedia.org/wiki/Product_topology",
+      "fetched": "2026-12-16"
+    },
+    "Prospect theory": {
+      "status": "ok",
+      "title": "Prospect theory",
+      "pageId": 197284,
+      "revisionId": 1388605786,
+      "description": "Theory of behavioral economics",
+      "extract": "Prospect theory is a theory of behavioral economics, judgment and decision making that was developed by Daniel Kahneman and Amos Tversky in 1979. The theory was cited in the decision to award Kahneman the 2002 Nobel Memorial Prize in Economics.\nBased on results from controlled studies, it describes how individuals assess their loss and gain perspectives in an asymmetric manner (see loss aversion). For example, for some individuals, the pain from losing $1,000 could only be compensated by the pleasure of earning $2,000. Thus, contrary to the expected utility theory (which models the decision that perfectly rational agents would make), prospect theory aims to describe the actual behavior of people.\nIn the original formulation of the theory, the term prospect referred to the predictable results of a lottery. However, prospect theory can also be applied to the prediction of other forms of behaviors and decisions.\nProspect theory challenges the expected utility theory developed by John von Neumann and Oskar Morgenstern in 1944 and constitutes one of the first economic theories built using experimental methods.",
+      "url": "https://en.wikipedia.org/wiki/Prospect_theory",
       "fetched": "2026-12-16"
     },
     "Protein Interaction Networks": {
@@ -8028,6 +8450,16 @@
       "description": "Biological ability to detect and respond to cell population density",
       "extract": "In biology, quorum sensing or quorum signaling (QS) is the process of cell-to-cell communication that allows bacteria to detect and respond to cell population density by gene regulation, typically as a means of acclimating to environmental disadvantages.\nQuorum sensing is a type of cellular signaling, and can be more specifically considered a type of paracrine signaling. However, it also contains traits of autocrine signaling: a cell produces both an autoinducer molecule and the receptor for the autoinducer. As one example, quorum sensing enables bacteria to restrict the expression of specific genes to the high cell densities at which the resulting phenotypes will be most beneficial, especially for phenotypes that would be ineffective at low cell densities and therefore too energetically costly to express.\nMany species of bacteria use quorum sensing to coordinate gene expression according to the density of their local population. In a similar fashion, some social insects use quorum sensing to determine where to nest. Quorum sensing in pathogenic bacteria activates host immune signaling and prolongs host survival, by limiting the bacterial intake of nutrients, such as tryptophan, which further is converted to serotonin. As such, quorum sensing allows a commensal interaction between host and pathogenic bacteria. Quorum sensing may also be useful for cancer cell communications.\nIn addition to its function in biological systems, quorum sensing has several useful applications for computing and robotics. In general, quorum sensing can function as a decision-making process in any decentralized system in which the components have: (a) a means of assessing the number of other components they interact with and (b) a standard response once a threshold of the number of components is detected.",
       "url": "https://en.wikipedia.org/wiki/Quorum_sensing",
+      "fetched": "2026-12-16"
+    },
+    "Rajesh P. N. Rao": {
+      "status": "ok",
+      "title": "Rajesh P. N. Rao",
+      "pageId": 40387409,
+      "revisionId": 1360741856,
+      "description": "Indian academic",
+      "extract": "Rajesh P. N. Rao (born 2 July 1970 in Madras, India) is the Director of the Center for Neurotechnology (CNT) and the Cherng Jia and Elizabeth Yun Hwang Professor of Computer Science and Engineering and Electrical and Computer Engineering at the University of Washington in Seattle.\nDr. Rao is a researcher in the fields of computational neuroscience, artificial intelligence, and brain-computer interfacing. With Dana Ballard, he proposed the predictive coding model of brain function in 1999. He has contributed to Bayesian models of perception and decision making. In brain-computer interfacing, Prof. Rao and his collaborators were the first to demonstrate direct brain control of a humanoid robot in 2007.\nIn the first demonstration of human brain-to-brain communication in August 2013, Rao wearing an electrical brain-signal reading cap triggered the movement of his colleague Andrea Stocco's hand via the Internet, allowing their brains to cooperate to solve a computer game. The demonstration was subsequently replicated across other pairs of humans, and extended to other tasks, and to a BrainNet for more than two brains.\nRao also works on the decipherment of the Indus script. By comparing the entropy of the Indus script with entropies of linguistic scripts such as those for Sumerian and Old Tamil, and nonlinguistic sequences such as DNA and a programming language, his work suggested that the Indus script behaves more like a linguistic script than nonlinguistic sequences. He has also given a TED talk on this topic where he presented his entropy analysis of the script and reviewed the Dravidian hypothesis put forward by Iravatham Mahadevan and Asko Parpola.\nRao is the author of the book Brain-Computer Interfacing (Cambridge University Press, 2013) and co-editor of two volumes, Probabilistic Models of the Brain (MIT Press, 2002) and Bayesian Brain (MIT Press, 2007). He has given a TEDx talk on \"Brain co-processors: When AI meets the Brain.\"\nWith Prof. Adrienne Fairhall, Rao offered the first massive open online course in computational neuroscience in 2013. The course continues to be offered on Coursera.\nRao graduated summa cum laude from Angelo State University in 1992 with a B.S. degree in Computer Science/Mathematics. He then attended the University of Rochester where he earned his Master's degree (1994) and Ph.D. (1998) in Computer Science. He was a Sloan Postdoctoral Fellow at the Salk Institute for Biological Studies before joining the University of Washington faculty in 2000.",
+      "url": "https://en.wikipedia.org/wiki/Rajesh_P._N._Rao",
       "fetched": "2026-12-16"
     },
     "Ralph Douglas Stacey": {
@@ -8734,6 +9166,10 @@
       "url": "https://en.wikipedia.org/wiki/Self-organized_criticality",
       "fetched": "2026-12-16"
     },
+    "Self-Organizing AI": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Self-organization": {
       "status": "ok",
       "title": "Self-organization",
@@ -8752,6 +9188,16 @@
       "description": "Concept in physics",
       "extract": "Self-organized criticality (SOC) is a property of dynamical systems that have a critical point as an attractor. Their macroscopic behavior thus displays the spatial or temporal scale-invariance characteristic of the critical point of a phase transition, but without the need to tune control parameters to a precise value, because the system, effectively, tunes itself as it evolves towards criticality.\nThe concept was put forward by Per Bak, Chao Tang and Kurt Wiesenfeld (\"BTW\") in a paper following an earlier paper by Jonathan I. Katz published in 1987 in Physical Review Letters, and is considered to be one of the mechanisms by which complexity arises in nature. Its concepts have been applied across fields as diverse as geophysics, physical cosmology, evolutionary biology and ecology, bio-inspired computing and optimization (mathematics), economics, quantum gravity, sociology, solar physics, plasma physics, neurobiology and others.\nSOC is typically observed in slowly driven non-equilibrium systems with many degrees of freedom and strongly nonlinear dynamics. Many individual examples have been identified since BTW's original paper, but to date there is no known set of general characteristics that guarantee a system will display SOC.",
       "url": "https://en.wikipedia.org/wiki/Self-organized_criticality",
+      "fetched": "2026-12-16"
+    },
+    "Self-organizing map": {
+      "status": "ok",
+      "title": "Self-organizing map",
+      "pageId": 76996,
+      "revisionId": 1387556281,
+      "description": "Machine learning technique useful for dimensionality reduction",
+      "extract": "A self-organizing map (SOM) or self-organizing feature map (SOFM) is an unsupervised machine learning technique used to produce a low-dimensional (typically two-dimensional) representation of a higher-dimensional data set while preserving the topological structure of the data. For example, a data set with p variables measured in n observations could be represented as clusters of observations with similar values for the variables. These clusters then could be visualized as a two-dimensional \"map\" such that observations in proximal clusters have more similar values than observations in distal clusters. This can make high-dimensional data easier to visualize and analyze.\nA SOM is a type of artificial neural network but is trained using competitive learning rather than the error-correction learning (e.g., backpropagation with gradient descent) used by other artificial neural networks. The SOM was introduced by the Finnish professor Teuvo Kohonen in the 1980s and therefore is sometimes called a Kohonen map or Kohonen network. The Kohonen map or network is a computationally convenient abstraction building on biological models of neural systems from the 1970s and morphogenesis models dating back to Alan Turing in the 1950s. SOMs create internal representations reminiscent of the cortical homunculus, a distorted representation of the human body, based on a neurological \"map\" of the areas and proportions of the human brain dedicated to processing sensory functions, for different parts of the body.",
+      "url": "https://en.wikipedia.org/wiki/Self-organizing_map",
       "fetched": "2026-12-16"
     },
     "Self-similarity": {
@@ -8829,6 +9275,10 @@
       "fetched": "2026-12-16"
     },
     "Shannon Information": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Shared mental model": {
       "status": "missing",
       "fetched": "2026-12-16"
     },
@@ -9098,6 +9548,16 @@
       "description": "Biogeophysical unit and associated social actors",
       "extract": "A social-ecological system consists of 'a bio-geo-physical' unit and its associated social actors and institutions. Social-ecological systems are complex and adaptive and delimited by spatial or functional boundaries surrounding particular ecosystems and their context problems. The socio-ecological system consists of a bio-geophysical (the built and natural environment) unit and the social actors (the individual people, the organization, the governance) and institutions.",
       "url": "https://en.wikipedia.org/wiki/Socio-ecological_system",
+      "fetched": "2026-12-16"
+    },
+    "Society of Mind": {
+      "status": "ok",
+      "title": "Society of Mind",
+      "pageId": 295320,
+      "revisionId": 1388822217,
+      "description": "Book by Marvin Minsky",
+      "extract": "The Society of Mind is both the title of a 1986 book and the name of a theory of natural intelligence as written and developed by Marvin Minsky.\nIn his book of the same name, Minsky constructs a model of human intelligence step by step, built up from the interactions of simple parts called agents, which are themselves mindless. He describes the postulated interactions as constituting a \"society of mind\", hence the title.",
+      "url": "https://en.wikipedia.org/wiki/Society_of_Mind",
       "fetched": "2026-12-16"
     },
     "Socio-Ecological Systems": {
@@ -9734,6 +10194,10 @@
       "url": "https://en.wikipedia.org/wiki/Tam%C3%A1s_Vicsek",
       "fetched": "2026-12-16"
     },
+    "Team cognition": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Tektology": {
       "status": "ok",
       "title": "Tektology",
@@ -9786,6 +10250,16 @@
       "description": "Network whose links change over time",
       "extract": "A temporal network, also known as a time-varying network, is a network whose links are active only at certain points in time. Each link carries information on when it is active, along with other possible characteristics such as a weight. Time-varying networks are of particular relevance to spreading processes, like the spread of information and disease, since each link is a contact opportunity and the time ordering of contacts is included.\nExamples include communication networks with short-lived links, such as phone calls or emails. Information and some computer viruses spread over such networks. Networks of physical proximity, encoding who encounters whom and when, can be represented as time-varying networks. Some diseases, such as airborne pathogens, spread through physical proximity. Real-world data on time resolved physical proximity networks has been used to improve epidemic modeling. Neural networks and brain networks can be represented as time-varying networks since the activation of neurons are time-correlated.\nTime-varying networks are characterized by intermittent activation at the scale of individual links. This is in contrast to various models of network evolution, which may include an overall time dependence at the scale of the network as a whole.",
       "url": "https://en.wikipedia.org/wiki/Temporal_network",
+      "fetched": "2026-12-16"
+    },
+    "Teuvo Kohonen": {
+      "status": "ok",
+      "title": "Teuvo Kohonen",
+      "pageId": 1685591,
+      "revisionId": 1372000362,
+      "description": "Finnish computer scientist (1934–2021)",
+      "extract": "Teuvo Kalevi Kohonen (11 July 1934 – 13 December 2021) was a Finnish computer scientist. He was professor emeritus of the Academy of Finland.",
+      "url": "https://en.wikipedia.org/wiki/Teuvo_Kohonen",
       "fetched": "2026-12-16"
     },
     "The Limits to Growth": {
@@ -10008,6 +10482,16 @@
       "description": "Overuse of a shared resource",
       "extract": "The tragedy of the commons is the idea that when a resource is shared and can benefit the individual at a cost to the community, it is rational for the individual to overuse the resource, even though this collectively leads to the depletion of the resource for everyone. The concept has been widely discussed and criticized in economics, ecology, and other sciences.\nThe metaphorical term is the title of a 1968 essay by ecologist, microbiologist and ethno-nationalist Garrett Hardin. Versions of this concept extend back to classical antiquity, being discussed by Aristotle. The principal concern of Hardin's essay was overpopulation of the planet. To prevent the inevitable tragedy (he argued) it was necessary to reject the principle (supposedly enshrined in the Universal Declaration of Human Rights) according to which every family has a right to choose the number of its offspring, and to replace it by \"mutual coercion, mutually agreed upon\". On the same grounds, Hardin argued that rich countries should adopt lifeboat ethics ending aid to the poor and stopping migration from poor countries.\nSome scholars have argued that over-exploitation of the common resource is by no means inevitable, since the individuals concerned may be able to achieve mutual restraint by consensus. Others have contended that the metaphor of a common pasture is inapposite or inaccurate because its exemplar – unfettered access to common land – did not exist historically, the right to exploit common land being controlled by law. The work of Elinor Ostrom, who received the Nobel Prize in Economics, is seen by some economists as having refuted Hardin's claims. Hardin's views on over-population have been criticised as simplistic, eugenicist, and racist.",
       "url": "https://en.wikipedia.org/wiki/Tragedy_of_the_commons",
+      "fetched": "2026-12-16"
+    },
+    "Transactive memory": {
+      "status": "ok",
+      "title": "Transactive memory",
+      "pageId": 9886454,
+      "revisionId": 1388650101,
+      "description": "Psychological hypothesis proposed by Daniel Wegner",
+      "extract": "Transactive memory is a psychological hypothesis first proposed by Daniel Wegner in 1985 as a response to earlier theories of \"group mind\" such as groupthink. A transactive memory system is a mechanism through which groups collectively encode, store, and retrieve knowledge. Transactive memory was initially studied in couples and families where individuals had close relationships but was later extended to teams, larger groups, and organizations to explain how they develop a \"group mind\", a memory system that is more complex and potentially more effective than that of any of its individual constituents. A transactive memory system includes memory stored in each individual, the interactions between memory within the individuals, as well as the processes that update this memory. Transactive memory, then, is the shared store of knowledge.\nAccording to Wegner, a transactive memory system consists of the knowledge stored in each individual's memory combined with metamemory containing information regarding the different teammate's domains of expertise. The transactive memory system works similarly to external memory, where other members of the group are the external memory aid. Just as an individual's metamemory allows them to be aware of what information is available for retrieval, so does the transactive memory system provide teammates with information regarding the knowledge they have access to within the group. Group members learn who knowledge experts are and how to access expertise through communicative processes. In this way, a transactive memory system can provide the group members with more and better knowledge than any individual could access on their own.",
+      "url": "https://en.wikipedia.org/wiki/Transactive_memory",
       "fetched": "2026-12-16"
     },
     "Transfer entropy": {
