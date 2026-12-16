@@ -2,6 +2,10 @@
   "source": "https://en.wikipedia.org/wiki/",
   "license": "Text from Wikipedia, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
   "pages": {
+    "AI for science": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Abel Wolman": {
       "status": "ok",
       "title": "Abel Wolman",
@@ -474,6 +478,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Andrew Barto": {
+      "status": "ok",
+      "title": "Andrew Barto",
+      "pageId": 6151319,
+      "revisionId": 1391455653,
+      "description": "American computer scientist and professor (born 1948)",
+      "extract": "Andrew Gehret Barto (born 1948) is an American computer scientist who is professor emeritus of computer science at the University of Massachusetts Amherst. Barto is best known for his foundational contributions to the field of modern computational reinforcement learning.",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Barto",
+      "fetched": "2026-12-16"
+    },
     "Andrew Haldane": {
       "status": "ok",
       "title": "Andrew Haldane",
@@ -700,6 +714,16 @@
       "url": "https://en.wikipedia.org/wiki/Arturo_Rosenblueth",
       "fetched": "2026-12-16"
     },
+    "Ashish Vaswani": {
+      "status": "ok",
+      "title": "Ashish Vaswani",
+      "pageId": 73852586,
+      "revisionId": 1383683719,
+      "description": "Indian computer scientist",
+      "extract": "Ashish Vaswani is an Indian computer scientist and entrepreneur. He conducted research at Google Brain, co-founded Adept AI, and was co-founder and chief executive officer of Essential AI. As of June 2026, Vaswani, along with Essential AI, was acqui-hired by Nvidia.\nVaswani is a co-author of the 2017 paper \"Attention Is All You Need\", which introduced the Transformer neural network architecture. The Transformer model has been used in the development of subsequent NLP models BERT, ChatGPT, and their successors.",
+      "url": "https://en.wikipedia.org/wiki/Ashish_Vaswani",
+      "fetched": "2026-12-16"
+    },
     "Assortativity": {
       "status": "ok",
       "title": "Assortativity",
@@ -794,6 +818,16 @@
     },
     "Axelrod's model": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Backpropagation": {
+      "status": "ok",
+      "title": "Backpropagation",
+      "pageId": 1360091,
+      "revisionId": 1386722640,
+      "description": "Optimization algorithm for artificial neural networks",
+      "extract": "In machine learning, backpropagation is a gradient computation method commonly used for training a neural network in computing parameter updates.\nIt is an efficient application of the chain rule to neural networks. Backpropagation efficiently computes the gradient of the loss with respect to the network weights for a single input–output example. It does this by propagating derivatives backward, one layer at a time, from the output layer to the input layer, thereby avoiding redundant chain-rule calculations.\nStrictly speaking, the term backpropagation refers only to an algorithm for efficiently computing the gradient, not how the gradient is used, but the term is often used loosely to refer to the entire learning algorithm. This includes changing model parameters in the negative direction of the gradient, such as by stochastic gradient descent, or as an intermediate step in a more complicated optimizer, such as Adaptive Moment Estimation.\nBackpropagation had multiple discoveries and partial discoveries, with a tangled history and terminology (see § History). Some other names for the technique include \"reverse mode of automatic differentiation\" or \"reverse accumulation\".",
+      "url": "https://en.wikipedia.org/wiki/Backpropagation",
       "fetched": "2026-12-16"
     },
     "Bailey Klinger": {
@@ -1056,6 +1090,16 @@
       "description": "Artificial life algorithm",
       "extract": "Boids is an artificial life algorithm, developed by Craig Reynolds in 1986, which simulates the flocking behaviour of birds, and related group motion. His paper on this topic was published in 1987 in the proceedings of the ACM SIGGRAPH conference. The name \"boid\" corresponds to a shortened version of \"bird-oid object\", which refers to a bird-like object, as well as referencing the stereotypical New York pronunciation of 'bird' as /ˈbəɪd/. Reynolds' boid model is one example of a larger general concept, for which many other variations have been developed since. The closely related work of Ichiro Aoki is noteworthy because it was published in 1982 – five years before Reynolds' boids paper.",
       "url": "https://en.wikipedia.org/wiki/Boids",
+      "fetched": "2026-12-16"
+    },
+    "Boltzmann machine": {
+      "status": "ok",
+      "title": "Boltzmann machine",
+      "pageId": 1166059,
+      "revisionId": 1390771687,
+      "description": "Type of stochastic recurrent neural network",
+      "extract": "A Boltzmann machine is a simple kind of artificial neural network. It consists of a set of vertices, analogous to the neurons of a brain, which are connected to each other by edges, analogous to the connections between neurons. Each vertex has a \"bias\" associated with it, and each edge has a \"weight\" associated with it. A vertex is either \"on\" or \"off\". Its state is either \"clamped\", meaning fixed from outside, or left free, in which case the vertex chooses its own state at random, with a probability of being on that depends on its bias plus the weights of its edges to the other vertices that are currently on. A positive weight means two vertices tend to be on together, a negative weight means they tend to disagree, and a bias sets how readily a vertex turns on by itself. The machine can be used in two modes. In \"learning\" mode, it takes a dataset of on/off patterns (binary vectors) and gradually adjusts its weights and biases until the patterns it produces when left to run freely occur about as often as they do in the data. In \"query\" mode, some vertices are clamped to known values and the rest are left free; how often each free vertex turns on tells you how likely it is, given what is known. For example, a machine trained on weather records, with \"cloudy\" clamped on, will be able to report how likely rain is.\nA Boltzmann machine (also called Sherrington–Kirkpatrick model with external field or stochastic Ising model), named after Ludwig Boltzmann, is a spin-glass model with an external field, i.e., a Sherrington–Kirkpatrick model, that is a stochastic Ising model. It is a statistical physics technique applied in the context of cognitive science. It is also classified as a Markov random field.\nBoltzmann machines are theoretically intriguing because of the locality and Hebbian nature of their training algorithm (being trained by Hebb's rule), and because of their parallelism and the resemblance of their dynamics to simple physical processes. Boltzmann machines with unconstrained connectivity have not been proven useful for practical problems in machine learning or inference, but if the connectivity is properly constrained, the learning can be made efficient enough to be useful for practical problems.\nThey are named after the Boltzmann distribution in statistical mechanics, which is used in their sampling function. They were heavily popularized and promoted by Geoffrey Hinton, Terry Sejnowski and Yann LeCun in cognitive sciences communities, particularly in machine learning, as part of \"energy-based models\" (EBM), because Hamiltonians of spin glasses as energy are used as a starting point to define the learning task.",
+      "url": "https://en.wikipedia.org/wiki/Boltzmann_machine",
       "fetched": "2026-12-16"
     },
     "Boolean network": {
@@ -2546,6 +2590,10 @@
       "url": "https://en.wikipedia.org/wiki/Data_compression",
       "fetched": "2026-12-16"
     },
+    "David Ackley": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "David Chalmers": {
       "status": "ok",
       "title": "David Chalmers",
@@ -2620,6 +2668,16 @@
       "url": "https://en.wikipedia.org/wiki/David_Ruelle",
       "fetched": "2026-12-16"
     },
+    "David Rumelhart": {
+      "status": "ok",
+      "title": "David Rumelhart",
+      "pageId": 2823113,
+      "revisionId": 1371985654,
+      "description": "American psychologist (1942–2011)",
+      "extract": "David Everett Rumelhart (June 12, 1942 – March 13, 2011) was an American psychologist who made many contributions to the formal analysis of human cognition, working primarily within the frameworks of mathematical psychology, symbolic artificial intelligence, and parallel distributed processing. He also admired formal linguistic approaches to cognition, and explored the possibility of formulating a formal grammar to capture the structure of stories.",
+      "url": "https://en.wikipedia.org/wiki/David_Rumelhart",
+      "fetched": "2026-12-16"
+    },
     "David Sloan Wilson": {
       "status": "ok",
       "title": "David Sloan Wilson",
@@ -2652,6 +2710,16 @@
       "description": "Process to choose a course of action",
       "extract": "In psychology, decision-making (also spelled decision making and decisionmaking) is regarded as the cognitive process resulting in the selection of a belief or a course of action among several possible alternative options. It could be either rational or irrational. The decision-making process is a reasoning process based on assumptions of values, preferences and beliefs of the decision-maker. Every decision-making process produces a final choice, which may or may not prompt action.\nResearch about decision-making is also published under the label problem solving, particularly in European psychological research.",
       "url": "https://en.wikipedia.org/wiki/Decision-making",
+      "fetched": "2026-12-16"
+    },
+    "Deep learning": {
+      "status": "ok",
+      "title": "Deep learning",
+      "pageId": 32472154,
+      "revisionId": 1391909023,
+      "description": "Branch of machine learning",
+      "extract": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data. The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network. Methods used can be supervised, semi-supervised or unsupervised.\nSome common deep learning network architectures include fully connected networks, deep belief networks, recurrent neural networks, convolutional neural networks, generative adversarial networks, transformers, and neural radiance fields. These architectures have been applied to fields including computer vision, speech recognition, natural language processing, machine translation, bioinformatics, drug design, medical image analysis, climate science, material inspection and board game programs, where they have produced results comparable to and in some cases surpassing human expert performance.\nEarly forms of neural networks were inspired by information processing and distributed communication nodes in biological systems, particularly the human brain. However, current neural networks do not intend to model the brain function of organisms, and are generally seen as low-quality models for that purpose.",
+      "url": "https://en.wikipedia.org/wiki/Deep_learning",
       "fetched": "2026-12-16"
     },
     "Degeneracy (biology)": {
@@ -2790,6 +2858,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Diffusion model": {
+      "status": "ok",
+      "title": "Diffusion model",
+      "pageId": 71912239,
+      "revisionId": 1386894071,
+      "description": "Technique for the generative modeling of a continuous probability distribution",
+      "extract": "In machine learning, diffusion models, also known as diffusion-based generative models or score-based generative models, are a class of latent variable generative models. A diffusion model consists of two major components: the forward diffusion process, and the reverse sampling process. The goal of diffusion models is to learn a diffusion process for a given dataset, such that the process can generate new elements that are distributed similarly as the original dataset. A diffusion model models data as generated by a diffusion process, whereby a new datum performs a random walk with drift through the space of all possible data. A trained diffusion model can be sampled in many ways, with different efficiency and quality.\nThere are various equivalent formalisms, including Markov chains, denoising diffusion probabilistic models, noise conditioned score networks, and stochastic differential equations. They are typically trained using variational inference. The model responsible for denoising is typically called its \"backbone\". The backbone may be of any kind, but they are typically U-nets or transformers.\nAs of 2024, diffusion models are mainly used for computer vision tasks, including image denoising, inpainting, super-resolution, image generation, and video generation. These typically involve training a neural network to sequentially denoise images corrupted by Gaussian noise. The model is trained to reverse the process of adding noise to an image. After training to convergence, it can be used for image generation by starting with an image composed of random noise, and applying the network iteratively to denoise the image.\nDiffusion-based image generators have seen widespread commercial interest, such as Stable Diffusion and DALL-E. These models typically combine diffusion models with other models, such as text-encoders and cross-attention modules to allow text-conditioned generation.\nOther than computer vision, diffusion models have also found applications in natural language processing such as text generation and summarization, sound generation, and reinforcement learning.",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+      "fetched": "2026-12-16"
+    },
     "Diffusion of innovations": {
       "status": "ok",
       "title": "Diffusion of innovations",
@@ -2916,6 +2994,16 @@
       "url": "https://en.wikipedia.org/wiki/Business_continuity_and_disaster_recovery_auditing",
       "fetched": "2026-12-16"
     },
+    "Discovery (observation)": {
+      "status": "ok",
+      "title": "Discovery (observation)",
+      "pageId": 53231,
+      "revisionId": 1369262842,
+      "description": "Act of detecting something new",
+      "extract": "Discovery is the act of detecting something new, or something previously unrecognized as meaningful. In the sciences and other academic disciplines, discovery is the observation of new phenomena, new actions, or new events and involves providing new reasoning to explain the knowledge gathered through such observations, using knowledge previously acquired through abstract thought and from everyday experiences.\nSome discoveries represent a radical breakthrough in knowledge or technology. Others are based on earlier discoveries, collaborations or ideas. In such cases, the process of discovery requires at least the awareness that an existing concept or method could be modified or transformed. New discoveries are made using various senses, and are usually added to pre-existing knowledge. Questioning plays a key role in discovery; discoveries are often made due to questions. Some discoveries lead to the invention of objects, processes, or techniques.",
+      "url": "https://en.wikipedia.org/wiki/Discovery_(observation)",
+      "fetched": "2026-12-16"
+    },
     "Distributed Cognition": {
       "status": "redirect",
       "title": "Distributed cognition",
@@ -3008,6 +3096,16 @@
       "url": "https://en.wikipedia.org/wiki/Dorwin_Cartwright",
       "fetched": "2026-12-16"
     },
+    "Double descent": {
+      "status": "ok",
+      "title": "Double descent",
+      "pageId": 3257325,
+      "revisionId": 1371816298,
+      "description": "Concept in machine learning",
+      "extract": "Double descent in statistics and machine learning is the phenomenon where a model's error rate on the test set initially decreases with the number of parameters, then peaks, then decreases again. This phenomenon has been considered surprising, as it contradicts assumptions about overfitting in classical machine learning.\nThe increase usually occurs near the interpolation threshold, where the number of parameters is the same as the number of training data points (the model is just large enough to fit the training data). Or, more precisely, it is the maximum number of samples on which the model/training procedure achieves approximately on average 0 training error.",
+      "url": "https://en.wikipedia.org/wiki/Double_descent",
+      "fetched": "2026-12-16"
+    },
     "Douglas Engelbart": {
       "status": "ok",
       "title": "Douglas Engelbart",
@@ -3072,6 +3170,16 @@
       "url": "https://en.wikipedia.org/wiki/Duncan_J._Watts",
       "fetched": "2026-12-16"
     },
+    "Dynamic network analysis": {
+      "status": "ok",
+      "title": "Dynamic network analysis",
+      "pageId": 5162898,
+      "revisionId": 1375936050,
+      "description": "Emergent scientific field in sociology and statistics",
+      "extract": "Dynamic network analysis (DNA) is an emergent scientific field that brings together traditional social network analysis (SNA), link analysis (LA), social simulation and multi-agent systems (MAS) within network science and network theory. Dynamic networks are a function of time (modeled as a subset of the real numbers) to a set of graphs; for each time point there is a graph. This is akin to the definition of dynamical systems, in which the function is from time to an ambient space, where instead of ambient space time is translated to relationships between pairs of vertices.",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_network_analysis",
+      "fetched": "2026-12-16"
+    },
     "Dynamical neuroscience": {
       "status": "ok",
       "title": "Dynamical neuroscience",
@@ -3130,6 +3238,16 @@
       "description": "Situation that reinforces beliefs by repetition inside a closed system",
       "extract": "In the context of news media and social media, an echo chamber is defined as an environment or ecosystem in which participants encounter beliefs that amplify or reinforce their preexisting beliefs, by communication and repetition inside a closed system and insulated from rebuttal. The echo chambers function by circulating existing views without encountering opposing views, potentially leading to three cognitive biases: correlation neglect, selection bias and confirmation bias. Echo chambers may increase social and political polarization and extremism. On social media, it is thought that echo chambers limit exposure to diverse perspectives, and also favor and reinforce presupposed narratives and ideologies.\nThe term “echo chamber” originally comes from acoustics, where it describes a space in which sound waves bounce around and repeat, amplifying the original noise. In media and communication studies, the term has been adapted to describe environments where ideas and beliefs are repeated and reinforced within a closed system.\nWhile the concept existed before the internet, it became much more widely used with the rise of online communication and social media in the early 21st century. Large-scale studies of online behavior show that digital platforms make it easier for people with similar views to group together and interact mostly with each other. This increases the likelihood that users will mainly see information that supports what they already believe. For example, research across multiple platforms shows how interactions among like-minded users help reinforce and spread shared viewpoints (Cinelli et al., 2020). Due to this, the term has become an important part of discussions about political communication, misinformation, and polarization in online spaces.\nThe term is a metaphor based on an acoustic echo chamber, in which sounds reverberate in a hollow enclosure. Another emerging term for this echoing and homogenizing effect within social-media communities on the Internet is neotribalism.\nMany scholars note the effects that echo chambers can have on citizens' stances and viewpoints, and particularly their implications for political attitudes and civic engagement. Concerns have also been raised that reduced exposure to opposing viewpoints influences democratic participation. However, some studies have suggested that the effects of echo chambers are weaker than often assumed.",
       "url": "https://en.wikipedia.org/wiki/Echo_chamber_(media)",
+      "fetched": "2026-12-16"
+    },
+    "Echo state network": {
+      "status": "ok",
+      "title": "Echo state network",
+      "pageId": 8887731,
+      "revisionId": 1388258446,
+      "description": "Type of reservoir computer that uses a recurrent neural network",
+      "extract": "An echo state network (ESN) is a type of reservoir computer that uses a recurrent neural network with a sparsely connected hidden layer (with typically 1% connectivity). The connectivity and weights of hidden neurons are fixed and randomly assigned. The weights of output neurons can be learned so that the network can produce or reproduce specific temporal patterns. The main interest of this network is that although its behavior is non-linear, the only weights that are modified during training are for the synapses that connect the hidden neurons to output neurons. Thus, the error function is quadratic with respect to the parameter vector and can be differentiated easily to a linear system.\nAlternatively, one may consider a nonparametric Bayesian formulation of the output layer, under which: (i) a prior distribution is imposed over the output weights; and (ii) the output weights are marginalized out in the context of prediction generation, given the training data. This idea has been demonstrated in by using Gaussian priors, whereby a Gaussian process model with ESN-driven kernel function is obtained. Such a solution was shown to outperform ESNs with trainable (finite) sets of weights in several benchmarks.\nSome publicly available efficient implementations of ESNs are aureservoir (a C++ library for various kinds with python/numpy bindings), MATLAB, ReservoirComputing.jl (a Julia-based implementation of various types) and pyESN (for simple ESNs in Python).",
+      "url": "https://en.wikipedia.org/wiki/Echo_state_network",
       "fetched": "2026-12-16"
     },
     "Ecological complexity": {
@@ -3454,6 +3572,14 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Emergent Behaviors": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Emergent abilities": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Emergent abilities of large language models": {
       "status": "redirect",
       "title": "Large language model",
@@ -3706,6 +3832,10 @@
       "description": "Algorithm in computer science",
       "extract": "In computer science, evolution strategy (ES) is a subclass of evolutionary algorithms, which serves as an optimization technique. It uses the major genetic operators mutation, recombination and selection of parents.",
       "url": "https://en.wikipedia.org/wiki/Evolution_strategy",
+      "fetched": "2026-12-16"
+    },
+    "Evolutionary AI": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Evolutionary Computation": {
@@ -4008,6 +4138,16 @@
       "url": "https://en.wikipedia.org/wiki/Food_web",
       "fetched": "2026-12-16"
     },
+    "Forecasting": {
+      "status": "ok",
+      "title": "Forecasting",
+      "pageId": 246074,
+      "revisionId": 1389793777,
+      "description": "Making predictions with available data",
+      "extract": "Forecasting is the process of making predictions based on past and present data. These forecasts can later be compared with actual outcomes. For example, a company might estimate their revenue in the next year, then compare it against the actual results creating a variance actual analysis. Prediction is a similar but more general term. Forecasting might refer to specific formal statistical methods employing time series, cross-sectional or longitudinal data, or alternatively to less formal judgmental methods or the process of prediction and assessment of its accuracy. Usage can vary between areas of application: for example, in hydrology the terms \"forecast\" and \"forecasting\" are sometimes reserved for estimates of values at certain specific future times, while the term \"prediction\" is used for more general estimates, such as the number of times floods will occur over a long period.\nRisk and uncertainty are central to forecasting and prediction; it is generally considered a good practice to indicate the degree of uncertainty attaching to forecasts. In any case, the data must be up to date in order for the forecast to be as accurate as possible. In some cases the data used to predict the variable of interest is itself forecast. A forecast is not to be confused with a Budget; budgets are more specific, fixed-term financial plans used for resource allocation and control, while forecasts provide estimates of future financial performance, allowing for flexibility and adaptability to changing circumstances. Both tools are valuable in financial planning and decision-making, but they serve different functions.",
+      "url": "https://en.wikipedia.org/wiki/Forecasting",
+      "fetched": "2026-12-16"
+    },
     "Fractal": {
       "status": "ok",
       "title": "Fractal",
@@ -4064,6 +4204,10 @@
       "description": "Chilean scientist and philosopher (1946–2001)",
       "extract": "Francisco Javier Varela García (7 September 1946 – 28 May 2001) was a Chilean biologist, philosopher, cybernetician, and neuroscientist who, together with his mentor Humberto Maturana, is best known for introducing the concept of autopoiesis to biology, and for co-founding the Mind and Life Institute to promote dialog between science and Buddhism.",
       "url": "https://en.wikipedia.org/wiki/Francisco_Varela",
+      "fetched": "2026-12-16"
+    },
+    "Franco Scarselli": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Frank Bass": {
@@ -4220,6 +4364,16 @@
       "url": "https://en.wikipedia.org/wiki/Systems_theory",
       "fetched": "2026-12-16"
     },
+    "Generative adversarial network": {
+      "status": "ok",
+      "title": "Generative adversarial network",
+      "pageId": 50073184,
+      "revisionId": 1391268009,
+      "description": "Machine learning framework",
+      "extract": "A generative adversarial network (GAN) is a class of machine learning frameworks and a prominent framework for approaching generative AI. The concept was initially developed by Ian Goodfellow and his colleagues at Université de Montréal in June 2014. In a GAN, two neural networks compete with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.\nGiven a training set, this technique learns to generate new data with the same statistics as the training set. For example, a GAN trained on photographs can generate new photographs that look at least superficially authentic to human observers, having many realistic characteristics. Though originally proposed as a form of generative model for unsupervised learning, GANs have also proved useful for semi-supervised learning, fully supervised learning, and reinforcement learning.\nThe core idea of a GAN is based on the \"indirect\" training through the discriminator, another neural network that can tell how \"realistic\" the input seems, which itself is also being updated dynamically. This means that the generator is not trained to minimize the distance to a specific image, but rather to fool the discriminator. This enables the model to learn in an unsupervised manner.\nGANs are similar to mimicry in evolutionary biology, with an evolutionary arms race between both networks.",
+      "url": "https://en.wikipedia.org/wiki/Generative_adversarial_network",
+      "fetched": "2026-12-16"
+    },
     "Genetic Algorithms": {
       "status": "redirect",
       "title": "Genetic algorithm",
@@ -4260,6 +4414,16 @@
       "url": "https://en.wikipedia.org/wiki/Genetic_programming",
       "fetched": "2026-12-16"
     },
+    "Geoffrey Hinton": {
+      "status": "ok",
+      "title": "Geoffrey Hinton",
+      "pageId": 507174,
+      "revisionId": 1391268078,
+      "description": "British-Canadian computer scientist (born 1947)",
+      "extract": "Geoffrey Everest Hinton (born 6 December 1947) is a British-Canadian computer scientist, cognitive scientist, cognitive psychologist and Nobel Prize laureate known for his work on artificial neural networks, which earned him the title \"the Godfather of AI\".\nHinton is a leading figure in the deep learning community. With David Rumelhart and Ronald J. Williams, Hinton co-authored a highly cited paper published in 1986 that popularised the backpropagation algorithm for training multi-layer neural networks. The image-recognition neural network AlexNet, designed in collaboration with his students Alex Krizhevsky and Ilya Sutskever, won the ImageNet challenge in 2012 and was a breakthrough in AI. In 2017, he co-founded and became the chief scientific advisor of the Vector Institute in Toronto. He is also a strategic advisor to the Schwartz Reisman Institute for Technology and Society. Hinton received the 2018 Turing Award, together with Yoshua Bengio and Yann LeCun, for his work on deep learning. From 2013 to 2023, he worked for Google Brain and the University of Toronto before announcing his departure from Google in May 2023 to \"freely speak out about the risks of AI\". He was awarded, with John Hopfield, the 2024 Nobel Prize in Physics for \"foundational discoveries and inventions that enable machine learning with artificial neural networks\". He is University Professor Emeritus at the University of Toronto.\nHinton has voiced concerns about deliberate misuse by malicious actors, technological unemployment, and existential risk from artificial general intelligence, including permanent human disempowerment or extinction. He has called for urgent research into AI safety to figure out if it is possible to control AI systems smarter than humans, and for a ban on superintelligence. Hinton has noted that a part of him now regrets his life's work.",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+      "fetched": "2026-12-16"
+    },
     "Geoffrey West": {
       "status": "ok",
       "title": "Geoffrey West",
@@ -4288,6 +4452,10 @@
       "description": "American mathematician (1884–1944)",
       "extract": "George David Birkhoff (March 21, 1884 – November 12, 1944) was an American mathematician. He is considered one of the top American mathematicians of his generation. He made valuable contributions to the theory of differential equations, dynamical systems, the four-color problem, the three-body problem, and general relativity. Today, Birkhoff is best remembered for the ergodic theorem. The George D. Birkhoff House, his residence in Cambridge, Massachusetts, has been designated a National Historic Landmark.",
       "url": "https://en.wikipedia.org/wiki/George_David_Birkhoff",
+      "fetched": "2026-12-16"
+    },
+    "George Em Karniadakis": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "George Henry Lewes": {
@@ -4498,8 +4666,38 @@
       "url": "https://en.wikipedia.org/wiki/Graph_(discrete_mathematics)",
       "fetched": "2026-12-16"
     },
+    "Graph Neural Networks": {
+      "status": "redirect",
+      "title": "Graph neural network",
+      "pageId": 68162942,
+      "revisionId": 1391655996,
+      "description": "Class of artificial neural networks",
+      "extract": "Graph neural networks (GNNs) are artificial neural networks designed for tasks whose inputs are graphs.\nBecause graphs usually do not have a canonical ordering of their nodes, GNN architectures are commonly designed to be permutation equivariant: reordering the nodes in the input reorders the corresponding node representations in the same way. For graph-level prediction tasks, GNNs typically use a permutation-invariant readout function, whose output is unchanged by the ordering of the nodes.\nA prominent example is molecular drug design. Molecules can be represented as graphs, with nodes for atoms and edges for atomic bonds, often including known chemical properties as features. Inputs may thus differ in size, due to varying number of atoms and bonds. A graph-level task may be to predict the efficacy of a given molecule for a specific medical application, such as eliminating E. coli bacteria.\nThe key design element of GNNs is the use of pairwise message passing, such that graph nodes iteratively update their representations by exchanging information with their neighbors. Several GNN architectures have been proposed, which implement different flavors of message passing, started by recursive or convolutional constructive approaches. A 2022 position paper argued that many architectures described as going \"beyond\" message passing can instead be interpreted as message passing over suitably modified graphs, and proposed the term \"augmented message passing\" for such approaches. [equation omitted — see the article]\nIn the more general subject of \"geometric deep learning\", certain existing neural network architectures can be interpreted as GNNs operating on suitably defined graphs. A convolutional neural network layer, in the context of computer vision, can be considered a GNN applied to graphs whose nodes are pixels, and only adjacent pixels are connected by edges in the graph. A transformer layer, in natural language processing, can be considered a GNN applied to complete graphs whose nodes are words or tokens in a passage of natural language text.\nRelevant application domains for GNNs include natural language processing, social networks, citation networks, molecular biology, chemistry, physics and NP-hard combinatorial optimization problems.\nOpen source libraries implementing GNNs include PyTorch Geometric (PyG), TensorFlow GNN (TensorFlow), Deep Graph Library (framework agnostic), jraph (Google JAX), and GraphNeuralNetworks.jl/GeometricFlux.jl (Julia, Flux).",
+      "url": "https://en.wikipedia.org/wiki/Graph_neural_network",
+      "fetched": "2026-12-16"
+    },
     "Graph Theory Foundations": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Graph neural network": {
+      "status": "ok",
+      "title": "Graph neural network",
+      "pageId": 68162942,
+      "revisionId": 1391655996,
+      "description": "Class of artificial neural networks",
+      "extract": "Graph neural networks (GNNs) are artificial neural networks designed for tasks whose inputs are graphs.\nBecause graphs usually do not have a canonical ordering of their nodes, GNN architectures are commonly designed to be permutation equivariant: reordering the nodes in the input reorders the corresponding node representations in the same way. For graph-level prediction tasks, GNNs typically use a permutation-invariant readout function, whose output is unchanged by the ordering of the nodes.\nA prominent example is molecular drug design. Molecules can be represented as graphs, with nodes for atoms and edges for atomic bonds, often including known chemical properties as features. Inputs may thus differ in size, due to varying number of atoms and bonds. A graph-level task may be to predict the efficacy of a given molecule for a specific medical application, such as eliminating E. coli bacteria.\nThe key design element of GNNs is the use of pairwise message passing, such that graph nodes iteratively update their representations by exchanging information with their neighbors. Several GNN architectures have been proposed, which implement different flavors of message passing, started by recursive or convolutional constructive approaches. A 2022 position paper argued that many architectures described as going \"beyond\" message passing can instead be interpreted as message passing over suitably modified graphs, and proposed the term \"augmented message passing\" for such approaches. [equation omitted — see the article]\nIn the more general subject of \"geometric deep learning\", certain existing neural network architectures can be interpreted as GNNs operating on suitably defined graphs. A convolutional neural network layer, in the context of computer vision, can be considered a GNN applied to graphs whose nodes are pixels, and only adjacent pixels are connected by edges in the graph. A transformer layer, in natural language processing, can be considered a GNN applied to complete graphs whose nodes are words or tokens in a passage of natural language text.\nRelevant application domains for GNNs include natural language processing, social networks, citation networks, molecular biology, chemistry, physics and NP-hard combinatorial optimization problems.\nOpen source libraries implementing GNNs include PyTorch Geometric (PyG), TensorFlow GNN (TensorFlow), Deep Graph Library (framework agnostic), jraph (Google JAX), and GraphNeuralNetworks.jl/GeometricFlux.jl (Julia, Flux).",
+      "url": "https://en.wikipedia.org/wiki/Graph_neural_network",
+      "fetched": "2026-12-16"
+    },
+    "Graph neural networks": {
+      "status": "redirect",
+      "title": "Graph neural network",
+      "pageId": 68162942,
+      "revisionId": 1391655996,
+      "description": "Class of artificial neural networks",
+      "extract": "Graph neural networks (GNNs) are artificial neural networks designed for tasks whose inputs are graphs.\nBecause graphs usually do not have a canonical ordering of their nodes, GNN architectures are commonly designed to be permutation equivariant: reordering the nodes in the input reorders the corresponding node representations in the same way. For graph-level prediction tasks, GNNs typically use a permutation-invariant readout function, whose output is unchanged by the ordering of the nodes.\nA prominent example is molecular drug design. Molecules can be represented as graphs, with nodes for atoms and edges for atomic bonds, often including known chemical properties as features. Inputs may thus differ in size, due to varying number of atoms and bonds. A graph-level task may be to predict the efficacy of a given molecule for a specific medical application, such as eliminating E. coli bacteria.\nThe key design element of GNNs is the use of pairwise message passing, such that graph nodes iteratively update their representations by exchanging information with their neighbors. Several GNN architectures have been proposed, which implement different flavors of message passing, started by recursive or convolutional constructive approaches. A 2022 position paper argued that many architectures described as going \"beyond\" message passing can instead be interpreted as message passing over suitably modified graphs, and proposed the term \"augmented message passing\" for such approaches. [equation omitted — see the article]\nIn the more general subject of \"geometric deep learning\", certain existing neural network architectures can be interpreted as GNNs operating on suitably defined graphs. A convolutional neural network layer, in the context of computer vision, can be considered a GNN applied to graphs whose nodes are pixels, and only adjacent pixels are connected by edges in the graph. A transformer layer, in natural language processing, can be considered a GNN applied to complete graphs whose nodes are words or tokens in a passage of natural language text.\nRelevant application domains for GNNs include natural language processing, social networks, citation networks, molecular biology, chemistry, physics and NP-hard combinatorial optimization problems.\nOpen source libraries implementing GNNs include PyTorch Geometric (PyG), TensorFlow GNN (TensorFlow), Deep Graph Library (framework agnostic), jraph (Google JAX), and GraphNeuralNetworks.jl/GeometricFlux.jl (Julia, Flux).",
+      "url": "https://en.wikipedia.org/wiki/Graph_neural_network",
       "fetched": "2026-12-16"
     },
     "Graph theory": {
@@ -4560,6 +4758,16 @@
       "description": "American biologist (born 1964)",
       "extract": "Gretchen C. Daily (born October 19, 1964) is an American environmental scientist and tropical ecologist. She has contributed to understanding humanity's dependence and impacts on nature, and to advancing a systematic approach for valuing nature in policy, finance, management, and practice around the world. Daily is co-founder and faculty director of the Natural Capital Project, a global partnership that aims to mainstream the values of nature into decision-making of people, governments, investors, corporations, NGOs, and other institutions. Together with more than 300 partners worldwide, the Project is pioneering science, technology, and scalable demonstrations of inclusive, sustainable development.\nBased at Stanford University, Daily is the Bing Professor of Environmental Science in the Department of Biology at Stanford University, the director of the Center for Conservation Biology at Stanford, and a senior fellow at the Stanford Woods Institute for the Environment. Daily is an elected fellow of the U.S. National Academy of Sciences, the American Academy of Arts and Sciences and the American Philosophical Society. Daily is a former board member of the Beijer Institute for Ecological Economics at the Royal Swedish Academy of Sciences and of The Nature Conservancy.",
       "url": "https://en.wikipedia.org/wiki/Gretchen_Daily",
+      "fetched": "2026-12-16"
+    },
+    "Grokking (machine learning)": {
+      "status": "ok",
+      "title": "Grokking (machine learning)",
+      "pageId": 77080272,
+      "revisionId": 1378643739,
+      "description": "Phase transition in machine learning",
+      "extract": "In machine learning, grokking, or delayed generalization, is a phenomenon observed in some settings where a model abruptly transitions from overfitting (performing well only on training data) to generalizing (performing well on both training and test data), after many training iterations with little or no improvement on the held-out data. This contrasts with what is typically observed in machine learning, where generalization occurs gradually alongside improved performance on training data.",
+      "url": "https://en.wikipedia.org/wiki/Grokking_(machine_learning)",
       "fetched": "2026-12-16"
     },
     "Group Dynamics": {
@@ -4762,6 +4970,10 @@
       "description": "American sociologist (1900–1987)",
       "extract": "Herbert George Blumer (March 7, 1900 – April 13, 1987) was an American sociologist whose main scholarly interests were symbolic interactionism and methods of social research. Believing that individuals create social reality through collective and individual action, he was an avid interpreter and proponent of George Herbert Mead's social psychology, which he labeled symbolic interactionism. Blumer elaborated and developed this line of thought in a series of articles, many of which were brought together in the book Symbolic Interactionism. An ongoing theme throughout his work, he argued that the creation of social reality is a continuous process. Blumer was also a vociferous critic of positivistic methodological ideas in sociology.",
       "url": "https://en.wikipedia.org/wiki/Herbert_Blumer",
+      "fetched": "2026-12-16"
+    },
+    "Herbert Jaeger": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Herbert Kelman": {
@@ -5048,6 +5260,16 @@
       "url": "https://en.wikipedia.org/wiki/H%C3%A9non_map",
       "fetched": "2026-12-16"
     },
+    "I. J. Good": {
+      "status": "ok",
+      "title": "I. J. Good",
+      "pageId": 404404,
+      "revisionId": 1382937469,
+      "description": "British statistician and cryptographer (1916–2009)",
+      "extract": "Irving John Good (9 December 1916 – 5 April 2009) was a British mathematician who worked as a cryptologist at Bletchley Park with Alan Turing. After the Second World War, Good continued to work with Turing on the design of computers and Bayesian statistics at the University of Manchester. Good moved to the United States where he was a professor at Virginia Tech.\nHe was born Isadore Jacob Gudak to a Polish Jewish family in London. He later anglicised his name to Irving John Good and signed his publications \"I. J. Good.\"\nAn originator of the concept known as the intelligence explosion, Good served as consultant on supercomputers to Stanley Kubrick, director of the 1968 film 2001: A Space Odyssey.",
+      "url": "https://en.wikipedia.org/wiki/I._J._Good",
+      "fetched": "2026-12-16"
+    },
     "Iain Couzin": {
       "status": "ok",
       "title": "Iain Couzin",
@@ -5056,6 +5278,16 @@
       "description": "British scientist",
       "extract": "Iain Couzin is a British scientist and currently one of the directors of the Max Planck Institute of Animal Behavior, Department of Collective Behaviour and the chair of Biodiversity and Collective Behaviour at the University of Konstanz (Germany). He is known for his work on collective behaviour in animals that aims to understand the fundamental patterns responsible for evolution of such behaviour in taxa as diverse as insects, fish and primates.",
       "url": "https://en.wikipedia.org/wiki/Iain_Couzin",
+      "fetched": "2026-12-16"
+    },
+    "Ian Goodfellow": {
+      "status": "ok",
+      "title": "Ian Goodfellow",
+      "pageId": 51213339,
+      "revisionId": 1391268912,
+      "description": "American computer scientist (born 1987)",
+      "extract": "Ian J. Goodfellow (born 1987) is an American computer scientist, engineer, and executive, most noted for his work on artificial neural networks and deep learning. He was a research scientist at Google DeepMind, was previously employed as a research scientist at Google Brain, and director of machine learning at Apple, as well as one of the first employees at OpenAI. He has made several important contributions to the field of deep learning, including the invention of the generative adversarial network (GAN). Goodfellow co-wrote, as the first author, the textbook Deep Learning (2016) and wrote the chapter on deep learning in the authoritative textbook of the field of artificial intelligence, Artificial Intelligence: A Modern Approach (used in more than 1,500 universities in 135 countries).",
+      "url": "https://en.wikipedia.org/wiki/Ian_Goodfellow",
       "fetched": "2026-12-16"
     },
     "Ilya Prigogine": {
@@ -5296,6 +5528,16 @@
       "description": "Use of information technology to augment human intelligence",
       "extract": "Intelligence amplification (IA), also known as augmented intelligence or cognitive augmentation, refers to the use of information technology to enhance human cognitive capabilities, such as reasoning, learning, problem-solving, and decision-making, rather than replacing human intelligence with autonomous artificial systems. The idea was first proposed in the 1950s and 1960s by cybernetics and early computer pioneers.\nIA is sometimes contrasted with AI (artificial intelligence), that is, the project of building a human-like intelligence in the form of an autonomous technological system such as a computer or robot. AI has encountered many fundamental obstacles, practical as well as theoretical, which for IA seem moot, as it needs technology merely as an extra support for an autonomous intelligence that has already proven to function. Moreover, IA has a long history of success, since all forms of information technology, from the abacus to writing to the Internet, have been developed basically to extend the information processing capabilities of the human mind (see extended mind and distributed cognition).",
       "url": "https://en.wikipedia.org/wiki/Intelligence_amplification",
+      "fetched": "2026-12-16"
+    },
+    "Intelligent agent": {
+      "status": "ok",
+      "title": "Intelligent agent",
+      "pageId": 2711317,
+      "revisionId": 1391316942,
+      "description": "Software agent which acts autonomously",
+      "extract": "An intelligent agent is an entity that perceives its environment, takes actions autonomously to achieve goals, and may improve its performance through acquiring knowledge. Intelligent agents can range from simple to highly complex. A basic thermostat or control system is considered an intelligent agent, as is a human being, or any other system that meets the same criteria—such as a firm, a state, or a biome.\nIn artificial intelligence, a specialized subset of intelligent agents, AI agents (also known as agentic AI) expand this concept by proactively pursuing goals, making decisions, and taking actions over extended periods.\nIntelligent agents operate based on an objective function, which encapsulates their goals. They are designed to create and execute plans that maximize the expected value of this function upon completion. For example, a reinforcement learning agent has a reward function, which allows programmers to shape its desired behavior. Similarly, an evolutionary algorithm's behavior is guided by a fitness function.\nIntelligent agents in artificial intelligence are closely related to agents in economics, and versions of the intelligent agent paradigm are studied in cognitive science, ethics, and the philosophy of practical reason, as well as in many interdisciplinary socio-cognitive modeling and computer social simulations.\nIntelligent agents are often described schematically as abstract functional systems similar to computer programs. To distinguish theoretical models from real-world implementations, abstract descriptions of intelligent agents are called abstract intelligent agents. Intelligent agents are also closely related to software agents—autonomous computer programs that carry out tasks on behalf of users. They are also referred to using a term borrowed from economics: a \"rational agent\".",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_agent",
       "fetched": "2026-12-16"
     },
     "Interactome": {
@@ -5714,6 +5956,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Jascha Sohl-Dickstein": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Jay Wright Forrester": {
       "status": "ok",
       "title": "Jay Wright Forrester",
@@ -5932,6 +6178,10 @@
       "url": "https://en.wikipedia.org/wiki/Jon_Kleinberg",
       "fetched": "2026-12-16"
     },
+    "Jonathan Ho": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Joseph Lizier": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -6032,6 +6282,16 @@
       "description": "German-American mathematician (1928–1999)",
       "extract": "Jürgen Kurt Moser (July 4, 1928 – December 17, 1999) was a German–American mathematician, honored for work spanning over four decades, including Hamiltonian dynamical systems, differential geometry and partial differential equations.",
       "url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Moser",
+      "fetched": "2026-12-16"
+    },
+    "Jürgen Schmidhuber": {
+      "status": "ok",
+      "title": "Jürgen Schmidhuber",
+      "pageId": 405484,
+      "revisionId": 1391269953,
+      "description": "German computer scientist (born 1963)",
+      "extract": "Jürgen Schmidhuber (born 17 January 1963) is a German computer scientist in the field of artificial intelligence, specifically artificial neural networks. He is a scientific director of the Dalle Molle Institute for Artificial Intelligence Research in Switzerland. He is also director of the Artificial Intelligence Initiative and professor of the Computer Science program in the Computer, Electrical, and Mathematical Sciences and Engineering (CEMSE) division at the King Abdullah University of Science and Technology (KAUST) in Saudi Arabia.\nHe is best known for his work on long short-term memory (LSTM), a type of neural network architecture which was the dominant technique for various natural language processing tasks in research and commercial applications in the 2010s. He also introduced principles of dynamic neural networks, meta-learning, generative adversarial networks and linear transformers, all of which are widespread in modern AI.",
+      "url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Schmidhuber",
       "fetched": "2026-12-16"
     },
     "Kai Nagel": {
@@ -6424,6 +6684,16 @@
       "url": "https://en.wikipedia.org/wiki/Lenia",
       "fetched": "2026-12-16"
     },
+    "Lennart Ljung": {
+      "status": "disambiguation",
+      "title": "Lennart Ljung",
+      "pageId": 48599058,
+      "revisionId": 951723264,
+      "description": "Topics referred to by the same term",
+      "extract": "Lennart Ljung may refer to:",
+      "url": "https://en.wikipedia.org/wiki/Lennart_Ljung",
+      "fetched": "2026-12-16"
+    },
     "Leo Szilard": {
       "status": "ok",
       "title": "Leo Szilard",
@@ -6612,6 +6882,16 @@
       "url": "https://en.wikipedia.org/wiki/Lossless_compression",
       "fetched": "2026-12-16"
     },
+    "Lotfi A. Zadeh": {
+      "status": "ok",
+      "title": "Lotfi A. Zadeh",
+      "pageId": 201155,
+      "revisionId": 1381067937,
+      "description": "Azerbaijani scientist (1921–2017)",
+      "extract": "Lotfi Aliasger Zadeh (/ˈzɑːdeɪ/; Azerbaijani: Lütfəli Rəhim oğlu Ələsgərzadə; Persian: لطفی علی‌عسکرزاده; Russian: Лютфали Рагим оглы Алескерзаде 4 February 1921 – 6 September 2017) was a mathematician and computer scientist, and professor of computer science at the University of California, Berkeley. Zadeh proposed fuzzy mathematics, consisting of several fuzzy-related concepts: fuzzy sets, fuzzy logic, fuzzy algorithms, fuzzy semantics, fuzzy languages, fuzzy control, fuzzy systems, fuzzy probabilities, fuzzy events, and fuzzy information. Zadeh was a founding member of the Eurasian Academy.",
+      "url": "https://en.wikipedia.org/wiki/Lotfi_A._Zadeh",
+      "fetched": "2026-12-16"
+    },
     "Lotka–Volterra equations": {
       "status": "ok",
       "title": "Lotka–Volterra equations",
@@ -6620,6 +6900,16 @@
       "description": "Equations modelling predator–prey cycles",
       "extract": "The Lotka–Volterra equations, also known as the Lotka–Volterra predator–prey model, are a pair of first-order nonlinear differential equations, frequently used to describe the dynamics of biological systems in which two species interact, one as a predator and the other as prey. The populations change through time according to the pair of equations: dxdt=αx−βxy,dydt=−γy+δxy,\nwhere [equation omitted — see the article]\nThe solution of the differential equations is deterministic and continuous. This, in turn, implies that the generations of both the predator and prey are continually overlapping.\nThe Lotka–Volterra system of equations is an example of a Kolmogorov population model (not to be confused with the better known Kolmogorov equations), which is a more general framework that can model the dynamics of ecological systems with predator–prey interactions, competition, disease, and mutualism.",
       "url": "https://en.wikipedia.org/wiki/Lotka%E2%80%93Volterra_equations",
+      "fetched": "2026-12-16"
+    },
+    "Lottery ticket hypothesis": {
+      "status": "ok",
+      "title": "Lottery ticket hypothesis",
+      "pageId": 77166040,
+      "revisionId": 1391924563,
+      "description": null,
+      "extract": "In machine learning, the lottery ticket hypothesis is that artificial neural networks with random weights can contain a subnetwork which (entirely by chance) can be tuned to a similar performance as tuning the whole network.",
+      "url": "https://en.wikipedia.org/wiki/Lottery_ticket_hypothesis",
       "fetched": "2026-12-16"
     },
     "Louvain method": {
@@ -6778,6 +7068,16 @@
       "description": "Italian researcher in evolutionary computing",
       "extract": "Marco Dorigo (born 26 August 1961, in Milan, Italy) is a research director for the Belgian Funds for Scientific Research and a co-director of IRIDIA, the artificial intelligence lab of the Université libre de Bruxelles. He received a PhD in System and Information Engineering in 1992 from the Polytechnic University of Milan with a thesis titled Optimization, learning, and natural algorithms. He is the leading proponent of the ant colony optimization metaheuristic (see his book published by MIT Press in 2004), and one of the founders of the swarm intelligence research field. Recently he got involved with research in swarm robotics: he is the coordinator of Swarm-bots: Swarms of self-assembling artifacts and of Swarmanoid: Towards humanoid robotic swarms, two swarm robotics projects funded by the Future and Emerging Technologies Program of the European Commission. He is also the founding editor and editor in chief of Swarm Intelligence, the principal peer-reviewed publication dedicated to reporting research and new developments in this multidisciplinary field.\nFor these contributions, in 2003 he was awarded the Marie Curie Research Excellence Award by the European Commission; on 22 November 2005, he was presented the Dr A. De Leeuw-Damry-Bourlart award in Applied Sciences by the King of Belgium, Albert II; in 2007 he received the Cajastur International Prize for Soft Computing, awarded by the European Centre for Soft Computing; and in 2015 he received the IEEE Frank Rosenblatt Award. He is the recipient of an ERC Advanced Grant (2010). He is the most cited author in three journals:\nHe was named as an ACM Fellow in the 2025 class of fellows.",
       "url": "https://en.wikipedia.org/wiki/Marco_Dorigo",
+      "fetched": "2026-12-16"
+    },
+    "Marco Gori": {
+      "status": "ok",
+      "title": "Marco Gori",
+      "pageId": 20644116,
+      "revisionId": 1383068810,
+      "description": "Italian footballer",
+      "extract": "Marco Gori (born 26 July 1979) is an Italian former association footballer.\nGori made his Serie A debut on 8 March 1998 against A.S. Bari.",
+      "url": "https://en.wikipedia.org/wiki/Marco_Gori",
       "fetched": "2026-12-16"
     },
     "Marcus Feldman": {
@@ -6970,6 +7270,16 @@
       "url": "https://en.wikipedia.org/wiki/Max_Kleiber",
       "fetched": "2026-12-16"
     },
+    "Max Welling": {
+      "status": "ok",
+      "title": "Max Welling",
+      "pageId": 58831944,
+      "revisionId": 1385228825,
+      "description": "Dutch computer scientist (born 1968)",
+      "extract": "Max Welling (born 1968) is a Dutch computer scientist in machine learning at the University of Amsterdam. Welling received his PhD in physics with a thesis on quantum gravity under the supervision of Gerard 't Hooft (1998) at Utrecht University. He has published on machine learning, computer vision, statistics and physics, and worked on variational autoencoders (VAEs) together with Durk Kingma.\nIn 2010 he shared with two authors a Koenderink Prize.\nHe also received 10-year Test of Time awards at the International Conference on Machine Learning (ICML) in 2021 and the International Conference on Learning Representations (ICLR) in 2024.\nIn 2025, Welling was elected a member of the Royal Netherlands Academy of Arts and Sciences.",
+      "url": "https://en.wikipedia.org/wiki/Max_Welling",
+      "fetched": "2026-12-16"
+    },
     "Maximum power principle": {
       "status": "ok",
       "title": "Maximum power principle",
@@ -6988,6 +7298,16 @@
       "description": "Thought experiment of 1867",
       "extract": "Maxwell's demon is a thought experiment that appears to disprove the second law of thermodynamics. It was proposed by the physicist James Clerk Maxwell in 1867. In his first letter, Maxwell referred to the entity as a \"finite being\" or a \"being who can play a game of skill with the molecules\". Lord Kelvin would later call it a \"demon\".\nIn the thought experiment, a demon controls a door between two chambers containing gas. As individual gas molecules (or atoms) approach the door, the demon quickly opens and closes the door to allow only fast-moving molecules to pass through in one direction, and only slow-moving molecules to pass through in the other. Because the kinetic temperature of a gas depends on the velocities of its constituent molecules, the demon's actions cause one chamber to warm up and the other to cool down. This would decrease the total entropy of the system, seemingly without applying any work, thereby violating the second law of thermodynamics.\nThe concept of Maxwell's demon has provoked substantial debate in the philosophy of science and theoretical physics, which continues to the present day. It stimulated work on the relationship between thermodynamics and information theory. Most scientists argue that, on theoretical grounds, no device can violate the second law in this way. Other researchers have implemented forms of Maxwell's demon in experiments, though they all differ from the thought experiment to some extent and none have been shown to violate the second law.",
       "url": "https://en.wikipedia.org/wiki/Maxwell's_demon",
+      "fetched": "2026-12-16"
+    },
+    "Mechanistic interpretability": {
+      "status": "ok",
+      "title": "Mechanistic interpretability",
+      "pageId": 79868032,
+      "revisionId": 1385309706,
+      "description": "Reverse-engineering neural networks",
+      "extract": "Mechanistic interpretability (sometimes abbreviated as mech interp, mechinterp, or MI) is a subfield of research within explainable artificial intelligence that aims to understand the internal workings of neural networks by analyzing their concrete structures, algorithms and circuits. This approach seeks to analyze neural networks in a manner similar to the reverse engineering of conventional software.",
+      "url": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
       "fetched": "2026-12-16"
     },
     "Meme Dynamics": {
@@ -7098,6 +7418,16 @@
     },
     "Michael L. Katz": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Michael L. Littman": {
+      "status": "ok",
+      "title": "Michael L. Littman",
+      "pageId": 16024933,
+      "revisionId": 1382054965,
+      "description": "American computer scientist (born 1966)",
+      "extract": "Michael Lederman Littman (born August 30, 1966) is a computer scientist, researcher, educator, and author. His research interests focus on reinforcement learning. He is currently a University Professor of Computer Science at Brown University, where he has taught since 2012. As of July 2025, he is also the university’s inaugural Associate Provost for Artificial Intelligence.",
+      "url": "https://en.wikipedia.org/wiki/Michael_L._Littman",
       "fetched": "2026-12-16"
     },
     "Michael Macy": {
@@ -7232,6 +7562,10 @@
       "url": "https://en.wikipedia.org/wiki/Mihajlo_D._Mesarovic",
       "fetched": "2026-12-16"
     },
+    "Mikhail Belkin": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Mikhail Prokopenko": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -7314,6 +7648,16 @@
     },
     "Multi-Scale Systems": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Multi-agent reinforcement learning": {
+      "status": "ok",
+      "title": "Multi-agent reinforcement learning",
+      "pageId": 62285602,
+      "revisionId": 1377468535,
+      "description": "Sub-field of reinforcement learning",
+      "extract": "Multi-agent reinforcement learning (MARL) is a sub-field of reinforcement learning. It focuses on studying the behavior of multiple learning agents that coexist in a shared environment. Each agent is motivated by its own rewards, and does actions to advance its own interests; in some environments these interests are opposed to the interests of other agents, resulting in complex group dynamics.\nMulti-agent reinforcement learning is closely related to game theory and especially repeated games, as well as multi-agent systems. Its study combines the pursuit of finding ideal algorithms that maximize rewards with a more sociological set of concepts. While research in single-agent reinforcement learning is concerned with finding the algorithm that gets the biggest number of points for one agent, research in multi-agent reinforcement learning evaluates and quantifies social metrics, such as cooperation, reciprocity, equity, social influence, language and discrimination.",
+      "url": "https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning",
       "fetched": "2026-12-16"
     },
     "Multi-agent system": {
@@ -7574,6 +7918,16 @@
       "description": "Brainwaves, repetitive patterns of neural activity in the central nervous system",
       "extract": "Neural oscillations, or brainwaves, are rhythmic or repetitive patterns of neural activity in the central nervous system. Neural tissue can generate oscillatory activity in many ways, driven either by mechanisms within individual neurons or by interactions between neurons. In individual neurons, oscillations can appear either as oscillations in membrane potential or as rhythmic patterns of action potentials, which then produce oscillatory activation of post-synaptic neurons. At the level of neural ensembles, synchronized activity of large numbers of neurons can give rise to macroscopic oscillations, which can be observed in an electroencephalogram. Oscillatory activity in groups of neurons generally arises from feedback connections between the neurons that result in the synchronization of their firing patterns. The interaction between neurons can give rise to oscillations at a different frequency than the firing frequency of individual neurons. A well-known example of macroscopic neural oscillations is alpha activity.\nNeural oscillations in humans were observed by researchers as early as 1924 (by Hans Berger). More than 50 years later, intrinsic oscillatory behavior was encountered in vertebrate neurons, but its functional role is still not fully understood. The possible roles of neural oscillations include feature binding, information transfer mechanisms and the generation of rhythmic motor output. Over the last decades more insight has been gained, especially with advances in brain imaging. A major area of research in neuroscience involves determining how oscillations are generated and what their roles are. Oscillatory activity in the brain is widely observed at different levels of organization and is thought to play a key role in processing neural information. Numerous experimental studies support a functional role of neural oscillations; a unified interpretation, however, is still lacking.",
       "url": "https://en.wikipedia.org/wiki/Neural_oscillation",
+      "fetched": "2026-12-16"
+    },
+    "Neural tangent kernel": {
+      "status": "ok",
+      "title": "Neural tangent kernel",
+      "pageId": 62443864,
+      "revisionId": 1368847382,
+      "description": "Type of kernel induced by artificial neural networks",
+      "extract": "In the study of artificial neural networks (ANNs), the neural tangent kernel (NTK) is a kernel that describes the evolution of deep artificial neural networks during their training by gradient descent. It allows ANNs to be studied using theoretical tools from kernel methods.\nIn general, a kernel is a positive-semidefinite symmetric function of two inputs which represents some notion of similarity between the two inputs. The NTK is a specific kernel derived from a given neural network; in general, when the neural network parameters change during training, the NTK evolves as well. However, in the limit of large layer width the NTK becomes constant, revealing a duality between training the wide neural network and kernel methods: gradient descent in the infinite-width limit is fully equivalent to kernel gradient descent with the NTK. As a result, using gradient descent to minimize least-square loss for neural networks yields the same mean estimator as ridgeless kernel regression with the NTK. This duality enables simple closed form equations describing the training dynamics, generalization, and predictions of wide neural networks.\nThe NTK was introduced in 2018 by Arthur Jacot, Franck Gabriel and Clément Hongler, who used it to study the convergence and generalization properties of fully connected neural networks. Later works extended the NTK results to other neural network architectures. In fact, the phenomenon behind NTK is not specific to neural networks and can be observed in generic nonlinear models, usually by a suitable scaling.",
+      "url": "https://en.wikipedia.org/wiki/Neural_tangent_kernel",
       "fetched": "2026-12-16"
     },
     "Neuroevolution": {
@@ -7974,6 +8328,16 @@
       "url": "https://en.wikipedia.org/wiki/Paul_R._Ehrlich",
       "fetched": "2026-12-16"
     },
+    "Paul Werbos": {
+      "status": "ok",
+      "title": "Paul Werbos",
+      "pageId": 5693764,
+      "revisionId": 1384739723,
+      "description": "American social scientist and machine learning pioneer (born 1947)",
+      "extract": "Paul John Werbos (born September 4, 1947) is an American social scientist and machine learning pioneer. He is best known for his 1974 dissertation, which first described the process of training artificial neural networks through backpropagation of errors. He also was a pioneer of recurrent neural networks.\nWerbos received two degrees in economics from Harvard University and the London School of Economics. He later went on to earn a M.S. and PhD from Harvard University.\nWerbos was one of the original three two-year Presidents of the International Neural Network Society (INNS). In 1995, he was awarded the IEEE Neural Network Pioneer Award for the discovery of backpropagation and other basic neural network learning frameworks, such as Adaptive Dynamic Programming.\nWerbos has also written on quantum mechanics and other areas of physics. He also has interest in larger questions relating to consciousness, the foundations of physics, and human potential. He has also written extensively on how climate change poses a threat to humanity.\nHe served as program director in the National Science Foundation for several years until 2015.",
+      "url": "https://en.wikipedia.org/wiki/Paul_Werbos",
+      "fetched": "2026-12-16"
+    },
     "Per Bak": {
       "status": "ok",
       "title": "Per Bak",
@@ -7982,6 +8346,16 @@
       "description": "Danish physicist",
       "extract": "Per Bak (8 December 1948 – 16 October 2002) was a Danish theoretical physicist who coauthored the 1987 academic paper that coined the term \"self-organized criticality.\"",
       "url": "https://en.wikipedia.org/wiki/Per_Bak",
+      "fetched": "2026-12-16"
+    },
+    "Perceptron": {
+      "status": "ok",
+      "title": "Perceptron",
+      "pageId": 172777,
+      "revisionId": 1387461587,
+      "description": "Algorithm for supervised learning of binary classifiers",
+      "extract": "In machine learning, the perceptron is an algorithm for supervised learning of binary classifiers. A binary classifier is a function that can decide whether or not an input, represented by a vector of numbers, belongs to some specific class. It is a type of linear classifier, i.e. a classification algorithm that makes its predictions based on a linear predictor function combining a set of weights with the feature vector.",
+      "url": "https://en.wikipedia.org/wiki/Perceptron",
       "fetched": "2026-12-16"
     },
     "Period-doubling bifurcation": {
@@ -8134,6 +8508,16 @@
       "url": "https://en.wikipedia.org/wiki/Physical_oceanography",
       "fetched": "2026-12-16"
     },
+    "Physics-informed neural networks": {
+      "status": "ok",
+      "title": "Physics-informed neural networks",
+      "pageId": 67944516,
+      "revisionId": 1389821813,
+      "description": "Technique to solve partial differential equations",
+      "extract": "In machine learning, physics-informed neural networks (PINNs), also referred to as theory-trained neural networks (TTNs), are a type of universal function approximator that can embed the knowledge of any physical laws that govern a given data-set in the learning process, and can be described by partial differential equations (PDEs). Low data availability for some biological and engineering problems limit the robustness of conventional machine learning models used for these applications. The prior knowledge of general physical laws acts in the training of neural networks (NNs) as a regularization agent that limits the space of admissible solutions, increasing the generalizability of the function approximation. This way, embedding this prior information into a neural network results in enhancing the information content of the available data, facilitating the learning algorithm to capture the right solution and to generalize well even with a low amount of training examples. Because they process continuous spatial and time coordinates and output continuous PDE solutions, they can be categorized as neural fields.",
+      "url": "https://en.wikipedia.org/wiki/Physics-informed_neural_networks",
+      "fetched": "2026-12-16"
+    },
     "Pierre Bourdieu": {
       "status": "ok",
       "title": "Pierre Bourdieu",
@@ -8162,6 +8546,16 @@
       "description": "French philosopher",
       "extract": "Pierre Lévy (French: [levi]; born 2 July 1956) is a Tunisian-born French philosopher, cultural theorist and media scholar who specializes in the understanding of the cultural and cognitive implications of digital technologies and the phenomenon of human collective intelligence.\nLévy introduced the collective intelligence concept in his 1994 book L'intelligence collective: Pour une anthropologie du cyberspace (Collective Intelligence: Mankind's Emerging World in Cyberspace). Lévy's 1995 book, Qu'est-ce que le virtuel? (translated as Becoming Virtual: Reality in the Digital Age) develops philosopher Gilles Deleuze's conception of \"the virtual\" as a dimension of reality that subsists with the actual but is irreducible to it. In 2001, he wrote the book Cyberculture.\nFrom 2002 to 2019, Lévy was a professor at the communication department of the University of Ottawa, where he held a Canada Research Chair in Collective Intelligence. Lévy is fellow of the Royal Society of Canada and received several awards and academic distinctions. Pierre Lévy is currently retired and works on developing the Information Economy MetaLanguage (IEML).",
       "url": "https://en.wikipedia.org/wiki/Pierre_L%C3%A9vy",
+      "fetched": "2026-12-16"
+    },
+    "Pieter Abbeel": {
+      "status": "ok",
+      "title": "Pieter Abbeel",
+      "pageId": 58390644,
+      "revisionId": 1391272961,
+      "description": "Machine learning researcher at Berkeley",
+      "extract": "Pieter Abbeel (born 1977) is a professor of electrical engineering and computer sciences, Director of the Berkeley Robot Learning Lab, and co-director of the Berkeley AI Research (BAIR) Lab at the University of California, Berkeley. He is also the co-founder of Covariant, a venture-funded start-up that aims to teach robots new, complex skills, and co-founder of Gradescope, an online grading system that has been implemented in over 500 universities across the United States. He is best known for his cutting-edge research in robotics and machine learning, particularly in deep reinforcement learning. In 2021, he joined AIX Ventures as an Investment Partner. AIX Ventures is a venture capital fund that invests in artificial intelligence startups.",
+      "url": "https://en.wikipedia.org/wiki/Pieter_Abbeel",
       "fetched": "2026-12-16"
     },
     "Poincaré map": {
@@ -8536,6 +8930,16 @@
       "url": "https://en.wikipedia.org/wiki/Reaction%E2%80%93diffusion_system",
       "fetched": "2026-12-16"
     },
+    "Recursive self-improvement": {
+      "status": "ok",
+      "title": "Recursive self-improvement",
+      "pageId": 1167455,
+      "revisionId": 1391813176,
+      "description": "Process where AI repeatedly improves itself",
+      "extract": "Recursive self-improvement (RSI) is a process in which an artificial intelligence (AI) system contributes to the development of more capable successor systems, which may in turn be better able to develop subsequent generations of AI systems. The term is sometimes reserved for the scenario in which this process occurs without human assistance.\nAs of 2026, frontier AI companies increasingly use AI systems to automate parts of the AI research and development process, but human assistance is still required. There is some evidence that this has accelerated the AI research process, although the extent to which further automation will further accelerate progress is uncertain. Some researchers argue that RSI may trigger an intelligence explosion, potentially resulting in the creation of an artificial superintelligence.\nConcerns about how RSI could accelerate the speed of AI development or risk loss of human control over AI development have prompted legislative proposals in several countries to slow or ban RSI.",
+      "url": "https://en.wikipedia.org/wiki/Recursive_self-improvement",
+      "fetched": "2026-12-16"
+    },
     "Red Queen hypothesis": {
       "status": "ok",
       "title": "Red Queen hypothesis",
@@ -8574,6 +8978,16 @@
       "description": "Abrupt changes in structure and function of systems",
       "extract": "Regime shifts are large, abrupt, persistent changes in the structure and function of ecosystems, the climate, financial systems or other complex systems. A regime is a characteristic behaviour of a system which is maintained by mutually reinforced processes or feedbacks. Regimes are considered persistent relative to the time period over which the shift occurs. The change of regimes, or the shift, usually occurs when a smooth change in an internal process (feedback) or a single disturbance (external shocks) triggers a completely different system behavior. Although such non-linear changes have been widely studied in different disciplines ranging from atoms to climate dynamics, regime shifts have gained importance in ecology because they can substantially affect the flow of ecosystem services that societies rely upon, such as provision of food, clean water or climate regulation. Moreover, regime shift occurrence is expected to increase as human influence on the planet increases – the Anthropocene – including current trends on human induced climate change and biodiversity loss. When regime shifts are associated with a critical or bifurcation point, they may also be referred to as critical transitions.",
       "url": "https://en.wikipedia.org/wiki/Regime_shift",
+      "fetched": "2026-12-16"
+    },
+    "Reinforcement learning": {
+      "status": "ok",
+      "title": "Reinforcement learning",
+      "pageId": 66294,
+      "revisionId": 1391623590,
+      "description": "Field of machine learning",
+      "extract": "In machine learning and optimal control, reinforcement learning (RL) (also known as approximate dynamic programming) is concerned with how an intelligent agent should take actions in a dynamic environment in order to maximize a reward signal. Reinforcement learning is one of the three basic machine learning paradigms, alongside supervised learning and unsupervised learning.\nWhile supervised learning and unsupervised learning algorithms respectively attempt to discover patterns in labeled and unlabeled data, reinforcement learning involves training an agent through interactions with its environment. To learn to maximize rewards from these interactions, the agent makes decisions between trying new actions to learn more about the environment (exploration), or using current knowledge of the environment to take the best action (exploitation). The search for the optimal balance between these two strategies is known as the exploration–exploitation dilemma.\nThe environment is typically stated in the form of a Markov decision process, as many reinforcement learning algorithms use dynamic programming techniques. The main difference between classical dynamic programming methods and reinforcement learning algorithms is that the latter do not assume knowledge of an exact mathematical model of the Markov decision process, and they target large Markov decision processes where exact methods become infeasible.",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
       "fetched": "2026-12-16"
     },
     "Reinhart Heinrich": {
@@ -8722,6 +9136,16 @@
       "description": "American economist (1930–2025)",
       "extract": "Richard R. Nelson (May 4, 1930 – January 28, 2025) was an American economist and academic who was professor of economics at Columbia University. He was one of the leading figures in the revival of evolutionary economics thanks to his seminal book An Evolutionary Theory of Economic Change (1982) written jointly with Sidney G. Winter. He was also known for his work on industry, economic growth, the theory of the firm, and technical change. The book he edited, National innovation systems: A comparative analysis (1996) is one of the most influential in innovation studies. Nelson died on January 28, 2025, at the age of 94.",
       "url": "https://en.wikipedia.org/wiki/Richard_R._Nelson",
+      "fetched": "2026-12-16"
+    },
+    "Richard S. Sutton": {
+      "status": "ok",
+      "title": "Richard S. Sutton",
+      "pageId": 11050232,
+      "revisionId": 1383857019,
+      "description": "Computer scientist",
+      "extract": "Richard Stuart Sutton FRS FRSC (born 1957 or 1958) is an American-Canadian computer scientist. He is a professor of computing science at the University of Alberta and chief scientific advisor at the Alberta Machine Intelligence Institute. In 2024, Sutton received the Turing Award alongside his supervisor Andrew Barto for their work in reinforcement learning.\nSutton is considered one of the founders of modern computational reinforcement learning, known for his contributions to temporal difference learning and policy gradient methods. He proposed the \"bitter lesson\", an influential observation about AI scaling limits. He is on the scientific advisory committee of the Schwartz Reisman Institute for Technology and Society.",
+      "url": "https://en.wikipedia.org/wiki/Richard_S._Sutton",
       "fetched": "2026-12-16"
     },
     "Richardson's arms race model": {
@@ -8956,6 +9380,16 @@
       "url": "https://en.wikipedia.org/wiki/Ronald_Fisher",
       "fetched": "2026-12-16"
     },
+    "Ronald J. Williams": {
+      "status": "ok",
+      "title": "Ronald J. Williams",
+      "pageId": 27966548,
+      "revisionId": 1379645916,
+      "description": "American computer scientist",
+      "extract": "Ronald James Williams (1945 – February 16, 2024) was an American mathematician and computer scientist who spent the majority of his career at Northeastern University. He is considered one of the pioneers of neural networks. In 1986, he co-authored the seminal paper in Nature on the backpropagation algorithm along with David Rumelhart and Geoffrey Hinton, which triggered a boom in neural network research.",
+      "url": "https://en.wikipedia.org/wiki/Ronald_J._Williams",
+      "fetched": "2026-12-16"
+    },
     "Rosario N. Mantegna": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -9096,6 +9530,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Scientific Discovery": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Scientific collaboration network": {
       "status": "ok",
       "title": "Scientific collaboration network",
@@ -9104,6 +9542,16 @@
       "description": null,
       "extract": "A scientific collaboration network is a social network where nodes are scientists and links are co-authorships, as the latter is one of the most well documented forms of scientific collaboration. It is an undirected, scale-free network where the degree distribution follows a power law with an exponential cutoff – most authors are sparsely connected while a few authors are intensively connected. The network has an assortative nature – hubs tend to link to other hubs and low-degree nodes tend to link to low-degree nodes. Assortativity is not structural, meaning that it is not a consequence of the degree distribution, but it is generated by some process that governs the network’s evolution.",
       "url": "https://en.wikipedia.org/wiki/Scientific_collaboration_network",
+      "fetched": "2026-12-16"
+    },
+    "Scientific discovery": {
+      "status": "redirect",
+      "title": "Discovery (observation)",
+      "pageId": 53231,
+      "revisionId": 1369262842,
+      "description": "Act of detecting something new",
+      "extract": "Discovery is the act of detecting something new, or something previously unrecognized as meaningful. In the sciences and other academic disciplines, discovery is the observation of new phenomena, new actions, or new events and involves providing new reasoning to explain the knowledge gathered through such observations, using knowledge previously acquired through abstract thought and from everyday experiences.\nSome discoveries represent a radical breakthrough in knowledge or technology. Others are based on earlier discoveries, collaborations or ideas. In such cases, the process of discovery requires at least the awareness that an existing concept or method could be modified or transformed. New discoveries are made using various senses, and are usually added to pre-existing knowledge. Questioning plays a key role in discovery; discoveries are often made due to questions. Some discoveries lead to the invention of objects, processes, or techniques.",
+      "url": "https://en.wikipedia.org/wiki/Discovery_(observation)",
       "fetched": "2026-12-16"
     },
     "Scott E. Page": {
@@ -9144,6 +9592,10 @@
       "description": "Unwanted escalation of interstate tensions",
       "extract": "In international relations, the security dilemma, also referred to as the spiral model, is when the increase in one state's security (such as increasing its military strength) leads other states to fear for their own security (because they do not know whether or not the security-increasing state intends to use its growing military for offensive purposes). Consequently, security-increasing measures can lead to tensions, escalation or conflict with one or more other parties, producing an outcome which no party truly desires; a political instance of the prisoner's dilemma.\nThe security dilemma is particularly intense in situations when (1) it is hard to distinguish offensive weapons from defensive weapons, and (2) offense has the advantage in any conflict over defense. Military technology and geography strongly affect the offense-defense balance.\nThe term was coined by the German scholar John H. Herz in a 1950 study. At the same time British historian Herbert Butterfield described the same situation in his History and Human Relations, but referred to it as the \"absolute predicament and irreducible dilemma\". The security dilemma is a key concept in international relations theory, in particular among realist scholars to explain how security-seeking states can end up in conflict.",
       "url": "https://en.wikipedia.org/wiki/Security_dilemma",
+      "fetched": "2026-12-16"
+    },
+    "Self-Improving Systems": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Self-Organization": {
@@ -9238,6 +9690,16 @@
       "description": "Group of spatially dispersed and dedicated sensors",
       "extract": "Wireless sensor networks (WSNs) refer to networks of spatially dispersed and dedicated sensors that monitor and record the physical conditions of the environment and forward the collected data to a central location. WSNs can measure environmental conditions such as temperature, sound, pollution levels, humidity and wind.\nThese are similar to wireless ad hoc networks in the sense that they rely on wireless connectivity and spontaneous formation of networks so that sensor data can be transported wirelessly. WSNs monitor physical conditions, such as temperature, sound, and pressure. Modern networks are bi-directional, both collecting data and enabling control of sensor activity. The development of these networks was motivated by military applications such as battlefield surveillance. Such networks are used in industrial and consumer applications, such as industrial process monitoring and control and machine health monitoring and agriculture.\nA WSN is built of \"nodes\" – from a few to hundreds or thousands, where each node is connected to other sensors. Each such node typically has several parts: a radio transceiver with an internal antenna or connection to an external antenna, a microcontroller, an electronic circuit for interfacing with the sensors and an energy source, usually a battery or an embedded form of energy harvesting. A sensor node might vary in size from a shoebox to (theoretically) a grain of dust, although microscopic dimensions have yet to be realized. Sensor node cost is similarly variable, ranging from a few to hundreds of dollars, depending on node sophistication. Size and cost constraints constrain resources such as energy, memory, computational speed and communications bandwidth. The topology of a WSN can vary from a simple star network to an advanced multi-hop wireless mesh network. Propagation can employ routing or flooding.\nIn computer science and telecommunications, wireless sensor networks are an active research area supporting many workshops and conferences, including the International Workshop on Embedded Networked Sensors (EmNetS), International Conference on Information Processing in Sensor Networks (IPSN), SenSys, MobiCom and European Conference on Wireless Sensor Networks (EWSN). As of 2010, wireless sensor networks had deployed approximately 120 million remote units worldwide. Wireless sensor networks can also be studied by network science.",
       "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network",
+      "fetched": "2026-12-16"
+    },
+    "Seppo Linnainmaa": {
+      "status": "ok",
+      "title": "Seppo Linnainmaa",
+      "pageId": 49957034,
+      "revisionId": 1375521284,
+      "description": "Finnish mathematician and computer scientist",
+      "extract": "Seppo Ilmari Linnainmaa (born 28 September 1945) is a Finnish mathematician and computer scientist known for creating the modern version of backpropagation.",
+      "url": "https://en.wikipedia.org/wiki/Seppo_Linnainmaa",
       "fetched": "2026-12-16"
     },
     "Sergey Brin": {
@@ -10072,6 +10534,16 @@
       "url": "https://en.wikipedia.org/wiki/Synthetic_biology",
       "fetched": "2026-12-16"
     },
+    "System Identification": {
+      "status": "redirect",
+      "title": "System identification",
+      "pageId": 552466,
+      "revisionId": 1358730699,
+      "description": "Statistical methods to build mathematical models of dynamical systems from measured data",
+      "extract": "The field of system identification uses statistical methods to build mathematical models of dynamical systems from measured data. System identification also includes the optimal design of experiments for efficiently generating informative data for fitting such models as well as model reduction. A common approach is to start from measurements of the behavior of the system and the external influences (inputs to the system) and try to determine a mathematical relation between them without going into many details of what is actually happening inside the system; this approach is called black box system identification.",
+      "url": "https://en.wikipedia.org/wiki/System_identification",
+      "fetched": "2026-12-16"
+    },
     "System Resilience": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -10088,6 +10560,16 @@
       "description": "Study of non-linear complex systems",
       "extract": "System dynamics (SD) is an approach to understanding the nonlinear behaviour of complex systems over time using stocks, flows, internal feedback loops, table functions and time delays.",
       "url": "https://en.wikipedia.org/wiki/System_dynamics",
+      "fetched": "2026-12-16"
+    },
+    "System identification": {
+      "status": "ok",
+      "title": "System identification",
+      "pageId": 552466,
+      "revisionId": 1358730699,
+      "description": "Statistical methods to build mathematical models of dynamical systems from measured data",
+      "extract": "The field of system identification uses statistical methods to build mathematical models of dynamical systems from measured data. System identification also includes the optimal design of experiments for efficiently generating informative data for fitting such models as well as model reduction. A common approach is to start from measurements of the behavior of the system and the external influences (inputs to the system) and try to determine a mathematical relation between them without going into many details of what is actually happening inside the system; this approach is called black box system identification.",
+      "url": "https://en.wikipedia.org/wiki/System_identification",
       "fetched": "2026-12-16"
     },
     "System of systems": {
@@ -10252,6 +10734,16 @@
       "url": "https://en.wikipedia.org/wiki/Temporal_network",
       "fetched": "2026-12-16"
     },
+    "Terrence Sejnowski": {
+      "status": "redirect",
+      "title": "Terry Sejnowski",
+      "pageId": 1171552,
+      "revisionId": 1381366239,
+      "description": "American neuroscientist (born 1947)",
+      "extract": "Terrence Joseph Sejnowski (US: /ˌseɪˈnɒvskɪ/; born 13 August 1947) is the Francis Crick Professor at the Salk Institute for Biological Studies where he directs the Computational Neurobiology Laboratory and is the director of the Crick-Jacobs center for theoretical and computational biology. He has performed research in neural networks and computational neuroscience.\nSejnowski is also Professor of Biological Sciences and adjunct professor in the departments of neurosciences, psychology, cognitive science, computer science and engineering at the University of California, San Diego, where he is co-director of the Institute for Neural Computation. In 2025, he was elected to the American Philosophical Society.\nWith Barbara Oakley, he co-created and taught Learning How To Learn: Powerful mental tools to help you master tough subjects, the world's most popular online course, available on Coursera.",
+      "url": "https://en.wikipedia.org/wiki/Terry_Sejnowski",
+      "fetched": "2026-12-16"
+    },
     "Teuvo Kohonen": {
       "status": "ok",
       "title": "Teuvo Kohonen",
@@ -10284,6 +10776,10 @@
       "description": "Topics referred to by the same term",
       "extract": "Thomas Dietz may refer to:",
       "url": "https://en.wikipedia.org/wiki/Thomas_Dietz",
+      "fetched": "2026-12-16"
+    },
+    "Thomas Kipf": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Thomas Lux": {
@@ -10510,6 +11006,26 @@
     },
     "Transformative resilience": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Transformer (deep learning architecture)": {
+      "status": "redirect",
+      "title": "Transformer (deep learning)",
+      "pageId": 61603971,
+      "revisionId": 1391276147,
+      "description": "Algorithm for modelling sequential data",
+      "extract": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which input data such as text, images, or audio is converted to a sequence of numerical representations called tokens, and each token is converted into a vector through an embedding layer. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. Because self-attention is permutation-equivariant, transformers typically add static or learned positional encodings to capture token order. Causal masking also provides an implicit positional signal.\nBecause transformers do not process tokens one at a time, their computations can be parallelized across sequence positions during training more readily than those of recurrent neural networks like long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess. It has also led to the development of pre-trained systems, such as generative pre-trained transformers (GPTs).",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+      "fetched": "2026-12-16"
+    },
+    "Transformer (deep learning)": {
+      "status": "ok",
+      "title": "Transformer (deep learning)",
+      "pageId": 61603971,
+      "revisionId": 1391276147,
+      "description": "Algorithm for modelling sequential data",
+      "extract": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which input data such as text, images, or audio is converted to a sequence of numerical representations called tokens, and each token is converted into a vector through an embedding layer. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. Because self-attention is permutation-equivariant, transformers typically add static or learned positional encodings to capture token order. Causal masking also provides an implicit positional signal.\nBecause transformers do not process tokens one at a time, their computations can be parallelized across sequence positions during training more readily than those of recurrent neural networks like long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess. It has also led to the development of pre-trained systems, such as generative pre-trained transformers (GPTs).",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
       "fetched": "2026-12-16"
     },
     "Transport": {
@@ -11138,6 +11654,16 @@
       "url": "https://en.wikipedia.org/wiki/World-systems_theory",
       "fetched": "2026-12-16"
     },
+    "Yann LeCun": {
+      "status": "ok",
+      "title": "Yann LeCun",
+      "pageId": 23534873,
+      "revisionId": 1383341578,
+      "description": "French computer scientist (born 1960)",
+      "extract": "Yann André Le Cun (/ləˈkʌn/ lə-KUN; French: [ləkœ̃]; usually spelled LeCun; born 8 July 1960) is a French-American computer scientist working in the fields of artificial intelligence, machine learning, computer vision, robotics and image compression. He is the Jacob T. Schwartz Professor of Computer Science at the Courant Institute of Mathematical Sciences at New York University (NYU). He served as Chief AI Scientist at Meta Platforms before co-founding Advanced Machine Intelligence Labs in December 2025.\nLeCun completed a computer science PhD at the Université Pierre et Marie Curie in 1987, and was briefly a postdoctoral researcher under Geoffrey Hinton at the University of Toronto. From 1988, LeCun led the development of the LeNet convolutional neural networks for optical character recognition at Bell Labs. He is one of the main creators of the DjVu image compression technology, alongside Léon Bottou and Patrick Haffner. In 2003, LeCun joined NYU, where he worked on energy-based models, computer vision, and DARPA autonomous navigation projects.\nIn 2013, LeCun joined Facebook Artificial Intelligence Research. In 2018, LeCun, Yoshua Bengio, and Geoffrey Hinton received the Turing Award from the Association for Computing Machinery for their work on deep learning. LeCun, Bengio, and Hinton are sometimes referred to as the \"Godfathers of AI\" and \"Godfathers of Deep Learning\".",
+      "url": "https://en.wikipedia.org/wiki/Yann_LeCun",
+      "fetched": "2026-12-16"
+    },
     "Yochai Benkler": {
       "status": "ok",
       "title": "Yochai Benkler",
@@ -11156,6 +11682,16 @@
       "description": "Japanese physicist (born 1940)",
       "extract": "Yoshiki Kuramoto (蔵本 由紀, Kuramoto Yoshiki) (born 1940) is a Japanese physicist in the Nonlinear Dynamics group at Kyoto University who formulated the Kuramoto model and is also known for the Kuramoto–Sivashinsky equation. He is also the discoverer of so-called chimera states in networks of coupled oscillators.\nKuramoto specializes in nonlinear dynamics (also known as nonlinear science) and non-equilibrium statistical mechanics. Notably, he has worked on the network dynamics created by limit cycle oscillators. Among his accomplishments is the derivation of the Kuramoto–Sivashinsky equation, which describes the phase instability of oscillating fields. This is regarded as the first example of spatiotemporal chaos. Another achievement is his proposal of a solvable model for oscillator populations, now known as the Kuramoto model. Other achievements include deriving the complex Ginzburg–Landau equation in reaction-diffusion systems and studying the entrainment phenomenon in coupled oscillator systems.",
       "url": "https://en.wikipedia.org/wiki/Yoshiki_Kuramoto",
+      "fetched": "2026-12-16"
+    },
+    "Yoshua Bengio": {
+      "status": "ok",
+      "title": "Yoshua Bengio",
+      "pageId": 47749536,
+      "revisionId": 1391416568,
+      "description": "Canadian computer scientist (born 1964)",
+      "extract": "Yoshua Bengio OC OQ OBE FRS FRSC (born March 5, 1964) is a Canadian computer scientist, and a pioneer of artificial neural networks and deep learning. Bengio is the most-cited computer scientist globally (by total citations and h-index), and the most-cited living scientist across all fields (by total citations). In November 2025, Bengio became the first AI researcher with more than a million Google Scholar citations.\nBengio received the 2018 ACM A.M. Turing Award with Geoffrey Hinton and Yann LeCun for foundational work on deep learning. Bengio, Hinton, and LeCun are referred to as the \"Godfathers of AI\". In 2024, Time magazine included Bengio in its yearly list of the world's 100 most influential people. He is a professor at the Université de Montréal and co-president of LawZero. He founded Mila, the Quebec Artificial Intelligence Institute, and was its scientific director until 2025.\nBengio has warned about the possibility of human disempowerment or extinction from AI and called for a slowdown of frontier AI development. He has expressed concern that advanced AI systems are beginning to display traits such as deception, reward hacking, and situational awareness and that these are indications of goal misalignment and dangerous behaviors. Bengio also believes that granting legal rights to AI systems would be a \"huge mistake\", arguing that being able to shut them down is essential for safety.",
+      "url": "https://en.wikipedia.org/wiki/Yoshua_Bengio",
       "fetched": "2026-12-16"
     },
     "Yves Pomeau": {

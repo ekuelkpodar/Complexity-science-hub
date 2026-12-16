@@ -687,6 +687,33 @@
         "row": 194
       }
     },
+    "concept-backpropagation": {
+      "conceptId": "concept-backpropagation",
+      "summary": "Backpropagation is a gradient-computation method commonly used to train neural networks. It applies the chain rule efficiently, computing the gradient of the loss with respect to the network's weights for an input–output example by propagating derivatives backwards, layer by layer, from the output to the input, which avoids redundant calculations. Strictly, the term refers only to computing the gradient, not to how the gradient is then used.",
+      "wikipedia": {
+        "title": "Backpropagation",
+        "url": "https://en.wikipedia.org/wiki/Backpropagation",
+        "description": "Optimization algorithm for artificial neural networks",
+        "extract": "In machine learning, backpropagation is a gradient computation method commonly used for training a neural network in computing parameter updates.\nIt is an efficient application of the chain rule to neural networks. Backpropagation efficiently computes the gradient of the loss with respect to the network weights for a single input–output example. It does this by propagating derivatives backward, one layer at a time, from the output layer to the input layer, thereby avoiding redundant chain-rule calculations.\nStrictly speaking, the term backpropagation refers only to an algorithm for efficiently computing the gradient, not how the gradient is used, but the term is often used loosely to refer to the entire learning algorithm. This includes changing model parameters in the negative direction of the gradient, such as by stochastic gradient descent, or as an intermediate step in a more complicated optimizer, such as Adaptive Moment Estimation.\nBackpropagation had multiple discoveries and partial discoveries, with a tangled history and terminology (see § History). Some other names for the technique include \"reverse mode of automatic differentiation\" or \"reverse accumulation\".",
+        "revisionId": 1386722640,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Seppo Linnainmaa",
+        "Paul Werbos",
+        "David Rumelhart",
+        "Geoffrey Hinton",
+        "Ronald Williams"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 426
+      }
+    },
     "concept-barabasi-albert-model": {
       "conceptId": "concept-barabasi-albert-model",
       "summary": "The Barabási–Albert model is an algorithm that generates random scale-free networks through preferential attachment: new nodes tend to link to nodes that already have many links. It aims to explain the hubs — nodes with unusually high degree — found in approximately scale-free systems such as the Internet, the World Wide Web, citation networks and some social networks. It is named after Albert-László Barabási and Réka Albert.",
@@ -977,6 +1004,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 190
+      }
+    },
+    "concept-boltzmann-machines": {
+      "conceptId": "concept-boltzmann-machines",
+      "summary": "A Boltzmann machine is a simple kind of artificial neural network: a set of vertices, like neurons, connected by edges, like synapses, each vertex having a bias and each edge a weight. A vertex is either on or off, and is either clamped from outside or left free, in which case it chooses its state at random, with a probability of being on that depends on its bias plus the weights of its edges to other vertices that are on.",
+      "wikipedia": {
+        "title": "Boltzmann machine",
+        "url": "https://en.wikipedia.org/wiki/Boltzmann_machine",
+        "description": "Type of stochastic recurrent neural network",
+        "extract": "A Boltzmann machine is a simple kind of artificial neural network. It consists of a set of vertices, analogous to the neurons of a brain, which are connected to each other by edges, analogous to the connections between neurons. Each vertex has a \"bias\" associated with it, and each edge has a \"weight\" associated with it. A vertex is either \"on\" or \"off\". Its state is either \"clamped\", meaning fixed from outside, or left free, in which case the vertex chooses its own state at random, with a probability of being on that depends on its bias plus the weights of its edges to the other vertices that are currently on. A positive weight means two vertices tend to be on together, a negative weight means they tend to disagree, and a bias sets how readily a vertex turns on by itself. The machine can be used in two modes. In \"learning\" mode, it takes a dataset of on/off patterns (binary vectors) and gradually adjusts its weights and biases until the patterns it produces when left to run freely occur about as often as they do in the data. In \"query\" mode, some vertices are clamped to known values and the rest are left free; how often each free vertex turns on tells you how likely it is, given what is known. For example, a machine trained on weather records, with \"cloudy\" clamped on, will be able to report how likely rain is.\nA Boltzmann machine (also called Sherrington–Kirkpatrick model with external field or stochastic Ising model), named after Ludwig Boltzmann, is a spin-glass model with an external field, i.e., a Sherrington–Kirkpatrick model, that is a stochastic Ising model. It is a statistical physics technique applied in the context of cognitive science. It is also classified as a Markov random field.\nBoltzmann machines are theoretically intriguing because of the locality and Hebbian nature of their training algorithm (being trained by Hebb's rule), and because of their parallelism and the resemblance of their dynamics to simple physical processes. Boltzmann machines with unconstrained connectivity have not been proven useful for practical problems in machine learning or inference, but if the connectivity is properly constrained, the learning can be made efficient enough to be useful for practical problems.\nThey are named after the Boltzmann distribution in statistical mechanics, which is used in their sampling function. They were heavily popularized and promoted by Geoffrey Hinton, Terry Sejnowski and Yann LeCun in cognitive sciences communities, particularly in machine learning, as part of \"energy-based models\" (EBM), because Hamiltonians of spin glasses as energy are used as a starting point to define the learning task.",
+        "revisionId": 1390771687,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Geoffrey Hinton",
+        "Terrence Sejnowski"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 430
       }
     },
     "concept-braesss-paradox": {
@@ -2634,6 +2685,32 @@
         "row": 401
       }
     },
+    "concept-deep-learning": {
+      "conceptId": "concept-deep-learning",
+      "summary": "Deep learning is the part of machine learning that uses multilayered neural networks for tasks such as classification, regression and representation learning. Inspired by biological neuroscience, it stacks artificial neurons into layers and trains them on data; \"deep\" refers to the use of many layers, from three to thousands. Its methods can be supervised, semi-supervised or unsupervised, and common architectures include fully connected, deep belief, recurrent and convolutional networks.",
+      "wikipedia": {
+        "title": "Deep learning",
+        "url": "https://en.wikipedia.org/wiki/Deep_learning",
+        "description": "Branch of machine learning",
+        "extract": "In machine learning, deep learning (DL) focuses on utilizing multilayered neural networks to perform tasks such as classification, regression, and representation learning. The field takes inspiration from biological neuroscience and revolves around stacking artificial neurons into layers and \"training\" them to process data. The adjective \"deep\" refers to the use of multiple layers (ranging from three to several hundred or thousands) in the network. Methods used can be supervised, semi-supervised or unsupervised.\nSome common deep learning network architectures include fully connected networks, deep belief networks, recurrent neural networks, convolutional neural networks, generative adversarial networks, transformers, and neural radiance fields. These architectures have been applied to fields including computer vision, speech recognition, natural language processing, machine translation, bioinformatics, drug design, medical image analysis, climate science, material inspection and board game programs, where they have produced results comparable to and in some cases surpassing human expert performance.\nEarly forms of neural networks were inspired by information processing and distributed communication nodes in biological systems, particularly the human brain. However, current neural networks do not intend to model the brain function of organisms, and are generally seen as low-quality models for that purpose.",
+        "revisionId": 1391909023,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "Geoffrey Hinton",
+        "Yann LeCun",
+        "Yoshua Bengio",
+        "Jürgen Schmidhuber"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 428
+      }
+    },
     "concept-degeneracy": {
       "conceptId": "concept-degeneracy",
       "summary": "In biological systems, degeneracy is the ability of structurally different components or pathways to perform similar functions under some conditions while performing distinct functions under others. It is a relational property: a degenerate pair of components looks functionally redundant in some conditions and functionally distinct in others.",
@@ -2755,6 +2832,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 210
+      }
+    },
+    "concept-diffusion-models": {
+      "conceptId": "concept-diffusion-models",
+      "summary": "Diffusion models, or score-based generative models, are a class of latent-variable generative models with two main components: a forward diffusion process and a reverse sampling process. They learn a diffusion process for a dataset so that it can generate new elements distributed like the original data, modelling data as produced by a random walk with drift through the space of all possible data.",
+      "wikipedia": {
+        "title": "Diffusion model",
+        "url": "https://en.wikipedia.org/wiki/Diffusion_model",
+        "description": "Technique for the generative modeling of a continuous probability distribution",
+        "extract": "In machine learning, diffusion models, also known as diffusion-based generative models or score-based generative models, are a class of latent variable generative models. A diffusion model consists of two major components: the forward diffusion process, and the reverse sampling process. The goal of diffusion models is to learn a diffusion process for a given dataset, such that the process can generate new elements that are distributed similarly as the original dataset. A diffusion model models data as generated by a diffusion process, whereby a new datum performs a random walk with drift through the space of all possible data. A trained diffusion model can be sampled in many ways, with different efficiency and quality.\nThere are various equivalent formalisms, including Markov chains, denoising diffusion probabilistic models, noise conditioned score networks, and stochastic differential equations. They are typically trained using variational inference. The model responsible for denoising is typically called its \"backbone\". The backbone may be of any kind, but they are typically U-nets or transformers.\nAs of 2024, diffusion models are mainly used for computer vision tasks, including image denoising, inpainting, super-resolution, image generation, and video generation. These typically involve training a neural network to sequentially denoise images corrupted by Gaussian noise. The model is trained to reverse the process of adding noise to an image. After training to convergence, it can be used for image generation by starting with an image composed of random noise, and applying the network iteratively to denoise the image.\nDiffusion-based image generators have seen widespread commercial interest, such as Stable Diffusion and DALL-E. These models typically combine diffusion models with other models, such as text-encoders and cross-attention modules to allow text-conditioned generation.\nOther than computer vision, diffusion models have also found applications in natural language processing such as text generation and summarization, sound generation, and reinforcement learning.",
+        "revisionId": 1386894071,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Pieter Abbeel"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 443
       }
     },
     "concept-diffusion-of-innovations": {
@@ -2968,6 +3068,27 @@
         "row": 153
       }
     },
+    "concept-double-descent": {
+      "conceptId": "concept-double-descent",
+      "summary": "Double descent is the phenomenon in statistics and machine learning in which a model's test error first decreases as the number of parameters grows, then peaks, then decreases again — surprising, because it contradicts classical assumptions about overfitting. The peak usually occurs near the interpolation threshold, where the number of parameters roughly equals the number of training data points and the model is just large enough to fit them.",
+      "wikipedia": {
+        "title": "Double descent",
+        "url": "https://en.wikipedia.org/wiki/Double_descent",
+        "description": "Concept in machine learning",
+        "extract": "Double descent in statistics and machine learning is the phenomenon where a model's error rate on the test set initially decreases with the number of parameters, then peaks, then decreases again. This phenomenon has been considered surprising, as it contradicts assumptions about overfitting in classical machine learning.\nThe increase usually occurs near the interpolation threshold, where the number of parameters is the same as the number of training data points (the model is just large enough to fit the training data). Or, more precisely, it is the maximum number of samples on which the model/training procedure achieves approximately on average 0 training error.",
+        "revisionId": 1371816298,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 433
+      }
+    },
     "concept-downward-causation": {
       "conceptId": "concept-downward-causation",
       "summary": "Downward causation is a causal relationship running from higher levels of a system to its lower-level parts — for example, mental events causing physical events. The term was coined in 1974 by Donald T. Campbell. In complex systems it describes how an emergent phenomenon, once formed by interacting components, can in turn influence the behaviour of those components and draw in others, as in clustering, condensation or crystallisation.",
@@ -3062,6 +3183,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 278
+      }
+    },
+    "concept-echo-state-networks": {
+      "conceptId": "concept-echo-state-networks",
+      "summary": "An echo state network is a type of reservoir computer that uses a recurrent neural network with a sparsely connected hidden layer, typically about 1% connectivity, whose connections and weights are fixed and randomly assigned. Only the weights to the output neurons are learned, so the network can produce or reproduce specific temporal patterns; although its behaviour is nonlinear, the error function is quadratic in the trained parameters and so easy to minimise.",
+      "wikipedia": {
+        "title": "Echo state network",
+        "url": "https://en.wikipedia.org/wiki/Echo_state_network",
+        "description": "Type of reservoir computer that uses a recurrent neural network",
+        "extract": "An echo state network (ESN) is a type of reservoir computer that uses a recurrent neural network with a sparsely connected hidden layer (with typically 1% connectivity). The connectivity and weights of hidden neurons are fixed and randomly assigned. The weights of output neurons can be learned so that the network can produce or reproduce specific temporal patterns. The main interest of this network is that although its behavior is non-linear, the only weights that are modified during training are for the synapses that connect the hidden neurons to output neurons. Thus, the error function is quadratic with respect to the parameter vector and can be differentiated easily to a linear system.\nAlternatively, one may consider a nonparametric Bayesian formulation of the output layer, under which: (i) a prior distribution is imposed over the output weights; and (ii) the output weights are marginalized out in the context of prediction generation, given the training data. This idea has been demonstrated in by using Gaussian priors, whereby a Gaussian process model with ESN-driven kernel function is obtained. Such a solution was shown to outperform ESNs with trainable (finite) sets of weights in several benchmarks.\nSome publicly available efficient implementations of ESNs are aureservoir (a C++ library for various kinds with python/numpy bindings), MATLAB, ReservoirComputing.jl (a Julia-based implementation of various types) and pyESN (for simple ESNs in Python).",
+        "revisionId": 1388258446,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 438
       }
     },
     "concept-ecological-footprint": {
@@ -3399,6 +3541,32 @@
         "row": 9
       }
     },
+    "concept-emergent-behaviors": {
+      "conceptId": "concept-emergent-behaviors",
+      "summary": "Emergence occurs when a complex entity has properties or behaviours that its components do not have on their own, and that appear only when they interact in a wider whole. It plays a central role in theories of integrative levels and of complex systems — life, for example, is arguably an emergent property of chemistry and physics.",
+      "wikipedia": {
+        "title": "Emergence",
+        "url": "https://en.wikipedia.org/wiki/Emergence",
+        "description": "Unpredictable phenomenon in complex systems",
+        "extract": "In philosophy, systems theory, science, and art, emergence occurs when a complex entity has properties or behaviors that its components do not have on their own, and emerge only when they interact in a wider whole.\nEmergence plays a central role in theories of integrative levels and of complex systems. For instance, the phenomenon of life as studied in biology is arguably an emergent property of chemistry and physics.",
+        "revisionId": 1391741742,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Emergent_Behaviors",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+      },
+      "diagram": "emergence",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 422
+      }
+    },
     "concept-emergy": {
       "conceptId": "concept-emergy",
       "summary": "Emergy is the amount of energy consumed in the direct and indirect transformations that make a product or service, expressed in units of a single type of energy, the emjoule. It measures differences in quality between forms of energy and resources — sunlight, water, fossil fuels, minerals — each of which is generated by natural transformation processes and has a different ability to support work.",
@@ -3649,6 +3817,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 180
+      }
+    },
+    "concept-evolutionary-ai": {
+      "conceptId": "concept-evolutionary-ai",
+      "summary": "Evolutionary computation is a family of global-optimisation algorithms inspired by biological evolution, and the subfield of computational intelligence and soft computing that studies them — population-based, trial-and-error problem solvers of a metaheuristic or stochastic character. An initial set of candidate solutions is generated and updated iteratively: each generation stochastically removes less desired solutions, introduces random changes and, in some methods, mixes parental information.",
+      "wikipedia": {
+        "title": "Evolutionary computation",
+        "url": "https://en.wikipedia.org/wiki/Evolutionary_computation",
+        "description": "Trial and error problem solvers with a metaheuristic or stochastic optimization character",
+        "extract": "Evolutionary computation (EC) from computer science is a family of algorithms for global optimization inspired by biological evolution, and a subfield of computational intelligence and soft computing studying these algorithms. In technical terms, they are a family of population-based trial and error problem solvers with a metaheuristic or stochastic optimization character.\nIn evolutionary computation, an initial set of candidate solutions is generated and iteratively updated. Each new generation is produced by stochastically removing less desired solutions, and introducing random changes as well as, depending on the method, mixing parental information. In biological terminology, a population of solutions is subjected to natural selection (or artificial selection), mutation and possibly recombination. These biological functions serve as role models for the genetic operators - mutation, crossover, and selection - used in the EC procedures. As a result, the population will gradually evolve to increase in fitness, in this case the chosen fitness function of the algorithm.\nEvolutionary computation techniques can produce highly optimized solutions in a wide range of problem settings, making them popular in computer science. Many variants and extensions exist, suited to more specific families of problems and data structures. Evolutionary computation is also sometimes used in evolutionary biology as an in silico experimental procedure to study common aspects of general evolutionary processes.",
+        "revisionId": 1386283677,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Evolutionary_AI",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Evolutionary_computation"
+      },
+      "diagram": "fitness-landscape",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 420
       }
     },
     "concept-evolutionary-computation": {
@@ -4033,6 +4227,27 @@
         "row": 218
       }
     },
+    "concept-forecasting": {
+      "conceptId": "concept-forecasting",
+      "summary": "Forecasting is making predictions from past and present data, which can later be compared with actual outcomes — a company estimating next year's revenue and checking it against results, for example. Prediction is a similar but more general term. Forecasting may mean formal statistical methods using time-series, cross-sectional or longitudinal data, or less formal judgemental methods, and usage varies between fields.",
+      "wikipedia": {
+        "title": "Forecasting",
+        "url": "https://en.wikipedia.org/wiki/Forecasting",
+        "description": "Making predictions with available data",
+        "extract": "Forecasting is the process of making predictions based on past and present data. These forecasts can later be compared with actual outcomes. For example, a company might estimate their revenue in the next year, then compare it against the actual results creating a variance actual analysis. Prediction is a similar but more general term. Forecasting might refer to specific formal statistical methods employing time series, cross-sectional or longitudinal data, or alternatively to less formal judgmental methods or the process of prediction and assessment of its accuracy. Usage can vary between areas of application: for example, in hydrology the terms \"forecast\" and \"forecasting\" are sometimes reserved for estimates of values at certain specific future times, while the term \"prediction\" is used for more general estimates, such as the number of times floods will occur over a long period.\nRisk and uncertainty are central to forecasting and prediction; it is generally considered a good practice to indicate the degree of uncertainty attaching to forecasts. In any case, the data must be up to date in order for the forecast to be as accurate as possible. In some cases the data used to predict the variable of interest is itself forecast. A forecast is not to be confused with a Budget; budgets are more specific, fixed-term financial plans used for resource allocation and control, while forecasts provide estimates of future financial performance, allowing for flexibility and adaptability to changing circumstances. Both tools are valuable in financial planning and decision-making, but they serve different functions.",
+        "revisionId": 1389793777,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 425
+      }
+    },
     "concept-fractal-dynamics": {
       "conceptId": "concept-fractal-dynamics",
       "summary": "A fractal is a geometric shape with detailed structure at arbitrarily small scales, usually with a fractal dimension larger than its topological dimension. Many fractals look similar at different magnifications — self-similarity — as in successive zooms of the Mandelbrot set. Fractals scale differently from ordinary shapes, and fractal geometry is linked to measure theory through the Hausdorff dimension.",
@@ -4136,6 +4351,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 29
+      }
+    },
+    "concept-generative-adversarial-networks": {
+      "conceptId": "concept-generative-adversarial-networks",
+      "summary": "A generative adversarial network is a class of machine-learning frameworks and a prominent approach to generative AI, first developed by Ian Goodfellow and colleagues at the Université de Montréal in 2014. Two neural networks compete in a zero-sum game, and from a training set the system learns to generate new data with the same statistics — for example, new photographs that look at least superficially authentic.",
+      "wikipedia": {
+        "title": "Generative adversarial network",
+        "url": "https://en.wikipedia.org/wiki/Generative_adversarial_network",
+        "description": "Machine learning framework",
+        "extract": "A generative adversarial network (GAN) is a class of machine learning frameworks and a prominent framework for approaching generative AI. The concept was initially developed by Ian Goodfellow and his colleagues at Université de Montréal in June 2014. In a GAN, two neural networks compete with each other in the form of a zero-sum game, where one agent's gain is another agent's loss.\nGiven a training set, this technique learns to generate new data with the same statistics as the training set. For example, a GAN trained on photographs can generate new photographs that look at least superficially authentic to human observers, having many realistic characteristics. Though originally proposed as a form of generative model for unsupervised learning, GANs have also proved useful for semi-supervised learning, fully supervised learning, and reinforcement learning.\nThe core idea of a GAN is based on the \"indirect\" training through the discriminator, another neural network that can tell how \"realistic\" the input seems, which itself is also being updated dynamically. This means that the generator is not trained to minimize the distance to a specific image, but rather to fool the discriminator. This enables the model to learn in an unsupervised manner.\nGANs are similar to mimicry in evolutionary biology, with an evolutionary arms race between both networks.",
+        "revisionId": 1391268009,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ian Goodfellow"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 441
       }
     },
     "concept-genetic-algorithms": {
@@ -4343,6 +4581,30 @@
         "row": 162
       }
     },
+    "concept-graph-neural-networks": {
+      "conceptId": "concept-graph-neural-networks",
+      "summary": "Graph neural networks are artificial neural networks designed for tasks whose inputs are graphs. Because a graph's nodes have no canonical order, their architectures are usually permutation-equivariant — reordering the input nodes reorders their representations in the same way — and graph-level predictions use a readout that is unchanged by node order. A prominent application is molecular drug design, with molecules represented as graphs of atoms and bonds.",
+      "wikipedia": {
+        "title": "Graph neural network",
+        "url": "https://en.wikipedia.org/wiki/Graph_neural_network",
+        "description": "Class of artificial neural networks",
+        "extract": "Graph neural networks (GNNs) are artificial neural networks designed for tasks whose inputs are graphs.\nBecause graphs usually do not have a canonical ordering of their nodes, GNN architectures are commonly designed to be permutation equivariant: reordering the nodes in the input reorders the corresponding node representations in the same way. For graph-level prediction tasks, GNNs typically use a permutation-invariant readout function, whose output is unchanged by the ordering of the nodes.\nA prominent example is molecular drug design. Molecules can be represented as graphs, with nodes for atoms and edges for atomic bonds, often including known chemical properties as features. Inputs may thus differ in size, due to varying number of atoms and bonds. A graph-level task may be to predict the efficacy of a given molecule for a specific medical application, such as eliminating E. coli bacteria.\nThe key design element of GNNs is the use of pairwise message passing, such that graph nodes iteratively update their representations by exchanging information with their neighbors. Several GNN architectures have been proposed, which implement different flavors of message passing, started by recursive or convolutional constructive approaches. A 2022 position paper argued that many architectures described as going \"beyond\" message passing can instead be interpreted as message passing over suitably modified graphs, and proposed the term \"augmented message passing\" for such approaches. [equation omitted — see the article]\nIn the more general subject of \"geometric deep learning\", certain existing neural network architectures can be interpreted as GNNs operating on suitably defined graphs. A convolutional neural network layer, in the context of computer vision, can be considered a GNN applied to graphs whose nodes are pixels, and only adjacent pixels are connected by edges in the graph. A transformer layer, in natural language processing, can be considered a GNN applied to complete graphs whose nodes are words or tokens in a passage of natural language text.\nRelevant application domains for GNNs include natural language processing, social networks, citation networks, molecular biology, chemistry, physics and NP-hard combinatorial optimization problems.\nOpen source libraries implementing GNNs include PyTorch Geometric (PyG), TensorFlow GNN (TensorFlow), Deep Graph Library (framework agnostic), jraph (Google JAX), and GraphNeuralNetworks.jl/GeometricFlux.jl (Julia, Flux).",
+        "revisionId": 1391655996,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Marco Gori",
+        "Max Welling"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 419
+      }
+    },
     "concept-graph-theory-foundations": {
       "conceptId": "concept-graph-theory-foundations",
       "summary": "Graph theory is the study of graphs: mathematical structures that model pairwise relations between objects, made of vertices (nodes) connected by edges (links). Edges may be undirected, linking two vertices symmetrically, or directed, linking them asymmetrically. Graphs are one of the principal objects of study in discrete mathematics and the formal basis of network science.",
@@ -4392,6 +4654,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 307
+      }
+    },
+    "concept-grokking": {
+      "conceptId": "concept-grokking",
+      "summary": "Grokking, or delayed generalisation, is a phenomenon observed in some machine-learning settings in which a model abruptly moves from overfitting — performing well only on training data — to generalising, after many training iterations with little or no improvement on held-out data. This contrasts with the usual pattern, in which generalisation improves gradually along with training performance.",
+      "wikipedia": {
+        "title": "Grokking (machine learning)",
+        "url": "https://en.wikipedia.org/wiki/Grokking_(machine_learning)",
+        "description": "Phase transition in machine learning",
+        "extract": "In machine learning, grokking, or delayed generalization, is a phenomenon observed in some settings where a model abruptly transitions from overfitting (performing well only on training data) to generalizing (performing well on both training and test data), after many training iterations with little or no improvement on the held-out data. This contrasts with what is typically observed in machine learning, where generalization occurs gradually alongside improved performance on training data.",
+        "revisionId": 1378643739,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 434
       }
     },
     "concept-group-dynamics": {
@@ -5607,6 +5890,27 @@
         "row": 262
       }
     },
+    "concept-large-language-models": {
+      "conceptId": "concept-large-language-models",
+      "summary": "A large language model is a machine-learning model, typically a neural network, trained on a vast amount of text for natural language processing tasks, especially language generation; such models can generate, summarise, translate and analyse text. They underlie many modern chatbots, some are open-weight and publicly downloadable, and they are typically based on the transformer architecture, generative pre-trained transformers being pre-trained to predict the next word.",
+      "wikipedia": {
+        "title": "Large language model",
+        "url": "https://en.wikipedia.org/wiki/Large_language_model",
+        "description": "Type of machine learning model",
+        "extract": "A large language model (LLM) is a machine learning model (typically a neural network) trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can typically generate, summarize, translate, and analyze text in many contexts. They are the basis for many modern chatbots such as ChatGPT, Claude and Gemini. Some LLMs like Qwen and DeepSeek are open-weight, meaning that they are publicly available for download.\nLLMs are typically based on the transformer neural network architecture. Generative pre-trained transformers (GPTs) are a type of LLM that is pre-trained to predict the next word. GPTs are then often fine-tuned to follow instructions and to behave as assistants.\nBiased or inaccurate training data can make an LLM's output less reliable. A software harness can provide LLMs with memory and access to tools such as web search. Benchmark evaluations for LLMs attempt to measure model reasoning, factual accuracy, alignment, and safety.",
+        "revisionId": 1391701782,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 432
+      }
+    },
     "concept-large-scale-simulation": {
       "conceptId": "concept-large-scale-simulation",
       "summary": "Large-scale simulations are computer simulations that run for hours or days on networked groups of computers. Computer simulation in general runs a mathematical model to represent the behaviour of a real-world system, and is used to estimate the performance of systems too complex for analytical solutions; programs range from small ones that run almost instantly to such large-scale runs.",
@@ -5995,6 +6299,27 @@
         "row": 83
       }
     },
+    "concept-lottery-ticket-hypothesis": {
+      "conceptId": "concept-lottery-ticket-hypothesis",
+      "summary": "The lottery ticket hypothesis in machine learning holds that artificial neural networks with random weights can contain a subnetwork which, entirely by chance, can be tuned to perform about as well as the whole network.",
+      "wikipedia": {
+        "title": "Lottery ticket hypothesis",
+        "url": "https://en.wikipedia.org/wiki/Lottery_ticket_hypothesis",
+        "description": null,
+        "extract": "In machine learning, the lottery ticket hypothesis is that artificial neural networks with random weights can contain a subnetwork which (entirely by chance) can be tuned to a similar performance as tuning the whole network.",
+        "revisionId": 1391924563,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 435
+      }
+    },
     "concept-louvain-method": {
       "conceptId": "concept-louvain-method",
       "summary": "The Louvain method is a greedy optimisation method for community detection that extracts non-overlapping communities from large networks. It was created by Blondel and colleagues at the University of Louvain, after which it is named.",
@@ -6093,6 +6418,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 158
+      }
+    },
+    "concept-mechanistic-interpretability": {
+      "conceptId": "concept-mechanistic-interpretability",
+      "summary": "Mechanistic interpretability is a subfield of explainable artificial intelligence that aims to understand the internal workings of neural networks by analysing their concrete structures, algorithms and circuits, much as one would reverse-engineer conventional software.",
+      "wikipedia": {
+        "title": "Mechanistic interpretability",
+        "url": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
+        "description": "Reverse-engineering neural networks",
+        "extract": "Mechanistic interpretability (sometimes abbreviated as mech interp, mechinterp, or MI) is a subfield of research within explainable artificial intelligence that aims to understand the internal workings of neural networks by analyzing their concrete structures, algorithms and circuits. This approach seeks to analyze neural networks in a manner similar to the reverse engineering of conventional software.",
+        "revisionId": 1385309706,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 439
       }
     },
     "concept-meme-dynamics": {
@@ -6378,6 +6724,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 404
+      }
+    },
+    "concept-multi-agent-reinforcement-learning": {
+      "conceptId": "concept-multi-agent-reinforcement-learning",
+      "summary": "Multi-agent reinforcement learning is the sub-field of reinforcement learning that studies multiple learning agents sharing an environment. Each agent is driven by its own rewards and acts in its own interest, and where those interests conflict with other agents' complex group dynamics result. The field is closely related to game theory, especially repeated games, and to multi-agent systems.",
+      "wikipedia": {
+        "title": "Multi-agent reinforcement learning",
+        "url": "https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning",
+        "description": "Sub-field of reinforcement learning",
+        "extract": "Multi-agent reinforcement learning (MARL) is a sub-field of reinforcement learning. It focuses on studying the behavior of multiple learning agents that coexist in a shared environment. Each agent is motivated by its own rewards, and does actions to advance its own interests; in some environments these interests are opposed to the interests of other agents, resulting in complex group dynamics.\nMulti-agent reinforcement learning is closely related to game theory and especially repeated games, as well as multi-agent systems. Its study combines the pursuit of finding ideal algorithms that maximize rewards with a more sociological set of concepts. While research in single-agent reinforcement learning is concerned with finding the algorithm that gets the biggest number of points for one agent, research in multi-agent reinforcement learning evaluates and quantifies social metrics, such as cooperation, reciprocity, equity, social influence, language and discrimination.",
+        "revisionId": 1377468535,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "adaptive-agents",
+      "people": [
+        "Michael Littman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 442
       }
     },
     "concept-multi-agent-systems": {
@@ -6780,6 +7149,27 @@
         "row": 238
       }
     },
+    "concept-neural-tangent-kernel": {
+      "conceptId": "concept-neural-tangent-kernel",
+      "summary": "The neural tangent kernel is a kernel that describes how deep artificial neural networks evolve during training by gradient descent, allowing them to be studied with the theoretical tools of kernel methods. A kernel is a positive-semidefinite symmetric function of two inputs expressing their similarity; the neural tangent kernel is derived from a particular network and generally changes as its parameters change, but becomes constant in the limit of large layer width.",
+      "wikipedia": {
+        "title": "Neural tangent kernel",
+        "url": "https://en.wikipedia.org/wiki/Neural_tangent_kernel",
+        "description": "Type of kernel induced by artificial neural networks",
+        "extract": "In the study of artificial neural networks (ANNs), the neural tangent kernel (NTK) is a kernel that describes the evolution of deep artificial neural networks during their training by gradient descent. It allows ANNs to be studied using theoretical tools from kernel methods.\nIn general, a kernel is a positive-semidefinite symmetric function of two inputs which represents some notion of similarity between the two inputs. The NTK is a specific kernel derived from a given neural network; in general, when the neural network parameters change during training, the NTK evolves as well. However, in the limit of large layer width the NTK becomes constant, revealing a duality between training the wide neural network and kernel methods: gradient descent in the infinite-width limit is fully equivalent to kernel gradient descent with the NTK. As a result, using gradient descent to minimize least-square loss for neural networks yields the same mean estimator as ridgeless kernel regression with the NTK. This duality enables simple closed form equations describing the training dynamics, generalization, and predictions of wide neural networks.\nThe NTK was introduced in 2018 by Arthur Jacot, Franck Gabriel and Clément Hongler, who used it to study the convergence and generalization properties of fully connected neural networks. Later works extended the NTK results to other neural network architectures. In fact, the phenomenon behind NTK is not specific to neural networks and can be observed in generic nonlinear models, usually by a suitable scaling.",
+        "revisionId": 1368847382,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 436
+      }
+    },
     "concept-neuroevolution": {
       "conceptId": "concept-neuroevolution",
       "summary": "Neuroevolution uses evolutionary algorithms to generate artificial neural networks — their structure, parameters and rules. It is applied mostly in artificial life, general game playing and evolutionary robotics. Its main advantage is that it needs only a measure of a network's performance on a task, such as whether a game was won, rather than the labelled input–output examples that supervised learning requires.",
@@ -7153,6 +7543,29 @@
         "row": 16
       }
     },
+    "concept-perceptron": {
+      "conceptId": "concept-perceptron",
+      "summary": "The perceptron is an algorithm for supervised learning of binary classifiers — functions that decide whether an input, represented as a vector of numbers, belongs to a particular class. It is a linear classifier, making its predictions with a linear function that combines a set of weights with the feature vector.",
+      "wikipedia": {
+        "title": "Perceptron",
+        "url": "https://en.wikipedia.org/wiki/Perceptron",
+        "description": "Algorithm for supervised learning of binary classifiers",
+        "extract": "In machine learning, the perceptron is an algorithm for supervised learning of binary classifiers. A binary classifier is a function that can decide whether or not an input, represented by a vector of numbers, belongs to some specific class. It is a type of linear classifier, i.e. a classification algorithm that makes its predictions based on a linear predictor function combining a set of weights with the feature vector.",
+        "revisionId": 1387461587,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Frank Rosenblatt"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 427
+      }
+    },
     "concept-period-doubling-bifurcation": {
       "conceptId": "concept-period-doubling-bifurcation",
       "summary": "A period-doubling bifurcation occurs when a slight change in a system's parameters makes a new periodic trajectory emerge with twice the period of the original, so values take twice as long to repeat. An infinite sequence of such bifurcations, a period-doubling cascade, is one route by which dynamical systems become chaotic, and in hydrodynamics one route to turbulence.",
@@ -7223,6 +7636,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 59
+      }
+    },
+    "concept-physics-informed-neural-networks": {
+      "conceptId": "concept-physics-informed-neural-networks",
+      "summary": "Physics-informed neural networks, also called theory-trained neural networks, are universal function approximators that embed knowledge of the physical laws governing a dataset — laws that can be described by partial differential equations — into the learning process. Where data are scarce, as in some biological and engineering problems, this prior physical knowledge acts as a regularisation agent that limits the space of admissible solutions.",
+      "wikipedia": {
+        "title": "Physics-informed neural networks",
+        "url": "https://en.wikipedia.org/wiki/Physics-informed_neural_networks",
+        "description": "Technique to solve partial differential equations",
+        "extract": "In machine learning, physics-informed neural networks (PINNs), also referred to as theory-trained neural networks (TTNs), are a type of universal function approximator that can embed the knowledge of any physical laws that govern a given data-set in the learning process, and can be described by partial differential equations (PDEs). Low data availability for some biological and engineering problems limit the robustness of conventional machine learning models used for these applications. The prior knowledge of general physical laws acts in the training of neural networks (NNs) as a regularization agent that limits the space of admissible solutions, increasing the generalizability of the function approximation. This way, embedding this prior information into a neural network results in enhancing the information content of the available data, facilitating the learning algorithm to capture the right solution and to generalize well even with a low amount of training examples. Because they process continuous spatial and time coordinates and output continuous PDE solutions, they can be categorized as neural fields.",
+        "revisionId": 1389821813,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 440
       }
     },
     "concept-poincare-map": {
@@ -7876,6 +8310,30 @@
         "row": 379
       }
     },
+    "concept-reinforcement-learning": {
+      "conceptId": "concept-reinforcement-learning",
+      "summary": "Reinforcement learning, also known as approximate dynamic programming, studies how an intelligent agent should act in a dynamic environment to maximise a reward signal. It is one of the three basic machine-learning paradigms, alongside supervised and unsupervised learning; instead of finding patterns in labelled or unlabelled data, it trains an agent through its interactions with the environment.",
+      "wikipedia": {
+        "title": "Reinforcement learning",
+        "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+        "description": "Field of machine learning",
+        "extract": "In machine learning and optimal control, reinforcement learning (RL) (also known as approximate dynamic programming) is concerned with how an intelligent agent should take actions in a dynamic environment in order to maximize a reward signal. Reinforcement learning is one of the three basic machine learning paradigms, alongside supervised learning and unsupervised learning.\nWhile supervised learning and unsupervised learning algorithms respectively attempt to discover patterns in labeled and unlabeled data, reinforcement learning involves training an agent through interactions with its environment. To learn to maximize rewards from these interactions, the agent makes decisions between trying new actions to learn more about the environment (exploration), or using current knowledge of the environment to take the best action (exploitation). The search for the optimal balance between these two strategies is known as the exploration–exploitation dilemma.\nThe environment is typically stated in the form of a Markov decision process, as many reinforcement learning algorithms use dynamic programming techniques. The main difference between classical dynamic programming methods and reinforcement learning algorithms is that the latter do not assume knowledge of an exact mathematical model of the Markov decision process, and they target large Markov decision processes where exact methods become infeasible.",
+        "revisionId": 1391623590,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Richard Sutton",
+        "Andrew Barto"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 429
+      }
+    },
     "concept-renyi-entropy": {
       "conceptId": "concept-renyi-entropy",
       "summary": "The Rényi entropy generalises several notions of entropy, including Hartley, Shannon, collision and min-entropy, in a single family. It is named after Alfréd Rényi, who sought the most general way to quantify information while keeping additivity for independent events. It underlies the generalised dimensions used to estimate fractal dimension, serves as a diversity index in ecology and statistics, and measures entanglement in quantum information.",
@@ -8172,6 +8630,32 @@
         "row": 325
       }
     },
+    "concept-scientific-discovery": {
+      "conceptId": "concept-scientific-discovery",
+      "summary": "Discovery is the act of detecting something new, or something not previously recognised as meaningful. In the sciences it is the observation of new phenomena, actions or events together with new reasoning that explains the knowledge gathered from them, drawing on knowledge acquired through abstract thought and everyday experience. Some discoveries are radical breakthroughs; others build on earlier discoveries, collaborations or ideas.",
+      "wikipedia": {
+        "title": "Discovery (observation)",
+        "url": "https://en.wikipedia.org/wiki/Discovery_(observation)",
+        "description": "Act of detecting something new",
+        "extract": "Discovery is the act of detecting something new, or something previously unrecognized as meaningful. In the sciences and other academic disciplines, discovery is the observation of new phenomena, new actions, or new events and involves providing new reasoning to explain the knowledge gathered through such observations, using knowledge previously acquired through abstract thought and from everyday experiences.\nSome discoveries represent a radical breakthrough in knowledge or technology. Others are based on earlier discoveries, collaborations or ideas. In such cases, the process of discovery requires at least the awareness that an existing concept or method could be modified or transformed. New discoveries are made using various senses, and are usually added to pre-existing knowledge. Questioning plays a key role in discovery; discoveries are often made due to questions. Some discoveries lead to the invention of objects, processes, or techniques.",
+        "revisionId": 1369262842,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Scientific_Discovery",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Discovery_(observation)"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 423
+      }
+    },
     "concept-security-dilemma": {
       "conceptId": "concept-security-dilemma",
       "summary": "In international relations, the security dilemma, or spiral model, arises when one state's efforts to increase its security, such as building up its military, make other states fear for their own security because they cannot tell whether the build-up is meant for offence. Security-increasing measures can thus lead to tension, escalation or conflict that no party truly wants — a political instance of the prisoner's dilemma.",
@@ -8193,6 +8677,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 313
+      }
+    },
+    "concept-self-improving-systems": {
+      "conceptId": "concept-self-improving-systems",
+      "summary": "Recursive self-improvement is a process in which an artificial intelligence system contributes to developing more capable successor systems, which may in turn be better able to develop the next generation. The term is sometimes reserved for the case in which this happens without human help. AI companies increasingly use AI to automate parts of AI research and development, though human assistance is still required.",
+      "wikipedia": {
+        "title": "Recursive self-improvement",
+        "url": "https://en.wikipedia.org/wiki/Recursive_self-improvement",
+        "description": "Process where AI repeatedly improves itself",
+        "extract": "Recursive self-improvement (RSI) is a process in which an artificial intelligence (AI) system contributes to the development of more capable successor systems, which may in turn be better able to develop subsequent generations of AI systems. The term is sometimes reserved for the scenario in which this process occurs without human assistance.\nAs of 2026, frontier AI companies increasingly use AI systems to automate parts of the AI research and development process, but human assistance is still required. There is some evidence that this has accelerated the AI research process, although the extent to which further automation will further accelerate progress is uncertain. Some researchers argue that RSI may trigger an intelligence explosion, potentially resulting in the creation of an artificial superintelligence.\nConcerns about how RSI could accelerate the speed of AI development or risk loss of human control over AI development have prompted legislative proposals in several countries to slow or ban RSI.",
+        "revisionId": 1391813176,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Self-Improving_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Recursive_self-improvement"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "I. J. Good",
+        "Jürgen Schmidhuber"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 421
       }
     },
     "concept-self-organization": {
@@ -8272,6 +8785,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 405
+      }
+    },
+    "concept-self-organizing-maps": {
+      "conceptId": "concept-self-organizing-maps",
+      "summary": "A self-organising map is an unsupervised machine-learning technique that represents high-dimensional data in a low-dimensional, typically two-dimensional, map while preserving the data's topological structure, so that observations in nearby clusters have more similar values than those far apart — making the data easier to visualise and analyse. It is a neural network trained by competitive learning rather than backpropagation, introduced by Teuvo Kohonen in the 1980s.",
+      "wikipedia": {
+        "title": "Self-organizing map",
+        "url": "https://en.wikipedia.org/wiki/Self-organizing_map",
+        "description": "Machine learning technique useful for dimensionality reduction",
+        "extract": "A self-organizing map (SOM) or self-organizing feature map (SOFM) is an unsupervised machine learning technique used to produce a low-dimensional (typically two-dimensional) representation of a higher-dimensional data set while preserving the topological structure of the data. For example, a data set with p variables measured in n observations could be represented as clusters of observations with similar values for the variables. These clusters then could be visualized as a two-dimensional \"map\" such that observations in proximal clusters have more similar values than observations in distal clusters. This can make high-dimensional data easier to visualize and analyze.\nA SOM is a type of artificial neural network but is trained using competitive learning rather than the error-correction learning (e.g., backpropagation with gradient descent) used by other artificial neural networks. The SOM was introduced by the Finnish professor Teuvo Kohonen in the 1980s and therefore is sometimes called a Kohonen map or Kohonen network. The Kohonen map or network is a computationally convenient abstraction building on biological models of neural systems from the 1970s and morphogenesis models dating back to Alan Turing in the 1950s. SOMs create internal representations reminiscent of the cortical homunculus, a distorted representation of the human body, based on a neurological \"map\" of the areas and proportions of the human brain dedicated to processing sensory functions, for different parts of the body.",
+        "revisionId": 1387556281,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Teuvo Kohonen"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 437
       }
     },
     "concept-self-similarity": {
@@ -9413,6 +9949,29 @@
         "row": 249
       }
     },
+    "concept-system-identification": {
+      "conceptId": "concept-system-identification",
+      "summary": "System identification uses statistical methods to build mathematical models of dynamical systems from measured data, and also covers the optimal design of experiments to generate informative data and model reduction. A common approach starts from measurements of a system's behaviour and its external inputs and seeks a mathematical relation between them without detailing what happens inside — black-box system identification.",
+      "wikipedia": {
+        "title": "System identification",
+        "url": "https://en.wikipedia.org/wiki/System_identification",
+        "description": "Statistical methods to build mathematical models of dynamical systems from measured data",
+        "extract": "The field of system identification uses statistical methods to build mathematical models of dynamical systems from measured data. System identification also includes the optimal design of experiments for efficiently generating informative data for fitting such models as well as model reduction. A common approach is to start from measurements of the behavior of the system and the external influences (inputs to the system) and try to determine a mathematical relation between them without going into many details of what is actually happening inside the system; this approach is called black box system identification.",
+        "revisionId": 1358730699,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "black-box",
+      "people": [
+        "Lotfi Zadeh"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 424
+      }
+    },
     "concept-system-of-systems": {
       "conceptId": "concept-system-of-systems",
       "summary": "A system of systems is a collection of task-oriented or dedicated systems that pool their resources and capabilities to create a new, more complex system offering more functionality and performance than the sum of its constituents. It is a critical research discipline, system of systems engineering, whose frames of reference, quantitative analysis, tools and design methods are still incomplete.",
@@ -9854,6 +10413,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 154
+      }
+    },
+    "concept-transformer-architecture": {
+      "conceptId": "concept-transformer-architecture",
+      "summary": "The transformer is a family of neural network architectures based on multi-head attention. Input such as text, images or audio is converted into a sequence of tokens, each turned into a vector by an embedding layer; at each layer every token is contextualised against the other tokens in the context window through parallel multi-head attention, which amplifies the signal from key tokens and diminishes less important ones.",
+      "wikipedia": {
+        "title": "Transformer (deep learning)",
+        "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning)",
+        "description": "Algorithm for modelling sequential data",
+        "extract": "In deep learning, the transformer is a family of artificial neural network architectures based on the multi-head attention mechanism, in which input data such as text, images, or audio is converted to a sequence of numerical representations called tokens, and each token is converted into a vector through an embedding layer. At each layer, each token is then contextualized within the scope of the context window with other (unmasked) tokens via a parallel multi-head attention mechanism, allowing the signal for key tokens to be amplified and less important tokens to be diminished. Because self-attention is permutation-equivariant, transformers typically add static or learned positional encodings to capture token order. Causal masking also provides an implicit positional signal.\nBecause transformers do not process tokens one at a time, their computations can be parallelized across sequence positions during training more readily than those of recurrent neural networks like long short-term memory (LSTM). Later variations have been widely adopted for training large language models (LLMs) on large (language) datasets.\nThe original version of the transformer architecture was proposed in the 2017 paper \"Attention Is All You Need\" by researchers at Google. The predecessors of transformers were developed as an improvement over previous architectures for machine translation, but have found many applications since. They are used in large-scale natural language processing, computer vision (vision transformers), reinforcement learning, audio, multimodal learning, robotics, and playing chess. It has also led to the development of pre-trained systems, such as generative pre-trained transformers (GPTs).",
+        "revisionId": 1391276147,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "information-channel",
+      "people": [
+        "Ashish Vaswani"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 431
       }
     },
     "concept-transportation-systems": {
@@ -10734,6 +11316,20 @@
         "row": 7
       }
     },
+    "Andrew Barto": {
+      "name": "Andrew Barto",
+      "researcherId": "person-andrew-barto",
+      "wikipedia": {
+        "title": "Andrew Barto",
+        "url": "https://en.wikipedia.org/wiki/Andrew_Barto",
+        "description": "American computer scientist and professor (born 1948)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 457
+      }
+    },
     "Andrew Haldane": {
       "name": "Andrew Haldane",
       "researcherId": "person-andrew-haldane",
@@ -10886,6 +11482,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 96
+      }
+    },
+    "Ashish Vaswani": {
+      "name": "Ashish Vaswani",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Ashish Vaswani",
+        "url": "https://en.wikipedia.org/wiki/Ashish_Vaswani",
+        "description": "Indian computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 459
       }
     },
     "Augusta Teller": {
@@ -11700,6 +12310,20 @@
         "row": 69
       }
     },
+    "David Rumelhart": {
+      "name": "David Rumelhart",
+      "researcherId": "person-david-rumelhart",
+      "wikipedia": {
+        "title": "David Rumelhart",
+        "url": "https://en.wikipedia.org/wiki/David_Rumelhart",
+        "description": "American psychologist (1942–2011)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 451
+      }
+    },
     "David Sloan Wilson": {
       "name": "David Sloan Wilson",
       "researcherId": null,
@@ -12428,6 +13052,20 @@
         "row": 301
       }
     },
+    "Geoffrey Hinton": {
+      "name": "Geoffrey Hinton",
+      "researcherId": "person-geoffrey-hinton",
+      "wikipedia": {
+        "title": "Geoffrey Hinton",
+        "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+        "description": "British-Canadian computer scientist (born 1947)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 452
+      }
+    },
     "Geoffrey West": {
       "name": "Geoffrey West",
       "researcherId": "person-geoffrey-west",
@@ -12904,6 +13542,20 @@
         "row": 40
       }
     },
+    "I. J. Good": {
+      "name": "I. J. Good",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "I. J. Good",
+        "url": "https://en.wikipedia.org/wiki/I._J._Good",
+        "description": "British statistician and cryptographer (1916–2009)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 446
+      }
+    },
     "Iain Couzin": {
       "name": "Iain Couzin",
       "researcherId": "person-iain-couzin",
@@ -12916,6 +13568,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 235
+      }
+    },
+    "Ian Goodfellow": {
+      "name": "Ian Goodfellow",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Ian Goodfellow",
+        "url": "https://en.wikipedia.org/wiki/Ian_Goodfellow",
+        "description": "American computer scientist (born 1987)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 460
       }
     },
     "Ilya Prigogine": {
@@ -13744,6 +14410,20 @@
         "row": 91
       }
     },
+    "Jürgen Schmidhuber": {
+      "name": "Jürgen Schmidhuber",
+      "researcherId": "person-jurgen-schmidhuber",
+      "wikipedia": {
+        "title": "Jürgen Schmidhuber",
+        "url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Schmidhuber",
+        "description": "German computer scientist (born 1963)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 447
+      }
+    },
     "Karl von Frisch": {
       "name": "Karl von Frisch",
       "researcherId": null,
@@ -14080,6 +14760,20 @@
         "row": 281
       }
     },
+    "Lotfi Zadeh": {
+      "name": "Lotfi Zadeh",
+      "researcherId": "person-lotfi-zadeh",
+      "wikipedia": {
+        "title": "Lotfi A. Zadeh",
+        "url": "https://en.wikipedia.org/wiki/Lotfi_A._Zadeh",
+        "description": "Azerbaijani scientist (1921–2017)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 448
+      }
+    },
     "Luc Steels": {
       "name": "Luc Steels",
       "researcherId": null,
@@ -14246,6 +14940,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 203
+      }
+    },
+    "Marco Gori": {
+      "name": "Marco Gori",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Marco Gori",
+        "url": "https://en.wikipedia.org/wiki/Marco_Gori",
+        "description": "Italian footballer"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 444
       }
     },
     "Marcus Feldman": {
@@ -14458,6 +15166,20 @@
         "row": 77
       }
     },
+    "Max Welling": {
+      "name": "Max Welling",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Max Welling",
+        "url": "https://en.wikipedia.org/wiki/Max_Welling",
+        "description": "Dutch computer scientist (born 1968)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 445
+      }
+    },
     "Michael Batty": {
       "name": "Michael Batty",
       "researcherId": "person-michael-batty",
@@ -14498,6 +15220,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 381
+      }
+    },
+    "Michael Littman": {
+      "name": "Michael Littman",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Michael L. Littman",
+        "url": "https://en.wikipedia.org/wiki/Michael_L._Littman",
+        "description": "American computer scientist (born 1966)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 461
       }
     },
     "Michael Macy": {
@@ -15004,6 +15740,20 @@
         "row": 386
       }
     },
+    "Paul Werbos": {
+      "name": "Paul Werbos",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Paul Werbos",
+        "url": "https://en.wikipedia.org/wiki/Paul_Werbos",
+        "description": "American social scientist and machine learning pioneer (born 1947)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 450
+      }
+    },
     "Per Bak": {
       "name": "Per Bak",
       "researcherId": "person-per-bak",
@@ -15142,6 +15892,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 84
+      }
+    },
+    "Pieter Abbeel": {
+      "name": "Pieter Abbeel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Pieter Abbeel",
+        "url": "https://en.wikipedia.org/wiki/Pieter_Abbeel",
+        "description": "Machine learning researcher at Berkeley"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 462
       }
     },
     "Rajesh Rao": {
@@ -15324,6 +16088,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 10
+      }
+    },
+    "Richard Sutton": {
+      "name": "Richard Sutton",
+      "researcherId": "person-richard-sutton",
+      "wikipedia": {
+        "title": "Richard S. Sutton",
+        "url": "https://en.wikipedia.org/wiki/Richard_S._Sutton",
+        "description": "Computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 456
       }
     },
     "Risto Miikkulainen": {
@@ -15564,6 +16342,20 @@
         "row": 168
       }
     },
+    "Ronald Williams": {
+      "name": "Ronald Williams",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Ronald J. Williams",
+        "url": "https://en.wikipedia.org/wiki/Ronald_J._Williams",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 453
+      }
+    },
     "Rudolf Clausius": {
       "name": "Rudolf Clausius",
       "researcherId": null,
@@ -15660,6 +16452,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 366
+      }
+    },
+    "Seppo Linnainmaa": {
+      "name": "Seppo Linnainmaa",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Seppo Linnainmaa",
+        "url": "https://en.wikipedia.org/wiki/Seppo_Linnainmaa",
+        "description": "Finnish mathematician and computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 449
       }
     },
     "Sergey Brin": {
@@ -15996,6 +16802,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 83
+      }
+    },
+    "Terrence Sejnowski": {
+      "name": "Terrence Sejnowski",
+      "researcherId": "person-terrence-sejnowski",
+      "wikipedia": {
+        "title": "Terry Sejnowski",
+        "url": "https://en.wikipedia.org/wiki/Terry_Sejnowski",
+        "description": "American neuroscientist (born 1947)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 458
       }
     },
     "Teuvo Kohonen": {
@@ -16530,6 +17350,20 @@
         "row": 61
       }
     },
+    "Yann LeCun": {
+      "name": "Yann LeCun",
+      "researcherId": "person-yann-lecun",
+      "wikipedia": {
+        "title": "Yann LeCun",
+        "url": "https://en.wikipedia.org/wiki/Yann_LeCun",
+        "description": "French computer scientist (born 1960)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 454
+      }
+    },
     "Yochai Benkler": {
       "name": "Yochai Benkler",
       "researcherId": null,
@@ -16556,6 +17390,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 82
+      }
+    },
+    "Yoshua Bengio": {
+      "name": "Yoshua Bengio",
+      "researcherId": "person-yoshua-bengio",
+      "wikipedia": {
+        "title": "Yoshua Bengio",
+        "url": "https://en.wikipedia.org/wiki/Yoshua_Bengio",
+        "description": "Canadian computer scientist (born 1964)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 455
       }
     },
     "Yves Pomeau": {
