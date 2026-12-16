@@ -305,16 +305,20 @@ test.describe("knowledge graph", () => {
 });
 
 test.describe("simulation laboratory", () => {
-  test("lists five implemented simulations and marks the rest as planned", async ({ page }) => {
+  test("lists all twenty implemented simulations and no planned section", async ({ page }) => {
     await page.goto("/simulations/");
-    await expect(page.getByTestId("simulation-link")).toHaveCount(5);
-    await expect(page.locator("#planned li")).toHaveCount(15);
-    await expect(page.locator("#planned a")).toHaveCount(0);
+    await expect(page.getByTestId("simulation-link")).toHaveCount(20);
+    await expect(page.locator("#planned")).toHaveCount(0);
   });
 
   const counterValue = async (page: Page) => Number(((await page.getByTestId("sim-counter").first().textContent()) ?? "").match(/(\d+)\D*$/)?.[1]);
 
-  for (const slug of ["game-of-life", "lorenz-attractor", "boids", "logistic-map", "network-contagion"]) {
+  for (const slug of [
+    "game-of-life", "lorenz-attractor", "boids", "logistic-map", "network-contagion",
+    "kuramoto-synchronization", "predator-prey", "schelling-segregation", "reaction-diffusion", "ising-model",
+    "sandpile", "watts-strogatz", "barabasi-albert", "cascading-failures", "evolutionary-games",
+    "nk-landscapes", "percolation", "innovation-diffusion", "artificial-life", "minority-game",
+  ]) {
     test(`${slug} runs and advances`, async ({ page }) => {
       const errors = watchErrors(page);
       await page.goto(`/simulations/${slug}/`);
@@ -349,6 +353,45 @@ test.describe("simulation laboratory", () => {
     await page.getByTestId("sim-step").click();
     await expect(counter).toContainText("1");
     await expect(page.getByTestId(`simulation-game-of-life`)).toContainText(/Population\s*3|3\s*live/i);
+  });
+});
+
+test.describe("simulation behaviour", () => {
+  const statNumber = async (page: Page, id: string) => Number(((await page.getByTestId(id).textContent()) ?? "").replace(/[^\d.-]/g, ""));
+
+  test("Kuramoto: strong coupling raises the order parameter", async ({ page }) => {
+    await page.goto("/simulations/kuramoto-synchronization/");
+    const slider = page.getByRole("slider", { name: "Coupling strength K" });
+    await slider.fill("6");
+    const start = page.getByTestId("sim-start");
+    if ((await start.textContent())?.includes("Start")) await start.click();
+    await expect.poll(() => statNumber(page, "sim-order"), { timeout: 15_000 }).toBeGreaterThan(0.8);
+  });
+
+  test("Percolation: filling the lattice produces a spanning cluster", async ({ page }) => {
+    await page.goto("/simulations/percolation/");
+    await expect(page.getByTestId("sim-spans")).toHaveText("No");
+    await page.getByRole("slider", { name: "Occupation probability p" }).fill("0.8");
+    await expect(page.getByTestId("sim-spans")).toHaveText("Yes");
+    await page.getByTestId("sim-reset").click();
+    await expect(page.getByTestId("sim-counter")).toContainText("Sites 0");
+  });
+
+  test("Watts–Strogatz: rewiring every edge at p = 1 shortens paths", async ({ page }) => {
+    await page.goto("/simulations/watts-strogatz/");
+    await page.getByRole("slider", { name: "Rewiring probability p" }).fill("0");
+    await page.getByRole("slider", { name: "Speed" }).fill("120");
+    await page.getByTestId("sim-start").click();
+    await expect(page.getByTestId("sim-start")).toBeDisabled({ timeout: 20_000 });
+    expect(await statNumber(page, "sim-path-length")).toBeLessThan(0.6);
+  });
+
+  test("Cascading failures: a run ends and reports survivors", async ({ page }) => {
+    await page.goto("/simulations/cascading-failures/");
+    await page.getByRole("slider", { name: "Tolerance α" }).fill("0");
+    await page.getByTestId("sim-start").click();
+    await expect(page.getByTestId("sim-start")).toBeDisabled({ timeout: 30_000 });
+    expect(await statNumber(page, "sim-survivors")).toBeLessThan(99);
   });
 });
 

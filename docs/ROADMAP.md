@@ -7,7 +7,7 @@
 | 1 Foundation | Workbook inspection, ingestion pipeline, validation, Next.js app, design system | Done |
 | 2 Core website | Homepage, Concept Atlas, 26 domain pages, 427 concept pages, researcher directory and 344 pages, history explorer, originator explorer, global search | Done |
 | 3 Scientific intelligence | Graph schema and generation, interactive explorer, cross-entity links, provenance | Done |
-| 4 Interactive education | Five simulations, 11 learning paths, research resources | Done |
+| 4 Interactive education | Twenty simulations, 11 learning paths, research resources | Done |
 | 5 Production readiness | SEO (metadata, canonical, Open Graph, sitemap, robots, JSON-LD), accessibility, responsive layouts, 69 unit and 59 e2e tests, deployment docs | Done |
 
 ## Known limitations
@@ -29,8 +29,8 @@
 - Correct Wikipedia article titles, recorded as an override table so the original value stays visible.
 - Reviewed identity resolution for people (Wikidata QIDs / ORCID).
 
-### Simulations (registered as planned, not implemented)
-Kuramoto synchronization · predator–prey dynamics · Schelling segregation · reaction–diffusion · Ising model · sandpile criticality · Watts–Strogatz networks · Barabási–Albert networks · cascading infrastructure failures · evolutionary game theory · fitness landscapes · percolation · diffusion of innovation · artificial life · agent-based economic models.
+### Simulations
+All fifteen models previously registered as planned are implemented (Kuramoto, predator–prey, Schelling, reaction–diffusion, Ising, sandpile, Watts–Strogatz, Barabási–Albert, cascading failures, evolutionary games, NK landscapes, percolation, innovation diffusion, artificial life, minority game). Possible extensions: interdependent-network cascades, SIS and SEIR variants, Sznajd/voter opinion models, and a fundamentalist–chartist price model.
 
 ### Platform integrations (none implemented)
 - **PostgreSQL** as system of record; **Neo4j** for graph queries and network analytics (centrality, communities); **Qdrant** for semantic and hybrid search over concept text and embeddings.
