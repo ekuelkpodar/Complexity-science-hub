@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 619,
+  "conceptsWithContent": 635,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -633,6 +633,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy_theory"
     },
     {
+      "concept": "High-Reliability Organizations",
+      "originalUrl": "https://en.wikipedia.org/wiki/High-Reliability_Organizations",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/High_reliability_organization"
+    },
+    {
+      "concept": "Highly Optimized Tolerance",
+      "originalUrl": "https://en.wikipedia.org/wiki/Highly_Optimized_Tolerance",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Highly_optimized_tolerance"
+    },
+    {
       "concept": "Holarchies",
       "originalUrl": "https://en.wikipedia.org/wiki/Holarchies",
       "originalStatus": "missing",
@@ -736,6 +750,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Intervention_theory"
+    },
+    {
+      "concept": "Ironies of Automation",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ironies_of_Automation"
     },
     {
       "concept": "Knowledge Graphs",
@@ -1116,6 +1137,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Ecological_resilience"
     },
     {
+      "concept": "Resilience Engineering",
+      "originalUrl": "https://en.wikipedia.org/wiki/Resilience_Engineering",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Resilience_engineering"
+    },
+    {
       "concept": "Reversible Computing",
       "originalUrl": "https://en.wikipedia.org/wiki/Reversible_Computing",
       "originalStatus": "missing",
@@ -1396,7 +1424,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 606,
+  "peopleWithLinks": 613,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1546,7 +1574,7 @@
       "domain": "Safety and Socio-Technical Systems",
       "order": 25,
       "concepts": 25,
-      "withContent": 0
+      "withContent": 16
     },
     {
       "domain": "Advanced Networks and Information",

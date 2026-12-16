@@ -592,6 +592,29 @@
         "row": 378
       }
     },
+    "concept-antifragility": {
+      "conceptId": "concept-antifragility",
+      "summary": "Antifragility is a property of systems that become better able to thrive as a result of stressors, shocks, volatility, noise, mistakes, faults, attacks or failures. Nassim Nicholas Taleb coined the concept in his book Antifragile and in technical papers, distinguishing it from resilience (the ability to recover from failure) and robustness (the ability to withstand it). It has been applied in risk analysis, physics, molecular biology, transport planning, engineering, aerospace and computer science.",
+      "wikipedia": {
+        "title": "Antifragility",
+        "url": "https://en.wikipedia.org/wiki/Antifragility",
+        "description": "System property",
+        "extract": "Antifragility is a property of systems in which they increase in capability to thrive as a result of stressors, shocks, volatility, noise, mistakes, faults, attacks, or failures. The concept was coined by Nassim Nicholas Taleb in his book, Antifragile, and in technical papers. In his book, Taleb helps readers understand antifragility is fundamentally different from the concepts of resiliency (i.e. the ability to recover from failure) and robustness (that is, the ability to withstand failure). The concept has been applied in risk analysis, physics, molecular biology, transportation planning, engineering, aerospace (NASA), and computer science. It can also be applied to targeted introspection.\nTaleb defines it as follows in a letter to Nature responding to an earlier review of his book in that journal:\nIn different words, antifragility can be conceptualized as the specific trait of something to, after receiving negative feedback or stress creating tension, recover with additional response mechanisms or enforced ones to the same stimuli.",
+        "revisionId": 1391474268,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Nassim Nicholas Taleb"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 624
+      }
+    },
     "concept-artificial-intelligence": {
       "conceptId": "concept-artificial-intelligence",
       "summary": "Artificial intelligence is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception and decision-making, and the research field that develops methods enabling machines to perceive their environment and act to achieve defined goals. Its traditional goals include learning, reasoning, knowledge representation, planning, natural language processing and perception, pursued with search and optimisation, formal logic, artificial neural networks and statistical methods.",
@@ -1725,6 +1748,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 551
+      }
+    },
+    "concept-chaos-engineering": {
+      "conceptId": "concept-chaos-engineering",
+      "summary": "Chaos engineering is the discipline of experimenting on a system in order to build confidence in its ability to withstand turbulent conditions in production.",
+      "wikipedia": {
+        "title": "Chaos engineering",
+        "url": "https://en.wikipedia.org/wiki/Chaos_engineering",
+        "description": "In software engineering, experimenting with the product to test extreme situations",
+        "extract": "Chaos engineering is the discipline of experimenting on a system in order to build confidence in the system's capability to withstand turbulent conditions in production.",
+        "revisionId": 1386757950,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 635
       }
     },
     "concept-chaos-theory": {
@@ -5459,6 +5503,27 @@
         "row": 469
       }
     },
+    "concept-fault-tree-analysis": {
+      "conceptId": "concept-fault-tree-analysis",
+      "summary": "Fault tree analysis (FTA) is a type of failure analysis that examines an undesired state of a system. It is used mainly in safety and reliability engineering to understand how systems can fail, to find the best ways to reduce risk and to estimate the rates of safety accidents or system-level failures. It is used in aerospace, nuclear power, chemical, pharmaceutical, petrochemical and other high-hazard industries, as well as in fields such as social-service risk analysis and software debugging.",
+      "wikipedia": {
+        "title": "Fault tree analysis",
+        "url": "https://en.wikipedia.org/wiki/Fault_tree_analysis",
+        "description": "Failure analysis system used in safety engineering and reliability engineering",
+        "extract": "Fault tree analysis (FTA) is a type of failure analysis in which an undesired state of a system is examined. This analysis method is mainly used in safety engineering and reliability engineering to understand how systems can fail, to identify the best ways to reduce risk and to determine (or get a feeling for) event rates of a safety accident or a particular system level (functional) failure. FTA is used in the aerospace, nuclear power, chemical and process, pharmaceutical, petrochemical and other high-hazard industries; but is also used in fields as diverse as risk factor identification relating to social service system failure. FTA is also used in software engineering for debugging purposes and is closely related to cause-elimination technique used to detect bugs.\nIn aerospace, the more general term \"system failure condition\" is used for the \"undesired state\" / top event of the fault tree. These conditions are classified by the severity of their effects. The most severe conditions require the most extensive fault tree analysis. These system failure conditions and their classification are often previously determined in the functional hazard analysis.",
+        "revisionId": 1376909957,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 632
+      }
+    },
     "concept-feedback-loops": {
       "conceptId": "concept-feedback-loops",
       "summary": "Feedback occurs when the outputs of a system are routed back as inputs, as part of a chain of cause and effect that forms a circuit or loop, so that the system feeds back into itself. The notion of cause and effect has to be handled carefully when applied to such systems.",
@@ -6716,6 +6781,87 @@
         "row": 23
       }
     },
+    "concept-high-reliability-organizations": {
+      "conceptId": "concept-high-reliability-organizations",
+      "summary": "A high reliability organisation (HRO) is one that has succeeded in avoiding catastrophes in an environment where normal accidents can be expected because of risk factors and complexity. Key case studies include disasters such as Three Mile Island, the Challenger and Columbia accidents, Bhopal, Chernobyl, the Tenerife air crash and the Mann Gulch fire, as well as HROs such as air traffic control, naval aircraft carriers and nuclear power operations.",
+      "wikipedia": {
+        "title": "High reliability organization",
+        "url": "https://en.wikipedia.org/wiki/High_reliability_organization",
+        "description": "Organization successful in avoiding catastrophes where accidents are expected due to risk",
+        "extract": "A high reliability organization (HRO) is an organization that has succeeded in avoiding catastrophes in an environment where normal accidents can be expected due to risk factors and complexity.\nImportant case studies in HRO research include both studies of disasters (e.g., Three Mile Island nuclear incident, the Challenger Disaster and Columbia Disaster, the Bhopal chemical leak, the Chernobyl Disaster, the Tenerife air crash, the Mann Gulch forest fire, the Black Hawk friendly fire incident in Iraq) and HROs like the air traffic control system, naval aircraft carriers, and nuclear power operations.",
+        "revisionId": 1345859553,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/High-Reliability_Organizations",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/High_reliability_organization"
+      },
+      "diagram": null,
+      "people": [
+        "Karl Weick",
+        "Kathleen Sutcliffe"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 623
+      }
+    },
+    "concept-highly-optimized-tolerance": {
+      "conceptId": "concept-highly-optimized-tolerance",
+      "summary": "Highly optimised tolerance (HOT) is a method in applied mathematics for generating power-law behaviour in systems by including a global optimisation principle; for some systems with a characteristic scale, adding a global optimisation term can yield power laws. It was developed by Jean M. Carlson and John Doyle in the early 2000s and has been used to generate and describe internet-like graphs and forest-fire models, and may apply to biological systems.",
+      "wikipedia": {
+        "title": "Highly optimized tolerance",
+        "url": "https://en.wikipedia.org/wiki/Highly_optimized_tolerance",
+        "description": null,
+        "extract": "In applied mathematics, highly optimized tolerance (HOT) is a method of generating power law behavior in systems by including a global optimization principle. It was developed by Jean M. Carlson and John Doyle in the early 2000s. For some systems that display a characteristic scale, a global optimization term could potentially be added that would then yield power law behavior. It has been used to generate and describe internet-like graphs, forest fire models and may also apply to biological systems.",
+        "revisionId": 1366826297,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Highly_Optimized_Tolerance",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Highly_optimized_tolerance"
+      },
+      "diagram": "power-law",
+      "people": [
+        "Jean Carlson",
+        "John Doyle"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 625
+      }
+    },
+    "concept-hindsight-bias": {
+      "conceptId": "concept-hindsight-bias",
+      "summary": "Hindsight bias, also called the knew-it-all-along phenomenon or creeping determinism, is the common tendency to see past events as having been more predictable than they were. After an event, people often believe they could have predicted its outcome with high certainty. The bias can distort memories of what was known beforehand and is a significant source of overconfidence in one's ability to predict future events.",
+      "wikipedia": {
+        "title": "Hindsight bias",
+        "url": "https://en.wikipedia.org/wiki/Hindsight_bias",
+        "description": "Type of confirmation bias",
+        "extract": "Hindsight bias, also known as the knew-it-all-along phenomenon or creeping determinism, is the common tendency for people to perceive past events as having been more predictable than they were.\nAfter an event has occurred, people often believe that they could have predicted or perhaps even known with a high degree of certainty what the outcome of the event would be before it occurred. Hindsight bias may cause distortions of memories of what was known or believed before an event occurred and is a significant source of overconfidence in one's ability to predict the outcomes of future events. Examples of hindsight bias can be seen in the writings of historians describing the outcomes of battles, in physicians' recall of clinical trials, and in criminal or civil trials as people tend to assign responsibility on the basis of the supposed predictability of accidents.",
+        "revisionId": 1390477425,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Baruch Fischhoff"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 630
+      }
+    },
     "concept-hodgkin-huxley-model": {
       "conceptId": "concept-hodgkin-huxley-model",
       "summary": "The Hodgkin–Huxley model, or conductance-based model, is a mathematical model of how action potentials in neurons are initiated and propagated. It is a set of nonlinear differential equations — a continuous-time dynamical system — approximating the electrical characteristics of excitable cells such as neurons and muscle cells. Alan Hodgkin and Andrew Huxley described it in 1952 to explain the ionic mechanisms behind action potentials in the squid giant axon.",
@@ -6969,6 +7115,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 333
+      }
+    },
+    "concept-human-factors-and-ergonomics": {
+      "conceptId": "concept-human-factors-and-ergonomics",
+      "summary": "Ergonomics, also known as human factors or human factors engineering, is the scientific study of the interaction between humans and the other elements of a system, and the profession that applies theory, principles, data and methods to design in order to optimise human well-being and overall system performance. It applies psychological and physiological principles to the engineering and design of products, processes and systems, with the main goals of reducing human error, raising productivity and enhancing safety, health and comfort.",
+      "wikipedia": {
+        "title": "Ergonomics",
+        "url": "https://en.wikipedia.org/wiki/Ergonomics",
+        "description": "Designing systems to suit their users",
+        "extract": "Ergonomics, also known as human factors or human factors engineering (HFE), is the scientific study to understand the interaction between humans and other elements of a system, and the profession that applies theory, principles, data, and methods to design in order to optimize human well-being and overall system performance. It involves the application of psychological and physiological principles within the domains of engineering and design, encompassing products, processes, and systems. The primary goals of human factors engineering are to reduce human error, increase productivity and overall system performance, and enhance safety, health and comfort. A specific focus of this field is the interaction between the human and other sociotechnical elements.\nThe field applies theories, principles and data from disciplines including psychology, sociology, engineering, biomechanics, industrial design, physiology, sociotechnical systems, human-computer interaction, anthropometry, interaction design, visual design, user experience, and user interface design. Human factors research employs methods and approaches from these and other disciplines to study human behavior and generate data to achieve previously stated goals. In studying and sharing learning on the design of equipment, devices, and processes that fit the human body and its cognitive abilities, the two terms, \"human factors\" and \"ergonomics\", are essentially synonymous in current literature.",
+        "revisionId": 1391116100,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Don Norman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 629
       }
     },
     "concept-hurst-exponent": {
@@ -7641,6 +7810,32 @@
         "row": 589
       }
     },
+    "concept-ironies-of-automation": {
+      "conceptId": "concept-ironies-of-automation",
+      "summary": "\"Ironies of Automation\" is a research paper by Lisanne Bainbridge, published in Automatica in 1983 and widely recognised as a pioneering statement of the problems inherent in automation. Bainbridge argues that automating most of the work creates new, severe problems, because the human operator is left with the tasks that cannot be automated, no longer practises skills in everyday work and must take on exhausting monitoring. Operators therefore need more training, not less, to be ready for rare but crucial interventions.",
+      "wikipedia": {
+        "title": "Ironies of Automation",
+        "url": "https://en.wikipedia.org/wiki/Ironies_of_Automation",
+        "description": "1983 research paper",
+        "extract": "\"Ironies of Automation\" is a research paper written by Lisanne Bainbridge and published in Automatica in 1983, and has been widely recognized as a pioneering statement of the problems inherent in automation.\nBainbridge argues that new, severe problems are caused by automating most of the work, while the human operator is responsible for tasks that can not be automated. Thus, operators will not practice skills as part of their ongoing work. Their work now also includes exhausting monitoring tasks. Thus, rather than needing less training, operators need to be trained more to be ready for the rare but crucial interventions.\nBarry Strauch analyzes the paper's significance, observing that by November 2016 it had attracted 1800 citations, far beyond other influential works on the topic, and that \"The number of citations of Bainbridge’s work, large as it is, is also increasing at a considerable rate.\" Retrospectives on \"Ironies of Automation\" and its significance have appeared in both IEEE and ACM publications.",
+        "revisionId": 1363584923,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": null,
+        "originalStatus": "none",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Ironies_of_Automation"
+      },
+      "diagram": "feedback-loop",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 631
+      }
+    },
     "concept-ising-model": {
       "conceptId": "concept-ising-model",
       "summary": "The Ising model, or Lenz–Ising model, named after Ernst Ising and Wilhelm Lenz, is a mathematical model of ferromagnetism in statistical mechanics. It consists of discrete \"spins\" representing magnetic dipole moments, each in one of two states (+1 or −1), arranged on a graph, usually a lattice, so that each spin interacts with its neighbours. Neighbouring spins that agree have lower energy than those that disagree; the system tends toward the lowest energy, but heat disturbs this tendency, making different structural phases possible.",
@@ -7735,6 +7930,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 532
+      }
+    },
+    "concept-just-culture": {
+      "conceptId": "concept-just-culture",
+      "summary": "Just culture is a systems-thinking concept holding that mistakes are generally a product of faulty organisational cultures rather than solely of the people directly involved. After an incident it asks \"What went wrong?\" rather than \"Who caused the problem?\". It is the opposite of a blame culture but not the same as a no-blame culture, since individuals can still be held accountable for misconduct or negligence; it helps people feel free to report errors so the organisation can learn.",
+      "wikipedia": {
+        "title": "Just culture",
+        "url": "https://en.wikipedia.org/wiki/Just_culture",
+        "description": "Balanced accountability for both individuals and the organization",
+        "extract": "Just culture is a concept related to systems thinking which emphasizes that mistakes are generally a product of faulty organizational cultures, rather than solely brought about by the person or persons directly involved. In a just culture, after an incident, the question asked is, \"What went wrong?\" rather than \"Who caused the problem?\". A just culture is the opposite of a blame culture. A just culture is not the same as a no-blame culture as individuals may still be held accountable for their misconduct or negligence.\nA just culture helps create an environment where individuals feel free to report errors and help the organization to learn from mistakes. This is in contrast to a \"blame culture\" where individual persons are fired, fined, or otherwise punished for making mistakes, but where the root causes leading to the error are not investigated and corrected. In a blame culture mistakes may be not reported but rather hidden, leading ultimately to diminished organizational outcomes.\nIn a system of just culture, discipline is linked to inappropriate behavior, rather than harm. This allows for individual accountability and promotes a learning organization culture.\nIn this system, honest human mistakes are seen as a learning opportunity for the organization and its employees. The individual who made the mistake may be offered additional training and coaching. However, willful misconduct may result in disciplinary action such as termination of employment—even if no harm was caused.\nWork on just culture has been applied to industrial, healthcare, aviation and other settings.\nThe first fully developed theory of a just culture was in James Reason's 1997 book, Managing the Risks of Organizational Accidents. In Reason's theory, a just culture is postulated to be one of the components of a safety culture. A just culture is required to build trust so that a reporting culture will occur. A reporting culture is where all safety incidents are reported so that learning can occur and safety improvements can be made. David Marx expanded the concept of just culture into healthcare in his 2001 report, Patient Safety and the \"Just Culture\": A Primer for Health Care Executives.",
+        "revisionId": 1292104615,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "James Reason",
+        "Sidney Dekker"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 628
       }
     },
     "concept-k-core-decomposition": {
@@ -10284,6 +10503,52 @@
         "row": 263
       }
     },
+    "concept-normal-accidents": {
+      "conceptId": "concept-normal-accidents",
+      "summary": "Normal Accidents: Living with High-Risk Technologies is a 1984 book by the Yale sociologist Charles Perrow that analyses complex systems from a sociological perspective. Perrow argues that multiple, unexpected failures are built into society's complex and tightly coupled systems, so accidents are unavoidable and cannot be designed around.",
+      "wikipedia": {
+        "title": "Normal Accidents",
+        "url": "https://en.wikipedia.org/wiki/Normal_Accidents",
+        "description": "1984 book by Charles Perrow",
+        "extract": "Normal Accidents: Living with High-Risk Technologies is a 1984 book by Yale sociologist Charles Perrow, which analyses complex systems from a sociological perspective. Perrow argues that multiple and unexpected failures are built into society's complex and tightly coupled systems, and that accidents are unavoidable and cannot be designed around.",
+        "revisionId": 1388504871,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Charles Perrow"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 621
+      }
+    },
+    "concept-normalization-of-deviance": {
+      "conceptId": "concept-normalization-of-deviance",
+      "summary": "Normalisation of deviance, as described by the American sociologist Diane Vaughan, is the process by which departures from correct or proper behaviour become culturally normal: a clearly unsafe practice comes to be seen as normal if it does not immediately cause a catastrophe. Vaughan's original example was the run-up to the 1986 Space Shuttle Challenger disaster, and the concept has since been applied to aviation safety, clinical medicine and public health.",
+      "wikipedia": {
+        "title": "Normalization of deviance",
+        "url": "https://en.wikipedia.org/wiki/Normalization_of_deviance",
+        "description": "Sociological phenomenon",
+        "extract": "Normalization of deviance, according to American sociologist Diane Vaughan, is the process in which deviance from correct or proper behavior or rule becomes culturally normalized.\nVaughan defines the process where a clearly unsafe practice becomes considered normal if it does not immediately cause a catastrophe: \"a long incubation period [before a final disaster] with early warning signs that were either misinterpreted, ignored or missed completely\".\nThe original example cited by Vaughan is the events leading to the Space Shuttle Challenger disaster in 1986, but the concept has also been applied to aviation safety, clinical practice in medicine, and the public's deviance from health measures aimed to stop the COVID-19 pandemic.\nNormalization of deviance can exist in conjunction with corporate omerta where deviation from rules is held up by a code of silence surrounding the deviations or an unspoken agreement on rhetoric within a group of executives.",
+        "revisionId": 1391372060,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Diane Vaughan"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 627
+      }
+    },
     "concept-observability": {
       "conceptId": "concept-observability",
       "summary": "Observability measures how well the internal states of a system can be inferred from its external outputs. In control theory, observability and controllability of linear systems are mathematical duals. The concept was introduced by Rudolf E. Kálmán for linear dynamic systems; a system built to estimate another system's state from its outputs, such as a Kalman filter, is called a state observer.",
@@ -12019,6 +12284,35 @@
         "row": 373
       }
     },
+    "concept-resilience-engineering": {
+      "conceptId": "concept-resilience-engineering",
+      "summary": "Resilience engineering is a subfield of safety science that studies how complex adaptive systems cope when they meet a surprise. Resilience here means the capabilities a system needs to deal effectively with unanticipated events, and the field examines how systems build, sustain, degrade and lose them. Researchers have studied many safety-critical domains, including aviation, anaesthesia, fire safety, space mission control, military operations, power plants, air traffic control, rail, health care and disaster response.",
+      "wikipedia": {
+        "title": "Resilience engineering",
+        "url": "https://en.wikipedia.org/wiki/Resilience_engineering",
+        "description": "Subfield of safety science research",
+        "extract": "Resilience engineering is a subfield of safety science research that focuses on understanding how complex adaptive systems cope when encountering a surprise. The term resilience in this context refers to the capabilities that a system must possess in order to deal effectively with unanticipated events. Resilience engineering examines how systems build, sustain, degrade, and lose these capabilities.\nResilience engineering researchers have studied multiple safety-critical domains, including aviation, anesthesia, fire safety, space mission control, military operations, power plants, air traffic control, rail engineering, health care, and emergency response to both natural and industrial disasters. Resilience engineering researchers have also studied the non-safety-critical domain of software operations.\nWhereas other approaches to safety (e.g., behavior-based safety, probabilistic risk assessment) focus on designing controls to prevent or mitigate specific known hazards (e.g., hazard analysis), or on assuring that a particular system is safe (e.g., safety cases), resilience engineering looks at a more general capability of systems to deal with hazards that were not previously known before they were encountered.\nIn particular, resilience engineering researchers study how people are able to cope effectively with complexity to ensure safe system operation, especially when they are experiencing time pressure. Under the resilience engineering paradigm, accidents are not attributable to human error. Instead, the assumption is that humans working in a system are always faced with goal conflicts and limited resources, requiring them to constantly make trade-offs while under time pressure. When failures happen, they are understood as being due to the system temporarily being unable to cope with complexity. Hence, resilience engineering is related to other perspectives in safety that have reassessed the nature of human error, such as the \"new look\", the \"new view\", \"safety differently\", and Safety-II.\nResilience engineering researchers ask questions such as:\nBecause incidents often involve unforeseen challenges, resilience engineering researchers often use incident analysis as a research method.",
+        "revisionId": 1381104216,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Resilience_Engineering",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Resilience_engineering"
+      },
+      "diagram": null,
+      "people": [
+        "Erik Hollnagel",
+        "Nancy Leveson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 622
+      }
+    },
     "concept-reversible-computing": {
       "conceptId": "concept-reversible-computing",
       "summary": "Reversible computing is any model of computation in which every step is time-reversible, so that the input can be perfectly reconstructed from the output. For systems that move deterministically from state to state, a key requirement is a one-to-one correspondence between each state and its successor. It is considered an unconventional approach to computation and is closely linked to quantum computing, where quantum mechanics inherently ensures reversibility.",
@@ -12144,6 +12438,27 @@
         "row": 389
       }
     },
+    "concept-root-cause-analysis": {
+      "conceptId": "concept-root-cause-analysis",
+      "summary": "Root-cause analysis (RCA) is a problem-solving method for identifying the root causes of faults or problems, widely used in IT operations, manufacturing, telecommunications, industrial process control, accident analysis, medical diagnosis and health care. It combines inductive inference — building a theory, or root, from empirical evidence — with deductive inference, testing the underlying causal mechanisms against data.",
+      "wikipedia": {
+        "title": "Root-cause analysis",
+        "url": "https://en.wikipedia.org/wiki/Root-cause_analysis",
+        "description": "Method of identifying the fundamental causes of faults or problems",
+        "extract": "In science and reliability engineering, root-cause analysis (RCA) is a method of problem solving used for identifying the root causes of faults or problems. It is widely used in IT operations, manufacturing, telecommunications, industrial process control, accident analysis (e.g., in aviation, rail transport, or nuclear plants), medical diagnosis, the healthcare industry (e.g., for epidemiology). Root-cause analysis is a form of inductive inference (first create a theory, or root, based on empirical evidence, or causes) and deductive inference (test the theory, i.e., the underlying causal mechanisms, with empirical data).\nRCA can be decomposed into four steps:\nRCA generally serves as input to a remediation process whereby corrective actions are taken to prevent the problem from recurring. The name of this process varies between application domains. According to ISO/IEC 31010, RCA may include these techniques: five whys, failure mode and effects analysis (FMEA), fault tree analysis, Ishikawa diagrams, and Pareto analysis.",
+        "revisionId": 1384160474,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 633
+      }
+    },
     "concept-rossler-attractor": {
       "conceptId": "concept-rossler-attractor",
       "summary": "The Rössler attractor is the attractor of the Rössler system, three non-linear ordinary differential equations studied by Otto Rössler in the 1970s that show chaotic dynamics tied to the fractal structure of the attractor. Rössler intended it to behave like the Lorenz attractor while being easier to analyse; orbits spiral outward around an unstable fixed point before being reinjected. He likened it to a taffy-pulling machine.",
@@ -12188,6 +12503,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 196
+      }
+    },
+    "concept-safety-culture": {
+      "conceptId": "concept-safety-culture",
+      "summary": "Safety culture is the part of organisational culture concerned with maintaining safety and complying with safety standards. It is shaped by the organisation's leadership and by the beliefs, perceptions and values employees share about risk. A good safety culture can be promoted by senior management's commitment to safety, realistic practices for handling hazards, continuous organisational learning, and care and concern for hazards shared across the workforce.",
+      "wikipedia": {
+        "title": "Safety culture",
+        "url": "https://en.wikipedia.org/wiki/Safety_culture",
+        "description": "Risk-averse attitudes",
+        "extract": "Safety culture is the element of organizational culture which is concerned with the maintenance of safety and compliance with safety standards. It is informed by the organization's leadership and the beliefs, perceptions and values that employees share in relation to risks within the organization, workplace or community. Safety culture has been described in a variety of ways: notably, the National Academies of Science and the Association of Land Grant and Public Universities have published summaries on this topic in 2014 and 2016.\nA good safety culture can be promoted by senior management commitment to safety, realistic practices for handling hazards, continuous organisational learning, and care and concern for hazards shared across the workforce. Beyond organisational learning, individual training forms the foundation from which to build a systemic safety culture.",
+        "revisionId": 1385173525,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 634
       }
     },
     "concept-sandpile-model": {
@@ -12789,6 +13125,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 130
+      }
+    },
+    "concept-site-reliability-engineering": {
+      "conceptId": "concept-site-reliability-engineering",
+      "summary": "Site reliability engineering (SRE) is a discipline of software engineering and IT infrastructure support that monitors and improves the availability and performance of deployed software systems and large services, which are expected to respond reliably through events such as deployments, hardware failures and cyberattacks. It focuses on automation and infrastructure as code, drawing on software engineering, IT infrastructure, web development and operations, and resembles DevOps in aiming to improve reliability and availability.",
+      "wikipedia": {
+        "title": "Site reliability engineering",
+        "url": "https://en.wikipedia.org/wiki/Site_reliability_engineering",
+        "description": "Use of software engineering practices for IT",
+        "extract": "Site reliability engineering (SRE) is a discipline in the field of software engineering and IT infrastructure support that monitors and improves the availability and performance of deployed software systems and large software services (which are expected to deliver reliable response times across events such as new software deployments, hardware failures, and cybersecurity attacks). There is typically a focus on automation and an infrastructure as code methodology. SRE uses elements of software engineering, IT infrastructure, web development, and operations to assist with reliability. It is similar to DevOps as they both aim to improve the reliability and availability of deployed software systems.",
+        "revisionId": 1378351869,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 636
       }
     },
     "concept-six-degrees-of-separation": {
@@ -13920,6 +14277,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 152
+      }
+    },
+    "concept-swiss-cheese-model": {
+      "conceptId": "concept-swiss-cheese-model",
+      "summary": "The Swiss cheese model of accident causation, used in risk analysis and management, likens a system's defences to slices of Swiss cheese stacked side by side, each with randomly placed and sized holes. Because the defences are layered, a weakness in one (a hole in one slice) does not in theory let a risk materialise, since the other layers still stand, avoiding a single point of failure. The model was first formally set out by James T. Reason of the University of Manchester.",
+      "wikipedia": {
+        "title": "Swiss cheese model",
+        "url": "https://en.wikipedia.org/wiki/Swiss_cheese_model",
+        "description": "Model used in risk analysis",
+        "extract": "The Swiss cheese model of accident causation is a model used in risk analysis and risk management. It likens human systems to multiple slices of Swiss cheese, which have randomly placed and sized holes in each slice, stacked side by side, in which the risk of a threat becoming a reality is mitigated by the different types of defenses which are \"layered\" behind each other. Therefore, in theory, lapses and weaknesses in one defense (e.g. a hole in one slice of cheese) do not allow a risk to materialize, since other defenses also exist (e.g. other slices of cheese), to prevent a single point of failure.\nThe model was originally formally propounded by James T. Reason of the University of Manchester, and has since gained widespread acceptance. It is sometimes called the \"cumulative act effect\". Applications include aviation safety, engineering, healthcare, emergency service organizations, and as the principle behind layered security, as used in computer security and IT's defense in depth.\nAlthough the Swiss cheese model is respected and considered a useful method of relating concepts, it has been subject to criticism that it is used too broadly, and without enough other models or support.",
+        "revisionId": 1365795965,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "James Reason"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 626
       }
     },
     "concept-symbiogenesis": {
@@ -16071,6 +16451,20 @@
         "row": 539
       }
     },
+    "Baruch Fischhoff": {
+      "name": "Baruch Fischhoff",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Baruch Fischhoff",
+        "url": "https://en.wikipedia.org/wiki/Baruch_Fischhoff",
+        "description": "American academic (born 1946)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 614
+      }
+    },
     "Bengt-Åke Lundvall": {
       "name": "Bengt-Åke Lundvall",
       "researcherId": null,
@@ -16517,6 +16911,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 190
+      }
+    },
+    "Charles Perrow": {
+      "name": "Charles Perrow",
+      "researcherId": "person-charles-perrow",
+      "wikipedia": {
+        "title": "Charles Perrow",
+        "url": "https://en.wikipedia.org/wiki/Charles_Perrow",
+        "description": "American sociologist (1925–2019)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 608
       }
     },
     "Charles Tiebout": {
@@ -17191,6 +17599,20 @@
         "row": 122
       }
     },
+    "Diane Vaughan": {
+      "name": "Diane Vaughan",
+      "researcherId": "person-diane-vaughan",
+      "wikipedia": {
+        "title": "Diane Vaughan",
+        "url": "https://en.wikipedia.org/wiki/Diane_Vaughan",
+        "description": "American sociologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 611
+      }
+    },
     "Didier Sornette": {
       "name": "Didier Sornette",
       "researcherId": "person-didier-sornette",
@@ -17231,6 +17653,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 505
+      }
+    },
+    "Don Norman": {
+      "name": "Don Norman",
+      "researcherId": "person-don-norman",
+      "wikipedia": {
+        "title": "Don Norman",
+        "url": "https://en.wikipedia.org/wiki/Don_Norman",
+        "description": "American researcher, professor, and writer (born 1935)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 613
       }
     },
     "Donald Hebb": {
@@ -19347,6 +19783,20 @@
         "row": 592
       }
     },
+    "James Reason": {
+      "name": "James Reason",
+      "researcherId": "person-james-reason",
+      "wikipedia": {
+        "title": "James Reason",
+        "url": "https://en.wikipedia.org/wiki/James_Reason",
+        "description": "British psychologist (1938–2025)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 610
+      }
+    },
     "James Surowiecki": {
       "name": "James Surowiecki",
       "researcherId": "person-james-surowiecki",
@@ -19961,6 +20411,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 362
+      }
+    },
+    "Kathleen Sutcliffe": {
+      "name": "Kathleen Sutcliffe",
+      "researcherId": "person-kathleen-sutcliffe",
+      "wikipedia": {
+        "title": "Kathleen M. Sutcliffe",
+        "url": "https://en.wikipedia.org/wiki/Kathleen_M._Sutcliffe",
+        "description": "American academic (born 1950)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 609
       }
     },
     "Kenneth Boulding": {
@@ -22733,6 +23197,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 174
+      }
+    },
+    "Sidney Dekker": {
+      "name": "Sidney Dekker",
+      "researcherId": "person-sidney-dekker",
+      "wikipedia": {
+        "title": "Sidney Dekker",
+        "url": "https://en.wikipedia.org/wiki/Sidney_Dekker",
+        "description": "Dutch-Australian professor"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 612
       }
     },
     "Sidney Nagel": {
