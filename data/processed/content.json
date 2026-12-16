@@ -615,6 +615,29 @@
         "row": 624
       }
     },
+    "concept-arrows-impossibility-theorem": {
+      "conceptId": "concept-arrows-impossibility-theorem",
+      "summary": "Arrow's impossibility theorem is a key result in social choice theory, proved by the American economist Kenneth Arrow. It shows that no group decision procedure based on ordinal rankings of alternatives can satisfy the requirements of rational choice; in particular, none can satisfy independence of irrelevant alternatives — the principle that the choice between A and B should not depend on some unrelated third option C. It is often cited to show that no ranked voting rule can eliminate the spoiler effect.",
+      "wikipedia": {
+        "title": "Arrow's impossibility theorem",
+        "url": "https://en.wikipedia.org/wiki/Arrow's_impossibility_theorem",
+        "description": "Proof all ranked voting rules have spoilers",
+        "extract": "Arrow's impossibility theorem is a key result in social choice theory, proved by American economist Kenneth Arrow. It shows that no group decision-making procedure based on ordinal utilities (citizens' rankings of different alternatives) can satisfy the requirements of rational choice. Specifically, no such rule can satisfy independence of irrelevant alternatives, the principle that a choice between two alternatives A and B should not depend on the quality of some third, unrelated option, C.\nThe result is often cited in discussions of voting rules, where it shows no ranked voting rule can eliminate the spoiler effect. This result was first shown by the Marquis de Condorcet, whose voting paradox showed that majority rule can be self-contradictory (non-transitive). Arrow's theorem generalizes Condorcet's findings to include non-majoritarian rules like oligarchies, collective leadership, or consensus decision-making.\nWhile the impossibility theorem shows all ranked voting rules must have spoilers, the frequency of spoilers differs dramatically by rule. Plurality-rule methods like choose-one and instant-runoff voting are highly sensitive to spoilers, creating them even in some situations where they are not mathematically necessary (e.g. in center squeezes). In contrast, majority-rule (Condorcet) methods of ranked voting uniquely minimize the number of spoiled elections by restricting them to voting cycles, which are rare in ideologically driven elections. Under some models of voter preferences (like the left-right spectrum assumed in the median voter theorem), spoilers disappear entirely for these methods.\nRated voting rules, where voters assign a separate grade to each candidate, are not affected by Arrow's theorem. Arrow initially asserted the information provided by these systems was meaningless and therefore could not be used to prevent paradoxes, leading him to overlook them. However, Arrow would later describe this as a mistake, admitting rules based on cardinal utilities (such as score and approval voting) are not subject to his theorem.",
+        "revisionId": 1391875361,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Kenneth Arrow"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 669
+      }
+    },
     "concept-artificial-intelligence": {
       "conceptId": "concept-artificial-intelligence",
       "summary": "Artificial intelligence is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception and decision-making, and the research field that develops methods enabling machines to perceive their environment and act to achieve defined goals. Its traditional goals include learning, reasoning, knowledge representation, planning, natural language processing and perception, pursued with search and optimisation, formal logic, artificial neural networks and statistical methods.",
@@ -5273,6 +5296,30 @@
         "row": 180
       }
     },
+    "concept-evolutionarily-stable-strategy": {
+      "conceptId": "concept-evolutionarily-stable-strategy",
+      "summary": "An evolutionarily stable strategy (ESS) is a strategy, or set of strategies, that cannot be displaced once a population adopts it in a given environment — no alternative, whether novel or initially rare, can invade. Introduced by John Maynard Smith and George R. Price in 1972–73, it is an important concept in behavioural ecology, evolutionary psychology, game theory and economics. In game-theoretic terms an ESS is a refinement of the Nash equilibrium.",
+      "wikipedia": {
+        "title": "Evolutionarily stable strategy",
+        "url": "https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy",
+        "description": "Solution concept in game theory",
+        "extract": "An evolutionarily stable strategy (ESS) is a strategy (or set of strategies) that is impermeable when adopted by a population in adaptation to a specific environment, that is to say it cannot be displaced by an alternative strategy (or set of strategies) which may be novel or initially rare. Introduced by John Maynard Smith and George R. Price in 1972/3, it is an important concept in behavioural ecology, evolutionary psychology, mathematical game theory and economics, with applications in other fields such as anthropology, philosophy and political science.\nIn game-theoretical terms, an ESS is an equilibrium refinement of the Nash equilibrium, being a Nash equilibrium that is also \"evolutionarily stable.\" Thus, once fixed in a population, natural selection alone is sufficient to prevent alternative (mutant) strategies from replacing it (although this does not preclude the possibility that a better strategy, or set of strategies, will emerge in response to selective pressures resulting from environmental change).",
+        "revisionId": 1385619317,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fitness-landscape",
+      "people": [
+        "John Maynard Smith",
+        "George Price"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 660
+      }
+    },
     "concept-evolutionary-ai": {
       "conceptId": "concept-evolutionary-ai",
       "summary": "Evolutionary computation is a family of global-optimisation algorithms inspired by biological evolution, and the subfield of computational intelligence and soft computing that studies them — population-based, trial-and-error problem solvers of a metaheuristic or stochastic character. An initial set of candidate solutions is generated and updated iteratively: each generation stochastically removes less desired solutions, introduces random changes and, in some methods, mixes parental information.",
@@ -5391,6 +5438,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 297
+      }
+    },
+    "concept-evolutionary-game-theory": {
+      "conceptId": "concept-evolutionary-game-theory",
+      "summary": "Evolutionary game theory is the application of game theory to evolving populations in biology, providing a framework of contests, strategies and analytics in which Darwinian competition can be modelled. It originated in 1973 with John Maynard Smith and George R. Price's formalisation of contests as strategies and of mathematical criteria for predicting the outcome of competing strategies. Unlike classical game theory, it focuses on the dynamics of strategy change, which depend on how frequent the competing strategies are in the population.",
+      "wikipedia": {
+        "title": "Evolutionary game theory",
+        "url": "https://en.wikipedia.org/wiki/Evolutionary_game_theory",
+        "description": "Application of game theory to evolving populations in biology",
+        "extract": "Evolutionary game theory (EGT) is the application of game theory to evolving populations in biology. It defines a framework of contests, strategies, and analytics into which Darwinian competition can be modelled. It originated in 1973 with John Maynard Smith and George R. Price's formalisation of contests, analysed as strategies, and the mathematical criteria that can be used to predict the results of competing strategies.\nEvolutionary game theory differs from classical game theory in focusing more on the dynamics of strategy change. This is influenced by the frequency of the competing strategies in the population.\nEvolutionary game theory has helped to explain the basis of altruistic behaviours in Darwinian evolution. It has in turn become of interest to economists, sociologists, anthropologists, and philosophers.\nMoreover, given evolutionary game theory's ability to model the decision-making dynamics of interacting agents over time, evolutionary game theoretic models have found applications in a range of other fields including control engineering and traffic modeling.",
+        "revisionId": 1391767882,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "adaptive-agents",
+      "people": [
+        "John Maynard Smith",
+        "George Price"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 659
       }
     },
     "concept-evolutionary-systems": {
@@ -6110,6 +6181,30 @@
         "row": 618
       }
     },
+    "concept-game-theory": {
+      "conceptId": "concept-game-theory",
+      "summary": "Game theory is the field of economics that models strategic interactions between rational agents as \"games\" between \"players\". It is a scientific way of describing, predicting, evaluating and selecting choices, or actions, often with a view to maximising one or more players' payoffs. It is applied across the natural, formal and social sciences — biology, computer science, economics, law, logic, political science, systems science and philosophy — and its subfields include algorithmic, behavioural, combinatorial and evolutionary game theory.",
+      "wikipedia": {
+        "title": "Game theory",
+        "url": "https://en.wikipedia.org/wiki/Game_theory",
+        "description": "Mathematical models of strategic interactions",
+        "extract": "Game theory is the field of economics that models strategic interactions between rational agents as \"games\" between \"players\". It is a scientific method of describing, predicting, evaluating, and selecting choices (or \"actions\"), often with the view of maximizing utility outcomes (or \"payoffs\") for one or more players.\nGame theory has applications in the natural, formal and social sciences, including biology, computer science, economics, law, logic, political science, systems science, and philosophy. Subfields of game theory include algorithmic game theory, behavioral game theory, combinatorial game theory, evolutionary game theory, and quantum game theory.\nIn 1994, the Nobel Prize in economics was awarded to the mathematician John Nash, the economist John Harsanyi, and the economist Reinhard Selten for their pioneering work in game theory. Since then, game theorists who were awarded the Nobel include Thomas Schelling and Robert Aumann (2005), Leonid Hurwicz, Eric Maskin, and Roger Myerson (2007), Alvin E. Roth and Lloyd S. Shapley (2012), Jean Tirole (2014), and Paul Milgrom and Robert B. Wilson (2020).",
+        "revisionId": 1390623367,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "adaptive-agents",
+      "people": [
+        "John von Neumann",
+        "Oskar Morgenstern"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 656
+      }
+    },
     "concept-garbage-can-model": {
       "conceptId": "concept-garbage-can-model",
       "summary": "The garbage can model describes the chaotic reality of organisational decision-making in an \"organized anarchy\". It comes from the 1972 paper A Garbage Can Model of Organizational Choice by Michael D. Cohen, James G. March and Johan P. Olsen. Organised anarchies are organisations or decision situations marked by problematic preferences, unclear technology and fluid participation — traits that can partly describe any organisation some of the time.",
@@ -6701,6 +6796,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 465
+      }
+    },
+    "concept-hawk-dove-game": {
+      "conceptId": "concept-hawk-dove-game",
+      "summary": "The game of chicken, also called the hawk–dove or snowdrift game, is a two-player model of conflict in game theory. The ideal outcome is for one player to yield, avoiding the worst outcome in which neither does, but each tries to avoid yielding out of pride, not wanting to look like a \"chicken\". The name comes from a game in which two drivers head toward each other on a collision course: one must swerve, or both may die.",
+      "wikipedia": {
+        "title": "Chicken (game)",
+        "url": "https://en.wikipedia.org/wiki/Chicken_(game)",
+        "description": "Model of conflict for two players in game theory",
+        "extract": "The game of chicken, also known as the hawk-dove game or snowdrift game, is a model of conflict for two players in game theory. The principle of the game is that while the ideal outcome is for one player to yield (to avoid the worst outcome if neither yields), individuals try to avoid it out of pride, not wanting to look like \"chickens\". The players may taunt each other to increase the shame of yielding. When one player yields the conflict is avoided and the game ends.\nThe name \"chicken\" has its origins in a game in which two drivers drive toward each other on a collision course: one must swerve, or both may die in the crash, but if one driver swerves and the other does not, the one who swerved will be called a \"chicken\", meaning a coward; this terminology is most prevalent in political science and economics. The name \"hawk–dove\" refers to a situation in which there is a competition for a shared resource and the contestants can choose either conciliation or conflict; this terminology is most commonly used in biology and evolutionary game theory. From a game-theoretic point of view, \"chicken\" and \"hawk–dove\" are identical. The game has also been used to describe the mutual assured destruction of nuclear warfare, especially the sort of brinkmanship involved in the Cuban Missile Crisis.",
+        "revisionId": 1371887068,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "John Maynard Smith",
+        "George Price"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 665
       }
     },
     "concept-heavy-tailed-distributions": {
@@ -9502,6 +9621,30 @@
         "row": 158
       }
     },
+    "concept-mean-field-games": {
+      "conceptId": "concept-mean-field-games",
+      "summary": "Mean-field game theory studies strategic decision-making by small interacting agents in very large populations, at the intersection of game theory, stochastic analysis and control theory. The name comes from mean-field theory in physics, which treats systems of many particles each with negligible individual effect. Each agent solves its own optimisation problem taking others' decisions into account, and because the population is large the number of agents can be taken to infinity.",
+      "wikipedia": {
+        "title": "Mean-field game theory",
+        "url": "https://en.wikipedia.org/wiki/Mean-field_game_theory",
+        "description": "Study of strategic decision making",
+        "extract": "Mean-field game theory is the study of strategic decision making by small interacting agents in very large populations. It lies at the intersection of game theory with stochastic analysis and control theory. The use of the term \"mean field\" is inspired by mean-field theory in physics, which considers the behavior of systems of large numbers of particles where individual particles have negligible impacts upon the system. In other words, each agent acts according to his minimization or maximization problem taking into account other agents’ decisions and because their population is large we can assume the number of agents goes to infinity and a representative agent exists.\nIn traditional game theory, the subject of study is usually a game with two players and discrete time space, and extends the results to more complex situations by induction. However, for games in continuous time with continuous states (differential games or stochastic differential games) this strategy cannot be used because of the complexity that the dynamic interactions generate. On the other hand with MFGs we can handle large numbers of players through the mean representative agent and at the same time describe complex state dynamics.\nThis class of problems was considered in the economics literature by Boyan Jovanovic and Robert W. Rosenthal, in the engineering literature by Minyi Huang, Roland Malhame, and Peter E. Caines and independently and around the same time by mathematicians Jean-Michel Lasry and Pierre-Louis Lions.\nIn continuous time a mean-field game is typically composed of a Hamilton–Jacobi–Bellman equation that describes the optimal control problem of an individual and a Fokker–Planck equation that describes the dynamics of the aggregate distribution of agents. Under fairly general assumptions it can be proved that a class of mean-field games is the limit as N→∞ of an N-player Nash equilibrium.\nA related concept to that of mean-field games is \"mean-field-type control\". In this case, a social planner controls the distribution of states and chooses a control strategy. The solution to a mean-field-type control problem can typically be expressed as a dual adjoint Hamilton–Jacobi–Bellman equation coupled with Kolmogorov equation. Mean-field-type game theory is the multi-agent generalization of the single-agent mean-field-type control.",
+        "revisionId": 1388498672,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Pierre-Louis Lions",
+        "Peter Caines"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 671
+      }
+    },
     "concept-mean-field-theory": {
       "conceptId": "concept-mean-field-theory",
       "summary": "Mean-field theory, or self-consistent field theory, studies high-dimensional random models of many interacting components through a simpler model that approximates the original by averaging over degrees of freedom. Its main idea is to replace all the interactions acting on any one body with an average, or effective, interaction.",
@@ -9523,6 +9666,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 467
+      }
+    },
+    "concept-mechanism-design": {
+      "conceptId": "concept-mechanism-design",
+      "summary": "Mechanism design, sometimes called implementation theory or institution design, is a branch of economics and game theory that studies how to construct rules — mechanisms or institutions — that produce good outcomes by some predefined measure, even when the designer does not know the players' true preferences or information. It focuses on solution concepts for a class of private-information games and has broad applications, from market design to voting theory in political science.",
+      "wikipedia": {
+        "title": "Mechanism design",
+        "url": "https://en.wikipedia.org/wiki/Mechanism_design",
+        "description": "Field of economics and game theory",
+        "extract": "Mechanism design (sometimes implementation theory or institution design) is a branch of economics and game theory. It studies how to construct rules—called mechanisms or institutions—that produce good outcomes according to some predefined metric, even when the designer does not know the players' true preferences or what information they have. Mechanism design thus focuses on the study of solution concepts for a class of private-information games.\nMechanism design has broad applications, including traditional domains of economics such as market design, but also political science (through voting theory). It is a foundational component in the operation of the internet, being used in networked systems (such as inter-domain routing), e-commerce, and advertisement auctions by Facebook and Google.\nBecause it starts with the end of the game (a particular result), then works backwards to find a game that implements it, it is sometimes described as reverse game theory. Leonid Hurwicz explains that \"in a design problem, the goal function is the main given, while the mechanism is the unknown. Therefore, the design problem is the inverse of traditional economic theory, which is typically devoted to the analysis of the performance of a given mechanism.\"\nThe 2007 Nobel Memorial Prize in Economic Sciences was awarded to Leonid Hurwicz, Eric Maskin, and Roger Myerson \"for having laid the foundations of mechanism design theory.\" The related works of William Vickrey that established the field earned him the 1996 Nobel prize.",
+        "revisionId": 1391437927,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Leonid Hurwicz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 667
       }
     },
     "concept-mechanistic-interpretability": {
@@ -10227,6 +10393,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 353
+      }
+    },
+    "concept-nash-equilibrium": {
+      "conceptId": "concept-nash-equilibrium",
+      "summary": "A Nash equilibrium is a situation in a game in which no player could gain more by changing their own strategy while the others keep theirs fixed. If every player has chosen a strategy — a plan of action based on what has happened so far — and none can increase their expected payoff by switching alone, the set of choices is a Nash equilibrium. It is the most commonly used solution concept for non-cooperative games.",
+      "wikipedia": {
+        "title": "Nash equilibrium",
+        "url": "https://en.wikipedia.org/wiki/Nash_equilibrium",
+        "description": "Solution concept of a non-cooperative game",
+        "extract": "In game theory, a Nash equilibrium is a situation where no player could gain more by changing their own strategy (holding all other players' strategies fixed) in a game. A Nash equilibrium is the most commonly used solution concept for non-cooperative games.\nIf each player has chosen a strategy — an action plan based on what has happened so far in the game — and no individual player can increase their own expected payoff by changing their strategy while the other players keep theirs unchanged, then the current set of strategy choices constitutes a Nash equilibrium.\nIf two players Alice and Bob choose strategies A and B, (A, B) is a Nash equilibrium if Alice has no other strategy available that does better than A at maximizing her payoff in response to Bob choosing B, and Bob has no other strategy available that does better than B at maximizing his payoff in response to Alice choosing A. In a game in which Carol and Dan are also players, (A, B, C, D) is a Nash equilibrium if A is Alice's best response to (B, C, D), B is Bob's best response to (A, C, D), and so forth.\nThe concept of a Nash equilibrium dates back to the time of Cournot, who in 1838 applied it to his model of competition in an oligopoly. John Nash showed that there is a Nash equilibrium, possibly in mixed strategies, for every finite game.",
+        "revisionId": 1389098783,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "John Nash"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 657
       }
     },
     "concept-negative-feedback": {
@@ -11921,6 +12110,55 @@
         "row": 637
       }
     },
+    "concept-price-of-anarchy": {
+      "conceptId": "concept-price-of-anarchy",
+      "summary": "The price of anarchy is a concept in economics and game theory that measures how much a system's efficiency degrades because of the selfish behaviour of its agents. In a city's transport system, for example, it is the ratio between the average travel time when each traveller picks their own route and when a central authority assigns routes to minimise it. More generally the system is modelled as a game and efficiency is some function of its outcomes.",
+      "wikipedia": {
+        "title": "Price of anarchy",
+        "url": "https://en.wikipedia.org/wiki/Price_of_anarchy",
+        "description": "Concept in economics and game theory",
+        "extract": "The Price of Anarchy (PoA) is a concept in economics and game theory that measures how the efficiency of a system degrades due to selfish behavior of its agents. It is a general notion that can be extended to diverse systems and notions of efficiency. For example, consider the system of transportation of a city and many agents trying to go from some initial location to a destination. Here, efficiency means the average time for an agent to reach the destination. In the 'centralized' solution, a central authority can tell each agent which path to take in order to minimize the average travel time. In the 'decentralized' version, each agent chooses its own path. The Price of Anarchy measures the ratio between average travel time in the two cases.\nUsually the system is modeled as a game and the efficiency is some function of the outcomes (e.g. maximum delay in a network, congestion in a transportation system, social welfare in an auction, etc.). Different concepts of equilibrium can be used to model the selfish behavior of the agents, among which the most common is the Nash equilibrium. Different flavors of Nash equilibrium lead to variations of the notion of Price of Anarchy as Pure Price of Anarchy (for deterministic equilibria), Mixed Price of Anarchy (for randomized equilibria), and Bayes–Nash Price of Anarchy (for games with incomplete information). Solution concepts other than Nash equilibrium lead to variations such as the Price of Sinking.\nThe term Price of Anarchy was first used by Elias Koutsoupias and Christos Papadimitriou, but the idea of measuring inefficiency of equilibrium is older. The concept in its current form was designed to be the analogue of the 'approximation ratio' in an approximation algorithm or the 'competitive ratio' in an online algorithm. This is in the context of the current trend of analyzing games using algorithmic lenses (algorithmic game theory).",
+        "revisionId": 1377989616,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Elias Koutsoupias",
+        "Christos Papadimitriou"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 670
+      }
+    },
+    "concept-prisoners-dilemma": {
+      "conceptId": "concept-prisoners-dilemma",
+      "summary": "The prisoner's dilemma is a thought experiment in game theory involving two rational agents, each of whom can cooperate for mutual benefit or betray the other (\"defect\") for individual gain. The dilemma is that defecting is rational for each, yet mutual cooperation pays each more. Merrill Flood and Melvin Dresher devised it at the RAND Corporation in 1950; John Nash remarked that rational behaviour in the repeated game can differ from that in a single round, anticipating the result that cooperation can emerge in repeated interactions.",
+      "wikipedia": {
+        "title": "Prisoner's dilemma",
+        "url": "https://en.wikipedia.org/wiki/Prisoner's_dilemma",
+        "description": "Standard example in game theory",
+        "extract": "In game theory, the prisoner's dilemma is a thought experiment involving two rational agents, each of whom can either cooperate for mutual benefit or betray his partner (\"defect\") for individual gain. The dilemma arises from the fact that while defecting is rational for each agent, cooperation yields a higher payoff for each. The puzzle was designed by Merrill Flood and Melvin Dresher in 1950 during their work at the RAND Corporation. They invited economist Armen Alchian and mathematician John Williams to play a hundred rounds of the game, observing that Alchian and Williams often chose to cooperate. When asked about the results, John Nash remarked that rational behavior in the iterated version of the game can differ from that in a single-round version. This insight anticipated a key result in game theory: cooperation can emerge in repeated interactions, even in situations where it is not rational in a one-off interaction.\nAlbert W. Tucker later named the game the \"prisoner's dilemma\" by framing the rewards in terms of prison sentences. The prisoner's dilemma models many real-world situations involving strategic behavior. In casual usage, the label \"prisoner's dilemma\" is applied to any situation in which two entities can gain important benefits by cooperating or suffer by failing to do so, but find it difficult or expensive to coordinate their choices.",
+        "revisionId": 1391425656,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "adaptive-agents",
+      "people": [
+        "Merrill Flood",
+        "Melvin Dresher",
+        "Albert Tucker"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 658
+      }
+    },
     "concept-probabilistic-automata": {
       "conceptId": "concept-probabilistic-automata",
       "summary": "A probabilistic automaton generalises the nondeterministic finite automaton by attaching a probability to each transition, so its transition function becomes a transition matrix; it thereby also generalises Markov chains. The languages it recognises are called stochastic languages and include the regular languages. The concept was introduced by Michael O. Rabin in 1963.",
@@ -12041,6 +12279,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 588
+      }
+    },
+    "concept-public-goods-game": {
+      "conceptId": "concept-public-goods-game",
+      "summary": "The public goods game is a standard game of experimental economics. Players secretly choose how many of their private tokens to put into a public pot; each player's payoff is what they kept plus their share of the public good — the sum of contributions multiplied by a factor. The game is used to study altruism and cooperation between individuals.",
+      "wikipedia": {
+        "title": "Public goods game",
+        "url": "https://en.wikipedia.org/wiki/Public_goods_game",
+        "description": "Experimental economics game",
+        "extract": "The public goods game is a standard of experimental economics. In the basic game, subjects secretly choose how many of their private tokens to put into a public pot. The payoff of each player is their \"private consumption\" (their endowment minus their contribution) plus their benefit from the \"public good\" (the sum of contributions multiplied by a factor). The game is used to study degree of altruism and cooperation between individuals.",
+        "revisionId": 1388553791,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ernst Fehr"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 663
       }
     },
     "concept-punctuated-equilibrium": {
@@ -12632,6 +12893,27 @@
         "row": 471
       }
     },
+    "concept-replicator-dynamics": {
+      "conceptId": "concept-replicator-dynamics",
+      "summary": "The replicator equation is a dynamical system used in evolutionary game theory to model how the frequencies of strategies in a population change over time. It is a deterministic, monotone, nonlinear and non-innovative dynamic capturing natural selection in strategic interactions: strategies with above-average fitness grow in frequency while less successful ones decline. Unlike other replication models, such as the quasispecies model, it lets each type's fitness depend on the current distribution of the population.",
+      "wikipedia": {
+        "title": "Replicator equation",
+        "url": "https://en.wikipedia.org/wiki/Replicator_equation",
+        "description": "Dynamical system",
+        "extract": "In mathematics, the replicator equation is a type of dynamical system used in evolutionary game theory to model how the frequency of strategies in a population changes over time. It is a deterministic, monotone, non-linear, and non-innovative dynamic that captures the principle of natural selection in strategic interactions.\nThe replicator equation describes how strategies with higher-than-average fitness increase in frequency, while less successful strategies decline. Unlike other models of replication—such as the quasispecies model—the replicator equation allows the fitness of each type to depend dynamically on the distribution of population types, making the fitness function an endogenous component of the system. This allows it to model frequency-dependent selection, where the success of a strategy depends on its prevalence relative to others.\nAnother key difference from the quasispecies model is that the replicator equation does not include mechanisms for mutation or the introduction of new strategies, and is thus considered non-innovative. It assumes all strategies are present from the outset and models only the relative growth or decline of their proportions over time.\nReplicator dynamics have been widely applied in fields such as biology (to study evolution and population dynamics), economics (to analyze bounded rationality and strategy evolution), and machine learning (particularly in multi-agent systems and reinforcement learning).",
+        "revisionId": 1314927187,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 661
+      }
+    },
     "concept-reservoir-computing": {
       "conceptId": "concept-reservoir-computing",
       "summary": "Reservoir computing is a framework for computation, derived from recurrent neural network theory, that maps input signals into higher-dimensional spaces through the dynamics of a fixed, nonlinear system called a reservoir. The reservoir is treated as a black box, and only a simple readout is trained to map its state to the desired output. Its benefits are that training happens only at the readout stage, and that the computational power of naturally available systems, classical or quantum, can be used to reduce the effective computational cost.",
@@ -13083,6 +13365,29 @@
         "row": 61
       }
     },
+    "concept-schelling-point": {
+      "conceptId": "concept-schelling-point",
+      "summary": "In game theory, a focal point, or Schelling point, is a solution people tend to choose by default, without communicating, in order to avoid coordination failure. The American economist Thomas Schelling introduced it in The Strategy of Conflict (1960), observing that people can often align their intentions or expectations with others if each knows the other is trying to do the same, so their actions converge on a point that stands out from its surroundings.",
+      "wikipedia": {
+        "title": "Focal point (game theory)",
+        "url": "https://en.wikipedia.org/wiki/Focal_point_(game_theory)",
+        "description": "Concept in game theory",
+        "extract": "In game theory, a focal point (or Schelling point) is a solution that people tend to choose by default in the absence of communication in order to avoid coordination failure. The concept was introduced by the American economist Thomas Schelling in his book The Strategy of Conflict (1960). Schelling states that \"[p]eople can often concert their intentions or expectations with others if each knows that the other is trying to do the same\" in a cooperative situation (p. 57), so their action would converge on a focal point which has some kind of prominence compared with the environment. However, the conspicuousness of the focal point depends on time, place and people themselves. It may not be a definite solution.",
+        "revisionId": 1319350955,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Thomas Schelling"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 668
+      }
+    },
     "concept-schelling-segregation-model": {
       "conceptId": "concept-schelling-segregation-model",
       "summary": "Schelling's model of segregation is an agent-based model developed by the economist Thomas Schelling. It includes no outside pressure to segregate, yet shows that people with only a mild preference for their own group can still produce a highly segregated society.",
@@ -13510,6 +13815,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 139
+      }
+    },
+    "concept-signaling-games": {
+      "conceptId": "concept-signaling-games",
+      "summary": "A signalling game is a type of dynamic Bayesian game in which one player takes an action — the signal — to convey information to another, with false signals being more costly to send. A manufacturer may offer a warranty to signal that its product is unlikely to break down; a classic example is a worker who earns a college degree not because it raises their skill but because it conveys their ability to employers.",
+      "wikipedia": {
+        "title": "Signaling game",
+        "url": "https://en.wikipedia.org/wiki/Signaling_game",
+        "description": "Game class in game theory",
+        "extract": "In game theory, a signaling game is a type of a dynamic Bayesian game.\nThe essence of a signaling game is that one player takes action, the signal, to convey information to another player. Sending the signal is more costly if the information is false. A manufacturer, for example, might provide a warranty for its product to signal to consumers that it is unlikely to break down. A traditional example is a worker who acquires a college degree not because it increases their skill but because it conveys their ability to employers.\nA simple signaling game would have two players: the sender and the receiver. The sender has one of two types, which might be called \"desirable\" and \"undesirable,\" with different payoff functions. The receiver knows the probability of each type but not which one this particular sender has. The receiver has just one possible type.\nThe sender moves first, choosing an action called the \"signal\" or \"message\" (though the term \"message\" is more often used in non-signaling \"cheap talk\" games where sending messages is costless). The receiver moves second, after observing the signal.\nThe two players receive payoffs dependent on the sender's type, the message chosen by the sender, and the action chosen by the receiver.\nThe tension in the game is that the sender wants to persuade the receiver that they have the desirable type, so they try to choose a signal. Whether this succeeds depends on whether the undesirable type would send the same signal and how the receiver interprets the signal.",
+        "revisionId": 1388601270,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "information-channel",
+      "people": [
+        "David Lewis",
+        "Michael Spence",
+        "Brian Skyrms"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 672
       }
     },
     "concept-simulated-annealing": {
@@ -14253,6 +14583,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 470
+      }
+    },
+    "concept-stag-hunt": {
+      "conceptId": "concept-stag-hunt",
+      "summary": "The stag hunt, also called the assurance game, trust dilemma or common-interest game, describes a situation in which players would do better by cooperating towards an ambitious goal — hunting a stag together, which succeeds — but can choose a safer option, hunting a hare alone, that protects them from the worst outcome of hunting a stag alone while the other hunts a hare. It sets up a stylised conflict between safety and social cooperation.",
+      "wikipedia": {
+        "title": "Stag hunt",
+        "url": "https://en.wikipedia.org/wiki/Stag_hunt",
+        "description": "Conflict between safety and cooperation",
+        "extract": "In game theory, the stag hunt (also referred to as the assurance game, trust dilemma or common interest game) describes a situation or game where participants would be better off cooperating to achieve a more ambitious goal (hunting a stag together, which succeeds), but can choose a safer option (hunting a hare on one's own) that protects them from a bad outcome (hunting a stag alone, which fails, while the other hunts a hare). This sets up a stylized conflict between safety and social cooperation based on the mathematical payoffs of each option.\nIn the most common account of this dilemma, two hunters must decide separately, and without the other knowing, whether to hunt a stag or a hare. However, both hunters know the only way to successfully hunt a stag is with the other's help. One hunter can catch a hare alone with less effort and less time, but it is worth far less than a stag and has much less meat. But both hunters would be better off if both choose the more ambitious and more rewarding goal of getting the stag, giving up some autonomy in exchange for the other hunter's cooperation and added might.\nThis situation is often seen as a useful analogy for many kinds of social cooperation, such as international agreements on climate change.\nThe stag hunt problem originated with philosopher Jean-Jacques Rousseau in his Discourse on Inequality, although the most common mathematized formulation differs from the original presentation.",
+        "revisionId": 1390509356,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Jean-Jacques Rousseau"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 664
       }
     },
     "concept-statistical-complexity": {
@@ -15423,6 +15776,30 @@
         "row": 275
       }
     },
+    "concept-tit-for-tat": {
+      "conceptId": "concept-tit-for-tat",
+      "summary": "Tit for tat is an English saying meaning \"equivalent retaliation\", first recorded in 1558, and a highly effective strategy in game theory. An agent using it cooperates first, then copies the opponent's previous move: it cooperates if the opponent cooperated and defects if not. This is similar to reciprocal altruism in biology.",
+      "wikipedia": {
+        "title": "Tit for tat",
+        "url": "https://en.wikipedia.org/wiki/Tit_for_tat",
+        "description": "English saying meaning \"equivalent retaliation\"",
+        "extract": "Tit for tat is an English saying meaning \"equivalent retaliation\". It is an alternation of tip for tap \"blow for blow\", first recorded in 1558.\nIt is also a highly effective strategy in game theory. An agent using this strategy will first cooperate, then subsequently replicate an opponent's previous action. If the opponent previously was cooperative, the agent is cooperative. If not, the agent defects. This is similar to reciprocal altruism in biology.",
+        "revisionId": 1388648355,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Anatol Rapoport",
+        "Robert Axelrod"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 662
+      }
+    },
     "concept-topological-data-analysis": {
       "conceptId": "concept-topological-data-analysis",
       "summary": "Topological data analysis is an approach to analysing datasets with techniques from topology. Extracting information from high-dimensional, incomplete and noisy data is generally hard; topological data analysis provides a general framework that is insensitive to the particular metric chosen and offers dimensionality reduction and robustness to noise.",
@@ -15732,6 +16109,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 82
+      }
+    },
+    "concept-ultimatum-game": {
+      "conceptId": "concept-ultimatum-game",
+      "summary": "The ultimatum game is a popular experimental-economics game in which two players decide how to divide a sum of money; it was first described by John Harsanyi in 1961. The proposer offers a division and the responder either accepts, in which case the money is split as proposed, or rejects, in which case neither gets anything. It is usually played as a one-shot interaction to isolate immediate reactions to fairness.",
+      "wikipedia": {
+        "title": "Ultimatum game",
+        "url": "https://en.wikipedia.org/wiki/Ultimatum_game",
+        "description": "Game in economic experiments",
+        "extract": "The ultimatum game is a popular experimental economics game in which two players interact to decide how to divide a sum of money, first described by Nobel laureate John Harsanyi in 1961. The first player, the proposer, proposes a division of the sum with the second player, the responder. The responder can either accept the proposed division or reject it. If the responder accepts, the money is split according to the proposal; if the responder rejects, neither player receives anything. Both players know in advance the rules of the game.\nThe game is typically designed as a one-shot interaction to isolate immediate reactions to fairness, thereby minimizing the influence of potential future interactions. However, even within this one-shot context, participants' decision-making processes may implicitly involve considering the potential consequences of repeated interactions, due to the fact that humans have evolved within societies that interact repeatedly. This design is crucial for observing pure, unadulterated responses to the proposed division.",
+        "revisionId": 1390058839,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Werner Güth"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 666
       }
     },
     "concept-undecidability": {
@@ -16456,6 +16856,20 @@
         "row": 532
       }
     },
+    "Albert Tucker": {
+      "name": "Albert Tucker",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Albert W. Tucker",
+        "url": "https://en.wikipedia.org/wiki/Albert_W._Tucker",
+        "description": "Canadian mathematician (1905–1995)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 632
+      }
+    },
     "Albert-László Barabási": {
       "name": "Albert-László Barabási",
       "researcherId": "person-albert-laszlo-barabasi",
@@ -17072,6 +17486,20 @@
         "row": 79
       }
     },
+    "Brian Skyrms": {
+      "name": "Brian Skyrms",
+      "researcherId": "person-brian-skyrms",
+      "wikipedia": {
+        "title": "Brian Skyrms",
+        "url": "https://en.wikipedia.org/wiki/Brian_Skyrms",
+        "description": "American philosopher (born 1938)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 645
+      }
+    },
     "Brian Walker": {
       "name": "Brian Walker",
       "researcherId": "person-brian-walker",
@@ -17618,6 +18046,20 @@
         "row": 134
       }
     },
+    "Christos Papadimitriou": {
+      "name": "Christos Papadimitriou",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Christos Papadimitriou",
+        "url": "https://en.wikipedia.org/wiki/Christos_Papadimitriou",
+        "description": "Greek-American computer scientist (b. 1949)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 640
+      }
+    },
     "Chung-Kang Peng": {
       "name": "Chung-Kang Peng",
       "researcherId": null,
@@ -17980,6 +18422,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 284
+      }
+    },
+    "David Lewis": {
+      "name": "David Lewis",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "David Lewis (philosopher)",
+        "url": "https://en.wikipedia.org/wiki/David_Lewis_(philosopher)",
+        "description": "American philosopher (1941–2001)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 643
       }
     },
     "David Ruelle": {
@@ -18500,6 +18956,20 @@
         "row": 309
       }
     },
+    "Elias Koutsoupias": {
+      "name": "Elias Koutsoupias",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Elias Koutsoupias",
+        "url": "https://en.wikipedia.org/wiki/Elias_Koutsoupias",
+        "description": "Greek computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 639
+      }
+    },
     "Elinor Ostrom": {
       "name": "Elinor Ostrom",
       "researcherId": "person-elinor-ostrom",
@@ -18582,6 +19052,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 233
+      }
+    },
+    "Ernst Fehr": {
+      "name": "Ernst Fehr",
+      "researcherId": "person-ernst-fehr",
+      "wikipedia": {
+        "title": "Ernst Fehr",
+        "url": "https://en.wikipedia.org/wiki/Ernst_Fehr",
+        "description": "Austrian-Swiss economist (born 1956)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 634
       }
     },
     "Ernst Haeckel": {
@@ -19128,6 +19612,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 243
+      }
+    },
+    "George Price": {
+      "name": "George Price",
+      "researcherId": "person-george-price",
+      "wikipedia": {
+        "title": "George R. Price",
+        "url": "https://en.wikipedia.org/wiki/George_R._Price",
+        "description": "American mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 633
       }
     },
     "George Soros": {
@@ -20432,6 +20930,20 @@
         "row": 417
       }
     },
+    "Jean-Jacques Rousseau": {
+      "name": "Jean-Jacques Rousseau",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jean-Jacques Rousseau",
+        "url": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+        "description": "Genevan philosopher (1712–1778)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 635
+      }
+    },
     "Jean-Philippe Bouchaud": {
       "name": "Jean-Philippe Bouchaud",
       "researcherId": "person-jean-philippe-bouchaud",
@@ -20712,6 +21224,20 @@
         "row": 431
       }
     },
+    "John Nash": {
+      "name": "John Nash",
+      "researcherId": "person-john-nash",
+      "wikipedia": {
+        "title": "John Forbes Nash Jr.",
+        "url": "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.",
+        "description": "American mathematician and Nobel Laureate (1928–2015)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 629
+      }
+    },
     "John Urry": {
       "name": "John Urry",
       "researcherId": "person-john-urry",
@@ -20990,6 +21516,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 609
+      }
+    },
+    "Kenneth Arrow": {
+      "name": "Kenneth Arrow",
+      "researcherId": "person-kenneth-arrow",
+      "wikipedia": {
+        "title": "Kenneth Arrow",
+        "url": "https://en.wikipedia.org/wiki/Kenneth_Arrow",
+        "description": "American economist (1921–2017)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 638
       }
     },
     "Kenneth Boulding": {
@@ -21326,6 +21866,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 111
+      }
+    },
+    "Leonid Hurwicz": {
+      "name": "Leonid Hurwicz",
+      "researcherId": "person-leonid-hurwicz",
+      "wikipedia": {
+        "title": "Leonid Hurwicz",
+        "url": "https://en.wikipedia.org/wiki/Leonid_Hurwicz",
+        "description": "Polish–American economist and mathematician (1917–2008)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 637
       }
     },
     "Leonid Levin": {
@@ -22028,6 +22582,20 @@
         "row": 606
       }
     },
+    "Melvin Dresher": {
+      "name": "Melvin Dresher",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Melvin Dresher",
+        "url": "https://en.wikipedia.org/wiki/Melvin_Dresher",
+        "description": "Polish-American mathematician (1911-1992)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 631
+      }
+    },
     "Melvin Webber": {
       "name": "Melvin Webber",
       "researcherId": null,
@@ -22040,6 +22608,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 591
+      }
+    },
+    "Merrill Flood": {
+      "name": "Merrill Flood",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Merrill M. Flood",
+        "url": "https://en.wikipedia.org/wiki/Merrill_M._Flood",
+        "description": "American mathematician and systems analyst (1908–1991)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 630
       }
     },
     "Michael Batty": {
@@ -22180,6 +22762,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 186
+      }
+    },
+    "Michael Spence": {
+      "name": "Michael Spence",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Michael Spence",
+        "url": "https://en.wikipedia.org/wiki/Michael_Spence",
+        "description": "Canadian-American economist and Nobel Laureate (born 1943)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 644
       }
     },
     "Michael Wooldridge": {
@@ -22588,6 +23184,20 @@
         "row": 240
       }
     },
+    "Oskar Morgenstern": {
+      "name": "Oskar Morgenstern",
+      "researcherId": "person-oskar-morgenstern",
+      "wikipedia": {
+        "title": "Oskar Morgenstern",
+        "url": "https://en.wikipedia.org/wiki/Oskar_Morgenstern",
+        "description": "German economist (1902–1977)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 628
+      }
+    },
     "Otto Rössler": {
       "name": "Otto Rössler",
       "researcherId": "person-otto-rossler",
@@ -22798,6 +23408,20 @@
         "row": 71
       }
     },
+    "Peter Caines": {
+      "name": "Peter Caines",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Peter E. Caines",
+        "url": "https://en.wikipedia.org/wiki/Peter_E._Caines",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 642
+      }
+    },
     "Peter Checkland": {
       "name": "Peter Checkland",
       "researcherId": "person-peter-checkland",
@@ -22992,6 +23616,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 534
+      }
+    },
+    "Pierre-Louis Lions": {
+      "name": "Pierre-Louis Lions",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Pierre-Louis Lions",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Louis_Lions",
+        "description": "French mathematician (born 1956)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 641
       }
     },
     "Pierre-Paul Grassé": {
@@ -24770,6 +25408,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 2
+      }
+    },
+    "Werner Güth": {
+      "name": "Werner Güth",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Werner Güth",
+        "url": "https://en.wikipedia.org/wiki/Werner_G%C3%BCth",
+        "description": "German economist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 636
       }
     },
     "Werner Ulrich": {

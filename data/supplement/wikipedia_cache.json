@@ -332,6 +332,16 @@
       "url": "https://en.wikipedia.org/wiki/Albert_J._Libchaber",
       "fetched": "2026-12-16"
     },
+    "Albert W. Tucker": {
+      "status": "ok",
+      "title": "Albert W. Tucker",
+      "pageId": 935841,
+      "revisionId": 1371963139,
+      "description": "Canadian mathematician (1905–1995)",
+      "extract": "Albert William Tucker (28 November 1905 – 25 January 1995) was a Canadian mathematician who made important contributions in topology, game theory, and non-linear programming.",
+      "url": "https://en.wikipedia.org/wiki/Albert_W._Tucker",
+      "fetched": "2026-12-16"
+    },
     "Albert-László Barabási": {
       "status": "ok",
       "title": "Albert-László Barabási",
@@ -764,6 +774,16 @@
       "description": "Competition between two or more parties to have superior armed forces",
       "extract": "An arms race is a competition between two or more states to have superior armed forces, concerning production of weapons, the growth of a military, and the aim of superior military technology. Unlike a sporting race, which constitutes a specific event with winning interpretable as the outcome of a singular project, arms races constitute spiralling systems of on-going and potentially open-ended behavior. Examples include the nuclear arms race.\nThe existing scholarly literature is divided as to whether arms races correlate with war. International-relations scholars explain arms races in terms of the security dilemma, engineering spiral models, states with revisionist aims, and deterrence models.",
       "url": "https://en.wikipedia.org/wiki/Arms_race",
+      "fetched": "2026-12-16"
+    },
+    "Arrow's impossibility theorem": {
+      "status": "ok",
+      "title": "Arrow's impossibility theorem",
+      "pageId": 89425,
+      "revisionId": 1391875361,
+      "description": "Proof all ranked voting rules have spoilers",
+      "extract": "Arrow's impossibility theorem is a key result in social choice theory, proved by American economist Kenneth Arrow. It shows that no group decision-making procedure based on ordinal utilities (citizens' rankings of different alternatives) can satisfy the requirements of rational choice. Specifically, no such rule can satisfy independence of irrelevant alternatives, the principle that a choice between two alternatives A and B should not depend on the quality of some third, unrelated option, C.\nThe result is often cited in discussions of voting rules, where it shows no ranked voting rule can eliminate the spoiler effect. This result was first shown by the Marquis de Condorcet, whose voting paradox showed that majority rule can be self-contradictory (non-transitive). Arrow's theorem generalizes Condorcet's findings to include non-majoritarian rules like oligarchies, collective leadership, or consensus decision-making.\nWhile the impossibility theorem shows all ranked voting rules must have spoilers, the frequency of spoilers differs dramatically by rule. Plurality-rule methods like choose-one and instant-runoff voting are highly sensitive to spoilers, creating them even in some situations where they are not mathematically necessary (e.g. in center squeezes). In contrast, majority-rule (Condorcet) methods of ranked voting uniquely minimize the number of spoiled elections by restricting them to voting cycles, which are rare in ideologically driven elections. Under some models of voter preferences (like the left-right spectrum assumed in the median voter theorem), spoilers disappear entirely for these methods.\nRated voting rules, where voters assign a separate grade to each candidate, are not affected by Arrow's theorem. Arrow initially asserted the information provided by these systems was meaningless and therefore could not be used to prevent paradoxes, leading him to overlook them. However, Arrow would later describe this as a mistake, admitting rules based on cardinal utilities (such as score and approval voting) are not subject to his theorem.",
+      "url": "https://en.wikipedia.org/wiki/Arrow's_impossibility_theorem",
       "fetched": "2026-12-16"
     },
     "Arthur Koestler": {
@@ -1436,6 +1456,16 @@
       "url": "https://en.wikipedia.org/wiki/Brian_J._Enquist",
       "fetched": "2026-12-16"
     },
+    "Brian Skyrms": {
+      "status": "ok",
+      "title": "Brian Skyrms",
+      "pageId": 4550491,
+      "revisionId": 1388440031,
+      "description": "American philosopher (born 1938)",
+      "extract": "Brian Skyrms (/skɜːrmz/; born 1938) is an American philosopher, Distinguished Professor of Logic and Philosophy of Science and Economics at the University of California, Irvine, and a professor of philosophy at Stanford University. He has worked on problems in the philosophy of science, causation, decision theory, game theory, and the foundations of probability.",
+      "url": "https://en.wikipedia.org/wiki/Brian_Skyrms",
+      "fetched": "2026-12-16"
+    },
     "Brian Walker (ecologist)": {
       "status": "ok",
       "title": "Brian Walker (ecologist)",
@@ -1950,6 +1980,16 @@
       "url": "https://en.wikipedia.org/wiki/Chiara_Marletto",
       "fetched": "2026-12-16"
     },
+    "Chicken (game)": {
+      "status": "ok",
+      "title": "Chicken (game)",
+      "pageId": 381323,
+      "revisionId": 1371887068,
+      "description": "Model of conflict for two players in game theory",
+      "extract": "The game of chicken, also known as the hawk-dove game or snowdrift game, is a model of conflict for two players in game theory. The principle of the game is that while the ideal outcome is for one player to yield (to avoid the worst outcome if neither yields), individuals try to avoid it out of pride, not wanting to look like \"chickens\". The players may taunt each other to increase the shame of yielding. When one player yields the conflict is avoided and the game ends.\nThe name \"chicken\" has its origins in a game in which two drivers drive toward each other on a collision course: one must swerve, or both may die in the crash, but if one driver swerves and the other does not, the one who swerved will be called a \"chicken\", meaning a coward; this terminology is most prevalent in political science and economics. The name \"hawk–dove\" refers to a situation in which there is a competition for a shared resource and the contestants can choose either conciliation or conflict; this terminology is most commonly used in biology and evolutionary game theory. From a game-theoretic point of view, \"chicken\" and \"hawk–dove\" are identical. The game has also been used to describe the mutual assured destruction of nuclear warfare, especially the sort of brinkmanship involved in the Cuban Missile Crisis.",
+      "url": "https://en.wikipedia.org/wiki/Chicken_(game)",
+      "fetched": "2026-12-16"
+    },
     "Chimera state": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -2056,6 +2096,16 @@
       "description": "Greek computer scientist",
       "extract": "Christos Faloutsos (Greek: Χρήστος Φαλούτσος) is a Greek computer scientist and a professor at Carnegie Mellon University. He has received the Presidential Young Investigator Award by the National Science Foundation (1989), 22 best paper awards, and several teaching awards. He has served as a member of the executive committee of SIGKDD. He has published over 300 refereed articles, one monograph, and holds five patents. His research interests include data mining for streams and networks, fractals, indexing for multimedia and bio-informatics data bases, and performance.\nHe also received the ACM 2010 SIGKDD Innovation Award and he was also named a Fellow of the ACM in 2010.",
       "url": "https://en.wikipedia.org/wiki/Christos_Faloutsos",
+      "fetched": "2026-12-16"
+    },
+    "Christos Papadimitriou": {
+      "status": "ok",
+      "title": "Christos Papadimitriou",
+      "pageId": 3509428,
+      "revisionId": 1390043217,
+      "description": "Greek-American computer scientist (b. 1949)",
+      "extract": "Christos Charilaos Papadimitriou (Greek: Χρήστος Χαρίλαος \"Χρίστος\" Παπαδημητρίου; born August 16, 1949) is a Greek-American theoretical computer scientist and the Donovan Family Professor of Computer Science at Columbia University.",
+      "url": "https://en.wikipedia.org/wiki/Christos_Papadimitriou",
       "fetched": "2026-12-16"
     },
     "Chung-Kang Peng": {
@@ -3350,6 +3400,16 @@
       "url": "https://en.wikipedia.org/wiki/David_Lazer",
       "fetched": "2026-12-16"
     },
+    "David Lewis (philosopher)": {
+      "status": "ok",
+      "title": "David Lewis (philosopher)",
+      "pageId": 394272,
+      "revisionId": 1390966909,
+      "description": "American philosopher (1941–2001)",
+      "extract": "David Kellogg Lewis (September 28, 1941 – October 14, 2001) was an American philosopher. Lewis taught briefly at UCLA and then at Princeton University from 1970 until his death. He is closely associated with Australia, whose philosophical community he visited almost annually for more than 30 years.\nLewis made significant contributions in the philosophy of mind, philosophy of probability, epistemology, philosophical logic, aesthetics, philosophy of mathematics, philosophy of time, and philosophy of science. In most of these fields he is considered among the most important figures of recent decades. Lewis is most famous for his work in metaphysics, philosophy of language and semantics, in which his books On the Plurality of Worlds (1986) and Counterfactuals (1973) are considered classics.\nHis works on the logic and semantics of counterfactual conditionals are broadly used by philosophers and linguists along with a competing account from Robert Stalnaker; together the Stalnaker–Lewis theory of counterfactuals has become perhaps the most pervasive and influential account of its type in the philosophical and linguistic literature. His metaphysics incorporated seminal contributions to quantified modal logic, the development of counterpart theory, counterfactual causation, and the position called \"Humean supervenience\". Most comprehensively in On the Plurality of Worlds, Lewis defended modal realism: the view that possible worlds exist as concrete entities, and that our world is one among many equally real possible ones.",
+      "url": "https://en.wikipedia.org/wiki/David_Lewis_(philosopher)",
+      "fetched": "2026-12-16"
+    },
     "David Ruelle": {
       "status": "ok",
       "title": "David Ruelle",
@@ -4472,6 +4532,16 @@
       "url": "https://en.wikipedia.org/wiki/Eli_Pariser",
       "fetched": "2026-12-16"
     },
+    "Elias Koutsoupias": {
+      "status": "ok",
+      "title": "Elias Koutsoupias",
+      "pageId": 61233400,
+      "revisionId": 1379441304,
+      "description": "Greek computer scientist",
+      "extract": "Elias Koutsoupias is a Greek computer scientist working in algorithmic game theory.",
+      "url": "https://en.wikipedia.org/wiki/Elias_Koutsoupias",
+      "fetched": "2026-12-16"
+    },
     "Elinor Ostrom": {
       "status": "ok",
       "title": "Elinor Ostrom",
@@ -4810,6 +4880,16 @@
       "url": "https://en.wikipedia.org/wiki/Ernest_Burgess",
       "fetched": "2026-12-16"
     },
+    "Ernst Fehr": {
+      "status": "ok",
+      "title": "Ernst Fehr",
+      "pageId": 4329785,
+      "revisionId": 1385245431,
+      "description": "Austrian-Swiss economist (born 1956)",
+      "extract": "Ernst Fehr (born 21 June 1956 in Hard, Vorarlberg, Austria) is an Austrian-Swiss behavioral economist and neuroeconomist. He is a Professor of Microeconomics and Experimental Economic Research at the University of Zurich (UZH), teaching there since 1994, and Director of the UBS Center for Economics in Society since 2012. He previously served as Chairman of the Department of Economics at the University of Zurich from 2010 to 2015, was an Affiliated Faculty Member of the Department of Economics at MIT from 2003 to 2011, and a Global Distinguished Professor in Economics at New York University from 2011 to 2020. His research covers the areas of the evolution of human cooperation and sociality, in particular fairness, reciprocity and bounded rationality.\nHe is also well known for his important contributions to the new field of neuroeconomics, as well as to behavioral economics, behavioral finance and experimental economics. According to IDEAS/REPEC, he is the second-most influential German-speaking economist, and is ranked at 75th globally.\nIn 2010, he co-founded FehrAdvice & Partners with his brother Gerhard Fehr, creating the first globally operating consultancy firm completely dedicated to behavioral economics.\nIn 2016, Fehr was ranked as the most influential economist in Germany, Austria, and Switzerland.",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Fehr",
+      "fetched": "2026-12-16"
+    },
     "Ernst Haeckel": {
       "status": "ok",
       "title": "Ernst Haeckel",
@@ -4968,6 +5048,16 @@
       "url": "https://en.wikipedia.org/wiki/Evolution_strategy",
       "fetched": "2026-12-16"
     },
+    "Evolutionarily stable strategy": {
+      "status": "ok",
+      "title": "Evolutionarily stable strategy",
+      "pageId": 9616,
+      "revisionId": 1385619317,
+      "description": "Solution concept in game theory",
+      "extract": "An evolutionarily stable strategy (ESS) is a strategy (or set of strategies) that is impermeable when adopted by a population in adaptation to a specific environment, that is to say it cannot be displaced by an alternative strategy (or set of strategies) which may be novel or initially rare. Introduced by John Maynard Smith and George R. Price in 1972/3, it is an important concept in behavioural ecology, evolutionary psychology, mathematical game theory and economics, with applications in other fields such as anthropology, philosophy and political science.\nIn game-theoretical terms, an ESS is an equilibrium refinement of the Nash equilibrium, being a Nash equilibrium that is also \"evolutionarily stable.\" Thus, once fixed in a population, natural selection alone is sufficient to prevent alternative (mutant) strategies from replacing it (although this does not preclude the possibility that a better strategy, or set of strategies, will emerge in response to selective pressures resulting from environmental change).",
+      "url": "https://en.wikipedia.org/wiki/Evolutionarily_stable_strategy",
+      "fetched": "2026-12-16"
+    },
     "Evolutionary AI": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -5054,6 +5144,16 @@
       "description": "Subject inspired by evolutionary biology",
       "extract": "Evolutionary economics is a school of economic thought that is inspired by evolutionary biology. Although not defined by a strict set of principles and uniting various approaches, it treats economic development as a process rather than an equilibrium and emphasizes change (qualitative, organisational, and structural), innovation, complex interdependencies, self-evolving systems, and limited rationality as the drivers of economic evolution. The support for the evolutionary approach to economics in recent decades seems to have initially emerged as a criticism of the mainstream neoclassical economics, but by the beginning of the 21st century it had become part of the economic mainstream itself.\nEvolutionary economics does not take the characteristics of either the objects of choice or of the decision-maker as fixed. Rather, it focuses on the non-equilibrium processes that transform the economy from within and their implications, considering interdependencies and feedback. The processes in turn emerge from the actions of diverse agents with bounded rationality who may learn from experience and interactions and whose differences contribute to the change.",
       "url": "https://en.wikipedia.org/wiki/Evolutionary_economics",
+      "fetched": "2026-12-16"
+    },
+    "Evolutionary game theory": {
+      "status": "ok",
+      "title": "Evolutionary game theory",
+      "pageId": 774572,
+      "revisionId": 1391767882,
+      "description": "Application of game theory to evolving populations in biology",
+      "extract": "Evolutionary game theory (EGT) is the application of game theory to evolving populations in biology. It defines a framework of contests, strategies, and analytics into which Darwinian competition can be modelled. It originated in 1973 with John Maynard Smith and George R. Price's formalisation of contests, analysed as strategies, and the mathematical criteria that can be used to predict the results of competing strategies.\nEvolutionary game theory differs from classical game theory in focusing more on the dynamics of strategy change. This is influenced by the frequency of the competing strategies in the population.\nEvolutionary game theory has helped to explain the basis of altruistic behaviours in Darwinian evolution. It has in turn become of interest to economists, sociologists, anthropologists, and philosophers.\nMoreover, given evolutionary game theory's ability to model the decision-making dynamics of interacting agents over time, evolutionary game theoretic models have found applications in a range of other fields including control engineering and traffic modeling.",
+      "url": "https://en.wikipedia.org/wiki/Evolutionary_game_theory",
       "fetched": "2026-12-16"
     },
     "Evolutionary linguistics": {
@@ -5378,6 +5478,16 @@
       "description": "Method of modeling the metabolism of cells or microbes",
       "extract": "In biochemistry and systems biology, flux balance analysis (FBA) is a mathematical method for simulating the metabolism of cells or entire unicellular organisms, such as E. coli or yeast, using genome-scale reconstructions of metabolic networks. Genome-scale reconstructions describe all known or hypothesized biochemical reactions in an organism based on its entire genome. These reconstructions model metabolism by focusing on the interconversions between metabolites, identifying which metabolites are involved in the various reactions taking place in a cell or organism, and determining the genes that encode the enzymes which catalyze these reactions (if any).",
       "url": "https://en.wikipedia.org/wiki/Flux_balance_analysis",
+      "fetched": "2026-12-16"
+    },
+    "Focal point (game theory)": {
+      "status": "ok",
+      "title": "Focal point (game theory)",
+      "pageId": 2583208,
+      "revisionId": 1319350955,
+      "description": "Concept in game theory",
+      "extract": "In game theory, a focal point (or Schelling point) is a solution that people tend to choose by default in the absence of communication in order to avoid coordination failure. The concept was introduced by the American economist Thomas Schelling in his book The Strategy of Conflict (1960). Schelling states that \"[p]eople can often concert their intentions or expectations with others if each knows that the other is trying to do the same\" in a cooperative situation (p. 57), so their action would converge on a focal point which has some kind of prominence compared with the environment. However, the conspicuousness of the focal point depends on time, place and people themselves. It may not be a definite solution.",
+      "url": "https://en.wikipedia.org/wiki/Focal_point_(game_theory)",
       "fetched": "2026-12-16"
     },
     "Fokker–Planck equation": {
@@ -5706,6 +5816,16 @@
       "url": "https://en.wikipedia.org/wiki/Gaia_hypothesis",
       "fetched": "2026-12-16"
     },
+    "Game theory": {
+      "status": "ok",
+      "title": "Game theory",
+      "pageId": 11924,
+      "revisionId": 1390623367,
+      "description": "Mathematical models of strategic interactions",
+      "extract": "Game theory is the field of economics that models strategic interactions between rational agents as \"games\" between \"players\". It is a scientific method of describing, predicting, evaluating, and selecting choices (or \"actions\"), often with the view of maximizing utility outcomes (or \"payoffs\") for one or more players.\nGame theory has applications in the natural, formal and social sciences, including biology, computer science, economics, law, logic, political science, systems science, and philosophy. Subfields of game theory include algorithmic game theory, behavioral game theory, combinatorial game theory, evolutionary game theory, and quantum game theory.\nIn 1994, the Nobel Prize in economics was awarded to the mathematician John Nash, the economist John Harsanyi, and the economist Reinhard Selten for their pioneering work in game theory. Since then, game theorists who were awarded the Nobel include Thomas Schelling and Robert Aumann (2005), Leonid Hurwicz, Eric Maskin, and Roger Myerson (2007), Alvin E. Roth and Lloyd S. Shapley (2012), Jean Tirole (2014), and Paul Milgrom and Robert B. Wilson (2020).",
+      "url": "https://en.wikipedia.org/wiki/Game_theory",
+      "fetched": "2026-12-16"
+    },
     "Garbage Can Model": {
       "status": "redirect",
       "title": "Garbage can model",
@@ -5896,6 +6016,16 @@
     },
     "George Macdonald (scientist)": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "George R. Price": {
+      "status": "ok",
+      "title": "George R. Price",
+      "pageId": 590528,
+      "revisionId": 1382495598,
+      "description": "American mathematician",
+      "extract": "George Robert Price (October 16, 1922 – January 6, 1975) was an American population geneticist. Price is often noted for his formulation of the Price equation in 1967.\nOriginally a physical chemist and later a science journalist, he moved to London in 1967, where he worked in theoretical biology at the Galton Laboratory, making three important contributions: first, rederiving W.D. Hamilton's work on kin selection with the new Price equation that vindicated group selection; second, introducing (with John Maynard Smith) the concept of the evolutionarily stable strategy (ESS), a central concept in game theory; and third, formalizing Fisher's fundamental theorem of natural selection.\nPrice converted to Christianity and gave all his possessions to the poor. Struggling with a thyroid condition in conditions of great poverty, he grew increasingly depressed and committed suicide.",
+      "url": "https://en.wikipedia.org/wiki/George_R._Price",
       "fetched": "2026-12-16"
     },
     "George Soros": {
@@ -8062,6 +8192,16 @@
       "url": "https://en.wikipedia.org/wiki/Jean_M._Carlson",
       "fetched": "2026-12-16"
     },
+    "Jean-Jacques Rousseau": {
+      "status": "ok",
+      "title": "Jean-Jacques Rousseau",
+      "pageId": 15941,
+      "revisionId": 1390170082,
+      "description": "Genevan philosopher (1712–1778)",
+      "extract": "Jean-Jacques Rousseau (UK: /ˈruːsoʊ/, US: /ruːˈsoʊ/; French: [ʒɑ̃ʒak ʁuso]; 28 June 1712 – 2 July 1778) was a Genevan philosophe, writer, and composer. His political philosophy was influential during the Age of Enlightenment, as well as during the French Revolution.\nRousseau wrote Discourse on Inequality, which argues that private property is the source of social inequality, and The Social Contract, which outlines his ideas for what makes a legitimate political order. Rousseau's sentimental novel Julie, or the New Heloise (1761) was an example of his contributions to preromanticism and romanticism in fiction. His Émile, or On Education (1762) is a treatise on the place of the individual in society. Rousseau also wrote some autobiographical writings, such as the posthumously published Confessions (completed in 1770), and the unfinished Reveries of the Solitary Walker (composed 1776–1778), which featured an increased focus on subjectivity and introspection. He is thought to be one of the influences on the late 18th-century \"Age of Sensibility.\"",
+      "url": "https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau",
+      "fetched": "2026-12-16"
+    },
     "Jean-Jacques Slotine": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -8178,6 +8318,16 @@
       "description": "American technical engineer and professor",
       "extract": "John Comstock Doyle is an American control theorist and the Jean-Lou Chameau Professor of Control and Dynamical Systems, Electrical Engineering, and BioEngineering at the California Institute of Technology. His current research interests are in theoretical foundations for complex networks in engineering, biology, and multiscale physics.",
       "url": "https://en.wikipedia.org/wiki/John_Doyle_(engineer)",
+      "fetched": "2026-12-16"
+    },
+    "John Forbes Nash Jr.": {
+      "status": "ok",
+      "title": "John Forbes Nash Jr.",
+      "pageId": 102567,
+      "revisionId": 1388594335,
+      "description": "American mathematician and Nobel Laureate (1928–2015)",
+      "extract": "John Forbes Nash Jr. (June 13, 1928 – May 23, 2015), known and published as John Nash, was an American mathematician who made fundamental contributions to game theory, real algebraic geometry, differential geometry, and partial differential equations. Nash and fellow game theorists John Harsanyi and Reinhard Selten were awarded the 1994 Nobel Memorial Prize in Economic Sciences. In 2015, he and Louis Nirenberg were awarded the Abel Prize for their contributions to the field of partial differential equations.\nAs a graduate student in the Princeton University Department of Mathematics, Nash introduced a number of concepts (including the Nash equilibrium and the Nash bargaining solution), which are now considered central to game theory and its applications in various sciences. In the 1950s, Nash discovered and proved the Nash embedding theorems by solving a system of nonlinear partial differential equations arising in Riemannian geometry. This work, also introducing a preliminary form of the Nash–Moser theorem, was later recognized by the American Mathematical Society with the Leroy P. Steele Prize for Seminal Contribution to Research. Ennio De Giorgi and Nash found, with separate methods, a body of results paving the way for a systematic understanding of elliptic and parabolic partial differential equations. Their De Giorgi–Nash theorem on the smoothness of solutions of such equations resolved Hilbert's nineteenth problem on regularity in the calculus of variations, which had been a well-known open problem for almost 60 years.\nIn 1959, Nash began showing signs of mental illness and spent several years at psychiatric hospitals being treated for schizophrenia. After 1970, his condition slowly improved, allowing him to return to academic work by the mid-1980s.\nNash's life was the subject of Sylvia Nasar's 1998 biographical book A Beautiful Mind, and his struggles with his illness and his recovery became the basis for a 2001 film of the same name directed by Ron Howard, in which Nash was portrayed by Russell Crowe.",
+      "url": "https://en.wikipedia.org/wiki/John_Forbes_Nash_Jr.",
       "fetched": "2026-12-16"
     },
     "John Gall (author)": {
@@ -8542,6 +8692,16 @@
       "description": "American academic (born 1950)",
       "extract": "Kathleen Sutcliffe is a Bloomberg Distinguished Professor of Medicine and Business at the Johns Hopkins University Carey Business School and School of Medicine and the Gilbert and Ruth Whitaker Professor Emerita of Business Administration at the University of Michigan Ross School of Business. She studies high-reliability organizations and group decision making in order to understand how organizations and their members cope with uncertainty and unexpected events, with a focus on reliability, resilience, and safety in health care.",
       "url": "https://en.wikipedia.org/wiki/Kathleen_M._Sutcliffe",
+      "fetched": "2026-12-16"
+    },
+    "Kenneth Arrow": {
+      "status": "ok",
+      "title": "Kenneth Arrow",
+      "pageId": 49894,
+      "revisionId": 1388197725,
+      "description": "American economist (1921–2017)",
+      "extract": "Kenneth Joseph Arrow (August 23, 1921 – February 21, 2017) was an American economist, mathematician and political theorist. He received the John Bates Clark Medal in 1957, and the Nobel Memorial Prize in Economic Sciences in 1972, along with John Hicks.\nIn economics, Arrow was a major figure in postwar neoclassical economic theory. Four of his students (Roger Myerson, Eric Maskin, John Harsanyi, and Michael Spence) went on to become Nobel laureates themselves. His contributions to social choice theory, notably his \"impossibility theorem\", and his work on general equilibrium analysis are significant. His work in many other areas of economics, including endogenous growth theory and the economics of information, was also foundational.",
+      "url": "https://en.wikipedia.org/wiki/Kenneth_Arrow",
       "fetched": "2026-12-16"
     },
     "Kenneth E. Boulding": {
@@ -9102,6 +9262,16 @@
       "description": "Swiss mathematician (1707–1783)",
       "extract": "Leonhard Euler (/ˈɔɪlər/ OY-lər; 15 April 1707 – 18 September 1783) was a Swiss polymath who was active as a mathematician, physicist, astronomer, logician, geographer, music theorist and engineer. He founded the studies of graph theory and topology and made influential discoveries in many other branches of mathematics, such as analytic number theory, complex analysis, and infinitesimal calculus. He also introduced much of modern mathematical terminology and notation, including the notion of a mathematical function. He is known for his work in mechanics, fluid dynamics, optics, astronomy, and music theory. Euler has been called a \"universal genius\" who \"was fully equipped with almost unlimited powers of imagination, intellectual gifts and extraordinary memory\". He spent most of his adult life in Saint Petersburg, Russia, and in Berlin, then the capital of Prussia.\nEuler is credited for popularizing the Greek letter π (lowercase pi) to denote the ratio of a circle's circumference to its diameter, as well as first using the notation f(x) for the value of a function, the letter i to express the imaginary unit −1, the Greek letter Σ (capital sigma) to express summations, the Greek letter Δ (capital delta) for finite differences, and lowercase letters to represent the sides of a triangle while representing the angles as capital letters. He gave the current definition of the constant e, the base of the natural logarithm, now known as Euler's number. Euler made contributions to applied mathematics and engineering, such as his study of ships helping navigation, his three volumes on optics, which contributed to the design of microscopes and telescopes, and his studies of beam bending and column critical loads.\nEuler is credited with being the first to develop graph theory (partly as a solution for the problem of the Seven Bridges of Königsberg, which is also considered the first practical application of topology). He also became famous for, among many other accomplishments, solving several unsolved problems in number theory and analysis, including the famous Basel problem. Euler has also been credited for discovering that the sum of the numbers of vertices and faces minus the number of edges of a polyhedron that has no holes equals 2, a number now commonly known as the Euler characteristic. In physics, Euler reformulated Isaac Newton's laws of motion into new laws in his two-volume work Mechanica to better explain the motion of rigid bodies. He contributed to the study of elastic deformations of solid objects. Euler formulated the partial differential equations for the motion of inviscid fluid, and laid the mathematical foundations of potential theory.\nEuler is regarded as arguably the most prolific contributor in the history of mathematics and science, and the greatest mathematician of the 18th century. His 866 publications and his correspondence were collected in the Opera Omnia Leonhard Euler. Several great mathematicians who worked after Euler's death have recognised his importance in the field: Pierre-Simon Laplace said, \"Read Euler, read Euler, he is the master of us all\"; Carl Friedrich Gauss wrote: \"The study of Euler's works will remain the best school for the different fields of mathematics, and nothing else can replace it.\"",
       "url": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+      "fetched": "2026-12-16"
+    },
+    "Leonid Hurwicz": {
+      "status": "ok",
+      "title": "Leonid Hurwicz",
+      "pageId": 10326658,
+      "revisionId": 1385654328,
+      "description": "Polish–American economist and mathematician (1917–2008)",
+      "extract": "Leonid Hurwicz (Polish pronunciation: [lɛˈɔɲit ˈxurvitʂ]; August 21, 1917 – June 24, 2008) was a Polish–American economist and mathematician, known for his work in game theory and mechanism design. He originated the concept of incentive compatibility, and showed how desired outcomes can be achieved by using incentive compatible mechanism design. Hurwicz shared the 2007 Nobel Memorial Prize in Economic Sciences (with Eric Maskin and Roger Myerson) for his seminal work on mechanism design. Hurwicz was one of the oldest Nobel Laureates, having received the prize at the age of 90.\nHurwicz was educated and grew up in Poland, and became a refugee in the United States after Hitler invaded Poland in 1939. In 1941, Hurwicz worked as a research assistant for Paul Samuelson at the Massachusetts Institute of Technology and Oskar Lange at the University of Chicago. He was a research associate for the Cowles Commission between 1942 and 1946. In 1946 he became an associate professor of economics at Iowa State College. Hurwicz joined the University of Minnesota in 1951, becoming Regents' Professor of Economics in 1969, and Curtis L. Carlson Professor of Economics in 1989. He was Regents' Professor of Economics (Emeritus) at the University of Minnesota when he died in 2008.\nHurwicz was among the first economists to recognize the value of game theory and was a pioneer in its application. Interactions of individuals and institutions, markets and trade are analyzed and understood today using the models Hurwicz developed.",
+      "url": "https://en.wikipedia.org/wiki/Leonid_Hurwicz",
       "fetched": "2026-12-16"
     },
     "Leonid Levin": {
@@ -9900,6 +10070,16 @@
       "url": "https://en.wikipedia.org/wiki/Maxwell's_demon",
       "fetched": "2026-12-16"
     },
+    "Mean-field game theory": {
+      "status": "ok",
+      "title": "Mean-field game theory",
+      "pageId": 38306273,
+      "revisionId": 1388498672,
+      "description": "Study of strategic decision making",
+      "extract": "Mean-field game theory is the study of strategic decision making by small interacting agents in very large populations. It lies at the intersection of game theory with stochastic analysis and control theory. The use of the term \"mean field\" is inspired by mean-field theory in physics, which considers the behavior of systems of large numbers of particles where individual particles have negligible impacts upon the system. In other words, each agent acts according to his minimization or maximization problem taking into account other agents’ decisions and because their population is large we can assume the number of agents goes to infinity and a representative agent exists.\nIn traditional game theory, the subject of study is usually a game with two players and discrete time space, and extends the results to more complex situations by induction. However, for games in continuous time with continuous states (differential games or stochastic differential games) this strategy cannot be used because of the complexity that the dynamic interactions generate. On the other hand with MFGs we can handle large numbers of players through the mean representative agent and at the same time describe complex state dynamics.\nThis class of problems was considered in the economics literature by Boyan Jovanovic and Robert W. Rosenthal, in the engineering literature by Minyi Huang, Roland Malhame, and Peter E. Caines and independently and around the same time by mathematicians Jean-Michel Lasry and Pierre-Louis Lions.\nIn continuous time a mean-field game is typically composed of a Hamilton–Jacobi–Bellman equation that describes the optimal control problem of an individual and a Fokker–Planck equation that describes the dynamics of the aggregate distribution of agents. Under fairly general assumptions it can be proved that a class of mean-field games is the limit as N→∞ of an N-player Nash equilibrium.\nA related concept to that of mean-field games is \"mean-field-type control\". In this case, a social planner controls the distribution of states and chooses a control strategy. The solution to a mean-field-type control problem can typically be expressed as a dual adjoint Hamilton–Jacobi–Bellman equation coupled with Kolmogorov equation. Mean-field-type game theory is the multi-agent generalization of the single-agent mean-field-type control.",
+      "url": "https://en.wikipedia.org/wiki/Mean-field_game_theory",
+      "fetched": "2026-12-16"
+    },
     "Mean-field theory": {
       "status": "ok",
       "title": "Mean-field theory",
@@ -9908,6 +10088,16 @@
       "description": "Approximation of physical behavior",
       "extract": "In physics and probability theory, mean-field theory (MFT) or self-consistent field theory studies the behavior of high-dimensional random (stochastic) models by studying a simpler model that approximates the original by averaging over degrees of freedom (the number of values in the final calculation of a statistic that are free to vary). Such models consider many individual components that interact with each other.\nThe main idea of MFT is to replace all interactions to any one body with an average or effective interaction, sometimes called a molecular field. This reduces any many-body problem into an effective one-body problem. The ease of solving MFT problems means that some insight into the behavior of the system can be obtained at a lower computational cost.\nMFT has since been applied to a wide range of fields outside of physics, including statistical inference, graphical models, neuroscience, artificial intelligence, epidemic models, queueing theory, computer-network performance and game theory, as in the quantal response equilibrium.",
       "url": "https://en.wikipedia.org/wiki/Mean-field_theory",
+      "fetched": "2026-12-16"
+    },
+    "Mechanism design": {
+      "status": "ok",
+      "title": "Mechanism design",
+      "pageId": 689895,
+      "revisionId": 1391437927,
+      "description": "Field of economics and game theory",
+      "extract": "Mechanism design (sometimes implementation theory or institution design) is a branch of economics and game theory. It studies how to construct rules—called mechanisms or institutions—that produce good outcomes according to some predefined metric, even when the designer does not know the players' true preferences or what information they have. Mechanism design thus focuses on the study of solution concepts for a class of private-information games.\nMechanism design has broad applications, including traditional domains of economics such as market design, but also political science (through voting theory). It is a foundational component in the operation of the internet, being used in networked systems (such as inter-domain routing), e-commerce, and advertisement auctions by Facebook and Google.\nBecause it starts with the end of the game (a particular result), then works backwards to find a game that implements it, it is sometimes described as reverse game theory. Leonid Hurwicz explains that \"in a design problem, the goal function is the main given, while the mechanism is the unknown. Therefore, the design problem is the inverse of traditional economic theory, which is typically devoted to the analysis of the performance of a given mechanism.\"\nThe 2007 Nobel Memorial Prize in Economic Sciences was awarded to Leonid Hurwicz, Eric Maskin, and Roger Myerson \"for having laid the foundations of mechanism design theory.\" The related works of William Vickrey that established the field earned him the 1996 Nobel prize.",
+      "url": "https://en.wikipedia.org/wiki/Mechanism_design",
       "fetched": "2026-12-16"
     },
     "Mechanistic interpretability": {
@@ -9928,6 +10118,16 @@
       "description": "American computer scientist",
       "extract": "Melvin Edward Conway is an American computer scientist, computer programmer, and hacker who coined what is now known as Conway's law: \"Organizations, who design systems, are constrained to produce designs which are copies of the communication structures of these organizations.\" Conway developed the concept of coroutines.",
       "url": "https://en.wikipedia.org/wiki/Melvin_Conway",
+      "fetched": "2026-12-16"
+    },
+    "Melvin Dresher": {
+      "status": "ok",
+      "title": "Melvin Dresher",
+      "pageId": 6624488,
+      "revisionId": 1306974902,
+      "description": "Polish-American mathematician (1911-1992)",
+      "extract": "Melvin Dresher (born Dreszer; March 13, 1911 – June 4, 1992) was a Polish-born American mathematician, notable for developing, alongside Merrill Flood, the game theoretical model of cooperation and conflict known as the Prisoner's dilemma while at RAND in 1950 (Albert W. Tucker gave the game its prison-sentence interpretation, and thus the name by which it is known today).",
+      "url": "https://en.wikipedia.org/wiki/Melvin_Dresher",
       "fetched": "2026-12-16"
     },
     "Melvin M. Webber": {
@@ -9970,6 +10170,16 @@
     },
     "Memory systems": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Merrill M. Flood": {
+      "status": "ok",
+      "title": "Merrill M. Flood",
+      "pageId": 6638510,
+      "revisionId": 1386756457,
+      "description": "American mathematician and systems analyst (1908–1991)",
+      "extract": "Merrill Meeks Flood (1908–1991) was an American mathematician, notable for developing, with Melvin Dresher, the basis of the game theoretical Prisoner's dilemma model of cooperation and conflict while being at RAND in 1950 (Albert W. Tucker gave the game its prison-sentence interpretation, and thus the name by which it is known today).",
+      "url": "https://en.wikipedia.org/wiki/Merrill_M._Flood",
       "fetched": "2026-12-16"
     },
     "Metabolic Networks": {
@@ -10162,6 +10372,16 @@
     },
     "Michael Schreckenberg": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Michael Spence": {
+      "status": "ok",
+      "title": "Michael Spence",
+      "pageId": 272973,
+      "revisionId": 1391815574,
+      "description": "Canadian-American economist and Nobel Laureate (born 1943)",
+      "extract": "Andrew Michael Spence (born November 7, 1943) is a Canadian-American economist and Nobel laureate.\nSpence is the William R. Berkley Professor in Economics and Business at the Stern School of Business at New York University, and the Philip H. Knight Professor of Management, Emeritus, and Dean, Emeritus, at the Stanford Graduate School of Business.\nTogether with George A. Akerlof and Joseph E. Stiglitz, Spence is a co-recipient of the 2001 Nobel Memorial Prize in Economic Sciences, \"for their analyses of markets with asymmetric information.\"",
+      "url": "https://en.wikipedia.org/wiki/Michael_Spence",
       "fetched": "2026-12-16"
     },
     "Michael T. Hannan": {
@@ -10578,6 +10798,16 @@
       "description": "American computer scientist",
       "extract": "Nancy G. Leveson is an American specialist in system and software safety and a professor of Aeronautics and Astronautics at Massachusetts Institute of Technology (MIT), United States.\nLeveson gained her degrees (in computer science, mathematics and management) from University of California, Los Angeles, including her PhD in 1980. Previously she worked at University of California, Irvine, and the University of Washington as a faculty member. She has studied safety-critical systems such as the Traffic Collision Avoidance System (TCAS) for the avoidance of midair collisions between aircraft and problems with the Therac-25 radiation therapy machine.\nLeveson has been editor of the journal IEEE Transactions on Software Engineering. She has held memberships in the ACM, IEEE Computer Society, System Safety Society, and AIAA.",
       "url": "https://en.wikipedia.org/wiki/Nancy_Leveson",
+      "fetched": "2026-12-16"
+    },
+    "Nash equilibrium": {
+      "status": "ok",
+      "title": "Nash equilibrium",
+      "pageId": 45337,
+      "revisionId": 1389098783,
+      "description": "Solution concept of a non-cooperative game",
+      "extract": "In game theory, a Nash equilibrium is a situation where no player could gain more by changing their own strategy (holding all other players' strategies fixed) in a game. A Nash equilibrium is the most commonly used solution concept for non-cooperative games.\nIf each player has chosen a strategy — an action plan based on what has happened so far in the game — and no individual player can increase their own expected payoff by changing their strategy while the other players keep theirs unchanged, then the current set of strategy choices constitutes a Nash equilibrium.\nIf two players Alice and Bob choose strategies A and B, (A, B) is a Nash equilibrium if Alice has no other strategy available that does better than A at maximizing her payoff in response to Bob choosing B, and Bob has no other strategy available that does better than B at maximizing his payoff in response to Alice choosing A. In a game in which Carol and Dan are also players, (A, B, C, D) is a Nash equilibrium if A is Alice's best response to (B, C, D), B is Bob's best response to (A, C, D), and so forth.\nThe concept of a Nash equilibrium dates back to the time of Cournot, who in 1838 applied it to his model of competition in an oligopoly. John Nash showed that there is a Nash equilibrium, possibly in mixed strategies, for every finite game.",
+      "url": "https://en.wikipedia.org/wiki/Nash_equilibrium",
       "fetched": "2026-12-16"
     },
     "Nassim Nicholas Taleb": {
@@ -11170,6 +11400,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Oskar Morgenstern": {
+      "status": "ok",
+      "title": "Oskar Morgenstern",
+      "pageId": 840132,
+      "revisionId": 1388807726,
+      "description": "German economist (1902–1977)",
+      "extract": "Oskar Morgenstern (German: [ˈmɔʁɡn̩ʃtɛʁn]; January 24, 1902 – July 26, 1977) was a German-born economist. In collaboration with mathematician John von Neumann, he is credited with founding the field of game theory and its application to social sciences and strategic decision-making. He also made significant contributions to decision theory (see von Neumann–Morgenstern utility theorem).\nHe served as a consultant or co-founder for companies including the Market Research Corporation of America and the original Mathematica Inc.",
+      "url": "https://en.wikipedia.org/wiki/Oskar_Morgenstern",
+      "fetched": "2026-12-16"
+    },
     "Otto Rössler": {
       "status": "ok",
       "title": "Otto Rössler",
@@ -11508,6 +11748,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Peter E. Caines": {
+      "status": "ok",
+      "title": "Peter E. Caines",
+      "pageId": 44334975,
+      "revisionId": 1391616421,
+      "description": null,
+      "extract": "Peter Edwin Caines, FRSC (born March 8, 1945) is a control theorist and James McGill Professor and Macdonald Chair in Department of Electrical and Computer Engineering at McGill University, Montreal, Quebec, Canada, which he joined in 1980.\nHe is a Fellow of the IEEE, SIAM, IFAC, the Institute of Mathematics and its Applications, the Canadian Institute for Advanced Research and Royal Society of Canada. He is the recipient of Bode Lecture Prize in 2009 for fundamental contributions in the areas of stochastic, adaptive, large scale and hybrid systems. He initiated the Mean Field Games (or Nash Certainty Equivalence) in engineering with Minyi Huang and Roland Malhame for the analysis and control of large population stochastic dynamic systems.\nDuring 1992-95, he served on the Board of Governors of the IEEE Control Systems Society, was a Member of the Scientific Advisory Board of the Max Planck Society from 2002 to 2007. In 2013 he received a Queen Elizabeth II Diamond Jubilee Medal for services to the community and to Canada.",
+      "url": "https://en.wikipedia.org/wiki/Peter_E._Caines",
+      "fetched": "2026-12-16"
+    },
     "Peter Grassberger": {
       "status": "ok",
       "title": "Peter Grassberger",
@@ -11718,6 +11968,16 @@
       "description": "Nobel-laureate physicist",
       "extract": "Pierre-Gilles de Gennes (French: [pjɛʁ ʒil də ʒɛn]; 24 October 1932 – 18 May 2007) was a French physicist and the Nobel Prize laureate in physics in 1991.",
       "url": "https://en.wikipedia.org/wiki/Pierre-Gilles_de_Gennes",
+      "fetched": "2026-12-16"
+    },
+    "Pierre-Louis Lions": {
+      "status": "ok",
+      "title": "Pierre-Louis Lions",
+      "pageId": 1270068,
+      "revisionId": 1388529148,
+      "description": "French mathematician (born 1956)",
+      "extract": "Pierre-Louis Lions (French: [ljɔ̃ːs]; born 11 August 1956) is a French mathematician. He is known for a number of contributions to the fields of partial differential equations and the calculus of variations. He was a recipient of the 1994 Fields Medal.",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Louis_Lions",
       "fetched": "2026-12-16"
     },
     "Pierre-Paul Grassé": {
@@ -12022,6 +12282,16 @@
       "url": "https://en.wikipedia.org/wiki/Preferential_attachment",
       "fetched": "2026-12-16"
     },
+    "Price of anarchy": {
+      "status": "ok",
+      "title": "Price of anarchy",
+      "pageId": 17201042,
+      "revisionId": 1377989616,
+      "description": "Concept in economics and game theory",
+      "extract": "The Price of Anarchy (PoA) is a concept in economics and game theory that measures how the efficiency of a system degrades due to selfish behavior of its agents. It is a general notion that can be extended to diverse systems and notions of efficiency. For example, consider the system of transportation of a city and many agents trying to go from some initial location to a destination. Here, efficiency means the average time for an agent to reach the destination. In the 'centralized' solution, a central authority can tell each agent which path to take in order to minimize the average travel time. In the 'decentralized' version, each agent chooses its own path. The Price of Anarchy measures the ratio between average travel time in the two cases.\nUsually the system is modeled as a game and the efficiency is some function of the outcomes (e.g. maximum delay in a network, congestion in a transportation system, social welfare in an auction, etc.). Different concepts of equilibrium can be used to model the selfish behavior of the agents, among which the most common is the Nash equilibrium. Different flavors of Nash equilibrium lead to variations of the notion of Price of Anarchy as Pure Price of Anarchy (for deterministic equilibria), Mixed Price of Anarchy (for randomized equilibria), and Bayes–Nash Price of Anarchy (for games with incomplete information). Solution concepts other than Nash equilibrium lead to variations such as the Price of Sinking.\nThe term Price of Anarchy was first used by Elias Koutsoupias and Christos Papadimitriou, but the idea of measuring inefficiency of equilibrium is older. The concept in its current form was designed to be the analogue of the 'approximation ratio' in an approximation algorithm or the 'competitive ratio' in an online algorithm. This is in the context of the current trend of analyzing games using algorithmic lenses (algorithmic game theory).",
+      "url": "https://en.wikipedia.org/wiki/Price_of_anarchy",
+      "fetched": "2026-12-16"
+    },
     "Principle of maximum entropy": {
       "status": "ok",
       "title": "Principle of maximum entropy",
@@ -12030,6 +12300,16 @@
       "description": "Principle in Bayesian statistics",
       "extract": "The principle of maximum entropy states that, among all probability distributions consistent with a given set of constraints (such as normalization or specified expectation values), the distribution that maximizes Shannon entropy should be selected. This yields the least committal distribution compatible with the known constraints, introducing no structure beyond what is logically implied by the available information.\nThe justification is that entropy measures the expected information content (or log-surprise) of outcomes relative to a specified reference measure. Maximizing entropy ensures that no additional structure is imposed beyond the stated constraints. Any lower-entropy alternative would encode extra regularity not required by those constraints and would therefore amount to introducing unsupported information.\nIt is important that entropy be defined relative to a specified measure or prior. In discrete cases, Shannon entropy is defined relative to the counting measure (or an explicitly specified prior weighting). In continuous cases, differential entropy depends on the choice of coordinates and is not invariant under reparameterization. For this reason, the principled continuous formulation maximizes relative entropy (equivalently, minimizes Kullback–Leibler divergence) with respect to a specified reference measure or prior density m(x), typically by maximizing\n−∫p(x)log⁡p(x)m(x)dx\nsubject to the given constraints. This formulation is invariant under change of variables and makes explicit the role of the underlying prior measure.",
       "url": "https://en.wikipedia.org/wiki/Principle_of_maximum_entropy",
+      "fetched": "2026-12-16"
+    },
+    "Prisoner's dilemma": {
+      "status": "ok",
+      "title": "Prisoner's dilemma",
+      "pageId": 43717,
+      "revisionId": 1391425656,
+      "description": "Standard example in game theory",
+      "extract": "In game theory, the prisoner's dilemma is a thought experiment involving two rational agents, each of whom can either cooperate for mutual benefit or betray his partner (\"defect\") for individual gain. The dilemma arises from the fact that while defecting is rational for each agent, cooperation yields a higher payoff for each. The puzzle was designed by Merrill Flood and Melvin Dresher in 1950 during their work at the RAND Corporation. They invited economist Armen Alchian and mathematician John Williams to play a hundred rounds of the game, observing that Alchian and Williams often chose to cooperate. When asked about the results, John Nash remarked that rational behavior in the iterated version of the game can differ from that in a single-round version. This insight anticipated a key result in game theory: cooperation can emerge in repeated interactions, even in situations where it is not rational in a one-off interaction.\nAlbert W. Tucker later named the game the \"prisoner's dilemma\" by framing the rewards in terms of prison sentences. The prisoner's dilemma models many real-world situations involving strategic behavior. In casual usage, the label \"prisoner's dilemma\" is applied to any situation in which two entities can gain important benefits by cooperating or suffer by failing to do so, but find it difficult or expensive to coordinate their choices.",
+      "url": "https://en.wikipedia.org/wiki/Prisoner's_dilemma",
       "fetched": "2026-12-16"
     },
     "Probabilistic Automata": {
@@ -12134,6 +12414,16 @@
       "description": "Lipid globule proposed as a precursor of living cells",
       "extract": "A protocell (or protobiont) is a self-organized, membrane-bound or membraneless compartment that concentrates biomolecules, proposed as a rudimentary precursor to cells during the origin of life. It is a minimal unit that can undergo Darwinian evolution. The term \"protocell\" is also used interchangeably with other terms such as \"artificial cell\", \"minimal cell\", \"synthetic cell\" to describe similar things developed in a laboratory. A central question in evolution is how simple protocells first arose and how their progeny could diversify, thus enabling the accumulation of novel biological emergences over time (i.e. biological evolution). Although a functional protocell that evolves has not yet been achieved in a laboratory setting, the goal to understand the process appears possible.\nA protocell is a pre-cell in abiogenesis, and was a contained system consisting of simple biologically relevant molecules like ribozymes, and encapsulated in a simple membrane structure – isolating the entity from the environment and other individuals – thought to consist of simple fatty acids, mineral structures, or rock-pore structures.",
       "url": "https://en.wikipedia.org/wiki/Protocell",
+      "fetched": "2026-12-16"
+    },
+    "Public goods game": {
+      "status": "ok",
+      "title": "Public goods game",
+      "pageId": 1882343,
+      "revisionId": 1388553791,
+      "description": "Experimental economics game",
+      "extract": "The public goods game is a standard of experimental economics. In the basic game, subjects secretly choose how many of their private tokens to put into a public pot. The payoff of each player is their \"private consumption\" (their endowment minus their contribution) plus their benefit from the \"public good\" (the sum of contributions multiplied by a factor). The game is used to study degree of altruism and cooperation between individuals.",
+      "url": "https://en.wikipedia.org/wiki/Public_goods_game",
       "fetched": "2026-12-16"
     },
     "Punctuated equilibrium": {
@@ -12464,6 +12754,16 @@
       "description": "Mathematical limit applied in statistical physics",
       "extract": "In the statistical physics of spin glasses and other systems with quenched disorder, the replica trick is a mathematical technique based on the application of the formula: ln⁡Z=limn→0Zn−1n or: ln⁡Z=limn→0∂Zn∂n where Z is most commonly the partition function, or a similar thermodynamic function.\nIt is typically used to simplify the calculation of ln⁡Z‾, the expected value of ln⁡Z, reducing the problem to calculating the disorder average Zn‾ where n is assumed to be an integer. This is physically equivalent to averaging over n copies or replicas of the system, hence the name.\nThe crux of the replica trick is that while the disorder averaging is done assuming n to be an integer, to recover the disorder-averaged logarithm one must send n continuously to zero. This apparent contradiction at the heart of the replica trick has never been formally resolved, however in all cases where the replica method can be compared with other exact solutions, the methods lead to the same results. (A natural sufficient rigorous proof that the replica trick works would be to check that the assumptions of Carlson's theorem hold, especially that the ratio (Zn−1)/n is of exponential type less than π.)\nIt is occasionally necessary to require the additional property of replica symmetry breaking (RSB) in order to obtain physical results, which is associated with the breakdown of ergodicity.",
       "url": "https://en.wikipedia.org/wiki/Replica_trick",
+      "fetched": "2026-12-16"
+    },
+    "Replicator equation": {
+      "status": "ok",
+      "title": "Replicator equation",
+      "pageId": 779862,
+      "revisionId": 1314927187,
+      "description": "Dynamical system",
+      "extract": "In mathematics, the replicator equation is a type of dynamical system used in evolutionary game theory to model how the frequency of strategies in a population changes over time. It is a deterministic, monotone, non-linear, and non-innovative dynamic that captures the principle of natural selection in strategic interactions.\nThe replicator equation describes how strategies with higher-than-average fitness increase in frequency, while less successful strategies decline. Unlike other models of replication—such as the quasispecies model—the replicator equation allows the fitness of each type to depend dynamically on the distribution of population types, making the fitness function an endogenous component of the system. This allows it to model frequency-dependent selection, where the success of a strategy depends on its prevalence relative to others.\nAnother key difference from the quasispecies model is that the replicator equation does not include mechanisms for mutation or the introduction of new strategies, and is thus considered non-innovative. It assumes all strategies are present from the outset and models only the relative growth or decline of their proportions over time.\nReplicator dynamics have been widely applied in fields such as biology (to study evolution and population dynamics), economics (to analyze bounded rationality and strategy evolution), and machine learning (particularly in multi-agent systems and reinforcement learning).",
+      "url": "https://en.wikipedia.org/wiki/Replicator_equation",
       "fetched": "2026-12-16"
     },
     "Reservoir Computing": {
@@ -13516,6 +13816,16 @@
       "url": "https://en.wikipedia.org/wiki/Sidney_R._Nagel",
       "fetched": "2026-12-16"
     },
+    "Signaling game": {
+      "status": "ok",
+      "title": "Signaling game",
+      "pageId": 1395967,
+      "revisionId": 1388601270,
+      "description": "Game class in game theory",
+      "extract": "In game theory, a signaling game is a type of a dynamic Bayesian game.\nThe essence of a signaling game is that one player takes action, the signal, to convey information to another player. Sending the signal is more costly if the information is false. A manufacturer, for example, might provide a warranty for its product to signal to consumers that it is unlikely to break down. A traditional example is a worker who acquires a college degree not because it increases their skill but because it conveys their ability to employers.\nA simple signaling game would have two players: the sender and the receiver. The sender has one of two types, which might be called \"desirable\" and \"undesirable,\" with different payoff functions. The receiver knows the probability of each type but not which one this particular sender has. The receiver has just one possible type.\nThe sender moves first, choosing an action called the \"signal\" or \"message\" (though the term \"message\" is more often used in non-signaling \"cheap talk\" games where sending messages is costless). The receiver moves second, after observing the signal.\nThe two players receive payoffs dependent on the sender's type, the message chosen by the sender, and the action chosen by the receiver.\nThe tension in the game is that the sender wants to persuade the receiver that they have the desirable type, so they try to choose a signal. Whether this succeeds depends on whether the undesirable type would send the same signal and how the receiver interprets the signal.",
+      "url": "https://en.wikipedia.org/wiki/Signaling_game",
+      "fetched": "2026-12-16"
+    },
     "Simon A. Levin": {
       "status": "ok",
       "title": "Simon A. Levin",
@@ -13976,6 +14286,16 @@
       "description": "British cyberneticist (1926–2002)",
       "extract": "Anthony Stafford Beer (25 September 1926 – 23 August 2002) was a British cyberneticist, management theorist and consultant, operational researcher and professor at Manchester Business School. He is known for his work in the fields of operational research and management cybernetics (the latter of which he founded), specifically in relation to Project Cybersyn, of which he was the principal architect. He is also known for his heuristic in systems thinking that \"the purpose of a system is what it does\".",
       "url": "https://en.wikipedia.org/wiki/Stafford_Beer",
+      "fetched": "2026-12-16"
+    },
+    "Stag hunt": {
+      "status": "ok",
+      "title": "Stag hunt",
+      "pageId": 1563701,
+      "revisionId": 1390509356,
+      "description": "Conflict between safety and cooperation",
+      "extract": "In game theory, the stag hunt (also referred to as the assurance game, trust dilemma or common interest game) describes a situation or game where participants would be better off cooperating to achieve a more ambitious goal (hunting a stag together, which succeeds), but can choose a safer option (hunting a hare on one's own) that protects them from a bad outcome (hunting a stag alone, which fails, while the other hunts a hare). This sets up a stylized conflict between safety and social cooperation based on the mathematical payoffs of each option.\nIn the most common account of this dilemma, two hunters must decide separately, and without the other knowing, whether to hunt a stag or a hare. However, both hunters know the only way to successfully hunt a stag is with the other's help. One hunter can catch a hare alone with less effort and less time, but it is worth far less than a stag and has much less meat. But both hunters would be better off if both choose the more ambitious and more rewarding goal of getting the stag, giving up some autonomy in exchange for the other hunter's cooperation and added might.\nThis situation is often seen as a useful analogy for many kinds of social cooperation, such as international agreements on climate change.\nThe stag hunt problem originated with philosopher Jean-Jacques Rousseau in his Discourse on Inequality, although the most common mathematized formulation differs from the original presentation.",
+      "url": "https://en.wikipedia.org/wiki/Stag_hunt",
       "fetched": "2026-12-16"
     },
     "Stanislas Leibler": {
@@ -15056,6 +15376,16 @@
       "url": "https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system",
       "fetched": "2026-12-16"
     },
+    "Tit for tat": {
+      "status": "ok",
+      "title": "Tit for tat",
+      "pageId": 267800,
+      "revisionId": 1388648355,
+      "description": "English saying meaning \"equivalent retaliation\"",
+      "extract": "Tit for tat is an English saying meaning \"equivalent retaliation\". It is an alternation of tip for tap \"blow for blow\", first recorded in 1558.\nIt is also a highly effective strategy in game theory. An agent using this strategy will first cooperate, then subsequently replicate an opponent's previous action. If the opponent previously was cooperative, the agent is cooperative. If not, the agent defects. This is similar to reciprocal altruism in biology.",
+      "url": "https://en.wikipedia.org/wiki/Tit_for_tat",
+      "fetched": "2026-12-16"
+    },
     "Tom Rapoport": {
       "status": "ok",
       "title": "Tom Rapoport",
@@ -15310,6 +15640,16 @@
       "description": "German sociologist (1944–2015)",
       "extract": "Ulrich Beck (German: [bɛk]; 15 May 1944 – 1 January 2015) was a German sociologist, and one of the most cited social scientists in the world during his lifetime. His work focused on questions of uncontrollability, ignorance and uncertainty in the modern age, and he coined the terms \"risk society\" and \"second modernity\" or \"reflexive modernization\". He also tried to overturn national perspectives that predominated in sociological investigations with a cosmopolitanism that acknowledges the interconnectedness of the modern world. He was a professor at LMU Munich and also held appointments at the Fondation Maison des Sciences de l’Homme (FMSH) in Paris, and at the London School of Economics.",
       "url": "https://en.wikipedia.org/wiki/Ulrich_Beck",
+      "fetched": "2026-12-16"
+    },
+    "Ultimatum game": {
+      "status": "ok",
+      "title": "Ultimatum game",
+      "pageId": 801679,
+      "revisionId": 1390058839,
+      "description": "Game in economic experiments",
+      "extract": "The ultimatum game is a popular experimental economics game in which two players interact to decide how to divide a sum of money, first described by Nobel laureate John Harsanyi in 1961. The first player, the proposer, proposes a division of the sum with the second player, the responder. The responder can either accept the proposed division or reject it. If the responder accepts, the money is split according to the proposal; if the responder rejects, neither player receives anything. Both players know in advance the rules of the game.\nThe game is typically designed as a one-shot interaction to isolate immediate reactions to fairness, thereby minimizing the influence of potential future interactions. However, even within this one-shot context, participants' decision-making processes may implicitly involve considering the potential consequences of repeated interactions, due to the fact that humans have evolved within societies that interact repeatedly. This design is crucial for observing pure, unadulterated responses to the proposed division.",
+      "url": "https://en.wikipedia.org/wiki/Ultimatum_game",
       "fetched": "2026-12-16"
     },
     "Ultrastability": {
@@ -15856,6 +16196,16 @@
       "description": null,
       "extract": "This is a glossary of graph theory. Graph theory is the study of graphs, systems of nodes or vertices connected in pairs by lines or edges.",
       "url": "https://en.wikipedia.org/wiki/Glossary_of_graph_theory",
+      "fetched": "2026-12-16"
+    },
+    "Werner Güth": {
+      "status": "ok",
+      "title": "Werner Güth",
+      "pageId": 60188629,
+      "revisionId": 1379807917,
+      "description": "German economist",
+      "extract": "Werner Güth (born 2 February 1944) is a German economist who, together with Rolf Schmittberger and Bernd Schwarze, first described the ultimatum game. He is currently Emeritus Director at the Max Planck Institute for Research on Collective Goods.",
+      "url": "https://en.wikipedia.org/wiki/Werner_G%C3%BCth",
       "fetched": "2026-12-16"
     },
     "Werner Ulrich": {

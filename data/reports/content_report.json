@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 654,
+  "conceptsWithContent": 671,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -1522,7 +1522,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 626,
+  "peopleWithLinks": 644,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1684,7 +1684,7 @@
       "domain": "Game Theory and Strategic Interaction",
       "order": 27,
       "concepts": 19,
-      "withContent": 0
+      "withContent": 17
     },
     {
       "domain": "Complexity in Medicine and Physiology",
