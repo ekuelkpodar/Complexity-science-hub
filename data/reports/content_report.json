@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 204,
+  "conceptsWithContent": 248,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -8,6 +8,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Fitness_landscape"
+    },
+    {
+      "concept": "Adaptive Radiation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Radiation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Adaptive_radiation"
     },
     {
       "concept": "Agent-Based Modeling",
@@ -31,11 +38,32 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Autocatalytic_set"
     },
     {
+      "concept": "Brain Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Brain_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Dynamical_neuroscience"
+    },
+    {
       "concept": "Cascading Failures",
       "originalUrl": "https://en.wikipedia.org/wiki/Cascading_Failures",
       "originalStatus": "ok",
       "originalResolvedTitle": "Cascading Failures",
       "correctedUrl": "https://en.wikipedia.org/wiki/Cascading_failure"
+    },
+    {
+      "concept": "Cognitive Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Cognitive_Complexity",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Cognitive_complexity"
+    },
+    {
+      "concept": "Collective Behavior",
+      "originalUrl": "https://en.wikipedia.org/wiki/Collective_Behavior",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Collective_animal_behavior"
     },
     {
       "concept": "Collective Dynamics",
@@ -136,6 +164,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Chaos_theory"
     },
     {
+      "concept": "Developmental Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Developmental_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Developmental_systems_theory"
+    },
+    {
       "concept": "Diffusion Processes",
       "originalUrl": "https://en.wikipedia.org/wiki/Diffusion_Processes",
       "originalStatus": "missing",
@@ -171,6 +206,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_computational_economics"
     },
     {
+      "concept": "Ecosystem Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Ecosystem_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ecosystem"
+    },
+    {
       "concept": "Elementary Automata",
       "originalUrl": "https://en.wikipedia.org/wiki/Elementary_Automata",
       "originalStatus": "missing",
@@ -192,11 +234,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases"
     },
     {
+      "concept": "Food Webs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Food_Webs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Food_web"
+    },
+    {
       "concept": "Fractal Dynamics",
       "originalUrl": "https://en.wikipedia.org/wiki/Fractal_Dynamics",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Fractal"
+    },
+    {
+      "concept": "Gene Regulatory Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Gene_Regulatory_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Gene_regulatory_network"
     },
     {
       "concept": "Graph Theory Foundations",
@@ -297,6 +353,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Lyapunov_exponent"
     },
     {
+      "concept": "Metabolic Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Metabolic_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Metabolic_network"
+    },
+    {
+      "concept": "Microbial Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Microbial_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Microbial_ecology"
+    },
+    {
       "concept": "Multi-Agent Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Multi-Agent_Systems",
       "originalStatus": "missing",
@@ -346,6 +416,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Network_dynamics"
     },
     {
+      "concept": "Neural Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Neural_Networks",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "Neural network",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Neural_network_(biology)"
+    },
+    {
       "concept": "Oscillator Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Oscillator_Networks",
       "originalStatus": "missing",
@@ -353,11 +430,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Kuramoto_model"
     },
     {
+      "concept": "Population Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Population_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Population_dynamics"
+    },
+    {
       "concept": "Probabilistic Automata",
       "originalUrl": "https://en.wikipedia.org/wiki/Probabilistic_Automata",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Probabilistic_automaton"
+    },
+    {
+      "concept": "Protein Interaction Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Protein_Interaction_Networks",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "Arabidopsis thaliana",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction"
     },
     {
       "concept": "Random Graphs",
@@ -451,7 +542,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     }
   ],
-  "peopleWithLinks": 211,
+  "peopleWithLinks": 270,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -487,13 +578,13 @@
       "domain": "Biological Complexity",
       "order": 6,
       "concepts": 47,
-      "withContent": 2
+      "withContent": 46
     },
     {
       "domain": "Social Complexity",
       "order": 7,
       "concepts": 38,
-      "withContent": 0
+      "withContent": 1
     },
     {
       "domain": "Economic Complexity",

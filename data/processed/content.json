@@ -53,6 +53,34 @@
         "row": 20
       }
     },
+    "concept-adaptive-radiation": {
+      "conceptId": "concept-adaptive-radiation",
+      "summary": "Adaptive radiation is the process in which organisms diversify rapidly from an ancestral species into many new forms, particularly when environmental change makes new resources available, alters biotic interactions or opens new niches. Starting from a single ancestor, it produces an array of species with different morphological and physiological traits. The prototypical example is the speciation of Darwin's finches on the Galápagos.",
+      "wikipedia": {
+        "title": "Adaptive radiation",
+        "url": "https://en.wikipedia.org/wiki/Adaptive_radiation",
+        "description": "Process in which organisms diversify rapidly from an ancestral species",
+        "extract": "In evolutionary biology, adaptive radiation is a process in which organisms diversify rapidly from an ancestral species into a multitude of new forms, particularly when a change in the environment makes new resources available, alters biotic interactions or opens new environmental niches. Starting with a single ancestor, this process results in the speciation and phenotypic adaptation of an array of species exhibiting different morphological and physiological traits. The prototypical example of adaptive radiation is finch speciation on the Galapagos (\"Darwin's finches\"), but examples are known from around the world.",
+        "revisionId": 1389970976,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Radiation",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Adaptive_radiation"
+      },
+      "diagram": null,
+      "people": [
+        "Henry Fairfield Osborn"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 214
+      }
+    },
     "concept-adaptive-systems": {
       "conceptId": "concept-adaptive-systems",
       "summary": "An adaptive system is a set of interacting or interdependent entities that together form a whole able to respond to changes in its environment or in its own parts, in a way analogous to physiological homeostasis or evolutionary adaptation. Feedback loops are a key feature of adaptive systems such as ecosystems, organisms, communities and organisations, and adaptive systems can be organised into hierarchies. Robots that use negative feedback to maintain desired states are artificial examples.",
@@ -161,6 +189,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 143
+      }
+    },
+    "concept-allometry": {
+      "conceptId": "concept-allometry",
+      "summary": "Allometry is the study of how body size relates to shape, anatomy, physiology and behaviour. It was first outlined by Otto Snell in 1892, by D'Arcy Thompson in On Growth and Form in 1917, and by Julian Huxley in 1932.",
+      "wikipedia": {
+        "title": "Allometry",
+        "url": "https://en.wikipedia.org/wiki/Allometry",
+        "description": "Study of the relationship of body size to shape, anatomy, physiology, and behavior",
+        "extract": "Allometry (Ancient Greek ἄλλος állos \"other\", μέτρον métron \"measurement\") is the study of the relationship of body size to shape, anatomy, physiology and behaviour, first outlined by Otto Snell in 1892, by D'Arcy Thompson in 1917 in On Growth and Form and by Julian Huxley in 1932.",
+        "revisionId": 1389364344,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "scaling",
+      "people": [
+        "D'Arcy Thompson",
+        "Julian Huxley"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 228
       }
     },
     "concept-ant-colony-optimization": {
@@ -404,6 +456,29 @@
         "row": 48
       }
     },
+    "concept-biofilms": {
+      "conceptId": "concept-biofilms",
+      "summary": "A biofilm is a community of microorganisms whose cells stick to each other and often to a surface, embedded in a slimy extracellular matrix of polymeric substances — polysaccharides, proteins, lipids and DNA — that the cells themselves produce. Because of this three-dimensional structure and communal lifestyle biofilms have been called \"cities for microbes\", and they allow nutrients to be shared among their residents.",
+      "wikipedia": {
+        "title": "Biofilm",
+        "url": "https://en.wikipedia.org/wiki/Biofilm",
+        "description": "Film of microorganisms on a surface",
+        "extract": "A biofilm is a syntrophic community of microorganisms in which cells stick to each other and often also to a surface. These adherent cells become embedded within a slimy extracellular matrix composed of extracellular polymeric substances (EPSs) produced by them, which are typically a polymeric combination of extracellular polysaccharides, proteins, lipids and DNA. Because they have a three-dimensional structure and represent a community lifestyle for microorganisms, they have been metaphorically described as \"cities for microbes.\" The biofilm allows sharing of nutrients among its residents and serves as a physical barrier against harmful environmental interactions such as desiccation, toxins/antibiotics, bacterivory and attacks from a host body's immune system.\nBiofilms may form on living (biotic) or non-living (abiotic) surfaces and can be common in natural, industrial, and hospital settings. They may constitute a microbiome or be a portion of it. The microbial cells growing in a biofilm are physiologically distinct from planktonic cells of the same organism, which, by contrast, are single cells that may float or swim in a liquid medium. Biofilms can form on the teeth of most animals as dental plaque, where they may cause tooth decay and gum disease.\nMicroorganisms form a biofilm in response to a number of different factors, which may include cellular recognition of specific or non-specific attachment sites on a surface, nutritional cues, lack of light or in some cases, by exposure of planktonic cells to sub-inhibitory concentrations of antibiotics. A cell that switches to the biofilm mode of growth undergoes a phenotypic shift in behavior in which large suites of genes are differentially regulated.\nA biofilm may also be considered a hydrogel, which is a complex polymer that contains many times its dry weight in water. Biofilms are not just bacterial slime layers but biological systems; the bacteria organize themselves into a coordinated functional community, and can begin to form when a free-swimming, planktonic bacterium attaches to a surface and then proliferates monoclonally. Biofilms can attach to a surface such as a tooth or rock, and may include a single species or a diverse group of microorganisms. Subpopulations of cells within the biofilm differentiate to perform various activities for motility, matrix production, and sporulation, supporting the overall success of the biofilm.",
+        "revisionId": 1388552524,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "J. William Costerton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 220
+      }
+    },
     "concept-bipartite-networks": {
       "conceptId": "concept-bipartite-networks",
       "summary": "A bipartite graph has vertices that split into two disjoint sets, U and V, with every edge connecting a vertex in U to one in V and none inside a set. Equivalently, it contains no odd-length cycles, and its vertices can be coloured with two colours so that every edge joins different colours.",
@@ -448,6 +523,36 @@
         "row": 190
       }
     },
+    "concept-brain-dynamics": {
+      "conceptId": "concept-brain-dynamics",
+      "summary": "The dynamical systems approach to neuroscience is a branch of mathematical biology that uses nonlinear dynamics to understand and model the nervous system. All possible states of a dynamical system form a phase space, and such systems can undergo bifurcations — qualitative changes in behaviour — and often show chaos. The approach describes nonlinear dynamics at many levels of the brain, from single neurons to cognitive processes, sleep states and large-scale neuronal simulations.",
+      "wikipedia": {
+        "title": "Dynamical neuroscience",
+        "url": "https://en.wikipedia.org/wiki/Dynamical_neuroscience",
+        "description": "Branch of mathematical biology",
+        "extract": "The dynamical systems approach to neuroscience is a branch of mathematical biology that utilizes nonlinear dynamics to understand and model the nervous system and its functions. In a dynamical system, all possible states are expressed by a phase space. Such systems can experience bifurcation (a qualitative change in behavior) as a function of its bifurcation parameters and often exhibit chaos. Dynamical neuroscience describes the non-linear dynamics at many levels of the brain from single neural cells to cognitive processes, sleep states and the behavior of neurons in large-scale neuronal simulation.\nNeurons have been modeled as nonlinear systems for decades, but dynamical systems are not constrained to neurons. Dynamical systems can emerge in other ways in the nervous system. Chemical species models, like the Gray–Scott model, can exhibit rich, chaotic dynamics. Intraneural communication is affected by dynamic interactions between extracellular fluid pathways. Information theory draws on thermodynamics in the development of infodynamics that can involve nonlinear systems, especially with regards to the brain.",
+        "revisionId": 1379158426,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Brain_Dynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Dynamical_neuroscience"
+      },
+      "diagram": "attractor",
+      "people": [
+        "Walter Freeman",
+        "Olaf Sporns",
+        "Giulio Tononi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 225
+      }
+    },
     "concept-butterfly-effect": {
       "conceptId": "concept-butterfly-effect",
       "summary": "The butterfly effect is the sensitive dependence on initial conditions in chaos theory: a small change in one state of a deterministic nonlinear system can lead to large differences in a later state. The term is associated with Edward Lorenz, who discovered the effect when runs of his weather model diverged after initial data had been rounded slightly, and who used the image of a distant butterfly influencing a tornado weeks later.",
@@ -469,6 +574,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 68
+      }
+    },
+    "concept-canalization": {
+      "conceptId": "concept-canalization",
+      "summary": "Canalisation is a measure of a population's ability to produce the same phenotype regardless of variability in its environment or genotype — a form of evolutionary robustness. C. H. Waddington coined the term in 1942 to capture the observation that developmental reactions in organisms under natural selection are adjusted to bring about one definite end result regardless of minor variations in conditions.",
+      "wikipedia": {
+        "title": "Canalisation (genetics)",
+        "url": "https://en.wikipedia.org/wiki/Canalisation_(genetics)",
+        "description": "Measure of the ability of a population to produce the same phenotype",
+        "extract": "Canalisation (also called canalization) is a measure of the ability of a population to produce the same phenotype regardless of variability of its environment or genotype. It is a form of evolutionary robustness. The term was coined in 1942 by C. H. Waddington to capture the fact that \"developmental reactions, as they occur in organisms submitted to natural selection... are adjusted so as to bring about one definite end-result regardless of minor variations in conditions during the course of the reaction\". He used this word rather than robustness to consider that biological systems are not robust in quite the same way as, for example, engineered systems.\nBiological robustness or canalisation comes about when developmental pathways are shaped by evolution. Waddington introduced the concept of the epigenetic landscape, in which the state of an organism rolls \"downhill\" during development. In this metaphor, a canalised trait is illustrated as a valley (which he called a creode) enclosed by high ridges, safely guiding the phenotype to its \"fate\". Waddington claimed that canals form in the epigenetic landscape during evolution, and that this heuristic is useful for understanding the unique qualities of biological robustness.",
+        "revisionId": 1386658858,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "attractor",
+      "people": [
+        "Conrad Waddington"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 230
       }
     },
     "concept-cascading-failures": {
@@ -669,6 +797,64 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 21
+      }
+    },
+    "concept-cognitive-complexity": {
+      "conceptId": "concept-cognitive-complexity",
+      "summary": "Cognitive complexity describes cognition along an axis running from simplicity to complexity. It is studied in fields including personal construct psychology, organisational theory and human–computer interaction.",
+      "wikipedia": {
+        "title": "Cognitive complexity",
+        "url": "https://en.wikipedia.org/wiki/Cognitive_complexity",
+        "description": "Concept in psychology",
+        "extract": "Cognitive complexity describes cognition along a simplicity-complexity axis. It is the subject of academic study in fields including personal construct psychology, organisational theory and human–computer interaction.",
+        "revisionId": 1381475034,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Cognitive_Complexity",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Cognitive_complexity"
+      },
+      "diagram": null,
+      "people": [
+        "James Bieri",
+        "George Kelly"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 226
+      }
+    },
+    "concept-collective-behavior": {
+      "conceptId": "concept-collective-behavior",
+      "summary": "Collective animal behaviour is social behaviour involving the coordinated behaviour of large groups of similar animals, together with the emergent properties of those groups. Its study covers the costs and benefits of group membership, information transfer, decision-making, locomotion and synchronisation. Understanding the rules by which an animal moves relative to its neighbours is also relevant to engineering, through biomimetics.",
+      "wikipedia": {
+        "title": "Collective animal behavior",
+        "url": "https://en.wikipedia.org/wiki/Collective_animal_behavior",
+        "description": "Animal cognition",
+        "extract": "Collective animal behaviour is a form of social behavior involving the coordinated behavior of large groups of similar animals as well as emergent properties of these groups. This can include the costs and benefits of group membership, the transfer of information, decision-making process, locomotion and synchronization of the group. Studying the principles of collective animal behavior has relevance to human engineering problems through the philosophy of biomimetics. For instance, determining the rules by which an individual animal navigates relative to its neighbors in a group can lead to advances in the deployment and control of groups of swimming or flying micro-robots such as UAVs (Unmanned Aerial Vehicles).",
+        "revisionId": 1377597941,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Collective_Behavior",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Collective_animal_behavior"
+      },
+      "diagram": "self-organization",
+      "people": [
+        "Iain Couzin",
+        "Tamás Vicsek"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 222
       }
     },
     "concept-collective-dynamics": {
@@ -968,6 +1154,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 121
+      }
+    },
+    "concept-connectome": {
+      "conceptId": "concept-connectome",
+      "summary": "A connectome is a comprehensive map of the neural connections in the brain — its \"wiring diagram\". Maps exist at different levels of detail: functional connectomes, usually obtained with techniques such as MRI at millimetre scale, show connections between brain regions but not individual neurons, while neural connectomes, usually obtained by electron microscopy, show individual neurons and their interconnections.",
+      "wikipedia": {
+        "title": "Connectome",
+        "url": "https://en.wikipedia.org/wiki/Connectome",
+        "description": "Comprehensive map of neural connections in the brain",
+        "extract": "A connectome (/kəˈnɛktoʊm/) is a comprehensive map of neural connections in the brain, and may be thought of as its \"wiring diagram\". These maps are available in varying levels of detail. A functional connectome shows connections between various brain regions, but not individual neurons. These are available for large animals, including mice and humans, are normally obtained by techniques such as MRI, and have a scale of millimeters. At the other extreme are neural connectomes, which show individual neurons and their interconnections. These are usually obtained by electron microscopy (EM) and have a scale of nanometers. They are only available for small creatures such as the worm C. elegans and the fruit fly Drosophila melanogaster, and small regions of mammal brains. Finally there are chemical connectomes, showing which neurons emit, and are sensitive to, a wide variety of neuromodulators. As of 2025, only C. elegans has such a connectome.\nThe significance of the connectome stems from the realization that the structure and function of any brain are intricately linked, through multiple levels and modes of brain connectivity. There are strong natural constraints on which neurons or neural populations can interact, or how strong or direct their interactions are. Indeed, the foundation of human cognition lies in the pattern of dynamic interactions shaped by the connectome.\nDespite such complex and variable structure-function mappings, connectomes are an indispensable basis for the mechanistic interpretation of dynamic brain data, from single-cell recordings to functional neuroimaging.\nThe terms connectome and connectomics were introduced independently by Olaf Sporns at Indiana University and Patric Hagmann at Lausanne University Hospital to refer to a map of the neural connections within the brain. This term was directly inspired by the ongoing effort to sequence the human genetic code—to build a genome. It was more recently popularized by Sebastian Seung's I am my Connectome speech given at the 2010 TED conference. In 2012, Seung published the book Connectome: How the Brain's Wiring Makes Us Who We Are.",
+        "revisionId": 1385960435,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Olaf Sporns",
+        "Giulio Tononi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 237
       }
     },
     "concept-contagion-models": {
@@ -1274,6 +1484,34 @@
         "row": 51
       }
     },
+    "concept-developmental-systems": {
+      "conceptId": "concept-developmental-systems",
+      "summary": "Developmental systems theory is an overarching theoretical perspective on biological development, heredity and evolution that emphasises the shared contributions of genes, environment and epigenetic factors to development. Rather than a theory used directly to make testable predictions, it is a collection of philosophical, psychological and scientific models which argue that the modern evolutionary synthesis does not adequately account for the roles of genes and natural selection.",
+      "wikipedia": {
+        "title": "Developmental systems theory",
+        "url": "https://en.wikipedia.org/wiki/Developmental_systems_theory",
+        "description": "Evolutionary and developmental biology theory",
+        "extract": "Developmental systems theory (DST) is an overarching theoretical perspective on biological development, heredity, and evolution. It emphasizes the shared contributions of genes, environment, and epigenetic factors on developmental processes. DST, unlike conventional scientific theories, is not directly used to help make predictions for testing experimental results; instead, it is seen as a collection of philosophical, psychological, and scientific models of development and evolution. As a whole, these models argue the inadequacy of the modern evolutionary synthesis on the roles of genes and natural selection as the principal explanation of living structures. Developmental systems theory embraces a large range of positions that expand biological explanations of organismal development and hold modern evolutionary theory as a misconception of the nature of living processes.",
+        "revisionId": 1388295406,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Developmental_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Developmental_systems_theory"
+      },
+      "diagram": null,
+      "people": [
+        "Susan Oyama"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 210
+      }
+    },
     "concept-diffusion-processes": {
       "conceptId": "concept-diffusion-processes",
       "summary": "In probability and statistics, diffusion processes are continuous-time Markov processes whose sample paths are continuous; Brownian motion and the Ornstein–Uhlenbeck process are examples. Being stochastic, they model many real systems — a sample path describes, for instance, a particle in a fluid buffeted by random collisions — and they are used in statistical physics, information theory, neural networks and finance.",
@@ -1414,6 +1652,29 @@
         "row": 12
       }
     },
+    "concept-ecology": {
+      "conceptId": "concept-ecology",
+      "summary": "Ecology is the natural science that studies the interactions between organisms and their environments, at the levels of communities, ecosystems and the biosphere. A branch of biology that overlaps with biogeography, evolutionary biology, genetics and ethology, it studies the abundance, biomass and distribution of organisms in the context of their environment, including life processes, interactions and adaptations.",
+      "wikipedia": {
+        "title": "Ecology",
+        "url": "https://en.wikipedia.org/wiki/Ecology",
+        "description": "Study of organisms and their environment",
+        "extract": "Ecology (from Ancient Greek οἶκος (oîkos) 'house' and -λογία (-logía) 'study of') is the natural science which studies the interactions between organisms and their environments. Ecology considers organisms at the community, ecosystem, and biosphere levels. Ecology overlaps with the sciences of biogeography, evolutionary biology, genetics, and ethology.\nEcology is a branch of biology, and involves the study of abundance, biomass, and distribution of organisms in the context of the environment. It encompasses life processes, interactions, and adaptations; movement of materials and energy through living communities; successional development of ecosystems; cooperation, competition, and predation within and between species; and patterns of biodiversity and its effect on ecosystem processes.\nEcology has practical applications in fields such as conservation biology, wetland management, natural resource management, and human ecology.\nThe term ecology (German: Ökologie) was coined in 1866 by the German scientist Ernst Haeckel. The science of ecology as it is known today began with a group of American botanists in the 1890s. Evolutionary concepts relating to adaptation and natural selection are cornerstones of modern ecological theory.\nEcosystems are dynamically interacting systems of organisms, the communities they make up, and the non-living (abiotic) components of their environment. Ecosystem processes, such as primary production, nutrient cycling, and niche construction, regulate the flux of energy and matter through an environment. Ecosystems have biophysical feedback mechanisms that moderate processes acting on living (biotic) and abiotic components of the planet. Ecosystems sustain life-supporting functions and provide ecosystem services such as biomass production (food, fuel, fiber, and medicine), the regulation of climate, global biogeochemical cycles, water filtration, soil formation, erosion control, flood protection, and many other natural features of scientific, historical, economic, or intrinsic value.",
+        "revisionId": 1391633448,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ernst Haeckel"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 215
+      }
+    },
     "concept-economic-simulations": {
       "conceptId": "concept-economic-simulations",
       "summary": "Agent-based computational economics studies economic processes, including whole economies, as dynamic systems of interacting agents, and so belongs to the paradigm of complex adaptive systems. Its agents are computational objects that interact according to rules over space and time, not real people; the rules model behaviour and social interaction based on incentives and information, and may themselves be learned, for example with reinforcement learning.",
@@ -1442,6 +1703,36 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 170
+      }
+    },
+    "concept-ecosystem-dynamics": {
+      "conceptId": "concept-ecosystem-dynamics",
+      "summary": "An ecosystem is a system formed by organisms interacting with their environment, its living and non-living components linked through nutrient cycles and energy flows. Ecosystems are controlled by external factors such as climate, which shape their structure but are not influenced by it, and by internal factors — decomposition, the species present, root competition, shading, disturbance and succession — which both control and are controlled by ecosystem processes.",
+      "wikipedia": {
+        "title": "Ecosystem",
+        "url": "https://en.wikipedia.org/wiki/Ecosystem",
+        "description": "Community of living organisms together with the nonliving components of their environment",
+        "extract": "An ecosystem (or ecological system) is a system formed by organisms in interaction with their environment, where the biotic and abiotic components are linked together through nutrient cycles and energy flows.\nEcosystems are controlled by external and internal factors. External factors—including climate—control the ecosystem's structure, but are not influenced by it. By contrast, internal factors control and are controlled by ecosystem processes; these include decomposition, the types of species present, root competition, shading, disturbance, and succession. While external factors generally determine which resource inputs an ecosystem has, their availability within the ecosystem is controlled by internal factors. Ecosystems are dynamic, subject to periodic disturbances and always in the process of recovering from past disturbances. The tendency of an ecosystem to remain close to its equilibrium state, is termed its resistance. Its capacity to absorb disturbance and reorganize, while undergoing change so as to retain essentially the same function, structure, identity, is termed its ecological resilience.\nEcosystems can be studied through a variety of approaches—theoretical studies, studies monitoring specific ecosystems over long periods of time, those that look at differences between ecosystems to elucidate how they work and direct manipulative experimentation. Biomes are general classes or categories of ecosystems. However, there is no clear distinction between biomes and ecosystems. Ecosystem classifications are specific kinds of ecological classifications that consider all four elements of the definition of ecosystems: a biotic component, an abiotic complex, the interactions between and within them, and the physical space they occupy. Biotic factors are living things, such as plants, while abiotic factors are non-living components, such as soil. Plants allow energy to enter the system through photosynthesis, building up plant tissue. Animals play an important role in the movement of matter and energy through the system, by feeding on plants and one another. They also influence the quantity of plant and microbial biomass present. By breaking down dead organic matter, decomposers release carbon back to the atmosphere and facilitate nutrient cycling by converting nutrients stored in dead biomass back to a form that can be readily used by plants and microbes.\nEcosystems provide a variety of goods and services upon which people depend, and may be part of. Ecosystem goods include the \"tangible, material products\" of ecosystem processes such as water, food, fuel, construction material, and medicinal plants. Ecosystem services, on the other hand, are generally \"improvements in the condition or location of things of value\". These include maintenance of hydrological cycles, cleaning air and water, the maintenance of oxygen in the atmosphere, crop pollination, and opportunities for research. Many ecosystems become degraded through human impacts, such as soil loss, air and water pollution, habitat fragmentation, water diversion, fire suppression, and introduced species and invasive species. These threats can lead to abrupt transformation of the ecosystem or to gradual disruption of biotic processes and degradation of abiotic conditions of the ecosystem. Once the original ecosystem has lost its defining features, it is considered \"collapsed\". Ecosystem restoration can contribute to achieving the Sustainable Development Goals.",
+        "revisionId": 1369245800,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Ecosystem_Dynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Ecosystem"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "Arthur Tansley",
+        "Eugene Odum",
+        "Howard Odum"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 217
       }
     },
     "concept-effective-complexity": {
@@ -1728,6 +2019,72 @@
         "row": 177
       }
     },
+    "concept-evolutionary-developmental-biology": {
+      "conceptId": "concept-evolutionary-developmental-biology",
+      "summary": "Evolutionary developmental biology, or evo-devo, compares the developmental processes of different organisms to infer how those processes evolved. It grew from 19th-century embryology, which could not explain how development was controlled at the molecular level; Darwin noted that similar embryos implied common ancestry, but little progress was made until the 1970s, when recombinant DNA technology brought embryology together with molecular genetics.",
+      "wikipedia": {
+        "title": "Evolutionary developmental biology",
+        "url": "https://en.wikipedia.org/wiki/Evolutionary_developmental_biology",
+        "description": "Comparison of organism developmental processes",
+        "extract": "Evolutionary developmental biology, informally known as evo-devo, is a field of biological research that compares the developmental processes of different organisms to infer how developmental processes evolved.\nThe field grew from 19th-century beginnings, where embryology faced a mystery: zoologists did not know how embryonic development was controlled at the molecular level. Charles Darwin noted that having similar embryos implied common ancestry, but little progress was made until the 1970s. Then, recombinant DNA technology at last brought embryology together with molecular genetics. A key early discovery was that of homeotic genes that regulate development in a wide range of eukaryotes.\nThe field is composed of multiple core evolutionary concepts. One is deep homology, the finding that dissimilar organs such as the eyes of insects, vertebrates and cephalopod molluscs, long thought to have evolved separately, are controlled by similar genes such as pax-6, from the evo-devo gene toolkit. These genes are ancient, being highly conserved even across phyla; they generate the patterns in time and space which shape the embryo, and ultimately form the body plan of the organism. Another is that species do not differ much in their structural genes, such as those coding for enzymes; what does differ is the way that gene expression is regulated by the toolkit genes. These genes are reused, unchanged, many times in different parts of the embryo and at different stages of development, forming a complex cascade of control, switching other regulatory genes as well as structural genes on and off in a precise pattern. This multiple pleiotropic reuse explains why these genes are highly conserved, as any change would have many adverse consequences which natural selection would oppose.\nNew morphological features and ultimately new species are produced by variations in the toolkit, either when genes are expressed in a new pattern, or when toolkit genes acquire additional functions. Another possibility is the neo-Lamarckian theory that epigenetic changes are later consolidated at gene level, something that may have been important early in the history of multicellular life.",
+        "revisionId": 1385544437,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 245
+      }
+    },
+    "concept-evolutionary-dynamics": {
+      "conceptId": "concept-evolutionary-dynamics",
+      "summary": "Evolutionary dynamics is a branch of mathematical evolutionary biology that grew out of research using differential equations to model both genetic and phenotypic change. It thereby differs from population and quantitative genetics, which focus on genetic change, and from population dynamics, which tracks population size without genetic change. The related field of evolutionary game theory was first applied to biology by John Maynard Smith and George Price.",
+      "wikipedia": {
+        "title": "Evolutionary dynamics",
+        "url": "https://en.wikipedia.org/wiki/Evolutionary_dynamics",
+        "description": "Modelling evolution using differential equations",
+        "extract": "Evolutionary dynamics is a branch of mathematical evolutionary biology that developed from research using differential equations to model both genetic and phenotypic change. Thus it differs from population genetics or quantitative genetics that focus on genetic change, and from population dynamics that describes change in population size over time, but does not include genetic change. The related field of evolutionary game theory was first applied to biology by John Maynard Smith and George Price. It introduced an important connection between ecology and evolution by showing the importance of frequency-dependent selection, though a flexible link to population dynamic change was still lacking.\nIn the 1990s, researchers began to understand the benefits of linking ecological and genetic models using differential equations, resulting in evolutionary dynamics. Some researchers consider the field to be a part of adaptive dynamics or evolutionary invasion analysis. The common feature of this work is the use of differential equations to model evolutionary change in a manner that can take into account ecological concepts as well as phenotypic and genetic change.",
+        "revisionId": 1381368110,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fitness-landscape",
+      "people": [
+        "John Maynard Smith",
+        "Martin Nowak"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 213
+      }
+    },
+    "concept-evolutionary-systems": {
+      "conceptId": "concept-evolutionary-systems",
+      "summary": "Evolutionary systems are systems that reproduce with mutation, so that the fittest elements survive and the less fit die out. They are characterised by moving equilibria and by coevolutionary dynamics that cannot be foreseen in advance, and their study is an important subfield of complex systems research; Béla H. Bánáthy was one of the developers of evolutionary systems thinking.",
+      "wikipedia": {
+        "title": "Evolutionary systems",
+        "url": "https://en.wikipedia.org/wiki/Evolutionary_systems",
+        "description": null,
+        "extract": "Evolutionary systems are a type of system, which reproduce with mutation whereby the most fit elements survive, and the less fit die down.\nOne of the developers of the evolutionary systems thinking is Béla H. Bánáthy.\nEvolutionary systems are characterized by \"moving equilibria and the dynamics of coevolutionary interactions which can not be foreseen ex ante.\"\nThe study of evolutionary systems is an important subcategory of Complex Systems research.",
+        "revisionId": 1361954058,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fitness-landscape",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 212
+      }
+    },
     "concept-excitable-media": {
       "conceptId": "concept-excitable-media",
       "summary": "An excitable medium is a nonlinear dynamical system that can propagate a wave but cannot support another until a refractory time has passed. A forest is an example: after a wildfire, fire cannot return until vegetation regrows. Oscillating chemical reactions such as the Belousov–Zhabotinsky reaction are excitable media, and excitability of cells underlies normal and pathological activity in the heart and brain.",
@@ -1819,6 +2176,79 @@
         "row": 156
       }
     },
+    "concept-fitness-landscapes": {
+      "conceptId": "concept-fitness-landscapes",
+      "summary": "A fitness landscape, or adaptive landscape, is used in evolutionary biology to visualise the relationship between genotypes and reproductive success. Each genotype is assumed to have a well-defined replication rate, its fitness, which gives the height of the landscape; similar genotypes lie close together and very different ones far apart. The set of all genotypes, their similarities and their fitness values make up the landscape.",
+      "wikipedia": {
+        "title": "Fitness landscape",
+        "url": "https://en.wikipedia.org/wiki/Fitness_landscape",
+        "description": "Model used to visualise relationship between genotypes and reproductive success",
+        "extract": "In evolutionary biology, fitness landscapes or adaptive landscapes (types of evolutionary landscapes) are used to visualize the relationship between genotypes and reproductive success. It is assumed that every genotype has a well-defined replication rate (often referred to as fitness). This fitness is the height of the landscape. Genotypes which are similar are said to be close to each other, while those that are very different are far from each other. The set of all possible genotypes, their degree of similarity, and their related fitness values is then called a fitness landscape.\nThe idea of studying evolution by visualizing the distribution of fitness values as a kind of landscape was first introduced by Sewall Wright in 1932.\nIn evolutionary optimization problems, fitness landscapes are evaluations of a fitness function for all candidate solutions (see below).",
+        "revisionId": 1385823332,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fitness-landscape",
+      "people": [
+        "Sewall Wright"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 229
+      }
+    },
+    "concept-flux-balance-analysis": {
+      "conceptId": "concept-flux-balance-analysis",
+      "summary": "Flux balance analysis is a mathematical method for simulating the metabolism of cells or whole unicellular organisms, such as E. coli or yeast, using genome-scale reconstructions of their metabolic networks. These reconstructions describe all the known or hypothesised biochemical reactions in an organism based on its genome, modelling metabolism through the interconversions of metabolites.",
+      "wikipedia": {
+        "title": "Flux balance analysis",
+        "url": "https://en.wikipedia.org/wiki/Flux_balance_analysis",
+        "description": "Method of modeling the metabolism of cells or microbes",
+        "extract": "In biochemistry and systems biology, flux balance analysis (FBA) is a mathematical method for simulating the metabolism of cells or entire unicellular organisms, such as E. coli or yeast, using genome-scale reconstructions of metabolic networks. Genome-scale reconstructions describe all known or hypothesized biochemical reactions in an organism based on its entire genome. These reconstructions model metabolism by focusing on the interconversions between metabolites, identifying which metabolites are involved in the various reactions taking place in a cell or organism, and determining the genes that encode the enzymes which catalyze these reactions (if any).",
+        "revisionId": 1362691971,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 248
+      }
+    },
+    "concept-food-webs": {
+      "conceptId": "concept-food-webs",
+      "summary": "A food web, or trophic web, is the natural interconnection of food chains and a graphical representation of what eats what in an ecological community. An organism's position in the web, its trophic level, broadly classifies it as an autotroph or heterotroph — a non-binary classification, since some organisms are mixotrophs. The links of a food web trace feeding pathways, such as where heterotrophs obtain organic matter.",
+      "wikipedia": {
+        "title": "Food web",
+        "url": "https://en.wikipedia.org/wiki/Food_web",
+        "description": "Natural interconnection of food chains",
+        "extract": "A food web or trophic web is the natural interconnection of food chains and a graphical representation of what-eats-what in an ecological community. Position in the food web, or trophic level, is used in ecology to broadly classify organisms as autotrophs or heterotrophs. This is a non-binary classification; some organisms (such as carnivorous plants) occupy the role of mixotrophs, or autotrophs that additionally obtain organic matter from non-atmospheric sources.\nThe linkages in a food web illustrate the feeding pathways, such as where heterotrophs obtain organic matter by feeding on autotrophs and other heterotrophs. The food web is a simplified illustration of the various methods of feeding that link an ecosystem into a unified system of exchange. There are different kinds of consumer–resource interactions that can be roughly divided into herbivory, carnivory, scavenging, and parasitism. Some of the organic matter eaten by heterotrophs, such as sugars, provides energy. Autotrophs and heterotrophs come in all sizes, from microscopic to many tonnes - from cyanobacteria to giant redwoods, and from viruses and bdellovibrio to blue whales.\nCharles Elton pioneered the concept of food cycles, food chains, and food size in his classical 1927 book \"Animal Ecology\"; Elton's 'food cycle' was replaced by 'food web' in a subsequent ecological text. Elton organized species into functional groups, which was the basis for Raymond Lindeman's classic and landmark paper in 1942 on trophic dynamics. Lindeman emphasized the important role of decomposer organisms in a trophic system of classification. The notion of a food web has a historical foothold in the writings of Charles Darwin and his terminology, including an \"entangled bank\", \"web of life\", \"web of complex relations\", and in reference to the decomposition actions of earthworms he talked about \"the continued movement of the particles of earth\". Even earlier, in 1768 John Bruckner described nature as \"one continued web of life\".\nFood webs are limited representations of real ecosystems as they necessarily aggregate many species into trophic species, which are functional groups of species that have the same predators and prey in a food web. Ecologists use these simplifications in quantitative (or mathematical representation) models of trophic or consumer-resource systems dynamics. Using these models they can measure and test for generalized patterns in the structure of real food web networks. Ecologists have identified non-random properties in the topological structure of food webs. Published examples that are used in meta analysis are of variable quality with omissions. However, the number of empirical studies on community webs is on the rise and the mathematical treatment of food webs using network theory had identified patterns that are common to all. Scaling laws, for example, predict a relationship between the topology of food web predator-prey linkages and levels of species richness.",
+        "revisionId": 1390685408,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Food_Webs",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Food_web"
+      },
+      "diagram": "network",
+      "people": [
+        "Charles Elton",
+        "Robert May"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 218
+      }
+    },
     "concept-fractal-dynamics": {
       "conceptId": "concept-fractal-dynamics",
       "summary": "A fractal is a geometric shape with detailed structure at arbitrarily small scales, usually with a fractal dimension larger than its topological dimension. Many fractals look similar at different magnifications — self-similarity — as in successive zooms of the Mandelbrot set. Fractals scale differently from ordinary shapes, and fractal geometry is linked to measure theory through the Hausdorff dimension.",
@@ -1845,6 +2275,36 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 54
+      }
+    },
+    "concept-gene-regulatory-networks": {
+      "conceptId": "concept-gene-regulatory-networks",
+      "summary": "A gene regulatory network is a collection of molecular regulators that interact with each other and with other substances in the cell to govern the expression levels of mRNA and proteins, which in turn determine the cell's function. The regulators can be DNA, RNA, protein or complexes of these. Such networks also play a central role in morphogenesis, the creation of body structures, and so in evolutionary developmental biology.",
+      "wikipedia": {
+        "title": "Gene regulatory network",
+        "url": "https://en.wikipedia.org/wiki/Gene_regulatory_network",
+        "description": "Collection of molecular regulators",
+        "extract": "A gene (or genetic) regulatory network (GRN) is a collection of molecular regulators that interact with each other and with other substances in the cell to govern the gene expression levels of mRNA and proteins which, in turn, determine the function of the cell. GRNs also play a central role in morphogenesis, the creation of body structures, which is central to evolutionary developmental biology (evo-devo).\nThe regulator can be DNA, RNA, protein or any combination of two or more of these three that form a complex, such as a specific sequence of DNA and a transcription factor to activate that sequence. The interaction can be direct or indirect (through transcribed RNA or translated protein). In general, each mRNA molecule goes on to make a specific protein (or set of proteins). In some cases this protein will be structural, and will accumulate at the cell membrane or within the cell to give it particular structural properties. In other cases the protein will be an enzyme, i.e., a micro-machine that catalyses a certain reaction, such as the breakdown of a food source or toxin. Some proteins serve only to activate other genes, though, and these are the transcription factors that are the main actors in regulatory networks or cascades. By binding to the promoter region at the start of other genes they turn them on, initiating the production of another protein, and so on. Some transcription factors are inhibitory.\nIn single-celled organisms, regulatory networks respond to the external environment, optimising the cell at a given time for survival in this environment. Thus, a yeast cell in a sugar solution will turn on genes to make enzymes that process the sugar to alcohol. This process, which we associate with wine-making, is how the yeast cell makes its living, gaining energy to multiply, which under normal circumstances would enhance its survival prospects.\nIn multicellular animals the same principle has been put in the service of gene cascades that control body-shape. Each time a cell divides, two cells result which, although they contain the same genome in full, can differ in which genes are turned on and making proteins. Sometimes a 'self-sustaining feedback loop' ensures that a cell maintains its identity and passes it on. Less understood is the mechanism of epigenetics by which chromatin modification may provide cellular memory by blocking or allowing transcription. A major feature of multicellular animals is the use of morphogen gradients, which in effect provide a positioning system that tells a cell where in the body it is, and hence what sort of cell to become. A gene that is turned on in one cell may make a product that leaves the cell and diffuses through adjacent cells, entering them and turning on genes only when it is present above a certain threshold level. These cells are thus induced into a new fate, and may even generate other morphogens that signal back to the original cell. Over longer distances morphogens may use the active process of signal transduction. Such signalling controls embryogenesis, the building of a body plan from scratch through a series of sequential steps. They also control and maintain adult bodies through feedback processes, and the loss of such feedback because of a mutation can be responsible for the cell proliferation that is seen in cancer. In parallel with this process of building structure, the gene cascade turns on genes that make structural proteins that give each cell the physical properties it needs.",
+        "revisionId": 1389667288,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Gene_Regulatory_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Gene_regulatory_network"
+      },
+      "diagram": "network",
+      "people": [
+        "François Jacob",
+        "Jacques Monod",
+        "Stuart Kauffman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 207
       }
     },
     "concept-general-systems-theory": {
@@ -2015,6 +2475,29 @@
         "row": 94
       }
     },
+    "concept-hebbian-learning": {
+      "conceptId": "concept-hebbian-learning",
+      "summary": "Hebbian theory is a neuropsychological theory that synaptic efficacy increases when a presynaptic cell repeatedly and persistently stimulates a postsynaptic cell. It attempts to explain synaptic plasticity, the adaptation of neurons during learning. Donald Hebb introduced it in his 1949 book The Organization of Behavior; it is also called Hebb's rule, Hebb's postulate and cell assembly theory.",
+      "wikipedia": {
+        "title": "Hebbian theory",
+        "url": "https://en.wikipedia.org/wiki/Hebbian_theory",
+        "description": "Neuroscientific theory",
+        "extract": "Hebbian theory is a neuropsychological theory claiming that an increase in synaptic efficacy arises from a presynaptic cell's repeated and persistent stimulation of a postsynaptic cell. It attempts to explain synaptic plasticity, the adaptation of neurons during the learning process. Hebbian theory was introduced by Donald Hebb in his 1949 book The Organization of Behavior. The theory is also called Hebb's rule, Hebb's law, Hebb's postulate, and cell assembly theory. The theory focuses on how repeated patterns of neuronal activity can help modify synaptic connections, which proposes a mechanism for associative learning and memory. Hebb states it as follows:\nThe theory is often summarized as \"Neurons that fire together, wire together.\" However, Hebb emphasized that cell A needs to \"take part in firing\" cell B, and such causality can occur only if cell A fires just before, not at the same time as, cell B. This aspect of causation in Hebb's work foreshadowed what is now known about spike-timing-dependent plasticity, which requires temporal precedence.\nHebbian theory explains associative or Hebbian learning, in which simultaneous activation of cells leads to pronounced increases in synaptic strength between them. It also provides a biological basis for errorless learning methods for education and memory rehabilitation. In the study of neural networks in cognitive function, it is often regarded as the neuronal basis of unsupervised learning.",
+        "revisionId": 1391420914,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Donald Hebb"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 240
+      }
+    },
     "concept-henon-map": {
       "conceptId": "concept-henon-map",
       "summary": "The Hénon map is a discrete-time dynamical system that sends a point (x, y) of the plane to (1 − a·x² + y, b·x). With the classical values a = 1.4 and b = 0.3 it is chaotic, and points either approach the Hénon strange attractor or escape to infinity; other values give chaotic, intermittent or periodic behaviour. Michel Hénon introduced it as a simplified model of the Poincaré section of the Lorenz system.",
@@ -2114,6 +2597,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 23
+      }
+    },
+    "concept-hodgkin-huxley-model": {
+      "conceptId": "concept-hodgkin-huxley-model",
+      "summary": "The Hodgkin–Huxley model, or conductance-based model, is a mathematical model of how action potentials in neurons are initiated and propagated. It is a set of nonlinear differential equations — a continuous-time dynamical system — approximating the electrical characteristics of excitable cells such as neurons and muscle cells. Alan Hodgkin and Andrew Huxley described it in 1952 to explain the ionic mechanisms behind action potentials in the squid giant axon.",
+      "wikipedia": {
+        "title": "Hodgkin–Huxley model",
+        "url": "https://en.wikipedia.org/wiki/Hodgkin%E2%80%93Huxley_model",
+        "description": "Describes how neurons transmit electric signals",
+        "extract": "The Hodgkin–Huxley model, or conductance-based model, is a mathematical model that shows why and how action potentials in neurons are initiated and propagated. It is a set of nonlinear differential equations that approximates the electrical engineering characteristics of excitable cells such as neurons and muscle cells. It is a continuous-time dynamical system.\nAlan Hodgkin and Andrew Huxley described the model in 1952 to explain the ionic mechanisms underlying the initiation and propagation of action potentials in the squid giant axon. They received the 1963 Nobel Prize in Physiology or Medicine for this work.",
+        "revisionId": 1378940319,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alan Hodgkin",
+        "Andrew Huxley"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 239
       }
     },
     "concept-holarchies": {
@@ -2236,6 +2743,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 86
+      }
+    },
+    "concept-immune-network-theory": {
+      "conceptId": "concept-immune-network-theory",
+      "summary": "Immune network theory, developed since 1974 mainly by Niels Jerne and Geoffrey W. Hoffmann, is a theory of how the adaptive immune system works. It states that the immune system is an interacting network of lymphocytes and molecules with variable (V) regions, which bind not only to foreign things but also to other V regions within the system; the components are thus connected to each other by V–V interactions.",
+      "wikipedia": {
+        "title": "Immune network theory",
+        "url": "https://en.wikipedia.org/wiki/Immune_network_theory",
+        "description": null,
+        "extract": "The immune network theory is a theory of how the adaptive immune system works, that has been developed since 1974 mainly by Niels Jerne and Geoffrey W. Hoffmann. The theory states that the immune system is an interacting network of lymphocytes and molecules that have variable (V) regions. These V regions bind not only to things that are foreign to the vertebrate, but also to other V regions within the system. The immune system is therefore seen as a network, with the components connected to each other by V-V interactions.\nIt has been suggested that the phenomena that the theory describes in terms of networks are also explained by clonal selection theory.\nThe scope of the symmetrical network theory developed by Hoffmann includes the phenomena of low dose and high dose tolerance, first reported for a single antigen by Avrion Mitchison, and confirmed by Geoffrey Shellam and Sir Gustav Nossal, the helper and suppressor roles of T cells, the role of non-specific accessory cells in immune responses, and the very important phenomenon called I-J. Jerne was awarded the Nobel Prize for Medicine or Physiology in 1984 partly for his work towards the clonal selection theory, as well as his proposal of the immune network concept.\nThe immune network theory has also inspired a subfield of optimization algorithms similar to artificial neural networks.",
+        "revisionId": 1390468018,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Niels Jerne"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 243
       }
     },
     "concept-individual-agents": {
@@ -2540,6 +3070,75 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 75
+      }
+    },
+    "concept-keystone-species": {
+      "conceptId": "concept-keystone-species",
+      "summary": "A keystone species has a disproportionately large effect on its natural environment relative to its abundance. The zoologist Robert T. Paine introduced the concept in 1969. Keystone species play a critical role in maintaining the structure of an ecological community, influencing the types and numbers of other species; without them an ecosystem would be dramatically different or cease to exist.",
+      "wikipedia": {
+        "title": "Keystone species",
+        "url": "https://en.wikipedia.org/wiki/Keystone_species",
+        "description": "Species with a large effect on its environment",
+        "extract": "A keystone species is a species that has a disproportionately large effect on its natural environment relative to its abundance. The concept was introduced in 1969 by the zoologist Robert T. Paine. Keystone species play a critical role in maintaining the structure of an ecological community, affecting many other organisms in an ecosystem and helping to determine the types and numbers of various other species in the community. Without keystone species, the ecosystem would be dramatically different or cease to exist altogether. Some keystone species, such as the wolf and lion, are also apex predators.\nThe role that a keystone species plays in its ecosystem is analogous to the role of a keystone in an arch. While the keystone is under the least pressure of any of the stones in an arch, the arch still collapses without it. Similarly, an ecosystem may experience a dramatic shift if a keystone species is removed, even though that species was a small part of the ecosystem by measures of biomass or productivity. It became a popular concept in conservation biology, alongside flagship and umbrella species. Although the concept is valued as a descriptor for particularly strong inter-species interactions, and has allowed easier communication between ecologists and conservation policy-makers, it has been criticized for oversimplifying complex ecological systems.",
+        "revisionId": 1382308383,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Robert Paine"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 241
+      }
+    },
+    "concept-kin-selection": {
+      "conceptId": "concept-kin-selection",
+      "summary": "Kin selection is a process in which natural selection favours a trait because of its positive effects on the reproductive success of an organism's relatives, even at a cost to the organism's own survival and reproduction. It can lead to the evolution of altruistic behaviour, and is related to inclusive fitness, which combines an individual's own offspring with those it helps others to produce, weighted by relatedness.",
+      "wikipedia": {
+        "title": "Kin selection",
+        "url": "https://en.wikipedia.org/wiki/Kin_selection",
+        "description": "Evolutionary strategy favoring relatives",
+        "extract": "Kin selection is a process whereby natural selection favours a trait due to its positive effects on the reproductive success of an organism's relatives, even when at a cost to the organism's own survival and reproduction. Kin selection can lead to the evolution of altruistic behaviour. It is related to inclusive fitness, which combines the number of offspring produced with the number an individual can ensure the production of by supporting others (weighted by the relatedness between individuals). A broader definition of kin selection includes selection acting on interactions between individuals who share a gene of interest even if the gene is not shared due to common ancestry.\nCharles Darwin discussed the concept of kin selection in his 1859 book, On the Origin of Species, where he reflected on the puzzle of sterile social insects, such as honey bees, which leave reproduction to their mothers, arguing that a selection benefit to related organisms (the same \"stock\") would allow the evolution of a trait that confers the benefit but destroys an individual at the same time. J.B.S. Haldane in 1955 briefly alluded to the principle in limited circumstances (Haldane famously joked that he would willingly die for two brothers or eight cousins), and R.A. Fisher mentioned a similar principle even more briefly in 1930. However, it was not until 1964 that W.D. Hamilton generalised the concept and developed it mathematically (resulting in Hamilton's rule) that it began to be widely accepted. The mathematical treatment was made more elegant in 1970 due to advances made by George R. Price. The term \"kin selection\" was first used by John Maynard Smith in 1964.\nAccording to Hamilton's rule, kin selection causes genes to increase in frequency when the genetic relatedness of a recipient to an actor multiplied by the benefit to the recipient is greater than the reproductive cost to the actor. Hamilton proposed two mechanisms for kin selection. First, kin recognition allows individuals to be able to identify their relatives. Second, in viscous populations, populations in which the movement of organisms from their place of birth is relatively slow, local interactions tend to be among relatives by default. The viscous population mechanism makes kin selection and social cooperation possible in the absence of kin recognition. In this case, nurture kinship, the interaction between related individuals, simply as a result of living in each other's proximity, is sufficient for kin selection, given reasonable assumptions about population dispersal rates. Kin selection is not the same thing as group selection, where natural selection is believed to act on the group as a whole.\nIn humans, altruism is both more likely and on a larger scale with kin than with unrelated individuals; for example, humans give presents according to how closely related they are to the recipient. In other species, vervet monkeys use allomothering, where related females such as older sisters or grandmothers often care for young, according to their relatedness. The social shrimp Synalpheus regalis protects juveniles within highly related colonies.",
+        "revisionId": 1374753209,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "William Hamilton"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 234
+      }
+    },
+    "concept-kleibers-law": {
+      "conceptId": "concept-kleibers-law",
+      "summary": "Kleiber's law, named after Max Kleiber for his research in the early 1930s, states that in the great majority of cases an animal's basal metabolic rate scales as the 3/4 power of its mass. So, over the same time, a cat with 100 times the mass of a mouse uses only about 32 times as much energy. Whether 3/4 is the right exponent is still unclear, partly because the law lacks a single accepted theoretical explanation.",
+      "wikipedia": {
+        "title": "Kleiber's law",
+        "url": "https://en.wikipedia.org/wiki/Kleiber's_law",
+        "description": "Approximate power law relating animal metabolic rate to mass",
+        "extract": "Kleiber's law, named after Max Kleiber for his biological research in the early 1930s, states that, in the vast majority of cases, the basal metabolic rate scales to the 3⁄4 power of the animal's mass.\nMore precisely: using w to denote the mass of the animal in kilograms, then BMR ≈ 70w3/4 kilocalories per day, or BMR ≈ 3.4w3/4 watts.\nThus, over the same time span, a cat having a mass 100 times that of a mouse will consume only about 32 times the energy the mouse uses.\nIt is presently unclear if the value of the exponent in Kleiber's law is correct, in part because the law currently lacks a single theoretical explanation that is entirely satisfactory.\nMore recently, Kleiber's law has also been shown to apply in plants, suggesting that Kleiber's observation is much more general.",
+        "revisionId": 1388993278,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "scaling",
+      "people": [
+        "Max Kleiber"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 227
       }
     },
     "concept-kolmogorov-complexity": {
@@ -3050,6 +3649,59 @@
         "row": 158
       }
     },
+    "concept-metabolic-control-analysis": {
+      "conceptId": "concept-metabolic-control-analysis",
+      "summary": "Metabolic control analysis is a mathematical framework for describing metabolic, signalling and genetic pathways. It quantifies how variables such as fluxes and concentrations depend on network parameters — in particular, how network-level properties called control coefficients depend on local properties called elasticities. Originally developed for metabolic pathways, it was later extended to signalling and genetic networks.",
+      "wikipedia": {
+        "title": "Metabolic control analysis",
+        "url": "https://en.wikipedia.org/wiki/Metabolic_control_analysis",
+        "description": "Mathematical model of biochemical pathways",
+        "extract": "In biochemistry, metabolic control analysis (MCA) is a mathematical framework for describing metabolic, signaling, and genetic pathways. MCA quantifies how variables, such as fluxes and species concentrations, depend on network parameters. In particular, it is able to describe how network-dependent properties, called control coefficients, depend on local properties called elasticities or elasticity coefficients.\nMCA was originally developed to describe the control in metabolic pathways but was subsequently extended to describe signaling and genetic networks. MCA has sometimes also been referred to as Metabolic Control Theory, but this terminology was rather strongly opposed by Henrik Kacser, one of the founders.\nMore recent work has shown that MCA can be mapped directly on to classical control theory and are as such equivalent.\nBiochemical systems theory (BST) is a similar formalism, though with rather different objectives. Both are evolutions of an earlier theoretical analysis by Joseph Higgins.\nChemical reaction network theory is another theoretical framework that has overlap with both MCA and BST but is considerably more mathematically formal in its approach. Its emphasis is primarily on dynamic stability criteria and related theorems associated with mass-action networks. In more recent years the field has also developed a sensitivity analysis which is similar if not identical to MCA and BST.",
+        "revisionId": 1374825365,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Henrik Kacser",
+        "Reinhart Heinrich",
+        "Tom Rapoport"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 247
+      }
+    },
+    "concept-metabolic-networks": {
+      "conceptId": "concept-metabolic-networks",
+      "summary": "A metabolic network is the complete set of metabolic and physical processes that determine the physiological and biochemical properties of a cell: the chemical reactions of metabolism, the metabolic pathways, and the regulatory interactions that guide those reactions. With complete genome sequences it has become possible to reconstruct these reaction networks for many organisms, from bacteria to humans, and several are available in online databases.",
+      "wikipedia": {
+        "title": "Metabolic network",
+        "url": "https://en.wikipedia.org/wiki/Metabolic_network",
+        "description": "Set of biological pathways",
+        "extract": "A metabolic network is the complete set of metabolic and physical processes that determine the physiological and biochemical properties of a cell. As such, these networks comprise the chemical reactions of metabolism, the metabolic pathways, as well as the regulatory interactions that guide these reactions.\nWith the sequencing of complete genomes, it is now possible to reconstruct the network of biochemical reactions in many organisms, from bacteria to human. Several of these networks are available online: Kyoto Encyclopedia of Genes and Genomes (KEGG), EcoCyc, BioCyc and metaTIGER. Metabolic networks are powerful tools for studying and modelling metabolism.",
+        "revisionId": 1326670454,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Metabolic_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Metabolic_network"
+      },
+      "diagram": "network",
+      "people": [
+        "Albert-László Barabási"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 208
+      }
+    },
     "concept-metropolis-algorithm": {
       "conceptId": "concept-metropolis-algorithm",
       "summary": "The Metropolis–Hastings algorithm is a Markov chain Monte Carlo method for drawing random samples from a probability distribution that is hard to sample directly. Each step proposes a new sample based on the previous one and then accepts or rejects it depending on the value of the distribution there. The resulting sequence approximates the distribution and can be used to compute integrals such as expected values.",
@@ -3078,6 +3730,55 @@
         "row": 204
       }
     },
+    "concept-microbial-systems": {
+      "conceptId": "concept-microbial-systems",
+      "summary": "Microbial ecology, or environmental microbiology, studies the interactions of microorganisms with their environment. Microorganisms have beneficial, neutral and harmful ecological relationships within their own species and with others, and many scientists — among them Martinus Beijerinck, Sergei Winogradsky, Louis Pasteur and Robert Koch — have studied these relationships to understand the roles microorganisms play in biological and chemical pathways.",
+      "wikipedia": {
+        "title": "Microbial ecology",
+        "url": "https://en.wikipedia.org/wiki/Microbial_ecology",
+        "description": "Study of the relationship of microorganisms with their environment",
+        "extract": "Microbial ecology (or environmental microbiology) is a discipline where the interaction of microorganisms and their environment are studied. Microorganisms are known to have beneficial, neutral and harmful ecological relationships within their species and other species. Many scientists have studied the relationship between nature and microorganisms: Martinus Beijerinck, Sergei Winogradsky, Louis Pasteur, Robert Koch, Lorenz Hiltner, Dionicia Gamboa and many more, to understand the specific roles that these microorganisms have in biological and chemical pathways and the evolution of these microorganisms. Currently, there are several types of biotechnologies that have allowed scientists to analyze the biological and chemical properties of these microorganisms.\nMany of these microorganisms have been known to form different symbiotic relationships with other organisms in their environment. Some symbiotic relationships include mutualism, commensalism, amensalism, and parasitism.\nIn addition, certain antimicrobial substances in the environment can kill microorganisms, thus preventing them from interacting with their environment. These can be antibiotic, antifungal, or antiviral.",
+        "revisionId": 1384351413,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Microbial_Systems",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Microbial_ecology"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 219
+      }
+    },
+    "concept-microbiomes": {
+      "conceptId": "concept-microbiomes",
+      "summary": "A microbiome is the community of microorganisms that live together in a given habitat. It was defined more precisely in 1988 by Whipps and colleagues as a characteristic microbial community occupying a reasonably well-defined habitat with distinct physico-chemical properties — a term covering both the microorganisms and their \"theatre of activity\". In 2020 an international panel of experts published the outcome of its discussions on the definition.",
+      "wikipedia": {
+        "title": "Microbiome",
+        "url": "https://en.wikipedia.org/wiki/Microbiome",
+        "description": "Microbial community assemblage and activity",
+        "extract": "A microbiome (from Ancient Greek μικρός (mikrós) 'small' and βίος (bíos) 'life') is the community of microorganisms that can usually be found living together in any given habitat. It was defined more precisely in 1988 by Whipps et al. as \"a characteristic microbial community occupying a reasonably well-defined habitat which has distinct physio-chemical properties. The term thus not only refers to the microorganisms involved but also encompasses their theatre of activity\". In 2020, an international panel of experts published the outcome of their discussions on the definition of the microbiome. They proposed a definition of the microbiome based on a revival of the \"compact, clear, and comprehensive description of the term\" as originally provided by Whipps et al., but supplemented with two explanatory paragraphs, the first pronouncing the dynamic character of the microbiome, and the second clearly separating the term microbiota from the term microbiome.\nThe microbiota consists of all living members forming the microbiome. Most microbiome researchers agree bacteria, archaea, fungi, algae, and small protists should be considered as members of the microbiome. The integration of phages, viruses, plasmids, and mobile genetic elements is more controversial. Whipps's \"theatre of activity\" includes the essential role secondary metabolites play in mediating complex interspecies interactions and ensuring survival in competitive environments. Quorum sensing induced by small molecules allows bacteria to control cooperative activities and adapts their phenotypes to the biotic environment, resulting, e.g., in cell–cell adhesion or biofilm formation.\nAll animals and plants form associations with microorganisms, including protists, bacteria, archaea, fungi, and viruses. In the ocean, animal–microbial relationships were historically explored in single host–symbiont systems. However, new explorations into the diversity of microorganisms associating with diverse marine animal hosts is moving the field into studies that address interactions between the animal host and the multi-member microbiome. The potential for microbiomes to influence the health, physiology, behaviour, and ecology of marine animals could alter current understandings of how marine animals adapt to change. This applies to especially the growing climate-related and anthropogenic-induced changes already impacting the ocean and the phytoplankton microbiome in it. The plant microbiome plays key roles in plant health and food production and has received significant attention in recent years. Plants live in association with diverse microbial consortia, referred to as the plant microbiota, living both inside (the endosphere) and outside (the episphere) plant tissues. They play important roles in the ecology and physiology of plants. The core plant microbiome is thought to contain keystone microbial taxa essential for plant health and for the fitness of the plant holobiont. Likewise, the mammalian gut microbiome has emerged as a key regulator of host physiology, and coevolution between host and microbial lineages has played a key role in the adaptation of mammals to their diverse lifestyles.\nMicrobiome research originated in microbiology in the seventeenth century. The development of new techniques and equipment boosted microbiological research and caused paradigm shifts in understanding health and disease. The development of the first microscopes allowed the discovery of a new, unknown world and led to the identification of microorganisms. Infectious diseases became the earliest focus of interest and research. However, only a small proportion of microorganisms are associated with disease or pathogenicity. The overwhelming majority of microbes are essential for healthy ecosystem functioning and are known for beneficial interactions with other microbes and organisms. The concept that microorganisms exist as single cells began to change as it became increasingly obvious that microbes occur within complex assemblages in which species interactions and communication are critical. Discovery of DNA, the development of sequencing technologies, PCR, and cloning techniques enabled the investigation of microbial communities using cultivation-independent approaches. Further paradigm shifts occurred at the beginning of this century and still continue, as new sequencing technologies and accumulated sequence data have highlighted both the ubiquity of microbial communities in association within higher organisms and the critical roles of microbes in human, animal, and plant health. These have revolutionised microbial ecology. The analysis of genomes and metagenomes in a high-throughput manner now provides highly effective methods for researching the functioning of individual microorganisms as well as whole microbial communities in natural habitats.",
+        "revisionId": 1387878299,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Joshua Lederberg"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 221
+      }
+    },
     "concept-monte-carlo-methods": {
       "conceptId": "concept-monte-carlo-methods",
       "summary": "Monte Carlo methods are a broad class of algorithms that obtain numerical results by repeated random sampling — using randomness to solve problems that may be deterministic in principle. They were conceived by the mathematician Stanisław Ulam and are used mainly for optimisation, numerical integration and generating samples from probability distributions, for example in risk assessments with large input uncertainties.",
@@ -3101,6 +3802,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 183
+      }
+    },
+    "concept-morphogenesis": {
+      "conceptId": "concept-morphogenesis",
+      "summary": "Morphogenesis — literally \"the generation of form\" — is the biological process that causes a cell, tissue or organism to develop its shape. With the control of tissue growth and the patterning of cellular differentiation, it is one of the three fundamental aspects of developmental biology. It controls the organised spatial distribution of cells during embryonic development, and can also occur in mature organisms, for example in tissue maintenance by stem cells and in regeneration.",
+      "wikipedia": {
+        "title": "Morphogenesis",
+        "url": "https://en.wikipedia.org/wiki/Morphogenesis",
+        "description": "Biological process that causes an organism to develop its shape",
+        "extract": "Morphogenesis (from the Greek morphê shape and genesis creation, literally \"the generation of form\") is the biological process that causes a cell, tissue, or organism to develop its shape. It is one of three fundamental aspects of developmental biology, along with the control of tissue growth and the patterning of cellular differentiation.\nThe process controls the organized spatial distribution of cells during the embryonic development of an organism. Morphogenesis can take place also in a mature organism, such as in the normal maintenance of tissue by stem cells or in regeneration of tissues after damage. Cancer is an example of a pathological process of tissue morphogenesis, characterized by significant abnormalities. Morphogenesis also describes the development of unicellular life forms that do not have an embryonic stage in their life cycle. Morphogenesis is essential for the evolution of new forms.\nMorphogenesis is a mechanical process involving forces that generate mechanical stress, strain, and movement of cells. This process can be induced by genetic programs according to the spatial patterning of cells within tissues. Abnormal morphogenesis is called dysmorphogenesis.",
+        "revisionId": 1390486560,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "D'Arcy Thompson",
+        "Alan Turing"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 211
       }
     },
     "concept-multi-agent-systems": {
@@ -3182,6 +3907,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 25
+      }
+    },
+    "concept-multilevel-selection": {
+      "conceptId": "concept-multilevel-selection",
+      "summary": "Group selection is a proposed mechanism of evolution in which natural selection acts at the level of the group rather than the individual or gene. Early authors such as V. C. Wynne-Edwards and Konrad Lorenz argued that animal behaviour could affect the survival and reproduction of groups, speaking of actions for the good of the species.",
+      "wikipedia": {
+        "title": "Group selection",
+        "url": "https://en.wikipedia.org/wiki/Group_selection",
+        "description": "Proposed mechanism of evolution",
+        "extract": "Group selection is a proposed mechanism of evolution in which natural selection acts at the level of the group, instead of at the level of the individual or gene.\nEarly authors such as V. C. Wynne-Edwards and Konrad Lorenz argued that the behaviour of animals could affect their survival and reproduction as groups, speaking for instance of actions for the good of the species. In the 1930s, Ronald Fisher and J. B. S. Haldane proposed the concept of kin selection, a form of biological altruism from the gene-centered view of evolution, arguing that animals should sacrifice for their relatives, and thereby implying that they should not sacrifice for non-relatives. From the mid-1960s, evolutionary biologists such as John Maynard Smith, W. D. Hamilton, George C. Williams, and Richard Dawkins argued that natural selection acts primarily at the level of the gene. They argued on the basis of mathematical models that individuals would not altruistically sacrifice fitness for the sake of a group unless it would ultimately increase the likelihood of an individual passing on their genes. A consensus emerged that group selection did not occur, including in special situations such as the haplodiploid social insects like honeybees, where kin selection explains the behaviour of non-reproductives equally well, since the only way for them to reproduce their genes is via kin.\nIn 1994 David Sloan Wilson and Elliott Sober argued for multi-level selection, including group selection, on the grounds that groups, like individuals, could compete. In 2010 three authors including E. O. Wilson, known for his work on social insects especially ants, again revisited the arguments for group selection. They argued that group selection can occur when competition between two or more groups, some containing altruistic individuals who act cooperatively together, is more important for survival than competition between individuals within each group. A large group of ethologists conceded that while inclusive fitness may be debatable, it was still a useful theory in practice. However, the vast majority of behavioural biologists have not been convinced by renewed attempts to revisit group selection as a plausible mechanism of evolution.",
+        "revisionId": 1391868606,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "David Sloan Wilson",
+        "Elliott Sober"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 235
       }
     },
     "concept-multiplex-networks": {
@@ -3359,6 +4108,59 @@
         "row": 103
       }
     },
+    "concept-neural-networks": {
+      "conceptId": "concept-neural-networks",
+      "summary": "A biological neural network, or neuronal network, is an interconnected population of neurons, typically containing multiple neural circuits; such networks are studied to understand how nervous systems are organised and function. Artificial neural networks, the machine-learning models built from artificial neurons defined by mathematical functions, are loosely inspired by them.",
+      "wikipedia": {
+        "title": "Neural network (biology)",
+        "url": "https://en.wikipedia.org/wiki/Neural_network_(biology)",
+        "description": "Structure in nervous systems",
+        "extract": "A neural network, also called a neuronal network, is an interconnected population of neurons typically containing multiple neural circuits. Biological neural networks are studied to understand the organization and functioning of nervous systems.\nArtificial neural networks, which are defined as machine learning models, are loosely inspired by biological neural networks. They consist of artificial neurons, which are created through mathematical functions that are designed to be mimic to the mechanisms used by neural circuits.",
+        "revisionId": 1390804795,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Neural_Networks",
+        "originalStatus": "redirect",
+        "originalResolvedTitle": "Neural network",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Neural_network_(biology)"
+      },
+      "diagram": "network",
+      "people": [
+        "Warren McCulloch",
+        "Walter Pitts",
+        "Frank Rosenblatt"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 224
+      }
+    },
+    "concept-neural-oscillations": {
+      "conceptId": "concept-neural-oscillations",
+      "summary": "Neural oscillations, or brainwaves, are rhythmic or repetitive patterns of neural activity in the central nervous system. They can be driven by mechanisms within individual neurons — oscillations of membrane potential or rhythmic action potentials — or by interactions between neurons. At the level of neural ensembles, the synchronised activity of large numbers of neurons can give rise to macroscopic oscillations.",
+      "wikipedia": {
+        "title": "Neural oscillation",
+        "url": "https://en.wikipedia.org/wiki/Neural_oscillation",
+        "description": "Brainwaves, repetitive patterns of neural activity in the central nervous system",
+        "extract": "Neural oscillations, or brainwaves, are rhythmic or repetitive patterns of neural activity in the central nervous system. Neural tissue can generate oscillatory activity in many ways, driven either by mechanisms within individual neurons or by interactions between neurons. In individual neurons, oscillations can appear either as oscillations in membrane potential or as rhythmic patterns of action potentials, which then produce oscillatory activation of post-synaptic neurons. At the level of neural ensembles, synchronized activity of large numbers of neurons can give rise to macroscopic oscillations, which can be observed in an electroencephalogram. Oscillatory activity in groups of neurons generally arises from feedback connections between the neurons that result in the synchronization of their firing patterns. The interaction between neurons can give rise to oscillations at a different frequency than the firing frequency of individual neurons. A well-known example of macroscopic neural oscillations is alpha activity.\nNeural oscillations in humans were observed by researchers as early as 1924 (by Hans Berger). More than 50 years later, intrinsic oscillatory behavior was encountered in vertebrate neurons, but its functional role is still not fully understood. The possible roles of neural oscillations include feature binding, information transfer mechanisms and the generation of rhythmic motor output. Over the last decades more insight has been gained, especially with advances in brain imaging. A major area of research in neuroscience involves determining how oscillations are generated and what their roles are. Oscillatory activity in the brain is widely observed at different levels of organization and is thought to play a key role in processing neural information. Numerous experimental studies support a functional role of neural oscillations; a unified interpretation, however, is still lacking.",
+        "revisionId": 1388500078,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Hans Berger"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 238
+      }
+    },
     "concept-neuroevolution": {
       "conceptId": "concept-neuroevolution",
       "summary": "Neuroevolution uses evolutionary algorithms to generate artificial neural networks — their structure, parameters and rules. It is applied mostly in artificial life, general game playing and evolutionary robotics. Its main advantage is that it needs only a measure of a network's performance on a task, such as whether a game was won, rather than the labelled input–output examples that supervised learning requires.",
@@ -3381,6 +4183,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 181
+      }
+    },
+    "concept-neuroscience": {
+      "conceptId": "concept-neuroscience",
+      "summary": "Neuroscience is the scientific study of the nervous system — the brain, spinal cord and peripheral nerves — its functions and its disorders. It is a multidisciplinary science combining physiology, anatomy, molecular and developmental biology, psychology, physics, computer science, chemistry, medicine, statistics and mathematical modelling to understand the fundamental and emergent properties of neurons, glia and neural circuits.",
+      "wikipedia": {
+        "title": "Neuroscience",
+        "url": "https://en.wikipedia.org/wiki/Neuroscience",
+        "description": "Scientific study of the nervous system",
+        "extract": "Neuroscience is the scientific study of the nervous system (central nervous system, or the brain and spinal cord, and peripheral nervous system, or the nerves and ganglia), its functions, and its disorders. It is a multidisciplinary science that combines physiology, anatomy, molecular biology, developmental biology, cytology, psychology, physics, computer science, chemistry, medicine, statistics, and mathematical modeling to understand the fundamental and emergent properties of neurons, glia, and neural circuits. The understanding of the biological basis of learning, memory, behavior, perception, and consciousness has been described by Eric Kandel as the \"epic challenge\" of the biological sciences.\nThe scope of neuroscience has broadened over time to include different approaches used to study the nervous system at different scales. The techniques used by neuroscientists have expanded enormously, from molecular and cellular studies of individual neurons to imaging of sensory, motor, and cognitive tasks in the brain.",
+        "revisionId": 1391301707,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Santiago Ramón y Cajal"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 223
       }
     },
     "concept-nonlinear-dynamics": {
@@ -3672,6 +4497,59 @@
         "row": 73
       }
     },
+    "concept-population-dynamics": {
+      "conceptId": "concept-population-dynamics",
+      "summary": "Population dynamics is the mathematics used to model and study the size and age composition of populations as dynamical systems. A branch of mathematical biology, it uses techniques such as differential equations, and is closely related to other fields of mathematical biology such as epidemiology; it also uses techniques from evolutionary game theory.",
+      "wikipedia": {
+        "title": "Population dynamics",
+        "url": "https://en.wikipedia.org/wiki/Population_dynamics",
+        "description": "Mathematics of change in size and age",
+        "extract": "Population dynamics is the type of mathematics used to model and study the size and age composition of populations as dynamical systems. Population dynamics is a branch of mathematical biology, and uses mathematical techniques such as differential equations to model behaviour. Population dynamics is also closely related to other mathematical biology fields such as epidemiology, and also uses techniques from evolutionary game theory in its modelling.",
+        "revisionId": 1388536153,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Population_Dynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Population_dynamics"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "Thomas Malthus",
+        "Alfred Lotka",
+        "Vito Volterra"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 216
+      }
+    },
+    "concept-positional-information": {
+      "conceptId": "concept-positional-information",
+      "summary": "The French flag model is a conceptual definition of a morphogen, described by Lewis Wolpert in the 1960s. A morphogen is a signalling molecule that acts directly on cells, not through serial induction, to produce specific responses that depend on its concentration. During early development, morphogen gradients thus generate different cell types in a distinct spatial order.",
+      "wikipedia": {
+        "title": "French flag model",
+        "url": "https://en.wikipedia.org/wiki/French_flag_model",
+        "description": "Biological model",
+        "extract": "The French flag model is a conceptual definition of a morphogen, described by Lewis Wolpert in the 1960s. A morphogen is defined as a signaling molecule that acts directly on cells (not through serial induction) to produce specific cellular responses dependent on morphogen concentration. During early development, morphogen gradients generate different cell types in distinct spatial order. French flag patterning is often found in combination with others: vertebrate limb development is one of the many phenotypes exhibiting French flag patterning overlapped with a complementary pattern (in this case Turing pattern).",
+        "revisionId": 1385142564,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Lewis Wolpert"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 244
+      }
+    },
     "concept-predictive-models": {
       "conceptId": "concept-predictive-models",
       "summary": "Predictive modelling is the use of statistics to predict outcomes. The event predicted is usually in the future but can be any unknown event, even one in the past, such as identifying a suspect after a crime. Predictive models can output the probability of an event, as in binary regression, or a numerical value, as in linear regression.",
@@ -3719,6 +4597,81 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 173
+      }
+    },
+    "concept-protein-interaction-networks": {
+      "conceptId": "concept-protein-interaction-networks",
+      "summary": "Protein–protein interactions are highly specific physical contacts between two or more protein molecules, arising from biochemical events driven by forces such as electrostatics, hydrogen bonding and the hydrophobic effect. The whole ensemble of such contacts between proteins — in a cell, a tissue, an organ or a whole organism — forms a protein–protein interaction network.",
+      "wikipedia": {
+        "title": "Protein–protein interaction",
+        "url": "https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction",
+        "description": "Physical interactions and constructions between multiple proteins",
+        "extract": "Protein–protein interactions (PPIs) are physical contacts of high specificity established between two or more protein molecules as a result of biochemical events steered by interactions that include electrostatic forces, hydrogen bonding and the hydrophobic effect. Many are physical contacts with molecular associations between chains that occur in a cell or in a living organism in a specific biomolecular context.\nA protein–protein interaction network or PPI network is all the ensemble of physical contacts between proteins (e.g., in a cell, in a tissue, in an organ, in the whole organism). PPIs can be studied by network science.\nProteins rarely act alone as their functions tend to be regulated. Many molecular processes within a cell are carried out by molecular machines that are built from numerous protein components organized by their PPIs. These physiological interactions make up the so-called interactomics of the organism, while aberrant PPIs are the basis of multiple aggregation-related diseases, such as Creutzfeldt–Jakob and Alzheimer's diseases.\nPPIs have been studied with many methods and from different perspectives: biochemistry, quantum chemistry, molecular dynamics, signal transduction, among others. All this information enables the creation of large protein interaction networks – similar to metabolic or genetic/epigenetic networks – that empower the current knowledge on biochemical cascades and molecular etiology of disease, as well as the discovery of putative protein targets of therapeutic interest.",
+        "revisionId": 1391211559,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Protein_Interaction_Networks",
+        "originalStatus": "redirect",
+        "originalResolvedTitle": "Arabidopsis thaliana",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction"
+      },
+      "diagram": "network",
+      "people": [
+        "Stanley Fields"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 209
+      }
+    },
+    "concept-punctuated-equilibrium": {
+      "conceptId": "concept-punctuated-equilibrium",
+      "summary": "Punctuated equilibrium is a theory in evolutionary biology proposing that once a new species appears in the fossil record, its population becomes stable and shows little evolutionary change — stasis — for most of its geological history. Significant evolutionary change, the theory proposes, is generally restricted to rare, geologically rapid events of branching speciation, called cladogenesis, in which one species splits into two.",
+      "wikipedia": {
+        "title": "Punctuated equilibrium",
+        "url": "https://en.wikipedia.org/wiki/Punctuated_equilibrium",
+        "description": "Theory in evolutionary biology",
+        "extract": "In evolutionary biology, punctuated equilibrium (also called punctuated equilibria) is a theory that proposes that once a new species appears in the fossil record, the population will become stable, showing little evolutionary change for most of its geological history. This state of little or no morphological change is called stasis. When significant evolutionary change occurs, the theory proposes that it is generally restricted to rare and geologically rapid events of branching speciation called cladogenesis. Cladogenesis is the process by which a species splits into two distinct species, rather than one species gradually transforming into another.\nPunctuated equilibrium is commonly contrasted with phyletic gradualism, the idea that evolution generally occurs uniformly by the steady and gradual transformation of whole lineages (anagenesis).\nIn 1972, paleontologists Niles Eldredge and Stephen Jay Gould published a landmark paper developing their theory and called it punctuated equilibria. Their paper built upon Ernst Mayr's model of geographic speciation, I. M. Lerner's theories of developmental and genetic homeostasis, and their own empirical research. Eldredge and Gould proposed that the degree of gradualism commonly attributed to Charles Darwin is virtually nonexistent in the fossil record, and that stasis dominates the history of most fossil species.",
+        "revisionId": 1388001538,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "tipping-point",
+      "people": [
+        "Niles Eldredge",
+        "Stephen Jay Gould"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 232
+      }
+    },
+    "concept-quorum-sensing": {
+      "conceptId": "concept-quorum-sensing",
+      "summary": "Quorum sensing is cell-to-cell communication that lets bacteria detect and respond to the density of their population by regulating gene expression, typically to cope with environmental disadvantages. It is a kind of paracrine signalling that also has traits of autocrine signalling, since a cell produces both a signalling molecule, the autoinducer, and the receptor for it.",
+      "wikipedia": {
+        "title": "Quorum sensing",
+        "url": "https://en.wikipedia.org/wiki/Quorum_sensing",
+        "description": "Biological ability to detect and respond to cell population density",
+        "extract": "In biology, quorum sensing or quorum signaling (QS) is the process of cell-to-cell communication that allows bacteria to detect and respond to cell population density by gene regulation, typically as a means of acclimating to environmental disadvantages.\nQuorum sensing is a type of cellular signaling, and can be more specifically considered a type of paracrine signaling. However, it also contains traits of autocrine signaling: a cell produces both an autoinducer molecule and the receptor for the autoinducer. As one example, quorum sensing enables bacteria to restrict the expression of specific genes to the high cell densities at which the resulting phenotypes will be most beneficial, especially for phenotypes that would be ineffective at low cell densities and therefore too energetically costly to express.\nMany species of bacteria use quorum sensing to coordinate gene expression according to the density of their local population. In a similar fashion, some social insects use quorum sensing to determine where to nest. Quorum sensing in pathogenic bacteria activates host immune signaling and prolongs host survival, by limiting the bacterial intake of nutrients, such as tryptophan, which further is converted to serotonin. As such, quorum sensing allows a commensal interaction between host and pathogenic bacteria. Quorum sensing may also be useful for cancer cell communications.\nIn addition to its function in biological systems, quorum sensing has several useful applications for computing and robotics. In general, quorum sensing can function as a decision-making process in any decentralized system in which the components have: (a) a means of assessing the number of other components they interact with and (b) a standard response once a threshold of the number of components is detected.",
+        "revisionId": 1389293724,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "J. Woodland Hastings"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 236
       }
     },
     "concept-random-boolean-networks": {
@@ -3818,6 +4771,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 81
+      }
+    },
+    "concept-red-queen-hypothesis": {
+      "conceptId": "concept-red-queen-hypothesis",
+      "summary": "The Red Queen hypothesis, proposed in evolutionary biology in 1973, holds that species must constantly adapt, evolve and proliferate to survive against ever-evolving opposing species. It was intended to explain the constant, age-independent extinction probability seen in the fossil record as a result of coevolution between competing species; it has also been suggested to explain the advantage of sexual over asexual reproduction for individuals.",
+      "wikipedia": {
+        "title": "Red Queen hypothesis",
+        "url": "https://en.wikipedia.org/wiki/Red_Queen_hypothesis",
+        "description": "Concept in evolutionary biology",
+        "extract": "The Red Queen hypothesis is a hypothesis in evolutionary biology proposed in 1973, that species must constantly adapt, evolve, and proliferate in order to survive while pitted against ever-evolving opposing species. The hypothesis was intended to explain the constant (age-independent) extinction probability as observed in the paleontological record caused by co-evolution between competing species; however, it has also been suggested that the Red Queen hypothesis explains the advantage of sexual reproduction (as opposed to asexual reproduction) at the level of individuals, and the positive correlation between speciation and extinction rates in most higher taxa.",
+        "revisionId": 1385829135,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Leigh Van Valen"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 231
       }
     },
     "concept-renyi-entropy": {
@@ -4597,6 +5573,30 @@
         "row": 152
       }
     },
+    "concept-symbiogenesis": {
+      "conceptId": "concept-symbiogenesis",
+      "summary": "Symbiogenesis, also known as endosymbiotic theory, is the leading scientific theory of how eukaryotes evolved from prokaryotic ancestors. It holds that multi-membraned eukaryotic organelles such as mitochondria and chloroplasts descend from formerly free-living prokaryotes, more closely related to Bacteria than to Archaea, that were engulfed by another prokaryote and became endosymbionts.",
+      "wikipedia": {
+        "title": "Symbiogenesis",
+        "url": "https://en.wikipedia.org/wiki/Symbiogenesis",
+        "description": "Evolutionary theory",
+        "extract": "Symbiogenesis, also known as the endosymbiotic theory or serial endosymbiotic theory, is the leading scientific theory for the evolutionary origin of eukaryotes from prokaryotic ancestors. The theory holds that multi-membraned eukaryotic organelles such as mitochondria and chloroplasts are endosymbionts descended from formerly free-living prokaryotes (more closely related to the Bacteria than to the Archaea) that were phagocytized into another prokaryote's endomembrane system. Mitochondria appear to be phylogenetically derived from Alphaproteobacteria such as Rickettsiales, while chloroplasts are thought to be derived from beta-cyanobacteria.\nThe idea that chloroplasts were originally independent unicellular organisms that merged into a symbiotic relationship with other unicellular organisms dates back to the 19th century, when it was espoused by researchers such as Andreas Schimper. The endosymbiotic theory was articulated in 1905 and 1910 by the Russian botanist Konstantin Mereschkowski, and advanced and substantiated with microbiological evidence by Lynn Margulis in 1967.\nAmong the many lines of evidence supporting symbiogenesis are that mitochondria and plastids contain their own chromosomes and reproduce by binary fission, parallel but separate from the sexual reproduction of the rest of the cell; that the chromosomes of some mitochondria and plastids are single circular DNA molecules similar to the circular chromosomes of bacteria; that the transport proteins called porins are found in the outer membranes of mitochondria and chloroplasts, and also bacterial cell membranes; and that cardiolipin is found only in the inner mitochondrial membrane and bacterial cell membranes. They also contain a separate layer of biomembrane in addition to the ones enveloping other organelles.",
+        "revisionId": 1386300122,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "Konstantin Mereschkowski",
+        "Lynn Margulis"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 233
+      }
+    },
     "concept-symbolic-dynamics": {
       "conceptId": "concept-symbolic-dynamics",
       "summary": "Symbolic dynamics studies dynamical systems whose states are infinite sequences of abstract symbols, evolving by a simple shift of the sequence. Such systems are relatively easy to analyse, and they are a key tool for studying more general dynamical systems: dividing the state space into a finite set of regions (a Markov partition) turns a trajectory into the sequence of regions it visits.",
@@ -4693,6 +5693,57 @@
         "row": 33
       }
     },
+    "concept-synthetic-biology": {
+      "conceptId": "concept-synthetic-biology",
+      "summary": "Synthetic biology is a multidisciplinary field that applies engineering principles to develop new biological parts, devices and systems, or to redesign systems found in nature. It draws on a broad range of disciplines, including biochemistry, biotechnology, genetic engineering, molecular biology, systems biology, biophysics, electrical, computer and control engineering, and evolutionary biology.",
+      "wikipedia": {
+        "title": "Synthetic biology",
+        "url": "https://en.wikipedia.org/wiki/Synthetic_biology",
+        "description": "Interdisciplinary branch of biology and engineering",
+        "extract": "Synthetic biology (SynBio) is a multidisciplinary scientific field that applies the principles of engineering to develop new biological parts, devices, and systems or to redesign existing systems found in nature. The field encompasses a broad range of methodologies from various disciplines, such as biochemistry, biotechnology, biomaterials, material science/engineering, genetic engineering, molecular biology, molecular engineering, systems biology, membrane science, biophysics, chemical and biological engineering, electrical and computer engineering, control engineering and evolutionary biology.\nIt includes designing and constructing biological modules, biological systems, and biological machines, or re-designing existing biological systems for useful purposes.\nAdditionally, it is the branch of science that focuses on the engineering of new abilities into existing organisms to redesign them for useful purposes.\nIn order to produce predictable and robust systems with novel functionalities that do not already exist in nature, it is also necessary to apply the engineering paradigm of systems design to biological systems. According to the European Commission, this possibly involves a molecular assembler based on biomolecular systems such as the ribosome.",
+        "revisionId": 1391371254,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Michael Elowitz",
+        "Stanislas Leibler",
+        "James Collins",
+        "Charles Cantor"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 249
+      }
+    },
+    "concept-systems-biology": {
+      "conceptId": "concept-systems-biology",
+      "summary": "Systems biology is the computational and mathematical analysis and modelling of complex biological systems. It is an interdisciplinary field that studies the complex interactions within biological systems with a holistic rather than a reductionist approach, bringing together chemists, biologists, mathematicians, physicists and engineers to combine quantitative molecular measurements with mathematical models of living systems.",
+      "wikipedia": {
+        "title": "Systems biology",
+        "url": "https://en.wikipedia.org/wiki/Systems_biology",
+        "description": "Computational and mathematical modeling of complex biological systems",
+        "extract": "Systems biology is the computational and mathematical analysis and modeling of complex biological systems. It is a biology-based interdisciplinary field of study that focuses on complex interactions within biological systems, using a holistic approach (holism instead of the more traditional reductionism) to biological research. This multifaceted research domain necessitates the collaborative efforts of chemists, biologists, mathematicians, physicists, and engineers to decipher the biology of intricate living systems by merging various quantitative molecular measurements with carefully constructed mathematical models. It represents a comprehensive method for comprehending the complex relationships within biological systems. In contrast to conventional biological studies that typically center on isolated elements, systems biology seeks to combine different biological data to create models that illustrate and elucidate the dynamic interactions within a system. This methodology is essential for understanding the complex networks of genes, proteins, and metabolites that influence cellular activities and the traits of organisms. One of the aims of systems biology is to model and discover emergent properties, of cells, tissues and organisms functioning as a system whose theoretical description is only possible using techniques of systems biology. By exploring how function emerges from dynamic interactions, systems biology bridges the gaps that exist between molecules and physiological processes.\nAs a paradigm, systems biology is usually defined in antithesis to the so-called reductionist paradigm (biological organisation), although it is consistent with the scientific method. The distinction between the two paradigms is referred to in these quotations: \"the reductionist approach has successfully identified most of the components and many of the interactions but, unfortunately, offers no convincing concepts or methods to understand how system properties emerge... the pluralism of causes and effects in biological networks is better addressed by observing, through quantitative measures, multiple components simultaneously and by rigorous data integration with mathematical models.\" (Sauer et al.) \"Systems biology... is about putting together rather than taking apart, integration rather than reduction. It requires that we develop ways of thinking about integration that are as rigorous as our reductionist programmes, but different.... It means changing our philosophy, in the full sense of the term.\" (Denis Noble)\nAs a series of operational protocols used for performing research, namely a cycle composed of theory, analytic or computational modelling to propose specific testable hypotheses about a biological system, experimental validation, and then using the newly acquired quantitative description of cells or cell processes to refine the computational model or theory. Since the objective is a model of the interactions in a system, the experimental techniques that most suit systems biology are those that are system-wide and attempt to be as complete as possible. Therefore, multiomics (transcriptomics, metabolomics, proteomics, etc) and high-throughput techniques are used to collect quantitative data for the construction and validation of models.\nA comprehensive systems biology approach necessitates: (i) a thorough characterization of an organism concerning its molecular components, the interactions among these molecules, and how these interactions contribute to cellular functions; (ii) a detailed spatio-temporal molecular characterization of a cell (for example, component dynamics, compartmentalization, and vesicle transport); and (iii) an extensive systems analysis of the cell's 'molecular response' to both external and internal perturbations. Furthermore, the data from (i) and (ii) should be synthesized into mathematical models to test knowledge by generating predictions (hypotheses), uncovering new biological mechanisms, assessing the system's behavior derived from (iii), and ultimately formulating rational strategies for controlling and manipulating cells. To tackle these challenges, systems biology must incorporate methods and approaches from various disciplines that have not traditionally interfaced with one another. The emergence of multi-omics technologies has transformed systems biology by providing extensive datasets that cover different biological layers, including genomics, transcriptomics, proteomics, and metabolomics. These technologies enable the large-scale measurement of biomolecules, leading to a more profound comprehension of biological processes and interactions. Increasingly, methods such as network analysis, machine learning, and pathway enrichment are utilized to integrate and interpret multi-omics data, thereby improving our understanding of biological functions and disease mechanisms.",
+        "revisionId": 1385106341,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Mihajlo Mesarović",
+        "Hiroaki Kitano",
+        "Leroy Hood"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 206
+      }
+    },
     "concept-systems-dynamics": {
       "conceptId": "concept-systems-dynamics",
       "summary": "System dynamics is an approach to understanding the nonlinear behaviour of complex systems over time. Models are built from stocks, flows, internal feedback loops, table functions and time delays, and are simulated to see how the structure of a system produces its behaviour.",
@@ -4714,6 +5765,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 32
+      }
+    },
+    "concept-systems-ecology": {
+      "conceptId": "concept-systems-ecology",
+      "summary": "Systems ecology is an interdisciplinary field of ecology that takes a holistic approach to ecological systems, especially ecosystems, and can be seen as an application of general systems theory to ecology. Central to it is the idea that an ecosystem is a complex system with emergent properties. It focuses on interactions and transactions within and between biological and ecological systems, especially how human intervention can influence ecosystem functioning.",
+      "wikipedia": {
+        "title": "Systems ecology",
+        "url": "https://en.wikipedia.org/wiki/Systems_ecology",
+        "description": "Holistic approach to the study of ecological systems",
+        "extract": "Systems ecology is an interdisciplinary field of ecology, a subset of Earth system science, that takes a holistic approach to the study of ecological systems, especially ecosystems. Systems ecology can be seen as an application of general systems theory to ecology. Central to the systems ecology approach is the idea that an ecosystem is a complex system exhibiting emergent properties. Systems ecology focuses on interactions and transactions within and between biological and ecological systems, and is especially concerned with the way the functioning of ecosystems can be influenced by human interventions. It uses and extends concepts from thermodynamics and develops other macroscopic descriptions of complex systems.",
+        "revisionId": 1312992605,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Howard Odum",
+        "Eugene Odum"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 246
       }
     },
     "concept-systems-theory": {
@@ -4902,6 +5977,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 135
+      }
+    },
+    "concept-trophic-cascades": {
+      "conceptId": "concept-trophic-cascades",
+      "summary": "Trophic cascades are powerful indirect interactions that can control whole ecosystems, occurring when a trophic level in a food web is suppressed. In a top-down cascade, for example, predators reduce the abundance or change the behaviour of their prey enough to release the next lower trophic level from predation or herbivory.",
+      "wikipedia": {
+        "title": "Trophic cascade",
+        "url": "https://en.wikipedia.org/wiki/Trophic_cascade",
+        "description": "Ecosystem event",
+        "extract": "Trophic cascades are powerful indirect interactions that can control entire ecosystems, occurring when a trophic level in a food web is suppressed. For example, a top-down cascade will occur if predators are effective enough in predation to reduce the abundance, or alter the behavior of their prey, thereby releasing the next lower trophic level from predation (or herbivory if the intermediate trophic level is a herbivore).\nThe trophic cascade is an ecological concept which has stimulated new research in many areas of ecology. For example, it can be important for understanding the knock-on effects of removing top predators from food webs, as humans have done in many places through hunting and fishing.\nA top-down cascade is a trophic cascade where the top consumer/predator controls the primary consumer population. In turn, the primary producer population thrives. The removal of the top predator can alter the food web dynamics. In this case, the primary consumers would overpopulate and exploit the primary producers. Eventually there would not be enough primary producers to sustain the consumer population. Top-down food web stability depends on competition and predation in the higher trophic levels. Invasive species can also alter this cascade by removing or becoming a top predator. This interaction may not always be negative. Studies have shown that certain invasive species have begun to shift cascades; and as a consequence, ecosystem degradation has been repaired.\nFor example, if the abundance of large piscivorous fish is increased in a lake, the abundance of their prey, smaller fish that eat zooplankton, should decrease. The resulting increase in zooplankton should, in turn, cause the biomass of its prey, phytoplankton, to decrease.\nIn a bottom-up cascade, the population of primary producers will always control the increase/decrease of the energy in the higher trophic levels. Primary producers are plants and phytoplankton that require photosynthesis. Although light is important, primary producer populations are altered by the amount of nutrients in the system. This food web relies on the availability and limitation of resources. All populations will experience growth if there is initially a large amount of nutrients.\nIn a subsidy cascade, species populations at one trophic level can be supplemented by external food. For example, native animals can forage on resources that don't originate in their same habitat, such as native predators eating livestock. This may increase their local abundances thereby affecting other species in the ecosystem and causing an ecological cascade. For example, Luskin et al. (2017) found that native animals living in protected primary rainforest in Malaysia found food subsidies in neighboring oil palm plantations. This subsidy allowed native animal populations to increase, which then triggered powerful secondary 'cascading' effects on forest tree community. Specifically, crop-raiding wild boar (Sus scrofa) built thousands of nests from the forest understory vegetation and this caused a 62% decline in forest tree sapling density over a 24-year study period. Such cross-boundary subsidy cascades may be widespread in both terrestrial and marine ecosystems and present significant conservation challenges.\nThese trophic interactions shape patterns of biodiversity globally. Humans and climate change have affected these cascades drastically. One example can be seen with sea otters (Enhydra lutris) on the Pacific coast of the United States of America. Over time, human interactions caused a removal of sea otters. One of their main prey, the Pacific purple sea urchin (Strongylocentrotus purpuratus) eventually began to overpopulate. The overpopulation caused increased predation of giant kelp (Macrocystis pyrifera). As a result, there was extreme deterioration of the kelp forests along the California coast. This is why it is important for countries to regulate marine and terrestrial ecosystems.\nPredator-induced interactions could heavily influence the flux of atmospheric carbon if managed on a global scale. For example, a study was conducted to determine the cost of potential stored carbon in living kelp biomass in sea otter (Enhydra lutris) enhanced ecosystems. The study valued the potential storage between US$205 million and US$408 million on the European Carbon Exchange (2012).",
+        "revisionId": 1388652241,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Robert Paine",
+        "Nelson Hairston",
+        "Lawrence Slobodkin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 242
       }
     },
     "concept-tsallis-entropy": {
@@ -5171,6 +6271,20 @@
         "row": 124
       }
     },
+    "Alan Hodgkin": {
+      "name": "Alan Hodgkin",
+      "researcherId": "person-alan-hodgkin",
+      "wikipedia": {
+        "title": "Alan Hodgkin",
+        "url": "https://en.wikipedia.org/wiki/Alan_Hodgkin",
+        "description": "English physiologist and biophysicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 257
+      }
+    },
     "Alan Turing": {
       "name": "Alan Turing",
       "researcherId": "person-alan-turing",
@@ -5381,6 +6495,20 @@
         "row": 7
       }
     },
+    "Andrew Huxley": {
+      "name": "Andrew Huxley",
+      "researcherId": "person-andrew-huxley",
+      "wikipedia": {
+        "title": "Andrew Huxley",
+        "url": "https://en.wikipedia.org/wiki/Andrew_Huxley",
+        "description": "English physiologist and biophysicist (1917–2012)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 258
+      }
+    },
     "Arianna Rosenbluth": {
       "name": "Arianna Rosenbluth",
       "researcherId": null,
@@ -5421,6 +6549,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 41
+      }
+    },
+    "Arthur Tansley": {
+      "name": "Arthur Tansley",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Arthur Tansley",
+        "url": "https://en.wikipedia.org/wiki/Arthur_Tansley",
+        "description": "English botanist and pioneer in ecology"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 226
       }
     },
     "Arthur Winfree": {
@@ -5619,6 +6761,20 @@
         "row": 72
       }
     },
+    "Charles Cantor": {
+      "name": "Charles Cantor",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Charles Cantor",
+        "url": "https://en.wikipedia.org/wiki/Charles_Cantor",
+        "description": "American molecular geneticist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 271
+      }
+    },
     "Charles Darwin": {
       "name": "Charles Darwin",
       "researcherId": "person-charles-darwin",
@@ -5631,6 +6787,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 35
+      }
+    },
+    "Charles Elton": {
+      "name": "Charles Elton",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Charles Sutherland Elton",
+        "url": "https://en.wikipedia.org/wiki/Charles_Sutherland_Elton",
+        "description": "English zoologist and ecologist (1900–1991)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 229
       }
     },
     "Charles H. Bennett": {
@@ -5787,6 +6957,20 @@
         "row": 57
       }
     },
+    "Conrad Waddington": {
+      "name": "Conrad Waddington",
+      "researcherId": "person-conrad-waddington",
+      "wikipedia": {
+        "title": "C. H. Waddington",
+        "url": "https://en.wikipedia.org/wiki/C._H._Waddington",
+        "description": "British biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 246
+      }
+    },
     "Constantino Tsallis": {
       "name": "Constantino Tsallis",
       "researcherId": "person-constantino-tsallis",
@@ -5827,6 +7011,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 176
+      }
+    },
+    "D'Arcy Thompson": {
+      "name": "D'Arcy Thompson",
+      "researcherId": "person-darcy-thompson",
+      "wikipedia": {
+        "title": "D'Arcy Wentworth Thompson",
+        "url": "https://en.wikipedia.org/wiki/D'Arcy_Wentworth_Thompson",
+        "description": "Scottish biologist, mathematician, and classics scholar"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 220
       }
     },
     "Damon Centola": {
@@ -5913,6 +7111,20 @@
         "row": 69
       }
     },
+    "David Sloan Wilson": {
+      "name": "David Sloan Wilson",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "David Sloan Wilson",
+        "url": "https://en.wikipedia.org/wiki/David_Sloan_Wilson",
+        "description": "American biologist (born 1949)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 253
+      }
+    },
     "Derek de Solla Price": {
       "name": "Derek de Solla Price",
       "researcherId": "person-derek-de-solla-price",
@@ -5925,6 +7137,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 122
+      }
+    },
+    "Donald Hebb": {
+      "name": "Donald Hebb",
+      "researcherId": "person-donald-hebb",
+      "wikipedia": {
+        "title": "Donald O. Hebb",
+        "url": "https://en.wikipedia.org/wiki/Donald_O._Hebb",
+        "description": "Canadian neuropsychologist (1904–1985)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 259
       }
     },
     "Donald T. Campbell": {
@@ -6039,6 +7265,62 @@
         "row": 163
       }
     },
+    "Elliott Sober": {
+      "name": "Elliott Sober",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Elliott Sober",
+        "url": "https://en.wikipedia.org/wiki/Elliott_Sober",
+        "description": "American philosopher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 254
+      }
+    },
+    "Ernest Burgess": {
+      "name": "Ernest Burgess",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Ernest Burgess",
+        "url": "https://en.wikipedia.org/wiki/Ernest_Burgess",
+        "description": "Canadian-American sociologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 233
+      }
+    },
+    "Ernst Haeckel": {
+      "name": "Ernst Haeckel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Ernst Haeckel",
+        "url": "https://en.wikipedia.org/wiki/Ernst_Haeckel",
+        "description": "German zoologist (1834–1919)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 224
+      }
+    },
+    "Eugene Odum": {
+      "name": "Eugene Odum",
+      "researcherId": "person-eugene-odum",
+      "wikipedia": {
+        "title": "Eugene Odum",
+        "url": "https://en.wikipedia.org/wiki/Eugene_Odum",
+        "description": "American biologist and systems ecologist (1913–2002)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 227
+      }
+    },
     "Everett Rogers": {
       "name": "Everett Rogers",
       "researcherId": "person-everett-rogers",
@@ -6079,6 +7361,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 115
+      }
+    },
+    "Frank Rosenblatt": {
+      "name": "Frank Rosenblatt",
+      "researcherId": "person-frank-rosenblatt",
+      "wikipedia": {
+        "title": "Frank Rosenblatt",
+        "url": "https://en.wikipedia.org/wiki/Frank_Rosenblatt",
+        "description": "American psychologist (1928–1971)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 238
+      }
+    },
+    "François Jacob": {
+      "name": "François Jacob",
+      "researcherId": "person-francois-jacob",
+      "wikipedia": {
+        "title": "François Jacob",
+        "url": "https://en.wikipedia.org/wiki/Fran%C3%A7ois_Jacob",
+        "description": "French biologist (1920–2013)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 216
       }
     },
     "Friedrich Hayek": {
@@ -6179,6 +7489,34 @@
         "row": 17
       }
     },
+    "George Kelly": {
+      "name": "George Kelly",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "George Kelly (psychologist)",
+        "url": "https://en.wikipedia.org/wiki/George_Kelly_(psychologist)",
+        "description": "American personality theorist (1905–1967)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 243
+      }
+    },
+    "Georges Teissier": {
+      "name": "Georges Teissier",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Georges Teissier",
+        "url": "https://en.wikipedia.org/wiki/Georges_Teissier",
+        "description": "French biologist (1900–1972)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 245
+      }
+    },
     "Gerald Edelman": {
       "name": "Gerald Edelman",
       "researcherId": "person-gerald-edelman",
@@ -6205,6 +7543,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 162
+      }
+    },
+    "Giulio Tononi": {
+      "name": "Giulio Tononi",
+      "researcherId": "person-giulio-tononi",
+      "wikipedia": {
+        "title": "Giulio Tononi",
+        "url": "https://en.wikipedia.org/wiki/Giulio_Tononi",
+        "description": "Italian neuroscientist, psychiatrist, and professor (born 1960)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 241
       }
     },
     "Gregory Bateson": {
@@ -6263,6 +7615,20 @@
         "row": 151
       }
     },
+    "Hans Berger": {
+      "name": "Hans Berger",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Hans Berger",
+        "url": "https://en.wikipedia.org/wiki/Hans_Berger",
+        "description": "German psychiatrist (1873-1941)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 256
+      }
+    },
     "Hans Driesch": {
       "name": "Hans Driesch",
       "researcherId": null,
@@ -6319,6 +7685,48 @@
         "row": 62
       }
     },
+    "Henrik Kacser": {
+      "name": "Henrik Kacser",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Henrik Kacser",
+        "url": "https://en.wikipedia.org/wiki/Henrik_Kacser",
+        "description": "Hungarian biochemist and geneticist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 265
+      }
+    },
+    "Henry Fairfield Osborn": {
+      "name": "Henry Fairfield Osborn",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Henry Fairfield Osborn",
+        "url": "https://en.wikipedia.org/wiki/Henry_Fairfield_Osborn",
+        "description": "American geologist and eugenicist (1857–1935)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 223
+      }
+    },
+    "Herbert Blumer": {
+      "name": "Herbert Blumer",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Herbert Blumer",
+        "url": "https://en.wikipedia.org/wiki/Herbert_Blumer",
+        "description": "American sociologist (1900–1987)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 234
+      }
+    },
     "Herbert Simon": {
       "name": "Herbert Simon",
       "researcherId": "person-herbert-simon",
@@ -6347,6 +7755,34 @@
         "row": 26
       }
     },
+    "Hiroaki Kitano": {
+      "name": "Hiroaki Kitano",
+      "researcherId": "person-hiroaki-kitano",
+      "wikipedia": {
+        "title": "Hiroaki Kitano",
+        "url": "https://en.wikipedia.org/wiki/Hiroaki_Kitano",
+        "description": "Japanese scientist (born 1961)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 214
+      }
+    },
+    "Howard Odum": {
+      "name": "Howard Odum",
+      "researcherId": "person-howard-odum",
+      "wikipedia": {
+        "title": "Howard T. Odum",
+        "url": "https://en.wikipedia.org/wiki/Howard_T._Odum",
+        "description": "American ecologist (1924–2002)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 228
+      }
+    },
     "Howard Pattee": {
       "name": "Howard Pattee",
       "researcherId": null,
@@ -6359,6 +7795,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 40
+      }
+    },
+    "Iain Couzin": {
+      "name": "Iain Couzin",
+      "researcherId": "person-iain-couzin",
+      "wikipedia": {
+        "title": "Iain Couzin",
+        "url": "https://en.wikipedia.org/wiki/Iain_Couzin",
+        "description": "British scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 235
       }
     },
     "Ilya Prigogine": {
@@ -6417,6 +7867,34 @@
         "row": 158
       }
     },
+    "J. William Costerton": {
+      "name": "J. William Costerton",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "J. William Costerton",
+        "url": "https://en.wikipedia.org/wiki/J._William_Costerton",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 230
+      }
+    },
+    "J. Woodland Hastings": {
+      "name": "J. Woodland Hastings",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "John Woodland Hastings",
+        "url": "https://en.wikipedia.org/wiki/John_Woodland_Hastings",
+        "description": "American biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 255
+      }
+    },
     "Jacob Ziv": {
       "name": "Jacob Ziv",
       "researcherId": null,
@@ -6445,6 +7923,20 @@
         "row": 108
       }
     },
+    "Jacques Monod": {
+      "name": "Jacques Monod",
+      "researcherId": "person-jacques-monod",
+      "wikipedia": {
+        "title": "Jacques Monod",
+        "url": "https://en.wikipedia.org/wiki/Jacques_Monod",
+        "description": "French biochemist (1910–1976)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 217
+      }
+    },
     "James Alfred Ewing": {
       "name": "James Alfred Ewing",
       "researcherId": null,
@@ -6459,6 +7951,20 @@
         "row": 102
       }
     },
+    "James Bieri": {
+      "name": "James Bieri",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "James Bieri",
+        "url": "https://en.wikipedia.org/wiki/James_Bieri",
+        "description": "American psychologist (1927–2025)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 242
+      }
+    },
     "James Clerk Maxwell": {
       "name": "James Clerk Maxwell",
       "researcherId": "person-james-clerk-maxwell",
@@ -6471,6 +7977,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 169
+      }
+    },
+    "James Collins": {
+      "name": "James Collins",
+      "researcherId": "person-james-collins",
+      "wikipedia": {
+        "title": "James J. Collins",
+        "url": "https://en.wikipedia.org/wiki/James_J._Collins",
+        "description": "American bioengineer and biophysicist (born 1965)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 270
       }
     },
     "James Crutchfield": {
@@ -6613,6 +8133,20 @@
         "row": 194
       }
     },
+    "John Maynard Smith": {
+      "name": "John Maynard Smith",
+      "researcherId": "person-john-maynard-smith",
+      "wikipedia": {
+        "title": "John Maynard Smith",
+        "url": "https://en.wikipedia.org/wiki/John_Maynard_Smith",
+        "description": "English biologist and geneticist (1920–2004)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 221
+      }
+    },
     "John von Neumann": {
       "name": "John von Neumann",
       "researcherId": "person-john-von-neumann",
@@ -6655,6 +8189,20 @@
         "row": 177
       }
     },
+    "Joshua Lederberg": {
+      "name": "Joshua Lederberg",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Joshua Lederberg",
+        "url": "https://en.wikipedia.org/wiki/Joshua_Lederberg",
+        "description": "American molecular biologist (1925–2008)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 231
+      }
+    },
     "Josiah Willard Gibbs": {
       "name": "Josiah Willard Gibbs",
       "researcherId": "person-josiah-willard-gibbs",
@@ -6667,6 +8215,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 89
+      }
+    },
+    "Julian Huxley": {
+      "name": "Julian Huxley",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Julian Huxley",
+        "url": "https://en.wikipedia.org/wiki/Julian_Huxley",
+        "description": "English biologist and philosopher (1887–1975)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 244
       }
     },
     "Juris Hartmanis": {
@@ -6739,6 +8301,20 @@
         "row": 76
       }
     },
+    "Konstantin Mereschkowski": {
+      "name": "Konstantin Mereschkowski",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Konstantin Mereschkowski",
+        "url": "https://en.wikipedia.org/wiki/Konstantin_Mereschkowski",
+        "description": "Russian lichenologist and evolutionary biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 250
+      }
+    },
     "Kurt Wiesenfeld": {
       "name": "Kurt Wiesenfeld",
       "researcherId": "person-kurt-wiesenfeld",
@@ -6781,6 +8357,20 @@
         "row": 193
       }
     },
+    "Lawrence Slobodkin": {
+      "name": "Lawrence Slobodkin",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Lawrence B. Slobodkin",
+        "url": "https://en.wikipedia.org/wiki/Lawrence_B._Slobodkin",
+        "description": "American ecologist (1928–2009)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 262
+      }
+    },
     "Leigh Tesfatsion": {
       "name": "Leigh Tesfatsion",
       "researcherId": "person-leigh-tesfatsion",
@@ -6793,6 +8383,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 183
+      }
+    },
+    "Leigh Van Valen": {
+      "name": "Leigh Van Valen",
+      "researcherId": "person-leigh-van-valen",
+      "wikipedia": {
+        "title": "Leigh Van Valen",
+        "url": "https://en.wikipedia.org/wiki/Leigh_Van_Valen",
+        "description": "American biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 247
       }
     },
     "Leo Szilard": {
@@ -6837,6 +8441,20 @@
         "row": 13
       }
     },
+    "Leroy Hood": {
+      "name": "Leroy Hood",
+      "researcherId": "person-leroy-hood",
+      "wikipedia": {
+        "title": "Leroy Hood",
+        "url": "https://en.wikipedia.org/wiki/Leroy_Hood",
+        "description": "American biologist (born 1938)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 215
+      }
+    },
     "Lev Landau": {
       "name": "Lev Landau",
       "researcherId": "person-lev-landau",
@@ -6849,6 +8467,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 75
+      }
+    },
+    "Lewis Wolpert": {
+      "name": "Lewis Wolpert",
+      "researcherId": "person-lewis-wolpert",
+      "wikipedia": {
+        "title": "Lewis Wolpert",
+        "url": "https://en.wikipedia.org/wiki/Lewis_Wolpert",
+        "description": "British biologist (1929–2021)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 264
       }
     },
     "Linton Freeman": {
@@ -6891,6 +8523,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 43
+      }
+    },
+    "Lynn Margulis": {
+      "name": "Lynn Margulis",
+      "researcherId": "person-lynn-margulis",
+      "wikipedia": {
+        "title": "Lynn Margulis",
+        "url": "https://en.wikipedia.org/wiki/Lynn_Margulis",
+        "description": "American evolutionary biologist (1938–2011)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 251
       }
     },
     "Manfred Eigen": {
@@ -7019,6 +8665,20 @@
         "row": 109
       }
     },
+    "Martin Nowak": {
+      "name": "Martin Nowak",
+      "researcherId": "person-martin-nowak",
+      "wikipedia": {
+        "title": "Martin Nowak",
+        "url": "https://en.wikipedia.org/wiki/Martin_Nowak",
+        "description": "Austrian-born scientist (born 1965)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 222
+      }
+    },
     "Mason Porter": {
       "name": "Mason Porter",
       "researcherId": "person-mason-porter",
@@ -7045,6 +8705,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 77
+      }
+    },
+    "Michael Elowitz": {
+      "name": "Michael Elowitz",
+      "researcherId": "person-michael-elowitz",
+      "wikipedia": {
+        "title": "Michael Elowitz",
+        "url": "https://en.wikipedia.org/wiki/Michael_Elowitz",
+        "description": "American biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 268
       }
     },
     "Michael Macy": {
@@ -7117,6 +8791,20 @@
         "row": 105
       }
     },
+    "Mihajlo Mesarović": {
+      "name": "Mihajlo Mesarović",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Mihajlo D. Mesarovic",
+        "url": "https://en.wikipedia.org/wiki/Mihajlo_D._Mesarovic",
+        "description": "Serbian scientist (born 1928)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 213
+      }
+    },
     "Mitchell Feigenbaum": {
       "name": "Mitchell Feigenbaum",
       "researcherId": "person-mitchell-feigenbaum",
@@ -7145,6 +8833,20 @@
         "row": 14
       }
     },
+    "Nelson Hairston": {
+      "name": "Nelson Hairston",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Nelson Hairston",
+        "url": "https://en.wikipedia.org/wiki/Nelson_Hairston",
+        "description": "American ecologist (1917–2008)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 261
+      }
+    },
     "Nicholas Metropolis": {
       "name": "Nicholas Metropolis",
       "researcherId": "person-nicholas-metropolis",
@@ -7159,6 +8861,20 @@
         "row": 199
       }
     },
+    "Niels Jerne": {
+      "name": "Niels Jerne",
+      "researcherId": "person-niels-jerne",
+      "wikipedia": {
+        "title": "Niels Kaj Jerne",
+        "url": "https://en.wikipedia.org/wiki/Niels_Kaj_Jerne",
+        "description": "Danish immunologist (1911–1994)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 263
+      }
+    },
     "Nigel Gilbert": {
       "name": "Nigel Gilbert",
       "researcherId": "person-nigel-gilbert",
@@ -7171,6 +8887,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 181
+      }
+    },
+    "Niles Eldredge": {
+      "name": "Niles Eldredge",
+      "researcherId": "person-niles-eldredge",
+      "wikipedia": {
+        "title": "Niles Eldredge",
+        "url": "https://en.wikipedia.org/wiki/Niles_Eldredge",
+        "description": "American paleontologist (born 1943)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 248
       }
     },
     "Nils Aall Barricelli": {
@@ -7199,6 +8929,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 47
+      }
+    },
+    "Olaf Sporns": {
+      "name": "Olaf Sporns",
+      "researcherId": "person-olaf-sporns",
+      "wikipedia": {
+        "title": "Olaf Sporns",
+        "url": "https://en.wikipedia.org/wiki/Olaf_Sporns",
+        "description": "German neuroscientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 240
       }
     },
     "Otto Rössler": {
@@ -7383,6 +9127,20 @@
         "row": 6
       }
     },
+    "Reinhart Heinrich": {
+      "name": "Reinhart Heinrich",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Reinhart Heinrich",
+        "url": "https://en.wikipedia.org/wiki/Reinhart_Heinrich",
+        "description": "German biophysicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 266
+      }
+    },
     "Renaud Lambiotte": {
       "name": "Renaud Lambiotte",
       "researcherId": null,
@@ -7481,6 +9239,34 @@
         "row": 68
       }
     },
+    "Robert Paine": {
+      "name": "Robert Paine",
+      "researcherId": "person-robert-paine",
+      "wikipedia": {
+        "title": "Robert T. Paine (zoologist)",
+        "url": "https://en.wikipedia.org/wiki/Robert_T._Paine_(zoologist)",
+        "description": "American zoologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 260
+      }
+    },
+    "Robert Park": {
+      "name": "Robert Park",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Robert E. Park",
+        "url": "https://en.wikipedia.org/wiki/Robert_E._Park",
+        "description": "American sociologist (1864–1944)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 232
+      }
+    },
     "Roberto Benzi": {
       "name": "Roberto Benzi",
       "researcherId": null,
@@ -7577,6 +9363,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 120
+      }
+    },
+    "Santiago Ramón y Cajal": {
+      "name": "Santiago Ramón y Cajal",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Santiago Ramón y Cajal",
+        "url": "https://en.wikipedia.org/wiki/Santiago_Ram%C3%B3n_y_Cajal",
+        "description": "Spanish neuroscientist (1852–1934)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 236
       }
     },
     "Scott Kirkpatrick": {
@@ -7691,6 +9491,20 @@
         "row": 51
       }
     },
+    "Stanislas Leibler": {
+      "name": "Stanislas Leibler",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Stanislas Leibler",
+        "url": "https://en.wikipedia.org/wiki/Stanislas_Leibler",
+        "description": "French–American theoretical and experimental biologist and physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 269
+      }
+    },
     "Stanislaw Ulam": {
       "name": "Stanislaw Ulam",
       "researcherId": "person-stanislaw-ulam",
@@ -7703,6 +9517,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 184
+      }
+    },
+    "Stanley Fields": {
+      "name": "Stanley Fields",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Stanley Fields (biologist)",
+        "url": "https://en.wikipedia.org/wiki/Stanley_Fields_(biologist)",
+        "description": "American biologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 218
       }
     },
     "Stanley Milgram": {
@@ -7731,6 +9559,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 11
+      }
+    },
+    "Stephen Jay Gould": {
+      "name": "Stephen Jay Gould",
+      "researcherId": "person-stephen-jay-gould",
+      "wikipedia": {
+        "title": "Stephen Jay Gould",
+        "url": "https://en.wikipedia.org/wiki/Stephen_Jay_Gould",
+        "description": "American biologist and historian of science (1941–2002)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 249
       }
     },
     "Stephen Smale": {
@@ -7789,6 +9631,20 @@
         "row": 32
       }
     },
+    "Susan Oyama": {
+      "name": "Susan Oyama",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Susan Oyama",
+        "url": "https://en.wikipedia.org/wiki/Susan_Oyama",
+        "description": "American philosopher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 219
+      }
+    },
     "Tamás Vicsek": {
       "name": "Tamás Vicsek",
       "researcherId": "person-tamas-vicsek",
@@ -7815,6 +9671,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 31
+      }
+    },
+    "Thomas Malthus": {
+      "name": "Thomas Malthus",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Thomas Robert Malthus",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Robert_Malthus",
+        "description": "English Christian priest and political economist (1766–1834)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 225
       }
     },
     "Thomas Ray": {
@@ -7857,6 +9727,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 66
+      }
+    },
+    "Tom Rapoport": {
+      "name": "Tom Rapoport",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Tom Rapoport",
+        "url": "https://en.wikipedia.org/wiki/Tom_Rapoport",
+        "description": "German-American cell biologist (born 1947)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 267
       }
     },
     "Uri Wilensky": {
@@ -7971,6 +9855,34 @@
         "row": 23
       }
     },
+    "Walter Freeman": {
+      "name": "Walter Freeman",
+      "researcherId": "person-walter-freeman",
+      "wikipedia": {
+        "title": "Walter Jackson Freeman III",
+        "url": "https://en.wikipedia.org/wiki/Walter_Jackson_Freeman_III",
+        "description": "American biologist, theoretical neuroscientist and philosopher (1927–2016)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 239
+      }
+    },
+    "Walter Pitts": {
+      "name": "Walter Pitts",
+      "researcherId": "person-walter-pitts",
+      "wikipedia": {
+        "title": "Walter Pitts",
+        "url": "https://en.wikipedia.org/wiki/Walter_Pitts",
+        "description": "American logician and computational neuroscientist (1923–1969)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 237
+      }
+    },
     "Warren McCulloch": {
       "name": "Warren McCulloch",
       "researcherId": "person-warren-mcculloch",
@@ -7997,6 +9909,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 2
+      }
+    },
+    "William Hamilton": {
+      "name": "William Hamilton",
+      "researcherId": "person-william-hamilton",
+      "wikipedia": {
+        "title": "W. D. Hamilton",
+        "url": "https://en.wikipedia.org/wiki/W._D._Hamilton",
+        "description": "British evolutionary biologist (1936–2000)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 252
       }
     },
     "William Kermack": {
