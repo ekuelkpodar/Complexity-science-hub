@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 282,
+  "conceptsWithContent": 306,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -10,11 +10,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Fitness_landscape"
     },
     {
+      "concept": "Adaptive Markets",
+      "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Markets",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Adaptive_market_hypothesis"
+    },
+    {
       "concept": "Adaptive Radiation",
       "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Radiation",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Adaptive_radiation"
+    },
+    {
+      "concept": "Agent-Based Economics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Agent-Based_Economics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_computational_economics"
     },
     {
       "concept": "Agent-Based Modeling",
@@ -82,7 +96,7 @@
     {
       "concept": "Community Detection",
       "originalUrl": "https://en.wikipedia.org/wiki/Community_Detection",
-      "originalStatus": "unchecked",
+      "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Community_structure"
     },
@@ -108,6 +122,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Computer_simulation"
     },
     {
+      "concept": "Complexity Economics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complexity_Economics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complexity_economics"
+    },
+    {
       "concept": "Complexity Measures",
       "originalUrl": "https://en.wikipedia.org/wiki/Halstead_complexity_measures",
       "originalStatus": "ok",
@@ -127,13 +148,6 @@
       "originalStatus": "ok",
       "originalResolvedTitle": "Compressibility",
       "correctedUrl": "https://en.wikipedia.org/wiki/Data_compression"
-    },
-    {
-      "concept": "Computational Social Science",
-      "originalUrl": "https://en.wikipedia.org/wiki/Computational_Social_Science",
-      "originalStatus": "unchecked",
-      "originalResolvedTitle": null,
-      "correctedUrl": "https://en.wikipedia.org/wiki/Computational_social_science"
     },
     {
       "concept": "Contagion Models",
@@ -171,20 +185,6 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Critical_point_(thermodynamics)"
     },
     {
-      "concept": "Crowds",
-      "originalUrl": "https://en.wikipedia.org/wiki/Crowds",
-      "originalStatus": "unchecked",
-      "originalResolvedTitle": null,
-      "correctedUrl": "https://en.wikipedia.org/wiki/Crowd"
-    },
-    {
-      "concept": "Cultural Evolution",
-      "originalUrl": "https://en.wikipedia.org/wiki/Cultural_Evolution",
-      "originalStatus": "unchecked",
-      "originalResolvedTitle": null,
-      "correctedUrl": "https://en.wikipedia.org/wiki/Cultural_evolution"
-    },
-    {
       "concept": "Deterministic Chaos",
       "originalUrl": "https://en.wikipedia.org/wiki/Deterministic_Chaos",
       "originalStatus": "missing",
@@ -215,7 +215,7 @@
     {
       "concept": "Digital Trace Analysis",
       "originalUrl": "https://en.wikipedia.org/wiki/Digital_Trace_Analysis",
-      "originalStatus": "unchecked",
+      "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Digital_footprint"
     },
@@ -269,6 +269,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases"
     },
     {
+      "concept": "Financial Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Financial_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Financial_network"
+    },
+    {
+      "concept": "Financial Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Financial_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Financial_system"
+    },
+    {
       "concept": "Food Webs",
       "originalUrl": "https://en.wikipedia.org/wiki/Food_Webs",
       "originalStatus": "missing",
@@ -292,7 +306,7 @@
     {
       "concept": "Governance Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Governance_Systems",
-      "originalStatus": "unchecked",
+      "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Governance"
     },
@@ -302,13 +316,6 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Graph_theory"
-    },
-    {
-      "concept": "Group Dynamics",
-      "originalUrl": "https://en.wikipedia.org/wiki/Group_Dynamics",
-      "originalStatus": "unchecked",
-      "originalResolvedTitle": null,
-      "correctedUrl": "https://en.wikipedia.org/wiki/Group_dynamics"
     },
     {
       "concept": "Hierarchical Dynamics",
@@ -367,6 +374,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Social_contagion"
     },
     {
+      "concept": "Innovation Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Innovation_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Innovation_system"
+    },
+    {
       "concept": "Intervention Theory",
       "originalUrl": "https://en.wikipedia.org/wiki/Intervention_Theory",
       "originalStatus": "missing",
@@ -376,7 +390,7 @@
     {
       "concept": "Language Evolution",
       "originalUrl": "https://en.wikipedia.org/wiki/Language_Evolution",
-      "originalStatus": "unchecked",
+      "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Evolutionary_linguistics"
     },
@@ -411,7 +425,7 @@
     {
       "concept": "Meme Dynamics",
       "originalUrl": "https://en.wikipedia.org/wiki/Meme_Dynamics",
-      "originalStatus": "unchecked",
+      "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Memetics"
     },
@@ -488,21 +502,21 @@
     {
       "concept": "Norm Formation",
       "originalUrl": "https://en.wikipedia.org/wiki/Norm_Formation",
-      "originalStatus": "unchecked",
+      "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Social_norm"
     },
     {
       "concept": "Organizational Complexity",
       "originalUrl": "https://en.wikipedia.org/wiki/Organizational_Complexity",
-      "originalStatus": "unchecked",
+      "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Complexity_theory_and_organizations"
     },
     {
       "concept": "Organizational Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Organizational_Networks",
-      "originalStatus": "unchecked",
+      "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Organizational_network_analysis"
     },
@@ -535,13 +549,6 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction"
     },
     {
-      "concept": "Protests",
-      "originalUrl": "https://en.wikipedia.org/wiki/Protests",
-      "originalStatus": "unchecked",
-      "originalResolvedTitle": null,
-      "correctedUrl": "https://en.wikipedia.org/wiki/Protest"
-    },
-    {
       "concept": "Random Graphs",
       "originalUrl": "https://en.wikipedia.org/wiki/Random_Graphs",
       "originalStatus": "missing",
@@ -568,34 +575,6 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Small-world_network"
-    },
-    {
-      "concept": "Social Influence",
-      "originalUrl": "https://en.wikipedia.org/wiki/Social_Influence",
-      "originalStatus": "unchecked",
-      "originalResolvedTitle": null,
-      "correctedUrl": "https://en.wikipedia.org/wiki/Social_influence"
-    },
-    {
-      "concept": "Social Media Analytics",
-      "originalUrl": "https://en.wikipedia.org/wiki/Social_Media_Analytics",
-      "originalStatus": "unchecked",
-      "originalResolvedTitle": null,
-      "correctedUrl": "https://en.wikipedia.org/wiki/Social_media_analytics"
-    },
-    {
-      "concept": "Social Movements",
-      "originalUrl": "https://en.wikipedia.org/wiki/Social_Movements",
-      "originalStatus": "unchecked",
-      "originalResolvedTitle": null,
-      "correctedUrl": "https://en.wikipedia.org/wiki/Social_movement"
-    },
-    {
-      "concept": "Social Network Analysis",
-      "originalUrl": "https://en.wikipedia.org/wiki/Social_Network_Analysis",
-      "originalStatus": "unchecked",
-      "originalResolvedTitle": null,
-      "correctedUrl": "https://en.wikipedia.org/wiki/Social_network_analysis"
     },
     {
       "concept": "Social Simulations",
@@ -640,6 +619,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     },
     {
+      "concept": "Supply Chains",
+      "originalUrl": "https://en.wikipedia.org/wiki/Supply_Chains",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Supply_chain"
+    },
+    {
       "concept": "Temporal Networks",
       "originalUrl": "https://en.wikipedia.org/wiki/Temporal_Networks",
       "originalStatus": "missing",
@@ -659,9 +645,16 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Wealth Distributions",
+      "originalUrl": "https://en.wikipedia.org/wiki/Wealth_Distributions",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Distribution_of_wealth"
     }
   ],
-  "peopleWithLinks": 316,
+  "peopleWithLinks": 338,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -709,7 +702,7 @@
       "domain": "Economic Complexity",
       "order": 8,
       "concepts": 30,
-      "withContent": 0
+      "withContent": 24
     },
     {
       "domain": "Political Complexity",

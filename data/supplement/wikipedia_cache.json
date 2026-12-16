@@ -42,6 +42,16 @@
       "url": "https://en.wikipedia.org/wiki/Adam_Ferguson",
       "fetched": "2026-12-16"
     },
+    "Adam Smith": {
+      "status": "ok",
+      "title": "Adam Smith",
+      "pageId": 1814,
+      "revisionId": 1390922705,
+      "description": "Scottish economist and philosopher (1723–1790)",
+      "extract": "Adam Smith (baptised 16 June [O.S. 5 June] 1723 – 17 July 1790) was a Scottish economist and philosopher who was a pioneer in the field of political economy and key figure during the Scottish Enlightenment. Seen by many as the \"father of economics\", or the \"father of capitalism\", he is primarily known for two classic works: The Theory of Moral Sentiments (1759) and An Inquiry into the Nature and Causes of the Wealth of Nations (1776). The latter, often abbreviated as The Wealth of Nations, is regarded as his magnum opus, marking the inception of modern economic scholarship as a comprehensive system and an academic discipline. Smith refuses to explain the distribution of wealth and power in terms of divine will and instead appeals to natural, political, social, economic, legal, environmental and technological factors, as well as the interactions among them. The work is notable for its contribution to economic theory, particularly in its exposition of the concept of absolute advantage.\nBorn in Kirkcaldy, Fife, he studied social philosophy at the University of Glasgow and at the University of Oxford, where he was one of the only students to benefit from scholarships set up by John Snell. Following his graduation, he delivered a successful series of public lectures at the University of Edinburgh, that met with acclaim. This led to a collaboration with David Hume during the Scottish Enlightenment. Smith obtained a professorship at Glasgow, where he taught moral philosophy. During this period, he wrote and published The Theory of Moral Sentiments. Subsequently, he assumed a tutoring position that facilitated travel throughout Europe, where he encountered intellectual figures of his era.\nIn response to the prevailing policy of safeguarding national markets and merchants through the reduction of imports and the augmentation of exports, a practice that came to be known as mercantilism, Smith laid the foundational principles of classical free-market economic theory. The Wealth of Nations was a precursor to the modern academic discipline of economics. In this and other works, he developed the concept of division of labour and expounded upon how rational self-interest and competition can lead to economic prosperity. Smith was controversial in his day and his general approach and writing style were often satirised by writers such as Horace Walpole.",
+      "url": "https://en.wikipedia.org/wiki/Adam_Smith",
+      "fetched": "2026-12-16"
+    },
     "Adaptation": {
       "status": "ok",
       "title": "Adaptation",
@@ -53,6 +63,10 @@
       "fetched": "2026-12-16"
     },
     "Adaptive Landscapes": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Adaptive Markets": {
       "status": "missing",
       "fetched": "2026-12-16"
     },
@@ -68,6 +82,16 @@
       "description": "System that can adapt to the environment",
       "extract": "An adaptive system is a set of interacting or interdependent entities, real or abstract, forming an integrated whole that together are able to respond to environmental changes or changes in the interacting parts, in a way analogous to either continuous physiological homeostasis or evolutionary adaptation in biology. Feedback loops represent a key feature of adaptive systems, such as ecosystems and individual organisms; or in the human world, communities, organizations, and families. Adaptive systems can be organized into a hierarchy.\nArtificial adaptive systems include robots with control systems that utilize negative feedback to maintain desired states.",
       "url": "https://en.wikipedia.org/wiki/Adaptive_system",
+      "fetched": "2026-12-16"
+    },
+    "Adaptive market hypothesis": {
+      "status": "ok",
+      "title": "Adaptive market hypothesis",
+      "pageId": 12548913,
+      "revisionId": 1358198140,
+      "description": "Economic theory",
+      "extract": "The adaptive market hypothesis, as proposed by Andrew Lo is an attempt to reconcile economic theories based on the efficient market hypothesis (which implies that markets are efficient) with behavioral economics, by applying the principles of evolution to financial interactions: competition, adaptation, and natural selection. This view is part of a larger school of thought known as Evolutionary Economics.\nUnder this approach, the traditional models of modern financial economics can coexist with behavioral models. This suggests that investors are capable of an optimal dynamic allocation. Lo argues that much of what behaviorists cite as counterexamples to economic rationality—loss aversion, overconfidence, overreaction, and other behavioral biases—are consistent with an evolutionary model of individuals adapting to a changing environment using simple heuristics. Even fear and greed, which are viewed as the usual culprits in the failure of rational thinking by the behaviorists, are driven by evolutionary forces.",
+      "url": "https://en.wikipedia.org/wiki/Adaptive_market_hypothesis",
       "fetched": "2026-12-16"
     },
     "Adaptive radiation": {
@@ -108,6 +132,10 @@
       "description": "German physicist and physiologist (1829–1901)",
       "extract": "Adolf Eugen Fick (3 September 1829 – 21 August 1901) was a German-born physician and physiologist.",
       "url": "https://en.wikipedia.org/wiki/Adolf_Eugen_Fick",
+      "fetched": "2026-12-16"
+    },
+    "Agent-Based Economics": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Agent-Based Modeling": {
@@ -342,6 +370,16 @@
       "url": "https://en.wikipedia.org/wiki/Andrew_Huxley",
       "fetched": "2026-12-16"
     },
+    "Andrew Lo": {
+      "status": "ok",
+      "title": "Andrew Lo",
+      "pageId": 21552845,
+      "revisionId": 1388582212,
+      "description": "Taiwanese-American economist (born 1960)",
+      "extract": "Andrew Wen-Chuan Lo (Chinese: 羅聞全; born 1960) is a Hong Kong-born Taiwanese-American economist and academic who is the Charles E. and Susan T. Harris Professor of Finance at the MIT Sloan School of Management. Lo is the author of many academic articles in finance and financial economics. He founded AlphaSimplex Group in 1999 and served as chairman and chief investment strategist until 2018 when he transitioned to his current role as chairman emeritus and senior advisor.",
+      "url": "https://en.wikipedia.org/wiki/Andrew_Lo",
+      "fetched": "2026-12-16"
+    },
     "Andrey Kolmogorov": {
       "status": "ok",
       "title": "Andrey Kolmogorov",
@@ -514,6 +552,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Bailey Klinger": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Balance theory": {
       "status": "ok",
       "title": "Balance theory",
@@ -562,6 +604,16 @@
       "description": "Non-equilibrium thermodynamic reaction",
       "extract": "A Belousov–Zhabotinsky reaction, or BZ reaction, is one of a class of reactions that serve as a classical example of non-equilibrium thermodynamics, resulting in the establishment of a nonlinear chemical oscillator. The only common element in these oscillators is the inclusion of bromine and an acid. The reactions are important to theoretical chemistry in that they show that chemical reactions do not have to be dominated by equilibrium thermodynamic behavior. These reactions are far from equilibrium and remain so for a significant length of time and evolve chaotically. In this sense, they provide an interesting chemical model of nonequilibrium biological phenomena; as such, mathematical models and simulations of the BZ reactions themselves are of theoretical interest, showing phenomenon as noise-induced order.\nAn essential aspect of the BZ reaction is its so called \"excitability\"; under the influence of stimuli, patterns develop in what would otherwise be a perfectly quiescent medium. Some clock reactions such as Briggs–Rauscher and BZ using tris(bipyridine)ruthenium(II) chloride as a catalyst can be excited into self-organising activity through the influence of light.",
       "url": "https://en.wikipedia.org/wiki/Belousov%E2%80%93Zhabotinsky_reaction",
+      "fetched": "2026-12-16"
+    },
+    "Bengt-Åke Lundvall": {
+      "status": "ok",
+      "title": "Bengt-Åke Lundvall",
+      "pageId": 17971559,
+      "revisionId": 1374074940,
+      "description": "Professor of economics",
+      "extract": "Bengt-Åke Lundvall (born 1941, Sweden) is an emeritus professor in economics at the Department of Business and Management at Aalborg University.",
+      "url": "https://en.wikipedia.org/wiki/Bengt-%C3%85ke_Lundvall",
       "fetched": "2026-12-16"
     },
     "Benoit Mandelbrot": {
@@ -648,6 +700,10 @@
       "url": "https://en.wikipedia.org/wiki/Bipartite_graph",
       "fetched": "2026-12-16"
     },
+    "Blake LeBaron": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Boids": {
       "status": "ok",
       "title": "Boids",
@@ -732,6 +788,16 @@
       "url": "https://en.wikipedia.org/wiki/Bruno_Latour",
       "fetched": "2026-12-16"
     },
+    "Bullwhip effect": {
+      "status": "ok",
+      "title": "Bullwhip effect",
+      "pageId": 3363545,
+      "revisionId": 1382033539,
+      "description": "Form of distribution marketing",
+      "extract": "The bullwhip effect is a supply chain phenomenon where orders to suppliers tend to have a larger variability than sales to buyers, which results in an amplified demand variability upstream. In part, this results in increasing swings in inventory in response to shifts in consumer demand as one moves further up the supply chain. The concept first appeared in Jay Forrester's Industrial Dynamics (1961) and thus it is also known as the Forrester effect. It has been described as \"the observed propensity for material orders to be more variable than demand signals and for this variability to increase the further upstream a company is in a supply chain\".\nResearch at Stanford University helped incorporate the concept into supply chain vernacular using a story about Volvo. Suffering a glut in green cars, sales and marketing developed a program to sell the excess inventory. While successful in generating the desired market pull, manufacturing did not know about the promotional plans. Instead, they read the increase in sales as an indication of growing demand for green cars and ramped up production.\nResearch indicates a fluctuation in point-of-sale demand of five percent will be interpreted by supply chain participants as a change in demand of up to forty percent. Much like cracking a whip, a small flick of the wrist - a shift in point of sale demand - can cause a large motion at the end of the whip - manufacturers' responses.",
+      "url": "https://en.wikipedia.org/wiki/Bullwhip_effect",
+      "fetched": "2026-12-16"
+    },
     "Butterfly effect": {
       "status": "ok",
       "title": "Butterfly effect",
@@ -800,6 +866,16 @@
       "description": "American computer scientist; Planner programming language designer (1944–2022)",
       "extract": "Carl Eddie Hewitt (/ˈhjuːɪt/; December 12, 1944 – December 7, 2022) was an American computer scientist who designed the Planner programming language for automated planning and the actor model of concurrent computation, which have been influential in the development of logic, functional and object-oriented programming. Planner was the first programming language based on procedural plans invoked using pattern-directed invocation from assertions and goals. The actor model influenced the development of the Scheme programming language, the π-calculus, and served as an inspiration for several other programming languages.",
       "url": "https://en.wikipedia.org/wiki/Carl_Hewitt",
+      "fetched": "2026-12-16"
+    },
+    "Carl Shapiro": {
+      "status": "ok",
+      "title": "Carl Shapiro",
+      "pageId": 10014907,
+      "revisionId": 1379802040,
+      "description": "American economist",
+      "extract": "Carl Shapiro (born March 20, 1955) is an American economist and professor at the University of California, Berkeley, Haas School of Business. He is the co-author, along with Hal Varian of Information Rules: A Strategic Guide to the Network Economy, published by the Harvard Business School Press. He served on former US president Barack Obama's Council of Economic Advisers from 2011 to 2012.\nShapiro served as Deputy Assistant Attorney General for Economics in the Antitrust Division of the U.S. Department of Justice (1995–1996). He is a Senior Consultant with Charles River Associates and has consulted extensively for a wide range of private clients as well as for the U.S. Department of Justice and the Federal Trade Commission.\nShapiro was again the Deputy Assistant Attorney General for Economics of the Antitrust division of the Justice Department from 2009 to 2011.\nShapiro holds a BS in mathematics and a BS in economics from the Massachusetts Institute of Technology, an MA in mathematics from the University of California, Berkeley and a PhD in economics from the Massachusetts Institute of Technology.\nShapiro has written multiple scholarly articles on standard-essential patents (SEPs).",
+      "url": "https://en.wikipedia.org/wiki/Carl_Shapiro",
       "fetched": "2026-12-16"
     },
     "Cascading Failures": {
@@ -1018,6 +1094,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Christopher Freeman": {
+      "status": "ok",
+      "title": "Christopher Freeman",
+      "pageId": 17890600,
+      "revisionId": 1388878374,
+      "description": "British economist",
+      "extract": "Christopher Freeman (11 September 1921 – 16 August 2010) was a British economist, recognised as one of the founders of the post-war school of Innovation Studies. He played a lead role in the development of the neo-Schumpeterian tradition, which focuses on the role of innovation in economic development and of scientific and technological activities in well-being.",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Freeman",
+      "fetched": "2026-12-16"
+    },
     "Christopher Langton": {
       "status": "ok",
       "title": "Christopher Langton",
@@ -1192,6 +1278,10 @@
       "url": "https://en.wikipedia.org/wiki/Telecommunications_network",
       "fetched": "2026-12-16"
     },
+    "Community Detection": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Community structure": {
       "status": "ok",
       "title": "Community structure",
@@ -1280,6 +1370,20 @@
       "url": "https://en.wikipedia.org/wiki/Complexity",
       "fetched": "2026-12-16"
     },
+    "Complexity Economics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Complexity economics": {
+      "status": "ok",
+      "title": "Complexity economics",
+      "pageId": 8503698,
+      "revisionId": 1387775874,
+      "description": "Application of complexity science to economics",
+      "extract": "Complexity economics, or economic complexity, is the application of complexity science to the problems of economics. It relaxes several common assumptions in economics, including general equilibrium theory. While it does not reject the existence of an equilibrium, it features a non-equilibrium approach and sees such equilibria as a special case and as an emergent property resulting from complex interactions between economic agents. The complexity science approach has also been applied as the primary field in computational economics.",
+      "url": "https://en.wikipedia.org/wiki/Complexity_economics",
+      "fetched": "2026-12-16"
+    },
     "Complexity theory": {
       "status": "disambiguation",
       "title": "Complexity theory",
@@ -1318,6 +1422,16 @@
       "description": "Application of mechanics using computational methods",
       "extract": "Computational mechanics is the discipline concerned with the use of computational methods to study phenomena governed by the principles of mechanics. Before the emergence of computational science (also called scientific computing) as a \"third way\" besides theoretical and experimental sciences, computational mechanics was widely considered to be a sub-discipline of applied mechanics. It is now considered to be a sub-discipline within computational science.",
       "url": "https://en.wikipedia.org/wiki/Computational_mechanics",
+      "fetched": "2026-12-16"
+    },
+    "Computational Social Science": {
+      "status": "redirect",
+      "title": "Computational social science",
+      "pageId": 40077102,
+      "revisionId": 1385851826,
+      "description": "Academic sub-disciplines",
+      "extract": "Computational social science is an interdisciplinary academic sub-field concerned with computational approaches to the social sciences. This means that computers are used to model, simulate, and analyze social phenomena. It has been applied in areas such as computational economics, computational sociology, computational media analysis, cliodynamics, culturomics, nonprofit studies. It focuses on investigating social and behavioral relationships and interactions using data science approaches (such as machine learning or rule-based analysis), network analysis, social simulation and studies using interactive systems.",
+      "url": "https://en.wikipedia.org/wiki/Computational_social_science",
       "fetched": "2026-12-16"
     },
     "Computational complexity": {
@@ -1484,6 +1598,16 @@
       "url": "https://en.wikipedia.org/wiki/Craig_Reynolds_(computer_graphics)",
       "fetched": "2026-12-16"
     },
+    "Creative destruction": {
+      "status": "ok",
+      "title": "Creative destruction",
+      "pageId": 99656,
+      "revisionId": 1389668198,
+      "description": "Concept in economics",
+      "extract": "In economics, creative destruction (German: schöpferische Zerstörung) is a process in which new innovations replace and make older innovations obsolete. The concept is usually identified with the economist Joseph Schumpeter, who derived it from the work of Karl Marx and popularized it as a theory of economic innovation and the business cycle. It is also sometimes known as Schumpeter's gale. In Marxian economic theory, the concept refers more broadly to the linked processes of the accumulation and annihilation of wealth under capitalism.\nThe German sociologist Werner Sombart has been credited with the first use of these terms in his work Krieg und Kapitalismus (War and Capitalism, 1913). In the earlier work of Marx, however, the idea of creative destruction or annihilation (Vernichtung) implies not only that capitalism destroys and reconfigures previous economic orders, but also that it must continuously devalue existing wealth (whether through war, dereliction, or regular and periodic economic crises) in order to clear the ground for the creation of new wealth.\nIn Capitalism, Socialism and Democracy (1942), Joseph Schumpeter developed the concept out of a careful reading of Marx's thought. In contrast with Marx – who argued that the creative-destructive forces unleashed by capitalism would eventually lead to its demise as a system – Schumpeter reinforced the evolutionary nature of capitalist economies, downplaying the concerns of static competition analysis (i.e., market concentration), and reinforcing the importance of dynamic competition analysis (i.e., threat of entry, new technologies and means of production, competition in dimensions different than price).\nIn modern economics, creative destruction is one of the central concepts in the endogenous growth theory. In Why Nations Fail, a popular book on long-term economic development, Daron Acemoglu and James A. Robinson argue the major reason countries stagnate and go into decline is the willingness of the ruling elites to block creative destruction, a beneficial process that promotes innovation.",
+      "url": "https://en.wikipedia.org/wiki/Creative_destruction",
+      "fetched": "2026-12-16"
+    },
     "Cristina Bicchieri": {
       "status": "ok",
       "title": "Cristina Bicchieri",
@@ -1546,6 +1670,26 @@
       "description": "Group who have gathered for a common purpose or intent",
       "extract": "A crowd is a group of people that have gathered for a common purpose or intent. Examples are a demonstration, a sports event, or a looting (classified in sociology as an acting crowd). A crowd may also simply be made up of many people going about their business in a busy area.\nThe term \"the crowd\" may sometimes refer to the lower orders of people in general.",
       "url": "https://en.wikipedia.org/wiki/Crowd",
+      "fetched": "2026-12-16"
+    },
+    "Crowds": {
+      "status": "redirect",
+      "title": "Crowd",
+      "pageId": 928595,
+      "revisionId": 1380989501,
+      "description": "Group who have gathered for a common purpose or intent",
+      "extract": "A crowd is a group of people that have gathered for a common purpose or intent. Examples are a demonstration, a sports event, or a looting (classified in sociology as an acting crowd). A crowd may also simply be made up of many people going about their business in a busy area.\nThe term \"the crowd\" may sometimes refer to the lower orders of people in general.",
+      "url": "https://en.wikipedia.org/wiki/Crowd",
+      "fetched": "2026-12-16"
+    },
+    "Cultural Evolution": {
+      "status": "redirect",
+      "title": "Cultural evolution",
+      "pageId": 50482513,
+      "revisionId": 1382144839,
+      "description": "Evolutionary theory of social change",
+      "extract": "Cultural evolution is an evolutionary theory of social change. It follows from the definition of culture as the \"information capable of affecting individuals' behavior that they acquire from other members of their species through teaching, imitation and other forms of social transmission\". Cultural evolution is the change of this information over time. This theoretical framework uses concepts like cultural variants, transmission mechanisms, and selective pressures to model how ideas, behaviors, and technologies spread and change over time, enabling rapid adaptation beyond purely genetic means.\nAnthropologists originally developed the idea of cultural evolution, historically also known as sociocultural evolution, in the 19th century, stemming from Charles Darwin's research on evolution. Today, cultural evolution has become the basis for a growing field of scientific research in the social sciences, including anthropology, economics, psychology, and organizational studies. Previously, theorists believed that social change resulted from biological adaptations. However, anthropologists now commonly accept that social changes arise from a combination of social, environmental, and biological influences, as viewed from a nature vs nurture framework.\nJoseph Henrich credits cultural evolution with vast and sweeping influence:\nThere have been a number of different approaches to the study of cultural evolution, including dual inheritance theory, sociocultural evolution, memetics, and other variants on cultural selection theory. The approaches differ not just in the history of their development and discipline of origin but in how they conceptualize the process of cultural evolution and the assumptions, theories, and methods that they apply to its study. There has been a convergence of the cluster of related theories towards seeing cultural evolution as a unified discipline in its own right. The evolutionary origins of human cultural evolution remain debated, including when cumulative forms of culture first emerged in the hominin lineage and how early archaeological evidence should be interpreted. The evolution of the human capacity for cultural evolution is therefore a distinct research question that can be investigated through archaeology together with comparative approaches to humans and other primates.",
+      "url": "https://en.wikipedia.org/wiki/Cultural_evolution",
       "fetched": "2026-12-16"
     },
     "Cultural evolution": {
@@ -1822,6 +1966,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Digital Trace Analysis": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Digital footprint": {
       "status": "ok",
       "title": "Digital footprint",
@@ -1900,6 +2048,16 @@
       "url": "https://en.wikipedia.org/wiki/Distributed_computing",
       "fetched": "2026-12-16"
     },
+    "Distribution of wealth": {
+      "status": "ok",
+      "title": "Distribution of wealth",
+      "pageId": 1103799,
+      "revisionId": 1390309874,
+      "description": "Spread of wealth in a society",
+      "extract": "The distribution of wealth is a comparison of the wealth of various members or groups in a society. It shows one aspect of economic inequality or economic heterogeneity.\nThe distribution of wealth differs from the income distribution in that it looks at the economic distribution of ownership of the assets in a society, rather than the current income of members of that society. According to the International Association for Research in Income and Wealth, \"the world distribution of wealth is much more unequal than that of income.\"\nFor rankings regarding wealth, see List of sovereign states by wealth inequality or list of countries by wealth per adult.",
+      "url": "https://en.wikipedia.org/wiki/Distribution_of_wealth",
+      "fetched": "2026-12-16"
+    },
     "Donald O. Hebb": {
       "status": "ok",
       "title": "Donald O. Hebb",
@@ -1928,6 +2086,16 @@
       "description": "Social psychologist (1915–2008)",
       "extract": "Dorwin Philip Cartwright (March 3, 1915 – July 18, 2008) was an American social psychologist, and considered one of the founders of the field of group dynamics. Cartwright's research and writing topics included the mathematical foundations of group dynamics, the sources of social power, the nature of group structure and the causes of risk taking in groups. He was a professor of psychology at the University of Michigan for 31 years.",
       "url": "https://en.wikipedia.org/wiki/Dorwin_Cartwright",
+      "fetched": "2026-12-16"
+    },
+    "Douglas Gale": {
+      "status": "ok",
+      "title": "Douglas Gale",
+      "pageId": 54415771,
+      "revisionId": 1361563248,
+      "description": "American economist (born 1950)",
+      "extract": "Douglas Gale FBA is an economics professor at New York University. At NYU, Gale is a Julius Silver professor. He was elected a fellow of the British Academy in 2016. Gale is a specialist in general equilibrium theory, financial economics and banking, experimental economics and decision theory.",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Gale",
       "fetched": "2026-12-16"
     },
     "Douglass North": {
@@ -2014,8 +2182,62 @@
       "url": "https://en.wikipedia.org/wiki/Ecology",
       "fetched": "2026-12-16"
     },
+    "Economic Complexity Index": {
+      "status": "ok",
+      "title": "Economic Complexity Index",
+      "pageId": 35701292,
+      "revisionId": 1387688651,
+      "description": "Holistic measure of the productive capabilities of large economic systems",
+      "extract": "The Economic Complexity Index (ECI) is a holistic measure of the productive capabilities of large economic systems, usually cities, regions, or countries. In particular, the ECI looks to explain the knowledge accumulated in a population and which is expressed in the economic activities present in a city, country, or region.\nTo achieve this goal, the ECI defines the knowledge available in a location, as the average knowledge of the activities present in it, and the knowledge of an activity as the average knowledge of the places where that economic activity is conducted. The product equivalent of the economic complexity index is the product complexity index or PCI. Higher economic complexity as compared to country's income level drives economic development.",
+      "url": "https://en.wikipedia.org/wiki/Economic_Complexity_Index",
+      "fetched": "2026-12-16"
+    },
+    "Economic Development": {
+      "status": "redirect",
+      "title": "Economic development",
+      "pageId": 148131,
+      "revisionId": 1389953227,
+      "description": "Process and policies to improve economic well-being",
+      "extract": "In economics, economic development (or economic and social development) is the process by which the economic well-being and quality of life of a nation, region, local community, or an individual are improved according to targeted goals and objectives.\nThe term has been used frequently in the 20th and 21st centuries, but the concept has existed in the West for far longer. \"Modernization\", and especially \"Industrialization\" are other terms often used while discussing economic development. Historically, economic development policies focused on industrialization and infrastructure; Since the 1960s, it has increasingly focused on poverty reduction.\nWhereas economic development is a policy intervention aiming to improve the well-being of people, economic growth is a phenomenon of market productivity and increases in GDP; economist Amartya Sen describes economic growth as but \"one aspect of the process of economic development\".",
+      "url": "https://en.wikipedia.org/wiki/Economic_development",
+      "fetched": "2026-12-16"
+    },
     "Economic Simulations": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Economic development": {
+      "status": "ok",
+      "title": "Economic development",
+      "pageId": 148131,
+      "revisionId": 1389953227,
+      "description": "Process and policies to improve economic well-being",
+      "extract": "In economics, economic development (or economic and social development) is the process by which the economic well-being and quality of life of a nation, region, local community, or an individual are improved according to targeted goals and objectives.\nThe term has been used frequently in the 20th and 21st centuries, but the concept has existed in the West for far longer. \"Modernization\", and especially \"Industrialization\" are other terms often used while discussing economic development. Historically, economic development policies focused on industrialization and infrastructure; Since the 1960s, it has increasingly focused on poverty reduction.\nWhereas economic development is a policy intervention aiming to improve the well-being of people, economic growth is a phenomenon of market productivity and increases in GDP; economist Amartya Sen describes economic growth as but \"one aspect of the process of economic development\".",
+      "url": "https://en.wikipedia.org/wiki/Economic_development",
+      "fetched": "2026-12-16"
+    },
+    "Economic network": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Economic system": {
+      "status": "ok",
+      "title": "Economic system",
+      "pageId": 692262,
+      "revisionId": 1384780514,
+      "description": "System of ownership, production and exchange",
+      "extract": "An economic system, or economic order, is a system of production, resource allocation and distribution of goods and services within an economy. It includes the combination of the various institutions, agencies, entities, decision-making processes, and patterns of consumption that comprise the economic structure of a given community.\nAn economic system is a type of social system. The mode of production is a related concept. All economic systems must confront and solve the four fundamental economic problems:\nThe study of economic systems includes how these various agencies and institutions are linked to one another, how information flows between them, and the social relations within the system (including property rights and the structure of management). The analysis of economic systems traditionally focused on the dichotomies and comparisons between market economies and planned economies and on the distinctions between capitalism and socialism. Subsequently, the categorization of economic systems expanded to include other topics and models that do not conform to the traditional dichotomy.\nToday the dominant form of economic organization at the world level is based on market-oriented mixed economies. An economic system can be considered a part of the social system and hierarchically equal to the law system, political system, cultural and so on. There is often a strong correlation between certain ideologies, political systems and certain economic systems (for example, consider the meanings of the term \"communism\"). Many economic systems overlap each other in various areas (for example, the term \"mixed economy\" can be argued to include elements from various systems). There are also various mutually exclusive hierarchical categorizations.\nEmerging conceptual models posit future economic systems driven by synthetic cognition, where artificial agents generate value autonomously rather than relying on traditional human labour.",
+      "url": "https://en.wikipedia.org/wiki/Economic_system",
+      "fetched": "2026-12-16"
+    },
+    "Econophysics": {
+      "status": "ok",
+      "title": "Econophysics",
+      "pageId": 664332,
+      "revisionId": 1388510372,
+      "description": "Application of physics to the study of economics",
+      "extract": "Econophysics is a transdisciplinary research field in heterodox economics. It applies theories and methods originally developed by physicists to problems in economics, usually those including uncertainty or stochastic processes and nonlinear dynamics. Some of its application to the study of financial markets has also been termed statistical finance referring to its roots in statistical physics. Econophysics is closely related to social physics.\nThe most well known econophysics model is the yard-sale model.",
+      "url": "https://en.wikipedia.org/wiki/Econophysics",
       "fetched": "2026-12-16"
     },
     "Ecosystem": {
@@ -2222,6 +2444,10 @@
       "url": "https://en.wikipedia.org/wiki/Ergodic_theory",
       "fetched": "2026-12-16"
     },
+    "Eric Beinhocker": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Eric Bonabeau": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -2370,6 +2596,16 @@
       "url": "https://en.wikipedia.org/wiki/Evolutionary_dynamics",
       "fetched": "2026-12-16"
     },
+    "Evolutionary economics": {
+      "status": "ok",
+      "title": "Evolutionary economics",
+      "pageId": 162791,
+      "revisionId": 1379748293,
+      "description": "Subject inspired by evolutionary biology",
+      "extract": "Evolutionary economics is a school of economic thought that is inspired by evolutionary biology. Although not defined by a strict set of principles and uniting various approaches, it treats economic development as a process rather than an equilibrium and emphasizes change (qualitative, organisational, and structural), innovation, complex interdependencies, self-evolving systems, and limited rationality as the drivers of economic evolution. The support for the evolutionary approach to economics in recent decades seems to have initially emerged as a criticism of the mainstream neoclassical economics, but by the beginning of the 21st century it had become part of the economic mainstream itself.\nEvolutionary economics does not take the characteristics of either the objects of choice or of the decision-maker as fixed. Rather, it focuses on the non-equilibrium processes that transform the economy from within and their implications, considering interdependencies and feedback. The processes in turn emerge from the actions of diverse agents with bounded rationality who may learn from experience and interactions and whose differences contribute to the change.",
+      "url": "https://en.wikipedia.org/wiki/Evolutionary_economics",
+      "fetched": "2026-12-16"
+    },
     "Evolutionary linguistics": {
       "status": "ok",
       "title": "Evolutionary linguistics",
@@ -2432,6 +2668,44 @@
       "description": "Intellectual isolation through internet algorithms",
       "extract": "A filter bubble is a state of intellectual isolation that arises when personalized searches, recommendation systems, and algorithmic curation selectively presents information to each user; the search results are based on information about the user, such as their location, past click-behavior, and search history. As a result, users are increasingly exposed to information that reinforces their existing beliefs, while also separating themselves from content that challenges them. This has effectively enclosed individuals in a cultural or ideological bubble, resulting in a narrow and more customized view of the world. The choices made by these algorithms are only sometimes transparent. Prime examples include Google Personalized Search results and Facebook's personalized news-stream.\nThe term filter bubble was coined by internet activist Eli Pariser circa 2010. Pariser's book The Filter Bubble (2011) predicted that individualized personalization by algorithmic filtering would lead to intellectual isolation and social fragmentation. The bubble effect may have negative implications for civic discourse, according to Pariser, but contrasting views regard the effect as minimal and addressable. According to Pariser, \"users get less exposure to conflicting viewpoints and are isolated intellectually in their informational bubble.\" He related an example in which one user searched Google for \"BP\" and got investment news about BP, while another searcher got information about the Deepwater Horizon oil spill, noting that the two search results pages were \"strikingly different\" despite use of the same key words. The results of the U.S. presidential election in 2016 have been associated with the influence of social media platforms such as Twitter and Facebook, and as a result have called into question the effects of the \"filter bubble\" phenomenon on user exposure to fake news and echo chambers, spurring new interest in the term, with many concerned that the phenomenon may harm democracy and well-being by making the effects of misinformation worse.",
       "url": "https://en.wikipedia.org/wiki/Filter_bubble",
+      "fetched": "2026-12-16"
+    },
+    "Financial Networks": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Financial Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Financial market": {
+      "status": "ok",
+      "title": "Financial market",
+      "pageId": 41916,
+      "revisionId": 1388389202,
+      "description": "Generic term for all markets in which trading takes place with capital",
+      "extract": "A financial market is a marketplace where the pricing and trade of securities, commodities, currency, derivatives, or other financial products takes place. The term may refer to a specific stock or commodity exchange, or to the general process by which relevant economic activity is organized and carried out.\nHistorically, a financial market was a specific and isolated physical venue where trading occurred, such as the New York Stock Exchange. Today, wholly-electronic platforms such as NASDAQ are common, the majority of physical exchanges also operate online, and individual exchanges are interconnected by the broad availability of pricing information. Decentralized markets, such as those used to trade cryptocurrencies, and direct transactions of financial products (including corporate actions), also play an important role in the global financial market.",
+      "url": "https://en.wikipedia.org/wiki/Financial_market",
+      "fetched": "2026-12-16"
+    },
+    "Financial network": {
+      "status": "ok",
+      "title": "Financial network",
+      "pageId": 44470708,
+      "revisionId": 1390489074,
+      "description": "Group of financial entities",
+      "extract": "A financial network is a concept describing any collection of financial entities (such as payment card companies, firms, banks and financial transaction processing) and the links between them, ideally through direct transactions or the ability to mediate a transaction. A common example of a financial network link is security holdings (e.g. stock of publicly traded companies), where a firm's ownership of stock would represent a link between the stock and the firm.\nIn network science terms, financial networks are composed of financial nodes, where nodes represent financial institutions or participants, and of edges, where edges represent formal or informal relationships between nodes (i.e. stock or bond ownership).",
+      "url": "https://en.wikipedia.org/wiki/Financial_network",
+      "fetched": "2026-12-16"
+    },
+    "Financial system": {
+      "status": "ok",
+      "title": "Financial system",
+      "pageId": 1043650,
+      "revisionId": 1390308665,
+      "description": "System that allows the transfer of funds",
+      "extract": "A financial system is a system that allows the exchange of funds between financial market participants such as lenders, investors, and borrowers. Financial systems operate at national and global levels. Financial institutions consist of complex, closely related services, markets, and institutions intended to provide an efficient and regular linkage between investors and borrowers.\nIn other words, financial systems can be known wherever there exists the exchange of a financial medium (money) while there is a reallocation of funds into needy areas (financial markets, business firms, banks) to utilize the potential of ideal money and place it in use to get benefits out of it. This whole mechanism is known as a financial system.\nMoney, credit, and finance are used as media of exchange in financial systems. They serve as a medium of known value for which goods and services can be exchanged as an alternative to bartering. A modern financial system may include banks (public sector or private sector), financial markets, financial instruments, and financial services. Financial systems allow funds to be allocated, invested, or moved between economic sectors, and they enable individuals and companies to share the associated risks.",
+      "url": "https://en.wikipedia.org/wiki/Financial_system",
       "fetched": "2026-12-16"
     },
     "Fisher information": {
@@ -2540,6 +2814,16 @@
       "description": "American psychologist (1928–1971)",
       "extract": "Frank Rosenblatt (July 11, 1928 – July 11, 1971) was an American psychologist notable in the field of artificial intelligence. He is sometimes called the father of deep learning for his pioneering work on artificial neural networks.",
       "url": "https://en.wikipedia.org/wiki/Frank_Rosenblatt",
+      "fetched": "2026-12-16"
+    },
+    "Franklin Allen": {
+      "status": "ok",
+      "title": "Franklin Allen",
+      "pageId": 28858877,
+      "revisionId": 1383520933,
+      "description": "British economist and academic",
+      "extract": "Franklin Allen, FBA (born 6 March 1956) is a British economist and academic. Since 2014, he has been professor of finance and economics, and executive director of the Brevan Howard Centre at Imperial College London. He was the Nippon Life Professor of Finance and Economics at the Wharton School of the University of Pennsylvania. He is most active in the research areas of financial innovations, asset price bubbles, the comparison of financial systems, and financial crises.",
+      "url": "https://en.wikipedia.org/wiki/Franklin_Allen",
       "fetched": "2026-12-16"
     },
     "François Jacob": {
@@ -2726,6 +3010,16 @@
       "url": "https://en.wikipedia.org/wiki/George_Kelly_(psychologist)",
       "fetched": "2026-12-16"
     },
+    "George Soros": {
+      "status": "ok",
+      "title": "George Soros",
+      "pageId": 6951166,
+      "revisionId": 1388591834,
+      "description": "Hungarian and American investor and philanthropist (born 1930)",
+      "extract": "George Soros (born Schwartz György; August 12, 1930) is a Hungarian and American investor and philanthropist. As of September 2026, he had a net worth of US$8.6 billion. Soros has donated more than $32 billion to the Open Society Foundations. In 2020, Forbes called Soros the \"most generous giver\" in terms of percentage of net worth.\nBorn in Budapest to a Jewish family, Soros survived the Nazi occupation of Hungary as a teenager and moved to the United Kingdom in 1947. He studied at the London School of Economics and was awarded a BSc in philosophy in 1951, and then a Master of Science degree, also in philosophy, in 1954. Soros started his career working in British and American merchant banks, before setting up his first hedge fund, Double Eagle, in 1969. Profits from this fund provided the seed money for Soros Fund Management, his second hedge fund, in 1970. Double Eagle was renamed Quantum Fund and was the principal firm Soros advised. At its founding, Quantum Fund had $12 million in assets under management, and as of 2011 it had $25 billion, the majority of Soros's overall net worth.\nSoros is known as \"The Man Who Broke the Bank of England\" as a result of his short sale of US$10 billion worth of pounds sterling, which made him a profit of $1 billion, during the 1992 Black Wednesday UK currency crisis. Based on his early studies of philosophy, Soros formulated the general theory of reflexivity for capital markets, to provide insights into asset bubbles and fundamental/market value of securities, as well as value discrepancies used for shorting and swapping stocks.\nSoros supports progressive and liberal political causes, to which he dispenses donations through the Open Society Foundations. Between 1979 and 2011, he donated more than $11 billion to various philanthropic causes; by 2017, his donations \"on civil initiatives to reduce poverty and increase transparency, and on scholarships and universities around the world\" totaled $12 billion. His influence and activities helped set off the fall of communism in Eastern Europe in the late 1980s and early 1990s, and provided one of Europe's largest higher education endowments to the Central European University in his Hungarian hometown. Soros's extensive funding of political causes has made him a \"bugaboo of European nationalists\". Numerous far-right theorists have promoted claims that characterize Soros as a dangerous \"puppet master\" behind alleged global plots. These portrayals of Soros, a Holocaust survivor, have been denounced as antisemitic conspiracy theories. In 2018, The New York Times reported that \"conspiracy theories about him have gone mainstream, to nearly every corner of the Republican Party\".",
+      "url": "https://en.wikipedia.org/wiki/George_Soros",
+      "fetched": "2026-12-16"
+    },
     "Georges Teissier": {
       "status": "ok",
       "title": "Georges Teissier",
@@ -2764,6 +3058,16 @@
       "description": "Large connected component of a random graph",
       "extract": "In network theory, a giant component is a connected component of a given random graph that contains a significant fraction of the entire graph's vertices.\nMore precisely, in graphs drawn randomly from a probability distribution over arbitrarily large graphs, a giant component is a connected component whose fraction of the overall number of vertices is bounded away from zero. In sufficiently dense graphs distributed according to the Erdős–Rényi model, a giant component exists with high probability.",
       "url": "https://en.wikipedia.org/wiki/Giant_component",
+      "fetched": "2026-12-16"
+    },
+    "Gibrat's law": {
+      "status": "ok",
+      "title": "Gibrat's law",
+      "pageId": 1466015,
+      "revisionId": 1383365795,
+      "description": "Economic principle",
+      "extract": "Gibrat's law, sometimes called Gibrat's rule of proportionate growth or the law of proportionate effect, is a rule defined by Robert Gibrat (1904–1980) in 1931 stating that the proportional rate of growth of a firm is independent of its absolute size. The law of proportionate growth gives rise to a firm size distribution that is log-normal.",
+      "url": "https://en.wikipedia.org/wiki/Gibrat's_law",
       "fetched": "2026-12-16"
     },
     "Gillespie algorithm": {
@@ -2806,6 +3110,10 @@
       "url": "https://en.wikipedia.org/wiki/Governance",
       "fetched": "2026-12-16"
     },
+    "Governance Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Granger causality": {
       "status": "ok",
       "title": "Granger causality",
@@ -2840,6 +3148,16 @@
       "url": "https://en.wikipedia.org/wiki/Graph_theory",
       "fetched": "2026-12-16"
     },
+    "Gravity model of trade": {
+      "status": "ok",
+      "title": "Gravity model of trade",
+      "pageId": 3458326,
+      "revisionId": 1385091823,
+      "description": "Bilateral trade flow model",
+      "extract": "The gravity model of trade in international economics is a model that, in its traditional form, predicts bilateral trade flows based on the economic sizes and distance between two units. Research shows that there is \"overwhelming evidence that trade tends to fall with distance.\"\nThe model was first introduced by Walter Isard in 1954, who elaborated the concept of \"income potential\" within the framework of international economics, building upon John Quincy Stewart's earlier idea of demographic gravitation, which had been introduced in 1941. Similarly, Stewart's work on population potential from 1947 had a significant impact on Chauncy Harris, who, in 1954, proposed the economic concept of market potential.\nThe basic model for trade between two countries (i and j) takes the form of [equation omitted — see the article]\nIn this formula G is a constant, F stands for trade flow, D stands for the distance and M stands for the economic dimensions of the countries that are being measured. The equation can be changed into a linear form for the purpose of econometric analyses by employing logarithms. The model has been used by economists to analyse the determinants of bilateral trade flows such as common borders, common languages, common legal systems, common currencies, common colonial legacies, and it has been used to test the effectiveness of trade agreements and organizations such as the North American Free Trade Agreement (NAFTA) and the World Trade Organization (WTO) (Head and Mayer 2014). The model has also been used in international relations to evaluate the impact of treaties and alliances on trade (Head and Mayer).\nThe model has also been applied to other bilateral flow data (also known as \"dyadic\" data) such as migration, traffic, remittances and foreign direct investment.",
+      "url": "https://en.wikipedia.org/wiki/Gravity_model_of_trade",
+      "fetched": "2026-12-16"
+    },
     "Gregory Bateson": {
       "status": "ok",
       "title": "Gregory Bateson",
@@ -2860,6 +3178,16 @@
       "url": "https://en.wikipedia.org/wiki/Gregory_Chaitin",
       "fetched": "2026-12-16"
     },
+    "Group Dynamics": {
+      "status": "redirect",
+      "title": "Group dynamics",
+      "pageId": 157894,
+      "revisionId": 1388316490,
+      "description": "System of behaviors within or between social groups",
+      "extract": "Group dynamics is a system of behaviors and psychological processes occurring within a social group (intragroup dynamics), or between social groups (intergroup dynamics). The study of group dynamics can be useful in understanding decision-making behavior, tracking the spread of diseases in society, creating effective therapy techniques, and following the emergence and popularity of new ideas and technologies. These applications of the field are studied in psychology, sociology, anthropology, political science, epidemiology, education, social work, leadership studies, business and managerial studies, as well as communication studies.",
+      "url": "https://en.wikipedia.org/wiki/Group_dynamics",
+      "fetched": "2026-12-16"
+    },
     "Group dynamics": {
       "status": "ok",
       "title": "Group dynamics",
@@ -2878,6 +3206,16 @@
       "description": "Proposed mechanism of evolution",
       "extract": "Group selection is a proposed mechanism of evolution in which natural selection acts at the level of the group, instead of at the level of the individual or gene.\nEarly authors such as V. C. Wynne-Edwards and Konrad Lorenz argued that the behaviour of animals could affect their survival and reproduction as groups, speaking for instance of actions for the good of the species. In the 1930s, Ronald Fisher and J. B. S. Haldane proposed the concept of kin selection, a form of biological altruism from the gene-centered view of evolution, arguing that animals should sacrifice for their relatives, and thereby implying that they should not sacrifice for non-relatives. From the mid-1960s, evolutionary biologists such as John Maynard Smith, W. D. Hamilton, George C. Williams, and Richard Dawkins argued that natural selection acts primarily at the level of the gene. They argued on the basis of mathematical models that individuals would not altruistically sacrifice fitness for the sake of a group unless it would ultimately increase the likelihood of an individual passing on their genes. A consensus emerged that group selection did not occur, including in special situations such as the haplodiploid social insects like honeybees, where kin selection explains the behaviour of non-reproductives equally well, since the only way for them to reproduce their genes is via kin.\nIn 1994 David Sloan Wilson and Elliott Sober argued for multi-level selection, including group selection, on the grounds that groups, like individuals, could compete. In 2010 three authors including E. O. Wilson, known for his work on social insects especially ants, again revisited the arguments for group selection. They argued that group selection can occur when competition between two or more groups, some containing altruistic individuals who act cooperatively together, is more important for survival than competition between individuals within each group. A large group of ethologists conceded that while inclusive fitness may be debatable, it was still a useful theory in practice. However, the vast majority of behavioural biologists have not been convinced by renewed attempts to revisit group selection as a plausible mechanism of evolution.",
       "url": "https://en.wikipedia.org/wiki/Group_selection",
+      "fetched": "2026-12-16"
+    },
+    "Guido Caldarelli": {
+      "status": "ok",
+      "title": "Guido Caldarelli",
+      "pageId": 8820540,
+      "revisionId": 1372001501,
+      "description": "Italian scientist (born 1967)",
+      "extract": "Guido Caldarelli (born in 1967) is an Italian physicist (statistical physics) and full professor in Theoretical Physics at Ca' Foscari University of Venice. From 2024 he is Director of the Institute of Complex Systems of the National Research Council of Italy",
+      "url": "https://en.wikipedia.org/wiki/Guido_Caldarelli",
       "fetched": "2026-12-16"
     },
     "Gustav A. Hedlund": {
@@ -3300,6 +3638,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Industrial Evolution": {
+      "status": "redirect",
+      "title": "Doctor Who: The Monthly Adventures",
+      "pageId": 49596385,
+      "revisionId": 1361077510,
+      "description": "Audio dramas based on Doctor Who",
+      "extract": "Doctor Who: The Monthly Adventures, formerly subtitled as the Main Range, is a full-cast audio drama series based on the British science fiction television programme Doctor Who. Produced by Big Finish Productions between 1999 and 2021, each audio drama stars one or more of the original actors who played the Doctor in the programme's classic series.\nDoctor Who revolves around the adventures of an alien called the Doctor, whose people are called the Time Lords. He uses a spaceship called the TARDIS, which can travel in time as well as space. While travelling, the Doctor works to save lives and liberate oppressed peoples by combating foes. The Doctor often travels with companions. The programme has a concept of regeneration, in which, when a Time Lord is fatally injured, their cells regenerate and they are reincarnated into a different body with a different personality, but the same memories.\nThe Classic Series of Doctor Who, which these stories are based on, originally ran from 1963 to 1989 with a TV movie in 1996. In 1999, Big Finish obtained a non-exclusive licence to produce official Doctor Who audio plays.\nBig Finish Productions began producing audio dramas featuring the Fifth Doctor, Sixth Doctor, and Seventh Doctors, under the \"Main Range\" banner, starting with the multi-Doctor story The Sirens of Time in July 1999. They gradually developed a pattern of thirteen releases per year, one every month with two in September or December. From 2001 to 2007, the main range also included releases featuring the Eighth Doctor; future releases with the Eighth Doctor were more sporadic, coincident with the beginning of the Eighth Doctor Adventures. Various companions appeared throughout the adventures in main and guest roles, mostly originating from television, though some originated from various spin-offs such as novels and comics, and some debuted in the Big Finish audios themselves.\nIn May 2020, Big Finish announced that The Monthly Adventures (which had recently changed its subtitle) would conclude with its 275th release, to be replaced with regular releases of each Doctor in their own boxsets throughout the year from January 2022, as part of a revamp. The number of these boxsets for each Doctor was announced in May 2022, with the first, second and fifth getting one boxset, and the other five, including the third and fourth, receiving two. With 275 releases over 22 years, the series holds the Guinness World Record for longest running science fiction audio play series.",
+      "url": "https://en.wikipedia.org/wiki/Doctor_Who:_The_Monthly_Adventures",
+      "fetched": "2026-12-16"
+    },
     "Information Cascades": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -3406,6 +3754,20 @@
       "url": "https://en.wikipedia.org/wiki/Ingo_Rechenberg",
       "fetched": "2026-12-16"
     },
+    "Innovation Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Innovation system": {
+      "status": "ok",
+      "title": "Innovation system",
+      "pageId": 817354,
+      "revisionId": 1314451179,
+      "description": null,
+      "extract": "The concept of the innovation system stresses that the flow of technology and information among people, enterprises, and institutions is key to an innovative process. It contains the interactions between the actors needed in order to turn an idea into a process, product, or service on the market.",
+      "url": "https://en.wikipedia.org/wiki/Innovation_system",
+      "fetched": "2026-12-16"
+    },
     "Institution": {
       "status": "ok",
       "title": "Institution",
@@ -3456,6 +3818,16 @@
       "url": "https://en.wikipedia.org/wiki/Intermittency",
       "fetched": "2026-12-16"
     },
+    "International trade": {
+      "status": "ok",
+      "title": "International trade",
+      "pageId": 14567,
+      "revisionId": 1391612071,
+      "description": "Exchange across international borders",
+      "extract": "International trade is the exchange of capital, goods, and services across international borders or territories because there is a need or demand for goods or services.\nIt involves the movement of commodities, such as natural resources and manufactured goods, and the transfer of services, such as personal and commercial data, banking and financial transactions, and other professional and business-related activities. These activities are important because they link local, regional, and national economies with the global economy. In doing so, they facilitate the international diffusion and exchange of ideas and information, culture, technology, social and political institutions, managerial know-how, business cycles, and capital investment funds.\nTo ease and justify the process of trade between countries of different economic standing in the modern era, some international economic organizations were formed, such as the World Trade Organization. These organizations work towards the facilitation and growth of international trade. Statistical services of intergovernmental and supranational organizations and governmental statistical agencies publish official statistics on international trade.",
+      "url": "https://en.wikipedia.org/wiki/International_trade",
+      "fetched": "2026-12-16"
+    },
     "Internet Topology": {
       "status": "redirect",
       "title": "Topology of the World Wide Web",
@@ -3498,6 +3870,16 @@
       "description": null,
       "extract": "In social studies and social policy, intervention theory is the analysis of the decision making problems of intervening effectively in a situation in order to secure desired outcomes. Intervention theory addresses the question of when it is desirable not to intervene and when it is appropriate to do so. It also examines the effectiveness of different types of intervention. The term is used across a range of social and medical practices, including health care, child protection and law enforcement. It is also used in business studies.\nWithin the theory of nursing, intervention theory is included within a larger scope of practice theories. Burns and Grove point out that it directs the implementation of a specific nursing intervention and provides theoretical explanations of how and why the intervention is effective in addressing a particular patient care problem. These theories are tested through programs of research to validate the effectiveness of the intervention in addressing the problem.\nIn Intervention Theory and Method Chris Argyris argues that in organization development, effective intervention depends on appropriate and useful knowledge that offers a range of clearly defined choices and that the target should be for as many people as possible to be committed to the option chosen and to feel responsibility for it. Overall, interventions should generate a situation in which actors believe that they are working to internal rather than external influences on decisions.",
       "url": "https://en.wikipedia.org/wiki/Intervention_theory",
+      "fetched": "2026-12-16"
+    },
+    "Invisible hand": {
+      "status": "ok",
+      "title": "Invisible hand",
+      "pageId": 308909,
+      "revisionId": 1383425657,
+      "description": "Concept in modern economics",
+      "extract": "The invisible hand is a metaphor inspired by the Scottish economist and moral philosopher Adam Smith that describes the incentives which free markets sometimes create for self-interested people to accidentally act in the public interest, even when this is not something they intend. Smith originally mentioned the term in two specific, but different, economic examples. It is used once in his Theory of Moral Sentiments when discussing a hypothetical example of wealth being concentrated in the hands of one person, who wastes his wealth, but thereby employs others. More famously, it is also used once in his Wealth of Nations, when arguing that governments do not normally need to force international traders to invest in their own home country. In both cases, Adam Smith speaks of an invisible hand, never of the invisible hand.\nGoing far beyond the original intent of Smith's metaphor, twentieth-century economists, especially Paul Samuelson, popularized the use of the term to refer to a more general and abstract conclusion that truly free markets are self-regulating systems that always tend to create economically optimal outcomes, which in turn cannot be improved upon by government intervention. The idea of trade and market exchange perfectly channelling self-interest toward socially desirable ends is a central justification for newer versions of the laissez-faire economic philosophy which lie behind neoclassical economics.\nAdam Smith was a proponent of less government intervention in his own time, and of the possible benefits of a future with more free trade both domestically and internationally. However, in a context of discussing science more generally, Smith himself once described \"invisible hand\" explanations as a style suitable for unscientific discussion, and he never used it to refer to any general principle of economics. His argumentation against government interventions into markets were based on specific cases, and were not absolute. Smith's invisible hand argumentation may have also been influenced by Richard Cantillon and his model of the isolated estate.\nBecause the modern use of this term has become a shorthand way of referring to a key neoclassical assumption, disagreements between economic ideologies are now sometimes viewed as disagreement about how well the \"invisible hand\" is working. For example, it is argued that tendencies that were nascent during Smith's lifetime, such as large-scale industry, finance, and advertising, have reduced the effectiveness of the supposed invisible hand.\nAlternatively, it can be misused or misinterpreted as a conspiracy to use a hidden mechanism to control markets or society, or as an existing conspiracy that a powerful \"invisible hand\" exists.",
+      "url": "https://en.wikipedia.org/wiki/Invisible_hand",
       "fetched": "2026-12-16"
     },
     "Isaac Newton": {
@@ -3694,6 +4076,16 @@
       "url": "https://en.wikipedia.org/wiki/Jan_Smuts",
       "fetched": "2026-12-16"
     },
+    "Jan Tinbergen": {
+      "status": "ok",
+      "title": "Jan Tinbergen",
+      "pageId": 188098,
+      "revisionId": 1381842423,
+      "description": "Dutch economist and Nobel Laureate (1903–1994)",
+      "extract": "Jan Tinbergen (/ˈtɪnbɜːrɡən/ TIN-bur-gən, Dutch: [jɑn ˈtɪmbɛrɣə(n)]; 12 April 1903 – 9 June 1994) was a Dutch economist who was awarded the first Nobel Memorial Prize in Economic Sciences in 1969, which he shared with Ragnar Frisch for having developed and applied dynamic models for the analysis of economic processes. He is widely considered to be one of the most influential economists of the 20th century and one of the founding fathers of econometrics.\nHis important contributions to econometrics include the development of the first macroeconometric models, the solution of the identification problem, and the understanding of dynamic models. Tinbergen was a founding trustee of Economists for Peace and Security. In 1945, he founded the Bureau for Economic Policy Analysis (CPB) and was the agency's first director.",
+      "url": "https://en.wikipedia.org/wiki/Jan_Tinbergen",
+      "fetched": "2026-12-16"
+    },
     "Jay Wright Forrester": {
       "status": "ok",
       "title": "Jay Wright Forrester",
@@ -3706,6 +4098,16 @@
     },
     "Jean-Jacques Slotine": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Jean-Philippe Bouchaud": {
+      "status": "ok",
+      "title": "Jean-Philippe Bouchaud",
+      "pageId": 25466428,
+      "revisionId": 1388387614,
+      "description": "French physicist (born 1962)",
+      "extract": "Jean-Philippe Bouchaud (born 1962) is a French physicist. He is co-founder and chairman of Capital Fund Management (CFM), adjunct professor at École Normale Supérieure and co-director of the CFM-Polytechnique Chair of Econophysics and Complex Systems at Ecole Polytechnique. He is a member of the French Academy of Sciences, and held the Bettencourt Innovation Chair at Collège de France in 2020. In 2026, he was elected to the American Philosophical Society.",
+      "url": "https://en.wikipedia.org/wiki/Jean-Philippe_Bouchaud",
       "fetched": "2026-12-16"
     },
     "Jessica Flack": {
@@ -3726,6 +4128,16 @@
       "description": "Australian and British anthropologist",
       "extract": "John Arundel Barnes FBA (9 September 1918 – 13 September 2010) was an Australian and British social anthropologist. Until his death in 2010, Barnes held the post of Emeritus Professor of Sociology, Fellow of Churchill College. From 1969 to 1982, he held the post of Professor of Sociology at the University of Cambridge. Previous positions include faculty posts in social anthropology at the University of Sydney and the Australian National University in Canberra, He also was associated with Academy of the Social Sciences in Australia, University College London, St John's College, Cambridge, Balliol College, Oxford and the Rhodes-Livingstone Institute. Barnes was a student of Max Gluckman in the Manchester School.",
       "url": "https://en.wikipedia.org/wiki/John_Arundel_Barnes",
+      "fetched": "2026-12-16"
+    },
+    "John Geanakoplos": {
+      "status": "ok",
+      "title": "John Geanakoplos",
+      "pageId": 31345918,
+      "revisionId": 1390514870,
+      "description": "American economist",
+      "extract": "John Geanakoplos (born March 18, 1955) is an American economist, and the James Tobin Professor of Economics at Yale University.",
+      "url": "https://en.wikipedia.org/wiki/John_Geanakoplos",
       "fetched": "2026-12-16"
     },
     "John Henry Holland": {
@@ -3800,6 +4212,16 @@
     },
     "Joseph Lizier": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Joseph Schumpeter": {
+      "status": "ok",
+      "title": "Joseph Schumpeter",
+      "pageId": 15827,
+      "revisionId": 1391068512,
+      "description": "Austrian-American economist (1883–1950)",
+      "extract": "Joseph Alois Schumpeter (German: [ˈʃʊmpeːtɐ]; February 8, 1883 – January 8, 1950) was an Austrian political economist. He served briefly as Finance Minister of Austria in 1919. In 1932, he emigrated to the United States to become a professor at Harvard University, where he remained until the end of his career, and in 1939 obtained American citizenship.\nSchumpeter was one of the most influential economists of the early 20th century, and popularized creative destruction, a term coined by Werner Sombart. His magnum opus is considered to be Capitalism, Socialism and Democracy.",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Schumpeter",
       "fetched": "2026-12-16"
     },
     "Joshua Lederberg": {
@@ -3970,6 +4392,16 @@
       "url": "https://en.wikipedia.org/wiki/Kolmogorov%E2%80%93Arnold%E2%80%93Moser_theorem",
       "fetched": "2026-12-16"
     },
+    "Kondratiev wave": {
+      "status": "ok",
+      "title": "Kondratiev wave",
+      "pageId": 17282,
+      "revisionId": 1390697960,
+      "description": "Hypothesized cycle-like phenomena in the modern world economy",
+      "extract": "In economics, Kondratiev waves (also called supercycles, great surges, long waves, K-waves or the long economic cycle) are hypothesized cycle-like phenomena in the modern world economy. The phenomenon is closely connected with the technology life cycle.\nIt is stated that the period of a wave ranges from forty to sixty years, the cycles consist of alternating intervals of high sectoral growth and intervals of relatively slow growth.\nLong wave theory is not accepted by most academic economists. Among economists who accept it, there is a lack of agreement about both the cause of the waves and the start and end years of particular waves. Among critics of the theory, the consensus is that it involves recognizing patterns that may not exist (apophenia).",
+      "url": "https://en.wikipedia.org/wiki/Kondratiev_wave",
+      "fetched": "2026-12-16"
+    },
     "Konstantin Mereschkowski": {
       "status": "ok",
       "title": "Konstantin Mereschkowski",
@@ -4042,6 +4474,10 @@
       "description": "Two-dimensional Turing machine with emergent behavior",
       "extract": "Langton's ant is a two-dimensional Turing machine with a very simple set of rules but complex emergent behavior. It was invented by Chris Langton in 1986 and runs on a square lattice of black and white cells. The idea has been generalized in several different ways, such as turmites which add more colors and more states.",
       "url": "https://en.wikipedia.org/wiki/Langton's_ant",
+      "fetched": "2026-12-16"
+    },
+    "Language Evolution": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Large-Scale Simulation": {
@@ -4208,6 +4644,16 @@
       "description": "Soviet theoretical physicist (1908–1968)",
       "extract": "Lev Davidovich Landau (Russian: Лев Дави́дович Ланда́у; 22 January 1908 – 1 April 1968) was a Soviet physicist who made fundamental contributions to many areas of theoretical physics. He was considered as one of the last scientists who were universally well-versed and made seminal contributions to all branches of physics. He is credited with laying the foundations of twentieth century condensed matter physics, and is also considered arguably the greatest Soviet theoretical physicist.\nHis accomplishments include the independent co-discovery of the density matrix method in quantum mechanics (alongside John von Neumann), the quantum mechanical theory of diamagnetism, the theory of superfluidity, the theory of second-order phase transitions, invention of order parameter technique, the Ginzburg–Landau theory of superconductivity, the theory of Fermi liquids, the explanation of Landau damping in plasma physics, the Landau pole in quantum electrodynamics, the two-component theory of neutrinos, and Landau's equations for S-matrix singularities. He received the 1962 Nobel Prize in Physics for his development of a mathematical theory of superfluidity that accounts for the properties of liquid helium II at a temperature below 2.17 K (−270.98 °C).",
       "url": "https://en.wikipedia.org/wiki/Lev_Landau",
+      "fetched": "2026-12-16"
+    },
+    "Leverage cycle": {
+      "status": "ok",
+      "title": "Leverage cycle",
+      "pageId": 30900385,
+      "revisionId": 1373637209,
+      "description": "Expansion and contraction of leverage during the business cycle",
+      "extract": "Leverage is defined as the ratio of the asset value to the cash needed to purchase it. The leverage cycle can be defined as the procyclical expansion and contraction of leverage over the course of the business cycle. The existence of procyclical leverage amplifies the effect on asset prices over the business cycle.",
+      "url": "https://en.wikipedia.org/wiki/Leverage_cycle",
       "fetched": "2026-12-16"
     },
     "Lewis Wolpert": {
@@ -4488,6 +4934,20 @@
       "url": "https://en.wikipedia.org/wiki/Mark_Newman",
       "fetched": "2026-12-16"
     },
+    "Market (economics)": {
+      "status": "ok",
+      "title": "Market (economics)",
+      "pageId": 3736784,
+      "revisionId": 1390057514,
+      "description": "System in which parties engage in transactions according to supply and demand",
+      "extract": "In economics, a market is any structure that allows buyers and sellers to exchange goods, services and information. The exchange of goods or services, either with money or without it, is a transaction. In free market economies, they are the process by which prices and allocations of goods and services are established. Markets facilitate trade and enable the distribution and allocation of resources in a society by allowing tradeable items to be evaluated and priced. A market emerges more or less spontaneously or may be constructed deliberately through human interaction in order to enable the exchange of rights (cf. ownership) of services and goods. Markets generally supplant gift economies and are often held in place through rules and customs, such as a booth fee, competitive pricing, and source of goods for sale (local produce or stock registration).\nMarkets can differ by products (goods, services) or factors (labour and capital) sold, product differentiation, place in which exchanges are carried, buyers targeted, duration, selling process, government regulation, taxes, subsidies, minimum wages, price ceilings, legality of exchange, liquidity, intensity of speculation, size, concentration, exchange asymmetry, relative prices, volatility and geographic extension. The geographic boundaries of a market may vary considerably, for example the food market in a single building, the real estate market in a local city, the consumer market in an entire country, or the economy of an international trade bloc where the same rules apply throughout. Markets can also be worldwide, see for example the global diamond trade. National economies can also be classified as developed markets or developing markets.\nMarket participants or economic agents consist of all the buyers and sellers of a good who influence its price, which is a major topic of study of economics and has given rise to several theories and models concerning the basic market forces of supply and demand. Microeconomics traditionally focuses on the study of market structure and the efficiency of market equilibrium; when the latter (if it exists) is not efficient, then economists say that a market failure has occurred. However, it is not always clear how the allocation of resources can be improved since there is always the possibility of government failure.",
+      "url": "https://en.wikipedia.org/wiki/Market_(economics)",
+      "fetched": "2026-12-16"
+    },
+    "Market dynamics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Marshall Rosenbluth": {
       "status": "ok",
       "title": "Marshall Rosenbluth",
@@ -4546,6 +5006,16 @@
       "url": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases",
       "fetched": "2026-12-16"
     },
+    "Matthew O. Jackson": {
+      "status": "ok",
+      "title": "Matthew O. Jackson",
+      "pageId": 38567368,
+      "revisionId": 1371972571,
+      "description": "Economist, Stanford University",
+      "extract": "Matthew Owen Jackson is the William D. Eberle Professor of Economics at Stanford University, an external faculty member of the Santa Fe Institute, and a fellow of CIFAR.\nJackson's research concerns game theory, microeconomic theory, and the study of social and economic networks. Jackson was one of the founders of the study of networks in economics. His work has analyzed the formation of networks and the sources and effects of homophily in social relationships. He has also made important contributions to the study of how networks mediate access to jobs and information as well as the contagion of financial distress.\nHe received his Ph.D. from Stanford University in 1988, and has taught at Northwestern University and the California Institute of Technology.\nHe has served as co-editor of Games and Economic Behavior, the Review of Economic Design, and Econometrica. Jackson co-teaches a popular game theory course on Coursera.org, along with Kevin Leyton-Brown and Yoav Shoham.\nJackson has been honored with the Social Choice and Welfare Prize, the B.E.Press Arrow Prize for Senior Economists, and a Guggenheim Fellowship. He has been elected to the National Academy of Sciences, the American Academy of Arts and Sciences, and is a Fellow of the Econometric Society. For 2021 he was awarded the BBVA Foundation Frontiers of Knowledge Award in Economics, Finance and Management.",
+      "url": "https://en.wikipedia.org/wiki/Matthew_O._Jackson",
+      "fetched": "2026-12-16"
+    },
     "Maurice Howard Halstead": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -4568,6 +5038,10 @@
       "description": "Thought experiment of 1867",
       "extract": "Maxwell's demon is a thought experiment that appears to disprove the second law of thermodynamics. It was proposed by the physicist James Clerk Maxwell in 1867. In his first letter, Maxwell referred to the entity as a \"finite being\" or a \"being who can play a game of skill with the molecules\". Lord Kelvin would later call it a \"demon\".\nIn the thought experiment, a demon controls a door between two chambers containing gas. As individual gas molecules (or atoms) approach the door, the demon quickly opens and closes the door to allow only fast-moving molecules to pass through in one direction, and only slow-moving molecules to pass through in the other. Because the kinetic temperature of a gas depends on the velocities of its constituent molecules, the demon's actions cause one chamber to warm up and the other to cool down. This would decrease the total entropy of the system, seemingly without applying any work, thereby violating the second law of thermodynamics.\nThe concept of Maxwell's demon has provoked substantial debate in the philosophy of science and theoretical physics, which continues to the present day. It stimulated work on the relationship between thermodynamics and information theory. Most scientists argue that, on theoretical grounds, no device can violate the second law in this way. Other researchers have implemented forms of Maxwell's demon in experiments, though they all differ from the thought experiment to some extent and none have been shown to violate the second law.",
       "url": "https://en.wikipedia.org/wiki/Maxwell's_demon",
+      "fetched": "2026-12-16"
+    },
+    "Meme Dynamics": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Memetics": {
@@ -4622,6 +5096,10 @@
       "description": "American biologist",
       "extract": "Michael B. Elowitz is a biologist and professor of Biology, Bioengineering, and Applied Physics at the California Institute of Technology, and investigator at the Howard Hughes Medical Institute. In 2007 he was the recipient of a MacArthur Fellowship for the design of a synthetic gene regulatory network, the Repressilator, which helped initiate the field of synthetic biology. He was the first to show how inherently random effects, or 'noise', in gene expression could be detected and quantified in living cells, leading to a growing recognition of the many roles that noise plays in living cells. His work in Synthetic Biology and Noise represent two foundations of the field of Systems Biology. Since then, his laboratory has contributed to the development of synthetic biological circuits that perform a range of functions inside cells, and revealed biological circuit design principles underlying epigenetic memory, cell fate control, cell-cell communication, and multicellular behaviors.",
       "url": "https://en.wikipedia.org/wiki/Michael_Elowitz",
+      "fetched": "2026-12-16"
+    },
+    "Michael L. Katz": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Michael Macy": {
@@ -4968,6 +5446,16 @@
       "url": "https://en.wikipedia.org/wiki/Network_dynamics",
       "fetched": "2026-12-16"
     },
+    "Network effect": {
+      "status": "ok",
+      "title": "Network effect",
+      "pageId": 22053,
+      "revisionId": 1391413399,
+      "description": "Increasing value with increasing participation",
+      "extract": "In economics, a network effect (also called network externality or demand-side economies of scale) is the phenomenon by which the value or utility a user derives from a good or service depends on the number of users of compatible products. Network effects are typically positive feedback systems, resulting in users deriving more and more value from a product as more users join the same network. The adoption of a product by an additional user can be broken into two effects: an increase in the value to all other users (total effect) and also the enhancement of other non-users' motivation for using the product (marginal effect).\nNetwork effects can be direct or indirect. Direct network effects arise when a given user's utility increases with the number of other users of the same product or technology, meaning that adoption of a product by different users is complementary. This effect is separate from effects related to price, such as a benefit to existing users resulting from price decreases as more users join. Direct network effects can be seen with social networking services, including Twitter, Facebook, Airbnb, Uber, and LinkedIn; telecommunications devices like the telephone; instant messaging services such as MSN, AIM or QQ; or even Wikipedia itself. Indirect (or cross-group) network effects arise when there are \"at least two different customer groups that are interdependent, and the utility of at least one group grows as the other group(s) grow\". For example, hardware may become more valuable to consumers with the growth of compatible software.\nNetwork effects are commonly mistaken for economies of scale, which describe decreasing average production costs in relation to the total volume of units produced. Economies of scale are a common phenomenon in traditional industries such as manufacturing, whereas network effects are most prevalent in new economy industries, particularly information and communication technologies. Network effects are the demand side counterpart of economies of scale, as they function by increasing a customer's willingness to pay due rather than decreasing the supplier's average cost.\nUpon reaching critical mass, a bandwagon effect can result. As the network continues to become more valuable with each new adopter, more people are incentivised to adopt, resulting in a positive feedback loop. Multiple equilibria and a market monopoly are two key potential outcomes in markets that exhibit network effects. Consumer expectations are key in determining which outcomes will result.",
+      "url": "https://en.wikipedia.org/wiki/Network_effect",
+      "fetched": "2026-12-16"
+    },
     "Network science": {
       "status": "ok",
       "title": "Network science",
@@ -5052,6 +5540,16 @@
       "url": "https://en.wikipedia.org/wiki/Nicholas_Christakis",
       "fetched": "2026-12-16"
     },
+    "Nicholas Kaldor": {
+      "status": "ok",
+      "title": "Nicholas Kaldor",
+      "pageId": 196762,
+      "revisionId": 1379941791,
+      "description": "Hungarian-British economist",
+      "extract": "Nicholas Kaldor, Baron Kaldor (12 May 1908 – 30 September 1986), born Káldor Miklós, was a Hungarian-born British economist. He developed the \"compensation\" criteria called Kaldor–Hicks efficiency for welfare comparisons (1939), derived the cobweb model, and argued for certain regularities observable in economic growth, which are called Kaldor's growth laws. Kaldor worked alongside Gunnar Myrdal to develop the key concept Circular Cumulative Causation, a multicausal approach where the core variables and their linkages are delineated.",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Kaldor",
+      "fetched": "2026-12-16"
+    },
     "Nicholas Metropolis": {
       "status": "ok",
       "title": "Nicholas Metropolis",
@@ -5080,6 +5578,16 @@
       "description": "British sociologist (born 1950)",
       "extract": "Geoffrey Nigel Gilbert (born 21 March 1950) is a British sociologist and a pioneer in the use of agent-based models in the social sciences. He is the founder and director of the Centre for Research in Social Simulation (University of Surrey), author of several books on computational social science, social simulation and social research and past editor of the Journal of Artificial Societies and Social Simulation (JASSS), the leading journal in the field.",
       "url": "https://en.wikipedia.org/wiki/Nigel_Gilbert",
+      "fetched": "2026-12-16"
+    },
+    "Nikolai Kondratiev": {
+      "status": "ok",
+      "title": "Nikolai Kondratiev",
+      "pageId": 678430,
+      "revisionId": 1386472015,
+      "description": "Russian Soviet economist (1892–1938)",
+      "extract": "Nikolai Dmitriyevich Kondratiev (/kɒnˈdrɑːtiɛv/; also Kondratieff; Russian: Николай Дмитриевич Кондратьев; 4 March 1892 – 17 September 1938) was a Russian Soviet economist and proponent of the New Economic Policy (NEP) best known for the business cycle theory known as Kondratiev waves. Despite being a Soviet citizen, he was not a Marxian economist.\nKondratiev became an early leading figure of Soviet economics and promoted the NEP's system of small private free market enterprises in the Soviet Union. Kondratiev's theory that Western capitalist economies have long term (50-to-60-year) cycles of boom followed by depression gained recognition inside and outside the Soviet Union.\nKondratiev was condemned and imprisoned in 1930, but continued to work until his execution during the Great Purge in 1938. Some of his work was published, for the first time, posthumously.",
+      "url": "https://en.wikipedia.org/wiki/Nikolai_Kondratiev",
       "fetched": "2026-12-16"
     },
     "Niles Eldredge": {
@@ -5142,6 +5650,10 @@
       "url": "https://en.wikipedia.org/wiki/Norbert_Wiener",
       "fetched": "2026-12-16"
     },
+    "Norm Formation": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Observability": {
       "status": "ok",
       "title": "Observability",
@@ -5173,6 +5685,14 @@
       "fetched": "2026-12-16"
     },
     "Open-ended evolution": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Organizational Complexity": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Organizational Networks": {
       "status": "missing",
       "fetched": "2026-12-16"
     },
@@ -5226,6 +5746,16 @@
       "description": "Algorithm used by Google Search to rank web pages",
       "extract": "PageRank (PR) is an algorithm used by Google Search to rank web pages in their search engine results. It is named after both the term \"web page\" and co-founder Larry Page. PageRank is a way of measuring the importance of website pages. According to Google:\nCurrently, PageRank is not the only algorithm used by Google to order search results, but it is the first algorithm that was used by the company, and it is the best known. As of September 24, 2019, all patents associated with PageRank have expired.",
       "url": "https://en.wikipedia.org/wiki/PageRank",
+      "fetched": "2026-12-16"
+    },
+    "Pareto distribution": {
+      "status": "ok",
+      "title": "Pareto distribution",
+      "pageId": 53057,
+      "revisionId": 1388521318,
+      "description": "Probability distribution",
+      "extract": "The Pareto distribution, named after the Italian polymath Vilfredo Pareto, is a probability distribution in the form of a power law that is used to describe social, quality control, scientific, geophysical, actuarial, and many other types of observable phenomena; the principle originally applied to describing the distribution of wealth in a society, fitting the trend that a large portion of wealth is held by a small fraction of the population.\nEmpirical observation has shown that the Pareto distribution fits a wide range of cases, including natural phenomena and human activities.\nThe Pareto principle or \"80:20 rule\" stating that 80% of outcomes are due to 20% of causes was named in honour of Pareto. Pareto distributions with a shape value (α) of log 4 5 ≈ 1.16 exhibit the Pareto principle.",
+      "url": "https://en.wikipedia.org/wiki/Pareto_distribution",
       "fetched": "2026-12-16"
     },
     "Particle swarm optimization": {
@@ -5536,6 +6066,16 @@
       "url": "https://en.wikipedia.org/wiki/Probabilistic_automaton",
       "fetched": "2026-12-16"
     },
+    "Product space": {
+      "status": "redirect",
+      "title": "Product topology",
+      "pageId": 24910,
+      "revisionId": 1375878350,
+      "description": "Topology on Cartesian products of topological spaces",
+      "extract": "In topology and related areas of mathematics, a product space is the Cartesian product of a family of topological spaces equipped with a natural topology called the product topology. This topology differs from another, perhaps more natural-seeming, topology called the box topology, which can also be given to a product space and which agrees with the product topology when the product is over only finitely many spaces. However, the product topology is \"correct\" in that it makes the product space a categorical product of its factors, whereas the box topology is too fine; in that sense the product topology is the natural topology on the Cartesian product.",
+      "url": "https://en.wikipedia.org/wiki/Product_topology",
+      "fetched": "2026-12-16"
+    },
     "Protein Interaction Networks": {
       "status": "redirect",
       "title": "Arabidopsis thaliana",
@@ -5558,6 +6098,16 @@
     },
     "Protest": {
       "status": "ok",
+      "title": "Protest",
+      "pageId": 266137,
+      "revisionId": 1389435199,
+      "description": "Public act against political advantage",
+      "extract": "A protest (also called a demonstration, remonstration, or remonstrance) is a public act of objection, disapproval or dissent against political advantage. Protests can be thought of as acts of cooperation in which numerous people cooperate by attending, and share the potential costs and risks of doing so. Protests can take many different forms, from individual statements to mass political demonstrations. Protesters may organize a protest as a way of publicly making their opinions heard in an attempt to influence public opinion or government policy, or they may undertake direct action in an attempt to enact desired changes themselves. When protests are part of a systematic and peaceful nonviolent campaign to achieve a particular objective, and involve the use of pressure as well as persuasion, they go beyond mere protest and may be better described as civil resistance or nonviolent resistance.\nVarious forms of self-expression and protest are sometimes restricted by governmental policy (such as the requirement of protest permits), economic circumstances, religious orthodoxy, social structures, or media monopoly. One state reaction to protests is the use of riot police. Observers have noted an increased militarization of protest policing in many countries, with police deploying armored vehicles and snipers against protesters. When such restrictions occur, protests may assume the form of open civil disobedience, more subtle forms of resistance against the restrictions, or may spill over into other areas such as culture and emigration.\nA protest itself may at times be the subject of a counter-protest. In such cases, counter-protesters demonstrate their support for the person, policy, action, etc. that is the subject of the original protest. Protesters and counter-protesters can sometimes violently clash. One study found that nonviolent activism during the civil rights movement in the United States tended to produce favorable media coverage and changes in public opinion focusing on the issues organizers were raising, but violent protests tended to generate unfavorable media coverage that generated public desire to restore law and order.",
+      "url": "https://en.wikipedia.org/wiki/Protest",
+      "fetched": "2026-12-16"
+    },
+    "Protests": {
+      "status": "redirect",
       "title": "Protest",
       "pageId": 266137,
       "revisionId": 1389435199,
@@ -5660,6 +6210,16 @@
       "url": "https://en.wikipedia.org/wiki/Red_Queen_hypothesis",
       "fetched": "2026-12-16"
     },
+    "Reflexivity (social theory)": {
+      "status": "ok",
+      "title": "Reflexivity (social theory)",
+      "pageId": 3952700,
+      "revisionId": 1386622565,
+      "description": "Circular relationships between cause and effect",
+      "extract": "In epistemology, and more specifically, the sociology of knowledge, reflexivity refers to circular relationships between cause and effect, especially as embedded in human belief structures. A reflexive relationship is multi-directional when the causes and the effects affect the reflexive agent in a layered or complex sociological relationship. The complexity of this relationship can be furthered when epistemology includes religion.\nWithin sociology more broadly—the field of origin—reflexivity means an act of self-reference where existence engenders examination, by which the thinking action \"bends back on\", refers to, and affects the entity instigating the action or examination. It commonly refers to the capacity of an agent to recognise forces of socialisation and alter their place in the social structure. A low level of reflexivity would result in individuals shaped largely by their environment (or \"society\"). A high level of social reflexivity would be defined by individuals shaping their own norms, tastes, politics, desires, and so on. This is similar to the notion of autonomy. (See also structure and agency and social mobility.)\nWithin economics, reflexivity refers to the self-reinforcing effect of market sentiment, whereby rising prices attract buyers whose actions drive prices higher still until the process becomes unsustainable. This is an instance of a positive feedback loop. The same process can operate in reverse leading to a catastrophic collapse in prices.",
+      "url": "https://en.wikipedia.org/wiki/Reflexivity_(social_theory)",
+      "fetched": "2026-12-16"
+    },
     "Reinhart Heinrich": {
       "status": "ok",
       "title": "Reinhart Heinrich",
@@ -5678,6 +6238,16 @@
       "description": "Belgian mathematician",
       "extract": "Renaud Lambiotte is a Belgian mathematician and physicist who is currently the Professor of Networks and Nonlinear Systems at the Mathematical Institute, University of Oxford, and a tutorial fellow at Somerville College, University of Oxford. He has contributed to the field of complex networks. He became a fellow of the Network Science Society in 2025.",
       "url": "https://en.wikipedia.org/wiki/Renaud_Lambiotte",
+      "fetched": "2026-12-16"
+    },
+    "Ricardo Hausmann": {
+      "status": "ok",
+      "title": "Ricardo Hausmann",
+      "pageId": 3855588,
+      "revisionId": 1383803197,
+      "description": "Venezuelan economist (born 1956)",
+      "extract": "Ricardo Hausmann (born 1956) is the Rafik Hariri Professor of the Practice of International Political Economy and the founder (2006) and Faculty Director of Harvard's Growth Lab at the Harvard Kennedy School at Harvard University. He is also a former Venezuelan Minister of Planning and former Head of the Presidential Office of Coordination and Planning (1992–1993). He co-introduced several regularly used concepts in economics including original sin, growth diagnostics, self-discovery, dark matter, the product space, and economic complexity.\nRicardo is the father of theatre director and producer Michel Hausmann, art historian Carolina Hausmann, and comedian Joanna Hausmann.",
+      "url": "https://en.wikipedia.org/wiki/Ricardo_Hausmann",
       "fetched": "2026-12-16"
     },
     "Rich-club coefficient": {
@@ -5732,6 +6302,16 @@
       "description": "American mathematician",
       "extract": "Richard Manning Karp (born January 3, 1935) is an American computer scientist and computational theorist at the University of California, Berkeley. He is most notable for his research in the theory of algorithms, for which he received the 1985 ACM Turing Award, The Benjamin Franklin Medal in Computer and Cognitive Science in 2004, and the Kyoto Prize in 2008.\nKarp was elected a member of the National Academy of Engineering (1992) for major contributions to the theory and application of NP-completeness, constructing efficient combinatorial algorithms, and applying probabilistic methods in computer science.",
       "url": "https://en.wikipedia.org/wiki/Richard_M._Karp",
+      "fetched": "2026-12-16"
+    },
+    "Richard R. Nelson": {
+      "status": "ok",
+      "title": "Richard R. Nelson",
+      "pageId": 11508288,
+      "revisionId": 1379802177,
+      "description": "American economist (1930–2025)",
+      "extract": "Richard R. Nelson (May 4, 1930 – January 28, 2025) was an American economist and academic who was professor of economics at Columbia University. He was one of the leading figures in the revival of evolutionary economics thanks to his seminal book An Evolutionary Theory of Economic Change (1982) written jointly with Sidney G. Winter. He was also known for his work on industry, economic growth, the theory of the firm, and technical change. The book he edited, National innovation systems: A comparative analysis (1996) is one of the most influential in innovation studies. Nelson died on January 28, 2025, at the age of 94.",
+      "url": "https://en.wikipedia.org/wiki/Richard_R._Nelson",
       "fetched": "2026-12-16"
     },
     "Risto Miikkulainen": {
@@ -5792,6 +6372,10 @@
       "description": "American sociologist (1864–1944)",
       "extract": "Robert Ezra Park (February 14, 1864 – February 7, 1944) was an American urban sociologist who is considered to be one of the most influential figures in early U.S. sociology. Park was a pioneer in the field of sociology, changing it from a passive philosophical discipline to an active discipline rooted in the study of human behavior. He made significant contributions to the study of urban communities, race relations and the development of empirically grounded research methods, most notably participant observation in the field of criminology. From 1905 to 1914, Park worked with Booker T. Washington at the Tuskegee Institute. After Tuskegee, he taught at the University of Chicago from 1914 to 1933, where he played a leading role in the development of the Chicago School of sociology.\nPark is noted for his work in human ecology, race relations, human migration, cultural assimilation, social movements, and social disorganization He played a large role in defining sociology as a natural science and challenged the belief that sociology is a moral science. He saw sociology as \"...a point of view and a method for investigating the processes by which individuals are inducted into and induced to cooperate in some sort of permanent corporate existence, society.\"",
       "url": "https://en.wikipedia.org/wiki/Robert_E._Park",
+      "fetched": "2026-12-16"
+    },
+    "Robert Gibrat": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Robert May, Baron May of Oxford": {
@@ -5868,6 +6452,10 @@
       "url": "https://en.wikipedia.org/wiki/Ronald_Fisher",
       "fetched": "2026-12-16"
     },
+    "Rosario N. Mantegna": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Rudolf Clausius": {
       "status": "ok",
       "title": "Rudolf Clausius",
@@ -5936,6 +6524,10 @@
       "description": "Attractor for chaotic Rössler system",
       "extract": "The Rössler attractor (/ˈrɒslər/) is the attractor for the Rössler system, a system of three non-linear ordinary differential equations originally studied by Otto Rössler in the 1970s. These differential equations define a continuous-time dynamical system that exhibits chaotic dynamics associated with the fractal properties of the attractor. Rössler interpreted it as a formalization of a taffy-pulling machine.\nSome properties of the Rössler system can be deduced via linear methods such as eigenvectors, but the main features of the system require non-linear methods such as Poincaré maps and bifurcation diagrams. The original Rössler paper states the Rössler attractor was intended to behave similarly to the Lorenz attractor, but also be easier to analyze qualitatively. An orbit within the attractor follows an outward spiral close to the x,y plane around an unstable fixed point. Once the graph spirals out enough, a second fixed point influences the graph, causing a rise and twist in the z-dimension. In the time domain, it becomes apparent that although each variable is oscillating within a fixed range of values, the oscillations are chaotic. This attractor has some similarities to the Lorenz attractor, but is simpler and has only one manifold. Otto Rössler designed the Rössler attractor in 1976, but the originally theoretical equations were later found to be useful in modeling equilibrium in chemical reactions.",
       "url": "https://en.wikipedia.org/wiki/R%C3%B6ssler_attractor",
+      "fetched": "2026-12-16"
+    },
+    "Santa Fe Artificial Stock Market": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Santiago Ramón y Cajal": {
@@ -6106,6 +6698,16 @@
       "url": "https://en.wikipedia.org/wiki/Shun'ichi_Amari",
       "fetched": "2026-12-16"
     },
+    "Sidney G. Winter": {
+      "status": "ok",
+      "title": "Sidney G. Winter",
+      "pageId": 19938267,
+      "revisionId": 1384507368,
+      "description": "American economist",
+      "extract": "Sidney Graham Winter (born 1935, in Iowa City, Iowa) is an American economist and professor emeritus of management at the Wharton School, University of Pennsylvania. He is recognized as a leading figure in the revival of evolutionary economics.\nIn 1982, he co-published with Richard R. Nelson An Evolutionary Theory of Economic Change, a book which has since been cited more than 50,000 times.\nWinter was Chief Economist of the US General Accounting Office (1989–1993). He won the Viipuri Prize for Strategic Management in 2008.\nWinter was the second husband and widower of economist Alice Mitchell Rivlin.",
+      "url": "https://en.wikipedia.org/wiki/Sidney_G._Winter",
+      "fetched": "2026-12-16"
+    },
     "Simulated annealing": {
       "status": "ok",
       "title": "Simulated annealing",
@@ -6168,6 +6770,46 @@
       "description": "Routing methods for networks with short node paths",
       "extract": "In network theory, small-world routing refers to routing methods for small-world networks. Networks of this type are peculiar in that relatively short paths exist between any two nodes. Determining these paths, however, can be a difficult problem from the perspective of an individual routing node in the network if no further information is known about the network as a whole.",
       "url": "https://en.wikipedia.org/wiki/Small-world_routing",
+      "fetched": "2026-12-16"
+    },
+    "Social Influence": {
+      "status": "redirect",
+      "title": "Social influence",
+      "pageId": 509500,
+      "revisionId": 1390587916,
+      "description": "Alteration of attitudes and behaviors based on outside influences",
+      "extract": "Social influence comprises the ways in which individuals adjust their behavior to meet the demands of a social environment. It takes many forms and can be seen in conformity, socialization, peer pressure, obedience, leadership, persuasion, sales, and marketing. Typically social influence results from a specific action, command, or request, but people also alter their attitudes and behaviors in response to what they perceive others might do or think. In 1958, Harvard psychologist Herbert Kelman identified three broad varieties of social influence.\nMorton Deutsch and Harold Gerard described two psychological needs that lead humans to conform to the expectations of others. These include our need to be right (informational social influence) and our need to be liked (normative social influence). Informational influence (or social proof) is an influence to accept information from another as evidence about reality. Informational influence comes into play when people are uncertain, either from stimuli being intrinsically ambiguous or because of social disagreement. Normative influence is an influence to conform to the positive expectations of others. In terms of Kelman's typology, normative influence leads to public compliance and identification, whereas informational influence leads to private acceptance and internalization. Beyond these classic forms of social influence, University of Kansas psychologist Christian S Crandall emphasize that imitation, conformity, and social norms form the deeper foundation of how influence works. Humans are biologically prepared to pay attention to others and learn from them, and this shared expectation of what behaviors are appropriate (social norms), shapes nearly all group behavior.\nKonya (2026) examines how people influence one another when making decisions under uncertainty; their decisions depend on whether they can communicate or not.In this study, the majority is the side chosen by more people; the minority refers to those who are on the less populated side. When communication is prohibited, two-thirds of the population in the study, after changing their minds, follow the majority. When communication is allowed, they mostly choose the minority, but they are less confident and have greater difficulty deciding. This study suggests that social influence does not always result in conformity or agreement. Some groups reached highly uniform decisions, while others remained divided. Social influence is not simply about following the majority; communication can lead individuals to change their opinions and reconsider their original decisions. Normative and informational influence do not always explain why individuals follow the majority or the minority in an anonymous crowd. Social influence involves more than following the majority; their decisions are also based on their level of confidence in an individual and the ability to communicate with each other.\nResearch by Lorentz et al. (2011), in an experiment involving 144 participants, they found that when people know information about other participants, they tend to adjust their information to make it similar to the others. Sometimes, people may follow the majority even when they are aware that different decisions may lead to better results. This study suggests that when in a room people know each other’s answers, although choosing their own answer, they tend to adjust their answers to be similar to each other when asked again. During this experience they also found that even though their answer were close to each other, the accuracy of the group did not improve.\nFrey and van de Rijt, in “Social Influence Undermines the Wisdom of the Crowd in Sequential Decision Making,” go beyond conformity. In this research, they found earlier decisions can influence the choice of people who make decisions later. This study shows that when people make decisions one after another, previous mistakes can influence the upcoming decision. This could lead the majority to choose the wrong decision, especially when the question is difficult to answer.",
+      "url": "https://en.wikipedia.org/wiki/Social_influence",
+      "fetched": "2026-12-16"
+    },
+    "Social Media Analytics": {
+      "status": "redirect",
+      "title": "Social media analytics",
+      "pageId": 45455383,
+      "revisionId": 1391483241,
+      "description": "Process of gathering and analyzing data from social media networks",
+      "extract": "Social media analytics or social media monitoring is the process of gathering and analyzing data from social networks such as Facebook, Instagram, LinkedIn, or Twitter. A part of social media analytics is called social media monitoring or social listening. It is commonly used by marketers to track online conversations about products and companies. One author defined it as \"the art and science of extracting valuable hidden insights from vast amounts of semi-structured and unstructured social media data to enable informed and insightful decision-making.\"",
+      "url": "https://en.wikipedia.org/wiki/Social_media_analytics",
+      "fetched": "2026-12-16"
+    },
+    "Social Movements": {
+      "status": "redirect",
+      "title": "Social movement",
+      "pageId": 234984,
+      "revisionId": 1391495422,
+      "description": "Group sharing social or political objectives",
+      "extract": "A social movement or popular movement is a loosely organized effort by a large number of people to achieve a particular goal, typically a social or political one. This may be to carry out a social change, or to resist or undo one. It is a type of group action and may involve individuals, organisations, or both. Social movements have been described as \"organizational structures and strategies that may empower oppressed populations to mount effective challenges and resist the more powerful and advantaged elites\". They represent a method of social change from the bottom within nations. On the other hand, some social movements do not aim to make society more egalitarian, but to maintain or amplify existing power relationships. For example, scholars have described fascism as a social movement.\nPolitical science and sociology have developed a variety of theories and empirical research on social movements. For example, some research in political science highlights the relation between popular movements and the formation of new political parties as well as discussing the function of social movements in relation to agenda setting and influence on politics. Sociologists distinguish between several types of social movement examining things such as scope, type of change, method of work, range, and time frame.\nSome scholars have argued that modern Western social movements became possible through education (the wider dissemination of literature) and increased mobility of labor due to the industrialization and urbanization of 19th-century societies. It is sometimes argued that the freedom of expression, education and relative economic independence prevalent in the modern Western culture are responsible for the unprecedented number and scope of various contemporary social movements. Many of the social movements of the last hundred years grew up, like the Mau Mau in Kenya, to oppose Western colonialism. Social movements have been and continue to be closely connected with democratic political systems. Occasionally, social movements have been involved in democratizing nations, but more often they have flourished after democratization. Over the past 200 years, they have become part of a popular and global expression of dissent.\nModern movements often use technology and the internet to mobilize people globally. Adapting to communication trends is a common theme among successful movements. Research is beginning to explore how advocacy organisations linked to social movements in the U.S. and Canada use social media to facilitate civic engagement and collective action.",
+      "url": "https://en.wikipedia.org/wiki/Social_movement",
+      "fetched": "2026-12-16"
+    },
+    "Social Network Analysis": {
+      "status": "redirect",
+      "title": "Social network analysis",
+      "pageId": 325726,
+      "revisionId": 1390526187,
+      "description": "Analysis of social structures using network and graph theory",
+      "extract": "Social network analysis (SNA) is the process of investigating social structures through the use of networks and graph theory. It characterizes networked structures in terms of nodes (individual actors, people, or things within the network) and the ties, edges, or links (relationships or interactions) that connect them. Examples of social structures commonly visualized through social network analysis include social media networks, meme proliferation, information circulation, friendship and acquaintance networks, business networks, knowledge networks, difficult working relationships, collaboration graphs, kinship, disease transmission, and sexual relationships. These networks are often visualized through sociograms in which nodes are represented as points and ties are represented as lines. These visualizations provide a means of qualitatively assessing networks by varying the visual representation of their nodes and edges to reflect attributes of interest.\nSocial network analysis has emerged as a key technique in modern sociology. It has also gained significant popularity in the following: anthropology, biology, demography, communication studies, economics, geography, agriculture, history, information science, organizational studies, physics, political science, public health, social psychology, development studies, sociolinguistics, and computer science, education and distance education research, and is now commonly available as a consumer tool (see the list of SNA software).",
+      "url": "https://en.wikipedia.org/wiki/Social_network_analysis",
       "fetched": "2026-12-16"
     },
     "Social Simulations": {
@@ -6520,6 +7162,16 @@
       "url": "https://en.wikipedia.org/wiki/Stuart_Kauffman",
       "fetched": "2026-12-16"
     },
+    "Stylized fact": {
+      "status": "ok",
+      "title": "Stylized fact",
+      "pageId": 1416885,
+      "revisionId": 1347561802,
+      "description": "Simplified presentation of empirical finding",
+      "extract": "In social sciences, especially economics, a stylized fact is a simplified presentation of an empirical finding. Stylized facts are broad tendencies that aim to summarize the data, offering essential truths while ignoring individual details. Stylized facts offer strong generalizations that are generally true for entire populations, even when the generalization may not be true for individual observations.\nA prominent example of a stylized fact is: \"Education significantly raises lifetime income.\" Another stylized fact in economics is: \"In advanced economies, real GDP growth fluctuates in a recurrent but irregular fashion\".\nHowever, scrutiny to detail will often produce counterexamples. In the case given above, holding a PhD may lower lifetime income, because of the years of lost earnings it implies and because many PhD holders enter academia instead of higher-paid fields. Nonetheless, broadly speaking, people with more education tend to earn more, so the above example is true in the sense of a stylized fact.",
+      "url": "https://en.wikipedia.org/wiki/Stylized_fact",
+      "fetched": "2026-12-16"
+    },
     "Sugarscape": {
       "status": "ok",
       "title": "Sugarscape",
@@ -6528,6 +7180,20 @@
       "description": "Social simulation model",
       "extract": "Sugarscape is a model for artificially intelligent agent-based social simulation following some or all rules presented by Joshua M. Epstein & Robert Axtell in their book Growing Artificial Societies.",
       "url": "https://en.wikipedia.org/wiki/Sugarscape",
+      "fetched": "2026-12-16"
+    },
+    "Supply Chains": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Supply chain": {
+      "status": "ok",
+      "title": "Supply chain",
+      "pageId": 186493,
+      "revisionId": 1390731892,
+      "description": "System involved in supplying a product or service to a consumer",
+      "extract": "A supply chain is a complex logistics system that consists of facilities that convert raw materials into finished products and distribute them to end consumers or end customers, while supply chain management focuses on the optimization of the flow of goods within the supply chain's distribution channels to ensure efficiency.\nIn sophisticated supply chain systems, the reintroduction of used products into the supply chain may occur at any point where the residual value of the product is recyclable. Supply chains are linked to value chains, and suppliers within a supply chain are often organized into tiers. First-tier suppliers, also referred to as \"direct suppliers\", directly supply goods or services to the client. Second-tier suppliers supply to the first tier, and so on, creating a hierarchical structure within the supply network.\nThe phrase \"supply chain\" may have been first published in a 1905 article in The Independent, which briefly mentioned the difficulty of \"keeping a supply chain with India unbroken\" during the British expedition to Tibet.\nA logistics network is the interconnected physical web of facilities and sorting centers such as warehouses, airports, train stations, ports, hubs, production plants, retail stores, and online stores through which both physical and intangible goods are stored, moved, and distributed. Logistics network can be studied by network science.",
+      "url": "https://en.wikipedia.org/wiki/Supply_chain",
       "fetched": "2026-12-16"
     },
     "Susan Oyama": {
@@ -6758,6 +7424,16 @@
       "url": "https://en.wikipedia.org/wiki/Temporal_network",
       "fetched": "2026-12-16"
     },
+    "Thomas Lux": {
+      "status": "ok",
+      "title": "Thomas Lux",
+      "pageId": 2584348,
+      "revisionId": 1371702501,
+      "description": "American poet (1946–2017)",
+      "extract": "Thomas Lux (December 10, 1946 – February 5, 2017) was an American poet who held the Margaret T. and Henry C. Bourne, Jr. Chair in Poetry at the Georgia Institute of Technology and ran Georgia Tech's \"Poetry @ Tech\" program. He wrote fourteen books of poetry.",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Lux",
+      "fetched": "2026-12-16"
+    },
     "Thomas M. Liggett": {
       "status": "ok",
       "title": "Thomas M. Liggett",
@@ -6820,6 +7496,16 @@
       "description": "American business theorist (born 1952)",
       "extract": "Thomas Wendell Malone (born 1952) is an American organizational theorist, management consultant, and the Patrick J. McGovern Professor of Management at the MIT Sloan School of Management.",
       "url": "https://en.wikipedia.org/wiki/Thomas_W._Malone",
+      "fetched": "2026-12-16"
+    },
+    "Thorstein Veblen": {
+      "status": "ok",
+      "title": "Thorstein Veblen",
+      "pageId": 162385,
+      "revisionId": 1391916581,
+      "description": "American economist and sociologist (1857–1929)",
+      "extract": "Thorstein Bunde Veblen (/ˈθɔːrstaɪn ˈvɛblən/ THOR-styn VEH-blən; July 30, 1857 – August 3, 1929) was an American economist and sociologist who, during his lifetime, emerged as a well-known critic of capitalism. In his best-known book, The Theory of the Leisure Class (1899), Veblen coined the concepts of conspicuous consumption and conspicuous leisure. Veblen laid the foundation for the perspective of institutional economics. Contemporary economists still employ Veblen's distinction between \"institutions\" and \"technology\", known as the Veblenian dichotomy.\nAs a leading intellectual of the Progressive Era in the US, Veblen attacked production for profit. His emphasis on conspicuous consumption greatly influenced economists who engaged in non-Marxist critiques of fascism, capitalism, and technological determinism.",
+      "url": "https://en.wikipedia.org/wiki/Thorstein_Veblen",
       "fetched": "2026-12-16"
     },
     "Three-body problem": {
@@ -6890,6 +7576,16 @@
       "description": "Swedish geographer (1916–2004)",
       "extract": "Torsten Stig Erik Hägerstrand (October 11, 1916, in Moheda – May 3, 2004, in Lund) was a Swedish geographer. He is known for his work on migration, cultural diffusion and time geography.\nA native and resident of Sweden, Hägerstrand was a professor (later professor emeritus) of geography at Lund University, where he received his doctorate in 1953. His doctoral research was on cultural diffusion. His research has helped to make Sweden, and particularly Lund, a major center of innovative work in cultural geography. He also influenced the practice of spatial planning in Sweden through his students.",
       "url": "https://en.wikipedia.org/wiki/Torsten_H%C3%A4gerstrand",
+      "fetched": "2026-12-16"
+    },
+    "Trade network": {
+      "status": "redirect",
+      "title": "Trade",
+      "pageId": 29678,
+      "revisionId": 1390613989,
+      "description": "Exchange of goods and services",
+      "extract": "Trade is the act by which people take something of value (such as products, resources, or money) in exchange for something of value they give. Alternatively, it involves the transfer of goods and services from one person or entity (seller) to another (buyer), in exchange for money for the person the goods or services were obtained from.\nIn one modern view, trade exists due to specialization and the division of labour, a predominant form of economic activity in which individuals and groups concentrate on a small aspect of production, but use their output in trade for other products and needs. Trade exists between regions because different regions may have a comparative advantage (perceived or real) in the production of some trade-able goods – including the production of scarce or limited natural resources elsewhere. For example, different regions' sizes may encourage mass production. In such circumstances, trading at market price between locations can benefit both locations. Different types of traders may specialize in trading different kinds of goods; for example, the spice trade and grain trade have both historically been important in the development of a global, international economy. Retail trade consists of the sale of goods or merchandise from a fixed location, online or by mail, in small or individual lots for direct consumption or use by the purchaser.\nHistorically, openness to free trade has substantially increased in some areas from 1815 until the outbreak of World War I in 1914. Trade openness increased again during the 1920s but collapsed (in particular in Europe and North America) during the Great Depression of the 1930s. Trade openness increased substantially again from the 1950s onward (albeit with a slowdown during the oil crisis of the 1970s). Economists and economic historians contend that current levels of trade openness are the highest they have ever been.",
+      "url": "https://en.wikipedia.org/wiki/Trade",
       "fetched": "2026-12-16"
     },
     "Tragedy of the commons": {
@@ -7018,6 +7714,16 @@
       "description": "Mathematical model used to describe active matter",
       "extract": "The Vicsek model is a mathematical model used to describe active matter. One motivation of the study of active matter by physicists is the rich phenomenology associated to this field. Collective motion and swarming are among the most studied phenomena. Within the huge number of models that have been developed to catch such behavior from a microscopic description, the most famous is the model introduced by Tamás Vicsek et al. in 1995.\nPhysicists have a great interest in this model as it is minimal and describes a kind of universality. It consists in point-like self-propelled particles that evolve at constant speed and align their velocity with their neighbours' one in presence of noise. Such a model shows collective motion at high density of particles or low noise on the alignment.",
       "url": "https://en.wikipedia.org/wiki/Vicsek_model",
+      "fetched": "2026-12-16"
+    },
+    "Vilfredo Pareto": {
+      "status": "ok",
+      "title": "Vilfredo Pareto",
+      "pageId": 32680,
+      "revisionId": 1391290136,
+      "description": "Italian polymath (1848–1923)",
+      "extract": "Vilfredo Federico Damaso Pareto (/pəˈreɪtoʊ/; Italian: [paˈreːto]; born Wilfried Fritz Pareto; 15 July 1848 – 19 August 1923) was an Italian polymath, whose areas of interest included sociology, civil engineering, economics, political science, and philosophy. He made several important contributions to economics, particularly in the study of income distribution and in the analysis of individuals' choices, and was one of the minds behind the Lausanne School of economics. He was also responsible for popularising the use of the term elite in social analysis and contributed to elite theory. He has been described as \"one of the last Renaissance scholars. Trained in physics and mathematics, he became a polymath whose genius radiated into nearly all other major fields of knowledge.\"\nHe introduced the concept of Pareto efficiency and helped develop the field of microeconomics. He was also the first to claim that income follows a Pareto distribution, which is a power law probability distribution. The Pareto principle was named after him, and it was built on his observations that 80% of the wealth in Italy belonged to about 20% of the population. He also contributed to the fields of mathematics and sociology.",
+      "url": "https://en.wikipedia.org/wiki/Vilfredo_Pareto",
       "fetched": "2026-12-16"
     },
     "Vincent Blondel": {
@@ -7172,6 +7878,10 @@
       "description": "Unpredictable phenomenon in complex systems",
       "extract": "In philosophy, systems theory, science, and art, emergence occurs when a complex entity has properties or behaviors that its components do not have on their own, and emerge only when they interact in a wider whole.\nEmergence plays a central role in theories of integrative levels and of complex systems. For instance, the phenomenon of life as studied in biology is arguably an emergent property of chemistry and physics.",
       "url": "https://en.wikipedia.org/wiki/Emergence",
+      "fetched": "2026-12-16"
+    },
+    "Wealth Distributions": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Weighted Graphs": {
