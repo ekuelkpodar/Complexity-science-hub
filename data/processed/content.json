@@ -445,6 +445,29 @@
         "row": 143
       }
     },
+    "concept-all-models-are-wrong": {
+      "conceptId": "concept-all-models-are-wrong",
+      "summary": "\"All models are wrong\" — often expanded to \"All models are wrong, but some are useful\" — is a common aphorism in statistics and science more generally. It acknowledges that statistical models always fall short of the complexity of reality yet can still be useful. It is generally attributed to the British statistician George E. P. Box, although the underlying idea predates his writings.",
+      "wikipedia": {
+        "title": "All models are wrong",
+        "url": "https://en.wikipedia.org/wiki/All_models_are_wrong",
+        "description": "Aphorism in statistics",
+        "extract": "\"All models are wrong\" is a common aphorism in statistics, and science more generally. It is often expanded as \"All models are wrong, but some are useful\". The aphorism acknowledges that statistical models always fall short of the complexities of reality but can still be useful nonetheless. The aphorism is generally attributed to George E. P. Box, a British statistician, although the underlying concept predates Box's writings.",
+        "revisionId": 1387594851,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "George Box"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 689
+      }
+    },
     "concept-alliances": {
       "conceptId": "concept-alliances",
       "summary": "An alliance is a relationship among people, groups or states that have joined together for mutual benefit or to achieve a common purpose, whether or not an explicit agreement has been worked out between them. Its members are called allies, and alliances form in many settings, including politics, the military and business.",
@@ -752,6 +775,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 175
+      }
+    },
+    "concept-assemblage-theory": {
+      "conceptId": "concept-assemblage-theory",
+      "summary": "Assemblage (from the French agencement, \"arrangement, layout\") is a philosophical concept developed by Gilles Deleuze and Félix Guattari for a set of connections that come together for a time and produce a recognisable behaviour or effect; they call these connections \"lines\", such as a line of flight. Other theorists have taken it up, including Bruno Latour, Madeleine Akrich and Michel Callon in actor–network theory, Manuel DeLanda in his assemblage theory, and Jane Bennett.",
+      "wikipedia": {
+        "title": "Assemblage (philosophy)",
+        "url": "https://en.wikipedia.org/wiki/Assemblage_(philosophy)",
+        "description": "Philosophical concept of social action",
+        "extract": "Assemblage (from everyday French: agencement, \"arrangement, layout\") is a philosophical concept developed by Gilles Deleuze and Félix Guattari. It refers to a set of connections that come together for a period of time and produce a recognizable behavior or effect. Deleuze and Guattari refer to the connections which make up an assemblage as 'lines', such as a line of flight.\nThe concept has subsequently been taken up by other theorists, such as Bruno Latour, Madeleine Akrich and Michel Callon who developed actor–network theory, Manuel DeLanda in his work on assemblage theory, and Jane Bennett who combines Latour with Deleuze and Guattari forming her own assemblage theory. Bennett’s assemblage thinking has influenced environmental philosophy (e.g. Timothy Morton’s Hyperobjects), political theory (e.g. William Connolly’s work on complexity and politics), and new materialism (e.g. Rosi Braidotti, Karen Barad).\nAssemblage is a philosophical concept used when studying ontological diversity of agency, which means redistributing the capacity to act from an individual to a socio-material network of people, things, and narratives. Also known as assemblage theory or assemblage thinking, this philosophical approach frames social complexity through fluidity, exchangeability, and their connectivity. The central thesis is that people do not act predominantly according to personal agency; rather, human action requires material interdependencies and networks of discursive devices distributed across legal, geographical, cultural, or economic infrastructures.\nThe similarities among these versions include a relational view of social reality in which human action results from shifting interdependencies between material, narrative, social, and geographic elements. The theories have in common an account for emergent qualities that result from associations between human and non-human. In other words, an assemblage approach asserts that, within a body, the relationships of component parts are not stable and fixed; rather, they can be displaced and replaced within and among other bodies, thus approaching systems through relations of exteriority.",
+        "revisionId": 1357627962,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Gilles Deleuze",
+        "Félix Guattari",
+        "Manuel DeLanda"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 694
       }
     },
     "concept-assembly-theory": {
@@ -4858,6 +4906,31 @@
         "row": 422
       }
     },
+    "concept-emergentism": {
+      "conceptId": "concept-emergentism",
+      "summary": "Emergentism is the philosophical position that complex systems have properties, behaviours or laws that arise from the interaction of their fundamental parts but cannot be reduced to or predicted from them. A property is emergent if it is a new outcome of other properties of the system and their interaction while being different from them. In the philosophy of science, emergentism is analysed both in contrast with and in parallel to reductionism.",
+      "wikipedia": {
+        "title": "Emergentism",
+        "url": "https://en.wikipedia.org/wiki/Emergentism",
+        "description": "Philosophical view concerning consiousness",
+        "extract": "Emergentism is a philosophical position holding that complex systems possess properties, behaviors, or laws that arise from the interaction of their fundamental parts but are not reducible to or predictable from them. A property of a system is said to be emergent if it is a new outcome of some other properties of the system and their interaction, while it is itself different from them. Within philosophy of science, emergentism is analyzed both as it contrasts with and parallels reductionism.",
+        "revisionId": 1370382654,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "emergence",
+      "people": [
+        "John Stuart Mill",
+        "George Henry Lewes",
+        "C. D. Broad"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 685
+      }
+    },
     "concept-emergy": {
       "conceptId": "concept-emergy",
       "summary": "Emergy is the amount of energy consumed in the direct and indirect transformations that make a product or service, expressed in units of a single type of energy, the emjoule. It measures differences in quality between forms of energy and resources — sunlight, water, fossil fuels, minerals — each of which is generated by natural transformation processes and has a different ability to support work.",
@@ -8831,6 +8904,29 @@
         "row": 262
       }
     },
+    "concept-laplaces-demon": {
+      "conceptId": "concept-laplaces-demon",
+      "summary": "Laplace's demon was a notable statement of scientific causal determinism, published in 1814 by Pierre-Simon Laplace. On this view, someone — the demon — who knew the precise position and momentum of every particle in the universe could calculate their past and future values at any time from the laws of classical mechanics.",
+      "wikipedia": {
+        "title": "Laplace's demon",
+        "url": "https://en.wikipedia.org/wiki/Laplace's_demon",
+        "description": "Hypothetical all-predicting intellect",
+        "extract": "In the history of science, Laplace's demon was a notable articulation of the idea of scientific causal determinism, published in 1814 by Pierre-Simon Laplace. According to determinism, if someone (the demon) knows the precise location and momentum of every particle in the universe, their past and future values for any given time are entailed, and can be calculated from the laws of classical mechanics.",
+        "revisionId": 1388773117,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Pierre-Simon Laplace"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 690
+      }
+    },
     "concept-large-deviations-theory": {
       "conceptId": "concept-large-deviations-theory",
       "summary": "Large deviations theory concerns the asymptotic behaviour of the remote tails of sequences of probability distributions. It generalises the fluctuation theory first proposed by Albert Einstein in 1907; some of its mathematical ideas go back to Laplace, its formalisation was begun by Cramér and Lundberg, and a unified formalisation was developed in 1966 in a paper by S. R. Srinivasa Varadhan.",
@@ -9610,6 +9706,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 464
+      }
+    },
+    "concept-map-territory-relation": {
+      "conceptId": "concept-map-territory-relation",
+      "summary": "The map–territory relation is the relationship between an object and a representation of it, as between a territory and a map of it. Mistaking the map for the territory is a fallacy that occurs when someone confuses the semantics of a term with what it represents. The Polish-American scholar Alfred Korzybski remarked that \"the map is not the territory\" and \"the word is not the thing\", holding that many people confuse their conceptual models of reality with reality itself.",
+      "wikipedia": {
+        "title": "Map–territory relation",
+        "url": "https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation",
+        "description": "Relationship between an object and its representation",
+        "extract": "The map–territory relation is the relationship between an object and a representation of that object, as in the relation between a geographical territory and a map of it. Mistaking the map for the territory is a logical fallacy that occurs when someone confuses the semantics of a term with what it represents. Polish-American scientist and philosopher Alfred Korzybski remarked that \"the map is not the territory\" and that \"the word is not the thing\", encapsulating his view that an abstraction derived from something, or a reaction to it, is not the thing itself. Korzybski held that many people do confuse maps with territories, that is, confuse conceptual model of reality with reality itself. These ideas are crucial to general semantics, a system Korzybski originated.\nThe relationship has also been expressed in other terms, such as \"the model is not the data\", \"all models are wrong\", and Alan Watts's \"The menu is not the meal.\" The concept is thus quite relevant throughout ontology and applied ontology regardless of any connection to general semantics per se (or absence thereof). Its avatars are thus encountered in semantics, statistics, logistics, business administration, semiotics, and many other applications.\nA frequent coda to \"all models are wrong\" is that \"all models are wrong (but some are useful),\" which emphasizes the proper framing of recognizing map–territory differences—that is, how and why they are important, what to do about them, and how to live with them properly. The point is not that all maps are useless; rather, the point is simply to maintain critical thinking about the discrepancies: whether or not they are either negligible or significant in each context, how to reduce them (thus iterating a map, or any other model, to become a better version of itself), and so on.",
+        "revisionId": 1386950688,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alfred Korzybski"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 697
       }
     },
     "concept-market-stability": {
@@ -10460,6 +10579,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 235
+      }
+    },
+    "concept-multiple-realizability": {
+      "conceptId": "concept-multiple-realizability",
+      "summary": "In the philosophy of mind, multiple realisability is the thesis that the same mental property, state or event can be implemented by different physical properties, states or events. Philosophers have used it to argue that mental states are not identical to, and cannot be reduced to, physical states, and to defend or criticise versions of functionalism, especially machine-state functionalism.",
+      "wikipedia": {
+        "title": "Multiple realizability",
+        "url": "https://en.wikipedia.org/wiki/Multiple_realizability",
+        "description": "Thesis in the philosophy of mind",
+        "extract": "In the philosophy of mind, multiple realizability is the thesis that the same mental property, state, or event can be implemented by different physical properties, states, or events.\nPhilosophers of mind have used multiple realizability to argue that mental states are not the same as—and cannot be reduced to—physical states. They have also used it to defend or criticize many versions of functionalism, especially machine-state functionalism.",
+        "revisionId": 1378370933,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Hilary Putnam",
+        "Jerry Fodor"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 687
       }
     },
     "concept-multiplex-networks": {
@@ -11367,6 +11510,27 @@
         "row": 506
       }
     },
+    "concept-organicism": {
+      "conceptId": "concept-organicism",
+      "summary": "Organicism is the philosophical position that the universe and its parts, including human societies, should be regarded as alive and naturally ordered, much like a living organism. Its elements are not dormant things but dynamic components of an ever-changing whole system. Organicism is related to but distinct from holism, which it prefigures: holism is applied broadly to part–whole interconnections, as in anthropology and sociology, whereas organicism has traditionally been applied only in philosophy and biology.",
+      "wikipedia": {
+        "title": "Organicism",
+        "url": "https://en.wikipedia.org/wiki/Organicism",
+        "description": "Conception of society as a living organism",
+        "extract": "Organicism is the philosophical position that states that the universe and its various parts (including human societies) ought to be considered alive and naturally ordered, much like a living organism. Vital to the position is the idea that organicistic elements are not dormant \"things\" per se but rather dynamic components in a comprehensive system that is, as a whole, everchanging. Organicism is related to but remains distinct from holism insofar as it prefigures holism; while the latter concept is applied more broadly to universal part-whole interconnections such as in anthropology and sociology, the former is traditionally applied only in philosophy and biology. Furthermore, organicism is incongruous with reductionism because of organicism's consideration of \"both bottom-up and top-down causation\". Regarded as a fundamental tenet in natural philosophy, organicism has remained a vital current in modern thought, alongside both reductionism and mechanism, that has guided scientific inquiry since the early 17th century.\nThough there remains dissent among scientific historians concerning organicism's pregeneration, most scholars agree on Ancient Athens as its birthplace. Surfacing in Athenian writing in the 4th-century BC, Plato was among the first philosophers to consider the universe an intelligent living (almost sentient) being, which he posits in his Philebus and Timaeus. At the turn of the 18th-century, Immanuel Kant championed a revival of organicisitic thought by stressing, in his written works, \"the inter-relatedness of the organism and its parts[,] and the circular causality\" inherent to the inextricable entanglement of the greater whole.\nOrganicism flourished for a period during the German romanticism intellectual movement and was a position considered by Friedrich Wilhelm Joseph Schelling to be an important principle in the burgeoning field of biological studies. Within contemporary biology, organicism stresses the organization (particularly the self-organizing properties) rather than the composition (the reduction into biological components) of organisms. John Scott Haldane was the first modern biologist to use the term to expand his philosophical stance in 1917; other 20th-century academics and professionals, such as Theodor Adorno and Albert Dalcq, have followed in Haldane's wake.\nProperly scientific interest in organicist biology has recently been revived with the extended evolutionary synthesis.",
+        "revisionId": 1391342824,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 695
+      }
+    },
     "concept-organizational-complexity": {
       "conceptId": "concept-organizational-complexity",
       "summary": "Complexity theory and organisations applies the study of complex systems to strategic management and organisational studies. Drawing on natural-science research into uncertainty and non-linearity, it emphasises interactions and the feedback loops that constantly change systems, which are unpredictable yet constrained by order-generating rules. It is used to understand how organisations adapt to their environments and cope with uncertainty, treating them as dynamic networks of interactions.",
@@ -11495,6 +11659,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 117
+      }
+    },
+    "concept-paradigm-shift": {
+      "conceptId": "concept-paradigm-shift",
+      "summary": "A paradigm shift is a fundamental change in the basic concepts and experimental practices of a scientific discipline. The concept was introduced into the philosophy of science, and into common language, by the American physicist and philosopher Thomas Kuhn in The Structure of Scientific Revolutions (1962). Although Kuhn restricted it to the natural sciences, it has since been used in many non-scientific contexts for a profound change in a fundamental model or perception of events.",
+      "wikipedia": {
+        "title": "Paradigm shift",
+        "url": "https://en.wikipedia.org/wiki/Paradigm_shift",
+        "description": "Fundamental change in ideas and practices within a scientific discipline",
+        "extract": "A paradigm shift is a fundamental change in the basic concepts and experimental practices of a scientific discipline. It is a concept in the philosophy of science that was introduced and brought into the common lexicon by the American physicist and philosopher Thomas Kuhn. Even though Kuhn restricted the use of the term to the natural sciences, the concept of a paradigm shift has also been used in numerous non-scientific contexts to describe a profound change in a fundamental model or perception of events.\nKuhn presented his notion of a paradigm shift in his influential book The Structure of Scientific Revolutions (1962).\nKuhn contrasts paradigm shifts, which characterize a scientific revolution, to the activity of normal science, which he describes as scientific work done within a prevailing framework or paradigm. Paradigm shifts arise when the dominant paradigm under which normal science operates is rendered incompatible with new phenomena, facilitating the adoption of a new theory or paradigm.\nAs one commentator summarizes:",
+        "revisionId": 1391457115,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [
+        "Thomas Kuhn"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 696
       }
     },
     "concept-pareto-distribution": {
@@ -12048,6 +12235,30 @@
         "row": 502
       }
     },
+    "concept-post-normal-science": {
+      "conceptId": "concept-post-normal-science",
+      "summary": "Post-normal science (PNS), developed in the 1990s by Silvio Funtowicz and Jerome R. Ravetz, is a problem-solving strategy for situations where \"facts [are] uncertain, values in dispute, stakes high and decisions urgent\", as is common in policy-relevant research. In such situations it recommends temporarily setting aside the traditional scientific ideal of truth and concentrating on quality, as assessed by internal and extended peer communities. It complements analysis based on risk and cost–benefit methods.",
+      "wikipedia": {
+        "title": "Post-normal science",
+        "url": "https://en.wikipedia.org/wiki/Post-normal_science",
+        "description": "Problem-solving strategy",
+        "extract": "Post-normal science (PNS) was developed in the 1990s by Silvio Funtowicz and Jerome R. Ravetz. It is a problem-solving strategy appropriate when \"facts [are] uncertain, values in dispute, stakes high and decisions urgent\", conditions often present in policy-relevant research. In those situations, PNS recommends suspending temporarily the traditional scientific ideal of truth, concentrating on quality as assessed by internal and extended peer communities.\nPNS can be considered as complementing the styles of analysis based on risk and cost-benefit analysis prevailing at that time and integrating concepts of a new critical science developed in previous works by the same authors.\nPNS is not a new scientific method following Aristotle and Bacon, a new paradigm in the Kuhnian sense, or an attempt to reach a new 'normal'. It is instead, a set of insights to guide actionable and robust knowledge production for policy decision making and action in challenges like pandemics, ecosystems collapse, biodiversity loss and, in general, sustainability transitions.",
+        "revisionId": 1388739047,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Silvio Funtowicz",
+        "Jerome Ravetz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 691
+      }
+    },
     "concept-power-grids": {
       "conceptId": "concept-power-grids",
       "summary": "An electrical grid is an interconnected network that delivers electricity from producers to consumers. It consists of power stations, substations that step voltage up or down, transmission lines that carry power over long distances, and distribution to customers at the required service voltage. Power stations are typically built near energy sources and far from dense populations, and grids can cover whole countries or continents.",
@@ -12368,6 +12579,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 173
+      }
+    },
+    "concept-process-philosophy": {
+      "conceptId": "concept-process-philosophy",
+      "summary": "Process philosophy, also called the ontology of becoming, is an approach that identifies processes, changes or shifting relationships as the only real experience of everyday life. Against the classical view of change as illusory (Parmenides) or accidental (Aristotle), it takes transient occasions of change or becoming as the most fundamental things of the real world — whereas classical ontology since Plato and Aristotle has treated reality as made of enduring substances to which processes are subordinate.",
+      "wikipedia": {
+        "title": "Process philosophy",
+        "url": "https://en.wikipedia.org/wiki/Process_philosophy",
+        "description": "Philosophical approach",
+        "extract": "Process philosophy (also ontology of becoming or processism) is an approach in philosophy that identifies processes, changes, or shifting relationships as the only real experience of everyday living. In opposition to the classical view of change as illusory (as argued by Parmenides) or accidental (as argued by Aristotle), process philosophy posits transient occasions of change or becoming as the most fundamental things of the ordinary everyday real world.\nSince the time of Plato and Aristotle, classical ontology has posited ordinary world reality as constituted of enduring substances, to which transient processes are ontologically subordinate, if they are not denied. If Socrates changes, becomes sick, Socrates is still the same (the substance of Socrates being the same), and change (his sickness) only glides over his substance: change is accidental, and devoid of primary reality, whereas the substance is essential.\nIn physics, Ilya Prigogine distinguishes between the \"physics of being\" and the \"physics of becoming\". Process philosophy covers not just scientific intuitions and experiences, but can be used as a conceptual bridge to facilitate discussions among religion, philosophy, and science.\nProcess philosophy is sometimes classified as closer to continental philosophy than analytic philosophy, because it is usually only taught in continental philosophy departments. However, other sources state that process philosophy should be placed somewhere in the middle between the poles of analytic versus continental methods in contemporary philosophy.",
+        "revisionId": 1386032974,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Alfred North Whitehead"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 688
       }
     },
     "concept-prospect-theory": {
@@ -12880,6 +13114,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 231
+      }
+    },
+    "concept-reductionism": {
+      "conceptId": "concept-reductionism",
+      "summary": "Reductionism is any of several related philosophical ideas about how phenomena can be described in terms of simpler or more fundamental ones. It is also described as the position that interprets a complex system as the sum of its parts, in contrast to holism. It tends to focus on the small, predictable details of a system and is often associated with philosophies such as emergence, materialism and determinism.",
+      "wikipedia": {
+        "title": "Reductionism",
+        "url": "https://en.wikipedia.org/wiki/Reductionism",
+        "description": "Philosophical view explaining systems in terms of smaller parts",
+        "extract": "Reductionism is any of several related philosophical ideas regarding the associations between phenomena which can be described in terms of simpler or more fundamental phenomena. It is also described as an intellectual and philosophical position that interprets a complex system as the sum of its parts, contrary to holism. Reductionism tends to focus on the small, predictable details of a system and is often associated with various philosophies like emergence, materialism, and determinism.",
+        "revisionId": 1388663125,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 684
       }
     },
     "concept-redundancy-engineering": {
@@ -15293,6 +15548,30 @@
         "row": 483
       }
     },
+    "concept-supervenience": {
+      "conceptId": "concept-supervenience",
+      "summary": "In philosophy, supervenience is a relation between sets of properties or facts: X supervenes on Y if and only if some difference in Y is necessary for any difference in X to be possible. It interests philosophers because it differs from nearby relations such as entailment — some hold that A can supervene on B without being entailed by B, which makes it puzzling why changes in A should require changes in B.",
+      "wikipedia": {
+        "title": "Supervenience",
+        "url": "https://en.wikipedia.org/wiki/Supervenience",
+        "description": "Relation between sets of properties or facts",
+        "extract": "In philosophy, supervenience refers to a relation between sets of properties or sets of facts. X is said to supervene on Y if and only if some difference in Y is necessary for any difference in X to be possible.\nExamples of supervenience, in which case the truth values of some propositions cannot vary unless the truth values of some other propositions vary, include:\nSupervenience is of interest to philosophers because it differs from other nearby relations, for example entailment. Some philosophers believe it possible for some A to supervene on some B without being entailed by B. In such cases it may seem puzzling why A should supervene on B and equivalently why changes in A should require changes in B. Two important applications of supervenience involve cases like this. One of these is the supervenience of mental properties (like the sensation of pain) on physical properties (like the firing of 'pain neurons'). A second is the supervenience of normative facts (facts about how things ought to be) on natural facts (facts about how things are).\nThe possibility of \"supervenience without entailment\" or \"supervenience without reduction\" is contested territory among philosophers.",
+        "revisionId": 1389530896,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "Donald Davidson",
+        "Jaegwon Kim"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 686
+      }
+    },
     "concept-supply-chains": {
       "conceptId": "concept-supply-chains",
       "summary": "A supply chain is a complex logistics system of facilities that convert raw materials into finished products and distribute them to end customers; supply chain management optimises the flow of goods through its distribution channels. Used products may re-enter the chain wherever their residual value is recyclable. Supply chains are linked to value chains, and suppliers are often organised in tiers, with first-tier, or direct, suppliers supplying the client directly.",
@@ -15829,6 +16108,29 @@
         "row": 484
       }
     },
+    "concept-systems-philosophy": {
+      "conceptId": "concept-systems-philosophy",
+      "summary": "Systems philosophy is a discipline that aims to build a new philosophy, in the sense of a worldview, from systems concepts. Ervin Laszlo first described it in his 1972 book Introduction to Systems Philosophy: Toward a New Paradigm of Contemporary Thought. It has been called the reorientation of thought and worldview that follows from introducing \"systems\" as a new scientific paradigm.",
+      "wikipedia": {
+        "title": "Systems philosophy",
+        "url": "https://en.wikipedia.org/wiki/Systems_philosophy",
+        "description": "Philosophy discipline",
+        "extract": "Systems philosophy is a discipline aimed at constructing a new philosophy (in the sense of worldview) by using systems concepts. The discipline was first described by Ervin Laszlo in his 1972 book Introduction to Systems Philosophy: Toward a New Paradigm of Contemporary Thought. It has been described as the \"reorientation of thought and world view ensuing from the introduction of \"systems\" as a new scientific paradigm\".",
+        "revisionId": 1381510784,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ervin László"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 693
+      }
+    },
     "concept-systems-theory": {
       "conceptId": "concept-systems-theory",
       "summary": "Systems theory is the transdisciplinary study of systems: cohesive groups of interrelated, interdependent natural or artificial components. A system has boundaries, is shaped by its context, structure and function, and is expressed through its relations with other systems; it is \"more than the sum of its parts\" when it shows synergy or emergent behaviour. Changing one part can affect the others and the whole, and systems theory aims to model a system's dynamics, constraints and relations and to find principles that apply at every level of nesting.",
@@ -16148,6 +16450,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 418
+      }
+    },
+    "concept-transdisciplinarity": {
+      "conceptId": "concept-transdisciplinarity",
+      "summary": "Transdisciplinarity is an approach that iteratively weaves together knowledge systems, skills, methods, values and expertise in inclusive collaborations that bridge academic disciplines and community perspectives, to produce transformative responses to complex societal challenges. Whereas multidisciplinarity studies a subject from several separate disciplines and interdisciplinarity integrates them, transdisciplinarity goes beyond academia by involving societal partners in co-creating knowledge that combines scientific and practical expertise.",
+      "wikipedia": {
+        "title": "Transdisciplinarity",
+        "url": "https://en.wikipedia.org/wiki/Transdisciplinarity",
+        "description": "Research that bridges academic disciplines",
+        "extract": "Transdisciplinarity is an approach that iteratively interweaves knowledge systems, skills, methodologies, values and fields of expertise within inclusive and innovative collaborations that bridge academic disciplines and community perspectives, to develop transformative outcomes that respond to complex societal challenges.\nWhile Multidisciplinarity involves studying a subject from multiple disciplines that maintain their separate identities, and Interdisciplinarity integrates these perspectives to create something greater than the sum of its parts, Transdisciplinarity extends beyond academia by involving societal partners in co-creating knowledge that combines scientific and practical expertise to develop solutions with direct impact on society.",
+        "revisionId": 1389246174,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Jean Piaget"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 692
       }
     },
     "concept-transfer-entropy": {
@@ -17232,6 +17557,20 @@
         "row": 579
       }
     },
+    "Alfred Korzybski": {
+      "name": "Alfred Korzybski",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Alfred Korzybski",
+        "url": "https://en.wikipedia.org/wiki/Alfred_Korzybski",
+        "description": "Polish-American scholar and philosopher (1879–1950)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 669
+      }
+    },
     "Alfred Lotka": {
       "name": "Alfred Lotka",
       "researcherId": "person-alfred-lotka",
@@ -17244,6 +17583,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 99
+      }
+    },
+    "Alfred North Whitehead": {
+      "name": "Alfred North Whitehead",
+      "researcherId": "person-alfred-north-whitehead",
+      "wikipedia": {
+        "title": "Alfred North Whitehead",
+        "url": "https://en.wikipedia.org/wiki/Alfred_North_Whitehead",
+        "description": "English mathematician and philosopher (1861–1947)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 658
       }
     },
     "Alfred Russel Wallace": {
@@ -18912,6 +19265,20 @@
         "row": 613
       }
     },
+    "Donald Davidson": {
+      "name": "Donald Davidson",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Donald Davidson (philosopher)",
+        "url": "https://en.wikipedia.org/wiki/Donald_Davidson_(philosopher)",
+        "description": "American philosopher (1917–2003)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 654
+      }
+    },
     "Donald Hebb": {
       "name": "Donald Hebb",
       "researcherId": "person-donald-hebb",
@@ -19402,6 +19769,20 @@
         "row": 497
       }
     },
+    "Ervin László": {
+      "name": "Ervin László",
+      "researcherId": "person-ervin-laszlo",
+      "wikipedia": {
+        "title": "Ervin László",
+        "url": "https://en.wikipedia.org/wiki/Ervin_L%C3%A1szl%C3%B3",
+        "description": "Hungarian philosopher, theorist and pianist (1932–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 664
+      }
+    },
     "Erwin Schrödinger": {
       "name": "Erwin Schrödinger",
       "researcherId": "person-erwin-schrodinger",
@@ -19780,6 +20161,20 @@
         "row": 150
       }
     },
+    "Félix Guattari": {
+      "name": "Félix Guattari",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Félix Guattari",
+        "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Guattari",
+        "description": "French psychoanalyst and social activist (1930–1992)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 666
+      }
+    },
     "Gabriel Tarde": {
       "name": "Gabriel Tarde",
       "researcherId": "person-gabriel-tarde",
@@ -19876,6 +20271,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 93
+      }
+    },
+    "George Box": {
+      "name": "George Box",
+      "researcherId": "person-george-box",
+      "wikipedia": {
+        "title": "George E. P. Box",
+        "url": "https://en.wikipedia.org/wiki/George_E._P._Box",
+        "description": "British statistician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 659
       }
     },
     "George Henry Lewes": {
@@ -20044,6 +20453,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 583
+      }
+    },
+    "Gilles Deleuze": {
+      "name": "Gilles Deleuze",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Gilles Deleuze",
+        "url": "https://en.wikipedia.org/wiki/Gilles_Deleuze",
+        "description": "French philosopher (1925–1995)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 665
       }
     },
     "Giorgio Parisi": {
@@ -20508,6 +20931,20 @@
         "row": 26
       }
     },
+    "Hilary Putnam": {
+      "name": "Hilary Putnam",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Hilary Putnam",
+        "url": "https://en.wikipedia.org/wiki/Hilary_Putnam",
+        "description": "American mathematician and philosopher (1926–2016)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 656
+      }
+    },
     "Hiroaki Kitano": {
       "name": "Hiroaki Kitano",
       "researcherId": "person-hiroaki-kitano",
@@ -20872,6 +21309,20 @@
         "row": 217
       }
     },
+    "Jaegwon Kim": {
+      "name": "Jaegwon Kim",
+      "researcherId": "person-jaegwon-kim",
+      "wikipedia": {
+        "title": "Jaegwon Kim",
+        "url": "https://en.wikipedia.org/wiki/Jaegwon_Kim",
+        "description": "Korean-American philosopher (1934–2019)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 655
+      }
+    },
     "James Alfred Ewing": {
       "name": "James Alfred Ewing",
       "researcherId": null,
@@ -21222,6 +21673,20 @@
         "row": 417
       }
     },
+    "Jean Piaget": {
+      "name": "Jean Piaget",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jean Piaget",
+        "url": "https://en.wikipedia.org/wiki/Jean_Piaget",
+        "description": "Swiss psychologist (1896–1980)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 663
+      }
+    },
     "Jean-Jacques Rousseau": {
       "name": "Jean-Jacques Rousseau",
       "researcherId": null,
@@ -21276,6 +21741,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 356
+      }
+    },
+    "Jerome Ravetz": {
+      "name": "Jerome Ravetz",
+      "researcherId": "person-jerome-ravetz",
+      "wikipedia": {
+        "title": "Jerome Ravetz",
+        "url": "https://en.wikipedia.org/wiki/Jerome_Ravetz",
+        "description": "American philosopher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 662
+      }
+    },
+    "Jerry Fodor": {
+      "name": "Jerry Fodor",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Jerry Fodor",
+        "url": "https://en.wikipedia.org/wiki/Jerry_Fodor",
+        "description": "American philosopher (1935–2017)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 657
       }
     },
     "Jessica Flack": {
@@ -21528,6 +22021,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 629
+      }
+    },
+    "John Stuart Mill": {
+      "name": "John Stuart Mill",
+      "researcherId": "person-john-stuart-mill",
+      "wikipedia": {
+        "title": "John Stuart Mill",
+        "url": "https://en.wikipedia.org/wiki/John_Stuart_Mill",
+        "description": "English politician and philosopher (1806–1873)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 653
       }
     },
     "John Urry": {
@@ -22536,6 +23043,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 348
+      }
+    },
+    "Manuel DeLanda": {
+      "name": "Manuel DeLanda",
+      "researcherId": "person-manuel-delanda",
+      "wikipedia": {
+        "title": "Manuel DeLanda",
+        "url": "https://en.wikipedia.org/wiki/Manuel_DeLanda",
+        "description": "Mexican-American writer, artist, and philosopher"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 667
       }
     },
     "Marc Barthelemy": {
@@ -23994,6 +24515,20 @@
         "row": 623
       }
     },
+    "Pierre-Simon Laplace": {
+      "name": "Pierre-Simon Laplace",
+      "researcherId": "person-pierre-simon-laplace",
+      "wikipedia": {
+        "title": "Pierre-Simon Laplace",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Simon_Laplace",
+        "description": "French polymath (1749–1827)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 660
+      }
+    },
     "Pieter Abbeel": {
       "name": "Pieter Abbeel",
       "researcherId": null,
@@ -24890,6 +25425,20 @@
         "row": 330
       }
     },
+    "Silvio Funtowicz": {
+      "name": "Silvio Funtowicz",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Silvio Funtowicz",
+        "url": "https://en.wikipedia.org/wiki/Silvio_Funtowicz",
+        "description": "Philosopher of science"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 661
+      }
+    },
     "Simon Levin": {
       "name": "Simon Levin",
       "researcherId": "person-simon-levin",
@@ -25224,6 +25773,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 433
+      }
+    },
+    "Thomas Kuhn": {
+      "name": "Thomas Kuhn",
+      "researcherId": "person-thomas-kuhn",
+      "wikipedia": {
+        "title": "Thomas Kuhn",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Kuhn",
+        "description": "American philosopher (1922–1996)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 668
       }
     },
     "Thomas Liggett": {

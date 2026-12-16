@@ -432,6 +432,26 @@
       "url": "https://en.wikipedia.org/wiki/Alfred_J._Lotka",
       "fetched": "2026-12-16"
     },
+    "Alfred Korzybski": {
+      "status": "ok",
+      "title": "Alfred Korzybski",
+      "pageId": 784,
+      "revisionId": 1390880810,
+      "description": "Polish-American scholar and philosopher (1879–1950)",
+      "extract": "Alfred Habdank Skarbek Korzybski (/kɔːrˈzɪbski, kəˈʒɪpski/ ⓘ kor-ZIB-skee, kə-ZHIP-skee; Polish: [ˈalfrɛt kɔˈʐɨpskʲi]; July 3, 1879 – March 1, 1950) was a Polish-American philosopher and independent scholar who developed a field called general semantics, which he viewed as both distinct from, and more encompassing than, the field of semantics.\nHe is most notable for proposing that human knowledge of the world is limited both by the human nervous system and the languages humans have developed, and thus no one can have direct access to reality, given that the most we can know is that which is filtered through the brain's responses to reality. His best known dictum is \"The map is not the territory\". Many of his ideas and theories were presented in his book Science and Sanity (1933), which became the foundational text of general semantics.",
+      "url": "https://en.wikipedia.org/wiki/Alfred_Korzybski",
+      "fetched": "2026-12-16"
+    },
+    "Alfred North Whitehead": {
+      "status": "ok",
+      "title": "Alfred North Whitehead",
+      "pageId": 43395,
+      "revisionId": 1391904193,
+      "description": "English mathematician and philosopher (1861–1947)",
+      "extract": "Alfred North Whitehead (15 February 1861 – 30 December 1947) was an English mathematician and philosopher. He created the philosophical school known as process philosophy, which has been applied in a wide variety of disciplines, including ecology, theology, education, physics, biology, economics and psychology.\nIn his early career Whitehead wrote primarily on mathematics, logic and physics. He wrote the three-volume Principia Mathematica (1910–1913), with his former student Bertrand Russell. Principia Mathematica is considered one of the twentieth century's most important works in mathematical logic, and placed 23rd in a list of the top 100 English-language nonfiction books of the twentieth century by Modern Library.\nBeginning in the late 1910s and early 1920s, Whitehead gradually turned his attention from mathematics to philosophy of science, and finally to metaphysics. He developed a comprehensive metaphysical system which radically departed from most of Western philosophy. Whitehead argued that reality consists of processes rather than material objects, and that processes are best defined by their relations with other processes, thus rejecting the theory that reality is fundamentally constructed by bits of matter that exist independently of one another. Whitehead's philosophical works – particularly Process and Reality – are regarded as the foundational texts of process philosophy.\nWhitehead's process philosophy argues that \"there is urgency in coming to see the world as a web of interrelated processes of which we are integral parts, so that all of our choices and actions have consequences for the world around us.\" For this reason, one of the most promising applications of Whitehead's thought in the 21st century has been in the area of ecological civilisation and environmental ethics pioneered by John B. Cobb.",
+      "url": "https://en.wikipedia.org/wiki/Alfred_North_Whitehead",
+      "fetched": "2026-12-16"
+    },
     "Alfred Russel Wallace": {
       "status": "ok",
       "title": "Alfred Russel Wallace",
@@ -484,6 +504,16 @@
       "description": "Subfield of information theory and computer science",
       "extract": "Algorithmic information theory (AIT) is a branch of theoretical computer science that concerns itself with the relationship between computation and information of computably generated objects (as opposed to stochastically generated), such as strings or any other data structure. In other words, it is shown within algorithmic information theory that computational incompressibility \"mimics\" (except for a constant that only depends on the chosen universal programming language) the relations or inequalities found in information theory. According to Gregory Chaitin, it is \"the result of putting Shannon's information theory and Turing's computability theory into a cocktail shaker and shaking vigorously.\"\nBesides the formalization of a universal measure for irreducible information content of computably generated objects, some main achievements of AIT were to show that: in fact algorithmic complexity follows (in the self-delimited case) the same inequalities (except for a constant) that entropy does, as in classical information theory; randomness is incompressibility; and, within the realm of randomly generated software, the probability of occurrence of any data structure is of the order of the shortest program that generates it when running on a universal machine.\nAIT principally studies measures of irreducible information content of strings (or other data structures). Because most mathematical objects can be described in terms of strings, or as the limit of a sequence of strings, it can be used to study a wide variety of mathematical objects, including integers. One of the main motivations behind AIT is the very study of the information carried by mathematical objects as in the field of metamathematics, e.g., as shown by the incompleteness results mentioned below. Other main motivations came from surpassing the limitations of classical information theory for single and fixed objects, formalizing the concept of randomness, and finding a meaningful probabilistic inference without prior knowledge of the probability distribution (e.g., whether it is independent and identically distributed, Markovian, or even stationary). In this way, AIT is known to be basically founded upon three main mathematical concepts and the relations between them: algorithmic complexity, algorithmic randomness, and algorithmic probability.",
       "url": "https://en.wikipedia.org/wiki/Algorithmic_information_theory",
+      "fetched": "2026-12-16"
+    },
+    "All models are wrong": {
+      "status": "ok",
+      "title": "All models are wrong",
+      "pageId": 44732699,
+      "revisionId": 1387594851,
+      "description": "Aphorism in statistics",
+      "extract": "\"All models are wrong\" is a common aphorism in statistics, and science more generally. It is often expanded as \"All models are wrong, but some are useful\". The aphorism acknowledges that statistical models always fall short of the complexities of reality but can still be useful nonetheless. The aphorism is generally attributed to George E. P. Box, a British statistician, although the underlying concept predates Box's writings.",
+      "url": "https://en.wikipedia.org/wiki/All_models_are_wrong",
       "fetched": "2026-12-16"
     },
     "Alliance": {
@@ -918,6 +948,16 @@
       "description": "Indian computer scientist",
       "extract": "Ashish Vaswani is an Indian computer scientist and entrepreneur. He conducted research at Google Brain, co-founded Adept AI, and was co-founder and chief executive officer of Essential AI. As of June 2026, Vaswani, along with Essential AI, was acqui-hired by Nvidia.\nVaswani is a co-author of the 2017 paper \"Attention Is All You Need\", which introduced the Transformer neural network architecture. The Transformer model has been used in the development of subsequent NLP models BERT, ChatGPT, and their successors.",
       "url": "https://en.wikipedia.org/wiki/Ashish_Vaswani",
+      "fetched": "2026-12-16"
+    },
+    "Assemblage (philosophy)": {
+      "status": "ok",
+      "title": "Assemblage (philosophy)",
+      "pageId": 49610247,
+      "revisionId": 1357627962,
+      "description": "Philosophical concept of social action",
+      "extract": "Assemblage (from everyday French: agencement, \"arrangement, layout\") is a philosophical concept developed by Gilles Deleuze and Félix Guattari. It refers to a set of connections that come together for a period of time and produce a recognizable behavior or effect. Deleuze and Guattari refer to the connections which make up an assemblage as 'lines', such as a line of flight.\nThe concept has subsequently been taken up by other theorists, such as Bruno Latour, Madeleine Akrich and Michel Callon who developed actor–network theory, Manuel DeLanda in his work on assemblage theory, and Jane Bennett who combines Latour with Deleuze and Guattari forming her own assemblage theory. Bennett’s assemblage thinking has influenced environmental philosophy (e.g. Timothy Morton’s Hyperobjects), political theory (e.g. William Connolly’s work on complexity and politics), and new materialism (e.g. Rosi Braidotti, Karen Barad).\nAssemblage is a philosophical concept used when studying ontological diversity of agency, which means redistributing the capacity to act from an individual to a socio-material network of people, things, and narratives. Also known as assemblage theory or assemblage thinking, this philosophical approach frames social complexity through fluidity, exchangeability, and their connectivity. The central thesis is that people do not act predominantly according to personal agency; rather, human action requires material interdependencies and networks of discursive devices distributed across legal, geographical, cultural, or economic infrastructures.\nThe similarities among these versions include a relational view of social reality in which human action results from shifting interdependencies between material, narrative, social, and geographic elements. The theories have in common an account for emergent qualities that result from associations between human and non-human. In other words, an assemblage approach asserts that, within a body, the relationships of component parts are not stable and fixed; rather, they can be displaced and replaced within and among other bodies, thus approaching systems through relations of exteriority.",
+      "url": "https://en.wikipedia.org/wiki/Assemblage_(philosophy)",
       "fetched": "2026-12-16"
     },
     "Assembly Theory": {
@@ -3980,6 +4020,16 @@
       "url": "https://en.wikipedia.org/wiki/Don_Norman",
       "fetched": "2026-12-16"
     },
+    "Donald Davidson (philosopher)": {
+      "status": "ok",
+      "title": "Donald Davidson (philosopher)",
+      "pageId": 295750,
+      "revisionId": 1389454331,
+      "description": "American philosopher (1917–2003)",
+      "extract": "Donald Herbert Davidson (March 6, 1917 – August 30, 2003) was an American philosopher and the Slusser Professor of Philosophy at the University of California, Berkeley. He previously held teaching appointments at Stanford University, Rockefeller University, Princeton University, and the University of Chicago. Davidson was known for his charismatic personality and difficult writing style, as well as the systematic nature of his philosophy. His work exerted considerable influence in many areas of philosophy from the 1960s onward, particularly in philosophy of mind, philosophy of language, and action theory. Most of Davidson's influence was on analytic philosophy, but his work has attracted attention in continental philosophy, literary theory, and related areas.",
+      "url": "https://en.wikipedia.org/wiki/Donald_Davidson_(philosopher)",
+      "fetched": "2026-12-16"
+    },
     "Donald O. Hebb": {
       "status": "ok",
       "title": "Donald O. Hebb",
@@ -4668,6 +4718,16 @@
       "url": "https://en.wikipedia.org/wiki/Large_language_model",
       "fetched": "2026-12-16"
     },
+    "Emergentism": {
+      "status": "ok",
+      "title": "Emergentism",
+      "pageId": 783925,
+      "revisionId": 1370382654,
+      "description": "Philosophical view concerning consiousness",
+      "extract": "Emergentism is a philosophical position holding that complex systems possess properties, behaviors, or laws that arise from the interaction of their fundamental parts but are not reducible to or predictable from them. A property of a system is said to be emergent if it is a new outcome of some other properties of the system and their interaction, while it is itself different from them. Within philosophy of science, emergentism is analyzed both as it contrasts with and parallels reductionism.",
+      "url": "https://en.wikipedia.org/wiki/Emergentism",
+      "fetched": "2026-12-16"
+    },
     "Emergy": {
       "status": "ok",
       "title": "Emergy",
@@ -4986,6 +5046,16 @@
       "description": "Theoretical limit on rate of mutation",
       "extract": "In evolutionary biology and population genetics, the error threshold (or critical mutation rate) is a limit on the number of base pairs a self-replicating molecule may have before mutation will destroy the information in subsequent generations of the molecule. The error threshold is crucial to understanding \"Eigen's paradox\".\nThe error threshold is a concept in the origins of life (abiogenesis), in particular of very early life, before the advent of DNA. It is postulated that the first self-replicating molecules might have been small ribozyme-like RNA molecules. These molecules consist of strings of base pairs or \"digits\", and their order is a code that directs how the molecule interacts with its environment. All replication is subject to mutation error. During the replication process, each digit has a certain probability of being replaced by some other digit, which changes the way the molecule interacts with its environment, and may increase or decrease its fitness, or ability to reproduce, in that environment.",
       "url": "https://en.wikipedia.org/wiki/Error_threshold_(evolution)",
+      "fetched": "2026-12-16"
+    },
+    "Ervin László": {
+      "status": "ok",
+      "title": "Ervin László",
+      "pageId": 2378334,
+      "revisionId": 1387840111,
+      "description": "Hungarian philosopher, theorist and pianist (1932–2026)",
+      "extract": "Ervin László (Hungarian: [ˈɛrvin ˈlaːsloː]; 12 June 1932 – 29 June 2026) was a Hungarian-American philosopher of science, systems theorist, integral theorist and classical pianist. He was an advocate of the theory of quantum consciousness.",
+      "url": "https://en.wikipedia.org/wiki/Ervin_L%C3%A1szl%C3%B3",
       "fetched": "2026-12-16"
     },
     "Erwin Schrödinger": {
@@ -5846,6 +5916,16 @@
       "url": "https://en.wikipedia.org/wiki/Fundamental_diagram_of_traffic_flow",
       "fetched": "2026-12-16"
     },
+    "Félix Guattari": {
+      "status": "ok",
+      "title": "Félix Guattari",
+      "pageId": 11109,
+      "revisionId": 1391011407,
+      "description": "French psychoanalyst and social activist (1930–1992)",
+      "extract": "Pierre-Félix Guattari (/ɡwəˈtɑːri/ gwə-TAR-ee; French: [pjɛʁ feliks ɡwataʁi] ⓘ; 30 March 1930 – 29 August 1992) was a French psychoanalyst, political philosopher, semiotician, social activist, and screenwriter. He co-founded schizoanalysis with Gilles Deleuze, and created ecosophy independently of Arne Næss. He has become best known for his literary and philosophical collaborations with Deleuze, most notably Anti-Oedipus (1972) and A Thousand Plateaus (1980), the two volumes of their theoretical work Capitalism and Schizophrenia.",
+      "url": "https://en.wikipedia.org/wiki/F%C3%A9lix_Guattari",
+      "fetched": "2026-12-16"
+    },
     "Gabriel Tarde": {
       "status": "ok",
       "title": "Gabriel Tarde",
@@ -6040,6 +6120,16 @@
       "url": "https://en.wikipedia.org/wiki/George_David_Birkhoff",
       "fetched": "2026-12-16"
     },
+    "George E. P. Box": {
+      "status": "ok",
+      "title": "George E. P. Box",
+      "pageId": 2741338,
+      "revisionId": 1375304134,
+      "description": "British statistician",
+      "extract": "George Edward Pelham Box FRS (18 October 1919 – 28 March 2013) was a British statistician, who worked in the areas of quality control, time-series analysis, design of experiments, and Bayesian inference. He has been called \"one of the great statistical minds of the 20th century\". His quote \"All models are wrong but some are useful\" has been widely discussed.",
+      "url": "https://en.wikipedia.org/wiki/George_E._P._Box",
+      "fetched": "2026-12-16"
+    },
     "George Em Karniadakis": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -6186,6 +6276,16 @@
       "description": "Economic principle",
       "extract": "Gibrat's law, sometimes called Gibrat's rule of proportionate growth or the law of proportionate effect, is a rule defined by Robert Gibrat (1904–1980) in 1931 stating that the proportional rate of growth of a firm is independent of its absolute size. The law of proportionate growth gives rise to a firm size distribution that is log-normal.",
       "url": "https://en.wikipedia.org/wiki/Gibrat's_law",
+      "fetched": "2026-12-16"
+    },
+    "Gilles Deleuze": {
+      "status": "ok",
+      "title": "Gilles Deleuze",
+      "pageId": 12557,
+      "revisionId": 1386566440,
+      "description": "French philosopher (1925–1995)",
+      "extract": "Gilles Louis René Deleuze (18 January 1925 – 4 November 1995) was a French philosopher who, from the early 1950s until his death, wrote on a variety of subjects including ontology, social critique, film theory, and fine art. His most popular works were the two volumes of Capitalism and Schizophrenia: Anti-Oedipus (1972) and A Thousand Plateaus (1980), both co-written with long-term collaborator Félix Guattari. His metaphysical treatise Difference and Repetition (1968) is considered to be his magnum opus.\nA significant part of Deleuze's oeuvre is devoted to the radical reinterpretation of important figures in the history of philosophy including the Stoics, Leibniz, Hume, Kant, Nietzsche, Spinoza, and Bergson. A. W. Moore, citing Bernard Williams's criteria for a great thinker, ranks Deleuze among the \"greatest philosophers\". Although he once characterized himself as a \"pure metaphysician\", his concepts have influenced many fields and been applied across art, literary theory, musicology and sociology amongst others and is frequently associated with post-structuralism and postmodernism.",
+      "url": "https://en.wikipedia.org/wiki/Gilles_Deleuze",
       "fetched": "2026-12-16"
     },
     "Gillespie algorithm": {
@@ -6956,6 +7056,16 @@
       "description": null,
       "extract": "In applied mathematics, highly optimized tolerance (HOT) is a method of generating power law behavior in systems by including a global optimization principle. It was developed by Jean M. Carlson and John Doyle in the early 2000s. For some systems that display a characteristic scale, a global optimization term could potentially be added that would then yield power law behavior. It has been used to generate and describe internet-like graphs, forest fire models and may also apply to biological systems.",
       "url": "https://en.wikipedia.org/wiki/Highly_optimized_tolerance",
+      "fetched": "2026-12-16"
+    },
+    "Hilary Putnam": {
+      "status": "ok",
+      "title": "Hilary Putnam",
+      "pageId": 75233,
+      "revisionId": 1389963542,
+      "description": "American mathematician and philosopher (1926–2016)",
+      "extract": "Hilary Whitehall Putnam (/ˈpʌtnəm/; July 31, 1926 – March 13, 2016) was an American philosopher, mathematician, computer scientist, and figure in analytic philosophy in the second half of the 20th century. He contributed to the studies of philosophy of mind, philosophy of language, philosophy of mathematics, and philosophy of science. Outside philosophy, Putnam contributed to mathematics and computer science. Together with Martin Davis he developed the Davis–Putnam algorithm for the Boolean satisfiability problem and he helped demonstrate the unsolvability of Hilbert's tenth problem.\nPutnam applied equal scrutiny to his own philosophical positions as to those of others, subjecting each position to rigorous analysis until he exposed its flaws. As a result, he acquired a reputation for frequently changing his positions. In philosophy of mind, Putnam argued against the type-identity of mental and physical states based on his hypothesis of the multiple realizability of the mental, and for the concept of functionalism, an influential theory regarding the mind–body problem. Putnam also originated the computational theory of mind. In philosophy of language, along with Saul Kripke and others, he developed the causal theory of reference, and formulated an original theory of meaning, introducing the notion of semantic externalism based on a thought experiment called Twin Earth.\nIn philosophy of mathematics, Putnam and W. V. O. Quine developed the Quine–Putnam indispensability argument, an argument for the reality of mathematical entities, later espousing the view that mathematics is not purely logical, but \"quasi-empirical\". In epistemology, Putnam criticized the \"brain in a vat\" thought experiment, which appears to provide a powerful argument for epistemological skepticism, by challenging its coherence. In metaphysics, he originally espoused a position called metaphysical realism, but eventually became one of its most outspoken critics, first adopting a view he called \"internal realism\", which he later abandoned. Despite these changes of view, throughout his career Putnam remained committed to scientific realism, roughly the view that mature scientific theories are approximately true descriptions of ways things are.\nIn his later work, Putnam became increasingly interested in American pragmatism, Jewish philosophy, and ethics, engaging with a wider array of philosophical traditions. He also displayed an interest in metaphilosophy, seeking to \"renew philosophy\" from what he identified as narrow and inflated concerns. He was at times a politically controversial figure, especially for his involvement with the Progressive Labor Party in the late 1960s and early 1970s.",
+      "url": "https://en.wikipedia.org/wiki/Hilary_Putnam",
       "fetched": "2026-12-16"
     },
     "Hindsight bias": {
@@ -7980,6 +8090,16 @@
       "url": "https://en.wikipedia.org/wiki/Jacques_Monod",
       "fetched": "2026-12-16"
     },
+    "Jaegwon Kim": {
+      "status": "ok",
+      "title": "Jaegwon Kim",
+      "pageId": 2445375,
+      "revisionId": 1389541724,
+      "description": "Korean-American philosopher (1934–2019)",
+      "extract": "Jaegwon Kim (September 12, 1934 – November 27, 2019) was a Korean-American philosopher. At the time of his death, Kim was an emeritus professor of philosophy at Brown University. He also taught at several other leading American universities during his lifetime, including the University of Michigan, Cornell University, the University of Notre Dame, Johns Hopkins University, and Swarthmore College. He is best known for his work on mental causation, the mind–body problem and the metaphysics of supervenience and events. Key themes in his work include: a rejection of Cartesian metaphysics, the limitations of strict psychophysical identity, supervenience, and the individuation of events. Kim's work on these and other contemporary metaphysical and epistemological issues is well represented by the papers collected in Supervenience and Mind: Selected Philosophical Essays (1993).",
+      "url": "https://en.wikipedia.org/wiki/Jaegwon_Kim",
+      "fetched": "2026-12-16"
+    },
     "James A. Yorke": {
       "status": "ok",
       "title": "James A. Yorke",
@@ -8272,6 +8392,16 @@
       "url": "https://en.wikipedia.org/wiki/Jean_M._Carlson",
       "fetched": "2026-12-16"
     },
+    "Jean Piaget": {
+      "status": "ok",
+      "title": "Jean Piaget",
+      "pageId": 95274,
+      "revisionId": 1390063986,
+      "description": "Swiss psychologist (1896–1980)",
+      "extract": "Jean William Fritz Piaget (9 August 1896 – 16 September 1980) was a Swiss psychologist known for his work on child development. Piaget's theory of cognitive development and epistemological view are together called genetic epistemology.\nPiaget placed great importance on the education of children. As the Director of the International Bureau of Education, he declared in 1934 that \"only education is capable of saving our societies from possible collapse, whether violent, or gradual\". His theory of child development has been studied in pre-service education programs. Nowadays, educators and theorists working in the area of early childhood education persist in incorporating constructivist-based strategies.\nPiaget created the International Centre for Genetic Epistemology in Geneva in 1955 while on the faculty of the University of Geneva, and directed the center until his death in 1980. The number of collaborations that its founding made possible, and their impact, ultimately led to the Center being referred to in the scholarly literature as \"Piaget's factory\".\nAccording to Ernst von Glasersfeld, Piaget was \"the great pioneer of the constructivist theory of knowing\". His ideas were widely popularized in the 1960s. This then led to the emergence of the study of development as a major sub-discipline in psychology. By the end of the 20th century, he was second only to B. F. Skinner as the most-cited psychologist.",
+      "url": "https://en.wikipedia.org/wiki/Jean_Piaget",
+      "fetched": "2026-12-16"
+    },
     "Jean-Jacques Rousseau": {
       "status": "ok",
       "title": "Jean-Jacques Rousseau",
@@ -8318,6 +8448,26 @@
       "description": "American politician",
       "extract": "Jeff Howe (/haʊ/ HOW; born June 15, 1959) is an American politician and member of the Minnesota Senate. A member of the Republican Party of Minnesota, he represents District 13 in central Minnesota. He is a former member of the Minnesota House of Representatives, representing District 13A.",
       "url": "https://en.wikipedia.org/wiki/Jeff_Howe",
+      "fetched": "2026-12-16"
+    },
+    "Jerome Ravetz": {
+      "status": "ok",
+      "title": "Jerome Ravetz",
+      "pageId": 15716437,
+      "revisionId": 1379807303,
+      "description": "American philosopher",
+      "extract": "Jerome (Jerry) Ravetz is a philosopher of science. He is best known for his books analysing scientific knowledge from a social and ethical perspective, focusing on issues of quality. He is the co-author (with Silvio Funtowicz) of the NUSAP notational system and of Post-normal science. He is currently an Associate Fellow at the Institute for Science, Innovation and Society, University of Oxford.",
+      "url": "https://en.wikipedia.org/wiki/Jerome_Ravetz",
+      "fetched": "2026-12-16"
+    },
+    "Jerry Fodor": {
+      "status": "ok",
+      "title": "Jerry Fodor",
+      "pageId": 427994,
+      "revisionId": 1390676357,
+      "description": "American philosopher (1935–2017)",
+      "extract": "Jerry Alan Fodor (/ˈfoʊdər/ FOH-dər; April 22, 1935 – November 29, 2017) was an American philosopher and the author of works in the fields of philosophy of mind and cognitive science. His writings in these fields laid the groundwork for the modularity of mind and the language of thought hypotheses, and he is recognized as having had \"an enormous influence on virtually every portion of the philosophy of mind literature since 1960.\" At the time of his death in 2017, he held the position of State of New Jersey Professor of Philosophy, Emeritus, at Rutgers University, and had taught previously at the City University of New York Graduate Center and MIT.",
+      "url": "https://en.wikipedia.org/wiki/Jerry_Fodor",
       "fetched": "2026-12-16"
     },
     "Jessica Flack": {
@@ -8522,6 +8672,16 @@
       "description": "American scientist (1927–2011)",
       "extract": "John McCarthy (September 4, 1927 – October 24, 2011) was an American computer scientist and cognitive scientist. He was one of the founders of the discipline of artificial intelligence, and part of just a small group of artificial intelligence researchers in the 1950s and 1960s. He co-authored the proposal for the Dartmouth workshop which coined the term \"artificial intelligence\" (AI), led the development of the symbolic programming language family Lisp and had a large influence in the language ALGOL, popularized time-sharing, and created garbage collection.\nMcCarthy spent most of his career at Stanford University. He received many accolades and honors, such as the 1971 Turing Award for his contributions to the topic of AI, the United States National Medal of Science, and the Kyoto Prize.",
       "url": "https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)",
+      "fetched": "2026-12-16"
+    },
+    "John Stuart Mill": {
+      "status": "ok",
+      "title": "John Stuart Mill",
+      "pageId": 15626,
+      "revisionId": 1391315632,
+      "description": "English politician and philosopher (1806–1873)",
+      "extract": "John Stuart Mill (20 May 1806 – 7 May 1873) was an English philosopher, political economist, and politician. He was a paradigmatic philosopher of liberalism and has been described as \"the most influential English-speaking philosopher of the nineteenth century\" by the Stanford Encyclopedia of Philosophy. He conceived of liberty as justifying the freedom of the individual in opposition to unlimited state and social control, and formulated the Harm principle. He also advocated proportional representation, the emancipation of women, and the development of labour organisations and farm cooperatives, and has been classified as both a classical liberal and social liberal. Mill's philosophy has also been described as early market socialism.\nThe Columbia Encyclopedia describes Mill as occasionally coming \"close to socialism, a theory repugnant to his predecessors\". He was a proponent of the utilitarianism of his predecessor Jeremy Bentham, and contributed to the investigation of scientific methodology.\nA member of the Liberal Party and co-author of the early feminist work The Subjection of Women (1869), Mill was also the second Member of Parliament to call for women's suffrage after Henry Hunt in 1832. The contentions of his essay On Liberty (1859) remain highly influential: and a copy of the work is passed to the president of the Liberal Democrats (the successor party to Mill's own) as a symbol of office.",
+      "url": "https://en.wikipedia.org/wiki/John_Stuart_Mill",
       "fetched": "2026-12-16"
     },
     "John Urry (sociologist)": {
@@ -9082,6 +9242,16 @@
     },
     "Language Evolution": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Laplace's demon": {
+      "status": "ok",
+      "title": "Laplace's demon",
+      "pageId": 344793,
+      "revisionId": 1388773117,
+      "description": "Hypothetical all-predicting intellect",
+      "extract": "In the history of science, Laplace's demon was a notable articulation of the idea of scientific causal determinism, published in 1814 by Pierre-Simon Laplace. According to determinism, if someone (the demon) knows the precise location and momentum of every particle in the universe, their past and future values for any given time are entailed, and can be calculated from the laws of classical mechanics.",
+      "url": "https://en.wikipedia.org/wiki/Laplace's_demon",
       "fetched": "2026-12-16"
     },
     "Large deviations theory": {
@@ -9830,6 +10000,26 @@
       "description": "Spanish sociologist and politician",
       "extract": "Manuel Castells Oliván (Catalan: [kəsˈteʎs]; born 9 February 1942) is a Spanish sociologist. He is well known for his authorship of a trilogy of works, entitled The Information Age: Economy, Society and Culture. He is a scholar of the information society, communication and globalization.\nCastells is a full professor of sociology at the Open University of Catalonia (UOC) in Barcelona. He is also a university professor and the Wallis Annenberg Chair Professor of Communication Technology and Society at the University of Southern California's Annenberg School of Communication and Journalism in Los Angeles. Additionally, he is a professor emeritus of sociology and professor emeritus of city and regional planning at the University of California, Berkeley, where he taught for 24 years. He is also a fellow of St John's College at the University of Cambridge.\nThe 2000–2014 research survey of the Social Sciences Citation Index ranks him as the world's fifth most-cited social science scholar, and the foremost-cited communication scholar.\nIn 2012, Castells was awarded the Holberg Prize, for having \"shaped our understanding of the political dynamics of urban and global economies in the network society.\" In 2013, he was awarded the Balzan Prize for Sociology for \"his wide-ranging and imaginative thinking through of the implications of the great technological changes of our time.\"\nIn January 2020, he was appointed minister of universities in the second government of Pedro Sánchez in Spain, a position he held until his resignation in December 2021.",
       "url": "https://en.wikipedia.org/wiki/Manuel_Castells",
+      "fetched": "2026-12-16"
+    },
+    "Manuel DeLanda": {
+      "status": "ok",
+      "title": "Manuel DeLanda",
+      "pageId": 382019,
+      "revisionId": 1388651472,
+      "description": "Mexican-American writer, artist, and philosopher",
+      "extract": "Manuel DeLanda (born 1952) is a Mexican-American writer, artist and philosopher who has lived in New York City since 1975. He is a lecturer in architecture at the Princeton University School of Architecture and the University of Pennsylvania School of Design, where he teaches courses on the philosophy of urban history and the dynamics of cities as historical actors with an emphasis on the importance of self-organization and material culture in the understanding of a city. DeLanda also teaches architectural theory as an adjunct professor of architecture and urban design at the Pratt Institute and serves as the Gilles Deleuze Chair and Professor of Philosophy at the European Graduate School. He holds a BFA from the School of Visual Arts (1979) and a PhD in media and communication from the European Graduate School (2010).\nDeLanda was previously a visiting professor at the University of Southern California School of Architecture, where he taught an intensive two-week course in the spring 2012 term on self-organization and urbanity; adjunct associate professor at the Columbia University Graduate School of Architecture, Planning and Preservation from 1995 to 2006; and adjunct professor at Cooper Union's Irwin S. Chanin School of Architecture.",
+      "url": "https://en.wikipedia.org/wiki/Manuel_DeLanda",
+      "fetched": "2026-12-16"
+    },
+    "Map–territory relation": {
+      "status": "ok",
+      "title": "Map–territory relation",
+      "pageId": 398416,
+      "revisionId": 1386950688,
+      "description": "Relationship between an object and its representation",
+      "extract": "The map–territory relation is the relationship between an object and a representation of that object, as in the relation between a geographical territory and a map of it. Mistaking the map for the territory is a logical fallacy that occurs when someone confuses the semantics of a term with what it represents. Polish-American scientist and philosopher Alfred Korzybski remarked that \"the map is not the territory\" and that \"the word is not the thing\", encapsulating his view that an abstraction derived from something, or a reaction to it, is not the thing itself. Korzybski held that many people do confuse maps with territories, that is, confuse conceptual model of reality with reality itself. These ideas are crucial to general semantics, a system Korzybski originated.\nThe relationship has also been expressed in other terms, such as \"the model is not the data\", \"all models are wrong\", and Alan Watts's \"The menu is not the meal.\" The concept is thus quite relevant throughout ontology and applied ontology regardless of any connection to general semantics per se (or absence thereof). Its avatars are thus encountered in semantics, statistics, logistics, business administration, semiotics, and many other applications.\nA frequent coda to \"all models are wrong\" is that \"all models are wrong (but some are useful),\" which emphasizes the proper framing of recognizing map–territory differences—that is, how and why they are important, what to do about them, and how to live with them properly. The point is not that all maps are useless; rather, the point is simply to maintain critical thinking about the discrepancies: whether or not they are either negligible or significant in each context, how to reduce them (thus iterating a map, or any other model, to become a better version of itself), and so on.",
+      "url": "https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation",
       "fetched": "2026-12-16"
     },
     "Marc Barthelemy": {
@@ -10812,6 +11002,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Multiple realizability": {
+      "status": "ok",
+      "title": "Multiple realizability",
+      "pageId": 3909643,
+      "revisionId": 1378370933,
+      "description": "Thesis in the philosophy of mind",
+      "extract": "In the philosophy of mind, multiple realizability is the thesis that the same mental property, state, or event can be implemented by different physical properties, states, or events.\nPhilosophers of mind have used multiple realizability to argue that mental states are not the same as—and cannot be reduced to—physical states. They have also used it to defend or criticize many versions of functionalism, especially machine-state functionalism.",
+      "url": "https://en.wikipedia.org/wiki/Multiple_realizability",
+      "fetched": "2026-12-16"
+    },
     "Multiplex Networks": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -11484,6 +11684,16 @@
       "url": "https://en.wikipedia.org/wiki/Phase_transition",
       "fetched": "2026-12-16"
     },
+    "Organicism": {
+      "status": "ok",
+      "title": "Organicism",
+      "pageId": 1217056,
+      "revisionId": 1391342824,
+      "description": "Conception of society as a living organism",
+      "extract": "Organicism is the philosophical position that states that the universe and its various parts (including human societies) ought to be considered alive and naturally ordered, much like a living organism. Vital to the position is the idea that organicistic elements are not dormant \"things\" per se but rather dynamic components in a comprehensive system that is, as a whole, everchanging. Organicism is related to but remains distinct from holism insofar as it prefigures holism; while the latter concept is applied more broadly to universal part-whole interconnections such as in anthropology and sociology, the former is traditionally applied only in philosophy and biology. Furthermore, organicism is incongruous with reductionism because of organicism's consideration of \"both bottom-up and top-down causation\". Regarded as a fundamental tenet in natural philosophy, organicism has remained a vital current in modern thought, alongside both reductionism and mechanism, that has guided scientific inquiry since the early 17th century.\nThough there remains dissent among scientific historians concerning organicism's pregeneration, most scholars agree on Ancient Athens as its birthplace. Surfacing in Athenian writing in the 4th-century BC, Plato was among the first philosophers to consider the universe an intelligent living (almost sentient) being, which he posits in his Philebus and Timaeus. At the turn of the 18th-century, Immanuel Kant championed a revival of organicisitic thought by stressing, in his written works, \"the inter-relatedness of the organism and its parts[,] and the circular causality\" inherent to the inextricable entanglement of the greater whole.\nOrganicism flourished for a period during the German romanticism intellectual movement and was a position considered by Friedrich Wilhelm Joseph Schelling to be an important principle in the burgeoning field of biological studies. Within contemporary biology, organicism stresses the organization (particularly the self-organizing properties) rather than the composition (the reduction into biological components) of organisms. John Scott Haldane was the first modern biologist to use the term to expand his philosophical stance in 1917; other 20th-century academics and professionals, such as Theodor Adorno and Albert Dalcq, have followed in Haldane's wake.\nProperly scientific interest in organicist biology has recently been revived with the extended evolutionary synthesis.",
+      "url": "https://en.wikipedia.org/wiki/Organicism",
+      "fetched": "2026-12-16"
+    },
     "Organizational Complexity": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -11562,6 +11772,16 @@
       "description": "Algorithm used by Google Search to rank web pages",
       "extract": "PageRank (PR) is an algorithm used by Google Search to rank web pages in their search engine results. It is named after both the term \"web page\" and co-founder Larry Page. PageRank is a way of measuring the importance of website pages. According to Google:\nCurrently, PageRank is not the only algorithm used by Google to order search results, but it is the first algorithm that was used by the company, and it is the best known. As of September 24, 2019, all patents associated with PageRank have expired.",
       "url": "https://en.wikipedia.org/wiki/PageRank",
+      "fetched": "2026-12-16"
+    },
+    "Paradigm shift": {
+      "status": "ok",
+      "title": "Paradigm shift",
+      "pageId": 25081,
+      "revisionId": 1391457115,
+      "description": "Fundamental change in ideas and practices within a scientific discipline",
+      "extract": "A paradigm shift is a fundamental change in the basic concepts and experimental practices of a scientific discipline. It is a concept in the philosophy of science that was introduced and brought into the common lexicon by the American physicist and philosopher Thomas Kuhn. Even though Kuhn restricted the use of the term to the natural sciences, the concept of a paradigm shift has also been used in numerous non-scientific contexts to describe a profound change in a fundamental model or perception of events.\nKuhn presented his notion of a paradigm shift in his influential book The Structure of Scientific Revolutions (1962).\nKuhn contrasts paradigm shifts, which characterize a scientific revolution, to the activity of normal science, which he describes as scientific work done within a prevailing framework or paradigm. Paradigm shifts arise when the dominant paradigm under which normal science operates is rendered incompatible with new phenomena, facilitating the adoption of a new theory or paradigm.\nAs one commentator summarizes:",
+      "url": "https://en.wikipedia.org/wiki/Paradigm_shift",
       "fetched": "2026-12-16"
     },
     "Pareto distribution": {
@@ -12130,6 +12350,16 @@
       "url": "https://en.wikipedia.org/wiki/Pierre-Paul_Grass%C3%A9",
       "fetched": "2026-12-16"
     },
+    "Pierre-Simon Laplace": {
+      "status": "ok",
+      "title": "Pierre-Simon Laplace",
+      "pageId": 344783,
+      "revisionId": 1372453001,
+      "description": "French polymath (1749–1827)",
+      "extract": "Pierre-Simon, Marquis de Laplace (/ləˈplɑːs/; French: [pjɛʁ simɔ̃ laplas]; 23 March 1749 – 5 March 1827) was a French polymath, a scholar whose work has been instrumental in the fields of physics, astronomy, mathematics, engineering, statistics, and philosophy. He summarized and extended the work of his predecessors in his five-volume Mécanique céleste (Celestial Mechanics) (1799–1825). This work translated the geometric study of classical mechanics to one based on calculus, opening up a broader range of problems. Laplace also popularized and further confirmed Sir Isaac Newton's work. In statistics, the Bayesian interpretation of probability was developed mainly by Laplace.\nLaplace formulated Laplace's equation, and pioneered the Laplace transform which appears in many branches of mathematical physics, a field that he took a leading role in forming. The Laplacian differential operator, widely used in mathematics, is also named after him. He restated and developed the nebular hypothesis of the origin of the Solar System and was one of the first scientists to suggest an idea similar to that of a black hole, with Stephen Hawking stating that \"Laplace essentially predicted the existence of black holes\". He originated Laplace's demon, which is a hypothetical all-predicting intellect. He also refined Newton's calculation of the speed of sound to derive a more accurate measurement.\nLaplace is regarded as one of the greatest scientists of all time. Sometimes referred to as the French Newton or Newton of France, he has been described as possessing a phenomenal natural mathematical faculty superior to that of almost all of his contemporaries. He was Napoleon's examiner when Napoleon graduated from the École Militaire in Paris in 1785. Laplace became a Count of the Empire in 1806 and was named a marquis in 1817, after the Bourbon Restoration.",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Simon_Laplace",
+      "fetched": "2026-12-16"
+    },
     "Pieter Abbeel": {
       "status": "ok",
       "title": "Pieter Abbeel",
@@ -12258,6 +12488,16 @@
       "description": "Loop that increases an initial effect",
       "extract": "Positive feedback (exacerbating feedback, self-reinforcing feedback) is a process that occurs in a feedback loop where the outcome of a process reinforces the inciting process to build momentum. As such, these forces can exacerbate the effects of a small disturbance. That is, the effects of a perturbation on a system include an increase in the magnitude of the perturbation. That is, A produces more of B which in turn produces more of A. In contrast, a system in which the results of a change act to reduce or counteract it has negative feedback. Both concepts play an important role in science and engineering, including biology, chemistry, and cybernetics.\nMathematically, positive feedback is defined as a positive loop gain around a closed loop of cause and effect. That is, positive feedback is in phase with the input, in the sense that it adds to make the input larger. Positive feedback tends to cause system instability. When the loop gain is positive and above 1, there will typically be exponential growth, increasing oscillations, chaotic behavior or other divergences from equilibrium. System parameters will typically accelerate towards extreme values, which may damage or destroy the system, or may end with the system latched into a new stable state. Positive feedback may be controlled by signals in the system being filtered, damped, or limited, or it can be cancelled or reduced by adding negative feedback.\nPositive feedback is used in digital electronics to force voltages away from intermediate voltages into 0 and 1 states. On the other hand, thermal runaway is a type of positive feedback that can destroy semiconductor junctions. Positive feedback in chemical reactions can increase the rate of reactions and can lead to explosions. Positive feedback in mechanical design causes tipping-point, or over-centre, mechanisms to snap into position, for example, in switches and locking pliers. Out of control, it can cause bridges to collapse. Positive feedback in economic systems can cause boom-then-bust cycles. A familiar example of positive feedback is the loud squealing or howling sound produced by audio feedback in public address systems: the microphone picks up sound from its own loudspeakers, amplifies it, and sends it through the speakers again.",
       "url": "https://en.wikipedia.org/wiki/Positive_feedback",
+      "fetched": "2026-12-16"
+    },
+    "Post-normal science": {
+      "status": "ok",
+      "title": "Post-normal science",
+      "pageId": 1967161,
+      "revisionId": 1388739047,
+      "description": "Problem-solving strategy",
+      "extract": "Post-normal science (PNS) was developed in the 1990s by Silvio Funtowicz and Jerome R. Ravetz. It is a problem-solving strategy appropriate when \"facts [are] uncertain, values in dispute, stakes high and decisions urgent\", conditions often present in policy-relevant research. In those situations, PNS recommends suspending temporarily the traditional scientific ideal of truth, concentrating on quality as assessed by internal and extended peer communities.\nPNS can be considered as complementing the styles of analysis based on risk and cost-benefit analysis prevailing at that time and integrating concepts of a new critical science developed in previous works by the same authors.\nPNS is not a new scientific method following Aristotle and Bacon, a new paradigm in the Kuhnian sense, or an attempt to reach a new 'normal'. It is instead, a set of insights to guide actionable and robust knowledge production for policy decision making and action in challenges like pandemics, ecosystems collapse, biodiversity loss and, in general, sustainability transitions.",
+      "url": "https://en.wikipedia.org/wiki/Post-normal_science",
       "fetched": "2026-12-16"
     },
     "Power Grids": {
@@ -12464,6 +12704,16 @@
       "description": null,
       "extract": "In mathematics and computer science, the probabilistic automaton (PA) is a generalization of the nondeterministic finite automaton; it includes the probability of a given transition into the transition function, turning it into a transition matrix. Thus, the probabilistic automaton also generalizes the concepts of a Markov chain and of a subshift of finite type. The languages recognized by probabilistic automata are called stochastic languages; these include the regular languages as a subset. The number of stochastic languages is uncountable.\nThe concept was introduced by Michael O. Rabin in 1963; a certain special case is sometimes known as the Rabin automaton (not to be confused with the subclass of ω-automata also referred to as Rabin automata). In recent years, a variant has been formulated in terms of quantum probabilities, the quantum finite automaton.",
       "url": "https://en.wikipedia.org/wiki/Probabilistic_automaton",
+      "fetched": "2026-12-16"
+    },
+    "Process philosophy": {
+      "status": "ok",
+      "title": "Process philosophy",
+      "pageId": 24269,
+      "revisionId": 1386032974,
+      "description": "Philosophical approach",
+      "extract": "Process philosophy (also ontology of becoming or processism) is an approach in philosophy that identifies processes, changes, or shifting relationships as the only real experience of everyday living. In opposition to the classical view of change as illusory (as argued by Parmenides) or accidental (as argued by Aristotle), process philosophy posits transient occasions of change or becoming as the most fundamental things of the ordinary everyday real world.\nSince the time of Plato and Aristotle, classical ontology has posited ordinary world reality as constituted of enduring substances, to which transient processes are ontologically subordinate, if they are not denied. If Socrates changes, becomes sick, Socrates is still the same (the substance of Socrates being the same), and change (his sickness) only glides over his substance: change is accidental, and devoid of primary reality, whereas the substance is essential.\nIn physics, Ilya Prigogine distinguishes between the \"physics of being\" and the \"physics of becoming\". Process philosophy covers not just scientific intuitions and experiences, but can be used as a conceptual bridge to facilitate discussions among religion, philosophy, and science.\nProcess philosophy is sometimes classified as closer to continental philosophy than analytic philosophy, because it is usually only taught in continental philosophy departments. However, other sources state that process philosophy should be placed somewhere in the middle between the poles of analytic versus continental methods in contemporary philosophy.",
+      "url": "https://en.wikipedia.org/wiki/Process_philosophy",
       "fetched": "2026-12-16"
     },
     "Product space": {
@@ -12796,6 +13046,16 @@
       "description": "Concept in evolutionary biology",
       "extract": "The Red Queen hypothesis is a hypothesis in evolutionary biology proposed in 1973, that species must constantly adapt, evolve, and proliferate in order to survive while pitted against ever-evolving opposing species. The hypothesis was intended to explain the constant (age-independent) extinction probability as observed in the paleontological record caused by co-evolution between competing species; however, it has also been suggested that the Red Queen hypothesis explains the advantage of sexual reproduction (as opposed to asexual reproduction) at the level of individuals, and the positive correlation between speciation and extinction rates in most higher taxa.",
       "url": "https://en.wikipedia.org/wiki/Red_Queen_hypothesis",
+      "fetched": "2026-12-16"
+    },
+    "Reductionism": {
+      "status": "ok",
+      "title": "Reductionism",
+      "pageId": 49198,
+      "revisionId": 1388663125,
+      "description": "Philosophical view explaining systems in terms of smaller parts",
+      "extract": "Reductionism is any of several related philosophical ideas regarding the associations between phenomena which can be described in terms of simpler or more fundamental phenomena. It is also described as an intellectual and philosophical position that interprets a complex system as the sum of its parts, contrary to holism. Reductionism tends to focus on the small, predictable details of a system and is often associated with various philosophies like emergence, materialism, and determinism.",
+      "url": "https://en.wikipedia.org/wiki/Reductionism",
       "fetched": "2026-12-16"
     },
     "Redundancy (engineering)": {
@@ -13976,6 +14236,16 @@
       "url": "https://en.wikipedia.org/wiki/Signaling_game",
       "fetched": "2026-12-16"
     },
+    "Silvio Funtowicz": {
+      "status": "ok",
+      "title": "Silvio Funtowicz",
+      "pageId": 50651755,
+      "revisionId": 1379064471,
+      "description": "Philosopher of science",
+      "extract": "Silvio O. Funtowicz is a philosopher of science active in the field of science and technology studies. He created the NUSAP, a notational system for characterising uncertainty and quality in quantitative expressions, and together with Jerome R. Ravetz he introduced the concept of post-normal science. He is currently a guest researcher at the Centre for the Study of the Sciences and the Humanities (SVT), University of Bergen (Norway).",
+      "url": "https://en.wikipedia.org/wiki/Silvio_Funtowicz",
+      "fetched": "2026-12-16"
+    },
     "Simon A. Levin": {
       "status": "ok",
       "title": "Simon A. Levin",
@@ -14872,6 +15142,16 @@
       "url": "https://en.wikipedia.org/wiki/Superspreading_event",
       "fetched": "2026-12-16"
     },
+    "Supervenience": {
+      "status": "ok",
+      "title": "Supervenience",
+      "pageId": 350990,
+      "revisionId": 1389530896,
+      "description": "Relation between sets of properties or facts",
+      "extract": "In philosophy, supervenience refers to a relation between sets of properties or sets of facts. X is said to supervene on Y if and only if some difference in Y is necessary for any difference in X to be possible.\nExamples of supervenience, in which case the truth values of some propositions cannot vary unless the truth values of some other propositions vary, include:\nSupervenience is of interest to philosophers because it differs from other nearby relations, for example entailment. Some philosophers believe it possible for some A to supervene on some B without being entailed by B. In such cases it may seem puzzling why A should supervene on B and equivalently why changes in A should require changes in B. Two important applications of supervenience involve cases like this. One of these is the supervenience of mental properties (like the sensation of pain) on physical properties (like the firing of 'pain neurons'). A second is the supervenience of normative facts (facts about how things ought to be) on natural facts (facts about how things are).\nThe possibility of \"supervenience without entailment\" or \"supervenience without reduction\" is contested territory among philosophers.",
+      "url": "https://en.wikipedia.org/wiki/Supervenience",
+      "fetched": "2026-12-16"
+    },
     "Supply Chains": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -15192,6 +15472,16 @@
       "url": "https://en.wikipedia.org/wiki/Systems_engineering",
       "fetched": "2026-12-16"
     },
+    "Systems philosophy": {
+      "status": "ok",
+      "title": "Systems philosophy",
+      "pageId": 2108299,
+      "revisionId": 1381510784,
+      "description": "Philosophy discipline",
+      "extract": "Systems philosophy is a discipline aimed at constructing a new philosophy (in the sense of worldview) by using systems concepts. The discipline was first described by Ervin Laszlo in his 1972 book Introduction to Systems Philosophy: Toward a New Paradigm of Contemporary Thought. It has been described as the \"reorientation of thought and world view ensuing from the introduction of \"systems\" as a new scientific paradigm\".",
+      "url": "https://en.wikipedia.org/wiki/Systems_philosophy",
+      "fetched": "2026-12-16"
+    },
     "Systems theory": {
       "status": "ok",
       "title": "Systems theory",
@@ -15356,6 +15646,16 @@
     },
     "Thomas Kipf": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Thomas Kuhn": {
+      "status": "ok",
+      "title": "Thomas Kuhn",
+      "pageId": 25778629,
+      "revisionId": 1385457154,
+      "description": "American philosopher (1922–1996)",
+      "extract": "Thomas Samuel Kuhn (/kuːn/; July 18, 1922 – June 17, 1996) was an American historian and philosopher of science whose 1962 book The Structure of Scientific Revolutions was influential in both academic and popular circles. The book popularized the term paradigm shift, which has since become an English-language idiom.\nKuhn made several claims concerning the progress of scientific knowledge: that scientific fields undergo periodic \"paradigm shifts\" rather than solely progressing in a linear and continuous way, and that these paradigm shifts open up new approaches to understanding what scientists would never have considered valid before; and that the notion of scientific truth, at any given moment, cannot be established solely by objective criteria but is defined by a consensus of a scientific community. Competing paradigms are frequently incommensurable; that is, there is no one-to-one correspondence of assumptions and terms. Thus, our comprehension of science can never rely wholly upon \"objectivity\" alone. Science must account for subjective perspectives as well, since all objective conclusions are ultimately founded upon the subjective conditioning/worldview of its researchers and participants.",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Kuhn",
       "fetched": "2026-12-16"
     },
     "Thomas Lux": {
@@ -15658,6 +15958,16 @@
       "description": "Psychological hypothesis proposed by Daniel Wegner",
       "extract": "Transactive memory is a psychological hypothesis first proposed by Daniel Wegner in 1985 as a response to earlier theories of \"group mind\" such as groupthink. A transactive memory system is a mechanism through which groups collectively encode, store, and retrieve knowledge. Transactive memory was initially studied in couples and families where individuals had close relationships but was later extended to teams, larger groups, and organizations to explain how they develop a \"group mind\", a memory system that is more complex and potentially more effective than that of any of its individual constituents. A transactive memory system includes memory stored in each individual, the interactions between memory within the individuals, as well as the processes that update this memory. Transactive memory, then, is the shared store of knowledge.\nAccording to Wegner, a transactive memory system consists of the knowledge stored in each individual's memory combined with metamemory containing information regarding the different teammate's domains of expertise. The transactive memory system works similarly to external memory, where other members of the group are the external memory aid. Just as an individual's metamemory allows them to be aware of what information is available for retrieval, so does the transactive memory system provide teammates with information regarding the knowledge they have access to within the group. Group members learn who knowledge experts are and how to access expertise through communicative processes. In this way, a transactive memory system can provide the group members with more and better knowledge than any individual could access on their own.",
       "url": "https://en.wikipedia.org/wiki/Transactive_memory",
+      "fetched": "2026-12-16"
+    },
+    "Transdisciplinarity": {
+      "status": "ok",
+      "title": "Transdisciplinarity",
+      "pageId": 2905982,
+      "revisionId": 1389246174,
+      "description": "Research that bridges academic disciplines",
+      "extract": "Transdisciplinarity is an approach that iteratively interweaves knowledge systems, skills, methodologies, values and fields of expertise within inclusive and innovative collaborations that bridge academic disciplines and community perspectives, to develop transformative outcomes that respond to complex societal challenges.\nWhile Multidisciplinarity involves studying a subject from multiple disciplines that maintain their separate identities, and Interdisciplinarity integrates these perspectives to create something greater than the sum of its parts, Transdisciplinarity extends beyond academia by involving societal partners in co-creating knowledge that combines scientific and practical expertise to develop solutions with direct impact on society.",
+      "url": "https://en.wikipedia.org/wiki/Transdisciplinarity",
       "fetched": "2026-12-16"
     },
     "Transfer entropy": {

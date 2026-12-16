@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 682,
+  "conceptsWithContent": 696,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -1529,7 +1529,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 651,
+  "peopleWithLinks": 668,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1703,7 +1703,7 @@
       "domain": "Philosophy of Complexity",
       "order": 29,
       "concepts": 16,
-      "withContent": 0
+      "withContent": 14
     },
     {
       "domain": "Modelling, Inference and Methods",
