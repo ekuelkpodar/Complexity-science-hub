@@ -6,6 +6,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Aaron Clauset": {
+      "status": "ok",
+      "title": "Aaron Clauset",
+      "pageId": 50955454,
+      "revisionId": 1371960758,
+      "description": "American computer scientist",
+      "extract": "Aaron Clauset is an American computer scientist who works in the areas of Network Science, Machine Learning, and Complex Systems. He is currently a professor of computer science at the University of Colorado Boulder and is external faculty at the Santa Fe Institute.",
+      "url": "https://en.wikipedia.org/wiki/Aaron_Clauset",
+      "fetched": "2026-12-16"
+    },
     "Abel Wolman": {
       "status": "ok",
       "title": "Abel Wolman",
@@ -14,6 +24,16 @@
       "description": "American engineer and academic (1892–1989)",
       "extract": "Abel Wolman (June 10, 1892 – February 22, 1989) was an American engineer, educator and pioneer of modern sanitary engineering. His professional career left impacts in academia, sanitary engineering research, environmental and public health services, engineering professional societies, and journal publications. Wolman is best known for his research with Linn Enslow in the chlorination of Baltimore's municipal water supply, which has contributed to the distribution of safe municipal water supplies globally.",
       "url": "https://en.wikipedia.org/wiki/Abel_Wolman",
+      "fetched": "2026-12-16"
+    },
+    "Abelian sandpile model": {
+      "status": "ok",
+      "title": "Abelian sandpile model",
+      "pageId": 21409717,
+      "revisionId": 1391790123,
+      "description": "Cellular automaton",
+      "extract": "The Abelian sandpile model (ASM) is the more popular name of the original Bak–Tang–Wiesenfeld model (BTW). The BTW model was the first discovered example of a dynamical system displaying self-organized criticality. It was introduced by Per Bak, Chao Tang and Kurt Wiesenfeld in a 1987 paper.\nThree years later Deepak Dhar discovered that the BTW sandpile model follows abelian dynamics, and therefore referred to this model as the Abelian sandpile model.\nThe model is a cellular automaton. In its original formulation, each site on a finite grid has an associated value that corresponds to the slope of the pile. This slope builds up as \"grains of sand\" (or \"chips\") are randomly placed onto the pile, until the slope exceeds a specific threshold value at which time that site collapses transferring sand into the adjacent sites, increasing their slope. Bak, Tang, and Wiesenfeld considered a process of successive random placement of sand grains on the grid; each such placement of sand at a particular site may have no effect, or it may cause a cascading reaction that will affect many sites.\nDhar has shown that the final stable sandpile configuration, after the avalanche has terminated, is independent of the precise sequence of topplings that is followed during the avalanche. As a direct consequence of this fact, it is shown that if two sand grains are added to the stable configuration in two different orders, e.g., first at site A and then at site B, and first at B and then at A, the final stable configuration of sand grains turns out to be exactly the same. When a sand grain is added to a stable sandpile configuration, it results in an avalanche which finally stops, leading to another stable configuration. Dhar proposed that the addition of a sand grain can be looked upon as an operator; when it acts on one stable configuration, it produces another stable configuration. Dhar showed that all such addition operators form an abelian group, hence the name Abelian sandpile model. The model has since been studied on the infinite lattice, on other (non-square) lattices, and on arbitrary graphs (including directed multigraphs). It is closely related to the dollar game, a variant of the chip-firing game introduced by Biggs.",
+      "url": "https://en.wikipedia.org/wiki/Abelian_sandpile_model",
       "fetched": "2026-12-16"
     },
     "Abhijit Banerjee": {
@@ -34,6 +54,20 @@
       "description": "Israeli computer scientist (1936–2023)",
       "extract": "Abraham Lempel (Hebrew: אברהם למפל; 10 February 1936 – 4 February 2023) was an Israeli computer scientist and one of the fathers of the LZ family of lossless data compression algorithms.",
       "url": "https://en.wikipedia.org/wiki/Abraham_Lempel",
+      "fetched": "2026-12-16"
+    },
+    "Active Matter": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Active matter": {
+      "status": "ok",
+      "title": "Active matter",
+      "pageId": 26053735,
+      "revisionId": 1366235121,
+      "description": "Matter behavior at system scale",
+      "extract": "Active matter is matter composed of large numbers of active \"agents\", each of which consumes energy in order to move or to exert mechanical forces. Such systems are intrinsically out of thermal equilibrium. Unlike thermal systems relaxing towards equilibrium and systems with boundary conditions imposing steady currents, active matter systems break time reversal symmetry because energy is being continually dissipated by the individual constituents. Most examples of active matter are biological in origin and span all the scales of the living, from bacteria and self-organising bio-polymers such as microtubules and actin (both of which are part of the cytoskeleton of living cells), to schools of fish and flocks of birds. However, a great deal of current experimental work is devoted to synthetic systems such as artificial self-propelled particles. Active matter is a relatively new material classification in soft matter: the most extensively studied model, the Vicsek model, dates from 1995.\nResearch in active matter combines analytical techniques, numerical simulations and experiments. Notable analytical approaches include hydrodynamics, kinetic theory, and non-equilibrium statistical physics. Numerical studies mainly involve self-propelled-particles models, making use of agent-based models such as molecular dynamics algorithms or lattice-gas models, as well as computational studies of hydrodynamic equations of active fluids. Experiments on biological systems extend over a wide range of scales, including animal groups (e.g., bird flocks, mammalian herds, fish schools and insect swarms), bacterial colonies, cellular tissues (e.g. epithelial tissue layers, cancer growth and embryogenesis), cytoskeleton components (e.g., in vitro motility assays, actin-myosin networks and molecular-motor driven filaments). Experiments on synthetic systems include self-propelled colloids (e.g., phoretically propelled particles), driven granular matter (e.g. vibrated monolayers), swarming robots, and Quincke rotators.\nSince the 1990s, research on active matter has been growing fast. It is performed by different scientific communities and divided into several subdisciplines. Multiple new review articles addressing particular subdisciplines and topics in the field of active matter are published each year. While there have been 0-10 new review articles per year in 1990-2010 on active matter, the number has grown to 10-100 review articles per year in 2011-2020 and to 100-140 in 2021-2024. A first metareview article giving an overview about the existing more than 1000 review articles in this field has been published in 2025.",
+      "url": "https://en.wikipedia.org/wiki/Active_matter",
       "fetched": "2026-12-16"
     },
     "Actor–network theory": {
@@ -278,6 +312,16 @@
       "url": "https://en.wikipedia.org/wiki/Albert_Einstein",
       "fetched": "2026-12-16"
     },
+    "Albert J. Libchaber": {
+      "status": "ok",
+      "title": "Albert J. Libchaber",
+      "pageId": 12525114,
+      "revisionId": 1293852061,
+      "description": null,
+      "extract": "Albert Joseph Libchaber (born 23 October 1934, Paris) is a Detlev W. Bronk Professor at The Rockefeller University. He won the Wolf Prize in Physics in 1986. In 1999 he received the Prix des Trois Physiciens from the Fondation de France.",
+      "url": "https://en.wikipedia.org/wiki/Albert_J._Libchaber",
+      "fetched": "2026-12-16"
+    },
     "Albert-László Barabási": {
       "status": "ok",
       "title": "Albert-László Barabási",
@@ -490,6 +534,16 @@
     },
     "Andrea Cavagna": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Andrea J. Liu": {
+      "status": "redirect",
+      "title": "Andrea Liu",
+      "pageId": 50543671,
+      "revisionId": 1372467595,
+      "description": "Professor of Physics",
+      "extract": "Andrea Jo-Wei Liu (born 1962) is the Hepburn Professor of Physics at the University of Pennsylvania, where she holds a joint appointment in the Department of Chemistry. She is a theoretical physicist studying condensed matter physics and biophysics. She is particularly known for her study of jamming, a phenomenon in which disordered materials become rigid with increasing density and stress. She is a Simons Investigator and Simons Fellow in Theoretical Physics, fellow of the American Physical Society (APS), the American Association for the Advancement of Science (AAAS), the American Academy of Arts and Sciences, and a member of the National Academy of Sciences (NAS).",
+      "url": "https://en.wikipedia.org/wiki/Andrea_Liu",
       "fetched": "2026-12-16"
     },
     "Andrew Barto": {
@@ -920,6 +974,16 @@
       "description": "Scale-free network generation algorithm",
       "extract": "The Barabási–Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. Several natural and human-made systems, including the Internet, the World Wide Web, citation networks, and some social networks are thought to be approximately scale-free and certainly contain few nodes (called hubs) with unusually high degree as compared to the other nodes of the network. The BA model tries to explain the existence of such nodes in real networks. The algorithm is named for its inventors Albert-László Barabási and Réka Albert.",
       "url": "https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model",
+      "fetched": "2026-12-16"
+    },
+    "Barbara Drossel": {
+      "status": "ok",
+      "title": "Barbara Drossel",
+      "pageId": 83328369,
+      "revisionId": 1383576932,
+      "description": "German physicist (born 1963)",
+      "extract": "Barbara Drossel (born 4 September 1963) is a German physicist. Since 2002, she has been a professor of theoretical physics at the Technical University of Darmstadt where her group researches biological networks, theoretical ecology and the foundations of statistical physics.",
+      "url": "https://en.wikipedia.org/wiki/Barbara_Drossel",
       "fetched": "2026-12-16"
     },
     "Basic reproduction number": {
@@ -1710,6 +1774,16 @@
       "description": "British economist",
       "extract": "Christopher Freeman (11 September 1921 – 16 August 2010) was a British economist, recognised as one of the founders of the post-war school of Innovation Studies. He played a lead role in the development of the neo-Schumpeterian tradition, which focuses on the role of innovation in economic development and of scientific and technological activities in well-being.",
       "url": "https://en.wikipedia.org/wiki/Christopher_Freeman",
+      "fetched": "2026-12-16"
+    },
+    "Christopher Jarzynski": {
+      "status": "ok",
+      "title": "Christopher Jarzynski",
+      "pageId": 61510559,
+      "revisionId": 1372406577,
+      "description": "American physicist (born 1965)",
+      "extract": "Christopher Jarzynski is an American physicist and distinguished university professor at University of Maryland's department of chemistry and biochemistry, department of physics, and institute for physical science and technology, and fellow of the National Academy of Sciences. He is known for his contributions to non-equilibrium thermodynamics and statistical mechanics, for which he was awarded the 2019 Lars Onsager Prize. In 1997, he derived the now famous Jarzynski equality, confirmation of which was cited by the Nobel Committee for Physics as an application of one of the winning inventions of the 2018 Nobel Prize in physics—optical tweezers.",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Jarzynski",
       "fetched": "2026-12-16"
     },
     "Christopher Langton": {
@@ -2938,6 +3012,16 @@
       "url": "https://en.wikipedia.org/wiki/Deep_learning",
       "fetched": "2026-12-16"
     },
+    "Deepak Dhar": {
+      "status": "ok",
+      "title": "Deepak Dhar",
+      "pageId": 54090405,
+      "revisionId": 1385867434,
+      "description": "Indian theoretical physicist (born 1951)",
+      "extract": "Deepak Dhar (born 30 October 1951) is an Indian theoretical physicist known for his research on statistical physics and stochastic processes. In 2022, he became the first Indian to be awarded the Boltzmann Medal, the highest recognition in statistical physics awarded once every three years by IUPAP, for exceptional contributions to the subject. In 2026, he was awarded the ICTP Dirac Medal for his contributions to statistical mechanics.\nDhar has been awarded the Padma Bhushan in 2023. Dhar is a winner of the TWAS prize and also an elected fellow of The World Academy of Sciences. The Council of Scientific and Industrial Research, the apex agency of the Government of India for scientific research, awarded Dhar the Shanti Swarup Bhatnagar Prize for Science and Technology, one of the highest Indian science awards, for his contributions to physical sciences in 1991.. He is an elected fellow of all three major Indian science academies – Indian Academy of Sciences, Indian National Science Academy and National Academy of Sciences, India. Currently, he is INSA Distinguished Professor at the International Centre for Theoretical Sciences (ICTS-TIFR), Bengaluru.",
+      "url": "https://en.wikipedia.org/wiki/Deepak_Dhar",
+      "fetched": "2026-12-16"
+    },
     "Degeneracy (biology)": {
       "status": "ok",
       "title": "Degeneracy (biology)",
@@ -2976,6 +3060,16 @@
       "description": "Interactive forecasting method",
       "extract": "The Delphi method, or Delphi technique (/ˈdɛlfaɪ/ DEL-fy; also known as Estimate–Talk–Estimate, or ETE), is a structured communication technique, or method, originally developed as a systematic, interactive forecasting method that relies on a panel of experts. Delphi has been widely used for business forecasting and has certain advantages over another structured forecasting approach, prediction markets.\nDelphi can also be used to help reach expert consensus and develop professional guidelines. It is used for such purposes in many health-related fields, including clinical medicine, public health, and research.\nDelphi is based on the principle that forecasts (or decisions) from a structured group of individuals are more accurate than those from unstructured groups. In classic applications, experts answer questionnaires in two or more discrete rounds. However, modern Real-Time Delphi formats often utilize a continuous, roundless interaction. After each round, a facilitator, or change agent, provides an anonymised summary of the experts' forecasts from the previous round as well as the reasons they provided for their judgments. Thus, experts are encouraged to revise their earlier answers in light of the replies of other members of their panel. It is believed that during this process the range of the answers will decrease and the group will converge towards the \"correct\" answer. Finally, the process is stopped after a predefined stopping criterion (e.g., number of rounds, achievement of consensus, stability of results), while traditional stopping criteria aimed for statistical convergence (e.g., mean or median scores), contemporary methodology prioritizes mapping the landscape of expert opinion, exploring qualitative reasoning, and identifying valid minority views rather than forcing an artificial consensus.\nIn a Delphi consensus and in research, reaching consensus does not necessarily show that the correct answer has been found but only that agreement has been reached among the experts. The method has been critiqued for emphasizing consensus in ways that may limit participant discussion and explanations. Alternative methods, such as focus groups, prioritize discussion and elaboration. In face-to-face discussions, there is always the disadvantage that strong personalities may influence or dictate the direction of the conversation. The Delphi method is often presented as a way to reduce individual control by collecting responses independently.\nSpecial attention has to be paid to the formulation of the Delphi theses and the definition and selection of the experts in order to avoid methodological weaknesses that severely threaten the validity and reliability of the results. For example, care must be taken to ensure that the panelists have the requisite subject-matter expertise and that the more domineering participants do not overwhelm weaker-willed participants—the former may be less inclined to change their minds, or the latter more motivated to fit in, and either case could inhibit reaching true consensus.",
       "url": "https://en.wikipedia.org/wiki/Delphi_method",
+      "fetched": "2026-12-16"
+    },
+    "Denis Evans": {
+      "status": "ok",
+      "title": "Denis Evans",
+      "pageId": 2357005,
+      "revisionId": 1371986236,
+      "description": "Australian scientist",
+      "extract": "Denis James Evans (born 19 April 1951) is an Australian scientist who is an emeritus professor at the Australian National University and honorary professor at The University of Queensland. He is widely recognised for his contributions to nonequilibrium thermodynamics and nonequilibrium statistical mechanics and the simulation of nonequilibrium fluids.",
+      "url": "https://en.wikipedia.org/wiki/Denis_Evans",
       "fetched": "2026-12-16"
     },
     "Dennis Meadows": {
@@ -3104,6 +3198,16 @@
       "url": "https://en.wikipedia.org/wiki/Diffusion_process",
       "fetched": "2026-12-16"
     },
+    "Diffusion-limited aggregation": {
+      "status": "ok",
+      "title": "Diffusion-limited aggregation",
+      "pageId": 1312515,
+      "revisionId": 1374193616,
+      "description": "Process of particles clustering together",
+      "extract": "Diffusion-limited aggregation (DLA) is the process whereby particles undergoing a random walk due to Brownian motion cluster together to form aggregates of such particles. This theory, proposed by T.A. Witten Jr. and L.M. Sander in 1981, is applicable to aggregation in any system where diffusion is the primary means of transport in the system. DLA can be observed in many systems such as electrodeposition, Hele-Shaw flow, mineral deposits, and dielectric breakdown.\nThe clusters formed in DLA processes are referred to as Brownian trees. These clusters are an example of a fractal. In 2D these fractals exhibit a dimension of approximately 1.71 for free particles that are unrestricted by a lattice, however computer simulation of DLA on a lattice will change the fractal dimension slightly for a DLA in the same embedding dimension. Some variations are also observed depending on the geometry of the growth, whether it be from a single point radially outward or from a plane or line for example. Two examples of aggregates generated using a microcomputer by allowing random walkers to adhere to an aggregate (originally (i) a straight line consisting of 1300 particles and (ii) one particle at center) are shown on the right.\nComputer simulation of DLA is one of the primary means of studying this model. Several methods are available to accomplish this. Simulations can be done on a lattice of any desired geometry of embedding dimension (this has been done in up to 8 dimensions) or the simulation can be done more along the lines of a standard molecular dynamics simulation where a particle is allowed to freely random walk until it gets within a certain critical range whereupon it is pulled onto the cluster. Of critical importance is that the number of particles undergoing Brownian motion in the system is kept very low so that only the diffusive nature of the system is present.",
+      "url": "https://en.wikipedia.org/wiki/Diffusion-limited_aggregation",
+      "fetched": "2026-12-16"
+    },
     "Digital Organisms": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -3176,6 +3280,16 @@
       "url": "https://en.wikipedia.org/wiki/Directed_graph",
       "fetched": "2026-12-16"
     },
+    "Directed percolation": {
+      "status": "ok",
+      "title": "Directed percolation",
+      "pageId": 6988866,
+      "revisionId": 1391421020,
+      "description": "Physical models of filtering under forces such as gravity",
+      "extract": "In statistical physics, directed percolation (DP) refers to a class of models that mimic filtering of fluids through porous materials along a given direction, due to the effect of gravity. Varying the microscopic connectivity of the pores, these models display a phase transition from a macroscopically permeable (percolating) to an impermeable (non-percolating) state. Directed percolation is also used as a simple model for epidemic spreading with a transition between survival and extinction of the disease depending on the infection rate.\nMore generally, the term directed percolation stands for a universality class of continuous phase transitions which are characterized by the same type of collective behavior on large scales. Directed percolation is probably the simplest universality class of transitions out of thermal equilibrium.",
+      "url": "https://en.wikipedia.org/wiki/Directed_percolation",
+      "fetched": "2026-12-16"
+    },
     "Disaster": {
       "status": "ok",
       "title": "Disaster",
@@ -3222,6 +3336,20 @@
     },
     "Disease Spread": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Dissipative Structures": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Dissipative system": {
+      "status": "ok",
+      "title": "Dissipative system",
+      "pageId": 237587,
+      "revisionId": 1380115345,
+      "description": "Thermodynamically open system which is not in equilibrium",
+      "extract": "A dissipative system is a thermodynamically open system which is operating out of, and often far from, thermodynamic equilibrium in an environment with which it exchanges energy and matter. A tornado may be thought of as a dissipative system. Dissipative systems stand in contrast to conservative systems.\nA dissipative structure is a dissipative system that has a dynamical regime that is in some sense in a reproducible steady state. This reproducible steady state may be reached by natural evolution of the system, by artifice, or by a combination of these two.",
+      "url": "https://en.wikipedia.org/wiki/Dissipative_system",
       "fetched": "2026-12-16"
     },
     "Distributed Cognition": {
@@ -3428,6 +3556,16 @@
       "description": "Branch of mathematical biology",
       "extract": "The dynamical systems approach to neuroscience is a branch of mathematical biology that utilizes nonlinear dynamics to understand and model the nervous system and its functions. In a dynamical system, all possible states are expressed by a phase space. Such systems can experience bifurcation (a qualitative change in behavior) as a function of its bifurcation parameters and often exhibit chaos. Dynamical neuroscience describes the non-linear dynamics at many levels of the brain from single neural cells to cognitive processes, sleep states and the behavior of neurons in large-scale neuronal simulation.\nNeurons have been modeled as nonlinear systems for decades, but dynamical systems are not constrained to neurons. Dynamical systems can emerge in other ways in the nervous system. Chemical species models, like the Gray–Scott model, can exhibit rich, chaotic dynamics. Intraneural communication is affected by dynamic interactions between extracellular fluid pathways. Information theory draws on thermodynamics in the development of infodynamics that can involve nonlinear systems, especially with regards to the brain.",
       "url": "https://en.wikipedia.org/wiki/Dynamical_neuroscience",
+      "fetched": "2026-12-16"
+    },
+    "E. G. D. Cohen": {
+      "status": "ok",
+      "title": "E. G. D. Cohen",
+      "pageId": 28490740,
+      "revisionId": 1371988199,
+      "description": "Dutch–American physicist",
+      "extract": "Ezechiel Godert David \"Eddie\" Cohen (January 16, 1923 – September 24, 2017) was a Dutch–American physicist and Professor Emeritus at The Rockefeller University. He is widely recognised for his contributions to statistical physics. In 2004 Cohen was awarded the Boltzmann Medal, jointly with Prof. H. Eugene Stanley. Cohen's citation read \"For his fundamental contributions to nonequilibrium statistical mechanics, including the development of a theory of transport phenomena in dense gases, and the characterization of measures and fluctuations in nonequilibrium stationary states.\"",
+      "url": "https://en.wikipedia.org/wiki/E._G._D._Cohen",
       "fetched": "2026-12-16"
     },
     "E. O. Wilson": {
@@ -3680,6 +3818,16 @@
       "url": "https://en.wikipedia.org/wiki/Eduardo_Salas",
       "fetched": "2026-12-16"
     },
+    "Edward Fredkin": {
+      "status": "ok",
+      "title": "Edward Fredkin",
+      "pageId": 405515,
+      "revisionId": 1391266813,
+      "description": "American physicist and computer scientist (1934–2023)",
+      "extract": "Edward Fredkin (October 2, 1934 – June 13, 2023) was an American computer scientist, physicist and businessman who was an early pioneer of digital physics.\nFredkin's primary contributions included work on reversible computing and cellular automata. While Konrad Zuse's book, Calculating Space (1969), mentioned the importance of reversible computation, the Fredkin gate represented the essential breakthrough. In more recent work, he used the term digital philosophy (DP).\nDuring his career, Fredkin was a professor of computer science at the Massachusetts Institute of Technology, a Fairchild Distinguished Scholar at Caltech, a distinguished career professor at Carnegie Mellon University, and a research professor of physics at Boston University.",
+      "url": "https://en.wikipedia.org/wiki/Edward_Fredkin",
+      "fetched": "2026-12-16"
+    },
     "Edward Norton Lorenz": {
       "status": "ok",
       "title": "Edward Norton Lorenz",
@@ -3708,6 +3856,16 @@
       "description": "American cognitive scientist (born 1948)",
       "extract": "Edwin Hutchins (born 1948) is an American cognitive scientist. He is a professor and former department head of cognitive science at the University of California, San Diego. Hutchins is one of the main developers of distributed cognition.",
       "url": "https://en.wikipedia.org/wiki/Edwin_Hutchins",
+      "fetched": "2026-12-16"
+    },
+    "Edwin Thompson Jaynes": {
+      "status": "ok",
+      "title": "Edwin Thompson Jaynes",
+      "pageId": 166971,
+      "revisionId": 1371989799,
+      "description": "American academic (1922–1998)",
+      "extract": "Edwin Thompson Jaynes (July 5, 1922 – April 30, 1998) was the Wayman Crow Distinguished Professor of Physics at Washington University in St. Louis. He wrote extensively on statistical mechanics and on foundations of probability and statistical inference, initiating in 1957 the maximum entropy interpretation of thermodynamics as being a particular application of more general Bayesian/information theory techniques (although he argued this was already implicit in the works of Josiah Willard Gibbs). Jaynes strongly promoted the interpretation of probability theory as an extension of logic.\nIn 1963, together with his doctoral student Fred Cummings, he modeled the evolution of a two-level atom in an electromagnetic field, in a fully quantized way. This model is known as the Jaynes–Cummings model.\nA particular focus of his work was the construction of logical principles for assigning prior probability distributions; see the principle of maximum entropy, the principle of maximum caliber, the principle of transformation groups and Laplace's principle of indifference. Other contributions include the mind projection fallacy.\nJaynes' book, Probability Theory: The Logic of Science (2003) gathers various threads of modern thinking about Bayesian probability and statistical inference, develops the notion of probability theory as extended logic, and contrasts the advantages of Bayesian techniques with the results of other approaches. This book, which he dedicated to Harold Jeffreys, was published posthumously in 2003 (from an incomplete manuscript that was edited by Larry Bretthorst). Jaynes coined the term 'mind projection fallacy' to describe the error of confusing subjective states of knowledge with objective properties of physical systems. This idea became influential in debates over the interpretation of probability and quantum mechanics.\nOther of his doctoral students included Joseph H. Eberly and Douglas James Scalapino.",
+      "url": "https://en.wikipedia.org/wiki/Edwin_Thompson_Jaynes",
       "fetched": "2026-12-16"
     },
     "Effective complexity": {
@@ -3888,6 +4046,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Energy cascade": {
+      "status": "ok",
+      "title": "Energy cascade",
+      "pageId": 46767247,
+      "revisionId": 1363901715,
+      "description": "Energy transfer between scales of motion",
+      "extract": "In continuum mechanics, an energy cascade involves the transfer of energy from large scales of motion to the small scales (called a direct energy cascade) or a transfer of energy from the small scales to the large scales (called an inverse energy cascade). This transfer of energy between different scales requires that the dynamics of the system is nonlinear. Strictly speaking, a cascade requires the energy transfer to be local in scale (only between fluctuations of nearly the same size), evoking a cascading waterfall from pool to pool without long-range transfers across the scale domain.\nThis concept plays an important role in the study of well-developed turbulence. It was first expressed by Lewis F. Richardson in the 1920s. Energy cascades are also important for wind waves in the theory of wave turbulence.\nConsider for instance turbulence generated by the air flow around a tall building: the energy-containing eddies generated by flow separation have sizes of the order of tens of meters. Somewhere downstream, dissipation by viscosity takes place, for the most part, in eddies at the Kolmogorov microscales: of the order of a millimetre for the present case. At these intermediate scales, there is neither a direct forcing of the flow nor a significant amount of viscous dissipation, but there is a net nonlinear transfer of energy from the large scales to the small scales.\nThis intermediate range of scales, if present, is called the inertial subrange. The dynamics at these scales is described by use of self-similarity, or by assumptions – for turbulence closure – on the statistical properties of the flow in the inertial subrange. A pioneering work was the deduction by Andrey Kolmogorov in the 1940s of the expected wavenumber spectrum in the turbulence inertial subrange.",
+      "url": "https://en.wikipedia.org/wiki/Energy_cascade",
+      "fetched": "2026-12-16"
+    },
     "Energy market": {
       "status": "ok",
       "title": "Energy market",
@@ -3940,6 +4108,16 @@
     },
     "Entropy Measures": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Entropy production": {
+      "status": "ok",
+      "title": "Entropy production",
+      "pageId": 35482259,
+      "revisionId": 1355957357,
+      "description": "Development of entropy in a thermodynamic system",
+      "extract": "Entropy production (or generation) is the amount of entropy which is produced during heat process to evaluate the efficiency of the process.",
+      "url": "https://en.wikipedia.org/wiki/Entropy_production",
       "fetched": "2026-12-16"
     },
     "Epidemic": {
@@ -4050,6 +4228,16 @@
       "description": "German zoologist (1834–1919)",
       "extract": "Ernst Heinrich Philipp August Haeckel (/ˈhɛkəl/; German: [ɛʁnst ˈhɛkl̩]; 16 February 1834 – 9 August 1919) was a German zoologist, naturalist, eugenicist, philosopher, physician, professor, marine biologist and artist. He discovered, described and named thousands of new species, mapped a genealogical tree relating all life forms and coined many terms in biology, including ecology, phylum, phylogeny, ontogeny, and Protista. Haeckel promoted and popularised Charles Darwin's work in Germany and developed the disproven but influential recapitulation theory (summed up by the dictum \"ontogeny recapitulates phylogeny\"), later generalizing it into the so called \"Biogenetic Law\". He wrongly claimed that an individual organism's biological development, or ontogeny, parallels and summarizes its species' evolutionary development, or phylogeny, using incorrectly drawn images of human embryonic development to derive the law. Whether they were intentionally falsified, or drawn poorly by accident is a matter of debate.\nThe published artwork of Haeckel includes over 100 detailed, multi-colour illustrations of animals and sea creatures, collected in his Kunstformen der Natur (\"Art Forms in Nature\"), a book which would go on to influence the Art Nouveau artistic movement. As a philosopher, Ernst Haeckel wrote Die Welträthsel (1895–1899; in English: The Riddles of the Universe, 1900), the genesis for the term \"world riddle\" (Welträtsel); and Freedom in Science and Teaching to support teaching evolution. He also coined the \"Biogenetic Law\".\nHaeckel promoted scientific racism and embraced the idea of Social Darwinism. He was the first person to characterize the Great War as the \"first\" World War, which he did as early as 1914.",
       "url": "https://en.wikipedia.org/wiki/Ernst_Haeckel",
+      "fetched": "2026-12-16"
+    },
+    "Ernst Ising": {
+      "status": "ok",
+      "title": "Ernst Ising",
+      "pageId": 775658,
+      "revisionId": 1371992010,
+      "description": "German physicist (1900–1998)",
+      "extract": "Ernst Ising (German: [ˈiːzɪŋ]; May 10, 1900 – May 11, 1998) was a German physicist, who is best remembered for the development of the Ising model. He was a professor of physics at Bradley University until his retirement in 1976.",
+      "url": "https://en.wikipedia.org/wiki/Ernst_Ising",
       "fetched": "2026-12-16"
     },
     "Ernst von Glasersfeld": {
@@ -4490,6 +4678,16 @@
       "url": "https://en.wikipedia.org/wiki/Floris_Takens",
       "fetched": "2026-12-16"
     },
+    "Fluctuation theorem": {
+      "status": "ok",
+      "title": "Fluctuation theorem",
+      "pageId": 333170,
+      "revisionId": 1342938388,
+      "description": "Theorem in statistical mathematics",
+      "extract": "The fluctuation theorem (FT), which originated from statistical mechanics, deals with the relative probability that the entropy of a system which is currently away from thermodynamic equilibrium (i.e., maximum entropy) will increase or decrease over a given amount of time. While the second law of thermodynamics predicts that the entropy of an isolated system should tend to increase until it reaches equilibrium, it became apparent after the discovery of statistical mechanics that the second law is only a statistical one, suggesting that there should always be some nonzero probability that the entropy of an isolated system might spontaneously decrease; the fluctuation theorem precisely quantifies this probability.",
+      "url": "https://en.wikipedia.org/wiki/Fluctuation_theorem",
+      "fetched": "2026-12-16"
+    },
     "Flux balance analysis": {
       "status": "ok",
       "title": "Flux balance analysis",
@@ -4532,6 +4730,16 @@
       "description": "Making predictions with available data",
       "extract": "Forecasting is the process of making predictions based on past and present data. These forecasts can later be compared with actual outcomes. For example, a company might estimate their revenue in the next year, then compare it against the actual results creating a variance actual analysis. Prediction is a similar but more general term. Forecasting might refer to specific formal statistical methods employing time series, cross-sectional or longitudinal data, or alternatively to less formal judgmental methods or the process of prediction and assessment of its accuracy. Usage can vary between areas of application: for example, in hydrology the terms \"forecast\" and \"forecasting\" are sometimes reserved for estimates of values at certain specific future times, while the term \"prediction\" is used for more general estimates, such as the number of times floods will occur over a long period.\nRisk and uncertainty are central to forecasting and prediction; it is generally considered a good practice to indicate the degree of uncertainty attaching to forecasts. In any case, the data must be up to date in order for the forecast to be as accurate as possible. In some cases the data used to predict the variable of interest is itself forecast. A forecast is not to be confused with a Budget; budgets are more specific, fixed-term financial plans used for resource allocation and control, while forecasts provide estimates of future financial performance, allowing for flexibility and adaptability to changing circumstances. Both tools are valuable in financial planning and decision-making, but they serve different functions.",
       "url": "https://en.wikipedia.org/wiki/Forecasting",
+      "fetched": "2026-12-16"
+    },
+    "Forest-fire model": {
+      "status": "ok",
+      "title": "Forest-fire model",
+      "pageId": 2909609,
+      "revisionId": 1365128876,
+      "description": "Dynamical systems displaying self-organized criticality",
+      "extract": "In applied mathematics, a forest-fire model is any of a number of dynamical systems displaying self-organized criticality. They were invented in order to explore and understand the mathematical foundations of self-organized criticality, rather than to be accurate models of forest fires.\nAccording to Pruessner et al. (2002, 2004) the forest-fire model does not behave critically on very large, i.e. physically relevant scales. Early versions go back to Henley (1989) and Drossel and Schwabl (1992). The model is defined as a cellular automaton on a grid with Ld cells. L is the sidelength of the grid and d is its dimension. A cell can be empty, occupied by a tree, or burning. The model of Drossel and Schwabl (1992) is defined by four rules which are executed simultaneously:\nThe controlling parameter of the model is p/f which gives the average number of trees planted between two lightning strikes (see Schenk et al. (1996) and Grassberger (1993)). In order to exhibit a fractal frequency-size distribution of clusters a double separation of time scales is necessary [equation omitted — see the article]\nwhere Tsmax is the burn time of the largest cluster. The scaling behavior is not simple, however (Grassberger 1993, 2002 and Pruessner et al. 2002, 2004).\nA cluster is defined as a coherent set of cells, all of which have the same state. Cells are coherent if they can reach each other via nearest neighbor relations. In most cases, the von Neumann neighborhood (four adjacent cells) is considered.\nThe first condition f≪p allows large structures to develop, while the second condition p≪Tsmax−1 keeps trees from popping up alongside a cluster while burning.\nIn landscape ecology, the forest fire model is used to illustrate the role of the fuel mosaic in the wildfire regime. The importance of the fuel mosaic on wildfire spread is debated. Parsimonious models such as the forest fire model can help to explore the role of the fuel mosaic and its limitations in explaining observed patterns.",
+      "url": "https://en.wikipedia.org/wiki/Forest-fire_model",
       "fetched": "2026-12-16"
     },
     "Fractal": {
@@ -4674,6 +4882,10 @@
       "url": "https://en.wikipedia.org/wiki/Franklin_Allen",
       "fetched": "2026-12-16"
     },
+    "Franz Schwabl": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "François Jacob": {
       "status": "ok",
       "title": "François Jacob",
@@ -4762,6 +4974,16 @@
       "description": "American ecologist (1915–2003)",
       "extract": "Garrett James Hardin (April 21, 1915 – September 14, 2003) was an American ecologist and microbiologist. He focused his career on the issue of human overpopulation, and is best known for his exposition of the tragedy of the commons in a 1968 paper of the same title in Science, which called attention to \"the damage that innocent actions by individuals can inflict on the environment\". He is also known for Hardin's First Law of Human Ecology: \"We can never do merely one thing. Any intrusion into nature has numerous effects, many of which are unpredictable.\"\nHardin held hardline anti-immigrant positions as well as positions on race and eugenics that have led multiple sources to label him a white nationalist. The Southern Poverty Law Center described his publications as \"frank in their racism and quasi-fascist ethnonationalism\".",
       "url": "https://en.wikipedia.org/wiki/Garrett_Hardin",
+      "fetched": "2026-12-16"
+    },
+    "Gavin E. Crooks": {
+      "status": "ok",
+      "title": "Gavin E. Crooks",
+      "pageId": 27404412,
+      "revisionId": 1372293824,
+      "description": "English chemist",
+      "extract": "Gavin Earl Crooks is known for his work on non-equilibrium thermodynamics and statistical mechanics. He discovered the Crooks fluctuation theorem, a general statement about the free energy difference between the initial and final states of a non-equilibrium transformation.",
+      "url": "https://en.wikipedia.org/wiki/Gavin_E._Crooks",
       "fetched": "2026-12-16"
     },
     "Gene Regulatory Networks": {
@@ -5026,6 +5248,16 @@
       "url": "https://en.wikipedia.org/wiki/Giulio_Tononi",
       "fetched": "2026-12-16"
     },
+    "Glass transition": {
+      "status": "ok",
+      "title": "Glass transition",
+      "pageId": 22122416,
+      "revisionId": 1386610734,
+      "description": "Reversible transition in amorphous materials",
+      "extract": "The glass–liquid transition, or glass transition, is the gradual and reversible transition in amorphous materials (or in amorphous regions within semicrystalline materials) from a hard and relatively brittle \"glassy\" state into a viscous or \"rubbery\" state as the temperature is increased. An amorphous solid that exhibits a glass transition is called a glass. The reverse transition, achieved by supercooling a viscous liquid into the glass state, is called vitrification.\nThe glass-transition temperature Tg of a material characterizes the range of temperatures over which this glass transition occurs (as an experimental definition, typically marked as 100 s of relaxation time). It is always lower than the melting temperature, Tm, of the crystalline state of the material, if one exists, because the glass is a higher energy state (or enthalpy at constant pressure) than the corresponding crystal.\nHard plastics like polystyrene and poly(methyl methacrylate) are used well below their glass transition temperatures, i.e., when they are in their glassy state. Their Tg values are both at around 100 °C (212 °F). Rubber elastomers like polyisoprene and polyisobutylene are used above their Tg, that is, in the rubbery state, where they are soft and flexible; crosslinking prevents free flow of their molecules, thus endowing rubber with a set shape at room temperature (as opposed to a viscous liquid).\nDespite the change in the physical properties of a material through its glass transition, the transition is not considered a phase transition; rather it is a phenomenon extending over a range of temperature and defined by one of several conventions. Such conventions include a constant cooling rate (20 kelvins per minute (36 °F/min)) and a viscosity threshold of 1012 Pa·s, among others. Upon cooling or heating through this glass-transition range, the material also exhibits a smooth step in the thermal-expansion coefficient and in the specific heat, with the location of these effects again being dependent on the history of the material. The question of whether some phase transition underlies the glass transition is a matter of ongoing research.",
+      "url": "https://en.wikipedia.org/wiki/Glass_transition",
+      "fetched": "2026-12-16"
+    },
     "Global Trade Systems": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -5130,6 +5362,16 @@
       "description": "Statistical hypothesis test for forecasting",
       "extract": "The Granger causality test is a statistical hypothesis test for determining whether one time series is useful in forecasting another, first proposed in 1969. Ordinarily, regressions reflect \"mere\" correlations, but Clive Granger argued that causality in economics could be tested for by measuring the ability to predict the future values of a time series using prior values of another time series. Since the question of \"true causality\" is deeply philosophical, and because of the post hoc ergo propter hoc fallacy of assuming that one thing preceding another can be used as a proof of causation, econometricians assert that the Granger test finds only \"predictive causality\". Using the term \"causality\" alone is a misnomer, as Granger-causality is better described as \"precedence\", or, as Granger himself later claimed in 1977, \"temporally related\". Rather than testing whether X causes Y, the Granger causality tests whether X forecasts Y.\nA time series X is said to Granger-cause Y if it can be shown, usually through a series of t-tests and F-tests on lagged values of X (and with lagged values of Y also included), that those X values provide statistically significant information about future values of Y.\nGranger also stressed that some studies using \"Granger causality\" testing in areas outside economics reached \"ridiculous\" conclusions. \"Of course, many ridiculous papers appeared\", he said in his Nobel lecture. However, it remains a popular method for causality analysis in time series due to its computational simplicity. The original definition of Granger causality does not account for latent confounding effects and does not capture instantaneous and non-linear causal relationships, though several extensions have been proposed to address these issues.",
       "url": "https://en.wikipedia.org/wiki/Granger_causality",
+      "fetched": "2026-12-16"
+    },
+    "Granular material": {
+      "status": "ok",
+      "title": "Granular material",
+      "pageId": 696449,
+      "revisionId": 1377553333,
+      "description": "Conglomeration of discrete solid, macroscopic particles",
+      "extract": "A granular material is a conglomeration of discrete solid, macroscopic particles characterized by a loss of energy whenever the particles interact (the most common example would be friction when grains collide). The constituents that compose granular material are large enough such that they are not subject to thermal motion fluctuations. Thus, the lower size limit for grains in granular material is about 1 μm. On the upper size limit, the physics of granular materials may be applied to ice floes where the individual grains are icebergs and to asteroid belts of the Solar System with individual grains being asteroids.\nSome examples of granular materials are snow, nuts, coal, sand, rice, coffee, corn flakes, salt, and bearing balls. Research into granular materials is thus directly applicable and goes back at least to Charles-Augustin de Coulomb, whose law of friction was originally stated for granular materials. Granular materials are commercially important in applications as diverse as pharmaceutical industry, agriculture, and energy production.\nPowders are a special class of granular material due to their small particle size, which makes them more cohesive and more easily suspended in a gas.\nThe soldier/physicist Brigadier Ralph Alger Bagnold was an early pioneer of the physics of granular matter and whose book The Physics of Blown Sand and Desert Dunes remains an important reference to this day. According to material scientist Patrick Richard, \"Granular materials are ubiquitous in nature and are the second-most manipulated material in industry (the first one is water)\".\nIn some sense, granular materials do not constitute a single phase of matter but have characteristics reminiscent of solids, liquids, or gases depending on the average energy per grain. However, in each of these states, granular materials also exhibit properties that are unique.\nGranular materials also exhibit a wide range of pattern forming behaviors when excited (e.g. vibrated or allowed to flow). As such granular materials under excitation can be thought of as an example of a complex system. They also display fluid-based instabilities and phenomena such as Magnus effect.",
+      "url": "https://en.wikipedia.org/wiki/Granular_material",
       "fetched": "2026-12-16"
     },
     "Graph (discrete mathematics)": {
@@ -5410,6 +5652,16 @@
       "url": "https://en.wikipedia.org/wiki/Harrison_White",
       "fetched": "2026-12-16"
     },
+    "Harry Swinney": {
+      "status": "ok",
+      "title": "Harry Swinney",
+      "pageId": 7024734,
+      "revisionId": 1384417319,
+      "description": "American physicist (1939–2026)",
+      "extract": "Harry Leonard Swinney (April 10, 1939 – July 13, 2026) was an American physicist noted for his contributions to the field of nonlinear dynamics.",
+      "url": "https://en.wikipedia.org/wiki/Harry_Swinney",
+      "fetched": "2026-12-16"
+    },
     "Hausdorff dimension": {
       "status": "ok",
       "title": "Hausdorff dimension",
@@ -5434,6 +5686,20 @@
       "url": "https://en.wikipedia.org/wiki/Health_system",
       "fetched": "2026-12-16"
     },
+    "Heavy-Tailed Distributions": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Heavy-tailed distribution": {
+      "status": "ok",
+      "title": "Heavy-tailed distribution",
+      "pageId": 8092200,
+      "revisionId": 1388703619,
+      "description": "Probability distribution",
+      "extract": "In probability theory, heavy-tailed distributions are probability distributions whose tails are not exponentially bounded: that is, they have heavier tails than the exponential distribution. Roughly speaking, \"heavy-tailed\" means the distribution decreases more slowly than an exponential distribution, so extreme values are more likely. In many applications it is the right tail of the distribution that is of interest, but a distribution may have a heavy left tail, or both tails may be heavy.\nThere are three important subclasses of heavy-tailed distributions: the fat-tailed distributions, the long-tailed distributions, and the subexponential distributions. In practice, all commonly used heavy-tailed distributions belong to the subexponential class, introduced by Jozef Teugels.\nThere is still some discrepancy over the use of the term heavy-tailed. There are two other definitions in use. Some authors use the term to refer to those distributions which do not have all their power moments finite; and some others to those distributions that do not have a finite variance. The definition given in this article is the most general in use, and includes all distributions encompassed by the alternative definitions, as well as those distributions such as log-normal that possess all their power moments, yet which are generally considered to be heavy-tailed.",
+      "url": "https://en.wikipedia.org/wiki/Heavy-tailed_distribution",
+      "fetched": "2026-12-16"
+    },
     "Hebbian theory": {
       "status": "ok",
       "title": "Hebbian theory",
@@ -5456,6 +5722,16 @@
     },
     "Helen Gill": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Henri Bénard": {
+      "status": "ok",
+      "title": "Henri Bénard",
+      "pageId": 15022953,
+      "revisionId": 1374870038,
+      "description": "French physicist (1874–1939)",
+      "extract": "Henri Claude Bénard (25 October 1874 – 29 March 1939) was a French physicist, best known for his research on convection in liquids that now carries his name, Bénard convection. In addition, the historical surveys of both Tokaty and von Kármán both acknowledge that Bénard studied the vortex shedding phenomenon later named the Kármán vortex street, prior to von Karman's own contributions. Bénard specialized in experimental fluid dynamics, and the use of optical methods to study it. He was a faculty member at the universities at Lyon, Bordeaux, and finally the Sorbonne in Paris.\nBénard defended his PhD thesis at the Collège de France on 15 March 1901 entitled \"Les Tourbillons cellulaires dans une nappe liquide propageant de la chaleur par convection en régime permanent\".\nBénard was elected President of the French Society of Physics (SFP) in 1929, following the presidency of Louis Lumière. He was succeeded as President the next year by his friend and former teacher, Jean Perrin. In 1929 Bénard received the Bordin Prize for his work on vortices from the French Academy of Sciences. After his death in 1939, his widow received the Poncelet Prize on his behalf, also from the French Academy of Sciences.\nA research center of the ERCOFTAC in Lyon is named after him.",
+      "url": "https://en.wikipedia.org/wiki/Henri_B%C3%A9nard",
       "fetched": "2026-12-16"
     },
     "Henri Poincaré": {
@@ -5696,6 +5972,20 @@
       "description": "Critical point where a periodic solution arises",
       "extract": "In the mathematics of dynamical systems and differential equations, a Hopf bifurcation is said to occur when varying a parameter of the system causes the set of solutions (trajectories) to change from being attracted to (or repelled by) a fixed point, and instead become attracted to (or repelled by) an oscillatory, periodic solution. The Hopf bifurcation is a two-dimensional analog of the pitchfork bifurcation.\nMany different kinds of systems exhibit Hopf bifurcations, from radio oscillators to railroad bogies. Trailers towed behind automobiles become infamously unstable if loaded incorrectly, or if designed with the wrong geometry. This offers an intuitive example of a Hopf bifurcation in the ordinary world, where stable motion becomes unstable and oscillatory as a parameter is varied. Fluid flows also exhibit Hopf bifurcation behavior when the transition from steady to unsteady laminar flow occurs.\nThe general theory of how the solution sets of dynamical systems change in response to changes of parameters is called bifurcation theory; the term bifurcation arises, as the set of solutions typically split into several classes. Stability theory pursues the general theory of stability in mechanical, electronic and biological systems.\nThe conventional approach to locating Hopf bifurcations is to work with the Jacobian matrix associated with the system of differential equations. When this matrix has a pair of complex-conjugate eigenvalues that cross the imaginary axis as a parameter is varied, that point is the bifurcation. That crossing is associated with a stable fixed point \"bifurcating\" into a limit cycle.\nA Hopf bifurcation is also known as a Poincaré–Andronov–Hopf bifurcation, named after Henri Poincaré, Aleksandr Andronov and Eberhard Hopf.",
       "url": "https://en.wikipedia.org/wiki/Hopf_bifurcation",
+      "fetched": "2026-12-16"
+    },
+    "Hopfield Networks": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Hopfield network": {
+      "status": "ok",
+      "title": "Hopfield network",
+      "pageId": 1170097,
+      "revisionId": 1377477270,
+      "description": "Form of artificial neural network",
+      "extract": "A Hopfield network (or associative memory) is a form of recurrent neural network, or a spin glass system, that can serve as a content-addressable memory. The Hopfield network, named for John Hopfield, consists of a single layer of neurons, where each neuron is connected to every other neuron except itself. These connections are bidirectional and symmetric, meaning the weight of the connection from neuron i to neuron j is the same as the weight from neuron j to neuron i. Patterns are associatively recalled by fixing certain inputs, and dynamically evolve the network to minimize an energy function, towards local energy minimum states that correspond to stored patterns. Patterns are associatively learned (or \"stored\") by a Hebbian learning algorithm.\nOne of the key features of Hopfield networks is their ability to recover complete patterns from partial or noisy inputs, making them robust in the face of incomplete or corrupted data. Their connection to statistical mechanics, recurrent networks, and human cognitive psychology has led to their application in various fields, including physics, psychology, neuroscience, and machine learning theory and practice. Due to their binary-valued neurons (±1 or 0/1), limited scalability, and incompatibility with gradient-based learning, classical Hopfield networks are rarely used in modern machine learning.",
+      "url": "https://en.wikipedia.org/wiki/Hopfield_network",
       "fetched": "2026-12-16"
     },
     "Horseshoe map": {
@@ -6304,6 +6594,16 @@
       "url": "https://en.wikipedia.org/wiki/Isaac_Newton",
       "fetched": "2026-12-16"
     },
+    "Ising model": {
+      "status": "ok",
+      "title": "Ising model",
+      "pageId": 292744,
+      "revisionId": 1391886788,
+      "description": "Mathematical model of ferromagnetism in statistical mechanics",
+      "extract": "The Ising model (or Lenz–Ising model), named after the physicists Ernst Ising and Wilhelm Lenz, is a mathematical model of ferromagnetism in statistical mechanics. The model consists of discrete variables that represent magnetic dipole moments of atomic \"spins\" that can be in one of two states (+1 or −1). The spins are arranged in a graph, usually a lattice (where the local structure repeats periodically in all directions), allowing each spin to interact with its neighbors. Neighboring spins that agree have a lower energy than those that disagree; the system tends to the lowest energy but heat disturbs this tendency, thus creating the possibility of different structural phases. The two-dimensional square-lattice Ising model is one of the simplest statistical models to show a phase transition. Though it is a highly simplified model of a magnetic material, the Ising model can still provide qualitative and sometimes quantitative results applicable to real physical systems, and in general, it can be seen as a specialization of Stanley's n-vector model for n = 1.\nThe Ising model was invented by the physicist Wilhelm Lenz (1920), who gave it as a problem to his student Ernst Ising. The one-dimensional Ising model was solved by Ising (1925) alone in his 1924 thesis; it has no phase transition. The two-dimensional square-lattice Ising model is much harder and was only given an analytic description much later, by Lars Onsager (1944). It is usually solved by a transfer-matrix method, although there exists a very simple approach relating the model to a non-interacting fermionic quantum field theory.\nIn dimensions greater than four, the phase transition of the Ising model is described by mean-field theory. The Ising model for greater dimensions was also explored with respect to various tree topologies in the late 1970s, culminating in an exact solution of the zero-field, time-independent Barth (1981) model for closed Cayley trees of arbitrary branching ratio, and thereby, arbitrarily large dimensionality within tree branches. The solution to this model exhibited a new, unusual phase transition behavior, along with non-vanishing long-range and nearest-neighbor spin-spin correlations, deemed relevant to large neural networks as one of its possible applications.\nThe Ising problem without an external field can be equivalently formulated as a graph maximum cut (Max-Cut) problem that can be solved via combinatorial optimization.",
+      "url": "https://en.wikipedia.org/wiki/Ising_model",
+      "fetched": "2026-12-16"
+    },
     "Ivo Welch": {
       "status": "ok",
       "title": "Ivo Welch",
@@ -6548,6 +6848,16 @@
       "url": "https://en.wikipedia.org/wiki/James_Surowiecki",
       "fetched": "2026-12-16"
     },
+    "Jamming (physics)": {
+      "status": "ok",
+      "title": "Jamming (physics)",
+      "pageId": 16500423,
+      "revisionId": 1371811728,
+      "description": "Physical process",
+      "extract": "Jamming is the physical process by which the viscosity of some mesoscopic materials, such as granular materials, glasses, foams, polymers, emulsions, and other complex fluids, increases with increasing particle density. The jamming transition has been proposed as a new type of phase transition, a strongly idealized hard-sphere glass transition, but very different from the formation of crystalline solids.\nWhile a glass transition occurs when the liquid state is cooled, the jamming transition happens when the density, or the packing fraction of the particles, is increased. This crowding of the constituent particles prevents them from flowing under an applied stress and from exploring phase space, thus making the aggregate material behave as a solid. The system may be able to unjam if volume fraction is decreased, or external stresses are applied such that they exceed the yield stress. This transition is interesting because it is nonlinear with respect to volume fraction.\nThe jamming phase diagram relates the jamming transition to inverse density, stress and temperature.\nThe density at which systems jam is determined by many factors, including the shape of their components, the deformability of the particles, frictional interparticle forces, and the degree of dispersity of the system. The overall shape of the jamming manifold may depend on the particular system. For example, a particularly interesting feature of the jamming transition is the difference between attractive and repulsive particle systems. Whether the jamming surface diverges for high enough densities or low temperatures is uncertain.\nSimulations of jammed systems study particle configurations leading to jamming in both static systems and systems under shear. Under shear stress, the average cluster size may diverge after a finite amount of strain, leading to a jammed state. A particle configuration may exist in a jammed state with a stress required to \"break\" the force chains causing the jam.\nThe simplest realization of a static jammed system is a random sphere packing of frictionless soft spheres that are jammed together upon applying an external hydrostatic pressure to the packing. Right at the jamming transition, the applied pressure is zero and the shear modulus is also zero, which coincides with the loss of rigidity and the unjamming of the system. Also, at the jamming point the system is isostatic. Above the jamming point, the applied pressure causes an increase of volume fraction by squeezing the soft spheres closer together, and thus creates additional contacts between neighboring spheres. This leads to an increase of the average number of contacts z. As shown in numerical simulations by Corey O'Hern and collaborators, the shear modulus G increases with increasing z following the law: G∼(z−2d), where d is the dimension of space. A first-principles microscopic theory of elasticity developed by Alessio Zaccone and E. Scossa-Romano quantitatively explains this law in terms of two contributions: the first term is a bonding-type contribution, thus proportional to z, and related to particle displacements which exactly follow the applied shear deformation; the second (negative) term is due to internal relaxations needed to keep local mechanical equilibrium in a strained disordered environment, and thus proportional to the total number of degrees of freedom, hence the dependence on space dimension d. This model is relevant for compressed emulsions, where the friction between particles is negligible. Another example of static jammed system is a sand pile, which is jammed under the force of gravity and no energy is being dissipated.\nA high dimensional limit mean-field theory for jamming was obtained by Giorgio Parisi and Francesco Zamponi, where clustering density and jamming density ϕ scales as: ϕ∼dlog⁡(d)2dNear jamming from below(ϕ→ϕJ−), the pair correlation function delta peak scales as:\ng(r)∼1δf(r−1δ), where δ≡ϕJ−ϕ→0\nHowever, the square-root singularity of g(r) as seen from simulations was not present. The full solution, including critical scaling, was shown by Charbonneau et al. in 2014.\nSystems which are consuming energy are also sometimes described as being jammed. An example is traffic jams, where due to jamming the average velocity of cars on a road may drop sharply. Here the cars on a road may be thought of like a granular material or a non-Newtonian fluid that is being pumped through a tube. There under certain conditions the effective viscosity may rapidly increase, dramatically increasing the granular material or fluids's resistance to flowing and so causing the velocity to drop or even come to a complete stop. In this analogy the cars are like the grains in a granular material and if they are dense enough (i.e., closely enough spaced along the road) then interactions between the cars (as they must avoid each other to avoid crashing) cause jamming. A simple model of this behavior is the Nagel-Schreckenberg model.\nThe notion of jamming can also be considered from a biophysical perspective to characterize the arrest of cellular motion. Cell motility is of importance in many biological processes including tissue morphogenesis, wound healing, and cancer invasion. Characterizing the mechanisms that result in these \"jamming\" and \"unjamming\" phenomena can yield a more nuanced view of tissue development and aid in identifying new targets for disease therapies. Identifying properties defining these cellular phase changes has been a topic of recent interest. Cell density-based jamming is analogous to particle jamming in physical science, as the viscosity of a group of cells, like a group of particles, will increase as cell density increases. Other key parameters uniquely discussed for cell jamming include cell shape, cell-cell contact, and cell motion, studied in both embryonic organization and asthma. These factors are closely related to each other. In one attempt to illustrate the mechanisms of cell jamming, Lawson-Keister et al. use three factors: a) density, b) geometric incompatibility, and c) fluctuations. Efforts of experimentally quantifying cellular viscoelastic phases include in-vivo injection of force-sensing ferrofluid, micropipette aspiration, and 3D digital image correlation of cellular displacement.\nIn recent years, jamming as a limiting case of the glassy transition, once an active area of research, has seen a petering of interest.",
+      "url": "https://en.wikipedia.org/wiki/Jamming_(physics)",
+      "fetched": "2026-12-16"
+    },
     "Jan Smuts": {
       "status": "ok",
       "title": "Jan Smuts",
@@ -6580,6 +6890,16 @@
     },
     "Janis Cannon-Bowers": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Jarzynski equality": {
+      "status": "ok",
+      "title": "Jarzynski equality",
+      "pageId": 1282548,
+      "revisionId": 1377168276,
+      "description": "Equation in statistical mechanics",
+      "extract": "The Jarzynski equality (JE) is an equation in statistical mechanics that relates free energy differences between two states and the irreversible work along an ensemble of trajectories joining the same states. It is named after the physicist Christopher Jarzynski (then at the University of Washington and Los Alamos National Laboratory, currently at the University of Maryland) who derived it in 1996. Fundamentally, the Jarzynski equality points to the fact that the fluctuations in the work satisfy certain constraints separately from the average value of the work that occurs in some process.",
+      "url": "https://en.wikipedia.org/wiki/Jarzynski_equality",
       "fetched": "2026-12-16"
     },
     "Jascha Sohl-Dickstein": {
@@ -6748,6 +7068,16 @@
       "url": "https://en.wikipedia.org/wiki/John_Henry_Holland",
       "fetched": "2026-12-16"
     },
+    "John Hopfield": {
+      "status": "ok",
+      "title": "John Hopfield",
+      "pageId": 649572,
+      "revisionId": 1383145517,
+      "description": "American scientist (born 1933)",
+      "extract": "John Joseph Hopfield (born July 15, 1933) is an American physicist and emeritus professor of Princeton University, most widely known for his study of associative neural networks in 1982. He is known for the development of the Hopfield network. Before its invention, research in artificial intelligence (AI) was in a decay period or AI winter; Hopfield's work revitalized large-scale interest in this field.\nIn 2024 Hopfield, along with Geoffrey Hinton, was awarded the Nobel Prize in Physics for \"foundational discoveries and inventions that enable machine learning with artificial neural networks.\" He has been awarded various major physics awards for his work in multidisciplinary fields including condensed matter physics, statistical physics and biophysics.",
+      "url": "https://en.wikipedia.org/wiki/John_Hopfield",
+      "fetched": "2026-12-16"
+    },
     "John Horton Conway": {
       "status": "ok",
       "title": "John Horton Conway",
@@ -6816,6 +7146,16 @@
       "description": "American family therapist (1919 – 1995)",
       "extract": "John H. Weakland (8 January 1919 – 18 July 1995) was one of the founders of brief and family psychotherapy. At the time of his death, he was a senior research fellow at the Mental Research Institute (MRI) in Palo Alto, California, co-director of the famous Brief Therapy Center at MRI, and a clinical associate professor emeritus in the Department of Psychiatry and Behavioral Sciences at the Stanford University School of Medicine.",
       "url": "https://en.wikipedia.org/wiki/John_Weakland",
+      "fetched": "2026-12-16"
+    },
+    "John William Strutt, 3rd Baron Rayleigh": {
+      "status": "ok",
+      "title": "John William Strutt, 3rd Baron Rayleigh",
+      "pageId": 18381,
+      "revisionId": 1389212280,
+      "description": "British physicist (1842–1919)",
+      "extract": "John William Strutt, 3rd Baron Rayleigh (/ˈreɪli/ RAY-lee; 12 November 1842 – 30 June 1919), was a British physicist and hereditary peer who received the Nobel Prize in Physics in 1904 for his discovery of argon.\nIn 1871, Rayleigh published the first theoretical treatment of the elastic scattering of light by particles much smaller than the light's wavelength, a phenomenon now known as Rayleigh scattering, which notably explains why the sky is blue. He studied and described transverse surface waves in solids, now known as Rayleigh waves. He contributed extensively to fluid dynamics, with concepts such as the Rayleigh number (a dimensionless number associated with natural convection), Rayleigh flow, the Rayleigh–Taylor instability, and Rayleigh's criterion for the stability of Taylor–Couette flow.\nRayleigh also formulated the circulation theory of aerodynamic lift. In optics, he proposed a well-known criterion for angular resolution. His derivation of the Rayleigh–Jeans law for classical black-body radiation later played an important role in the birth of quantum mechanics (see ultraviolet catastrophe). His textbook, The Theory of Sound (1877), is still used today by acousticians and engineers. He introduced the Rayleigh test for circular non-uniformity, which the Rayleigh plot visualises.\nRayleigh served as President of the Royal Society from 1905 to 1908, and as Chancellor of the University of Cambridge from 1908 until his death in 1919.",
+      "url": "https://en.wikipedia.org/wiki/John_William_Strutt,_3rd_Baron_Rayleigh",
       "fetched": "2026-12-16"
     },
     "John von Neumann": {
@@ -7224,6 +7564,26 @@
       "url": "https://en.wikipedia.org/wiki/L._H._C._Tippett",
       "fetched": "2026-12-16"
     },
+    "Landauer's Principle": {
+      "status": "redirect",
+      "title": "Landauer's principle",
+      "pageId": 3108937,
+      "revisionId": 1385825739,
+      "description": "Physical lower limit to energy consumption of computation",
+      "extract": "Landauer's principle is a physical principle pertaining to a lower theoretical limit of energy consumption of computation. It holds that an irreversible change in information stored in a computer, such as merging two computational paths, dissipates a minimum amount of heat to its surroundings. In the formulation of Charles H. Bennett, any logically irreversible manipulation of information, such as the erasure of a bit or the merging of two computation paths, must be accompanied by a corresponding entropy increase in non-information-bearing degrees of freedom of the information-processing apparatus or its environment; the entropy thus resides in the physical hardware and its surroundings, not in the bit as a logical entity. It is hypothesized that energy consumption below this lower bound would require the development of reversible computing.\nThe principle was first proposed by Rolf Landauer in 1961.",
+      "url": "https://en.wikipedia.org/wiki/Landauer's_principle",
+      "fetched": "2026-12-16"
+    },
+    "Landauer's principle": {
+      "status": "ok",
+      "title": "Landauer's principle",
+      "pageId": 3108937,
+      "revisionId": 1385825739,
+      "description": "Physical lower limit to energy consumption of computation",
+      "extract": "Landauer's principle is a physical principle pertaining to a lower theoretical limit of energy consumption of computation. It holds that an irreversible change in information stored in a computer, such as merging two computational paths, dissipates a minimum amount of heat to its surroundings. In the formulation of Charles H. Bennett, any logically irreversible manipulation of information, such as the erasure of a bit or the merging of two computation paths, must be accompanied by a corresponding entropy increase in non-information-bearing degrees of freedom of the information-processing apparatus or its environment; the entropy thus resides in the physical hardware and its surroundings, not in the bit as a logical entity. It is hypothesized that energy consumption below this lower bound would require the development of reversible computing.\nThe principle was first proposed by Rolf Landauer in 1961.",
+      "url": "https://en.wikipedia.org/wiki/Landauer's_principle",
+      "fetched": "2026-12-16"
+    },
     "Langevin equation": {
       "status": "ok",
       "title": "Langevin equation",
@@ -7304,6 +7664,16 @@
       "description": "American psychologist",
       "extract": "Larry Ryan Squire (born May 4, 1941) is an American neuroscientist. He is a professor of psychiatry, neurosciences, and psychology at the University of California, San Diego, and a Senior Research Career Scientist at the Veterans Affairs Medical Center, San Diego. He is an investigator of the neurological bases of memory, which he studies using animal models and human patients with memory impairment.",
       "url": "https://en.wikipedia.org/wiki/Larry_Squire",
+      "fetched": "2026-12-16"
+    },
+    "Lars Onsager": {
+      "status": "ok",
+      "title": "Lars Onsager",
+      "pageId": 37175,
+      "revisionId": 1391620380,
+      "description": "Norwegian-American physical chemist and theoretical physicist (1903-1976)",
+      "extract": "Lars Onsager (27 November 1903 – 5 October 1976) was a Norwegian American physical chemist and theoretical physicist. He held the Gibbs Professorship of Theoretical Chemistry at Yale University. He was awarded the Nobel Prize in Chemistry in 1968.",
+      "url": "https://en.wikipedia.org/wiki/Lars_Onsager",
       "fetched": "2026-12-16"
     },
     "Lattice gas automaton": {
@@ -7424,6 +7794,16 @@
       "url": "https://en.wikipedia.org/wiki/Lennart_Ljung",
       "fetched": "2026-12-16"
     },
+    "Leo Kadanoff": {
+      "status": "ok",
+      "title": "Leo Kadanoff",
+      "pageId": 1569663,
+      "revisionId": 1371961828,
+      "description": "American physicist (1937–2015)",
+      "extract": "Leo Philip Kadanoff (January 14, 1937 – October 26, 2015) was an American physicist. He was a professor of physics (emeritus from 2004) at the University of Chicago and a former president of the American Physical Society (APS). He contributed to the fields of statistical physics, chaos theory, and theoretical condensed matter physics.",
+      "url": "https://en.wikipedia.org/wiki/Leo_Kadanoff",
+      "fetched": "2026-12-16"
+    },
     "Leo Szilard": {
       "status": "ok",
       "title": "Leo Szilard",
@@ -7432,6 +7812,16 @@
       "description": "Hungarian-American physicist and inventor (1898–1964)",
       "extract": "Leo Szilard (/ˈsɪlɑːrd/; Hungarian: Leó Szilárd [ˈlɛoː ˈsilaːrd]; born Leó Spitz; February 11, 1898 – May 30, 1964) was a Hungarian-born American physicist, biologist, and inventor who made numerous important discoveries in nuclear physics and the biological sciences. He conceived the nuclear chain reaction in 1933, and patented the idea in 1936. In late 1939 he wrote the Einstein–Szilard letter for Albert Einstein's signature that resulted in the Manhattan Project that built the atomic bomb, and then in 1945 wrote the Szilard petition asking president Harry S. Truman to demonstrate the bomb without dropping it on civilians. According to György Marx, he was one of the Hungarian scientists known as The Martians.\nSzilard initially attended Palatine Joseph Technical University in Budapest, but his engineering studies were interrupted by service in the Austro-Hungarian Army during World War I. He left Hungary for Germany in 1919, enrolling at Technische Hochschule (Institute of Technology) in Berlin-Charlottenburg (now Technische Universität Berlin), but due to annoyance with engineering transferred to Friedrich Wilhelm University, where he studied physics. He wrote his doctoral thesis on Maxwell's demon, a long-standing puzzle in the philosophy of thermal and statistical physics. Szilard was the first scientist of note to recognize the connection between thermodynamics and information theory.\nSzilard coined and submitted the earliest known patent applications and the first publications for the concept of the electron microscope (1928), the cyclotron (1929), and also contributed to the development of the linear accelerator (1928) in Germany. Between 1926 and 1930, he worked with Einstein on the development of the Einstein refrigerator. After Adolf Hitler became chancellor of Germany in 1933, Szilard urged his family and friends to flee Europe while they still could. He moved to England, where he helped found the Academic Assistance Council, an organization dedicated to helping refugee scholars find new jobs. While in England, he discovered a means of isotope separation known as the Szilard–Chalmers effect, alongside Thomas A. Chalmers.\nForeseeing another war in Europe, Szilard moved to the United States in 1938, where he worked with Enrico Fermi and Walter Zinn on means of creating a nuclear chain reaction. He was present when this was achieved within the Chicago Pile-1 on December 2, 1942. He worked for the Manhattan Project's Metallurgical Laboratory at the University of Chicago on aspects of nuclear reactor design, where he was the chief physicist. He drafted the Szilard petition advocating a non-lethal demonstration of the atomic bomb, but the Interim Committee chose to use them in a military strike instead.\nTogether with Enrico Fermi, he applied for a nuclear reactor patent in 1944. He publicly sounded the alarm against the possible development of salted thermonuclear bombs, a new kind of nuclear weapon that might annihilate mankind. His inventions, discoveries, and contributions related to biological science are also equally important; they include the discovery of feedback inhibition and the invention of the chemostat. According to Theodore Puck and Philip I. Marcus, Szilard gave essential advice which made the earliest cloning of the human cell a reality.\nDiagnosed with bladder cancer in 1960, he underwent a cobalt-60 treatment that he had designed. He helped found the Salk Institute for Biological Studies, where he became a resident fellow. Szilard founded Council for a Livable World in 1962 to deliver \"the sweet voice of reason\" about nuclear weapons to Congress, the White House, and the American public. He died in his sleep of a heart attack in 1964.",
       "url": "https://en.wikipedia.org/wiki/Leo_Szilard",
+      "fetched": "2026-12-16"
+    },
+    "Leonard Sander": {
+      "status": "ok",
+      "title": "Leonard Sander",
+      "pageId": 77844129,
+      "revisionId": 1358923612,
+      "description": "American physicist",
+      "extract": "Leonard Sander is a professor emeritus at the University of Michigan and a fellow of the American Physical Society. His research includes physics, biophysics, condensed matter physics, computational neuroscience, and theoretical complex systems.",
+      "url": "https://en.wikipedia.org/wiki/Leonard_Sander",
       "fetched": "2026-12-16"
     },
     "Leonhard Euler": {
@@ -7768,6 +8158,16 @@
       "description": "Random walk with heavy-tailed step lengths",
       "extract": "A Lévy flight is a random walk in which the step-lengths have a stable distribution, a probability distribution that is heavy-tailed. When defined as a walk in a space of dimension greater than one, the steps made are in isotropic random directions. Later researchers have extended the use of the term \"Lévy flight\" to also include cases where the random walk takes place on a discrete grid rather than on a continuous space.\nThe term \"Lévy flight\" was coined after Paul Lévy by Benoît Mandelbrot, who used this for one specific definition of the distribution of step sizes. He used the term Cauchy flight for the case where the distribution of step sizes is a Cauchy distribution, and Rayleigh flight for when the distribution is a normal distribution (which is not an example of a heavy-tailed probability distribution).\nThe particular case for which Mandelbrot used the term \"Lévy flight\" is defined by the survival function of the distribution of step-sizes, U, being [equation omitted — see the article]\nHere D is a parameter related to the fractal dimension and the distribution is a particular case of the Pareto distribution.",
       "url": "https://en.wikipedia.org/wiki/L%C3%A9vy_flight",
+      "fetched": "2026-12-16"
+    },
+    "M. Cristina Marchetti": {
+      "status": "ok",
+      "title": "M. Cristina Marchetti",
+      "pageId": 60128570,
+      "revisionId": 1391449466,
+      "description": "American physicist",
+      "extract": "Maria Cristina Marchetti (born 1955) is an Italian-born, American theoretical physicist specializing in statistical physics and condensed matter physics. In 2019, she received the Leo P. Kadanoff Prize of the American Physical Society. She held the William R. Kenan Jr. Distinguished Professorship of Physics at Syracuse University, where she was the director of the Soft and Living Matter program, and chaired the department 2007–2010. She is currently Professor of Physics at the University of California, Santa Barbara.",
+      "url": "https://en.wikipedia.org/wiki/M._Cristina_Marchetti",
       "fetched": "2026-12-16"
     },
     "M. Ross Quillian": {
@@ -8130,6 +8530,10 @@
       "description": "Dutch computer scientist (born 1968)",
       "extract": "Max Welling (born 1968) is a Dutch computer scientist in machine learning at the University of Amsterdam. Welling received his PhD in physics with a thesis on quantum gravity under the supervision of Gerard 't Hooft (1998) at Utrecht University. He has published on machine learning, computer vision, statistics and physics, and worked on variational autoencoders (VAEs) together with Durk Kingma.\nIn 2010 he shared with two authors a Koenderink Prize.\nHe also received 10-year Test of Time awards at the International Conference on Machine Learning (ICML) in 2021 and the International Conference on Learning Representations (ICLR) in 2024.\nIn 2025, Welling was elected a member of the Royal Netherlands Academy of Arts and Sciences.",
       "url": "https://en.wikipedia.org/wiki/Max_Welling",
+      "fetched": "2026-12-16"
+    },
+    "Maximum Entropy Principle": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Maximum power principle": {
@@ -8988,6 +9392,20 @@
       "url": "https://en.wikipedia.org/wiki/Nils_Aall_Barricelli",
       "fetched": "2026-12-16"
     },
+    "Non-Equilibrium Thermodynamics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Non-equilibrium thermodynamics": {
+      "status": "ok",
+      "title": "Non-equilibrium thermodynamics",
+      "pageId": 472429,
+      "revisionId": 1371813086,
+      "description": "Branch of thermodynamics",
+      "extract": "Non-equilibrium thermodynamics is a branch of thermodynamics that deals with physical systems that are not in thermodynamic equilibrium but can be described in terms of macroscopic quantities (non-equilibrium state variables) that represent an extrapolation of the variables used to specify the system in thermodynamic equilibrium. Non-equilibrium thermodynamics is concerned with transport processes and with the rates of chemical reactions.\nAlmost all systems found in nature are not in thermodynamic equilibrium, for they are changing or can be triggered to change over time, and are continuously and discontinuously subject to flux of matter and energy to and from other systems and to chemical reactions. Many systems and processes can, however, be considered to be in equilibrium locally, thus allowing description by currently known equilibrium thermodynamics. Nevertheless, some natural systems and processes remain beyond the scope of equilibrium thermodynamic methods due to the existence of non variational dynamics, where the concept of free energy is lost.\nThe thermodynamic study of non-equilibrium systems requires more general concepts than are dealt with by equilibrium thermodynamics. One fundamental difference between equilibrium thermodynamics and non-equilibrium thermodynamics lies in the behaviour of inhomogeneous systems, which require for their study knowledge of rates of reaction which are not considered in equilibrium thermodynamics of homogeneous systems. This is discussed below. Another fundamental and very important difference is the difficulty, in defining entropy at an instant of time in macroscopic terms for systems not in thermodynamic equilibrium. However, it can be done locally, and the macroscopic entropy will then be given by the integral of the locally defined entropy density. It has been found that many systems far outside global equilibrium still obey the concept of local equilibrium.",
+      "url": "https://en.wikipedia.org/wiki/Non-equilibrium_thermodynamics",
+      "fetched": "2026-12-16"
+    },
     "Nonlinear Dynamics": {
       "status": "redirect",
       "title": "Nonlinear system",
@@ -9102,6 +9520,16 @@
       "description": "Mathematical way of attaining a desired output from a dynamic system",
       "extract": "Optimal control theory is a branch of control theory that deals with finding a control for a dynamical system over a period of time such that an objective function is optimized. It has numerous applications in science, engineering and operations research. For example, the dynamical system might be a spacecraft with controls corresponding to rocket thrusters, and the objective might be to reach the Moon with minimum fuel expenditure. Or the dynamical system could be a nation's economy, with the objective to minimize unemployment; the controls in this case could be fiscal and monetary policy. A dynamical system may also be introduced to embed operations research problems within the framework of optimal control theory.\nOptimal control is an extension of the calculus of variations, and is a mathematical optimization method for deriving control policies. The method is largely due to the work of Lev Pontryagin and Richard Bellman in the 1950s, after contributions to calculus of variations by Edward J. McShane. Optimal control can be seen as a control strategy in control theory.",
       "url": "https://en.wikipedia.org/wiki/Optimal_control",
+      "fetched": "2026-12-16"
+    },
+    "Order parameter": {
+      "status": "redirect",
+      "title": "Phase transition",
+      "pageId": 54423,
+      "revisionId": 1389592728,
+      "description": "Physical process of transition between basic states of matter",
+      "extract": "In physics, chemistry and biology, a phase transition (or phase change) is the physical process of transition between one state of a medium and another. Commonly the term is used to refer to changes among the basic states of matter: solid, liquid, and gas, and in rare cases, plasma. A phase of a thermodynamic system and the states of matter have uniform physical properties. During a phase transition of a given medium, certain properties of the medium change as a result of the change of external conditions, such as temperature or pressure. This can be a discontinuous change; for example, a liquid may become gas upon heating to its boiling point, resulting in an abrupt change in volume. The identification of the external conditions at which a transformation occurs defines the phase transition point.",
+      "url": "https://en.wikipedia.org/wiki/Phase_transition",
       "fetched": "2026-12-16"
     },
     "Organizational Complexity": {
@@ -9586,6 +10014,16 @@
       "url": "https://en.wikipedia.org/wiki/Pierre_Weiss",
       "fetched": "2026-12-16"
     },
+    "Pierre-Gilles de Gennes": {
+      "status": "ok",
+      "title": "Pierre-Gilles de Gennes",
+      "pageId": 575754,
+      "revisionId": 1387148992,
+      "description": "Nobel-laureate physicist",
+      "extract": "Pierre-Gilles de Gennes (French: [pjɛʁ ʒil də ʒɛn]; 24 October 1932 – 18 May 2007) was a French physicist and the Nobel Prize laureate in physics in 1991.",
+      "url": "https://en.wikipedia.org/wiki/Pierre-Gilles_de_Gennes",
+      "fetched": "2026-12-16"
+    },
     "Pieter Abbeel": {
       "status": "ok",
       "title": "Pieter Abbeel",
@@ -9594,6 +10032,16 @@
       "description": "Machine learning researcher at Berkeley",
       "extract": "Pieter Abbeel (born 1977) is a professor of electrical engineering and computer sciences, Director of the Berkeley Robot Learning Lab, and co-director of the Berkeley AI Research (BAIR) Lab at the University of California, Berkeley. He is also the co-founder of Covariant, a venture-funded start-up that aims to teach robots new, complex skills, and co-founder of Gradescope, an online grading system that has been implemented in over 500 universities across the United States. He is best known for his cutting-edge research in robotics and machine learning, particularly in deep reinforcement learning. In 2021, he joined AIX Ventures as an Investment Partner. AIX Ventures is a venture capital fund that invests in artificial intelligence startups.",
       "url": "https://en.wikipedia.org/wiki/Pieter_Abbeel",
+      "fetched": "2026-12-16"
+    },
+    "Pink noise": {
+      "status": "ok",
+      "title": "Pink noise",
+      "pageId": 46202,
+      "revisionId": 1391468985,
+      "description": "Signal with equal energy per octave",
+      "extract": "Pink noise, 1/f noise, fractional noise, or fractal noise is a signal or process with a frequency spectrum such that the power spectral density (power per frequency interval) is inversely proportional to the frequency of the signal. In pink noise, each octave interval (halving or doubling in frequency) carries an equal amount of noise energy.\nAcoustic pink noise resembles that of a waterfall. It is used often to calibrate loudspeaker systems in professional audio. Pink noise is one of the most commonly observed signals in biological systems.\nThe name arises from the pink appearance of visible light with this power spectrum. This is in contrast with white noise that has equal intensity per frequency interval.",
+      "url": "https://en.wikipedia.org/wiki/Pink_noise",
       "fetched": "2026-12-16"
     },
     "Poincaré map": {
@@ -9688,6 +10136,16 @@
     },
     "Power Grids": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Power Laws": {
+      "status": "redirect",
+      "title": "Power law",
+      "pageId": 24522,
+      "revisionId": 1382051214,
+      "description": "Functional relationship between two quantities",
+      "extract": "In mathematics and science, a power law is a functional relationship between two quantities, where one quantity is proportional to the other quantity raised to a constant exponent: one quantity varies as a power of another.\nMany of the laws of physics are power laws, for example Newton's law of gravitation. Power laws are also often observed in the statistical distribution of random events, such as volcanic eruptions.\nA key property of power laws is that they have scale invariance. Conversely, scale-invariant relationships have the form of power laws.",
+      "url": "https://en.wikipedia.org/wiki/Power_law",
       "fetched": "2026-12-16"
     },
     "Power Structures": {
@@ -9822,6 +10280,16 @@
       "description": "Stating a preference not truly held",
       "extract": "Preference falsification is the act of misrepresenting a preference under perceived public pressure. It involves publicly expressing a preference that differs from one's underlying privately held preference (or simply, a public preference at odds with one's private preference). People frequently convey to each other preferences that differ from what they would communicate privately under credible cover of anonymity (such as in opinion surveys to researchers or pollsters). Techniques such as list experiments can be used to uncover preference falsification.\nThe term was coined by economist and political scientist Timur Kuran in a 1987 article, \"Chameleon voters and public choice.\" In the article, Kuran argued that widely disliked policies may appear popular when controversial issues induce preference falsification. The distribution of public preferences, which Kuran defines as public opinion, may differ greatly from private opinion, which is the distribution of private preferences known only to individuals themselves.\nKuran developed the implications in a 1995 book, Private Truths, Public Lies: The Social Consequences of Preference Falsification. He argues that preference falsification is not only ubiquitous but has major social and political consequences. He provides a theory of how preference falsification shapes collective illusions, sustains social stability, distorts human knowledge, and conceals political possibilities. Collective illusion is an occurrence when most people in a group go along with an idea or a preference that they don't agree with, because they incorrectly believe that most people in the group agree with it.",
       "url": "https://en.wikipedia.org/wiki/Preference_falsification",
+      "fetched": "2026-12-16"
+    },
+    "Principle of maximum entropy": {
+      "status": "ok",
+      "title": "Principle of maximum entropy",
+      "pageId": 201718,
+      "revisionId": 1391363353,
+      "description": "Principle in Bayesian statistics",
+      "extract": "The principle of maximum entropy states that, among all probability distributions consistent with a given set of constraints (such as normalization or specified expectation values), the distribution that maximizes Shannon entropy should be selected. This yields the least committal distribution compatible with the known constraints, introducing no structure beyond what is logically implied by the available information.\nThe justification is that entropy measures the expected information content (or log-surprise) of outcomes relative to a specified reference measure. Maximizing entropy ensures that no additional structure is imposed beyond the stated constraints. Any lower-entropy alternative would encode extra regularity not required by those constraints and would therefore amount to introducing unsupported information.\nIt is important that entropy be defined relative to a specified measure or prior. In discrete cases, Shannon entropy is defined relative to the counting measure (or an explicitly specified prior weighting). In continuous cases, differential entropy depends on the choice of coordinates and is not invariant under reparameterization. For this reason, the principled continuous formulation maximizes relative entropy (equivalently, minimizes Kullback–Leibler divergence) with respect to a specified reference measure or prior density m(x), typically by maximizing\n−∫p(x)log⁡p(x)m(x)dx\nsubject to the given constraints. This formulation is invariant under change of variables and makes explicit the role of the underlying prior measure.",
+      "url": "https://en.wikipedia.org/wiki/Principle_of_maximum_entropy",
       "fetched": "2026-12-16"
     },
     "Probabilistic Automata": {
@@ -10050,6 +10518,16 @@
       "url": "https://en.wikipedia.org/wiki/Ray_Solomonoff",
       "fetched": "2026-12-16"
     },
+    "Rayleigh–Bénard convection": {
+      "status": "ok",
+      "title": "Rayleigh–Bénard convection",
+      "pageId": 36589154,
+      "revisionId": 1390659322,
+      "description": "Type of heat transfer within fluids",
+      "extract": "In fluid thermodynamics, Rayleigh–Bénard convection is a type of natural convection, occurring in a planar horizontal layer of fluid heated from below, in which the fluid develops a regular pattern of convection cells known as Bénard cells. Such systems were first investigated by Joseph Valentin Boussinesq and Anton Oberbeck in the 19th century. This phenomenon can also manifest where a species denser than the electrolyte is consumed from below and generated at the top. Bénard–Rayleigh convection is one of the most commonly studied convection phenomena because of its analytical and experimental accessibility. The convection patterns are the most carefully examined example of self-organizing nonlinear systems. Time-dependent self-similar analytic solutions are known for the velocity fields and for the temperature distribution as well.\nBuoyancy, and hence gravity, are responsible for the appearance of convection cells. The initial movement is the upwelling of less-dense fluid from the warmer bottom layer. This upwelling spontaneously organizes into a regular pattern of cells.",
+      "url": "https://en.wikipedia.org/wiki/Rayleigh%E2%80%93B%C3%A9nard_convection",
+      "fetched": "2026-12-16"
+    },
     "Reaction–diffusion system": {
       "status": "ok",
       "title": "Reaction–diffusion system",
@@ -10144,6 +10622,20 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Renormalization Group": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Renormalization group": {
+      "status": "ok",
+      "title": "Renormalization group",
+      "pageId": 291462,
+      "revisionId": 1381034051,
+      "description": "Concept in theoretical physics",
+      "extract": "In theoretical physics, the renormalization group (RG) is a mathematical tool that allows systematic investigation into the changes in a physical system as it is viewed at different scales. The scales of the system typically describe the interactions of the objects; they may be variable (\"running\") couplings which measure the strength of various forces, mass parameters, or the size of the system. The renormalization group is related to scale invariance and conformal invariance, symmetries in which a system exhibits self-similarity; in some cases, the parameters of the model can be assigned to special values, known as a \"fixed point\", where the field theory is conformally invariant and any running couplings cease to change.\nIn particle physics, this treatment reflects the changes in the underlying physical laws (codified in a quantum field theory that is renormalizable) as the energy or mass scale at which physical processes occur varies. For example, in quantum electrodynamics (QED), an electron appears to be composed of electron and positron pairs and photons at very short distances. Taken together, this set of particles has a slightly different electric charge than the dressed electron seen at large distances, and this change in the value of the charge is determined by the renormalization group equation.",
+      "url": "https://en.wikipedia.org/wiki/Renormalization_group",
+      "fetched": "2026-12-16"
+    },
     "Replica trick": {
       "status": "ok",
       "title": "Replica trick",
@@ -10196,6 +10688,20 @@
       "description": "Subfield of safety science research",
       "extract": "Resilience engineering is a subfield of safety science research that focuses on understanding how complex adaptive systems cope when encountering a surprise. The term resilience in this context refers to the capabilities that a system must possess in order to deal effectively with unanticipated events. Resilience engineering examines how systems build, sustain, degrade, and lose these capabilities.\nResilience engineering researchers have studied multiple safety-critical domains, including aviation, anesthesia, fire safety, space mission control, military operations, power plants, air traffic control, rail engineering, health care, and emergency response to both natural and industrial disasters. Resilience engineering researchers have also studied the non-safety-critical domain of software operations.\nWhereas other approaches to safety (e.g., behavior-based safety, probabilistic risk assessment) focus on designing controls to prevent or mitigate specific known hazards (e.g., hazard analysis), or on assuring that a particular system is safe (e.g., safety cases), resilience engineering looks at a more general capability of systems to deal with hazards that were not previously known before they were encountered.\nIn particular, resilience engineering researchers study how people are able to cope effectively with complexity to ensure safe system operation, especially when they are experiencing time pressure. Under the resilience engineering paradigm, accidents are not attributable to human error. Instead, the assumption is that humans working in a system are always faced with goal conflicts and limited resources, requiring them to constantly make trade-offs while under time pressure. When failures happen, they are understood as being due to the system temporarily being unable to cope with complexity. Hence, resilience engineering is related to other perspectives in safety that have reassessed the nature of human error, such as the \"new look\", the \"new view\", \"safety differently\", and Safety-II.\nResilience engineering researchers ask questions such as:\nBecause incidents often involve unforeseen challenges, resilience engineering researchers often use incident analysis as a research method.",
       "url": "https://en.wikipedia.org/wiki/Resilience_engineering",
+      "fetched": "2026-12-16"
+    },
+    "Reversible Computing": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Reversible computing": {
+      "status": "ok",
+      "title": "Reversible computing",
+      "pageId": 1539548,
+      "revisionId": 1390526283,
+      "description": "Concept in computer science",
+      "extract": "Reversible computing is any model of computation where every step of the process is time-reversible. This means that, given the output of a computation, it is possible to perfectly reconstruct the input. In systems that progress deterministically from one state to another, a key requirement for reversibility is a one-to-one correspondence between each state and its successor. Reversible computing is considered an unconventional approach to computation and is closely linked to quantum computing, where the principles of quantum mechanics inherently ensure reversibility (as long as quantum states are not measured or \"collapsed\").",
+      "url": "https://en.wikipedia.org/wiki/Reversible_computing",
       "fetched": "2026-12-16"
     },
     "Ricardo Hausmann": {
@@ -10532,6 +11038,16 @@
       "url": "https://en.wikipedia.org/wiki/Roger_Wolcott_Sperry",
       "fetched": "2026-12-16"
     },
+    "Rolf Landauer": {
+      "status": "ok",
+      "title": "Rolf Landauer",
+      "pageId": 1385519,
+      "revisionId": 1371992017,
+      "description": "American-German physicist, engineer (1927–1999)",
+      "extract": "Rolf William Landauer (February 4, 1927 – April 27, 1999) was a German-American physicist who made important contributions in diverse areas of the thermodynamics of information processing, condensed matter physics, and the conductivity of disordered media. Born in Germany, he emigrated to the U.S. in 1938, obtained a Ph.D. in physics from Harvard in 1950, and then spent most of his career at IBM.\nIn 1961 he discovered Landauer's principle, that in any logically irreversible operation that manipulates information, such as erasing a bit of memory, entropy increases and an associated amount of energy is dissipated as heat. This principle is relevant to reversible computing, quantum information and quantum computing. He also is responsible for the Landauer formula relating the electrical resistance of a conductor to its scattering properties. He won the Stuart Ballantine Medal of the Franklin Institute, the Oliver Buckley Prize of the American Physical Society and the IEEE Edison Medal, among many other honors.",
+      "url": "https://en.wikipedia.org/wiki/Rolf_Landauer",
+      "fetched": "2026-12-16"
+    },
     "Romualdo Pastor-Satorras": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -10832,6 +11348,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Self-assembly": {
+      "status": "ok",
+      "title": "Self-assembly",
+      "pageId": 351914,
+      "revisionId": 1388589827,
+      "description": "Process in which disordered components form an organized structure or pattern",
+      "extract": "Self-assembly is a process in which a disordered system of pre-existing components forms an organized structure or pattern as a consequence of specific, local interactions among the components themselves, without external direction. When the constitutive components are molecules, the process is termed molecular self-assembly.\nSelf-assembly can be classified as either static or dynamic. In static self-assembly, the ordered state forms as a system approaches equilibrium, reducing its free energy. However, in dynamic self-assembly, patterns of pre-existing components organized by specific local interactions are not commonly described as \"self-assembled\" by scientists in the associated disciplines. These structures are better described as \"self-organized\", although these terms are often used interchangeably.",
+      "url": "https://en.wikipedia.org/wiki/Self-assembly",
+      "fetched": "2026-12-16"
+    },
     "Self-organization": {
       "status": "ok",
       "title": "Self-organization",
@@ -10982,6 +11508,16 @@
       "description": "American economist",
       "extract": "Sidney Graham Winter (born 1935, in Iowa City, Iowa) is an American economist and professor emeritus of management at the Wharton School, University of Pennsylvania. He is recognized as a leading figure in the revival of evolutionary economics.\nIn 1982, he co-published with Richard R. Nelson An Evolutionary Theory of Economic Change, a book which has since been cited more than 50,000 times.\nWinter was Chief Economist of the US General Accounting Office (1989–1993). He won the Viipuri Prize for Strategic Management in 2008.\nWinter was the second husband and widower of economist Alice Mitchell Rivlin.",
       "url": "https://en.wikipedia.org/wiki/Sidney_G._Winter",
+      "fetched": "2026-12-16"
+    },
+    "Sidney R. Nagel": {
+      "status": "ok",
+      "title": "Sidney R. Nagel",
+      "pageId": 35030649,
+      "revisionId": 1372530329,
+      "description": null,
+      "extract": "Sidney Robert Nagel is an American physicist and the Stein-Freiler Distinguished Service Professor at the University of Chicago, where he is affiliated with the Department of Physics, the James Franck Institute, and the Enrico Fermi Institute. His research focuses on complex everyday physics such as \"the anomalous flow of granular material, the long messy tendrils left by honey spooned from one dish to another, the pesky rings deposited by spilled coffee on a table after the liquid evaporates or the common splash of a drop of liquid onto a countertop.\" His work includes high-speed photography of splashing liquids and drop formation.\nNagel was born September 28, 1948, in New York, the son of Ernest Nagel and brother of mathematician Alexander Nagel. His academic career began as a research associate at Brown University in 1974, and from there he went in 1976 to the University of Chicago, becoming a full professor in 1984, and gaining his present position in 2001.",
+      "url": "https://en.wikipedia.org/wiki/Sidney_R._Nagel",
       "fetched": "2026-12-16"
     },
     "Simon Broadbent": {
@@ -11258,6 +11794,16 @@
       "description": "Problem-solving method",
       "extract": "Soft systems methodology (SSM) is an organised way of thinking applicable to problematic social situations and in the management of change by using action. It was developed in England by academics at the Lancaster Systems Department on the basis of a ten-year action research programme.",
       "url": "https://en.wikipedia.org/wiki/Soft_systems_methodology",
+      "fetched": "2026-12-16"
+    },
+    "Soft matter": {
+      "status": "ok",
+      "title": "Soft matter",
+      "pageId": 616293,
+      "revisionId": 1390471702,
+      "description": "Subfield of condensed matter physics",
+      "extract": "Soft matter or soft condensed matter is a type of matter that can be deformed or structurally altered by thermal or mechanical stress which is of similar magnitude to thermal fluctuations.\nThe science of soft matter is a subfield of condensed matter physics. Soft materials include liquids, colloids, polymers, foams, gels, granular materials, liquid crystals, flesh, and a number of biomaterials. These materials share an important common feature in that predominant physical behaviors occur at an energy scale comparable with room temperature thermal energy (of order of kT), and that entropy is considered the dominant factor. At these temperatures, quantum aspects are generally unimportant. When soft materials interact favorably with surfaces, they become squashed without an external compressive force.\nPierre-Gilles de Gennes, who has been called the \"founding father of soft matter,\" received the Nobel Prize in Physics in 1991 for discovering that methods developed for studying order phenomena in simple systems can be generalized to the more complex cases found in soft matter, in particular, to the behaviors of liquid crystals and polymers.",
+      "url": "https://en.wikipedia.org/wiki/Soft_matter",
       "fetched": "2026-12-16"
     },
     "Soft systems methodology": {
@@ -11574,6 +12120,16 @@
       "url": "https://en.wikipedia.org/wiki/Steven_Strogatz",
       "fetched": "2026-12-16"
     },
+    "Stochastic Thermodynamics": {
+      "status": "redirect",
+      "title": "Stochastic thermodynamics",
+      "pageId": 53031776,
+      "revisionId": 1378616625,
+      "description": "Field of statistical mechanics",
+      "extract": "Stochastic thermodynamics is an emergent field of research in statistical mechanics that uses stochastic variables to better understand the non-equilibrium dynamics present in many microscopic systems such as colloidal particles, biopolymers (e.g. DNA, RNA, and proteins), enzymes, and molecular motors.",
+      "url": "https://en.wikipedia.org/wiki/Stochastic_thermodynamics",
+      "fetched": "2026-12-16"
+    },
     "Stochastic cellular automaton": {
       "status": "ok",
       "title": "Stochastic cellular automaton",
@@ -11602,6 +12158,16 @@
       "description": "Signal boosting phenomenon using white noise",
       "extract": "Stochastic resonance (SR) is a mathematical mechanism and behavior of nonlinear systems (that is, systems in which the change of the output is not proportional to the change of the input) where random (stochastic) fluctuations in the microstate of a system (that is, its specific configuration, including the precise positions and momenta of all its individual particles or components) cause deterministic (that is, non-random) changes in a macrostate (that is, a subset of the system's microstates).\nThis occurs when the nonlinear nature of the system amplifies certain (resonant) portions of the fluctuations, while not amplifying other portions of the noise. The nonlinear system, immersed in a certain level of stochastic background noise, becomes sensitive to external perturbations that would be too weak to influence it in the absence of such noise.\nOriginally proposed in the context of climate dynamics, over time it has become important in numerous fields that study a wide variety of systems, particularly in information theory and in neuroscience. Phenomena attributable to stochastic resonance have also been observed in other types of physical systems, such as chemical reactions, quantum systems, and industrial processes. Stochastic resonance is also closely related to the concept of dithering in signal analysis, although how similar or how different the two concepts are depends on the particular definition considered.\nStochastic resonance was discovered and proposed for the first time in 1981 to explain the periodic recurrence of ice ages. Nowadays stochastic resonance is commonly invoked when noise and nonlinearity concur to determine an increase of order in a system's response.\nSee the Review of Modern Physics article \"Stochastic resonance\" for a comprehensive overview of stochastic resonance.",
       "url": "https://en.wikipedia.org/wiki/Stochastic_resonance",
+      "fetched": "2026-12-16"
+    },
+    "Stochastic thermodynamics": {
+      "status": "ok",
+      "title": "Stochastic thermodynamics",
+      "pageId": 53031776,
+      "revisionId": 1378616625,
+      "description": "Field of statistical mechanics",
+      "extract": "Stochastic thermodynamics is an emergent field of research in statistical mechanics that uses stochastic variables to better understand the non-equilibrium dynamics present in many microscopic systems such as colloidal particles, biopolymers (e.g. DNA, RNA, and proteins), enzymes, and molecular motors.",
+      "url": "https://en.wikipedia.org/wiki/Stochastic_thermodynamics",
       "fetched": "2026-12-16"
     },
     "Strange Attractors": {
@@ -12198,6 +12764,16 @@
       "url": "https://en.wikipedia.org/wiki/Thomas_W._Malone",
       "fetched": "2026-12-16"
     },
+    "Thomas Witten": {
+      "status": "ok",
+      "title": "Thomas Witten",
+      "pageId": 40973240,
+      "revisionId": 1356811610,
+      "description": "American theoretical physicist",
+      "extract": "Thomas Witten is an American theoretical physicist working in the field of soft matter physics.",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Witten",
+      "fetched": "2026-12-16"
+    },
     "Thorstein Veblen": {
       "status": "ok",
       "title": "Thorstein Veblen",
@@ -12266,6 +12842,16 @@
       "description": "German-American cell biologist (born 1947)",
       "extract": "Tom Abraham Rapoport (born June 17, 1947) is a German-American cell biologist who studies protein transport in cells. Currently, he is the Don W. Fawcett Professor of Cell Biology at Harvard Medical School and a Howard Hughes Medical Institute investigator. Born in Cincinnati, Ohio, he grew up in East Germany. In 1995, he accepted an offer to become a professor at Harvard Medical School. In 1997, he became an investigator of the Howard Hughes Medical Institute. He is a member of the American and German National Academies of Science, a fellow of the American Academy of Arts and Sciences, a fellow of the American Society for Cell Biology and a fellow of the American Association for the Advancement of Science.",
       "url": "https://en.wikipedia.org/wiki/Tom_Rapoport",
+      "fetched": "2026-12-16"
+    },
+    "Tommaso Toffoli": {
+      "status": "ok",
+      "title": "Tommaso Toffoli",
+      "pageId": 1600067,
+      "revisionId": 1372655535,
+      "description": "Italian-American professor of electrical and computer engineering (born 1943)",
+      "extract": "Tommaso Toffoli (Italian pronunciation: [tomˈmaːzo ˈtɔffoli]; born June 1943) is an Italian-American professor of electrical and computer engineering at Boston University where he joined the faculty in 1995. He has worked on cellular automata and the theory of artificial life (with Edward Fredkin and others), and is known for the invention of the Toffoli gate.",
+      "url": "https://en.wikipedia.org/wiki/Tommaso_Toffoli",
       "fetched": "2026-12-16"
     },
     "Topological Data Analysis": {
@@ -12454,6 +13040,16 @@
       "url": "https://en.wikipedia.org/wiki/Tsallis_entropy",
       "fetched": "2026-12-16"
     },
+    "Turbulence": {
+      "status": "ok",
+      "title": "Turbulence",
+      "pageId": 154664,
+      "revisionId": 1383859406,
+      "description": "Motion characterized by chaotic changes in pressure and flow velocity",
+      "extract": "In fluid dynamics, turbulence or turbulent flow is fluid motion exhibiting chaotic changes in pressure and flow velocity. It is in contrast to laminar flow, which occurs when a fluid flows in parallel layers with no disruption between those layers.\nTurbulence is commonly observed in everyday phenomena such as surf, fast-flowing rivers, billowing storm clouds, or smoke from a chimney, and most fluid flows occurring in nature or created in engineering applications are turbulent. Turbulence is caused by excessive kinetic energy in parts of a fluid flow, which overcomes the damping effect of the fluid's viscosity. For this reason, turbulence commonly occurs in low-viscosity fluids. In turbulent flow, unsteady vortices of many sizes appear and interact with each other; consequently, drag due to friction increases.\nThe onset of turbulence can be predicted by the dimensionless Reynolds number, the ratio of kinetic energy to viscous damping in a fluid flow. However, turbulence has long resisted detailed physical analysis, and the interactions within turbulence create a very complex phenomenon. Physicist Richard Feynman described turbulence as the most important unsolved problem in classical physics.\nThe turbulence intensity affects many fields, for example, fish ecology, air pollution, precipitation, and climate change.",
+      "url": "https://en.wikipedia.org/wiki/Turbulence",
+      "fetched": "2026-12-16"
+    },
     "Turing machine": {
       "status": "ok",
       "title": "Turing machine",
@@ -12506,6 +13102,26 @@
       "description": "Type of Turing machine",
       "extract": "In computer science, a universal Turing machine (UTM) is a Turing machine capable of computing any computable sequence, as described by Alan Turing in his seminal paper \"On Computable Numbers, with an Application to the Entscheidungsproblem\". Or, in other words, a Turing machine that is capable of simulating any other specialized Turing machines.\nCommon sense might say that a universal machine is impossible, but Turing proves that it is possible. He suggested that we may compare a human in the process of computing a real number to a machine that is only capable of a finite number of conditions ⁠q1,q2,…,qR⁠; which will be called \"m-configurations\". He then described the operation of such machine, as described below, and argued:\nTuring introduced the idea of such a machine in 1936–1937.",
       "url": "https://en.wikipedia.org/wiki/Universal_Turing_machine",
+      "fetched": "2026-12-16"
+    },
+    "Universality": {
+      "status": "disambiguation",
+      "title": "Universality",
+      "pageId": 420036,
+      "revisionId": 1324456021,
+      "description": "Topics referred to by the same term",
+      "extract": "Universality most commonly refers to:\nUniversality principle may refer to:\nUniversality may also refer to several concepts that are also known as \"universality\"",
+      "url": "https://en.wikipedia.org/wiki/Universality",
+      "fetched": "2026-12-16"
+    },
+    "Universality (dynamical systems)": {
+      "status": "ok",
+      "title": "Universality (dynamical systems)",
+      "pageId": 1752072,
+      "revisionId": 1375136197,
+      "description": "Concept in statistical mechanics",
+      "extract": "In statistical mechanics, universality is the observation that there are properties for a large class of systems that are independent of the dynamical details of the system. Systems display universality in a scaling limit, when a large number of interacting parts come together. The modern meaning of the term was introduced by Leo Kadanoff in the 1960s, but a simpler version of the concept was already implicit in the van der Waals equation and in the earlier Landau theory of phase transitions, which did not incorporate scaling correctly.\nThe term is slowly gaining a broader usage in several fields of mathematics, including combinatorics and probability theory, whenever the quantitative features of a structure (such as asymptotic behaviour) can be deduced from a few global parameters appearing in the definition, without requiring knowledge of the details of the system.\nThe renormalization group provides an intuitively appealing, albeit mathematically non-rigorous, explanation of universality. It classifies operators in a statistical field theory into relevant and irrelevant. Relevant operators are those responsible for perturbations to the free energy (analagously the Lagrangian in quantum field theory) that will affect the continuum limit, and can be seen at long distances. Irrelevant operators are those that only change the short-distance details. The collection of scale-invariant statistical theories define the universality classes, and the finite-dimensional list of coefficients of relevant operators parametrize the near-critical behavior.",
+      "url": "https://en.wikipedia.org/wiki/Universality_(dynamical_systems)",
       "fetched": "2026-12-16"
     },
     "Urban Analytics": {
@@ -12960,6 +13576,16 @@
       "url": "https://en.wikipedia.org/wiki/Werner_Ulrich",
       "fetched": "2026-12-16"
     },
+    "Wilhelm Lenz": {
+      "status": "ok",
+      "title": "Wilhelm Lenz",
+      "pageId": 7789016,
+      "revisionId": 1358430155,
+      "description": "German physicist",
+      "extract": "Wilhelm Lenz (February 8, 1888, in Frankfurt am Main – April 30, 1957, in Hamburg) was a German physicist, most notable for his invention of the Ising model (named after his student, Ernst Ising), and for his application of the Laplace–Runge–Lenz vector to the old quantum mechanical treatment of hydrogen-like atoms.",
+      "url": "https://en.wikipedia.org/wiki/Wilhelm_Lenz",
+      "fetched": "2026-12-16"
+    },
     "Will Steffen": {
       "status": "ok",
       "title": "Will Steffen",
@@ -13148,6 +13774,26 @@
       "description": "French physicist",
       "extract": "Yves Pomeau, born in 1942, is a French mathematician and physicist, emeritus research director at the CNRS and corresponding member of the French Academy of sciences. He was one of the founders of the Laboratoire de Physique Statistique, École Normale Supérieure, Paris. He is the son of literature professor René Pomeau.",
       "url": "https://en.wikipedia.org/wiki/Yves_Pomeau",
+      "fetched": "2026-12-16"
+    },
+    "Zipf's Law": {
+      "status": "redirect",
+      "title": "Zipf's law",
+      "pageId": 43218,
+      "revisionId": 1387324910,
+      "description": "Probability distribution",
+      "extract": "Zipf's law (/zɪf/) is an empirical law stating that when a set of measured values is sorted in decreasing order, the value of the n-th entry is often approximately inversely proportional to n.\nThe best-known instance of Zipf's law applies to the frequency distribution of words in a text or corpus of natural language:\n𝗐𝗈𝗋𝖽 𝖿𝗋𝖾𝗊𝗎𝖾𝗇𝖼𝗒 ∝ 1 𝗐𝗈𝗋𝖽 𝗋𝖺𝗇𝗄.\nIt is usually found that the most common word occurs approximately twice as often as the next common one, three times as often as the third most common, and so on. For example, in the Brown Corpus of American English text, the word \"the\" is the most frequently occurring word, and by itself accounts for nearly 7% of all word occurrences (69,971 out of slightly over 1 million). True to Zipf's law, the second-place word \"of\" accounts for slightly over 3.5% of words (36,411 occurrences), followed by \"and\" (28,852). It is often used in the following form, called the Zipf-Mandelbrot law:\n𝖿𝗋𝖾𝗊𝗎𝖾𝗇𝖼𝗒 ∝ 1 ( 𝗋𝖺𝗇𝗄+b )a where a and b are fitted parameters, with a≈1, and b≈2.7.\nThis law is named after the American linguist George Kingsley Zipf, and is still an important concept in quantitative linguistics. It has been found to apply to many other types of data studied in the physical and social sciences.\nIn mathematical statistics, the concept has been formalized as the Zipfian distribution: A family of related discrete probability distributions whose rank–frequency distribution is an inverse power law relation. They are related to Benford's law and the Pareto distribution.\nSome sets of time-dependent empirical data deviate somewhat from Zipf's law. Such empirical distributions are said to be quasi-Zipfian.",
+      "url": "https://en.wikipedia.org/wiki/Zipf's_law",
+      "fetched": "2026-12-16"
+    },
+    "Zipf's law": {
+      "status": "ok",
+      "title": "Zipf's law",
+      "pageId": 43218,
+      "revisionId": 1387324910,
+      "description": "Probability distribution",
+      "extract": "Zipf's law (/zɪf/) is an empirical law stating that when a set of measured values is sorted in decreasing order, the value of the n-th entry is often approximately inversely proportional to n.\nThe best-known instance of Zipf's law applies to the frequency distribution of words in a text or corpus of natural language:\n𝗐𝗈𝗋𝖽 𝖿𝗋𝖾𝗊𝗎𝖾𝗇𝖼𝗒 ∝ 1 𝗐𝗈𝗋𝖽 𝗋𝖺𝗇𝗄.\nIt is usually found that the most common word occurs approximately twice as often as the next common one, three times as often as the third most common, and so on. For example, in the Brown Corpus of American English text, the word \"the\" is the most frequently occurring word, and by itself accounts for nearly 7% of all word occurrences (69,971 out of slightly over 1 million). True to Zipf's law, the second-place word \"of\" accounts for slightly over 3.5% of words (36,411 occurrences), followed by \"and\" (28,852). It is often used in the following form, called the Zipf-Mandelbrot law:\n𝖿𝗋𝖾𝗊𝗎𝖾𝗇𝖼𝗒 ∝ 1 ( 𝗋𝖺𝗇𝗄+b )a where a and b are fitted parameters, with a≈1, and b≈2.7.\nThis law is named after the American linguist George Kingsley Zipf, and is still an important concept in quantitative linguistics. It has been found to apply to many other types of data studied in the physical and social sciences.\nIn mathematical statistics, the concept has been formalized as the Zipfian distribution: A family of related discrete probability distributions whose rank–frequency distribution is an inverse power law relation. They are related to Benford's law and the Pareto distribution.\nSome sets of time-dependent empirical data deviate somewhat from Zipf's law. Such empirical distributions are said to be quasi-Zipfian.",
+      "url": "https://en.wikipedia.org/wiki/Zipf's_law",
       "fetched": "2026-12-16"
     }
   }

@@ -1,6 +1,35 @@
 {
   "license": "Wikipedia excerpts: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Summaries: editorial, unverified.",
   "concepts": {
+    "concept-active-matter": {
+      "conceptId": "concept-active-matter",
+      "summary": "Active matter is made of large numbers of active \"agents\", each consuming energy to move or to exert mechanical forces, so such systems are intrinsically out of thermal equilibrium. Because their constituents continually dissipate energy, they break time-reversal symmetry, unlike thermal systems relaxing toward equilibrium. Most examples are biological and span the scales of life, from bacteria and self-organising biopolymers upward.",
+      "wikipedia": {
+        "title": "Active matter",
+        "url": "https://en.wikipedia.org/wiki/Active_matter",
+        "description": "Matter behavior at system scale",
+        "extract": "Active matter is matter composed of large numbers of active \"agents\", each of which consumes energy in order to move or to exert mechanical forces. Such systems are intrinsically out of thermal equilibrium. Unlike thermal systems relaxing towards equilibrium and systems with boundary conditions imposing steady currents, active matter systems break time reversal symmetry because energy is being continually dissipated by the individual constituents. Most examples of active matter are biological in origin and span all the scales of the living, from bacteria and self-organising bio-polymers such as microtubules and actin (both of which are part of the cytoskeleton of living cells), to schools of fish and flocks of birds. However, a great deal of current experimental work is devoted to synthetic systems such as artificial self-propelled particles. Active matter is a relatively new material classification in soft matter: the most extensively studied model, the Vicsek model, dates from 1995.\nResearch in active matter combines analytical techniques, numerical simulations and experiments. Notable analytical approaches include hydrodynamics, kinetic theory, and non-equilibrium statistical physics. Numerical studies mainly involve self-propelled-particles models, making use of agent-based models such as molecular dynamics algorithms or lattice-gas models, as well as computational studies of hydrodynamic equations of active fluids. Experiments on biological systems extend over a wide range of scales, including animal groups (e.g., bird flocks, mammalian herds, fish schools and insect swarms), bacterial colonies, cellular tissues (e.g. epithelial tissue layers, cancer growth and embryogenesis), cytoskeleton components (e.g., in vitro motility assays, actin-myosin networks and molecular-motor driven filaments). Experiments on synthetic systems include self-propelled colloids (e.g., phoretically propelled particles), driven granular matter (e.g. vibrated monolayers), swarming robots, and Quincke rotators.\nSince the 1990s, research on active matter has been growing fast. It is performed by different scientific communities and divided into several subdisciplines. Multiple new review articles addressing particular subdisciplines and topics in the field of active matter are published each year. While there have been 0-10 new review articles per year in 1990-2010 on active matter, the number has grown to 10-100 review articles per year in 2011-2020 and to 100-140 in 2021-2024. A first metareview article giving an overview about the existing more than 1000 review articles in this field has been published in 2025.",
+        "revisionId": 1366235121,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Active_Matter",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Active_matter"
+      },
+      "diagram": "adaptive-agents",
+      "people": [
+        "Tamás Vicsek",
+        "M. Cristina Marchetti"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 524
+      }
+    },
     "concept-actor-network-theory": {
       "conceptId": "concept-actor-network-theory",
       "summary": "Actor–network theory is a theoretical and methodological approach in social theory in which everything in the social and natural worlds exists in constantly shifting networks of relationships, with nothing outside them. All factors in a social situation are on the same level, so objects, ideas and processes are as important as humans in creating social situations. Social forces are not taken as given; social activity is first to be described empirically rather than explained.",
@@ -3123,6 +3152,30 @@
         "row": 210
       }
     },
+    "concept-diffusion-limited-aggregation": {
+      "conceptId": "concept-diffusion-limited-aggregation",
+      "summary": "Diffusion-limited aggregation (DLA) is the process by which particles undergoing a random walk due to Brownian motion cluster together into aggregates. Proposed by T. A. Witten Jr. and L. M. Sander in 1981, the theory applies to aggregation in any system where diffusion is the main means of transport, and it can be seen in electrodeposition, Hele-Shaw flow, mineral deposits and dielectric breakdown. The resulting clusters, called Brownian trees, are an example of a fractal.",
+      "wikipedia": {
+        "title": "Diffusion-limited aggregation",
+        "url": "https://en.wikipedia.org/wiki/Diffusion-limited_aggregation",
+        "description": "Process of particles clustering together",
+        "extract": "Diffusion-limited aggregation (DLA) is the process whereby particles undergoing a random walk due to Brownian motion cluster together to form aggregates of such particles. This theory, proposed by T.A. Witten Jr. and L.M. Sander in 1981, is applicable to aggregation in any system where diffusion is the primary means of transport in the system. DLA can be observed in many systems such as electrodeposition, Hele-Shaw flow, mineral deposits, and dielectric breakdown.\nThe clusters formed in DLA processes are referred to as Brownian trees. These clusters are an example of a fractal. In 2D these fractals exhibit a dimension of approximately 1.71 for free particles that are unrestricted by a lattice, however computer simulation of DLA on a lattice will change the fractal dimension slightly for a DLA in the same embedding dimension. Some variations are also observed depending on the geometry of the growth, whether it be from a single point radially outward or from a plane or line for example. Two examples of aggregates generated using a microcomputer by allowing random walkers to adhere to an aggregate (originally (i) a straight line consisting of 1300 particles and (ii) one particle at center) are shown on the right.\nComputer simulation of DLA is one of the primary means of studying this model. Several methods are available to accomplish this. Simulations can be done on a lattice of any desired geometry of embedding dimension (this has been done in up to 8 dimensions) or the simulation can be done more along the lines of a standard molecular dynamics simulation where a particle is allowed to freely random walk until it gets within a certain critical range whereupon it is pulled onto the cluster. Of critical importance is that the number of particles undergoing Brownian motion in the system is kept very low so that only the diffusive nature of the system is present.",
+        "revisionId": 1374193616,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fractal",
+      "people": [
+        "Thomas Witten",
+        "Leonard Sander"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 541
+      }
+    },
     "concept-diffusion-models": {
       "conceptId": "concept-diffusion-models",
       "summary": "Diffusion models, or score-based generative models, are a class of latent-variable generative models with two main components: a forward diffusion process and a reverse sampling process. They learn a diffusion process for a dataset so that it can generate new elements distributed like the original data, modelling data as produced by a random walk with drift through the space of all possible data.",
@@ -3308,6 +3361,29 @@
         "row": 96
       }
     },
+    "concept-directed-percolation": {
+      "conceptId": "concept-directed-percolation",
+      "summary": "In statistical physics, directed percolation refers to a class of models that mimic the filtering of fluids through porous materials in one direction, under the effect of gravity. Depending on the microscopic connectivity of the pores, these models show a phase transition from a macroscopically permeable (percolating) state to an impermeable one. Directed percolation is also used as a simple model of epidemic spreading, with a transition between survival and extinction of the disease that depends on the infection rate.",
+      "wikipedia": {
+        "title": "Directed percolation",
+        "url": "https://en.wikipedia.org/wiki/Directed_percolation",
+        "description": "Physical models of filtering under forces such as gravity",
+        "extract": "In statistical physics, directed percolation (DP) refers to a class of models that mimic filtering of fluids through porous materials along a given direction, due to the effect of gravity. Varying the microscopic connectivity of the pores, these models display a phase transition from a macroscopically permeable (percolating) to an impermeable (non-percolating) state. Directed percolation is also used as a simple model for epidemic spreading with a transition between survival and extinction of the disease depending on the infection rate.\nMore generally, the term directed percolation stands for a universality class of continuous phase transitions which are characterized by the same type of collective behavior on large scales. Directed percolation is probably the simplest universality class of transitions out of thermal equilibrium.",
+        "revisionId": 1391421020,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [
+        "John Hammersley"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 543
+      }
+    },
     "concept-disaster-dynamics": {
       "conceptId": "concept-disaster-dynamics",
       "summary": "A disaster is an event that harms people, buildings, economies or the environment so seriously that the affected community cannot manage without outside help. The United Nations Office for Disaster Risk Reduction defines it as a serious disruption of a community or society at any scale, caused by hazardous events interacting with conditions of exposure, vulnerability and capacity, and leading to human, material, economic or environmental losses. Disasters can be natural, such as floods and earthquakes, or human-made, such as oil spills.",
@@ -3360,6 +3436,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 474
+      }
+    },
+    "concept-dissipative-structures": {
+      "conceptId": "concept-dissipative-structures",
+      "summary": "A dissipative system is a thermodynamically open system operating out of, and often far from, thermodynamic equilibrium while exchanging energy and matter with its environment; a tornado is one example. Such systems contrast with conservative systems. A dissipative structure is a dissipative system whose dynamics settle into a reproducible steady state, reached by natural evolution, by artifice, or by both.",
+      "wikipedia": {
+        "title": "Dissipative system",
+        "url": "https://en.wikipedia.org/wiki/Dissipative_system",
+        "description": "Thermodynamically open system which is not in equilibrium",
+        "extract": "A dissipative system is a thermodynamically open system which is operating out of, and often far from, thermodynamic equilibrium in an environment with which it exchanges energy and matter. A tornado may be thought of as a dissipative system. Dissipative systems stand in contrast to conservative systems.\nA dissipative structure is a dissipative system that has a dynamical regime that is in some sense in a reproducible steady state. This reproducible steady state may be reached by natural evolution of the system, by artifice, or by a combination of these two.",
+        "revisionId": 1380115345,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Dissipative_Structures",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Dissipative_system"
+      },
+      "diagram": "self-organization",
+      "people": [
+        "Ilya Prigogine"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 517
       }
     },
     "concept-distributed-cognition": {
@@ -3983,6 +4087,30 @@
         "row": 407
       }
     },
+    "concept-energy-cascade": {
+      "conceptId": "concept-energy-cascade",
+      "summary": "In continuum mechanics, an energy cascade is a transfer of energy from large scales of motion to small ones (a direct cascade) or from small scales to large ones (an inverse cascade). Such transfer between scales requires the system's dynamics to be nonlinear. Strictly, a cascade requires the transfer to be local in scale — only between fluctuations of nearly the same size — like a waterfall stepping from pool to pool.",
+      "wikipedia": {
+        "title": "Energy cascade",
+        "url": "https://en.wikipedia.org/wiki/Energy_cascade",
+        "description": "Energy transfer between scales of motion",
+        "extract": "In continuum mechanics, an energy cascade involves the transfer of energy from large scales of motion to the small scales (called a direct energy cascade) or a transfer of energy from the small scales to the large scales (called an inverse energy cascade). This transfer of energy between different scales requires that the dynamics of the system is nonlinear. Strictly speaking, a cascade requires the energy transfer to be local in scale (only between fluctuations of nearly the same size), evoking a cascading waterfall from pool to pool without long-range transfers across the scale domain.\nThis concept plays an important role in the study of well-developed turbulence. It was first expressed by Lewis F. Richardson in the 1920s. Energy cascades are also important for wind waves in the theory of wave turbulence.\nConsider for instance turbulence generated by the air flow around a tall building: the energy-containing eddies generated by flow separation have sizes of the order of tens of meters. Somewhere downstream, dissipation by viscosity takes place, for the most part, in eddies at the Kolmogorov microscales: of the order of a millimetre for the present case. At these intermediate scales, there is neither a direct forcing of the flow nor a significant amount of viscous dissipation, but there is a net nonlinear transfer of energy from the large scales to the small scales.\nThis intermediate range of scales, if present, is called the inertial subrange. The dynamics at these scales is described by use of self-similarity, or by assumptions – for turbulence closure – on the statistical properties of the flow in the inertial subrange. A pioneering work was the deduction by Andrey Kolmogorov in the 1940s of the expected wavenumber spectrum in the turbulence inertial subrange.",
+        "revisionId": 1363901715,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "scaling",
+      "people": [
+        "Lewis Fry Richardson",
+        "Andrei Kolmogorov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 540
+      }
+    },
     "concept-energy-markets": {
       "conceptId": "concept-energy-markets",
       "summary": "An energy market is a market on which electricity, heat and fuel products — natural gas, oil, coal, carbon emissions and others — are traded. Because energy is hard to store and transport, current and future energy prices are rarely directly linked: energy bought at today's price is difficult or impossible to store and sell later.",
@@ -4086,6 +4214,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 451
+      }
+    },
+    "concept-entropy-production": {
+      "conceptId": "concept-entropy-production",
+      "summary": "Entropy production, or entropy generation, is the amount of entropy produced during a heat process, used to evaluate how efficient the process is.",
+      "wikipedia": {
+        "title": "Entropy production",
+        "url": "https://en.wikipedia.org/wiki/Entropy_production",
+        "description": "Development of entropy in a thermodynamic system",
+        "extract": "Entropy production (or generation) is the amount of entropy which is produced during heat process to evaluate the efficiency of the process.",
+        "revisionId": 1355957357,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ilya Prigogine"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 530
       }
     },
     "concept-epidemic-spreading": {
@@ -4654,6 +4805,31 @@
         "row": 229
       }
     },
+    "concept-fluctuation-theorem": {
+      "conceptId": "concept-fluctuation-theorem",
+      "summary": "The fluctuation theorem, which comes from statistical mechanics, concerns the relative probability that the entropy of a system currently away from thermodynamic equilibrium will increase or decrease over a given time. The second law of thermodynamics predicts that an isolated system's entropy tends to rise until equilibrium, but statistical mechanics showed the second law to be only statistical, so there should always be some nonzero probability of entropy decreasing.",
+      "wikipedia": {
+        "title": "Fluctuation theorem",
+        "url": "https://en.wikipedia.org/wiki/Fluctuation_theorem",
+        "description": "Theorem in statistical mathematics",
+        "extract": "The fluctuation theorem (FT), which originated from statistical mechanics, deals with the relative probability that the entropy of a system which is currently away from thermodynamic equilibrium (i.e., maximum entropy) will increase or decrease over a given amount of time. While the second law of thermodynamics predicts that the entropy of an isolated system should tend to increase until it reaches equilibrium, it became apparent after the discovery of statistical mechanics that the second law is only a statistical one, suggesting that there should always be some nonzero probability that the entropy of an isolated system might spontaneously decrease; the fluctuation theorem precisely quantifies this probability.",
+        "revisionId": 1342938388,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Denis Evans",
+        "E. G. D. Cohen",
+        "Gavin Crooks"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 531
+      }
+    },
     "concept-flux-balance-analysis": {
       "conceptId": "concept-flux-balance-analysis",
       "summary": "Flux balance analysis is a mathematical method for simulating the metabolism of cells or whole unicellular organisms, such as E. coli or yeast, using genome-scale reconstructions of their metabolic networks. These reconstructions describe all the known or hypothesised biochemical reactions in an organism based on its genome, modelling metabolism through the interconversions of metabolites.",
@@ -4747,6 +4923,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 425
+      }
+    },
+    "concept-forest-fire-model": {
+      "conceptId": "concept-forest-fire-model",
+      "summary": "In applied mathematics, a forest-fire model is any of several dynamical systems displaying self-organised criticality. They were invented to explore the mathematical foundations of self-organised criticality rather than to model real forest fires accurately. Early versions go back to Henley (1989) and to Drossel and Schwabl (1992); the model is defined as a cellular automaton on a grid.",
+      "wikipedia": {
+        "title": "Forest-fire model",
+        "url": "https://en.wikipedia.org/wiki/Forest-fire_model",
+        "description": "Dynamical systems displaying self-organized criticality",
+        "extract": "In applied mathematics, a forest-fire model is any of a number of dynamical systems displaying self-organized criticality. They were invented in order to explore and understand the mathematical foundations of self-organized criticality, rather than to be accurate models of forest fires.\nAccording to Pruessner et al. (2002, 2004) the forest-fire model does not behave critically on very large, i.e. physically relevant scales. Early versions go back to Henley (1989) and Drossel and Schwabl (1992). The model is defined as a cellular automaton on a grid with Ld cells. L is the sidelength of the grid and d is its dimension. A cell can be empty, occupied by a tree, or burning. The model of Drossel and Schwabl (1992) is defined by four rules which are executed simultaneously:\nThe controlling parameter of the model is p/f which gives the average number of trees planted between two lightning strikes (see Schenk et al. (1996) and Grassberger (1993)). In order to exhibit a fractal frequency-size distribution of clusters a double separation of time scales is necessary [equation omitted — see the article]\nwhere Tsmax is the burn time of the largest cluster. The scaling behavior is not simple, however (Grassberger 1993, 2002 and Pruessner et al. 2002, 2004).\nA cluster is defined as a coherent set of cells, all of which have the same state. Cells are coherent if they can reach each other via nearest neighbor relations. In most cases, the von Neumann neighborhood (four adjacent cells) is considered.\nThe first condition f≪p allows large structures to develop, while the second condition p≪Tsmax−1 keeps trees from popping up alongside a cluster while burning.\nIn landscape ecology, the forest fire model is used to illustrate the role of the fuel mosaic in the wildfire regime. The importance of the fuel mosaic on wildfire spread is debated. Parsimonious models such as the forest fire model can help to explore the role of the fuel mosaic and its limitations in explaining observed patterns.",
+        "revisionId": 1365128876,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [
+        "Barbara Drossel"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 544
       }
     },
     "concept-fractal-dimensions": {
@@ -5018,6 +5217,27 @@
         "row": 205
       }
     },
+    "concept-glass-transition": {
+      "conceptId": "concept-glass-transition",
+      "summary": "The glass transition is the gradual, reversible change in amorphous materials, or amorphous regions of semicrystalline ones, from a hard, relatively brittle \"glassy\" state to a viscous or \"rubbery\" one as temperature rises. An amorphous solid that shows a glass transition is called a glass; the reverse change, supercooling a viscous liquid into a glass, is called vitrification. The glass-transition temperature characterises the range over which it occurs.",
+      "wikipedia": {
+        "title": "Glass transition",
+        "url": "https://en.wikipedia.org/wiki/Glass_transition",
+        "description": "Reversible transition in amorphous materials",
+        "extract": "The glass–liquid transition, or glass transition, is the gradual and reversible transition in amorphous materials (or in amorphous regions within semicrystalline materials) from a hard and relatively brittle \"glassy\" state into a viscous or \"rubbery\" state as the temperature is increased. An amorphous solid that exhibits a glass transition is called a glass. The reverse transition, achieved by supercooling a viscous liquid into the glass state, is called vitrification.\nThe glass-transition temperature Tg of a material characterizes the range of temperatures over which this glass transition occurs (as an experimental definition, typically marked as 100 s of relaxation time). It is always lower than the melting temperature, Tm, of the crystalline state of the material, if one exists, because the glass is a higher energy state (or enthalpy at constant pressure) than the corresponding crystal.\nHard plastics like polystyrene and poly(methyl methacrylate) are used well below their glass transition temperatures, i.e., when they are in their glassy state. Their Tg values are both at around 100 °C (212 °F). Rubber elastomers like polyisoprene and polyisobutylene are used above their Tg, that is, in the rubbery state, where they are soft and flexible; crosslinking prevents free flow of their molecules, thus endowing rubber with a set shape at room temperature (as opposed to a viscous liquid).\nDespite the change in the physical properties of a material through its glass transition, the transition is not considered a phase transition; rather it is a phenomenon extending over a range of temperature and defined by one of several conventions. Such conventions include a constant cooling rate (20 kelvins per minute (36 °F/min)) and a viscosity threshold of 1012 Pa·s, among others. Upon cooling or heating through this glass-transition range, the material also exhibits a smooth step in the thermal-expansion coefficient and in the specific heat, with the location of these effects again being dependent on the history of the material. The question of whether some phase transition underlies the glass transition is a matter of ongoing research.",
+        "revisionId": 1386610734,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 537
+      }
+    },
     "concept-global-brain": {
       "conceptId": "concept-global-brain",
       "summary": "The global brain is a neuroscience-inspired, futurological vision of the planetary information and communication network that connects all humans and their technological artefacts. As this network stores ever more information, takes over more of the coordination and communication done by traditional organisations, and becomes more intelligent, it increasingly plays the role of a brain for the planet. In philosophy of mind it has an analogue in Averroes's theory of the unity of the intellect.",
@@ -5163,6 +5383,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 162
+      }
+    },
+    "concept-granular-matter": {
+      "conceptId": "concept-granular-matter",
+      "summary": "A granular material is a collection of discrete, solid, macroscopic particles that lose energy whenever they interact, most commonly through friction when grains collide. The grains are large enough not to be subject to thermal motion fluctuations, which puts the lower size limit at about 1 μm; at the upper end, the same physics can be applied to ice floes, with icebergs as grains, and to the asteroid belts of the Solar System.",
+      "wikipedia": {
+        "title": "Granular material",
+        "url": "https://en.wikipedia.org/wiki/Granular_material",
+        "description": "Conglomeration of discrete solid, macroscopic particles",
+        "extract": "A granular material is a conglomeration of discrete solid, macroscopic particles characterized by a loss of energy whenever the particles interact (the most common example would be friction when grains collide). The constituents that compose granular material are large enough such that they are not subject to thermal motion fluctuations. Thus, the lower size limit for grains in granular material is about 1 μm. On the upper size limit, the physics of granular materials may be applied to ice floes where the individual grains are icebergs and to asteroid belts of the Solar System with individual grains being asteroids.\nSome examples of granular materials are snow, nuts, coal, sand, rice, coffee, corn flakes, salt, and bearing balls. Research into granular materials is thus directly applicable and goes back at least to Charles-Augustin de Coulomb, whose law of friction was originally stated for granular materials. Granular materials are commercially important in applications as diverse as pharmaceutical industry, agriculture, and energy production.\nPowders are a special class of granular material due to their small particle size, which makes them more cohesive and more easily suspended in a gas.\nThe soldier/physicist Brigadier Ralph Alger Bagnold was an early pioneer of the physics of granular matter and whose book The Physics of Blown Sand and Desert Dunes remains an important reference to this day. According to material scientist Patrick Richard, \"Granular materials are ubiquitous in nature and are the second-most manipulated material in industry (the first one is water)\".\nIn some sense, granular materials do not constitute a single phase of matter but have characteristics reminiscent of solids, liquids, or gases depending on the average energy per grain. However, in each of these states, granular materials also exhibit properties that are unique.\nGranular materials also exhibit a wide range of pattern forming behaviors when excited (e.g. vibrated or allowed to flow). As such granular materials under excitation can be thought of as an example of a complex system. They also display fluid-based instabilities and phenomena such as Magnus effect.",
+        "revisionId": 1377553333,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 539
       }
     },
     "concept-graph-neural-networks": {
@@ -5329,6 +5570,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 465
+      }
+    },
+    "concept-heavy-tailed-distributions": {
+      "conceptId": "concept-heavy-tailed-distributions",
+      "summary": "Heavy-tailed distributions are probability distributions whose tails are not exponentially bounded: they decrease more slowly than the exponential distribution, so extreme values are more likely. The right tail is often the one of interest, but a distribution can have a heavy left tail or two heavy tails. Three important subclasses are fat-tailed, long-tailed and subexponential distributions.",
+      "wikipedia": {
+        "title": "Heavy-tailed distribution",
+        "url": "https://en.wikipedia.org/wiki/Heavy-tailed_distribution",
+        "description": "Probability distribution",
+        "extract": "In probability theory, heavy-tailed distributions are probability distributions whose tails are not exponentially bounded: that is, they have heavier tails than the exponential distribution. Roughly speaking, \"heavy-tailed\" means the distribution decreases more slowly than an exponential distribution, so extreme values are more likely. In many applications it is the right tail of the distribution that is of interest, but a distribution may have a heavy left tail, or both tails may be heavy.\nThere are three important subclasses of heavy-tailed distributions: the fat-tailed distributions, the long-tailed distributions, and the subexponential distributions. In practice, all commonly used heavy-tailed distributions belong to the subexponential class, introduced by Jozef Teugels.\nThere is still some discrepancy over the use of the term heavy-tailed. There are two other definitions in use. Some authors use the term to refer to those distributions which do not have all their power moments finite; and some others to those distributions that do not have a finite variance. The definition given in this article is the most general in use, and includes all distributions encompassed by the alternative definitions, as well as those distributions such as log-normal that possess all their power moments, yet which are generally considered to be heavy-tailed.",
+        "revisionId": 1388703619,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Heavy-Tailed_Distributions",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Heavy-tailed_distribution"
+      },
+      "diagram": "power-law",
+      "people": [
+        "Benoit Mandelbrot"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 528
       }
     },
     "concept-hebbian-learning": {
@@ -5666,6 +5935,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 71
+      }
+    },
+    "concept-hopfield-networks": {
+      "conceptId": "concept-hopfield-networks",
+      "summary": "A Hopfield network, or associative memory, is a recurrent neural network — equivalently a spin-glass system — that can serve as a content-addressable memory. Named for John Hopfield, it has a single layer of neurons, each connected to every other neuron but not itself, with symmetric two-way weights. A pattern is recalled by fixing some inputs and letting the network evolve to minimise an energy function.",
+      "wikipedia": {
+        "title": "Hopfield network",
+        "url": "https://en.wikipedia.org/wiki/Hopfield_network",
+        "description": "Form of artificial neural network",
+        "extract": "A Hopfield network (or associative memory) is a form of recurrent neural network, or a spin glass system, that can serve as a content-addressable memory. The Hopfield network, named for John Hopfield, consists of a single layer of neurons, where each neuron is connected to every other neuron except itself. These connections are bidirectional and symmetric, meaning the weight of the connection from neuron i to neuron j is the same as the weight from neuron j to neuron i. Patterns are associatively recalled by fixing certain inputs, and dynamically evolve the network to minimize an energy function, towards local energy minimum states that correspond to stored patterns. Patterns are associatively learned (or \"stored\") by a Hebbian learning algorithm.\nOne of the key features of Hopfield networks is their ability to recover complete patterns from partial or noisy inputs, making them robust in the face of incomplete or corrupted data. Their connection to statistical mechanics, recurrent networks, and human cognitive psychology has led to their application in various fields, including physics, psychology, neuroscience, and machine learning theory and practice. Due to their binary-valued neurons (±1 or 0/1), limited scalability, and incompatibility with gradient-based learning, classical Hopfield networks are rarely used in modern machine learning.",
+        "revisionId": 1377477270,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Hopfield_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Hopfield_network"
+      },
+      "diagram": "network",
+      "people": [
+        "John Hopfield"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 525
       }
     },
     "concept-human-ai-systems": {
@@ -6297,6 +6594,78 @@
         "row": 295
       }
     },
+    "concept-ising-model": {
+      "conceptId": "concept-ising-model",
+      "summary": "The Ising model, or Lenz–Ising model, named after Ernst Ising and Wilhelm Lenz, is a mathematical model of ferromagnetism in statistical mechanics. It consists of discrete \"spins\" representing magnetic dipole moments, each in one of two states (+1 or −1), arranged on a graph, usually a lattice, so that each spin interacts with its neighbours. Neighbouring spins that agree have lower energy than those that disagree; the system tends toward the lowest energy, but heat disturbs this tendency, making different structural phases possible.",
+      "wikipedia": {
+        "title": "Ising model",
+        "url": "https://en.wikipedia.org/wiki/Ising_model",
+        "description": "Mathematical model of ferromagnetism in statistical mechanics",
+        "extract": "The Ising model (or Lenz–Ising model), named after the physicists Ernst Ising and Wilhelm Lenz, is a mathematical model of ferromagnetism in statistical mechanics. The model consists of discrete variables that represent magnetic dipole moments of atomic \"spins\" that can be in one of two states (+1 or −1). The spins are arranged in a graph, usually a lattice (where the local structure repeats periodically in all directions), allowing each spin to interact with its neighbors. Neighboring spins that agree have a lower energy than those that disagree; the system tends to the lowest energy but heat disturbs this tendency, thus creating the possibility of different structural phases. The two-dimensional square-lattice Ising model is one of the simplest statistical models to show a phase transition. Though it is a highly simplified model of a magnetic material, the Ising model can still provide qualitative and sometimes quantitative results applicable to real physical systems, and in general, it can be seen as a specialization of Stanley's n-vector model for n = 1.\nThe Ising model was invented by the physicist Wilhelm Lenz (1920), who gave it as a problem to his student Ernst Ising. The one-dimensional Ising model was solved by Ising (1925) alone in his 1924 thesis; it has no phase transition. The two-dimensional square-lattice Ising model is much harder and was only given an analytic description much later, by Lars Onsager (1944). It is usually solved by a transfer-matrix method, although there exists a very simple approach relating the model to a non-interacting fermionic quantum field theory.\nIn dimensions greater than four, the phase transition of the Ising model is described by mean-field theory. The Ising model for greater dimensions was also explored with respect to various tree topologies in the late 1970s, culminating in an exact solution of the zero-field, time-independent Barth (1981) model for closed Cayley trees of arbitrary branching ratio, and thereby, arbitrarily large dimensionality within tree branches. The solution to this model exhibited a new, unusual phase transition behavior, along with non-vanishing long-range and nearest-neighbor spin-spin correlations, deemed relevant to large neural networks as one of its possible applications.\nThe Ising problem without an external field can be equivalently formulated as a graph maximum cut (Max-Cut) problem that can be solved via combinatorial optimization.",
+        "revisionId": 1391886788,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [
+        "Wilhelm Lenz",
+        "Ernst Ising",
+        "Lars Onsager"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 529
+      }
+    },
+    "concept-jamming": {
+      "conceptId": "concept-jamming",
+      "summary": "Jamming is the physical process by which the viscosity of some mesoscopic materials — granular materials, glasses, foams, polymers, emulsions and other complex fluids — rises as particle density increases. The jamming transition has been proposed as a new type of phase transition, akin to an idealised hard-sphere glass transition but very different from crystallisation. Whereas a glass transition happens on cooling a liquid, jamming happens as the density or packing fraction of the particles grows.",
+      "wikipedia": {
+        "title": "Jamming (physics)",
+        "url": "https://en.wikipedia.org/wiki/Jamming_(physics)",
+        "description": "Physical process",
+        "extract": "Jamming is the physical process by which the viscosity of some mesoscopic materials, such as granular materials, glasses, foams, polymers, emulsions, and other complex fluids, increases with increasing particle density. The jamming transition has been proposed as a new type of phase transition, a strongly idealized hard-sphere glass transition, but very different from the formation of crystalline solids.\nWhile a glass transition occurs when the liquid state is cooled, the jamming transition happens when the density, or the packing fraction of the particles, is increased. This crowding of the constituent particles prevents them from flowing under an applied stress and from exploring phase space, thus making the aggregate material behave as a solid. The system may be able to unjam if volume fraction is decreased, or external stresses are applied such that they exceed the yield stress. This transition is interesting because it is nonlinear with respect to volume fraction.\nThe jamming phase diagram relates the jamming transition to inverse density, stress and temperature.\nThe density at which systems jam is determined by many factors, including the shape of their components, the deformability of the particles, frictional interparticle forces, and the degree of dispersity of the system. The overall shape of the jamming manifold may depend on the particular system. For example, a particularly interesting feature of the jamming transition is the difference between attractive and repulsive particle systems. Whether the jamming surface diverges for high enough densities or low temperatures is uncertain.\nSimulations of jammed systems study particle configurations leading to jamming in both static systems and systems under shear. Under shear stress, the average cluster size may diverge after a finite amount of strain, leading to a jammed state. A particle configuration may exist in a jammed state with a stress required to \"break\" the force chains causing the jam.\nThe simplest realization of a static jammed system is a random sphere packing of frictionless soft spheres that are jammed together upon applying an external hydrostatic pressure to the packing. Right at the jamming transition, the applied pressure is zero and the shear modulus is also zero, which coincides with the loss of rigidity and the unjamming of the system. Also, at the jamming point the system is isostatic. Above the jamming point, the applied pressure causes an increase of volume fraction by squeezing the soft spheres closer together, and thus creates additional contacts between neighboring spheres. This leads to an increase of the average number of contacts z. As shown in numerical simulations by Corey O'Hern and collaborators, the shear modulus G increases with increasing z following the law: G∼(z−2d), where d is the dimension of space. A first-principles microscopic theory of elasticity developed by Alessio Zaccone and E. Scossa-Romano quantitatively explains this law in terms of two contributions: the first term is a bonding-type contribution, thus proportional to z, and related to particle displacements which exactly follow the applied shear deformation; the second (negative) term is due to internal relaxations needed to keep local mechanical equilibrium in a strained disordered environment, and thus proportional to the total number of degrees of freedom, hence the dependence on space dimension d. This model is relevant for compressed emulsions, where the friction between particles is negligible. Another example of static jammed system is a sand pile, which is jammed under the force of gravity and no energy is being dissipated.\nA high dimensional limit mean-field theory for jamming was obtained by Giorgio Parisi and Francesco Zamponi, where clustering density and jamming density ϕ scales as: ϕ∼dlog⁡(d)2dNear jamming from below(ϕ→ϕJ−), the pair correlation function delta peak scales as:\ng(r)∼1δf(r−1δ), where δ≡ϕJ−ϕ→0\nHowever, the square-root singularity of g(r) as seen from simulations was not present. The full solution, including critical scaling, was shown by Charbonneau et al. in 2014.\nSystems which are consuming energy are also sometimes described as being jammed. An example is traffic jams, where due to jamming the average velocity of cars on a road may drop sharply. Here the cars on a road may be thought of like a granular material or a non-Newtonian fluid that is being pumped through a tube. There under certain conditions the effective viscosity may rapidly increase, dramatically increasing the granular material or fluids's resistance to flowing and so causing the velocity to drop or even come to a complete stop. In this analogy the cars are like the grains in a granular material and if they are dense enough (i.e., closely enough spaced along the road) then interactions between the cars (as they must avoid each other to avoid crashing) cause jamming. A simple model of this behavior is the Nagel-Schreckenberg model.\nThe notion of jamming can also be considered from a biophysical perspective to characterize the arrest of cellular motion. Cell motility is of importance in many biological processes including tissue morphogenesis, wound healing, and cancer invasion. Characterizing the mechanisms that result in these \"jamming\" and \"unjamming\" phenomena can yield a more nuanced view of tissue development and aid in identifying new targets for disease therapies. Identifying properties defining these cellular phase changes has been a topic of recent interest. Cell density-based jamming is analogous to particle jamming in physical science, as the viscosity of a group of cells, like a group of particles, will increase as cell density increases. Other key parameters uniquely discussed for cell jamming include cell shape, cell-cell contact, and cell motion, studied in both embryonic organization and asthma. These factors are closely related to each other. In one attempt to illustrate the mechanisms of cell jamming, Lawson-Keister et al. use three factors: a) density, b) geometric incompatibility, and c) fluctuations. Efforts of experimentally quantifying cellular viscoelastic phases include in-vivo injection of force-sensing ferrofluid, micropipette aspiration, and 3D digital image correlation of cellular displacement.\nIn recent years, jamming as a limiting case of the glassy transition, once an active area of research, has seen a petering of interest.",
+        "revisionId": 1371811728,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [
+        "Andrea Liu",
+        "Sidney Nagel"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 538
+      }
+    },
+    "concept-jarzynski-equality": {
+      "conceptId": "concept-jarzynski-equality",
+      "summary": "The Jarzynski equality is an equation in statistical mechanics relating the free-energy difference between two states to the irreversible work done along an ensemble of trajectories joining them. It is named after the physicist Christopher Jarzynski, who derived it in 1996. At heart it shows that fluctuations in the work obey constraints of their own, separate from the average work done in a process.",
+      "wikipedia": {
+        "title": "Jarzynski equality",
+        "url": "https://en.wikipedia.org/wiki/Jarzynski_equality",
+        "description": "Equation in statistical mechanics",
+        "extract": "The Jarzynski equality (JE) is an equation in statistical mechanics that relates free energy differences between two states and the irreversible work along an ensemble of trajectories joining the same states. It is named after the physicist Christopher Jarzynski (then at the University of Washington and Los Alamos National Laboratory, currently at the University of Maryland) who derived it in 1996. Fundamentally, the Jarzynski equality points to the fact that the fluctuations in the work satisfy certain constraints separately from the average value of the work that occurs in some process.",
+        "revisionId": 1377168276,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Christopher Jarzynski"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 532
+      }
+    },
     "concept-k-core-decomposition": {
       "conceptId": "concept-k-core-decomposition",
       "summary": "A graph is k-degenerate if every non-empty subgraph has a vertex of degree at most k; the degeneracy is the smallest such k, also called the k-core number. It measures how sparse a graph is.",
@@ -6577,6 +6946,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 203
+      }
+    },
+    "concept-landauers-principle": {
+      "conceptId": "concept-landauers-principle",
+      "summary": "Landauer's principle sets a theoretical lower limit on the energy consumed by computation. It holds that an irreversible change to information stored in a computer, such as merging two computational paths, dissipates a minimum amount of heat to the surroundings. In Charles H. Bennett's formulation, any logically irreversible manipulation of information, such as erasing a bit, must be accompanied by a corresponding entropy increase in degrees of freedom that do not carry information.",
+      "wikipedia": {
+        "title": "Landauer's principle",
+        "url": "https://en.wikipedia.org/wiki/Landauer's_principle",
+        "description": "Physical lower limit to energy consumption of computation",
+        "extract": "Landauer's principle is a physical principle pertaining to a lower theoretical limit of energy consumption of computation. It holds that an irreversible change in information stored in a computer, such as merging two computational paths, dissipates a minimum amount of heat to its surroundings. In the formulation of Charles H. Bennett, any logically irreversible manipulation of information, such as the erasure of a bit or the merging of two computation paths, must be accompanied by a corresponding entropy increase in non-information-bearing degrees of freedom of the information-processing apparatus or its environment; the entropy thus resides in the physical hardware and its surroundings, not in the bit as a logical entity. It is hypothesized that energy consumption below this lower bound would require the development of reversible computing.\nThe principle was first proposed by Rolf Landauer in 1961.",
+        "revisionId": 1385825739,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "information-channel",
+      "people": [
+        "Rolf Landauer",
+        "Charles Bennett"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 519
       }
     },
     "concept-langevin-equation": {
@@ -7379,6 +7772,34 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 461
+      }
+    },
+    "concept-maximum-entropy-principle": {
+      "conceptId": "concept-maximum-entropy-principle",
+      "summary": "The principle of maximum entropy says that, among all probability distributions consistent with a given set of constraints — such as normalisation or specified expectation values — one should choose the distribution with the largest Shannon entropy. This gives the least committal distribution compatible with what is known, adding no structure beyond what the available information logically implies.",
+      "wikipedia": {
+        "title": "Principle of maximum entropy",
+        "url": "https://en.wikipedia.org/wiki/Principle_of_maximum_entropy",
+        "description": "Principle in Bayesian statistics",
+        "extract": "The principle of maximum entropy states that, among all probability distributions consistent with a given set of constraints (such as normalization or specified expectation values), the distribution that maximizes Shannon entropy should be selected. This yields the least committal distribution compatible with the known constraints, introducing no structure beyond what is logically implied by the available information.\nThe justification is that entropy measures the expected information content (or log-surprise) of outcomes relative to a specified reference measure. Maximizing entropy ensures that no additional structure is imposed beyond the stated constraints. Any lower-entropy alternative would encode extra regularity not required by those constraints and would therefore amount to introducing unsupported information.\nIt is important that entropy be defined relative to a specified measure or prior. In discrete cases, Shannon entropy is defined relative to the counting measure (or an explicitly specified prior weighting). In continuous cases, differential entropy depends on the choice of coordinates and is not invariant under reparameterization. For this reason, the principled continuous formulation maximizes relative entropy (equivalently, minimizes Kullback–Leibler divergence) with respect to a specified reference measure or prior density m(x), typically by maximizing\n−∫p(x)log⁡p(x)m(x)dx\nsubject to the given constraints. This formulation is invariant under change of variables and makes explicit the role of the underlying prior measure.",
+        "revisionId": 1391363353,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Maximum_Entropy_Principle",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Principle_of_maximum_entropy"
+      },
+      "diagram": null,
+      "people": [
+        "Edwin Jaynes"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 518
       }
     },
     "concept-maximum-power-principle": {
@@ -8376,6 +8797,35 @@
         "row": 223
       }
     },
+    "concept-non-equilibrium-thermodynamics": {
+      "conceptId": "concept-non-equilibrium-thermodynamics",
+      "summary": "Non-equilibrium thermodynamics is the branch of thermodynamics dealing with physical systems that are not in thermodynamic equilibrium but can still be described by macroscopic quantities extrapolated from the variables used at equilibrium. It is concerned with transport processes and the rates of chemical reactions. Almost all systems in nature are out of equilibrium, because they are changing, or can be triggered to change, over time.",
+      "wikipedia": {
+        "title": "Non-equilibrium thermodynamics",
+        "url": "https://en.wikipedia.org/wiki/Non-equilibrium_thermodynamics",
+        "description": "Branch of thermodynamics",
+        "extract": "Non-equilibrium thermodynamics is a branch of thermodynamics that deals with physical systems that are not in thermodynamic equilibrium but can be described in terms of macroscopic quantities (non-equilibrium state variables) that represent an extrapolation of the variables used to specify the system in thermodynamic equilibrium. Non-equilibrium thermodynamics is concerned with transport processes and with the rates of chemical reactions.\nAlmost all systems found in nature are not in thermodynamic equilibrium, for they are changing or can be triggered to change over time, and are continuously and discontinuously subject to flux of matter and energy to and from other systems and to chemical reactions. Many systems and processes can, however, be considered to be in equilibrium locally, thus allowing description by currently known equilibrium thermodynamics. Nevertheless, some natural systems and processes remain beyond the scope of equilibrium thermodynamic methods due to the existence of non variational dynamics, where the concept of free energy is lost.\nThe thermodynamic study of non-equilibrium systems requires more general concepts than are dealt with by equilibrium thermodynamics. One fundamental difference between equilibrium thermodynamics and non-equilibrium thermodynamics lies in the behaviour of inhomogeneous systems, which require for their study knowledge of rates of reaction which are not considered in equilibrium thermodynamics of homogeneous systems. This is discussed below. Another fundamental and very important difference is the difficulty, in defining entropy at an instant of time in macroscopic terms for systems not in thermodynamic equilibrium. However, it can be done locally, and the macroscopic entropy will then be given by the integral of the locally defined entropy density. It has been found that many systems far outside global equilibrium still obey the concept of local equilibrium.",
+        "revisionId": 1371813086,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Non-Equilibrium_Thermodynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Non-equilibrium_thermodynamics"
+      },
+      "diagram": null,
+      "people": [
+        "Lars Onsager",
+        "Ilya Prigogine"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 522
+      }
+    },
     "concept-nonlinear-dynamics": {
       "conceptId": "concept-nonlinear-dynamics",
       "summary": "Nonlinear dynamics studies systems whose output does not change in proportion to their input, as they evolve over time. Because most real systems are inherently nonlinear, such problems concern engineers, biologists, physicists and mathematicians alike. Nonlinear dynamical systems can appear chaotic, unpredictable or counterintuitive, in contrast with the much simpler behaviour of linear systems.",
@@ -8940,6 +9390,27 @@
         "row": 504
       }
     },
+    "concept-pink-noise": {
+      "conceptId": "concept-pink-noise",
+      "summary": "Pink noise — also called 1/f, fractional or fractal noise — is a signal or process whose power spectral density is inversely proportional to frequency, so every octave carries an equal amount of noise energy. Acoustic pink noise sounds like a waterfall and is often used to calibrate loudspeaker systems. It is one of the most commonly observed signals in biological systems.",
+      "wikipedia": {
+        "title": "Pink noise",
+        "url": "https://en.wikipedia.org/wiki/Pink_noise",
+        "description": "Signal with equal energy per octave",
+        "extract": "Pink noise, 1/f noise, fractional noise, or fractal noise is a signal or process with a frequency spectrum such that the power spectral density (power per frequency interval) is inversely proportional to the frequency of the signal. In pink noise, each octave interval (halving or doubling in frequency) carries an equal amount of noise energy.\nAcoustic pink noise resembles that of a waterfall. It is used often to calibrate loudspeaker systems in professional audio. Pink noise is one of the most commonly observed signals in biological systems.\nThe name arises from the pink appearance of visible light with this power spectrum. This is in contrast with white noise that has equal intensity per frequency interval.",
+        "revisionId": 1391468985,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 542
+      }
+    },
     "concept-poincare-map": {
       "conceptId": "concept-poincare-map",
       "summary": "A Poincaré (first-recurrence) map follows a trajectory of a continuous dynamical system each time it crosses a chosen lower-dimensional surface, the Poincaré section, transverse to the flow: it maps one crossing point to the next. The result is a discrete dynamical system with one dimension fewer than the original, which makes periodic and other orbits easier to analyse. It is named after Henri Poincaré.",
@@ -9112,6 +9583,33 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 476
+      }
+    },
+    "concept-power-laws": {
+      "conceptId": "concept-power-laws",
+      "summary": "A power law is a functional relationship in which one quantity is proportional to another raised to a constant exponent. Many laws of physics are power laws, Newton's law of gravitation among them, and power laws are also often seen in the statistical distribution of random events such as volcanic eruptions. A key property is scale invariance: power laws are scale-invariant, and scale-invariant relationships take the form of power laws.",
+      "wikipedia": {
+        "title": "Power law",
+        "url": "https://en.wikipedia.org/wiki/Power_law",
+        "description": "Functional relationship between two quantities",
+        "extract": "In mathematics and science, a power law is a functional relationship between two quantities, where one quantity is proportional to the other quantity raised to a constant exponent: one quantity varies as a power of another.\nMany of the laws of physics are power laws, for example Newton's law of gravitation. Power laws are also often observed in the statistical distribution of random events, such as volcanic eruptions.\nA key property of power laws is that they have scale invariance. Conversely, scale-invariant relationships have the form of power laws.",
+        "revisionId": 1382051214,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [
+        "Vilfredo Pareto",
+        "George Zipf",
+        "Aaron Clauset",
+        "Cosma Shalizi",
+        "Mark Newman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 526
       }
     },
     "concept-power-structures": {
@@ -9652,6 +10150,31 @@
         "row": 159
       }
     },
+    "concept-rayleigh-benard-convection": {
+      "conceptId": "concept-rayleigh-benard-convection",
+      "summary": "Rayleigh–Bénard convection is a type of natural convection in a flat horizontal layer of fluid heated from below, in which the fluid develops a regular pattern of convection cells called Bénard cells. Such systems were first investigated by Joseph Valentin Boussinesq and Anton Oberbeck in the 19th century. It is one of the most studied convection phenomena because it is accessible both analytically and experimentally.",
+      "wikipedia": {
+        "title": "Rayleigh–Bénard convection",
+        "url": "https://en.wikipedia.org/wiki/Rayleigh%E2%80%93B%C3%A9nard_convection",
+        "description": "Type of heat transfer within fluids",
+        "extract": "In fluid thermodynamics, Rayleigh–Bénard convection is a type of natural convection, occurring in a planar horizontal layer of fluid heated from below, in which the fluid develops a regular pattern of convection cells known as Bénard cells. Such systems were first investigated by Joseph Valentin Boussinesq and Anton Oberbeck in the 19th century. This phenomenon can also manifest where a species denser than the electrolyte is consumed from below and generated at the top. Bénard–Rayleigh convection is one of the most commonly studied convection phenomena because of its analytical and experimental accessibility. The convection patterns are the most carefully examined example of self-organizing nonlinear systems. Time-dependent self-similar analytic solutions are known for the velocity fields and for the temperature distribution as well.\nBuoyancy, and hence gravity, are responsible for the appearance of convection cells. The initial movement is the upwelling of less-dense fluid from the warmer bottom layer. This upwelling spontaneously organizes into a regular pattern of cells.",
+        "revisionId": 1390659322,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Henri Bénard",
+        "Lord Rayleigh",
+        "Albert Libchaber"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 533
+      }
+    },
     "concept-reaction-diffusion-systems": {
       "conceptId": "concept-reaction-diffusion-systems",
       "summary": "Reaction–diffusion systems are mathematical models of quantities that change through local reactions and spread through diffusion — most commonly the concentrations of chemicals that transform into one another and diffuse across space. They also describe non-chemical processes in biology, geology, physics and ecology. Mathematically they are semi-linear parabolic partial differential equations.",
@@ -9816,6 +10339,34 @@
         "row": 477
       }
     },
+    "concept-renormalization-group": {
+      "conceptId": "concept-renormalization-group",
+      "summary": "The renormalization group (RG) is a mathematical tool for systematically investigating how a physical system changes as it is viewed at different scales. The scales typically describe the interactions of the system's objects, through couplings that may vary (\"run\") with scale, mass parameters or the size of the system. It is related to scale invariance and conformal invariance, symmetries under which a system shows self-similarity.",
+      "wikipedia": {
+        "title": "Renormalization group",
+        "url": "https://en.wikipedia.org/wiki/Renormalization_group",
+        "description": "Concept in theoretical physics",
+        "extract": "In theoretical physics, the renormalization group (RG) is a mathematical tool that allows systematic investigation into the changes in a physical system as it is viewed at different scales. The scales of the system typically describe the interactions of the objects; they may be variable (\"running\") couplings which measure the strength of various forces, mass parameters, or the size of the system. The renormalization group is related to scale invariance and conformal invariance, symmetries in which a system exhibits self-similarity; in some cases, the parameters of the model can be assigned to special values, known as a \"fixed point\", where the field theory is conformally invariant and any running couplings cease to change.\nIn particle physics, this treatment reflects the changes in the underlying physical laws (codified in a quantum field theory that is renormalizable) as the energy or mass scale at which physical processes occur varies. For example, in quantum electrodynamics (QED), an electron appears to be composed of electron and positron pairs and photons at very short distances. Taken together, this set of particles has a slightly different electric charge than the dressed electron seen at large distances, and this change in the value of the charge is determined by the renormalization group equation.",
+        "revisionId": 1381034051,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Renormalization_Group",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Renormalization_group"
+      },
+      "diagram": "scaling",
+      "people": [
+        "Kenneth Wilson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 516
+      }
+    },
     "concept-renyi-entropy": {
       "conceptId": "concept-renyi-entropy",
       "summary": "The Rényi entropy generalises several notions of entropy, including Hartley, Shannon, collision and min-entropy, in a single family. It is named after Alfréd Rényi, who sought the most general way to quantify information while keeping additivity for independent events. It underlies the generalised dimensions used to estimate fractal dimension, serves as a diversity index in ecology and statistics, and measures entanglement in quantum information.",
@@ -9892,6 +10443,36 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 373
+      }
+    },
+    "concept-reversible-computing": {
+      "conceptId": "concept-reversible-computing",
+      "summary": "Reversible computing is any model of computation in which every step is time-reversible, so that the input can be perfectly reconstructed from the output. For systems that move deterministically from state to state, a key requirement is a one-to-one correspondence between each state and its successor. It is considered an unconventional approach to computation and is closely linked to quantum computing, where quantum mechanics inherently ensures reversibility.",
+      "wikipedia": {
+        "title": "Reversible computing",
+        "url": "https://en.wikipedia.org/wiki/Reversible_computing",
+        "description": "Concept in computer science",
+        "extract": "Reversible computing is any model of computation where every step of the process is time-reversible. This means that, given the output of a computation, it is possible to perfectly reconstruct the input. In systems that progress deterministically from one state to another, a key requirement for reversibility is a one-to-one correspondence between each state and its successor. Reversible computing is considered an unconventional approach to computation and is closely linked to quantum computing, where the principles of quantum mechanics inherently ensure reversibility (as long as quantum states are not measured or \"collapsed\").",
+        "revisionId": 1390526283,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Reversible_Computing",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Reversible_computing"
+      },
+      "diagram": null,
+      "people": [
+        "Charles Bennett",
+        "Edward Fredkin",
+        "Tommaso Toffoli"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 520
       }
     },
     "concept-rich-club-phenomenon": {
@@ -10007,6 +10588,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 196
+      }
+    },
+    "concept-sandpile-model": {
+      "conceptId": "concept-sandpile-model",
+      "summary": "The Abelian sandpile model is the more common name of the original Bak–Tang–Wiesenfeld model, the first dynamical system found to display self-organised criticality. Per Bak, Chao Tang and Kurt Wiesenfeld introduced it in a 1987 paper; three years later Deepak Dhar showed that it follows abelian dynamics, which gave it its name. It is a cellular automaton in which each site of a finite grid carries a value corresponding to the slope of the pile.",
+      "wikipedia": {
+        "title": "Abelian sandpile model",
+        "url": "https://en.wikipedia.org/wiki/Abelian_sandpile_model",
+        "description": "Cellular automaton",
+        "extract": "The Abelian sandpile model (ASM) is the more popular name of the original Bak–Tang–Wiesenfeld model (BTW). The BTW model was the first discovered example of a dynamical system displaying self-organized criticality. It was introduced by Per Bak, Chao Tang and Kurt Wiesenfeld in a 1987 paper.\nThree years later Deepak Dhar discovered that the BTW sandpile model follows abelian dynamics, and therefore referred to this model as the Abelian sandpile model.\nThe model is a cellular automaton. In its original formulation, each site on a finite grid has an associated value that corresponds to the slope of the pile. This slope builds up as \"grains of sand\" (or \"chips\") are randomly placed onto the pile, until the slope exceeds a specific threshold value at which time that site collapses transferring sand into the adjacent sites, increasing their slope. Bak, Tang, and Wiesenfeld considered a process of successive random placement of sand grains on the grid; each such placement of sand at a particular site may have no effect, or it may cause a cascading reaction that will affect many sites.\nDhar has shown that the final stable sandpile configuration, after the avalanche has terminated, is independent of the precise sequence of topplings that is followed during the avalanche. As a direct consequence of this fact, it is shown that if two sand grains are added to the stable configuration in two different orders, e.g., first at site A and then at site B, and first at B and then at A, the final stable configuration of sand grains turns out to be exactly the same. When a sand grain is added to a stable sandpile configuration, it results in an avalanche which finally stops, leading to another stable configuration. Dhar proposed that the addition of a sand grain can be looked upon as an operator; when it acts on one stable configuration, it produces another stable configuration. Dhar showed that all such addition operators form an abelian group, hence the name Abelian sandpile model. The model has since been studied on the infinite lattice, on other (non-square) lattices, and on arbitrary graphs (including directed multigraphs). It is closely related to the dollar game, a variant of the chip-firing game introduced by Biggs.",
+        "revisionId": 1391790123,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [
+        "Per Bak",
+        "Chao Tang",
+        "Kurt Wiesenfeld",
+        "Deepak Dhar"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 534
       }
     },
     "concept-scale-free-networks": {
@@ -10213,6 +10820,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 313
+      }
+    },
+    "concept-self-assembly": {
+      "conceptId": "concept-self-assembly",
+      "summary": "Self-assembly is a process in which a disordered system of pre-existing components forms an organised structure or pattern through specific, local interactions among the components themselves, without external direction; with molecules as components it is called molecular self-assembly. In static self-assembly the ordered state forms as the system approaches equilibrium and lowers its free energy, whereas patterns organised by local interactions in dynamic self-assembly are usually better described as \"self-organized\", though the two terms are often used interchangeably.",
+      "wikipedia": {
+        "title": "Self-assembly",
+        "url": "https://en.wikipedia.org/wiki/Self-assembly",
+        "description": "Process in which disordered components form an organized structure or pattern",
+        "extract": "Self-assembly is a process in which a disordered system of pre-existing components forms an organized structure or pattern as a consequence of specific, local interactions among the components themselves, without external direction. When the constitutive components are molecules, the process is termed molecular self-assembly.\nSelf-assembly can be classified as either static or dynamic. In static self-assembly, the ordered state forms as a system approaches equilibrium, reducing its free energy. However, in dynamic self-assembly, patterns of pre-existing components organized by specific local interactions are not commonly described as \"self-assembled\" by scientists in the associated disciplines. These structures are better described as \"self-organized\", although these terms are often used interchangeably.",
+        "revisionId": 1388589827,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 535
       }
     },
     "concept-self-improving-systems": {
@@ -10857,6 +11485,29 @@
         "row": 375
       }
     },
+    "concept-soft-matter": {
+      "conceptId": "concept-soft-matter",
+      "summary": "Soft matter, or soft condensed matter, is matter that can be deformed or structurally altered by thermal or mechanical stress comparable in size to thermal fluctuations. Its study is a subfield of condensed matter physics, covering liquids, colloids, polymers, foams, gels, granular materials, liquid crystals, flesh and many biomaterials. What they share is that their main physical behaviour occurs at an energy scale comparable to room-temperature thermal energy.",
+      "wikipedia": {
+        "title": "Soft matter",
+        "url": "https://en.wikipedia.org/wiki/Soft_matter",
+        "description": "Subfield of condensed matter physics",
+        "extract": "Soft matter or soft condensed matter is a type of matter that can be deformed or structurally altered by thermal or mechanical stress which is of similar magnitude to thermal fluctuations.\nThe science of soft matter is a subfield of condensed matter physics. Soft materials include liquids, colloids, polymers, foams, gels, granular materials, liquid crystals, flesh, and a number of biomaterials. These materials share an important common feature in that predominant physical behaviors occur at an energy scale comparable with room temperature thermal energy (of order of kT), and that entropy is considered the dominant factor. At these temperatures, quantum aspects are generally unimportant. When soft materials interact favorably with surfaces, they become squashed without an external compressive force.\nPierre-Gilles de Gennes, who has been called the \"founding father of soft matter,\" received the Nobel Prize in Physics in 1991 for discovering that methods developed for studying order phenomena in simple systems can be generalized to the more complex cases found in soft matter, in particular, to the behaviors of liquid crystals and polymers.",
+        "revisionId": 1390471702,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Pierre-Gilles de Gennes"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 536
+      }
+    },
     "concept-soft-systems-methodology": {
       "conceptId": "concept-soft-systems-methodology",
       "summary": "Soft systems methodology is an organised way of thinking about problematic social situations and of managing change through action. It was developed in England by academics at the Lancaster Systems Department on the basis of a ten-year action research programme.",
@@ -11195,6 +11846,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 87
+      }
+    },
+    "concept-stochastic-thermodynamics": {
+      "conceptId": "concept-stochastic-thermodynamics",
+      "summary": "Stochastic thermodynamics is an emerging field of statistical mechanics that uses stochastic variables to understand the non-equilibrium dynamics of many microscopic systems, such as colloidal particles, biopolymers like DNA, RNA and proteins, enzymes and molecular motors.",
+      "wikipedia": {
+        "title": "Stochastic thermodynamics",
+        "url": "https://en.wikipedia.org/wiki/Stochastic_thermodynamics",
+        "description": "Field of statistical mechanics",
+        "extract": "Stochastic thermodynamics is an emergent field of research in statistical mechanics that uses stochastic variables to better understand the non-equilibrium dynamics present in many microscopic systems such as colloidal particles, biopolymers (e.g. DNA, RNA, and proteins), enzymes, and molecular motors.",
+        "revisionId": 1378616625,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Christopher Jarzynski",
+        "Gavin Crooks"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 521
       }
     },
     "concept-strange-attractors": {
@@ -12296,6 +12971,29 @@
         "row": 164
       }
     },
+    "concept-turbulence": {
+      "conceptId": "concept-turbulence",
+      "summary": "In fluid dynamics, turbulence is fluid motion with chaotic changes in pressure and flow velocity, in contrast to laminar flow, where fluid moves in parallel layers without disruption between them. It is common in everyday phenomena such as surf, fast rivers, billowing storm clouds and chimney smoke, and most natural and engineered flows are turbulent. It arises when excess kinetic energy in parts of a flow overcomes the fluid's viscous damping.",
+      "wikipedia": {
+        "title": "Turbulence",
+        "url": "https://en.wikipedia.org/wiki/Turbulence",
+        "description": "Motion characterized by chaotic changes in pressure and flow velocity",
+        "extract": "In fluid dynamics, turbulence or turbulent flow is fluid motion exhibiting chaotic changes in pressure and flow velocity. It is in contrast to laminar flow, which occurs when a fluid flows in parallel layers with no disruption between those layers.\nTurbulence is commonly observed in everyday phenomena such as surf, fast-flowing rivers, billowing storm clouds, or smoke from a chimney, and most fluid flows occurring in nature or created in engineering applications are turbulent. Turbulence is caused by excessive kinetic energy in parts of a fluid flow, which overcomes the damping effect of the fluid's viscosity. For this reason, turbulence commonly occurs in low-viscosity fluids. In turbulent flow, unsteady vortices of many sizes appear and interact with each other; consequently, drag due to friction increases.\nThe onset of turbulence can be predicted by the dimensionless Reynolds number, the ratio of kinetic energy to viscous damping in a fluid flow. However, turbulence has long resisted detailed physical analysis, and the interactions within turbulence create a very complex phenomenon. Physicist Richard Feynman described turbulence as the most important unsolved problem in classical physics.\nThe turbulence intensity affects many fields, for example, fish ecology, air pollution, precipitation, and climate change.",
+        "revisionId": 1383859406,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "order-chaos",
+      "people": [
+        "Andrei Kolmogorov"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 523
+      }
+    },
     "concept-turing-machine": {
       "conceptId": "concept-turing-machine",
       "summary": "A Turing machine is a mathematical model of computation: an abstract machine that reads and writes symbols on an infinite tape divided into cells, following a table of rules. A head sits over one cell; at each step the machine reads the symbol there and, according to a finite table indexed by its current state and that symbol, writes a symbol, moves the head one cell left or right, or halts. Despite its simplicity, it can implement any computer algorithm.",
@@ -12363,6 +13061,35 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 186
+      }
+    },
+    "concept-universality": {
+      "conceptId": "concept-universality",
+      "summary": "In statistical mechanics, universality is the observation that a large class of systems share properties that do not depend on the dynamical details of each system. It shows up in a scaling limit, when many interacting parts come together. Leo Kadanoff introduced the modern meaning of the term in the 1960s, though a simpler form of the idea was already implicit in the van der Waals equation and in Landau's earlier theory of phase transitions.",
+      "wikipedia": {
+        "title": "Universality (dynamical systems)",
+        "url": "https://en.wikipedia.org/wiki/Universality_(dynamical_systems)",
+        "description": "Concept in statistical mechanics",
+        "extract": "In statistical mechanics, universality is the observation that there are properties for a large class of systems that are independent of the dynamical details of the system. Systems display universality in a scaling limit, when a large number of interacting parts come together. The modern meaning of the term was introduced by Leo Kadanoff in the 1960s, but a simpler version of the concept was already implicit in the van der Waals equation and in the earlier Landau theory of phase transitions, which did not incorporate scaling correctly.\nThe term is slowly gaining a broader usage in several fields of mathematics, including combinatorics and probability theory, whenever the quantitative features of a structure (such as asymptotic behaviour) can be deduced from a few global parameters appearing in the definition, without requiring knowledge of the details of the system.\nThe renormalization group provides an intuitively appealing, albeit mathematically non-rigorous, explanation of universality. It classifies operators in a statistical field theory into relevant and irrelevant. Relevant operators are those responsible for perturbations to the free energy (analagously the Lagrangian in quantum field theory) that will affect the continuum limit, and can be seen at long distances. Irrelevant operators are those that only change the short-distance details. The collection of scale-invariant statistical theories define the universality classes, and the finite-dimensional list of coefficients of relevant operators parametrize the near-critical behavior.",
+        "revisionId": 1375136197,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Universality",
+        "originalStatus": "disambiguation",
+        "originalResolvedTitle": "Universality",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Universality_(dynamical_systems)"
+      },
+      "diagram": "phase-transition",
+      "people": [
+        "Leo Kadanoff",
+        "Kenneth Wilson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 515
       }
     },
     "concept-urban-analytics": {
@@ -12723,9 +13450,46 @@
         "worksheet": "concept_content.csv",
         "row": 282
       }
+    },
+    "concept-zipfs-law": {
+      "conceptId": "concept-zipfs-law",
+      "summary": "Zipf's law is an empirical law stating that when a set of measured values is sorted in decreasing order, the value of the n-th entry is often roughly inversely proportional to n. Its best-known instance is the frequency of words in a text or corpus: the most common word typically occurs about twice as often as the second, three times as often as the third, and so on.",
+      "wikipedia": {
+        "title": "Zipf's law",
+        "url": "https://en.wikipedia.org/wiki/Zipf's_law",
+        "description": "Probability distribution",
+        "extract": "Zipf's law (/zɪf/) is an empirical law stating that when a set of measured values is sorted in decreasing order, the value of the n-th entry is often approximately inversely proportional to n.\nThe best-known instance of Zipf's law applies to the frequency distribution of words in a text or corpus of natural language:\n𝗐𝗈𝗋𝖽 𝖿𝗋𝖾𝗊𝗎𝖾𝗇𝖼𝗒 ∝ 1 𝗐𝗈𝗋𝖽 𝗋𝖺𝗇𝗄.\nIt is usually found that the most common word occurs approximately twice as often as the next common one, three times as often as the third most common, and so on. For example, in the Brown Corpus of American English text, the word \"the\" is the most frequently occurring word, and by itself accounts for nearly 7% of all word occurrences (69,971 out of slightly over 1 million). True to Zipf's law, the second-place word \"of\" accounts for slightly over 3.5% of words (36,411 occurrences), followed by \"and\" (28,852). It is often used in the following form, called the Zipf-Mandelbrot law:\n𝖿𝗋𝖾𝗊𝗎𝖾𝗇𝖼𝗒 ∝ 1 ( 𝗋𝖺𝗇𝗄+b )a where a and b are fitted parameters, with a≈1, and b≈2.7.\nThis law is named after the American linguist George Kingsley Zipf, and is still an important concept in quantitative linguistics. It has been found to apply to many other types of data studied in the physical and social sciences.\nIn mathematical statistics, the concept has been formalized as the Zipfian distribution: A family of related discrete probability distributions whose rank–frequency distribution is an inverse power law relation. They are related to Benford's law and the Pareto distribution.\nSome sets of time-dependent empirical data deviate somewhat from Zipf's law. Such empirical distributions are said to be quasi-Zipfian.",
+        "revisionId": 1387324910,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [
+        "George Zipf"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 527
+      }
     }
   },
   "people": {
+    "Aaron Clauset": {
+      "name": "Aaron Clauset",
+      "researcherId": "person-aaron-clauset",
+      "wikipedia": {
+        "title": "Aaron Clauset",
+        "url": "https://en.wikipedia.org/wiki/Aaron_Clauset",
+        "description": "American computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 525
+      }
+    },
     "Abel Wolman": {
       "name": "Abel Wolman",
       "researcherId": null,
@@ -12878,6 +13642,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 125
+      }
+    },
+    "Albert Libchaber": {
+      "name": "Albert Libchaber",
+      "researcherId": "person-albert-libchaber",
+      "wikipedia": {
+        "title": "Albert J. Libchaber",
+        "url": "https://en.wikipedia.org/wiki/Albert_J._Libchaber",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 532
       }
     },
     "Albert-László Barabási": {
@@ -13074,6 +13852,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 127
+      }
+    },
+    "Andrea Liu": {
+      "name": "Andrea Liu",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Andrea Liu",
+        "url": "https://en.wikipedia.org/wiki/Andrea_Liu",
+        "description": "Professor of Physics"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 535
       }
     },
     "Andrei Kolmogorov": {
@@ -13326,6 +14118,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 487
+      }
+    },
+    "Barbara Drossel": {
+      "name": "Barbara Drossel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Barbara Drossel",
+        "url": "https://en.wikipedia.org/wiki/Barbara_Drossel",
+        "description": "German physicist (born 1963)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 539
       }
     },
     "Bengt-Åke Lundvall": {
@@ -13622,6 +14428,20 @@
         "row": 72
       }
     },
+    "Charles Bennett": {
+      "name": "Charles Bennett",
+      "researcherId": "person-charles-bennett",
+      "wikipedia": {
+        "title": "Charles H. Bennett (physicist)",
+        "url": "https://en.wikipedia.org/wiki/Charles_H._Bennett_(physicist)",
+        "description": "American physicist, information theorist, and IBM Research fellow"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 516
+      }
+    },
     "Charles Cantor": {
       "name": "Charles Cantor",
       "researcherId": null,
@@ -13802,6 +14622,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 326
+      }
+    },
+    "Christopher Jarzynski": {
+      "name": "Christopher Jarzynski",
+      "researcherId": "person-christopher-jarzynski",
+      "wikipedia": {
+        "title": "Christopher Jarzynski",
+        "url": "https://en.wikipedia.org/wiki/Christopher_Jarzynski",
+        "description": "American physicist (born 1965)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 519
       }
     },
     "Christopher Langton": {
@@ -14210,6 +15044,34 @@
         "row": 361
       }
     },
+    "Deepak Dhar": {
+      "name": "Deepak Dhar",
+      "researcherId": "person-deepak-dhar",
+      "wikipedia": {
+        "title": "Deepak Dhar",
+        "url": "https://en.wikipedia.org/wiki/Deepak_Dhar",
+        "description": "Indian theoretical physicist (born 1951)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 533
+      }
+    },
+    "Denis Evans": {
+      "name": "Denis Evans",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Denis Evans",
+        "url": "https://en.wikipedia.org/wiki/Denis_Evans",
+        "description": "Australian scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 528
+      }
+    },
     "Dennis Meadows": {
       "name": "Dennis Meadows",
       "researcherId": "person-dennis-meadows",
@@ -14378,6 +15240,20 @@
         "row": 118
       }
     },
+    "E. G. D. Cohen": {
+      "name": "E. G. D. Cohen",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "E. G. D. Cohen",
+        "url": "https://en.wikipedia.org/wiki/E._G._D._Cohen",
+        "description": "Dutch–American physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 529
+      }
+    },
     "E. O. Wilson": {
       "name": "E. O. Wilson",
       "researcherId": "person-e-o-wilson",
@@ -14462,6 +15338,20 @@
         "row": 430
       }
     },
+    "Edward Fredkin": {
+      "name": "Edward Fredkin",
+      "researcherId": "person-edward-fredkin",
+      "wikipedia": {
+        "title": "Edward Fredkin",
+        "url": "https://en.wikipedia.org/wiki/Edward_Fredkin",
+        "description": "American physicist and computer scientist (1934–2023)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 517
+      }
+    },
     "Edward Lorenz": {
       "name": "Edward Lorenz",
       "researcherId": "person-edward-lorenz",
@@ -14502,6 +15392,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 163
+      }
+    },
+    "Edwin Jaynes": {
+      "name": "Edwin Jaynes",
+      "researcherId": "person-edwin-jaynes",
+      "wikipedia": {
+        "title": "Edwin Thompson Jaynes",
+        "url": "https://en.wikipedia.org/wiki/Edwin_Thompson_Jaynes",
+        "description": "American academic (1922–1998)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 514
       }
     },
     "Eleanor Rosch": {
@@ -14628,6 +15532,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 224
+      }
+    },
+    "Ernst Ising": {
+      "name": "Ernst Ising",
+      "researcherId": "person-ernst-ising",
+      "wikipedia": {
+        "title": "Ernst Ising",
+        "url": "https://en.wikipedia.org/wiki/Ernst_Ising",
+        "description": "German physicist (1900–1998)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 527
       }
     },
     "Ernst von Glasersfeld": {
@@ -15006,6 +15924,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 301
+      }
+    },
+    "Gavin Crooks": {
+      "name": "Gavin Crooks",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Gavin E. Crooks",
+        "url": "https://en.wikipedia.org/wiki/Gavin_E._Crooks",
+        "description": "English chemist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 520
       }
     },
     "Geoffrey Hinton": {
@@ -15428,6 +16360,20 @@
         "row": 274
       }
     },
+    "Harry Swinney": {
+      "name": "Harry Swinney",
+      "researcherId": "person-harry-swinney",
+      "wikipedia": {
+        "title": "Harry Swinney",
+        "url": "https://en.wikipedia.org/wiki/Harry_Swinney",
+        "description": "American physicist (1939–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 522
+      }
+    },
     "Heinz von Foerster": {
       "name": "Heinz von Foerster",
       "researcherId": "person-heinz-von-foerster",
@@ -15440,6 +16386,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 24
+      }
+    },
+    "Henri Bénard": {
+      "name": "Henri Bénard",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Henri Bénard",
+        "url": "https://en.wikipedia.org/wiki/Henri_B%C3%A9nard",
+        "description": "French physicist (1874–1939)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 530
       }
     },
     "Henri Poincaré": {
@@ -16282,6 +17242,20 @@
         "row": 36
       }
     },
+    "John Hopfield": {
+      "name": "John Hopfield",
+      "researcherId": "person-john-hopfield",
+      "wikipedia": {
+        "title": "John Hopfield",
+        "url": "https://en.wikipedia.org/wiki/John_Hopfield",
+        "description": "American scientist (born 1933)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 524
+      }
+    },
     "John Koza": {
       "name": "John Koza",
       "researcherId": "person-john-koza",
@@ -16702,6 +17676,20 @@
         "row": 429
       }
     },
+    "Lars Onsager": {
+      "name": "Lars Onsager",
+      "researcherId": "person-lars-onsager",
+      "wikipedia": {
+        "title": "Lars Onsager",
+        "url": "https://en.wikipedia.org/wiki/Lars_Onsager",
+        "description": "Norwegian-American physical chemist and theoretical physicist (1903-1976)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 521
+      }
+    },
     "Lawrence Fogel": {
       "name": "Lawrence Fogel",
       "researcherId": null,
@@ -16758,6 +17746,20 @@
         "row": 247
       }
     },
+    "Leo Kadanoff": {
+      "name": "Leo Kadanoff",
+      "researcherId": "person-leo-kadanoff",
+      "wikipedia": {
+        "title": "Leo Kadanoff",
+        "url": "https://en.wikipedia.org/wiki/Leo_Kadanoff",
+        "description": "American physicist (1937–2015)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 513
+      }
+    },
     "Leo Szilard": {
       "name": "Leo Szilard",
       "researcherId": "person-leo-szilard",
@@ -16770,6 +17772,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 170
+      }
+    },
+    "Leonard Sander": {
+      "name": "Leonard Sander",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Leonard Sander",
+        "url": "https://en.wikipedia.org/wiki/Leonard_Sander",
+        "description": "American physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 538
       }
     },
     "Leonard Tippett": {
@@ -16896,6 +17912,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 137
+      }
+    },
+    "Lord Rayleigh": {
+      "name": "Lord Rayleigh",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "John William Strutt, 3rd Baron Rayleigh",
+        "url": "https://en.wikipedia.org/wiki/John_William_Strutt,_3rd_Baron_Rayleigh",
+        "description": "British physicist (1842–1919)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 531
       }
     },
     "Lorenz von Stein": {
@@ -17036,6 +18066,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 486
+      }
+    },
+    "M. Cristina Marchetti": {
+      "name": "M. Cristina Marchetti",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "M. Cristina Marchetti",
+        "url": "https://en.wikipedia.org/wiki/M._Cristina_Marchetti",
+        "description": "American physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 523
       }
     },
     "Magoroh Maruyama": {
@@ -18228,6 +19272,20 @@
         "row": 84
       }
     },
+    "Pierre-Gilles de Gennes": {
+      "name": "Pierre-Gilles de Gennes",
+      "researcherId": "person-pierre-gilles-de-gennes",
+      "wikipedia": {
+        "title": "Pierre-Gilles de Gennes",
+        "url": "https://en.wikipedia.org/wiki/Pierre-Gilles_de_Gennes",
+        "description": "Nobel-laureate physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 534
+      }
+    },
     "Pieter Abbeel": {
       "name": "Pieter Abbeel",
       "researcherId": null,
@@ -18676,6 +19734,20 @@
         "row": 22
       }
     },
+    "Rolf Landauer": {
+      "name": "Rolf Landauer",
+      "researcherId": "person-rolf-landauer",
+      "wikipedia": {
+        "title": "Rolf Landauer",
+        "url": "https://en.wikipedia.org/wiki/Rolf_Landauer",
+        "description": "American-German physicist, engineer (1927–1999)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 515
+      }
+    },
     "Ronald Fisher": {
       "name": "Ronald Fisher",
       "researcherId": "person-ronald-fisher",
@@ -18940,6 +20012,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 174
+      }
+    },
+    "Sidney Nagel": {
+      "name": "Sidney Nagel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Sidney R. Nagel",
+        "url": "https://en.wikipedia.org/wiki/Sidney_R._Nagel",
+        "description": null
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 536
       }
     },
     "Sidney Winter": {
@@ -19320,6 +20406,20 @@
         "row": 175
       }
     },
+    "Thomas Witten": {
+      "name": "Thomas Witten",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Thomas Witten",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Witten",
+        "description": "American theoretical physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 537
+      }
+    },
     "Thorstein Veblen": {
       "name": "Thorstein Veblen",
       "researcherId": "person-thorstein-veblen",
@@ -19374,6 +20474,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 267
+      }
+    },
+    "Tommaso Toffoli": {
+      "name": "Tommaso Toffoli",
+      "researcherId": "person-tommaso-toffoli",
+      "wikipedia": {
+        "title": "Tommaso Toffoli",
+        "url": "https://en.wikipedia.org/wiki/Tommaso_Toffoli",
+        "description": "Italian-American professor of electrical and computer engineering (born 1943)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 518
       }
     },
     "Torsten Hägerstrand": {
@@ -19668,6 +20782,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 510
+      }
+    },
+    "Wilhelm Lenz": {
+      "name": "Wilhelm Lenz",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Wilhelm Lenz",
+        "url": "https://en.wikipedia.org/wiki/Wilhelm_Lenz",
+        "description": "German physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 526
       }
     },
     "Will Steffen": {

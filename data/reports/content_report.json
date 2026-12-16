@@ -1,7 +1,14 @@
 {
-  "conceptsWithContent": 513,
+  "conceptsWithContent": 543,
   "totalConcepts": 889,
   "linkCorrections": [
+    {
+      "concept": "Active Matter",
+      "originalUrl": "https://en.wikipedia.org/wiki/Active_Matter",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Active_matter"
+    },
     {
       "concept": "Adaptive Landscapes",
       "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Landscapes",
@@ -346,6 +353,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases"
     },
     {
+      "concept": "Dissipative Structures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Dissipative_Structures",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Dissipative_system"
+    },
+    {
       "concept": "Downward Causation",
       "originalUrl": "https://en.wikipedia.org/wiki/Downward_Causation",
       "originalStatus": "missing",
@@ -507,6 +521,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Graph_theory"
     },
     {
+      "concept": "Heavy-Tailed Distributions",
+      "originalUrl": "https://en.wikipedia.org/wiki/Heavy-Tailed_Distributions",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Heavy-tailed_distribution"
+    },
+    {
       "concept": "Hierarchical Dynamics",
       "originalUrl": "https://en.wikipedia.org/wiki/Hierarchical_Dynamics",
       "originalStatus": "missing",
@@ -526,6 +547,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Holon_(philosophy)"
+    },
+    {
+      "concept": "Hopfield Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Hopfield_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hopfield_network"
     },
     {
       "concept": "Human Collective Intelligence",
@@ -682,6 +710,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Financial_stability"
     },
     {
+      "concept": "Maximum Entropy Principle",
+      "originalUrl": "https://en.wikipedia.org/wiki/Maximum_Entropy_Principle",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Principle_of_maximum_entropy"
+    },
+    {
       "concept": "Meme Dynamics",
       "originalUrl": "https://en.wikipedia.org/wiki/Meme_Dynamics",
       "originalStatus": "missing",
@@ -792,6 +827,13 @@
       "originalStatus": "redirect",
       "originalResolvedTitle": "Neural network",
       "correctedUrl": "https://en.wikipedia.org/wiki/Neural_network_(biology)"
+    },
+    {
+      "concept": "Non-Equilibrium Thermodynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Non-Equilibrium_Thermodynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Non-equilibrium_thermodynamics"
     },
     {
       "concept": "Norm Formation",
@@ -906,11 +948,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Variable_renewable_energy"
     },
     {
+      "concept": "Renormalization Group",
+      "originalUrl": "https://en.wikipedia.org/wiki/Renormalization_Group",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Renormalization_group"
+    },
+    {
       "concept": "Resilience",
       "originalUrl": "https://en.wikipedia.org/wiki/Resilience",
       "originalStatus": "disambiguation",
       "originalResolvedTitle": "Resilience",
       "correctedUrl": "https://en.wikipedia.org/wiki/Ecological_resilience"
+    },
+    {
+      "concept": "Reversible Computing",
+      "originalUrl": "https://en.wikipedia.org/wiki/Reversible_Computing",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Reversible_computing"
     },
     {
       "concept": "Scaling Laws",
@@ -1095,6 +1151,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Transport_network_analysis"
     },
     {
+      "concept": "Universality",
+      "originalUrl": "https://en.wikipedia.org/wiki/Universality",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Universality",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Universality_(dynamical_systems)"
+    },
+    {
       "concept": "Urban Analytics",
       "originalUrl": "https://en.wikipedia.org/wiki/Urban_Analytics",
       "originalStatus": "missing",
@@ -1144,7 +1207,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 511,
+  "peopleWithLinks": 538,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1270,7 +1333,7 @@
       "domain": "Physics of Complexity",
       "order": 21,
       "concepts": 31,
-      "withContent": 0
+      "withContent": 30
     },
     {
       "domain": "Prediction, Transitions and Data-Driven Dynamics",
