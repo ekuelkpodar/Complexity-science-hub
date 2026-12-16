@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 543,
+  "conceptsWithContent": 564,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -108,11 +108,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Cascading_failure"
     },
     {
+      "concept": "Catastrophe Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Catastrophe_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Catastrophe_theory"
+    },
+    {
       "concept": "Catastrophic Risk",
       "originalUrl": "https://en.wikipedia.org/wiki/Catastrophic_Risk",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Global_catastrophic_risk"
+    },
+    {
+      "concept": "Chaos Control",
+      "originalUrl": "https://en.wikipedia.org/wiki/Chaos_Control",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Chaos Control",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Control_of_chaos"
     },
     {
       "concept": "Cities as Complex Systems",
@@ -234,6 +248,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Data_compression"
     },
     {
+      "concept": "Computational Irreducibility",
+      "originalUrl": "https://en.wikipedia.org/wiki/Computational_Irreducibility",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Computational_irreducibility"
+    },
+    {
       "concept": "Computational Topology",
       "originalUrl": "https://en.wikipedia.org/wiki/Computational_Topology",
       "originalStatus": "missing",
@@ -253,6 +274,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Continuous_automaton"
+    },
+    {
+      "concept": "Convergent Cross Mapping",
+      "originalUrl": "https://en.wikipedia.org/wiki/Convergent_Cross_Mapping",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Convergent_cross_mapping"
     },
     {
       "concept": "Coordination Dynamics",
@@ -283,6 +311,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Critical_phenomena"
     },
     {
+      "concept": "Critical Transitions",
+      "originalUrl": "https://en.wikipedia.org/wiki/Critical_Transitions",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_transition"
+    },
+    {
       "concept": "Criticality",
       "originalUrl": "https://en.wikipedia.org/wiki/Criticality",
       "originalStatus": "disambiguation",
@@ -295,6 +330,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Decision-making"
+    },
+    {
+      "concept": "Delay Embedding",
+      "originalUrl": "https://en.wikipedia.org/wiki/Delay_Embedding",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Takens's_theorem"
     },
     {
       "concept": "Deterministic Chaos",
@@ -955,6 +997,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Renormalization_group"
     },
     {
+      "concept": "Reservoir Computing",
+      "originalUrl": "https://en.wikipedia.org/wiki/Reservoir_Computing",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Reservoir_computing"
+    },
+    {
       "concept": "Resilience",
       "originalUrl": "https://en.wikipedia.org/wiki/Resilience",
       "originalStatus": "disambiguation",
@@ -1037,6 +1086,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Socio-ecological_system"
+    },
+    {
+      "concept": "Sparse Identification of Nonlinear Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Sparse_Identification_of_Nonlinear_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Sparse_identification_of_non-linear_dynamics"
     },
     {
       "concept": "Spectral Networks",
@@ -1137,6 +1193,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Temporal_network"
     },
     {
+      "concept": "Tipping Elements",
+      "originalUrl": "https://en.wikipedia.org/wiki/Tipping_Elements",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system"
+    },
+    {
       "concept": "Traffic Flow",
       "originalUrl": "https://en.wikipedia.org/wiki/Traffic_Flow",
       "originalStatus": "missing",
@@ -1149,6 +1212,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Transport_network_analysis"
+    },
+    {
+      "concept": "Undecidability",
+      "originalUrl": "https://en.wikipedia.org/wiki/Undecidability",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Undecidable",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Undecidable_problem"
     },
     {
       "concept": "Universality",
@@ -1207,7 +1277,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 538,
+  "peopleWithLinks": 556,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1339,7 +1409,7 @@
       "domain": "Prediction, Transitions and Data-Driven Dynamics",
       "order": 22,
       "concepts": 26,
-      "withContent": 0
+      "withContent": 21
     },
     {
       "domain": "Origins of Life and Major Transitions",

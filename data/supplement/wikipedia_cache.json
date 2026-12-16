@@ -1526,6 +1526,20 @@
       "url": "https://en.wikipedia.org/wiki/Cascading_failure",
       "fetched": "2026-12-16"
     },
+    "Catastrophe Theory": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Catastrophe theory": {
+      "status": "ok",
+      "title": "Catastrophe theory",
+      "pageId": 434288,
+      "revisionId": 1388546851,
+      "description": "Area of mathematics",
+      "extract": "In mathematics, catastrophe theory is a branch of bifurcation theory in the study of dynamical systems; it is also a particular special case of more general singularity theory in geometry.\nBifurcation theory studies and classifies phenomena characterized by sudden shifts in behavior arising from small changes in circumstances, analysing how the qualitative nature of equation solutions depends on the parameters that appear in the equation. This may lead to sudden and dramatic changes, for example the unpredictable timing and magnitude of a landslide.\nCatastrophe theory originated with the work of the French mathematician René Thom in the 1960s, and became very popular due to the efforts of Christopher Zeeman in the 1970s. It considers the special case where the long-run stable equilibrium can be identified as the minimum of a smooth, well-defined potential function (Lyapunov function). Small changes in certain parameters of a nonlinear system can cause equilibria to appear or disappear, or to change from attracting to repelling and vice versa, leading to large and sudden changes of the behaviour of the system. However, examined in a larger parameter space, catastrophe theory reveals that such bifurcation points tend to occur as part of well-defined qualitative geometrical structures.\nIn the late 1970s, applications of catastrophe theory to areas outside its scope began to be criticized, especially in biology and social sciences. Zahler and Sussmann, in a 1977 article in Nature, referred to such applications as being \"characterised by incorrect reasoning, far-fetched assumptions, erroneous consequences, and exaggerated claims\". As a result, catastrophe theory has become less popular in applications.",
+      "url": "https://en.wikipedia.org/wiki/Catastrophe_theory",
+      "fetched": "2026-12-16"
+    },
     "Catastrophic Risk": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -1556,6 +1570,16 @@
       "description": "Discrete model of computation",
       "extract": "A cellular automaton (pl. cellular automata, abbrev. CA) is a discrete model of computation studied in automata theory. Cellular automata are also called cellular spaces, tessellation automata, homogeneous structures, cellular structures, tessellation structures, and iterative arrays. Cellular automata have found application in various areas, including physics, theoretical biology, and microstructure modeling.\nA cellular automaton consists of a regular grid of cells, each in one of a finite number of states, such as on and off (in contrast to a coupled map lattice). The grid can be in any finite number of dimensions. For each cell, a set of cells called its neighborhood is defined relative to the specified cell. An initial state (time t = 0) is selected by assigning a state for each cell. A new generation is created (advancing t by 1), according to some fixed rule (generally, a mathematical function) that determines the new state of each cell in terms of the current state of the cell and the states of the cells in its neighborhood. Typically, the rule for updating the state of cells is the same for each cell and does not change over time, and is applied to the whole grid simultaneously, though exceptions are known, such as the stochastic cellular automaton and asynchronous cellular automaton.\nThe concept was originally conceived in the 1940s by Stanislaw Ulam and John von Neumann while they were contemporaries at Los Alamos National Laboratory. While studied by some throughout the 1950s and 1960s, it was not until the 1970s and Conway's Game of Life, a two-dimensional cellular automaton, that interest in the subject expanded beyond academia. In the 1980s, Stephen Wolfram engaged in a systematic study of one-dimensional cellular automata, or what he calls elementary cellular automata; his research assistant Matthew Cook showed that one of these rules is Turing-complete.\nThe primary classifications of cellular automata, as outlined by Wolfram, are numbered one to four. They are, in order, automata in which patterns generally stabilize into homogeneity, automata in which patterns evolve into mostly stable or oscillating structures, automata in which patterns evolve in a seemingly chaotic fashion, and automata in which patterns become extremely complex and may last for a long time, with stable local structures. This last class is thought to be computationally universal, or capable of simulating a Turing machine. Special types of cellular automata are reversible, where only a single configuration leads directly to a subsequent one, and totalistic, in which the future value of individual cells only depends on the total value of a group of neighboring cells. Cellular automata can simulate a variety of real-world systems, including biological and chemical ones.",
       "url": "https://en.wikipedia.org/wiki/Cellular_automaton",
+      "fetched": "2026-12-16"
+    },
+    "Celso Grebogi": {
+      "status": "ok",
+      "title": "Celso Grebogi",
+      "pageId": 40721426,
+      "revisionId": 1372359826,
+      "description": "Brazilian theoretical physicist (born 1947)",
+      "extract": "Celso Grebogi FRSE (born 1947) is a Brazilian theoretical physicist who works in the area of chaos theory. He is one among the pioneers in the nonlinear and complex systems and chaos theory. Currently he works at the University of Aberdeen as the \"Sixth Century Chair in Nonlinear and Complex Systems\". He has done extensive research in the field of plasma physics before his work on the theory of dynamical systems. He and his colleagues (Edward Ott and James A. Yorke) have shown with a numerical example that one can convert a chaotic attractor to any one of numerous possible attracting time-periodic motions by making only small time-dependent perturbations of an available system parameter. This article is considered as one among the classic works in the control theory of chaos and their control method is known as the OGY method. He was listed in the 2016 Thomson Reuters Citation Laureates.\nHe taught at the Institute of Physics of the University of São Paulo and at the Pontifical Catholic University of Rio de Janeiro.",
+      "url": "https://en.wikipedia.org/wiki/Celso_Grebogi",
       "fetched": "2026-12-16"
     },
     "Central place theory": {
@@ -1616,6 +1640,16 @@
       "description": "Chinese physicist",
       "extract": "Tang Chao (Chinese: 汤超; born 1958) is a Chair Professor of Physics and Systems Biology at Peking University.",
       "url": "https://en.wikipedia.org/wiki/Tang_Chao_(physicist)",
+      "fetched": "2026-12-16"
+    },
+    "Chaos Control": {
+      "status": "disambiguation",
+      "title": "Chaos Control",
+      "pageId": 44965398,
+      "revisionId": 1053348011,
+      "description": "Topics referred to by the same term",
+      "extract": "Chaos Control may refer to:",
+      "url": "https://en.wikipedia.org/wiki/Chaos_Control",
       "fetched": "2026-12-16"
     },
     "Chaos Theory": {
@@ -1796,6 +1830,16 @@
       "url": "https://en.wikipedia.org/wiki/Christopher_Langton",
       "fetched": "2026-12-16"
     },
+    "Christopher Zeeman": {
+      "status": "ok",
+      "title": "Christopher Zeeman",
+      "pageId": 871415,
+      "revisionId": 1373394954,
+      "description": "British mathematician (1925–2016)",
+      "extract": "Sir Erik Christopher Zeeman FRS (4 February 1925 – 13 February 2016) was a British mathematician known for his work in geometric topology and singularity theory.",
+      "url": "https://en.wikipedia.org/wiki/Christopher_Zeeman",
+      "fetched": "2026-12-16"
+    },
     "Christos Faloutsos": {
       "status": "ok",
       "title": "Christos Faloutsos",
@@ -1804,6 +1848,16 @@
       "description": "Greek computer scientist",
       "extract": "Christos Faloutsos (Greek: Χρήστος Φαλούτσος) is a Greek computer scientist and a professor at Carnegie Mellon University. He has received the Presidential Young Investigator Award by the National Science Foundation (1989), 22 best paper awards, and several teaching awards. He has served as a member of the executive committee of SIGKDD. He has published over 300 refereed articles, one monograph, and holds five patents. His research interests include data mining for streams and networks, fractals, indexing for multimedia and bio-informatics data bases, and performance.\nHe also received the ACM 2010 SIGKDD Innovation Award and he was also named a Fellow of the ACM in 2010.",
       "url": "https://en.wikipedia.org/wiki/Christos_Faloutsos",
+      "fetched": "2026-12-16"
+    },
+    "Chung-Kang Peng": {
+      "status": "ok",
+      "title": "Chung-Kang Peng",
+      "pageId": 41430699,
+      "revisionId": 1375119270,
+      "description": null,
+      "extract": "Chung-Kang Peng is a Taiwanese physicist. He is the director of the Center for Dynamical Biomarkers at Beth Israel Deaconess Medical Center and Harvard Medical School (BIDMC/HMS). Under his direction the Center for Dynamical Biomarkers researches fundamental theories and novel computational algorithms for characterizing physiological states in terms of their dynamical properties. He is also currently the K.-T. Li Visiting Chair Professor at National Central University (NCU), Visiting Chair Professor at National Chiao Tung University (NCTU) in Taiwan, and Visiting Professor at China Academy of Chinese Medical Sciences in China. During 2012–2014, he served as the founding Dean of the College of Health Sciences and Technology at NCU in Taiwan.",
+      "url": "https://en.wikipedia.org/wiki/Chung-Kang_Peng",
       "fetched": "2026-12-16"
     },
     "Cities and complexity": {
@@ -2276,6 +2330,10 @@
       "url": "https://en.wikipedia.org/wiki/Compressibility",
       "fetched": "2026-12-16"
     },
+    "Computational Irreducibility": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Computational Mechanics": {
       "status": "redirect",
       "title": "Computational mechanics",
@@ -2318,6 +2376,16 @@
       "description": "Inherent difficulty of computational problems",
       "extract": "In theoretical computer science and mathematics, computational complexity theory focuses on classifying computational problems according to their resource usage, and explores the relationships between these classifications. A computational problem is a task solved by a computer and is solvable by mechanical application of mathematical steps, such as an algorithm.\nA problem is regarded as inherently difficult if its solution requires significant resources, whatever the algorithm used. The theory formalizes this intuition, by introducing mathematical models of computation to study these problems and quantifying their computational complexity, i.e., the amount of resources needed to solve them, such as time and storage.\nOther measures of complexity are also used, such as the amount of communication (used in communication complexity), the number of gates in a circuit (used in circuit complexity) and the number of processors (used in parallel computing). One of the roles of computational complexity theory is to determine the practical limits on what computers can and cannot do. The P versus NP problem, one of the seven Millennium Prize Problems, is part of the field of computational complexity.\nAlgebraic complexity theory and geometric complexity theory are two specializations of computational complexity theory.\nClosely related fields in theoretical computer science are analysis of algorithms and computability theory. A key distinction between analysis of algorithms and computational complexity theory is that the former is devoted to analyzing the amount of resources needed by a particular algorithm to solve a problem, whereas the latter asks a more general question about all possible algorithms that could be used to solve the same problem. More precisely, computational complexity theory tries to classify problems that can or cannot be solved with appropriately restricted resources. In turn, imposing restrictions on the available resources is what distinguishes computational complexity from computability theory: the latter theory asks what kinds of problems can, in principle, be solved algorithmically.",
       "url": "https://en.wikipedia.org/wiki/Computational_complexity_theory",
+      "fetched": "2026-12-16"
+    },
+    "Computational irreducibility": {
+      "status": "ok",
+      "title": "Computational irreducibility",
+      "pageId": 591021,
+      "revisionId": 1380713214,
+      "description": "Concept proposed by Stephen Wolfram",
+      "extract": "Computational irreducibility suggests certain computational processes cannot be simplified and the only way to determine the outcome of a process is to go through each step of its computation. It is one of the main ideas proposed by Stephen Wolfram in his 2002 book A New Kind of Science, although the concept goes back to studies from the 1980s.",
+      "url": "https://en.wikipedia.org/wiki/Computational_irreducibility",
       "fetched": "2026-12-16"
     },
     "Computational mechanics": {
@@ -2460,6 +2528,16 @@
       "url": "https://en.wikipedia.org/wiki/Continuous_automaton",
       "fetched": "2026-12-16"
     },
+    "Control of chaos": {
+      "status": "ok",
+      "title": "Control of chaos",
+      "pageId": 9481277,
+      "revisionId": 1378296412,
+      "description": "Stabilization, by means of small system perturbations, of unstable periodic orbits",
+      "extract": "In lab experiments that study chaos theory, approaches designed to control chaos are based on certain observed system behaviors. Any chaotic attractor contains an infinite number of unstable, periodic orbits. Chaotic dynamics, then, consists of a motion where the system state moves in the neighborhood of one of these orbits for a while, then falls close to a different unstable, periodic orbit where it remains for a limited time and so forth. This results in a complicated and unpredictable wandering over longer periods of time.\nControl of chaos is the stabilization, by means of small system perturbations, of one of these unstable periodic orbits. The result is to render an otherwise chaotic motion more stable and predictable, which is often an advantage. The perturbation must be tiny compared to the overall size of the attractor of the system to avoid significant modification of the system's natural dynamics.\nSeveral techniques have been devised for chaos control, but most are developments of two basic approaches: the Ott–Grebogi–Yorke (OGY) method and Pyragas continuous control. Both methods require a previous determination of the unstable periodic orbits of the chaotic system before the controlling algorithm can be designed.",
+      "url": "https://en.wikipedia.org/wiki/Control_of_chaos",
+      "fetched": "2026-12-16"
+    },
     "Control theory": {
       "status": "ok",
       "title": "Control theory",
@@ -2478,6 +2556,20 @@
       "description": "Dynamic system property",
       "extract": "Controllability is an important property of a control system and plays a crucial role in many regulation problems, such as the stabilization of unstable systems using feedback, tracking problems, obtaining optimal control strategies, or, simply prescribing an input that has a desired effect on the state.\nControllability and observability are dual notions. Controllability pertains to regulating the state by a choice of a suitable input, while observability pertains to being able to know the state by observing the output (assuming that the input is also being observed).\nBroadly speaking, the concept of controllability relates to the ability to steer a system around in its configuration space using only certain admissible manipulations. The exact definition varies depending on the framework or the type of models dealt with.\nThe following are examples of variants of notions of controllability that have been introduced in the systems and control literature:",
       "url": "https://en.wikipedia.org/wiki/Controllability",
+      "fetched": "2026-12-16"
+    },
+    "Convergent Cross Mapping": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Convergent cross mapping": {
+      "status": "ok",
+      "title": "Convergent cross mapping",
+      "pageId": 37188661,
+      "revisionId": 1369637492,
+      "description": "Statistical test for causality",
+      "extract": "Convergent cross mapping (CCM) is a statistical test for a cause-and-effect relationship between two variables that, like the Granger causality test, seeks to resolve the problem that correlation does not imply causation. While Granger causality is best suited for purely stochastic systems where the influences of the causal variables are separable (independent of each other), CCM is based on the theory of dynamical systems and can be applied to systems where causal variables have synergistic effects. As such, CCM is specifically aimed to identify linkage between variables that can appear uncorrelated with each other.",
+      "url": "https://en.wikipedia.org/wiki/Convergent_cross_mapping",
       "fetched": "2026-12-16"
     },
     "Conversation Theory": {
@@ -2626,6 +2718,10 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Critical Transitions": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Critical infrastructure": {
       "status": "ok",
       "title": "Critical infrastructure",
@@ -2684,6 +2780,16 @@
       "description": "Systems thinking multimethodology",
       "extract": "Critical systems thinking (CST) is a systems thinking approach designed to aid decision-makers, and other stakeholders, improve complex problem situations that cross departmental and, often, organizational boundaries. CST sees systems thinking as essential to managing multidimensional 'messes' in which technical, economic, organizational, human, cultural and political elements interact. It is critical in a positive manner because it seeks to capitalize on the strengths of existing approaches while also calling attention to their limitations. CST seeks to allow systems approaches such as systems engineering, system dynamics, organizational cybernetics, soft systems methodology, critical systems heuristics, and others, to be used together, in a responsive and flexible way, to maximize the benefits they can bring.",
       "url": "https://en.wikipedia.org/wiki/Critical_systems_thinking",
+      "fetched": "2026-12-16"
+    },
+    "Critical transition": {
+      "status": "ok",
+      "title": "Critical transition",
+      "pageId": 62362709,
+      "revisionId": 1317319717,
+      "description": "Abrupt shift in a complex dynamic system",
+      "extract": "Critical transitions are abrupt shifts in the state of ecosystems, the climate, financial and economic systems or other complex dynamical systems that may occur when changing conditions pass a critical or bifurcation point. As such, they are a particular type of regime shift. Recovery from such shifts may require more than a simple return to the conditions at which a transition occurred, a phenomenon called hysteresis. In addition to natural systems, critical transitions are also studied in psychology, medicine, economics, sociology, military, and several other disciplines.",
+      "url": "https://en.wikipedia.org/wiki/Critical_transition",
       "fetched": "2026-12-16"
     },
     "Criticality": {
@@ -2848,6 +2954,16 @@
       "description": "American psychologist (1948–2013)",
       "extract": "Daniel Merton Wegner (June 28, 1948 – July 5, 2013) was an American social psychologist. He was a professor of psychology at Harvard University, Trinity University, and a fellow of both the American Association for the Advancement of Science and the American Academy of Arts and Sciences. He was known for applying experimental psychology to the topics of mental control (for example ironic process theory) and conscious will, and for originating the study of transactive memory and action identification. In The Illusion of Conscious Will and other works, he argued that the human sense of free will is an illusion.",
       "url": "https://en.wikipedia.org/wiki/Daniel_Wegner",
+      "fetched": "2026-12-16"
+    },
+    "Data assimilation": {
+      "status": "ok",
+      "title": "Data assimilation",
+      "pageId": 2458875,
+      "revisionId": 1390643439,
+      "description": "Method in computer modeling",
+      "extract": "Data assimilation refers to a large group of methods that update information from numerical computer models with information from observations. Data assimilation is used to update model states, model trajectories over time, model parameters, and combinations thereof. What distinguishes data assimilation from other estimation methods is that the computer model is a dynamical model, i.e. the model describes how model variables change over time, and its firm mathematical foundation in Bayesian Inference. As such, it generalizes inverse methods and has close connections with machine learning.\nData assimilation initially developed in the field of numerical weather prediction. Numerical weather prediction models are equations describing the evolution of the atmosphere, typically coded into a computer program. When these models are used for forecasting the model output quickly deviates from the real atmosphere. Hence, we use observations of the atmosphere to keep the model on track. Data assimilation provides a very large number of practical ways to bring these observations into the models.\nSimply inserting point-wise measurements into the numerical models did not provide a satisfactory solution. Real world measurements contain errors both due to the quality of the instrument and how accurately the position of the measurement is known. These errors can cause instabilities in the models that eliminate any level of skill in a forecast. Thus, more sophisticated methods were needed in order to initialize a model using all available data while making sure to maintain stability in the numerical model. Such data typically includes the measurements as well as a previous forecast valid at the same time the measurements are made. If applied iteratively, this process begins to accumulate information from past observations into all subsequent forecasts.\nBecause data assimilation developed out of the field of numerical weather prediction, it initially gained popularity amongst the geosciences. In fact, one of the most cited publication in all of the geosciences is an application of data assimilation to reconstruct the observed history of the atmosphere.",
+      "url": "https://en.wikipedia.org/wiki/Data_assimilation",
       "fetched": "2026-12-16"
     },
     "Data compression": {
@@ -3052,6 +3168,10 @@
       "url": "https://en.wikipedia.org/wiki/Degree_distribution",
       "fetched": "2026-12-16"
     },
+    "Delay Embedding": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Delphi method": {
       "status": "ok",
       "title": "Delphi method",
@@ -3104,6 +3224,16 @@
       "description": "Field of mathematics and science based on non-linear systems and initial conditions",
       "extract": "Chaos theory is a branch of mathematics and an interdisciplinary area of scientific study. It focuses on underlying patterns and deterministic laws of dynamical systems that are highly sensitive to initial conditions. These were once thought to have completely random states of disorder and irregularities. The theory states that within the apparent randomness of chaotic complex systems, there are underlying patterns, interconnection, constant feedback loops, repetition, self-similarity, fractals and self-organization. The butterfly effect, an underlying principle of chaos, describes how a small change in one state of a deterministic nonlinear system can result in large differences in a later state (meaning there is sensitive dependence on initial conditions). A metaphor for this behavior is that a butterfly flapping its wings in Brazil can cause or prevent a tornado in Texas.\nSmall differences in initial conditions, such as those due to errors in measurements or due to rounding errors in numerical computation, can yield widely diverging outcomes for such dynamic systems, rendering long-term prediction of their behavior impossible in general. This can happen even though these systems are deterministic, meaning that their future behavior follows a unique evolution and is fully determined by their initial conditions, with no random elements involved. In other words, despite the deterministic nature of these systems, this does not make them predictable. This behavior is known as deterministic chaos, or simply chaos. The theory was summarized by Edward Lorenz as:\nChaotic behavior exists in many natural systems, including fluid flow, heartbeat irregularities, weather and climate. It also occurs spontaneously in some systems with artificial components, such as road traffic. This behavior can be studied through the analysis of a chaotic mathematical model or through analytical techniques such as recurrence plots and Poincaré maps. Chaos theory has applications in a variety of disciplines, including meteorology, anthropology, sociology, environmental science, computer science, engineering, economics, ecology, and pandemic crisis management. The theory formed the basis for such fields of study as complex dynamical systems, edge of chaos theory and self-assembly processes.",
       "url": "https://en.wikipedia.org/wiki/Chaos_theory",
+      "fetched": "2026-12-16"
+    },
+    "Detrended fluctuation analysis": {
+      "status": "ok",
+      "title": "Detrended fluctuation analysis",
+      "pageId": 10516723,
+      "revisionId": 1383357872,
+      "description": "Method to detect power-law scaling in time series",
+      "extract": "In stochastic processes, chaos theory and time series analysis, detrended fluctuation analysis (DFA) is a method for determining the statistical self-affinity of a signal. It is useful for analysing time series that appear to be long-memory processes (diverging correlation time, e.g. power-law decaying autocorrelation function) or 1/f noise.\nThe obtained exponent is similar to the Hurst exponent, except that DFA may also be applied to signals whose underlying statistics (such as mean and variance) or dynamics are non-stationary (changing with time). It is related to measures based upon spectral techniques such as autocorrelation and Fourier transform.\nPeng et al. introduced DFA in 1994 in a paper that has been cited over 3,000 times as of 2022 and represents an extension of the (ordinary) fluctuation analysis (FA), which is affected by non-stationarities.\nSystematic studies of the advantages and limitations of the DFA method were performed by PCh Ivanov et al. in a series of papers focusing on the effects of different types of nonstationarities in real-world signals: (1) types of trends; (2) random outliers/spikes, noisy segments, signals composed of parts with different correlation; (3) nonlinear filters; (4) missing data; (5) signal coarse-graining procedures and comparing DFA performance with moving average techniques (cumulative citations > 4,000). Datasets generated to test DFA are available on PhysioNet.",
+      "url": "https://en.wikipedia.org/wiki/Detrended_fluctuation_analysis",
       "fetched": "2026-12-16"
     },
     "Developmental Dynamics": {
@@ -3538,6 +3668,16 @@
       "url": "https://en.wikipedia.org/wiki/Duncan_J._Watts",
       "fetched": "2026-12-16"
     },
+    "Dynamic mode decomposition": {
+      "status": "ok",
+      "title": "Dynamic mode decomposition",
+      "pageId": 19858814,
+      "revisionId": 1386018347,
+      "description": "Dimensionality reduction algorithm",
+      "extract": "In data science, dynamic mode decomposition (DMD) is a dimensionality reduction algorithm developed by Peter J. Schmid and Joern Sesterhenn in 2008. Given a time series of data, DMD computes a set of modes, each of which is associated with a fixed oscillation frequency and decay/growth rate. For linear systems in particular, these modes and frequencies are analogous to the normal modes of the system, but more generally, they are approximations of the modes and eigenvalues of the composition operator (also called the Koopman operator). Due to the intrinsic temporal behaviors associated with each mode, DMD differs from dimensionality reduction methods such as principal component analysis (PCA), which computes orthogonal modes that lack predetermined temporal behaviors. Because its modes are not orthogonal, DMD-based representations can be less parsimonious than those generated by PCA. However, they can also be more physically meaningful because each mode is associated with a damped (or driven) sinusoidal behavior in time.",
+      "url": "https://en.wikipedia.org/wiki/Dynamic_mode_decomposition",
+      "fetched": "2026-12-16"
+    },
     "Dynamic network analysis": {
       "status": "ok",
       "title": "Dynamic network analysis",
@@ -3798,6 +3938,26 @@
       "url": "https://en.wikipedia.org/wiki/Edgar_Morin",
       "fetched": "2026-12-16"
     },
+    "Edge of Chaos": {
+      "status": "redirect",
+      "title": "Edge of chaos",
+      "pageId": 428932,
+      "revisionId": 1352044136,
+      "description": "Transition space between order and disorder",
+      "extract": "The edge of chaos is a transition space between order and disorder that is hypothesized to exist within a wide variety of systems. This transition zone is a region of bounded instability that engenders a constant dynamic interplay between order and disorder.\nEven though the idea of the edge of chaos is an abstract one, it has many applications in such fields as ecology, business management, psychology, political science, and other domains of the social sciences. Physicists have shown that adaptation to the edge of chaos occurs in almost all systems with feedback.",
+      "url": "https://en.wikipedia.org/wiki/Edge_of_chaos",
+      "fetched": "2026-12-16"
+    },
+    "Edge of chaos": {
+      "status": "ok",
+      "title": "Edge of chaos",
+      "pageId": 428932,
+      "revisionId": 1352044136,
+      "description": "Transition space between order and disorder",
+      "extract": "The edge of chaos is a transition space between order and disorder that is hypothesized to exist within a wide variety of systems. This transition zone is a region of bounded instability that engenders a constant dynamic interplay between order and disorder.\nEven though the idea of the edge of chaos is an abstract one, it has many applications in such fields as ecology, business management, psychology, political science, and other domains of the social sciences. Physicists have shown that adaptation to the edge of chaos occurs in almost all systems with feedback.",
+      "url": "https://en.wikipedia.org/wiki/Edge_of_chaos",
+      "fetched": "2026-12-16"
+    },
     "Eduard Suess": {
       "status": "ok",
       "title": "Eduard Suess",
@@ -3836,6 +3996,16 @@
       "description": "American mathematician (1917–2008)",
       "extract": "Edward Norton Lorenz (May 23, 1917 – April 16, 2008) was an American mathematician and meteorologist who established the theoretical basis of weather and climate predictability, as well as the basis for computer-aided atmospheric physics and meteorology. He founded modern chaos theory, a branch of mathematics focusing on the behavior of dynamical systems that are highly sensitive to initial conditions.\nHis discovery of deterministic chaos \"profoundly influenced a wide range of basic sciences and brought about one of the most dramatic changes in mankind's view of nature since Sir Isaac Newton\", according to the committee that awarded him the 1991 Kyoto Prize for basic sciences in the field of earth and planetary sciences.",
       "url": "https://en.wikipedia.org/wiki/Edward_Norton_Lorenz",
+      "fetched": "2026-12-16"
+    },
+    "Edward Ott": {
+      "status": "ok",
+      "title": "Edward Ott",
+      "pageId": 41963132,
+      "revisionId": 1372549581,
+      "description": "American physicist",
+      "extract": "Edward Ott (born 22 December 1941) is an American physicist and electrical engineer, who is a professor at University of Maryland, College Park. He is best known for his contributions to the development of chaos theory.\nOtt was born and grew up in New York City. He attended Stuyvesant High School, received his bachelor's degree in electrical engineering from The Cooper Union, and his Ph.D. in electrophysics from The Polytechnic Institute of Brooklyn in 1967. Following receipt of his Ph.D., he was an NSF postdoctoral fellow in the Department of Applied Mathematics and Theoretical Physics of Cambridge University. He then joined the faculty of the department of electrical engineering at Cornell University. Since 1979 he has been a faculty member jointly in the department of physics and the department of electrical engineering at The University of Maryland, with the current titles of distinguished university professor, and Yuen Sang and Yuen Kit So Professor. He was elected to the National Academy of Sciences in 2022.",
+      "url": "https://en.wikipedia.org/wiki/Edward_Ott",
       "fetched": "2026-12-16"
     },
     "Edward Teller": {
@@ -4018,6 +4188,16 @@
       "url": "https://en.wikipedia.org/wiki/Emil_Julius_Gumbel",
       "fetched": "2026-12-16"
     },
+    "Empirical dynamic modeling": {
+      "status": "ok",
+      "title": "Empirical dynamic modeling",
+      "pageId": 69664162,
+      "revisionId": 1384688815,
+      "description": null,
+      "extract": "Empirical dynamic modeling (EDM) is a framework for analysis and prediction of nonlinear dynamical systems. Applications include population dynamics, ecosystem service, medicine, neuroscience, dynamical systems, geophysics, and human-computer interaction. EDM was originally developed by Robert May and George Sugihara. It can be considered a methodology for data modeling, predictive analytics, dynamical system analysis, machine learning and time series analysis.",
+      "url": "https://en.wikipedia.org/wiki/Empirical_dynamic_modeling",
+      "fetched": "2026-12-16"
+    },
     "Enactivism": {
       "status": "ok",
       "title": "Enactivism",
@@ -4084,6 +4264,16 @@
       "description": "Topics referred to by the same term",
       "extract": "Energy system may refer to:",
       "url": "https://en.wikipedia.org/wiki/Energy_system_(disambiguation)",
+      "fetched": "2026-12-16"
+    },
+    "Ensemble forecasting": {
+      "status": "ok",
+      "title": "Ensemble forecasting",
+      "pageId": 2451045,
+      "revisionId": 1390644673,
+      "description": "Multiple simulation method for weather forecasting",
+      "extract": "Ensemble forecasting is a method used in or within numerical weather prediction. Instead of making a single forecast of the most likely weather, a set (or ensemble) of forecasts is produced. This set of forecasts aims to give an indication of the range of possible future states of the atmosphere.\nEnsemble forecasting is a form of Monte Carlo analysis. The multiple simulations are conducted to account for the two usual sources of uncertainty in forecast models: (1) the errors introduced by the use of imperfect initial conditions, amplified by the chaotic nature of the equations of the atmosphere, which is often referred to as sensitive dependence on initial conditions; and (2) errors introduced because of imperfections in the model formulation, such as the approximate mathematical methods to solve the equations. Ideally, the verified future atmospheric state should fall within the predicted ensemble spread, and the amount of spread should be related to the uncertainty (error) of the forecast.\nIn general, this approach can be used to make probabilistic forecasts of any dynamical system, and not just for weather prediction.",
+      "url": "https://en.wikipedia.org/wiki/Ensemble_forecasting",
       "fetched": "2026-12-16"
     },
     "Entropy": {
@@ -5148,6 +5338,16 @@
       "url": "https://en.wikipedia.org/wiki/George_Soros",
       "fetched": "2026-12-16"
     },
+    "George Sugihara": {
+      "status": "ok",
+      "title": "George Sugihara",
+      "pageId": 20338299,
+      "revisionId": 1372638487,
+      "description": "American mathematical biologist",
+      "extract": "George Sugihara is a professor of biological oceanography and complex systems at the Scripps Institution of Oceanography where he is the inaugural holder of the McQuown Chair in Natural Science.\nHis work involves inductive theoretical approaches to understanding nature from observational data. The general approach is different from most theory and involves minimalist inductive theory – Inductive data-driven explorations of nature using minimal assumptions. The aim is to avoid inevitable assumptions of deductive first-principle models and produce an understanding that passes the validation test of out-of-sample prediction. His initial work on fisheries as complex, chaotic systems led to work on financial networks and prediction of chaotic systems.",
+      "url": "https://en.wikipedia.org/wiki/George_Sugihara",
+      "fetched": "2026-12-16"
+    },
     "Georges Teissier": {
       "status": "ok",
       "title": "Georges Teissier",
@@ -5612,6 +5812,16 @@
       "url": "https://en.wikipedia.org/wiki/Hans_Driesch",
       "fetched": "2026-12-16"
     },
+    "Hans Joachim Schellnhuber": {
+      "status": "ok",
+      "title": "Hans Joachim Schellnhuber",
+      "pageId": 21445738,
+      "revisionId": 1388601920,
+      "description": "German atmospheric physicist and climatologist",
+      "extract": "Hans Joachim \"John\" Schellnhuber (born 7 June 1950) is a German atmospheric physicist, climatologist and founding director of the Potsdam Institute for Climate Impact Research (PIK) and former chair of the German Advisory Council on Global Change (WBGU). Since 1 December 2023, Schellnhuber is the Director General of IIASA.",
+      "url": "https://en.wikipedia.org/wiki/Hans_Joachim_Schellnhuber",
+      "fetched": "2026-12-16"
+    },
     "Hans-Paul Schwefel": {
       "status": "ok",
       "title": "Hans-Paul Schwefel",
@@ -5630,6 +5840,16 @@
       "description": "Swedish mathematician (1893–1985)",
       "extract": "Harald Cramér (/krəˈmɪər/; Swedish: [kraˈmeːr]; 25 September 1893 – 5 October 1985) was a Swedish mathematician, actuary, and statistician, specializing in mathematical statistics and probabilistic number theory. John Kingman described him as \"one of the giants of statistical theory\".",
       "url": "https://en.wikipedia.org/wiki/Harald_Cram%C3%A9r",
+      "fetched": "2026-12-16"
+    },
+    "Harold Edwin Hurst": {
+      "status": "ok",
+      "title": "Harold Edwin Hurst",
+      "pageId": 11080585,
+      "revisionId": 1332075924,
+      "description": "British hydrologist (1880–1978)",
+      "extract": "Harold Edwin Hurst (1 January 1880 – 7 December 1978) was a British hydrologist from Leicester. Hurst's (1951) study on measuring the long-term storage capacity of reservoirs documented the presence of long-range dependence in hydrology, especially concerning the fluctuations of the water level in the Nile River. In doing so, he developed the empirical rescaled range methodology for measuring long-range dependence. Much of Hurst's research was motivated by his empirical observations of the Nile. The Hurst exponent, which has been used in other fields, such as finance and cardiology, was named after him.\nHis work in Egypt started in 1906 and lasted 62 years doing his best work after he reached 65. He championed the prelude to the new Aswan High Dam project which was built using his plan.",
+      "url": "https://en.wikipedia.org/wiki/Harold_Edwin_Hurst",
       "fetched": "2026-12-16"
     },
     "Harold Stephen Black": {
@@ -5900,6 +6120,16 @@
       "url": "https://en.wikipedia.org/wiki/Hiroaki_Kitano",
       "fetched": "2026-12-16"
     },
+    "Hod Lipson": {
+      "status": "ok",
+      "title": "Hod Lipson",
+      "pageId": 20836550,
+      "revisionId": 1383308593,
+      "description": "American robotics engineer (born 1967)",
+      "extract": "Hod Lipson (born 1967) is an American Professor and robotics engineer. He is the director of Columbia University's Creative Machines Lab. Lipson's work focuses on evolutionary robotics, digital manufacturing, artificial life, and creating machines that can demonstrate some aspects of human creativity and Self Awareness. His publications have been cited more than 60,000 times, and he has an h-index of 95, as of 1 July 2026. Lipson is interviewed in the 2018 documentary on artificial intelligence Do You Trust This Computer?",
+      "url": "https://en.wikipedia.org/wiki/Hod_Lipson",
+      "fetched": "2026-12-16"
+    },
     "Hodgkin–Huxley model": {
       "status": "ok",
       "title": "Hodgkin–Huxley model",
@@ -6058,6 +6288,16 @@
       "description": "Chilean biologist and philosopher (1928–2021)",
       "extract": "Humberto Maturana Romesín (September 14, 1928 – May 6, 2021) was a Chilean biologist and philosopher. Some name him a second-order cybernetics theoretician alongside the likes of Heinz von Foerster, Gordon Pask, Herbert Brün and Ernst von Glasersfeld.\nMaturana, along with Francisco Varela and Ricardo B. Uribe, was known for creating the term \"autopoiesis\" about the self-generating, self-maintaining structure in living systems, and concepts such as structural determinism and structural coupling. His work was influential in many fields, mainly the field of systems thinking and cybernetics. Overall, his work is concerned with the biology of cognition. Maturana (2002) insisted that autopoiesis exists only in the molecular domain, and he did not agree with the extension into sociology and other fields:",
       "url": "https://en.wikipedia.org/wiki/Humberto_Maturana",
+      "fetched": "2026-12-16"
+    },
+    "Hurst exponent": {
+      "status": "ok",
+      "title": "Hurst exponent",
+      "pageId": 7847320,
+      "revisionId": 1388387141,
+      "description": "Measure of the long-range dependence of a time series",
+      "extract": "The Hurst exponent is used as a measure of long-term memory of time series. It relates to the autocorrelations of the time series, and the rate at which these decrease as the lag between pairs of values increases. Studies involving the Hurst exponent were originally developed in hydrology for the practical matter of determining optimum dam sizing for the Nile river's volatile rain and drought conditions that had been observed over a long period of time. The name \"Hurst exponent\", or \"Hurst coefficient\", derives from Harold Edwin Hurst (1880–1978), who was the lead researcher in these studies; the use of the standard notation H for the coefficient also relates to his name.\nIn fractal geometry, the generalized Hurst exponent has been denoted by H or Hq in honor of both Harold Edwin Hurst and Ludwig Otto Hölder (1859–1937) by Benoît Mandelbrot (1924–2010). H is directly related to fractal dimension, D, and is a measure of a data series' \"mild\" or \"wild\" randomness.\nThe Hurst exponent is referred to as the \"index of dependence\" or \"index of long-range dependence\". It quantifies the relative tendency of a time series either to regress strongly to the mean or to cluster in a direction. A value H in the range 0.5–1 indicates a time series with long-term positive autocorrelation, meaning that the decay in autocorrelation is slower than exponential, following a power law; for the series it means that a high value tends to be followed by another high value and that future excursions to more high values do occur. A value in the range 0 – 0.5 indicates a time series with long-term switching between high and low values in adjacent pairs, meaning that a single high value will probably be followed by a low value and that the value after that will tend to be high, with this tendency to switch between high and low values lasting a long time into the future, also following a power law. A value of H=0.5 indicates short-memory, with (absolute) autocorrelations decaying exponentially quickly to zero.",
+      "url": "https://en.wikipedia.org/wiki/Hurst_exponent",
       "fetched": "2026-12-16"
     },
     "Hybrid Models": {
@@ -6634,6 +6874,16 @@
       "url": "https://en.wikipedia.org/wiki/J._C._R._Licklider",
       "fetched": "2026-12-16"
     },
+    "J. Nathan Kutz": {
+      "status": "ok",
+      "title": "J. Nathan Kutz",
+      "pageId": 46468863,
+      "revisionId": 1246964865,
+      "description": "American mathematician",
+      "extract": "José Nathan Kutz is the Robert Bolles and Yasuko Endo Professor within the Department of Applied Mathematics at the University of Washington in Seattle. His main research interests involve non-linear waves and coherent structures (especially in fiber lasers), as well as dimensionality reduction and data-analysis techniques for complex systems.\nHe graduated from the University of Washington with a B.S. in 1990, and obtained his PhD in 1994 at Northwestern University, supervised by William L. Kath.\nHe is the author of the book Data-Driven Modeling & Scientific Computation: Methods for Complex Systems & Big Data (Oxford Univ. Press, 2013). He also delivers on a regular basis Scientific Computing and Computational Methods for Data Analysis as Massive Open Online Courses (MOOCs) in the Coursera platform.\nHe was elected as a Fellow of the Society for Industrial and Applied Mathematics, in the 2022 Class of SIAM Fellows, \"for contributions to applied dynamical systems, machine learning, and nonlinear optics\".",
+      "url": "https://en.wikipedia.org/wiki/J._Nathan_Kutz",
+      "fetched": "2026-12-16"
+    },
     "J. William Costerton": {
       "status": "ok",
       "title": "J. William Costerton",
@@ -6964,6 +7214,16 @@
       "url": "https://en.wikipedia.org/wiki/Jean-Philippe_Bouchaud",
       "fetched": "2026-12-16"
     },
+    "Jean-Pierre Eckmann": {
+      "status": "ok",
+      "title": "Jean-Pierre Eckmann",
+      "pageId": 31446069,
+      "revisionId": 1372019127,
+      "description": "Swiss mathematical physicist (born 1944)",
+      "extract": "Jean-Pierre Eckmann (born 27 January 1944) is a Swiss mathematical physicist in the department of theoretical physics at the University of Geneva and a pioneer of chaos theory and social network analysis.\nEckmann is the son of mathematician Beno Eckmann. He completed his PhD in 1970 under the supervision of Marcel Guenin at the University of Geneva. He has been a member of the Academia Europaea since 2001. In 2012, he became a fellow of the American Mathematical Society. He is also a member of the Göttingen Academy of Sciences and Humanities.\nWith Pierre Collet and Oscar Lanford, Eckmann was the first to find a rigorous mathematical argument for the universality of period-doubling bifurcations in dynamical systems, with scaling ratio given by the Feigenbaum constants. In a highly cited 1985 review paper with David Ruelle, he bridged the contributions of mathematicians and physicists to dynamical systems theory and ergodic theory, put the varied work on dimension-like notions in these fields on a firm mathematical footing, and formulated the Eckmann–Ruelle conjecture on the dimension of hyperbolic ergodic measures, \"one of the main problems in the interface of dimension theory and dynamical systems\". A proof of the conjecture was finally published 14 years later, in 1999. Eckmann has done additional mathematical work in very diverse fields such as statistical mechanics, partial differential equations, and graph theory.\nHis PhD students have included Viviane Baladi, Pierre Collet, and Martin Hairer.",
+      "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Eckmann",
+      "fetched": "2026-12-16"
+    },
     "Jeff Howe": {
       "status": "ok",
       "title": "Jeff Howe",
@@ -6992,6 +7252,16 @@
       "description": "Sustainability scientist",
       "extract": "Jianguo Liu (Chinese: 刘建国; born 1963) is a Chinese American ecologist and sustainability scientist specializing in the human-environment and sustainability studies. He is University Distinguished Professor at Michigan State University.",
       "url": "https://en.wikipedia.org/wiki/Jianguo_Liu",
+      "fetched": "2026-12-16"
+    },
+    "Johan Rockström": {
+      "status": "ok",
+      "title": "Johan Rockström",
+      "pageId": 32398391,
+      "revisionId": 1387602750,
+      "description": "Swedish professor (born 1965)",
+      "extract": "Johan Rockström (born 31 December 1965) is a Swedish scientist, internationally recognized for his work on global sustainability issues. He is joint director of the Potsdam Institute for Climate Impact Research (PIK) in Germany, together with economist Ottmar Edenhofer. Rockström is also chief scientist at Conservation International. He is Professor in Earth System Science at the University of Potsdam and Professor in Water Systems and Global Sustainability, Stockholm University.\nRockström has pioneered work on the planetary boundaries framework, first published in 2009. The nine planetary boundaries presented in the framework, from climate to biodiversity, are argued to be fundamental in maintaining a \"safe operating space for humanity.\"\nRockström was executive director of the Stockholm Environment Institute from 2004–2012, and director of the Stockholm Resilience Centre from 2007–2018.",
+      "url": "https://en.wikipedia.org/wiki/Johan_Rockstr%C3%B6m",
       "fetched": "2026-12-16"
     },
     "John Arundel Barnes": {
@@ -7522,6 +7792,16 @@
       "description": "Exactly solvable model of coupled oscillators",
       "extract": "The Kuramoto model (or Kuramoto–Daido model), first proposed by Yoshiki Kuramoto (蔵本 由紀, Kuramoto Yoshiki), is a mathematical model used in describing synchronization. More specifically, it is a model for the behavior of a large set of coupled oscillators. Its formulation was motivated by the behavior of systems of chemical and biological oscillators, and it has found widespread applications in areas such as neuroscience and oscillating flame dynamics. Kuramoto was quite surprised when the behavior of some physical systems, namely coupled arrays of Josephson junctions, followed his model.\nThe model makes several assumptions, including that there is weak coupling, that the oscillators are identical or nearly identical, and that interactions depend sinusoidally on the phase difference between each pair of objects.",
       "url": "https://en.wikipedia.org/wiki/Kuramoto_model",
+      "fetched": "2026-12-16"
+    },
+    "Kurt Gödel": {
+      "status": "ok",
+      "title": "Kurt Gödel",
+      "pageId": 16736,
+      "revisionId": 1391885004,
+      "description": "Mathematician and philosopher (1906–1978)",
+      "extract": "Kurt Friedrich Gödel (/ˈɡɜːrdəl, ˈɡʌdəl/ GUR-dəl, GUH-dəl; German: [ˈkʊʁt ˈɡøːdl̩] ⓘ; April 28, 1906 – January 14, 1978) was a logician, mathematician, cosmologist, and philosopher. Considered along with Aristotle and Gottlob Frege to be one of the most significant logicians in history, Gödel profoundly influenced scientific and philosophical thinking in the 20th century (at a time when Bertrand Russell, Alfred North Whitehead, and David Hilbert were using logic and set theory to investigate the foundations of mathematics), building on earlier work by Frege, Richard Dedekind, and Georg Cantor.\nGödel's discoveries in the foundations of mathematics led to the proof of his completeness theorem in 1929 as part of his dissertation to earn a doctorate at the University of Vienna, and the publication of Gödel's incompleteness theorems two years later, in 1931. The incompleteness theorems address limitations of formal axiomatic systems. In particular, they imply that a formal axiomatic system satisfying certain technical conditions cannot decide the truth value of all statements about the natural numbers, and cannot prove that it is itself consistent. To prove this, Gödel developed a technique now known as Gödel numbering, which codes formal expressions as natural numbers.\nGödel also showed that neither the axiom of choice nor the continuum hypothesis can be disproved from the accepted Zermelo–Fraenkel set theory, assuming that its axioms are consistent. The former result opened the door for mathematicians to assume the axiom of choice in their proofs. He also made important contributions to proof theory by clarifying the connections between classical logic, intuitionistic logic, and modal logic.\nBorn into a wealthy German-speaking family in Brno, Gödel emigrated to the United States in 1939 to escape the rise of Nazi Germany. Later in life, he suffered from mental illness; believing that his food was being poisoned, he refused to eat and starved to death.",
+      "url": "https://en.wikipedia.org/wiki/Kurt_G%C3%B6del",
       "fetched": "2026-12-16"
     },
     "Kurt Lewin": {
@@ -8128,6 +8408,16 @@
       "description": "Rate of separation of infinitesimally close trajectories",
       "extract": "In mathematics, the Lyapunov exponent or Lyapunov characteristic exponent of a dynamical system is a quantity that characterizes the exponential rate of separation of infinitesimally close trajectories. Quantitatively, two trajectories in phase space with initial separation vector 𝜹0 diverge (provided that the divergence can be treated within the linearized approximation) at a rate given by\n|𝜹(t)|≈eλt|𝜹0|\nwhere λ is the Lyapunov exponent.\nThe rate of separation can be different for different orientations of initial separation vector. Thus, there is a spectrum of Lyapunov exponents—equal in number to the dimensionality of the phase space. It is common to refer to the largest one as the maximal Lyapunov exponent (MLE), because it determines a notion of predictability for a dynamical system. A positive MLE is usually taken as an indication that the system is chaotic (provided some other conditions are met, e.g., phase space compactness). This is because for the MLE to be more than 0, the average derivative needs to be more than 1, since we find its logarithms. If the average derivatives are above 1, it means that the function grows exponentially, which makes it so that any small change between initial values increase from their original value, so the function is divergent. If it is less than 0, it means that the average derivative is less than 1, which means that the function is decreasing, which would make any changes in the initial values decrease over time, making the function convergent. Note that an arbitrary initial separation vector will typically contain some component in the direction associated with the MLE, and because of the exponential growth rate, the effect of the other exponents will diminish over time.\nThe exponent is named after Aleksandr Lyapunov.",
       "url": "https://en.wikipedia.org/wiki/Lyapunov_exponent",
+      "fetched": "2026-12-16"
+    },
+    "Lyapunov time": {
+      "status": "ok",
+      "title": "Lyapunov time",
+      "pageId": 1117315,
+      "revisionId": 1313742988,
+      "description": "Timescale of dynamical systems",
+      "extract": "In mathematics, the Lyapunov time is the characteristic timescale on which a dynamical system is chaotic. It is named after the Russian mathematician Aleksandr Lyapunov. It is defined as the inverse of a system's largest Lyapunov exponent.",
+      "url": "https://en.wikipedia.org/wiki/Lyapunov_time",
       "fetched": "2026-12-16"
     },
     "Lynn Margulis": {
@@ -9454,6 +9744,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Norman Packard": {
+      "status": "ok",
+      "title": "Norman Packard",
+      "pageId": 2857411,
+      "revisionId": 1340388163,
+      "description": "American chaos theory physicist",
+      "extract": "Norman Harry Packard (born 1954 in Billings, Montana) is a chaos theory physicist and one of the founders of the Prediction Company and ProtoLife. He is an alumnus of Reed College, with a PhD from the University of California, Santa Cruz. Packard is known for his contributions to chaos theory, complex systems, and artificial life. He coined the phrase \"the edge of chaos\".",
+      "url": "https://en.wikipedia.org/wiki/Norman_Packard",
+      "fetched": "2026-12-16"
+    },
     "Observability": {
       "status": "ok",
       "title": "Observability",
@@ -10044,6 +10344,26 @@
       "url": "https://en.wikipedia.org/wiki/Pink_noise",
       "fetched": "2026-12-16"
     },
+    "Planetary Boundaries": {
+      "status": "redirect",
+      "title": "Planetary boundaries",
+      "pageId": 24458151,
+      "revisionId": 1391198738,
+      "description": "Limits to safe impact on the Earth ecology",
+      "extract": "Planetary boundaries are a framework to describe limits to the impacts of human activities on the Earth system. Beyond these limits, the environment may not be able to continue to self-regulate. This would mean the Earth system would leave the period of stability of the Holocene, in which human society developed.\nThese nine boundaries are climate change, ocean acidification, stratospheric ozone depletion, biogeochemical flows in the nitrogen cycle, excess global freshwater use, land system change, the erosion of biosphere integrity, chemical pollution and atmospheric aerosol loading.\nThe framework is based on scientific evidence that human actions, especially those of industrialized societies since the Industrial Revolution, have become the main driver of global environmental change. According to the framework, \"transgressing one or more planetary boundaries may be deleterious or even catastrophic due to the risk of crossing thresholds that will trigger non-linear, abrupt environmental change within continental-scale to planetary-scale systems.\"\nThe normative component of the framework is that human societies have been able to thrive under the comparatively stable climatic and ecological conditions of the Holocene. To the extent that these Earth system process boundaries have not been crossed, they mark the \"safe zone\" for human societies on the planet. Proponents of the planetary boundary framework propose returning to this environmental and climatic system; as opposed to human science and technology deliberately creating a more beneficial climate. The concept doesn't address how humans have massively altered ecological conditions to better suit themselves. The climatic and ecological Holocene this framework considers as a \"safe zone\" doesn't involve massive industrial farming. So this framework begs a reassessment of how to feed modern populations.\nThe concept has since become influential in the international community (e.g. United Nations Conference on Sustainable Development), including governments at all levels, international organizations, civil society and the scientific community. The framework consists of nine global change processes. In 2009, according to Rockström and others, three boundaries were already crossed (biodiversity loss, climate change and nitrogen cycle), while others were in imminent danger of being crossed.\nIn 2015, several of the scientists in the original group published an update, bringing in new co-authors and new model-based analysis. According to this update, four of the boundaries were crossed: climate change, loss of biosphere integrity, land-system change, altered biogeochemical cycles (phosphorus and nitrogen). The scientists also changed the name of the boundary \"Loss of biodiversity\" to \"Change in biosphere integrity\" to emphasize that not only the number of species but also the functioning of the biosphere as a whole is important for Earth system stability. Similarly, the \"Chemical pollution\" boundary was renamed to \"Introduction of novel entities\", widening the scope to consider different kinds of human-generated materials that disrupt Earth system processes.\nIn 2022, based on the available literature, the introduction of novel entities was concluded to be the 5th transgressed planetary boundary. Freshwater change was concluded to be the 6th transgressed planetary boundary in 2023 before ocean acidification was documented to be the 7th crossed limit in 2025.",
+      "url": "https://en.wikipedia.org/wiki/Planetary_boundaries",
+      "fetched": "2026-12-16"
+    },
+    "Planetary boundaries": {
+      "status": "ok",
+      "title": "Planetary boundaries",
+      "pageId": 24458151,
+      "revisionId": 1391198738,
+      "description": "Limits to safe impact on the Earth ecology",
+      "extract": "Planetary boundaries are a framework to describe limits to the impacts of human activities on the Earth system. Beyond these limits, the environment may not be able to continue to self-regulate. This would mean the Earth system would leave the period of stability of the Holocene, in which human society developed.\nThese nine boundaries are climate change, ocean acidification, stratospheric ozone depletion, biogeochemical flows in the nitrogen cycle, excess global freshwater use, land system change, the erosion of biosphere integrity, chemical pollution and atmospheric aerosol loading.\nThe framework is based on scientific evidence that human actions, especially those of industrialized societies since the Industrial Revolution, have become the main driver of global environmental change. According to the framework, \"transgressing one or more planetary boundaries may be deleterious or even catastrophic due to the risk of crossing thresholds that will trigger non-linear, abrupt environmental change within continental-scale to planetary-scale systems.\"\nThe normative component of the framework is that human societies have been able to thrive under the comparatively stable climatic and ecological conditions of the Holocene. To the extent that these Earth system process boundaries have not been crossed, they mark the \"safe zone\" for human societies on the planet. Proponents of the planetary boundary framework propose returning to this environmental and climatic system; as opposed to human science and technology deliberately creating a more beneficial climate. The concept doesn't address how humans have massively altered ecological conditions to better suit themselves. The climatic and ecological Holocene this framework considers as a \"safe zone\" doesn't involve massive industrial farming. So this framework begs a reassessment of how to feed modern populations.\nThe concept has since become influential in the international community (e.g. United Nations Conference on Sustainable Development), including governments at all levels, international organizations, civil society and the scientific community. The framework consists of nine global change processes. In 2009, according to Rockström and others, three boundaries were already crossed (biodiversity loss, climate change and nitrogen cycle), while others were in imminent danger of being crossed.\nIn 2015, several of the scientists in the original group published an update, bringing in new co-authors and new model-based analysis. According to this update, four of the boundaries were crossed: climate change, loss of biosphere integrity, land-system change, altered biogeochemical cycles (phosphorus and nitrogen). The scientists also changed the name of the boundary \"Loss of biodiversity\" to \"Change in biosphere integrity\" to emphasize that not only the number of species but also the functioning of the biosphere as a whole is important for Earth system stability. Similarly, the \"Chemical pollution\" boundary was renamed to \"Introduction of novel entities\", widening the scope to consider different kinds of human-generated materials that disrupt Earth system processes.\nIn 2022, based on the available literature, the introduction of novel entities was concluded to be the 5th transgressed planetary boundary. Freshwater change was concluded to be the 6th transgressed planetary boundary in 2023 before ocean acidification was documented to be the 7th crossed limit in 2025.",
+      "url": "https://en.wikipedia.org/wiki/Planetary_boundaries",
+      "fetched": "2026-12-16"
+    },
     "Poincaré map": {
       "status": "ok",
       "title": "Poincaré map",
@@ -10538,6 +10858,16 @@
       "url": "https://en.wikipedia.org/wiki/Reaction%E2%80%93diffusion_system",
       "fetched": "2026-12-16"
     },
+    "Recurrence plot": {
+      "status": "ok",
+      "title": "Recurrence plot",
+      "pageId": 546120,
+      "revisionId": 1306121899,
+      "description": "Type of plot in descriptive statistics and chaos theory",
+      "extract": "In descriptive statistics and chaos theory, a recurrence plot (RP) is a plot showing, for each moment j in time, the times at which the state of a dynamical system returns to the previous state at i, i.e., when the phase space trajectory visits roughly the same area in the phase space as at time j. In other words, it is a plot of [equation omitted — see the article]\nshowing i on a horizontal axis and j on a vertical axis, where x→ is the state of the system (or its phase space trajectory).",
+      "url": "https://en.wikipedia.org/wiki/Recurrence_plot",
+      "fetched": "2026-12-16"
+    },
     "Recursive self-improvement": {
       "status": "ok",
       "title": "Recursive self-improvement",
@@ -10636,6 +10966,16 @@
       "url": "https://en.wikipedia.org/wiki/Renormalization_group",
       "fetched": "2026-12-16"
     },
+    "René Thom": {
+      "status": "ok",
+      "title": "René Thom",
+      "pageId": 61633,
+      "revisionId": 1373385210,
+      "description": "French mathematician (1923–2002)",
+      "extract": "René Frédéric Thom (French: [ʁəne tɔm]; 2 September 1923 – 25 October 2002) was a French mathematician, who received the Fields Medal in 1958.\nHe made his reputation as a topologist, moving on to aspects of what would be called singularity theory; he became world-famous among the wider academic community and the educated general public for one aspect of this latter interest, his work as the founder of catastrophe theory (later developed by Christopher Zeeman).",
+      "url": "https://en.wikipedia.org/wiki/Ren%C3%A9_Thom",
+      "fetched": "2026-12-16"
+    },
     "Replica trick": {
       "status": "ok",
       "title": "Replica trick",
@@ -10644,6 +10984,20 @@
       "description": "Mathematical limit applied in statistical physics",
       "extract": "In the statistical physics of spin glasses and other systems with quenched disorder, the replica trick is a mathematical technique based on the application of the formula: ln⁡Z=limn→0Zn−1n or: ln⁡Z=limn→0∂Zn∂n where Z is most commonly the partition function, or a similar thermodynamic function.\nIt is typically used to simplify the calculation of ln⁡Z‾, the expected value of ln⁡Z, reducing the problem to calculating the disorder average Zn‾ where n is assumed to be an integer. This is physically equivalent to averaging over n copies or replicas of the system, hence the name.\nThe crux of the replica trick is that while the disorder averaging is done assuming n to be an integer, to recover the disorder-averaged logarithm one must send n continuously to zero. This apparent contradiction at the heart of the replica trick has never been formally resolved, however in all cases where the replica method can be compared with other exact solutions, the methods lead to the same results. (A natural sufficient rigorous proof that the replica trick works would be to check that the assumptions of Carlson's theorem hold, especially that the ratio (Zn−1)/n is of exponential type less than π.)\nIt is occasionally necessary to require the additional property of replica symmetry breaking (RSB) in order to obtain physical results, which is associated with the breakdown of ergodicity.",
       "url": "https://en.wikipedia.org/wiki/Replica_trick",
+      "fetched": "2026-12-16"
+    },
+    "Reservoir Computing": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Reservoir computing": {
+      "status": "ok",
+      "title": "Reservoir computing",
+      "pageId": 10667750,
+      "revisionId": 1388188364,
+      "description": "Type of recurrent neural network with random and non-trainable internal structure",
+      "extract": "Reservoir computing is a framework for computation derived from recurrent neural network theory that maps input signals into higher-dimensional computational spaces through the dynamics of a fixed, non-linear system called a reservoir. After the input signal is fed into the reservoir, which is treated as a \"black box\", a simple readout mechanism is trained to read the state of the reservoir and map it to the desired output. The first key benefit of this framework is that training is performed only at the readout stage, as the reservoir dynamics are fixed. The second is that the computational power of naturally available systems, both classical and quantum mechanical, can be used to reduce the effective computational cost.",
+      "url": "https://en.wikipedia.org/wiki/Reservoir_computing",
       "fetched": "2026-12-16"
     },
     "Resilience": {
@@ -11856,6 +12210,20 @@
       "url": "https://en.wikipedia.org/wiki/Space_syntax",
       "fetched": "2026-12-16"
     },
+    "Sparse Identification of Nonlinear Dynamics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Sparse identification of non-linear dynamics": {
+      "status": "ok",
+      "title": "Sparse identification of non-linear dynamics",
+      "pageId": 72100476,
+      "revisionId": 1338362795,
+      "description": "Data-driven algorithm",
+      "extract": "Sparse identification of nonlinear dynamics (SINDy) is a data-driven algorithm for obtaining dynamical systems from data. Given a series of snapshots of a dynamical system and its corresponding time derivatives, SINDy performs a sparsity-promoting regression (such as LASSO and sparse Bayesian inference) on a library of nonlinear candidate functions of the snapshots against the derivatives to find the governing equations. This procedure relies on the assumption that most physical systems only have a few dominant terms which dictate the dynamics, given an appropriately selected coordinate system and quality training data. It has been applied to identify the dynamics of fluids, based on proper orthogonal decomposition, as well as other complex dynamical systems, such as biological networks.",
+      "url": "https://en.wikipedia.org/wiki/Sparse_identification_of_non-linear_dynamics",
+      "fetched": "2026-12-16"
+    },
     "Spatial network": {
       "status": "ok",
       "title": "Spatial network",
@@ -12098,6 +12466,16 @@
       "description": "British-American scientist (born 1959)",
       "extract": "Stephen Wolfram (/ˈwʊlfrəm/ WUUL-frəm; born 29 August 1959) is a British-American computer scientist, physicist, and businessman. He works in computer algebra and theoretical physics. In 2012, he was named a fellow of the American Mathematical Society.\nAs a businessman, Wolfram is the founder and CEO of the software company Wolfram Research, where he works as chief designer of Mathematica and the Wolfram Alpha answer engine.",
       "url": "https://en.wikipedia.org/wiki/Stephen_Wolfram",
+      "fetched": "2026-12-16"
+    },
+    "Steven L. Brunton": {
+      "status": "ok",
+      "title": "Steven L. Brunton",
+      "pageId": 80155245,
+      "revisionId": 1344933560,
+      "description": "American mechanical engineer",
+      "extract": "Steven L. Brunton is an American mechanical engineer and applied mathematician. He is the Boeing Professor of AI & Data-Driven Engineering at the University of Washington, where his research focuses on applying machine learning to dynamical systems, fluid mechanics, and control theory. He serves as Director of NSF AI Institute in Dynamic Systems, the AI Center for Dynamics and Control (ACDC), and the AI for Engineering Education Institute (AIEEI).",
+      "url": "https://en.wikipedia.org/wiki/Steven_L._Brunton",
       "fetched": "2026-12-16"
     },
     "Steven Pinker": {
@@ -12372,6 +12750,16 @@
       "url": "https://en.wikipedia.org/wiki/Symbolic_dynamics",
       "fetched": "2026-12-16"
     },
+    "Symbolic regression": {
+      "status": "ok",
+      "title": "Symbolic regression",
+      "pageId": 42922637,
+      "revisionId": 1388802759,
+      "description": "Type of regression analysis",
+      "extract": "Symbolic regression (SR) is a type of regression analysis that searches the space of mathematical expressions to find the model that best fits a given dataset, both in terms of accuracy and simplicity.\nNo particular model is provided as a starting point for symbolic regression. Instead, initial expressions are formed by randomly combining mathematical building blocks such as mathematical operators, analytic functions, constants, and state variables. Usually, a subset of these primitives will be specified by the person operating it, but that's not a requirement of the technique. The symbolic regression problem for mathematical functions has been tackled with a variety of methods, including recombining equations most commonly using genetic programming, as well as more recent methods utilizing Bayesian methods and neural networks. Another non-classical alternative method to SR is called Universal Functions Originator (UFO), which has a different mechanism, search-space, and building strategy. Further methods such as Exact Learning attempt to transform the fitting problem into a moments problem in a natural function space, usually built around generalizations of the Meijer-G function.\nBy not requiring a priori specification of a model, symbolic regression isn't affected by human bias, or unknown gaps in domain knowledge. It attempts to uncover the intrinsic relationships of the dataset, by letting the patterns in the data itself reveal the appropriate models, rather than imposing a model structure that is deemed mathematically tractable from a human perspective. The fitness function that drives the evolution of the models takes into account not only error metrics (to ensure the models accurately predict the data), but also special complexity measures, thus ensuring that the resulting models reveal the data's underlying structure in a way that's understandable from a human perspective. This facilitates reasoning and favors the odds of getting insights about the data-generating system, as well as improving generalisability and extrapolation behaviour by preventing overfitting. Accuracy and simplicity may be left as two separate objectives of the regression—in which case the optimum solutions form a Pareto frontier—or they may be combined into a single objective by means of a model selection principle such as minimum description length.\nIt has been proven that symbolic regression is an NP-hard problem. Nevertheless, if the sought-for equation is not too complex it is possible to solve the symbolic regression problem exactly by generating every possible function (built from some predefined set of operators) and evaluating them on the dataset in question.",
+      "url": "https://en.wikipedia.org/wiki/Symbolic_regression",
+      "fetched": "2026-12-16"
+    },
     "Symmetry breaking": {
       "status": "ok",
       "title": "Symmetry breaking",
@@ -12572,6 +12960,16 @@
       "description": "Japanese–American meteorologist and climatologist",
       "extract": "Syukuro \"Suki\" Manabe (真鍋 淑郎, Manabe Shukurō; born 21 September 1931) is a Japanese–American physicist, meteorologist, and climatologist, who pioneered the use of computers to simulate global climate change and natural climate variations. He was awarded the 2021 Nobel Prize in Physics jointly with Klaus Hasselmann and Giorgio Parisi, for his contributions to the physical modeling of Earth's climate, quantifying its variability, and predictions of climate change.",
       "url": "https://en.wikipedia.org/wiki/Syukuro_Manabe",
+      "fetched": "2026-12-16"
+    },
+    "Takens's theorem": {
+      "status": "ok",
+      "title": "Takens's theorem",
+      "pageId": 744335,
+      "revisionId": 1382158155,
+      "description": "Conditions under which a chaotic system can be reconstructed by observation",
+      "extract": "In the study of dynamical systems, a delay embedding theorem gives the conditions under which a chaotic dynamical system can be reconstructed from a sequence of observations of the state of that system. The reconstruction preserves the properties of the dynamical system that do not change under smooth coordinate changes (i.e., diffeomorphisms), but it does not preserve the geometric shape of structures in phase space.\nTakens' theorem is the 1981 delay embedding theorem of Floris Takens. It provides the conditions under which a smooth attractor can be reconstructed from the observations made with a generic function. Later results replaced the smooth attractor with a set of arbitrary box counting dimension and the class of generic functions with other classes of functions.\nIt is the most commonly used method for attractor reconstruction.\nDelay embedding theorems are simpler to state for discrete-time dynamical systems. The state space of the dynamical system is a ν-dimensional manifold M. The dynamics is given by a smooth map [equation omitted — see the article]\nAssume that the dynamics f has a strange attractor A⊂M with box counting dimension dA. Using ideas from Whitney's embedding theorem, A can be embedded in k-dimensional Euclidean space with [equation omitted — see the article]\nThat is, there is a diffeomorphism φ that maps A into ℝk such that the derivative of φ has full rank.\nA delay embedding theorem uses an observation function to construct the embedding function. An observation function α:M→ℝ must be twice-differentiable and associate a real number to any point of the attractor A. It must also be typical, so its derivative is of full rank and has no special symmetries in its components. The delay embedding theorem states that the function [equation omitted — see the article]\nis an embedding of the strange attractor A in ℝk.",
+      "url": "https://en.wikipedia.org/wiki/Takens's_theorem",
       "fetched": "2026-12-16"
     },
     "Tamás Vicsek": {
@@ -12814,6 +13212,26 @@
       "url": "https://en.wikipedia.org/wiki/Tierra_(computer_simulation)",
       "fetched": "2026-12-16"
     },
+    "Tim Lenton": {
+      "status": "ok",
+      "title": "Tim Lenton",
+      "pageId": 24489071,
+      "revisionId": 1380969324,
+      "description": "Professor of Climate Change and Earth System Science",
+      "extract": "Timothy Michael Lenton OBE FGS FLS FRSB (born July 1973) is Professor of Climate Change and Earth System Science at the University of Exeter. He was awarded a Royal Society Wolfson Research Merit Award in 2013.",
+      "url": "https://en.wikipedia.org/wiki/Tim_Lenton",
+      "fetched": "2026-12-16"
+    },
+    "Tim Palmer (physicist)": {
+      "status": "ok",
+      "title": "Tim Palmer (physicist)",
+      "pageId": 34339728,
+      "revisionId": 1380351933,
+      "description": "British meteorologist",
+      "extract": "Timothy Noel Palmer CBE FRS (born 31 December 1952) is a mathematical physicist by training. He has spent most of his career working on the dynamics and predictability of weather and climate. Among various research achievements, he pioneered the development of probabilistic ensemble forecasting techniques for weather and climate prediction (at the Met Office and the European Centre for Medium-Range Weather Forecasts). These techniques are now standard in operational weather and climate prediction around the world, and are central for reliable decision making for many commercial and humanitarian applications.",
+      "url": "https://en.wikipedia.org/wiki/Tim_Palmer_(physicist)",
+      "fetched": "2026-12-16"
+    },
     "Timur Kuran": {
       "status": "ok",
       "title": "Timur Kuran",
@@ -12824,6 +13242,10 @@
       "url": "https://en.wikipedia.org/wiki/Timur_Kuran",
       "fetched": "2026-12-16"
     },
+    "Tipping Elements": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Tipping point (sociology)": {
       "status": "ok",
       "title": "Tipping point (sociology)",
@@ -12832,6 +13254,16 @@
       "description": "Point in time when a group rapidly and dramatically changes its behaviour",
       "extract": "In sociology, a tipping point is a point in time when a group—or many group members—rapidly and dramatically changes its behavior by widely adopting a previously rare practice.",
       "url": "https://en.wikipedia.org/wiki/Tipping_point_(sociology)",
+      "fetched": "2026-12-16"
+    },
+    "Tipping points in the climate system": {
+      "status": "ok",
+      "title": "Tipping points in the climate system",
+      "pageId": 16817594,
+      "revisionId": 1390662315,
+      "description": "Critical thresholds in climate science",
+      "extract": "In climate science, a tipping point is a critical threshold that, when crossed, leads to large, accelerating and often irreversible changes in the climate system. If tipping points are crossed, they are likely to have severe impacts on human society and may accelerate global warming. Tipping behavior is found across the climate system, for example in ice sheets, mountain glaciers, circulation patterns in the ocean, in ecosystems, and the atmosphere. Examples of tipping points include thawing permafrost, which will release methane, a powerful greenhouse gas, or melting ice sheets and glaciers reducing Earth's albedo, which would warm the planet faster. Thawing permafrost is a threat multiplier because it holds roughly twice as much carbon as the amount currently circulating in the atmosphere.\nTipping points are often, but not necessarily, abrupt. For example, with average global warming somewhere between 0.8 °C (1.4 °F) and 3 °C (5.4 °F), the Greenland ice sheet passes a tipping point and melts, but it would take place over millennia. Tipping points are possible at today's global warming of just over 1 °C (1.8 °F) above preindustrial times, and highly probable above 2 °C (3.6 °F) of global warming. It is possible that some tipping points are close to being crossed or have already been crossed, like those of the West Antarctic and Greenland ice sheets, the Amazon rainforest and warm-water coral reefs. A 2022 study published in Science found that exceeding 1.5 °C of global warming could trigger multiple tipping points, including the collapse of major ice sheets, abrupt thawing of permafrost, and coral reef die-off, with potential for cascading system effects.\nA danger is that if the tipping point in one system is crossed, this could cause a cascade of other tipping points, leading to severe, potentially catastrophic, impacts. Crossing a threshold in one part of the climate system may trigger another tipping element to tip into a new state. For example, ice loss in West Antarctica and Greenland will significantly alter ocean circulation. Sustained warming of the northern high latitudes as a result of this process could activate tipping elements in that region, such as permafrost degradation, and boreal forest dieback.\nScientists have identified many elements in the climate system which may have tipping points. As of September 2022, nine global core tipping elements and seven regional impact tipping elements are known. Out of those, one regional and three global climate elements will likely pass a tipping point if global warming reaches 1.5 °C (2.7 °F) including the Greenland and West Antarctic ice sheet collapsing, tropical coral reefs die off, and abrupt boreal permafrost will thaw.\nTipping points exist in a range of systems, for example in the cryosphere, within ocean currents, and in terrestrial systems. The tipping points in the cryosphere include: Greenland ice sheet disintegration, West Antarctic ice sheet disintegration, East Antarctic ice sheet disintegration, Arctic sea ice decline, retreat of mountain glaciers, permafrost thaw. The tipping points for ocean current changes include the Atlantic Meridional Overturning Circulation (AMOC), the North Subpolar Gyre and the Southern Ocean overturning circulation. Lastly, the tipping points in terrestrial systems include Amazon rainforest dieback, boreal forest biome shift, Sahel greening, and vulnerable stores of tropical peat carbon.",
+      "url": "https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system",
       "fetched": "2026-12-16"
     },
     "Tom Rapoport": {
@@ -13092,6 +13524,26 @@
     },
     "Ultrastability": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Undecidability": {
+      "status": "disambiguation",
+      "title": "Undecidable",
+      "pageId": 54795,
+      "revisionId": 886032056,
+      "description": "Topics referred to by the same term",
+      "extract": "Undecidable may refer to:",
+      "url": "https://en.wikipedia.org/wiki/Undecidable",
+      "fetched": "2026-12-16"
+    },
+    "Undecidable problem": {
+      "status": "ok",
+      "title": "Undecidable problem",
+      "pageId": 15631055,
+      "revisionId": 1361747761,
+      "description": "Yes-or-no question that cannot ever be solved by a computer",
+      "extract": "In computability theory and computational complexity theory, an undecidable problem is a decision problem for which it is proved to be impossible to construct an algorithm that always leads to a correct yes-or-no answer. The halting problem is an example: it can be proven that there is no algorithm that correctly determines whether an arbitrary program eventually halts when run.",
+      "url": "https://en.wikipedia.org/wiki/Undecidable_problem",
       "fetched": "2026-12-16"
     },
     "Universal Turing machine": {
@@ -13594,6 +14046,16 @@
       "description": "Climate scientist (1947–2023)",
       "extract": "William Lee Steffen (25 June 1947 – 29 January 2023) was an American-born Australian chemist. He was the executive director of the Australian National University (ANU) Climate Change Institute and a member of the Australian Climate Commission until its dissolution in September 2013. From 1998 to 2004, he was the executive director of the International Geosphere-Biosphere Programme, a coordinating body of national environmental change organisations based in Stockholm. Steffen was one of the founding climate councillors of the Climate Council, with whom he frequently co-authored reports, and spoke in the media on issues relating to climate change and renewable energy.",
       "url": "https://en.wikipedia.org/wiki/Will_Steffen",
+      "fetched": "2026-12-16"
+    },
+    "William A. Brock": {
+      "status": "ok",
+      "title": "William A. Brock",
+      "pageId": 7311911,
+      "revisionId": 1379801781,
+      "description": "American economist (born 1941)",
+      "extract": "William Allen \"Buz\" Brock (born October 23, 1941) is a mathematical economist and a professor at the University of Wisconsin–Madison since 1975. He is known for his application of a branch of mathematics known as chaos theory to economic theory and econometrics. In 1998, he was elected to the National Academy of Sciences in the Economics Section.\nIn a 1972 paper, co-authored with Leonard Mirman, Brock provided the first stochastic version of the neoclassical growth model, thereby paving the way for later developments such as real business cycle theory and DSGE models.",
+      "url": "https://en.wikipedia.org/wiki/William_A._Brock",
       "fetched": "2026-12-16"
     },
     "William C. Clark": {
