@@ -2,6 +2,16 @@
   "source": "https://en.wikipedia.org/wiki/",
   "license": "Text from Wikipedia, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
   "pages": {
+    "Abel Wolman": {
+      "status": "ok",
+      "title": "Abel Wolman",
+      "pageId": 11872672,
+      "revisionId": 1382399315,
+      "description": "American engineer and academic (1892–1989)",
+      "extract": "Abel Wolman (June 10, 1892 – February 22, 1989) was an American engineer, educator and pioneer of modern sanitary engineering. His professional career left impacts in academia, sanitary engineering research, environmental and public health services, engineering professional societies, and journal publications. Wolman is best known for his research with Linn Enslow in the chlorination of Baltimore's municipal water supply, which has contributed to the distribution of safe municipal water supplies globally.",
+      "url": "https://en.wikipedia.org/wiki/Abel_Wolman",
+      "fetched": "2026-12-16"
+    },
     "Abhijit Banerjee": {
       "status": "ok",
       "title": "Abhijit Banerjee",
@@ -762,6 +772,10 @@
       "url": "https://en.wikipedia.org/wiki/Bifurcation_theory",
       "fetched": "2026-12-16"
     },
+    "Bill Hillier": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Biofilm": {
       "status": "ok",
       "title": "Biofilm",
@@ -850,6 +864,16 @@
       "url": "https://en.wikipedia.org/wiki/Boris_Belousov_(chemist)",
       "fetched": "2026-12-16"
     },
+    "Braess's paradox": {
+      "status": "ok",
+      "title": "Braess's paradox",
+      "pageId": 826885,
+      "revisionId": 1384855366,
+      "description": "Paradox related to increasing roadway capacity",
+      "extract": "Braess's paradox is the observation that adding one or more roads to a road network can slow down overall traffic flow through it. The paradox was first discovered by, and later named after, the German mathematician Dietrich Braess in 1968.\nThe paradox may have analogies in electrical power grids and biological systems. It has been suggested that, in theory, the improvement of a malfunctioning network could be accomplished by removing certain parts of it. The paradox has been used to explain instances of improved traffic flow when existing major roads are closed.",
+      "url": "https://en.wikipedia.org/wiki/Braess's_paradox",
+      "fetched": "2026-12-16"
+    },
     "Brain Dynamics": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -872,6 +896,10 @@
       "description": "American theoretical physicist (1941–2005)",
       "extract": "Brosl Hasslacher (May 13, 1941 – November 11, 2005) was an American theoretical physicist.\nBrosl Hasslacher was born in New York City in 1941 and obtained a bachelor's in physics from Harvard University in 1962. He did his Ph.D. with D.Z. Freeman and C.N. Yang at the State University of New York at Stony Brook. After having several postdoctoral and research positions at Institute for Advanced Study in Princeton, New Jersey, Caltech, ENS in Paris, and CERN, he settled for more than twenty years at the Theoretical Division of the Los Alamos National Laboratory. There he was involved in theoretical, experimental, and numerical work in theoretical physics, high-energy physics, nonlinear dynamics, fluid dynamics, nanotechnology, and robotics.\nIn the 1970s, he worked on the extended hadron model, collaborating with A. Neveu.\nDuring the 1980s, Hasslacher pioneered with Uriel Frisch and Yves Pomeau the lattice-gas method for discrete simulation of fluid flow.\nAs part of the Los Alamos National Laboratory's Center for Nonlinear Studies, Hasslacher worked with Mitchell Feigenbaum and contributed ideas to chaos theory.\nIn the 1990s, Hasslacher worked with Mark Tilden on several papers concerning Biomorphic engineering. He is largely credited for using nonlinear dynamics to describe and design Tilden's BEAM robotics.\nIn 1994, Hasslacher's UNIX account (bhass) at Los Alamos National Laboratory was used by hacker Kevin Mitnick to break into computer security expert Tsutomu Shimomura's computers.\nHe retired from Los Alamos National Laboratory in 2003.",
       "url": "https://en.wikipedia.org/wiki/Brosl_Hasslacher",
+      "fetched": "2026-12-16"
+    },
+    "Bruce Greenshields": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Bruce Reed (mathematician)": {
@@ -1060,6 +1088,16 @@
       "description": "Discrete model of computation",
       "extract": "A cellular automaton (pl. cellular automata, abbrev. CA) is a discrete model of computation studied in automata theory. Cellular automata are also called cellular spaces, tessellation automata, homogeneous structures, cellular structures, tessellation structures, and iterative arrays. Cellular automata have found application in various areas, including physics, theoretical biology, and microstructure modeling.\nA cellular automaton consists of a regular grid of cells, each in one of a finite number of states, such as on and off (in contrast to a coupled map lattice). The grid can be in any finite number of dimensions. For each cell, a set of cells called its neighborhood is defined relative to the specified cell. An initial state (time t = 0) is selected by assigning a state for each cell. A new generation is created (advancing t by 1), according to some fixed rule (generally, a mathematical function) that determines the new state of each cell in terms of the current state of the cell and the states of the cells in its neighborhood. Typically, the rule for updating the state of cells is the same for each cell and does not change over time, and is applied to the whole grid simultaneously, though exceptions are known, such as the stochastic cellular automaton and asynchronous cellular automaton.\nThe concept was originally conceived in the 1940s by Stanislaw Ulam and John von Neumann while they were contemporaries at Los Alamos National Laboratory. While studied by some throughout the 1950s and 1960s, it was not until the 1970s and Conway's Game of Life, a two-dimensional cellular automaton, that interest in the subject expanded beyond academia. In the 1980s, Stephen Wolfram engaged in a systematic study of one-dimensional cellular automata, or what he calls elementary cellular automata; his research assistant Matthew Cook showed that one of these rules is Turing-complete.\nThe primary classifications of cellular automata, as outlined by Wolfram, are numbered one to four. They are, in order, automata in which patterns generally stabilize into homogeneity, automata in which patterns evolve into mostly stable or oscillating structures, automata in which patterns evolve in a seemingly chaotic fashion, and automata in which patterns become extremely complex and may last for a long time, with stable local structures. This last class is thought to be computationally universal, or capable of simulating a Turing machine. Special types of cellular automata are reversible, where only a single configuration leads directly to a subsequent one, and totalistic, in which the future value of individual cells only depends on the total value of a group of neighboring cells. Cellular automata can simulate a variety of real-world systems, including biological and chemical ones.",
       "url": "https://en.wikipedia.org/wiki/Cellular_automaton",
+      "fetched": "2026-12-16"
+    },
+    "Central place theory": {
+      "status": "ok",
+      "title": "Central place theory",
+      "pageId": 1223920,
+      "revisionId": 1376462397,
+      "description": "Geographical theory of spatial distribution of cities",
+      "extract": "Central place theory is an urban geographical theory that seeks to explain the number, size and range of market services in a commercial system or human settlements in a residential system. Introduced in 1933 it aims to illustrate how settlements locate in relation to one another, considering the size and distribution of 'central places.' The theory was first analysed by German geographer Walter Christaller, who asserted that settlements simply functioned as 'central places' providing economic services to surrounding areas. Christaller explained that a large number of small settlements will be situated relatively close to one another for efficiency, and because people don't want to travel far for everyday needs, like getting bread from a bakery. But people would travel further for more expensive and infrequent purchases or specialised goods and services which would be located in larger settlements that are farther apart.",
+      "url": "https://en.wikipedia.org/wiki/Central_place_theory",
       "fetched": "2026-12-16"
     },
     "Centrality": {
@@ -1278,6 +1316,14 @@
       "description": "Greek computer scientist",
       "extract": "Christos Faloutsos (Greek: Χρήστος Φαλούτσος) is a Greek computer scientist and a professor at Carnegie Mellon University. He has received the Presidential Young Investigator Award by the National Science Foundation (1989), 22 best paper awards, and several teaching awards. He has served as a member of the executive committee of SIGKDD. He has published over 300 refereed articles, one monograph, and holds five patents. His research interests include data mining for streams and networks, fractals, indexing for multimedia and bio-informatics data bases, and performance.\nHe also received the ACM 2010 SIGKDD Innovation Award and he was also named a Fellow of the ACM in 2010.",
       "url": "https://en.wikipedia.org/wiki/Christos_Faloutsos",
+      "fetched": "2026-12-16"
+    },
+    "Cities and complexity": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Cities as Complex Systems": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Citizen science": {
@@ -1728,6 +1774,16 @@
       "description": "Process of mathematical modelling, performed on a computer",
       "extract": "Computer simulation is the running of a mathematical model on a computer, the model being designed to represent the behaviour of, or the outcome of, a real-world or physical system. The reliability of some mathematical models can be determined by comparing their results to the real-world outcomes they aim to predict. Computer simulations have become a useful tool for the mathematical modeling of many natural systems in physics (computational physics), astrophysics, climatology, chemistry, biology and manufacturing, as well as human systems in economics, psychology, social science, health care and engineering. Simulation of a system is represented as the running of the system's model. It can be used to explore and gain new insights into new technology and to estimate the performance of systems too complex for analytical solutions.\nComputer simulations are realized by running computer programs that can be either small, running almost instantly on small devices, or large-scale programs that run for hours or days on network-based groups of computers. The scale of events being simulated by computer simulations has far exceeded anything possible (or perhaps even imaginable) using traditional paper-and-pencil mathematical modeling. In 1997, a desert-battle simulation of one force invading another involved the modeling of 66,239 tanks, trucks and other vehicles on simulated terrain around Kuwait, using multiple supercomputers in the DoD High Performance Computer Modernization Program. Other examples include a 1-billion-atom model of material deformation; a 2.64-million-atom model of the complex protein-producing organelle of all living organisms, the ribosome, in 2005; a complete simulation of the life cycle of Mycoplasma genitalium in 2012; and the Blue Brain project at EPFL (Switzerland), begun in May 2005 to create the first computer simulation of the entire human brain, right down to the molecular level.\nBecause of the computational cost of simulation, computer experiments are used to perform inference such as uncertainty quantification.",
       "url": "https://en.wikipedia.org/wiki/Computer_simulation",
+      "fetched": "2026-12-16"
+    },
+    "Concentric zone model": {
+      "status": "ok",
+      "title": "Concentric zone model",
+      "pageId": 888859,
+      "revisionId": 1368394097,
+      "description": "Urban social structure model",
+      "extract": "The concentric zone model, also known as the Burgess model or the CCD model, is one of the earliest theoretical models to explain urban social structures. It was created by sociologist Ernest Burgess in 1925.",
+      "url": "https://en.wikipedia.org/wiki/Concentric_zone_model",
       "fetched": "2026-12-16"
     },
     "Condorcet's jury theorem": {
@@ -2220,6 +2276,16 @@
       "url": "https://en.wikipedia.org/wiki/Developmental_systems_theory",
       "fetched": "2026-12-16"
     },
+    "Dietrich Braess": {
+      "status": "ok",
+      "title": "Dietrich Braess",
+      "pageId": 38670500,
+      "revisionId": 1372234416,
+      "description": "German mathematician (born 1938)",
+      "extract": "Dietrich Braess (born 16 June 1938) is a German mathematician. He is known for Braess's paradox, which deals with traffic equilibrium. Braess's focus has centered on numerical treatment of elliptical differential equations and nonlinear approximation theories.",
+      "url": "https://en.wikipedia.org/wiki/Dietrich_Braess",
+      "fetched": "2026-12-16"
+    },
     "Diffusion (business)": {
       "status": "ok",
       "title": "Diffusion (business)",
@@ -2266,6 +2332,16 @@
       "status": "missing",
       "fetched": "2026-12-16"
     },
+    "Digital Twins": {
+      "status": "redirect",
+      "title": "Digital twin",
+      "pageId": 47896295,
+      "revisionId": 1391567383,
+      "description": "Digital replica of a living or non-living physical entity",
+      "extract": "A digital twin is a computational model of an intended or actual real-world physical product, system, or process (a physical twin) that serves as a digital counterpart of it for purposes such as simulation, integration, testing, monitoring, and maintenance. By its strict definition, a digital twin is distinguished from an ordinary simulation in that it continuously uses real data from its physical counterpart to dynamically synchronize with the real system. A model that operates without data from its physical counterpart may also be described as a digital twin, but this is considered an overly broad and largely marketing-oriented interpretation of the concept.\nA digital twin is \"a set of adaptive models that emulate the behaviour of a physical system in a virtual system getting real-time data to update itself along its life cycle. The digital twin replicates the physical system to predict failures and opportunities for changing, to prescribe real time actions for optimizing and/or mitigating unexpected events observing and evaluating the operating profile of the system.\" Though the concept originated earlier (as a natural aspect of computer simulation generally), the first practical definition of a digital twin originated from NASA in an attempt to improve the physical-model simulation of spacecraft in 2010. Digital twins emerged through continual improvements in modeling and engineering.\nIn the 2010s and 2020s, manufacturing industries began moving beyond digital product definition to extending the digital twin concept to the entire manufacturing process. Doing so allows the benefits of virtualization to be extended to domains such as inventory management including lean manufacturing, machinery crash avoidance, tooling design, troubleshooting, and preventive maintenance. Digital twinning therefore allows extended reality and spatial computing to be applied not just to the product itself but also to all of the business processes that contribute to its production.",
+      "url": "https://en.wikipedia.org/wiki/Digital_twin",
+      "fetched": "2026-12-16"
+    },
     "Digital footprint": {
       "status": "ok",
       "title": "Digital footprint",
@@ -2294,6 +2370,16 @@
       "description": "One's unique set of traceable digital activities",
       "extract": "Digital footprint or digital shadow refers to one's unique set of traceable digital activities, actions, contributions, and communications manifested on the Internet or digital devices. Digital footprints can be classified as either passive or active. Passive footprints consist of a user's web-browsing activity and information stored as cookies. Users intentionally create active footprints to share information on websites or social media. While the term usually applies to a person, a digital footprint can also refer to a business, organization or corporation.\nDigital footprints can have consequences for privacy, advertising, employment, and reputation. Online activities can produce information that is gathered, linked and analyzed by any group or other parties, which can be used for inferences to be drawn about people. Research on digital footprints has also explored the relationship between difference in access to digital technologies, and difference in people's capacity to manage their online data, and their role in digital inequality.\nOn one side, it is the subject of many privacy issues. For example, without an individual's authorization, strangers can piece together information about that individual by only using search engines. Social inequalities are exacerbated by the limited access afforded to marginalized communities. Furthermore, employers use a candidate's digital footprint for online vetting. Between two equal candidates, a candidate with a positive digital footprint may have an advantage. As technology use becomes more widespread, even children generate larger digital footprints with potential positive and negative consequences such as college admissions. Media and information literacy frameworks and educational efforts promote awareness of digital footprints as part of a citizen's digital privacy. Because digital footprints are difficult to avoid, scholars and policymakers increasingly emphasize the importance of understanding how online behavior can shape public perception and opportunities.",
       "url": "https://en.wikipedia.org/wiki/Digital_footprint",
+      "fetched": "2026-12-16"
+    },
+    "Digital twin": {
+      "status": "ok",
+      "title": "Digital twin",
+      "pageId": 47896295,
+      "revisionId": 1391567383,
+      "description": "Digital replica of a living or non-living physical entity",
+      "extract": "A digital twin is a computational model of an intended or actual real-world physical product, system, or process (a physical twin) that serves as a digital counterpart of it for purposes such as simulation, integration, testing, monitoring, and maintenance. By its strict definition, a digital twin is distinguished from an ordinary simulation in that it continuously uses real data from its physical counterpart to dynamically synchronize with the real system. A model that operates without data from its physical counterpart may also be described as a digital twin, but this is considered an overly broad and largely marketing-oriented interpretation of the concept.\nA digital twin is \"a set of adaptive models that emulate the behaviour of a physical system in a virtual system getting real-time data to update itself along its life cycle. The digital twin replicates the physical system to predict failures and opportunities for changing, to prescribe real time actions for optimizing and/or mitigating unexpected events observing and evaluating the operating profile of the system.\" Though the concept originated earlier (as a natural aspect of computer simulation generally), the first practical definition of a digital twin originated from NASA in an attempt to improve the physical-model simulation of spacecraft in 2010. Digital twins emerged through continual improvements in modeling and engineering.\nIn the 2010s and 2020s, manufacturing industries began moving beyond digital product definition to extending the digital twin concept to the entire manufacturing process. Doing so allows the benefits of virtualization to be extended to domains such as inventory management including lean manufacturing, machinery crash avoidance, tooling design, troubleshooting, and preventive maintenance. Digital twinning therefore allows extended reality and spatial computing to be applied not just to the product itself but also to all of the business processes that contribute to its production.",
+      "url": "https://en.wikipedia.org/wiki/Digital_twin",
       "fetched": "2026-12-16"
     },
     "Directed Graphs": {
@@ -3004,6 +3090,16 @@
       "url": "https://en.wikipedia.org/wiki/Feigenbaum_constants",
       "fetched": "2026-12-16"
     },
+    "Felix Auerbach": {
+      "status": "ok",
+      "title": "Felix Auerbach",
+      "pageId": 40066596,
+      "revisionId": 1372742857,
+      "description": "German physicist (1856–1933)",
+      "extract": "Felix Auerbach (12 November 1856 – 26 February 1933) was a German physicist.",
+      "url": "https://en.wikipedia.org/wiki/Felix_Auerbach",
+      "fetched": "2026-12-16"
+    },
     "Filter bubble": {
       "status": "ok",
       "title": "Filter bubble",
@@ -3136,6 +3232,10 @@
       "url": "https://en.wikipedia.org/wiki/Fractal",
       "fetched": "2026-12-16"
     },
+    "Fractal Cities": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Fractal Dynamics": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -3258,6 +3358,16 @@
       "description": "American/Austrian psychologist",
       "extract": "Fritz Heider (19 February 1896 – 2 January 1988) was an Austrian social psychologist whose work was related to the Gestalt school. In 1958, he published The Psychology of Interpersonal Relations, which expanded upon his creations of balance theory and attribution theory. This book presents a wide-ranging analysis of the conceptual framework and the psychological processes that influence human social perception (Malle, 2008). It took 15 years to complete; before it was completed, it had already circulated through a small group of social psychologists.",
       "url": "https://en.wikipedia.org/wiki/Fritz_Heider",
+      "fetched": "2026-12-16"
+    },
+    "Fundamental diagram of traffic flow": {
+      "status": "ok",
+      "title": "Fundamental diagram of traffic flow",
+      "pageId": 9522381,
+      "revisionId": 1380196264,
+      "description": "Type of diagram",
+      "extract": "The fundamental diagram of traffic flow is a diagram that gives a relation between road traffic flux (vehicles/hour) and the traffic density (vehicles/km). A macroscopic traffic model involving traffic flux, traffic density and velocity forms the basis of the fundamental diagram. It can be used to predict the capability of a road system, or its behaviour when applying inflow regulation or speed limits.",
+      "url": "https://en.wikipedia.org/wiki/Fundamental_diagram_of_traffic_flow",
       "fetched": "2026-12-16"
     },
     "Gabriel Tarde": {
@@ -3394,6 +3504,16 @@
       "url": "https://en.wikipedia.org/wiki/George_Kelly_(psychologist)",
       "fetched": "2026-12-16"
     },
+    "George Kingsley Zipf": {
+      "status": "ok",
+      "title": "George Kingsley Zipf",
+      "pageId": 768770,
+      "revisionId": 1379548808,
+      "description": "American linguist (1902–1950)",
+      "extract": "George Kingsley Zipf (/ˈzɪf/ ZIF; January 7, 1902 – September 25, 1950) was an American linguist and philologist who studied statistical occurrences in different languages.\nZipf earned his bachelor's, master's, and doctoral degrees from Harvard University, and also studied at the University of Bonn and the University of Berlin.\nHe was chairman of the German department and university lecturer (meaning he could teach any subject he chose) at Harvard University. He worked with Chinese and demographics, and much of his effort can explain properties of the Internet, distribution of income within nations, and many other collections of data.",
+      "url": "https://en.wikipedia.org/wiki/George_Kingsley_Zipf",
+      "fetched": "2026-12-16"
+    },
     "George Soros": {
       "status": "ok",
       "title": "George Soros",
@@ -3412,6 +3532,16 @@
       "description": "French biologist (1900–1972)",
       "extract": "Georges Teissier (19 February 1900 – 7 January 1972) was a mathematical biologist who contributed to the modern synthesis with quantitative methods. Along with Philippe L'Heritier he developed methods of studying Drosophila genetics in what are known as population cages. They established a French school of population genetics that was largely unknown internationally. Teissier was born in Paris where his parents were schoolteachers with a Calvinist upbringing. Growing up with an interest in natural history, he studied mathematics at the École Normale Supérieure from 1919. He took an interest in marine biology, studying Cnidaria. He examined anisotropy and polarity in early development. In 1927 he examined the mathematics of animal growth and developed biometric methods. His dissertation in 1931 was on the development of Tenebrio molitor and Galleria mellonella in which he described allometric growth using log-transformed growth curves. He also developed methods of correlational factor analysis and the use of principal components.\nHe became a part of the French resistance in Sorbonne during World War II. After the war he succeeded Frédéric Joliot-Curie as director of the Centre National de la Recherche Scientifique (CNRS) where he worked with Boris Ephrussi and Philippe L’Héritier to establish a genetics program. He also served as a director of the research centre in Roscoff, Brittany. Together with L’Héritier they began to examine allele proportions in populations of Drosophila maintained in cultures. They held populations in cages and observed the action of starvation on survival. They conducted simultaneous survival experiments on Drosophila strains that differed mainly in mutant loci of interest. Thus their experimental work on examining natural selection and the maintenance of polymorphism was pioneering although isolated within France.",
       "url": "https://en.wikipedia.org/wiki/Georges_Teissier",
+      "fetched": "2026-12-16"
+    },
+    "Gerald B. Whitham": {
+      "status": "ok",
+      "title": "Gerald B. Whitham",
+      "pageId": 22078924,
+      "revisionId": 1372837438,
+      "description": "American mathematician (1927–2014)",
+      "extract": "Gerald Beresford Whitham FRS (13 December 1927 – 26 January 2014) was a British–born American applied mathematician and the Charles Lee Powell Professor of Applied Mathematics (Emeritus) of Applied & Computational Mathematics at the California Institute of Technology. He received his Ph.D. from the University of Manchester in 1953 under the direction of Sir James Lighthill. He is known for his work in fluid dynamics and waves.",
+      "url": "https://en.wikipedia.org/wiki/Gerald_B._Whitham",
       "fetched": "2026-12-16"
     },
     "Gerald Edelman": {
@@ -4214,6 +4344,20 @@
       "url": "https://en.wikipedia.org/wiki/Information_theory",
       "fetched": "2026-12-16"
     },
+    "Infrastructure": {
+      "status": "ok",
+      "title": "Infrastructure",
+      "pageId": 174521,
+      "revisionId": 1389754217,
+      "description": "Facilities and systems serving society",
+      "extract": "Infrastructure is the set of facilities and systems that serve a country, city, or other area, and encompasses the services and facilities necessary for its economy, households and firms to function. Infrastructure is composed of public and private physical structures such as roads, railways, bridges, airports, public transit systems, tunnels, water supply, sewers, electrical grids, and telecommunications (including Internet connectivity and broadband access). In general, infrastructure has been defined as \"the physical components of interrelated systems providing commodities and services essential to enable, sustain, or enhance societal living conditions\" and maintain the surrounding environment.\nEspecially in light of the massive societal transformations needed to mitigate and adapt to climate change, contemporary infrastructure conversations frequently focus on sustainable development and green infrastructure. Acknowledging this importance, the international community has created policy focused on sustainable infrastructure through the Sustainable Development Goals, especially Sustainable Development Goal 8 \"Industry, Innovation and Infrastructure\".\nOne way to describe different types of infrastructure is to classify them as two distinct kinds: hard infrastructure and soft infrastructure. Hard infrastructure is the physical plant and networks necessary for the functioning of a modern industrial society or industry. This includes utilities, waste management, transport facilities, and telecom networks. Soft infrastructure is all the institutions that maintain the economic, health, social, environmental, and cultural standards of a place. This includes educational programs, official statistics, parks and recreational facilities, law enforcement agencies, and emergency services.",
+      "url": "https://en.wikipedia.org/wiki/Infrastructure",
+      "fetched": "2026-12-16"
+    },
+    "Infrastructure Networks": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Ingo Rechenberg": {
       "status": "ok",
       "title": "Ingo Rechenberg",
@@ -4580,6 +4724,16 @@
       "url": "https://en.wikipedia.org/wiki/James_Kennedy_(social_psychologist)",
       "fetched": "2026-12-16"
     },
+    "James Lighthill": {
+      "status": "ok",
+      "title": "James Lighthill",
+      "pageId": 946659,
+      "revisionId": 1389694160,
+      "description": "British applied mathematician (1924–1998)",
+      "extract": "Sir Michael James Lighthill FRS FRAeS (23 January 1924 – 17 July 1998) was a British applied mathematician, known for his pioneering work in the field of aeroacoustics and for writing the Lighthill report in 1973, which pessimistically stated that \"In no part of the field (of AI) have the discoveries made so far produced the major impact that was then promised\", contributing to the gloomy climate of AI winter.",
+      "url": "https://en.wikipedia.org/wiki/James_Lighthill",
+      "fetched": "2026-12-16"
+    },
     "James P. Crutchfield": {
       "status": "ok",
       "title": "James P. Crutchfield",
@@ -4628,6 +4782,16 @@
       "description": "Dutch economist and Nobel Laureate (1903–1994)",
       "extract": "Jan Tinbergen (/ˈtɪnbɜːrɡən/ TIN-bur-gən, Dutch: [jɑn ˈtɪmbɛrɣə(n)]; 12 April 1903 – 9 June 1994) was a Dutch economist who was awarded the first Nobel Memorial Prize in Economic Sciences in 1969, which he shared with Ragnar Frisch for having developed and applied dynamic models for the analysis of economic processes. He is widely considered to be one of the most influential economists of the 20th century and one of the founding fathers of econometrics.\nHis important contributions to econometrics include the development of the first macroeconometric models, the solution of the identification problem, and the understanding of dynamic models. Tinbergen was a founding trustee of Economists for Peace and Security. In 1945, he founded the Bureau for Economic Policy Analysis (CPB) and was the agency's first director.",
       "url": "https://en.wikipedia.org/wiki/Jan_Tinbergen",
+      "fetched": "2026-12-16"
+    },
+    "Jane Jacobs": {
+      "status": "ok",
+      "title": "Jane Jacobs",
+      "pageId": 71394,
+      "revisionId": 1390504735,
+      "description": "American–Canadian journalist, author, and activist (1916–2006)",
+      "extract": "Jane Isabel Jacobs (née Butzner; 4 May 1916 – 25 April 2006) was an American-Canadian journalist, author, theorist, and activist who influenced urban studies, sociology, and economics. Her book The Death and Life of Great American Cities (1961) argued that \"urban renewal\" and \"slum clearance\" did not respect the needs of city-dwellers.\nJacobs organized grassroots efforts to protect neighborhoods from urban renewal and slum clearance, in particular plans by Robert Moses to overhaul her own Greenwich Village neighborhood. She was instrumental in the eventual cancellation of the Lower Manhattan Expressway, which would have passed directly through the area of Manhattan that would later become known as SoHo, as well as part of Little Italy and Chinatown. She was arrested in 1968 for inciting a crowd at a public hearing on that project. After moving to Toronto in 1968, she joined the opposition to the Spadina Expressway and the associated network of expressways in Toronto that were planned and under construction.\nJacobs was often criticized as a woman and a writer who criticized experts in the male-dominated field of urban planning. Routinely, she was described first as a housewife, as she did not have a college degree or any formal training in urban planning; as a result, her lack of credentials was seized upon as grounds for criticism. The influence of her concepts eventually was acknowledged by highly respected professionals, such as Richard Florida and Robert Lucas.",
+      "url": "https://en.wikipedia.org/wiki/Jane_Jacobs",
       "fetched": "2026-12-16"
     },
     "Jay Wright Forrester": {
@@ -4852,6 +5016,10 @@
       "url": "https://en.wikipedia.org/wiki/Julian_Huxley",
       "fetched": "2026-12-16"
     },
+    "Julienne Hanson": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Juris Hartmanis": {
       "status": "ok",
       "title": "Juris Hartmanis",
@@ -4862,6 +5030,10 @@
       "url": "https://en.wikipedia.org/wiki/Juris_Hartmanis",
       "fetched": "2026-12-16"
     },
+    "Juval Portugali": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Jürgen Moser": {
       "status": "ok",
       "title": "Jürgen Moser",
@@ -4870,6 +5042,10 @@
       "description": "German-American mathematician (1928–1999)",
       "extract": "Jürgen Kurt Moser (July 4, 1928 – December 17, 1999) was a German–American mathematician, honored for work spanning over four decades, including Hamiltonian dynamical systems, differential geometry and partial differential equations.",
       "url": "https://en.wikipedia.org/wiki/J%C3%BCrgen_Moser",
+      "fetched": "2026-12-16"
+    },
+    "Kai Nagel": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Karl von Frisch": {
@@ -5362,6 +5538,20 @@
       "url": "https://en.wikipedia.org/wiki/Logistic_map",
       "fetched": "2026-12-16"
     },
+    "Logistics": {
+      "status": "ok",
+      "title": "Logistics",
+      "pageId": 77547,
+      "revisionId": 1390822131,
+      "description": "Management of the flow of resources",
+      "extract": "Logistics is the part of supply chain management that deals with the efficient forward and reverse flow of goods, services, and related information from the point of origin to the point of consumption according to the needs of customers. The word logistics comes from the French logistique, which the Swiss military writer Antoine-Henri Jomini either coined or popularised and which appears in English from 1846; he linked it to logis (\"lodgings\"), though some sources instead trace it to the Greek logistikós. A logistician is a professional working in the field of logistics management. Logistics management is a component that holds the supply chain together. The resources managed in logistics include physical goods such as materials, equipment, and foodstuffs, and also intangible items such as time and information.\nMilitary logistics is concerned with maintaining army supply lines with food, armaments, ammunition, and spare parts, apart from the transportation of troops themselves. Civil logistics deals with acquiring, moving, and storing raw materials, semi-finished goods, and finished goods. For organisations that provide garbage collection, mail deliveries, public utilities, and after-sales services, logistical problems must be addressed.\nLogistics deals with the movement of materials or products from one facility to another; it does not include material flow within production or assembly plants, such as production planning or single-machine scheduling.\nLogistics accounts for a significant amount of the operational costs of an organisation or country. Dedicated simulation software can model, analyse, visualise, and optimize logistic complexities. Minimizing resource use is a common motivation in all logistics fields.",
+      "url": "https://en.wikipedia.org/wiki/Logistics",
+      "fetched": "2026-12-16"
+    },
+    "Logistics Systems": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
     "Lorenz system": {
       "status": "ok",
       "title": "Lorenz system",
@@ -5460,6 +5650,16 @@
       "description": "Guatemalan-American entrepreneur and software developer",
       "extract": "Luis von Ahn (Spanish: [ˈlwis fon ˈan]; born 19 August 1978) is a Guatemalan-American entrepreneur and software developer. He is the founder of the company reCAPTCHA, which was sold to Google in 2009, and the co-founder and CEO of Duolingo. For these projects and others, von Ahn is known as one of the pioneers of crowdsourcing.\nVon Ahn was a professor in the Computer Science Department at Carnegie Mellon University.",
       "url": "https://en.wikipedia.org/wiki/Luis_von_Ahn",
+      "fetched": "2026-12-16"
+    },
+    "Luís Bettencourt": {
+      "status": "redirect",
+      "title": "Luís Gil Bettencourt",
+      "pageId": 47257625,
+      "revisionId": 1364019576,
+      "description": "Portuguese-American musician (born 1956)",
+      "extract": "Luís Gil Bettencourt (born 26 June 1956) is a Portuguese-American musician, songwriter, and music producer.",
+      "url": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Gil_Bettencourt",
       "fetched": "2026-12-16"
     },
     "Lyapunov Exponents": {
@@ -5754,6 +5954,16 @@
       "url": "https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm",
       "fetched": "2026-12-16"
     },
+    "Michael Batty": {
+      "status": "ok",
+      "title": "Michael Batty",
+      "pageId": 33670272,
+      "revisionId": 1378060630,
+      "description": "British urban planner",
+      "extract": "Michael Batty CBE FBA FRS FAcSS (born 11 January 1945) is a British academic currently appointed as Bartlett Professor of Planning in The Bartlett at University College London. His work spans the fields of urban planning, geography and spatial data science. He has been Director—now Chairman—of the Centre for Advanced Spatial Analysis, set up when he was appointed to UCL in 1995. His research and the work of CASA is focused on computer models of city systems. He was awarded the William Alonso Prize of the Regional Science Association in 2011 for his book Cities and Complexity, the same prize a second time for his book The New Science of Cities in 2017–2018, the University Consortium GIS Research Award in 2012, and the Lauréat Prix International de Géographie Vautrin Lud, the so-called 'Nobel for geography', in 2013. In 2015, he was awarded the Founder's Medal of the Royal Geographical Society and in 2016, the Gold Medal of the Royal Town Planning Institute (RTPI). He also received the Senior Scholar Award of the Complex Systems Society in September 2016.",
+      "url": "https://en.wikipedia.org/wiki/Michael_Batty",
+      "fetched": "2026-12-16"
+    },
     "Michael Elowitz": {
       "status": "ok",
       "title": "Michael Elowitz",
@@ -5762,6 +5972,16 @@
       "description": "American biologist",
       "extract": "Michael B. Elowitz is a biologist and professor of Biology, Bioengineering, and Applied Physics at the California Institute of Technology, and investigator at the Howard Hughes Medical Institute. In 2007 he was the recipient of a MacArthur Fellowship for the design of a synthetic gene regulatory network, the Repressilator, which helped initiate the field of synthetic biology. He was the first to show how inherently random effects, or 'noise', in gene expression could be detected and quantified in living cells, leading to a growing recognition of the many roles that noise plays in living cells. His work in Synthetic Biology and Noise represent two foundations of the field of Systems Biology. Since then, his laboratory has contributed to the development of synthetic biological circuits that perform a range of functions inside cells, and revealed biological circuit design principles underlying epigenetic memory, cell fate control, cell-cell communication, and multicellular behaviors.",
       "url": "https://en.wikipedia.org/wiki/Michael_Elowitz",
+      "fetched": "2026-12-16"
+    },
+    "Michael Grieves": {
+      "status": "ok",
+      "title": "Michael Grieves",
+      "pageId": 78221609,
+      "revisionId": 1336164036,
+      "description": "American engineer",
+      "extract": "Michael Grieves is an American scientist, writer, and business executive who is an expert in Product life-cycle management (PLM). His work focuses on virtual product development, including Digital twins, engineering, systems engineering, complex systems, manufacturing, especially additive manufacturing, and operational sustainment.\nHe has published on the topic of Digital twins and related topics, being one of the early advocates of the approach.",
+      "url": "https://en.wikipedia.org/wiki/Michael_Grieves",
       "fetched": "2026-12-16"
     },
     "Michael L. Katz": {
@@ -5796,6 +6016,10 @@
       "description": "Hungarian-British polymath (1891–1976)",
       "extract": "Michael Polanyi (/poʊˈlænji/ poh-LAN-yee; Hungarian: Polányi Mihály; 11 March 1891 – 22 February 1976) was a Hungarian-British polymath active as a physical chemist, philosopher and physician, contributing to fields including materials science, thermodynamics, theoretical biology, economics, sociology, psychology and philosophy of science. Polanyi argued that positivism is a false account of knowing.\nHis wide-ranging research in physical science included chemical kinetics, x-ray diffraction, and adsorption of gases. He pioneered the theory of fibre diffraction analysis in 1921, and the dislocation theory of plastic deformation of ductile metals and other materials in 1934. He emigrated to Germany, in 1926 becoming a chemistry professor at the Kaiser Wilhelm Institute in Berlin, and then in 1933 to England, becoming first a chemistry professor, and then a social sciences professor at the University of Manchester. Two of his students won the Nobel Prize, as did his son. In 1944 Polanyi was elected to the Royal Society.\nThe contributions which Polanyi made to the social sciences include the concept of a polycentric spontaneous order and his rejection of a value neutral conception of liberty. They were developed in the context of his opposition to central planning.",
       "url": "https://en.wikipedia.org/wiki/Michael_Polanyi",
+      "fetched": "2026-12-16"
+    },
+    "Michael Schreckenberg": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Michael Wooldridge (computer scientist)": {
@@ -5918,6 +6142,10 @@
       "description": "American mathematical physicist (1944–2019)",
       "extract": "Mitchell Jay Feigenbaum /ˈfaɪɡənˌbaʊm/ (December 19, 1944 – June 30, 2019) was an American mathematical physicist whose pioneering studies in chaos theory led to the discovery of the Feigenbaum constants.",
       "url": "https://en.wikipedia.org/wiki/Mitchell_Feigenbaum",
+      "fetched": "2026-12-16"
+    },
+    "Mobility network": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Monte Carlo Methods": {
@@ -6058,6 +6286,16 @@
       "description": "Turkish-American psychologist (1906–1988)",
       "extract": "Muzafer Sherif (born Muzaffer Şerif Başoğlu; July 29, 1906 – October 16, 1988) was a Turkish-American social psychologist. He helped develop social judgment theory and realistic conflict theory.\nSherif was a founder of modern social psychology who developed several unique and powerful techniques for understanding social processes, particularly social norms and social conflict. Many of his original contributions to social psychology have been absorbed into the field so fully that his role in the development and discovery has disappeared. Other reformulations of social psychology have taken his contributions for granted, and re-presented his ideas as new.",
       "url": "https://en.wikipedia.org/wiki/Muzafer_Sherif",
+      "fetched": "2026-12-16"
+    },
+    "Nagel–Schreckenberg model": {
+      "status": "ok",
+      "title": "Nagel–Schreckenberg model",
+      "pageId": 27232354,
+      "revisionId": 1359227320,
+      "description": "Traffic simulation model",
+      "extract": "The Nagel–Schreckenberg model is a theoretical model for the simulation of freeway traffic. The model was developed in the early 1990s by the German physicists Kai Nagel and Michael Schreckenberg. It is essentially a simple cellular automaton model for road traffic flow that can reproduce traffic jams, i.e., show a slow down in average car speed when the road is crowded (high density of cars). The model shows how traffic jams can be thought of as an emergent or collective phenomenon due to interactions between cars on the road, when the density of cars is high and so cars are close to each other on average.",
+      "url": "https://en.wikipedia.org/wiki/Nagel%E2%80%93Schreckenberg_model",
       "fetched": "2026-12-16"
     },
     "Nelson Hairston": {
@@ -6520,6 +6758,16 @@
       "description": "Hungarian mathematician (1913–1996)",
       "extract": "Paul Erdős (Hungarian: Erdős Pál [ˈɛrdøːʃ ˈpaːl]; 26 March 1913 – 20 September 1996) was a Hungarian mathematician. He is regarded as one of the most prolific mathematicians and producers of mathematical conjectures in history. Erdős proposed and pursued problems in discrete mathematics, graph theory, number theory, mathematical analysis, approximation theory, set theory, and probability theory. Much of his work centered on discrete mathematics, cracking many previously unsolved problems in the field. He championed and contributed to Ramsey theory, which studies the conditions in which order necessarily appears. Overall, his work leaned towards solving previously open problems, rather than developing or exploring new areas of mathematics.\nHe taught at various universities in the United States and Israel. Erdős's output was prolific; he published around 1,500 mathematical papers during his lifetime, many being collaborations with other mathematicians, making him arguably the most prolific mathematician in history. This prompted the creation of the Erdős number, the number of steps in the shortest path between a mathematician and Erdős in terms of co-authorships.\nHe was known both for his social practice of mathematics, working with more than 500 collaborators, and for his eccentric lifestyle. He firmly believed mathematics to be a social activity, living a nomadic lifestyle with the sole purpose of writing mathematical papers with other mathematicians. He devoted his waking hours to mathematics, even into his later years; he died at a mathematics conference in Warsaw in 1996.",
       "url": "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s",
+      "fetched": "2026-12-16"
+    },
+    "Paul Longley": {
+      "status": "ok",
+      "title": "Paul Longley",
+      "pageId": 26081604,
+      "revisionId": 1391862962,
+      "description": "British geographer (born 1959)",
+      "extract": "Paul A. Longley is a British geographer. He is professor of Geographic Information Science (GIS) at University College London (UCL), UK, where he also directs the ESRC/Smart Data UK Geographic Data Service (GeoDS). Prior to joining UCL in July 2000, he was the professor of geography at the University of Bristol.\nHis research interests are developed around socioeconomic applications of GIScience, and have included projects based on topics such as: geo-temporal demographics and social media usage, fractal analysis of cities, geo-genealogy of family names, retail geography analytics and the effectiveness of public service delivery (specifically health, education and policing). His publications include 18 books and over 150 contributions to refereed journal articles, edited collections and book chapters. He is past editor-in-chief of the academic journal Computers, Environment and Urban Systems and a past co-editor of Environment and Planning B., alongside five current editorial board memberships.\nHe led the Consumer Data Research Centre, the forerunner to GeoDS, from 2013 to 2025, and he has been involved in over 61 research grants, totaling over £31 million, including the £6.5 million award for GeoDS in 2025.\nHe teaches Geographic Information Science and Systems and is a co-author of the best-selling book of that name. He has been involved in the postgraduate supervision of over 50 Ph.D. students. He is a regular contributor to internationally conferences and has held eleven externally funded visiting appointments, and has many extensive teaching commitments.\nIn 2013 he was awarded the Royal Geographical Society Victoria Medal.",
+      "url": "https://en.wikipedia.org/wiki/Paul_Longley",
       "fetched": "2026-12-16"
     },
     "Paul Manneville": {
@@ -6996,6 +7244,16 @@
       "description": "Graph generated by a random process",
       "extract": "In mathematics, random graph is the general term to refer to probability distributions over graphs. Random graphs may be described simply by a probability distribution, or by a random process which generates them. The theory of random graphs lies at the intersection between graph theory and probability theory. From a mathematical perspective, random graphs are used to answer questions about the properties of typical graphs. Its practical applications are found in all areas in which complex networks need to be modeled – many random graph models are thus known, mirroring the diverse types of complex networks encountered in different areas. In a mathematical context, random graph refers almost exclusively to the Erdős–Rényi random graph model. In other contexts, any graph model may be referred to as a random graph.",
       "url": "https://en.wikipedia.org/wiki/Random_graph",
+      "fetched": "2026-12-16"
+    },
+    "Rank–size distribution": {
+      "status": "ok",
+      "title": "Rank–size distribution",
+      "pageId": 10063629,
+      "revisionId": 1377262580,
+      "description": "Statistical distribution",
+      "extract": "Rank–size distribution is the distribution of size by rank, in decreasing order of size. For example, if a data set consists of items of sizes 5, 100, 5, and 8, the rank-size distribution is 100, 8, 5, 5 (ranks 1 through 4). This is also known as the rank–frequency distribution, when the source data are from a frequency distribution. These are particularly of interest when the data vary significantly in scale, such as city size or word frequency. These distributions frequently follow a power law distribution, or less well-known ones such as a stretched exponential function or parabolic fractal distribution, at least approximately for certain ranges of ranks; see below.\nA rank-size distribution is not a probability distribution or cumulative distribution function. Rather, it is a discrete form of a quantile function (inverse cumulative distribution) in reverse order, giving the size of the element at a given rank.",
+      "url": "https://en.wikipedia.org/wiki/Rank%E2%80%93size_distribution",
       "fetched": "2026-12-16"
     },
     "Rate–distortion theory": {
@@ -7554,6 +7812,26 @@
       "url": "https://en.wikipedia.org/wiki/Semantic_network",
       "fetched": "2026-12-16"
     },
+    "Sensor Networks": {
+      "status": "redirect",
+      "title": "Wireless sensor network",
+      "pageId": 1076662,
+      "revisionId": 1390683896,
+      "description": "Group of spatially dispersed and dedicated sensors",
+      "extract": "Wireless sensor networks (WSNs) refer to networks of spatially dispersed and dedicated sensors that monitor and record the physical conditions of the environment and forward the collected data to a central location. WSNs can measure environmental conditions such as temperature, sound, pollution levels, humidity and wind.\nThese are similar to wireless ad hoc networks in the sense that they rely on wireless connectivity and spontaneous formation of networks so that sensor data can be transported wirelessly. WSNs monitor physical conditions, such as temperature, sound, and pressure. Modern networks are bi-directional, both collecting data and enabling control of sensor activity. The development of these networks was motivated by military applications such as battlefield surveillance. Such networks are used in industrial and consumer applications, such as industrial process monitoring and control and machine health monitoring and agriculture.\nA WSN is built of \"nodes\" – from a few to hundreds or thousands, where each node is connected to other sensors. Each such node typically has several parts: a radio transceiver with an internal antenna or connection to an external antenna, a microcontroller, an electronic circuit for interfacing with the sensors and an energy source, usually a battery or an embedded form of energy harvesting. A sensor node might vary in size from a shoebox to (theoretically) a grain of dust, although microscopic dimensions have yet to be realized. Sensor node cost is similarly variable, ranging from a few to hundreds of dollars, depending on node sophistication. Size and cost constraints constrain resources such as energy, memory, computational speed and communications bandwidth. The topology of a WSN can vary from a simple star network to an advanced multi-hop wireless mesh network. Propagation can employ routing or flooding.\nIn computer science and telecommunications, wireless sensor networks are an active research area supporting many workshops and conferences, including the International Workshop on Embedded Networked Sensors (EmNetS), International Conference on Information Processing in Sensor Networks (IPSN), SenSys, MobiCom and European Conference on Wireless Sensor Networks (EWSN). As of 2010, wireless sensor networks had deployed approximately 120 million remote units worldwide. Wireless sensor networks can also be studied by network science.",
+      "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network",
+      "fetched": "2026-12-16"
+    },
+    "Sensor network": {
+      "status": "redirect",
+      "title": "Wireless sensor network",
+      "pageId": 1076662,
+      "revisionId": 1390683896,
+      "description": "Group of spatially dispersed and dedicated sensors",
+      "extract": "Wireless sensor networks (WSNs) refer to networks of spatially dispersed and dedicated sensors that monitor and record the physical conditions of the environment and forward the collected data to a central location. WSNs can measure environmental conditions such as temperature, sound, pollution levels, humidity and wind.\nThese are similar to wireless ad hoc networks in the sense that they rely on wireless connectivity and spontaneous formation of networks so that sensor data can be transported wirelessly. WSNs monitor physical conditions, such as temperature, sound, and pressure. Modern networks are bi-directional, both collecting data and enabling control of sensor activity. The development of these networks was motivated by military applications such as battlefield surveillance. Such networks are used in industrial and consumer applications, such as industrial process monitoring and control and machine health monitoring and agriculture.\nA WSN is built of \"nodes\" – from a few to hundreds or thousands, where each node is connected to other sensors. Each such node typically has several parts: a radio transceiver with an internal antenna or connection to an external antenna, a microcontroller, an electronic circuit for interfacing with the sensors and an energy source, usually a battery or an embedded form of energy harvesting. A sensor node might vary in size from a shoebox to (theoretically) a grain of dust, although microscopic dimensions have yet to be realized. Sensor node cost is similarly variable, ranging from a few to hundreds of dollars, depending on node sophistication. Size and cost constraints constrain resources such as energy, memory, computational speed and communications bandwidth. The topology of a WSN can vary from a simple star network to an advanced multi-hop wireless mesh network. Propagation can employ routing or flooding.\nIn computer science and telecommunications, wireless sensor networks are an active research area supporting many workshops and conferences, including the International Workshop on Embedded Networked Sensors (EmNetS), International Conference on Information Processing in Sensor Networks (IPSN), SenSys, MobiCom and European Conference on Wireless Sensor Networks (EWSN). As of 2010, wireless sensor networks had deployed approximately 120 million remote units worldwide. Wireless sensor networks can also be studied by network science.",
+      "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network",
+      "fetched": "2026-12-16"
+    },
     "Sergey Brin": {
       "status": "ok",
       "title": "Sergey Brin",
@@ -7680,6 +7958,36 @@
       "description": "Routing methods for networks with short node paths",
       "extract": "In network theory, small-world routing refers to routing methods for small-world networks. Networks of this type are peculiar in that relatively short paths exist between any two nodes. Determining these paths, however, can be a difficult problem from the perspective of an individual routing node in the network if no further information is known about the network as a whole.",
       "url": "https://en.wikipedia.org/wiki/Small-world_routing",
+      "fetched": "2026-12-16"
+    },
+    "Smart Cities": {
+      "status": "redirect",
+      "title": "Smart city",
+      "pageId": 12592050,
+      "revisionId": 1391387898,
+      "description": "City using integrated information and communication technology",
+      "extract": "A smart city is an urban model that leverages technology, human capital, and governance to improve sustainability, efficiency, and social inclusion, which are considered goals for cities of the future. Smart cities use digital technology to collect data and operate services. Data is collected from citizens, devices, buildings, or cameras. Smart city applications are diverse and include, but are not limited to, traffic and transportation systems, power plants, utilities, urban forestry, water supply networks, waste disposal, criminal investigations, information systems, schools, libraries, hospitals, and other community services. The foundation of a smart city is built on the integration of people, technology, and processes, which connect and interact across sectors such as healthcare, transportation, education, infrastructure, etc. Smart cities are characterized by the ways in which their local governments monitor, analyze, plan, and govern the city. In a smart city, data sharing extends to businesses, citizens, and other third parties who can derive benefit from using that data. The three largest sources of spending associated with smart cities as of 2022 were visual surveillance, public transit, and outdoor lighting.\nSmart cities integrate Information and Communication Technologies (ICT), and devices connected to the Internet of things (IOT) network to optimize city services and connect to citizens. ICT can enhance the quality, performance, and interactivity of urban services, reduce costs and resource consumption, and to increase contact between citizens and government. Smart city applications manage urban flows and allow for real-time responses. A smart city may be more prepared to respond to challenges than one with a conventional \"transactional\" relationship with its citizens. Yet, the term is open to many interpretations. Many cities have already adopted some sort of smart city technology.\nSmart city initiatives have been criticized as driven by corporations, poorly adapted to residents' needs, as largely unsuccessful, and as a move toward totalitarian surveillance.",
+      "url": "https://en.wikipedia.org/wiki/Smart_city",
+      "fetched": "2026-12-16"
+    },
+    "Smart cities": {
+      "status": "redirect",
+      "title": "Smart city",
+      "pageId": 12592050,
+      "revisionId": 1391387898,
+      "description": "City using integrated information and communication technology",
+      "extract": "A smart city is an urban model that leverages technology, human capital, and governance to improve sustainability, efficiency, and social inclusion, which are considered goals for cities of the future. Smart cities use digital technology to collect data and operate services. Data is collected from citizens, devices, buildings, or cameras. Smart city applications are diverse and include, but are not limited to, traffic and transportation systems, power plants, utilities, urban forestry, water supply networks, waste disposal, criminal investigations, information systems, schools, libraries, hospitals, and other community services. The foundation of a smart city is built on the integration of people, technology, and processes, which connect and interact across sectors such as healthcare, transportation, education, infrastructure, etc. Smart cities are characterized by the ways in which their local governments monitor, analyze, plan, and govern the city. In a smart city, data sharing extends to businesses, citizens, and other third parties who can derive benefit from using that data. The three largest sources of spending associated with smart cities as of 2022 were visual surveillance, public transit, and outdoor lighting.\nSmart cities integrate Information and Communication Technologies (ICT), and devices connected to the Internet of things (IOT) network to optimize city services and connect to citizens. ICT can enhance the quality, performance, and interactivity of urban services, reduce costs and resource consumption, and to increase contact between citizens and government. Smart city applications manage urban flows and allow for real-time responses. A smart city may be more prepared to respond to challenges than one with a conventional \"transactional\" relationship with its citizens. Yet, the term is open to many interpretations. Many cities have already adopted some sort of smart city technology.\nSmart city initiatives have been criticized as driven by corporations, poorly adapted to residents' needs, as largely unsuccessful, and as a move toward totalitarian surveillance.",
+      "url": "https://en.wikipedia.org/wiki/Smart_city",
+      "fetched": "2026-12-16"
+    },
+    "Smart city": {
+      "status": "ok",
+      "title": "Smart city",
+      "pageId": 12592050,
+      "revisionId": 1391387898,
+      "description": "City using integrated information and communication technology",
+      "extract": "A smart city is an urban model that leverages technology, human capital, and governance to improve sustainability, efficiency, and social inclusion, which are considered goals for cities of the future. Smart cities use digital technology to collect data and operate services. Data is collected from citizens, devices, buildings, or cameras. Smart city applications are diverse and include, but are not limited to, traffic and transportation systems, power plants, utilities, urban forestry, water supply networks, waste disposal, criminal investigations, information systems, schools, libraries, hospitals, and other community services. The foundation of a smart city is built on the integration of people, technology, and processes, which connect and interact across sectors such as healthcare, transportation, education, infrastructure, etc. Smart cities are characterized by the ways in which their local governments monitor, analyze, plan, and govern the city. In a smart city, data sharing extends to businesses, citizens, and other third parties who can derive benefit from using that data. The three largest sources of spending associated with smart cities as of 2022 were visual surveillance, public transit, and outdoor lighting.\nSmart cities integrate Information and Communication Technologies (ICT), and devices connected to the Internet of things (IOT) network to optimize city services and connect to citizens. ICT can enhance the quality, performance, and interactivity of urban services, reduce costs and resource consumption, and to increase contact between citizens and government. Smart city applications manage urban flows and allow for real-time responses. A smart city may be more prepared to respond to challenges than one with a conventional \"transactional\" relationship with its citizens. Yet, the term is open to many interpretations. Many cities have already adopted some sort of smart city technology.\nSmart city initiatives have been criticized as driven by corporations, poorly adapted to residents' needs, as largely unsuccessful, and as a move toward totalitarian surveillance.",
+      "url": "https://en.wikipedia.org/wiki/Smart_city",
       "fetched": "2026-12-16"
     },
     "Social Influence": {
@@ -7834,6 +8142,16 @@
       "description": "Mathematical theory",
       "extract": "Solomonoff's theory of inductive inference in philosophy is a method of evaluating scientific models according to their description length. According to the theory, the best possible model is the shortest algorithm that generates the empirical data under consideration. In addition to the choice of data, other assumptions are that, to avoid the post-hoc fallacy, the programming language must be chosen prior to the data and that the environment being observed is generated by an unknown algorithm. This is also called a theory of induction. Due to its basis in the dynamical (state-space model) character of Algorithmic Information Theory, it encompasses statistical as well as dynamical information criteria for model selection. It was introduced by Ray Solomonoff, based on probability theory and theoretical computer science. In essence, Solomonoff's induction derives the posterior probability of any computable theory, given a sequence of observed data. This posterior probability is derived from Bayes' rule and some universal prior, that is, a prior that assigns a positive probability to any computable theory.\nSolomonoff proved that this induction is incomputable (or more precisely, lower semi-computable), but noted that \"this incomputability is of a very benign kind\", and that it \"in no way inhibits its use for practical prediction\" (as it can be approximated from below more accurately with more computational resources). It is only \"incomputable\" in the benign sense that no scientific consensus is able to prove that the best current scientific theory is the best of all possible theories. However, Solomonoff's theory does provide an objective criterion for deciding among the current scientific theories explaining a given set of observations.\nSolomonoff's induction naturally formalizes Occam's razor by assigning larger prior credences to theories that require a shorter algorithmic description.",
       "url": "https://en.wikipedia.org/wiki/Solomonoff's_theory_of_inductive_inference",
+      "fetched": "2026-12-16"
+    },
+    "Space syntax": {
+      "status": "ok",
+      "title": "Space syntax",
+      "pageId": 174704,
+      "revisionId": 1383383626,
+      "description": "Theories in architecture and urban planning",
+      "extract": "Space syntax is a set of theories and techniques for the analysis of spatial configurations. It was conceived by Bill Hillier, Julienne Hanson, and colleagues at The Bartlett, University College London in the late 1970s to early 1980s to develop insights into the mutually constructive relation between society and space. As space syntax has evolved, certain measures have been found to correlate with human spatial behaviour, and space syntax has thus come to be used to forecast likely effects of architectural and urban space on users.",
+      "url": "https://en.wikipedia.org/wiki/Space_syntax",
       "fetched": "2026-12-16"
     },
     "Spatial network": {
@@ -8562,6 +8880,30 @@
       "url": "https://en.wikipedia.org/wiki/Trade",
       "fetched": "2026-12-16"
     },
+    "Traffic": {
+      "status": "ok",
+      "title": "Traffic",
+      "pageId": 43081,
+      "revisionId": 1387745827,
+      "description": "Movement of vehicles and pedestrians along land routes",
+      "extract": "Traffic is the movement of vehicles and pedestrians along land routes.\nTraffic laws govern and regulate traffic, while rules of the road include traffic laws and informal rules that may have developed over time to facilitate the orderly and timely flow of traffic. Organized traffic generally has well-established priorities, lanes, right-of-way, and traffic control at intersections. (International Regulations for Preventing Collisions at Sea govern the oceans and influence some laws for navigating domestic waters.)\nTraffic is formally organized in many jurisdictions, with marked lanes, junctions, intersections, interchanges, traffic signals, cones, or signs. Traffic is often classified by type: heavy motor vehicle (e.g., car, truck), other vehicle (e.g., moped, bicycle), and pedestrian. Different classes may share speed limits and easement, or may be segregated. Some jurisdictions may have very detailed and complex rules of the road while others rely more on drivers' common sense and willingness to cooperate.\nOrganization typically produces a better combination of travel safety and efficiency. Events which disrupt the flow and may cause traffic to degenerate into a disorganized mess include road construction, collisions, and debris in the roadway. On particularly busy freeways, a minor disruption may persist in a phenomenon known as traffic waves. A complete breakdown of organization may result in traffic congestion and gridlock. Simulations of organized traffic frequently involve queuing theory, stochastic processes and equations of mathematical physics applied to traffic flow.",
+      "url": "https://en.wikipedia.org/wiki/Traffic",
+      "fetched": "2026-12-16"
+    },
+    "Traffic Flow": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Traffic flow": {
+      "status": "ok",
+      "title": "Traffic flow",
+      "pageId": 2831127,
+      "revisionId": 1382872022,
+      "description": "Study of interactions between travellers and infrastructure",
+      "extract": "In transportation engineering, traffic flow is the study of interactions between travellers (including pedestrians, cyclists, drivers, and their vehicles) and infrastructure (including highways, signage, and traffic control devices), with the aim of understanding and developing an optimal transport network with efficient movement of traffic and minimal traffic congestion problems.\nThe foundation for modern traffic flow analysis dates back to the 1920s with Frank Knight's analysis of traffic equilibrium, further developed by Wardrop in 1952. Despite advances in computing, a universally satisfactory theory applicable to real-world conditions remains elusive. Current models blend empirical and theoretical techniques to forecast traffic and identify congestion areas, considering variables like vehicle use and land changes.\nTraffic flow is influenced by the complex interactions of vehicles, displaying behaviors such as cluster formation and shock wave propagation. Key traffic stream variables include speed, flow, and density, which are interconnected. Free-flowing traffic is characterized by fewer than 12 vehicles per mile per lane, whereas higher densities can lead to unstable conditions and persistent stop-and-go traffic. Models and diagrams, such as time-space diagrams, help visualize and analyze these dynamics. Traffic flow analysis can be approached at different scales: microscopic (individual vehicle behavior), macroscopic (fluid dynamics-like models), and mesoscopic (probability functions for vehicle distributions). Empirical approaches, such as those outlined in the Highway Capacity Manual, are commonly used by engineers to model and forecast traffic flow, incorporating factors like fuel consumption and emissions.\nThe kinematic wave model, introduced by Lighthill and Whitham in 1955, is a cornerstone of traffic flow theory, describing the propagation of traffic waves and impact of bottlenecks. Bottlenecks, whether stationary or moving, significantly disrupt flow and reduce roadway capacity. The Federal Highway Authority attributes 40% of congestion to bottlenecks. Classical traffic flow theories include the Lighthill-Whitham-Richards model and various car-following models that describe how vehicles interact in traffic streams. An alternative theory, Kerner's three-phase traffic theory, suggests a range of capacities at bottlenecks rather than a single value. The Newell-Daganzo merge model and car-following models further refine our understanding of traffic dynamics and are instrumental in modern traffic engineering and simulation.",
+      "url": "https://en.wikipedia.org/wiki/Traffic_flow",
+      "fetched": "2026-12-16"
+    },
     "Tragedy of the commons": {
       "status": "ok",
       "title": "Tragedy of the commons",
@@ -8580,6 +8922,30 @@
       "description": "Non-parametric statistic on information transfer",
       "extract": "Transfer entropy is a non-parametric statistic measuring the amount of directed (time-asymmetric) transfer of information between two random processes. Transfer entropy from a process X to another process Y is the amount of uncertainty reduced in future values of Y by knowing the past values of X given past values of Y. More specifically, if Xt and Yt for t∈ℕ denote two random processes and the amount of information is measured using Shannon's entropy, the transfer entropy can be written as: [equation omitted — see the article]\nwhere H(X) is Shannon's entropy of X. The above definition of transfer entropy has been extended by other types of entropy measures such as Rényi entropy.\nTransfer entropy is conditional mutual information, with the history of the influenced variable Yt−1:t−L in the condition: [equation omitted — see the article]\nTransfer entropy reduces to Granger causality for vector auto-regressive processes. Hence, it is advantageous when the model assumption of Granger causality doesn't hold, for example, analysis of non-linear signals. However, it usually requires more samples for accurate estimation. The probabilities in the entropy formula can be estimated using different approaches (binning, nearest neighbors) or, in order to reduce complexity, using a non-uniform embedding. While it was originally defined for bivariate analysis, transfer entropy has been extended to multivariate forms, either conditioning on other potential source variables or considering transfer from a collection of sources, although these forms require more samples again.\nTransfer entropy has been used for estimation of functional connectivity of neurons, social influence in social networks and statistical causality between armed conflict events. Transfer entropy is a finite version of the directed information which was defined in 1990 by James Massey as I(Xn→Yn)=∑i=1nI(Xi;Yi|Yi−1), where Xn denotes the vector X1,X2,...,Xn and Yn denotes Y1,Y2,...,Yn. The directed information places an important role in characterizing the fundamental limits (channel capacity) of communication channels with or without feedback and gambling with causal side information.",
       "url": "https://en.wikipedia.org/wiki/Transfer_entropy",
+      "fetched": "2026-12-16"
+    },
+    "Transport": {
+      "status": "ok",
+      "title": "Transport",
+      "pageId": 18580879,
+      "revisionId": 1389730196,
+      "description": "Movement of goods or people between locations",
+      "extract": "Transport (in British English) or transportation (in American English) is the intentional movement of humans, animals, and goods from one location to another. Modes of transport include air, land (rail and road), water, cable, pipelines, and space. The field can be divided into infrastructure, vehicles, and operations. Transport enables human trade, which is essential for the development of civilizations.\nTransport infrastructure consists of fixed installations, including roads, railways, airways, waterways, canals, and pipelines, as well as terminals such as airports, railway stations, bus stations, warehouses, trucking terminals, refueling depots (including fuel docks and fuel stations), and seaports. Terminals may be used both for the interchange of passengers and cargo and for maintenance.\nMeans of transport are any of the different kinds of transport facilities used to carry people or cargo. They may include vehicles, riding animals, and pack animals. Vehicles may include wagons, automobiles, bicycles, buses, trains, trucks, helicopters, watercraft, spacecraft, and aircraft.\nMobility is concerned with the experience around transportation services, including aspects such as availability, information, usability, accessibility, and affordability (as in right to mobility).",
+      "url": "https://en.wikipedia.org/wiki/Transport",
+      "fetched": "2026-12-16"
+    },
+    "Transport network": {
+      "status": "redirect",
+      "title": "Transport network analysis",
+      "pageId": 1457428,
+      "revisionId": 1390488939,
+      "description": "Spatial analysis tools for geographic networks",
+      "extract": "A transport network, or transportation network, is a network or graph in geographic space, describing an infrastructure that permits and constrains movement or flow. Examples include but are not limited to road networks, rail networks, air routes, pipelines, aqueducts, and power lines. The digital representation of these networks, and the methods for their analysis, is a core part of spatial analysis, geographic information systems, public utilities, and transport engineering.\nTransport network analysis is a specialization of network science that focuses on transport networks. Generally, speaking, network analysis is an application of the theories and algorithms of graph theory and is a form of proximity analysis.",
+      "url": "https://en.wikipedia.org/wiki/Transport_network_analysis",
+      "fetched": "2026-12-16"
+    },
+    "Transportation Systems": {
+      "status": "missing",
       "fetched": "2026-12-16"
     },
     "Triadic closure": {
@@ -8640,6 +9006,114 @@
       "description": "Type of Turing machine",
       "extract": "In computer science, a universal Turing machine (UTM) is a Turing machine capable of computing any computable sequence, as described by Alan Turing in his seminal paper \"On Computable Numbers, with an Application to the Entscheidungsproblem\". Or, in other words, a Turing machine that is capable of simulating any other specialized Turing machines.\nCommon sense might say that a universal machine is impossible, but Turing proves that it is possible. He suggested that we may compare a human in the process of computing a real number to a machine that is only capable of a finite number of conditions ⁠q1,q2,…,qR⁠; which will be called \"m-configurations\". He then described the operation of such machine, as described below, and argued:\nTuring introduced the idea of such a machine in 1936–1937.",
       "url": "https://en.wikipedia.org/wiki/Universal_Turing_machine",
+      "fetched": "2026-12-16"
+    },
+    "Urban Analytics": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Urban Growth": {
+      "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Urban Scaling": {
+      "status": "redirect",
+      "title": "Urban scaling",
+      "pageId": 77227525,
+      "revisionId": 1384687527,
+      "description": "Scientific field studying cities as complex systems",
+      "extract": "Urban scaling is an area of research within the study of cities as complex systems. It examines how various urban indicators change systematically with city size.\nThe literature on urban scaling was motivated by the success of scaling theory in biology, itself motivated in turn by the success of scaling in physics. Crucial insights from scaling analysis applied to a system can emerge from finding power-law function relationships between variables of interest and the size of the system (as opposed to finding power-law probability distributions). Power-laws have an implicit self-similarity which suggests universal mechanisms at work, which in turn supports the search for fundamental laws. The study of power-laws is closely linked to the study of critical phenomena in physics, in which emergent properties and scale invariance are central and organizing concepts. These concepts resurface in the study of complex systems, and are of particular importance in the urban scaling framework.\nThe phenomenon of scaling in biology is often referred to as allometric scaling. Some of these relationships were studied by Galileo (e.g., in terms of the area width of animals' legs as a function of their mass) and then studied a century ago by Max Kleiber (see Kleiber's law) in terms of the relationship between basal metabolic rate and mass. A theoretical explanation of allometric scaling laws in biology was provided by the metabolic theory of ecology.\nThe application of scaling in the context of cities is inspired by the idea that, in cities, urban activities are emergent phenomena emerging from the interactions of many individuals in close physical proximity. This is in contrast to applying scaling to countries or other social group delineations, which are more ad-hoc sociological constructions. The expectation is that collective effects in cities should result in the form of large-scale quantitative urban regularities that ought to hold across cultures, countries and history. If such regularities are observed, then it would support the search for a general mathematical theory of cities.\nIndeed, Luís M. A. Bettencourt, Geoffrey West, and Jose Lobo's seminal work demonstrated that many urban indicators are associated with population size through a power-law relationship, in which socio-economic quantities tend to scale superlinearly, while measures of infrastructure (such as the number of gas stations) scale sublinearly with population size. They argued for a quantitative, predictive framework to understand cities as collective wholes, guiding urban policy, improving sustainability, and managing urban growth.\nThe literature has grown, with many theoretical explanations for these emergent power-laws. Ribeiro and Rybski summarized these in their paper \"Mathematical models to explain the origin of urban scaling laws\". Examples include Arbesman et al.'s 2009 model, Bettencourt's 2013 model, Gomez-Lievano et al.'s 2017 model, and Yang et al.'s 2019 model, among others (see for a more thorough review of the models ). The ultimate explanation of scaling laws observed in cities is still debated.\nRecent studies argue that the scaling of urban indicators reflects how cities are embedded in commuting networks: inter-city commuter flows help explain urban wealth scaling; inter-city firm connections help explain why some cities outperform population-based predictions of economic output and innovation; disease incidence across cities is also shaped by the strength of commuting ties; and commuter inflows also contribute to the scaling of urban crime.",
+      "url": "https://en.wikipedia.org/wiki/Urban_scaling",
+      "fetched": "2026-12-16"
+    },
+    "Urban area": {
+      "status": "ok",
+      "title": "Urban area",
+      "pageId": 764593,
+      "revisionId": 1390750824,
+      "description": "Human settlement",
+      "extract": "An urban area, also known as a built-up area or urban agglomeration, is a human settlement with a high population density and an infrastructure of built environment. Urban areas originate through urbanization, and researchers categorize them as cities, towns, conurbations or suburbs. In urbanism, the term \"urban area\" contrasts to rural areas such as villages and hamlets. In urban sociology or urban anthropology, it often contrasts with natural environment.\nThe development of earlier predecessors of modern urban areas during the urban revolution of the 4th millennium BC led to the formation of human civilization and ultimately to modern urban planning, which along with other human activities such as exploitation of natural resources has led to a human impact on the environment.",
+      "url": "https://en.wikipedia.org/wiki/Urban_area",
+      "fetched": "2026-12-16"
+    },
+    "Urban growth": {
+      "status": "redirect",
+      "title": "Urban sprawl",
+      "pageId": 655311,
+      "revisionId": 1388645487,
+      "description": "Expansion of auto-oriented, low-density development in suburbs",
+      "extract": "Urban sprawl (also known as suburban sprawl or urban encroachment) is defined as \"the rapid expansion of the geographic extent of cities and towns, often characterized by low-density residential housing, single-use zoning, and increased reliance on the private automobile for transportation\". Urban sprawl has been described as the unrestricted spread over large expanses of land around an urban area of housing, commercial development, and roads, with little concern for very dense urban planning.\nUrban sprawl refers to a special form of urbanization, and it relates to the social and environmental consequences associated with such development. In modern times some suburban areas described as \"sprawl\" have less detached housing and higher density than the nearby core city. Medieval suburbs suffered from the loss of protection of city walls, before the advent of industrial warfare. Sometimes the urban areas described as the most \"sprawling\" are the most densely populated.\nThe modern disadvantages and costs of urban sprawl include increased travel time, transport costs, pollution, and destruction of the countryside. The revenue for building and maintaining urban infrastructure in these areas is gained mostly through property and sales taxes. Most jobs in the US are now located in suburbs generating much of the revenue.\nIn Europe, the term peri-urbanisation is often used to denote similar dynamics and phenomena, but the term urban sprawl is currently being used by the European Environment Agency. There is widespread disagreement about what constitutes sprawl and how to quantify it. For example, some commentators measure sprawl by residential density, using the average residential units per acre in a given area. Others associate it with decentralization (spread of population without a well-defined centre), discontinuity (leapfrogging development, as defined below), segregation of uses, and so forth.\nThe term urban sprawl is highly politicized and almost always has negative connotations. It is criticized for causing environmental degradation, intensifying segregation, and undermining the vitality of existing urban areas, and is attacked on aesthetic grounds. Few people openly support urban sprawl as such, due to the pejorative connotations of the term. The term has become a rallying cry for managing urban growth.",
+      "url": "https://en.wikipedia.org/wiki/Urban_sprawl",
+      "fetched": "2026-12-16"
+    },
+    "Urban informatics": {
+      "status": "ok",
+      "title": "Urban informatics",
+      "pageId": 47639409,
+      "revisionId": 1382036833,
+      "description": null,
+      "extract": "Urban informatics refers to the study of people creating, applying and using information and communication technology and data in the context of cities and urban environments. It sits at the conjunction of urban science, geomatics, and informatics, with an ultimate goal of creating more smart and sustainable cities. Various definitions are available, some provided in the Definitions section.\nAlthough first mentions of the term date back as early as 1987, urban informatics did not emerge as a notable field of research and practice until 2006 (see History section). Since then, the emergence and growing popularity of ubiquitous computing, open data and big data analytics, as well as smart cities, contributed to a surge in interest in urban informatics, not just from academics but also from industry and city governments seeking to explore and apply the possibilities and opportunities of urban informatics.",
+      "url": "https://en.wikipedia.org/wiki/Urban_informatics",
+      "fetched": "2026-12-16"
+    },
+    "Urban metabolism": {
+      "status": "ok",
+      "title": "Urban metabolism",
+      "pageId": 18363322,
+      "revisionId": 1385459791,
+      "description": "Model of the flows of materials and energy in cities",
+      "extract": "Urban metabolism (UM) is a model to facilitate the description and analysis of the flows of the materials and energy within cities, such as undertaken in a material flow analysis of a city. It provides researchers with a metaphorical framework to study the interactions of natural and human systems in specific regions. From the beginning, researchers have adjusted the parameters of urban metabolism models.\nC. Kennedy and fellow researchers have produced a clear definition in the 2007 paper The Changing Metabolism of Cities claiming that urban metabolism is \"the sum total of the technical and socio-economic process that occur in cities, resulting in growth, production of energy and elimination of waste.\" With the growing concern of climate change and atmospheric degradation, the use of the urban metabolism model has become a key element in determining and maintaining sustainability and health in cities around the world. Urban metabolism provides a unified or holistic viewpoint to encompass all of the activities of a city in a single model.",
+      "url": "https://en.wikipedia.org/wiki/Urban_metabolism",
+      "fetched": "2026-12-16"
+    },
+    "Urban planning": {
+      "status": "ok",
+      "title": "Urban planning",
+      "pageId": 46212943,
+      "revisionId": 1391619512,
+      "description": "Technical process of land use and urban design",
+      "extract": "Urban planning (also called city planning or town planning in some contexts) is the process of developing and designing plans for land use and the built environment, including air, water, and the infrastructure passing into and out of urban areas, such as transportation, communications, and power distribution networks, and their accessibility. Traditionally, urban planning followed a top-down approach in master planning the physical layout of human settlements. The primary concern was the public welfare, which included considerations of efficiency, sanitation, protection and use of the environment, as well as taking account of effects of the master plans on the social and economic activities. Over time, urban planning has adopted a focus on the social and environmental \"bottom lines\" that focus on using planning as a tool to improve the health and well-being of people and maintain sustainability standards. In the mid-20th century, urban planning experts such as Jane Jacobs called on urban planners to take resident experiences and needs more into consideration.\nUrban planning answers questions about how people will live, work, and play in a given area and thus, guides orderly development in urban, suburban, and rural areas. Although predominantly concerned with the planning of settlements and communities, urban planners are also responsible for planning the efficient transportation of goods, resources, people, and waste. The distribution of basic necessities such as water and electricity; a sense of inclusion and opportunity for people of all kinds, cultures, and needs; economic growth or business development; improving health and conserving areas of natural environmental significance that actively contribute to reducing CO2 emissions as well as protecting heritage structures and built environments. Since most urban planning teams consist of highly educated individuals who work for city governments, recent debates focus on how to involve more community members in city planning processes.\nUrban planning is an interdisciplinary field that includes civil engineering, architecture, human geography, social science and design sciences. Practitioners of urban planning use research and analysis, strategic thinking, engineering architecture, urban design, public consultation, policy recommendations, implementation and management. It is closely related to the field of urban design and some urban planners provide designs for streets, parks, buildings and other urban areas. Urban planners work with the cognate fields of civil engineering, landscape architecture, architecture, and public administration to achieve strategic, policy and sustainability goals. Early urban planners were often members of these cognate fields though in the 21st century, urban planning is a separate, independent professional discipline. The discipline of urban planning is the broader category that includes different sub-fields such as land-use planning, zoning, economic development, environmental planning, and transportation planning. Creating the plans requires a thorough understanding of penal codes and zonal codes of planning.\nAnother important aspect of urban planning is that projects range from the large-scale planning of new towns and Greenfield projects to the transformation and renewal of existing cities, neighborhoods, and public spaces. Pierre Charles L'Enfant and Lúcio Costa are known for planning new capital cities, while Daniel Burnham's Plan of Chicago, Georges-Eugene Haussmann's renovation of Paris, and the urban renewal projects of Robert Moses exemplify the large-scale reshaping of existing urban environments. Although many of Le Corbusier's urban plans were never realized, his ideas profoundly influenced twentieth-century urban planning.",
+      "url": "https://en.wikipedia.org/wiki/Urban_planning",
+      "fetched": "2026-12-16"
+    },
+    "Urban scaling": {
+      "status": "ok",
+      "title": "Urban scaling",
+      "pageId": 77227525,
+      "revisionId": 1384687527,
+      "description": "Scientific field studying cities as complex systems",
+      "extract": "Urban scaling is an area of research within the study of cities as complex systems. It examines how various urban indicators change systematically with city size.\nThe literature on urban scaling was motivated by the success of scaling theory in biology, itself motivated in turn by the success of scaling in physics. Crucial insights from scaling analysis applied to a system can emerge from finding power-law function relationships between variables of interest and the size of the system (as opposed to finding power-law probability distributions). Power-laws have an implicit self-similarity which suggests universal mechanisms at work, which in turn supports the search for fundamental laws. The study of power-laws is closely linked to the study of critical phenomena in physics, in which emergent properties and scale invariance are central and organizing concepts. These concepts resurface in the study of complex systems, and are of particular importance in the urban scaling framework.\nThe phenomenon of scaling in biology is often referred to as allometric scaling. Some of these relationships were studied by Galileo (e.g., in terms of the area width of animals' legs as a function of their mass) and then studied a century ago by Max Kleiber (see Kleiber's law) in terms of the relationship between basal metabolic rate and mass. A theoretical explanation of allometric scaling laws in biology was provided by the metabolic theory of ecology.\nThe application of scaling in the context of cities is inspired by the idea that, in cities, urban activities are emergent phenomena emerging from the interactions of many individuals in close physical proximity. This is in contrast to applying scaling to countries or other social group delineations, which are more ad-hoc sociological constructions. The expectation is that collective effects in cities should result in the form of large-scale quantitative urban regularities that ought to hold across cultures, countries and history. If such regularities are observed, then it would support the search for a general mathematical theory of cities.\nIndeed, Luís M. A. Bettencourt, Geoffrey West, and Jose Lobo's seminal work demonstrated that many urban indicators are associated with population size through a power-law relationship, in which socio-economic quantities tend to scale superlinearly, while measures of infrastructure (such as the number of gas stations) scale sublinearly with population size. They argued for a quantitative, predictive framework to understand cities as collective wholes, guiding urban policy, improving sustainability, and managing urban growth.\nThe literature has grown, with many theoretical explanations for these emergent power-laws. Ribeiro and Rybski summarized these in their paper \"Mathematical models to explain the origin of urban scaling laws\". Examples include Arbesman et al.'s 2009 model, Bettencourt's 2013 model, Gomez-Lievano et al.'s 2017 model, and Yang et al.'s 2019 model, among others (see for a more thorough review of the models ). The ultimate explanation of scaling laws observed in cities is still debated.\nRecent studies argue that the scaling of urban indicators reflects how cities are embedded in commuting networks: inter-city commuter flows help explain urban wealth scaling; inter-city firm connections help explain why some cities outperform population-based predictions of economic output and innovation; disease incidence across cities is also shaped by the strength of commuting ties; and commuter inflows also contribute to the scaling of urban crime.",
+      "url": "https://en.wikipedia.org/wiki/Urban_scaling",
+      "fetched": "2026-12-16"
+    },
+    "Urban science": {
+      "status": "ok",
+      "title": "Urban science",
+      "pageId": 32827122,
+      "revisionId": 1376300013,
+      "description": "Interdisciplinary field of study",
+      "extract": "Urban science is an interdisciplinary field that studies diverse urban issues and problems. Based on research findings of various disciplines such as history, economics, sociology, administration, architecture, urban engineering, transportation engineering, landscape architecture, environmental engineering, and geo-informatics, it aims to produce both theoretical and practical knowledge that contributes to understanding and solving urban issues in contemporary society.\nUrban science uses a computational understanding of city systems to evaluate how they work and how they grow and change. Its aim is to make cities more habitable, resilient, and sustainable.",
+      "url": "https://en.wikipedia.org/wiki/Urban_science",
+      "fetched": "2026-12-16"
+    },
+    "Urban sprawl": {
+      "status": "ok",
+      "title": "Urban sprawl",
+      "pageId": 655311,
+      "revisionId": 1388645487,
+      "description": "Expansion of auto-oriented, low-density development in suburbs",
+      "extract": "Urban sprawl (also known as suburban sprawl or urban encroachment) is defined as \"the rapid expansion of the geographic extent of cities and towns, often characterized by low-density residential housing, single-use zoning, and increased reliance on the private automobile for transportation\". Urban sprawl has been described as the unrestricted spread over large expanses of land around an urban area of housing, commercial development, and roads, with little concern for very dense urban planning.\nUrban sprawl refers to a special form of urbanization, and it relates to the social and environmental consequences associated with such development. In modern times some suburban areas described as \"sprawl\" have less detached housing and higher density than the nearby core city. Medieval suburbs suffered from the loss of protection of city walls, before the advent of industrial warfare. Sometimes the urban areas described as the most \"sprawling\" are the most densely populated.\nThe modern disadvantages and costs of urban sprawl include increased travel time, transport costs, pollution, and destruction of the countryside. The revenue for building and maintaining urban infrastructure in these areas is gained mostly through property and sales taxes. Most jobs in the US are now located in suburbs generating much of the revenue.\nIn Europe, the term peri-urbanisation is often used to denote similar dynamics and phenomena, but the term urban sprawl is currently being used by the European Environment Agency. There is widespread disagreement about what constitutes sprawl and how to quantify it. For example, some commentators measure sprawl by residential density, using the average residential units per acre in a given area. Others associate it with decentralization (spread of population without a well-defined centre), discontinuity (leapfrogging development, as defined below), segregation of uses, and so forth.\nThe term urban sprawl is highly politicized and almost always has negative connotations. It is criticized for causing environmental degradation, intensifying segregation, and undermining the vitality of existing urban areas, and is attacked on aesthetic grounds. Few people openly support urban sprawl as such, due to the pejorative connotations of the term. The term has become a rallying cry for managing urban growth.",
+      "url": "https://en.wikipedia.org/wiki/Urban_sprawl",
+      "fetched": "2026-12-16"
+    },
+    "Urbanization": {
+      "status": "ok",
+      "title": "Urbanization",
+      "pageId": 56114,
+      "revisionId": 1390490749,
+      "description": "Process of population movement to cities",
+      "extract": "Urbanization (or urbanisation in British English) is the process by which human settlements are formed and become larger as more people live, recreate and work in cities and towns. It describes the population shift from rural to urban areas, the corresponding decrease in the proportion of people living in rural areas, and the ways in which societies and culture adapt to this change.\nRather than strictly referring to the absolute number of people living in urban environments, Urbanization refers to the proportion of the total national population living in areas classified as urban.“It is predicted that by 2050, about 77% of the developing world and 96% of the developed world will be urbanized.”. This is predicted to generate artificial scarcities of land, lack of drinking water, playgrounds and other essential resources for most urban dwellers. The predicted urban population growth is equivalent to approximately 3 billion urbanites by 2050, much of which will occur in Africa and Asia. Notably, the United Nations has also recently projected that nearly all global population growth from 2017 to 2030 will take place in cities, with about 1.1 billion new urbanites over the next 10 years. In the long term, urbanization is expected to significantly impact the quality of life in negative ways.\nUrbanization is relevant to a range of disciplines, including urban planning, geography, sociology, architecture, economics, education, statistics, and public health. The phenomenon has been closely linked to globalization, modernization, industrialization, marketization, administrative/institutional power, and the sociological process of rationalization. Urbanization can be seen as a specific condition at a set time (e.g. the proportion of total population or area in cities or towns), or as an increase in that condition over time. Therefore, urbanization can be quantified either in terms of the level of urban development relative to the overall population, or as the rate at which the urban proportion of the population is increasing. Urbanization creates enormous social, economic and environmental challenges, which provide an opportunity for sustainability with the \"potential to use resources much less or more efficiently, to create more sustainable land use and to protect the biodiversity of natural ecosystems.\" However, current urbanization trends have shown that massive urbanization has led to unsustainable ways of living. Developing urban resilience and urban sustainability in the face of increased urbanization is at the centre of international policy in Sustainable Development Goal 11 \"Sustainable cities and communities.\"\nUrbanization is not merely a modern phenomenon, but a rapid and historic transformation of human social roots on a global scale, whereby predominantly rural culture is being rapidly replaced by predominantly urban culture. The first major change in settlement patterns was the accumulation of hunter-gatherers into villages many thousands of years ago. Village culture is characterized by common bloodlines, intimate relationships, and communal behaviour, whereas urban culture is characterized by distant bloodlines, unfamiliar relations, and competitive behaviour. This unprecedented movement of people is forecast to continue and intensify during the next few decades, mushrooming cities to sizes unthinkable only a century ago. As a result, the world urban population growth curve has up till recently followed a quadratic-hyperbolic pattern.",
+      "url": "https://en.wikipedia.org/wiki/Urbanization",
       "fetched": "2026-12-16"
     },
     "Uri Wilensky": {
@@ -8800,6 +9274,16 @@
       "url": "https://en.wikipedia.org/wiki/W._Ross_Ashby",
       "fetched": "2026-12-16"
     },
+    "Walter Christaller": {
+      "status": "ok",
+      "title": "Walter Christaller",
+      "pageId": 1220097,
+      "revisionId": 1359345443,
+      "description": "German geographer",
+      "extract": "Walter Christaller (21 April 1893 – 9 March 1969) was a German geographer whose principal contribution to the discipline is central place theory, first published in 1933. This groundbreaking theory was the foundation of the study of cities as systems of cities, rather than simple hierarchies or single entities. He was primarily concerned with the urban space and worked on the role of towns as geographic-economic units, besides analyzing the relationships between towns of the same region.",
+      "url": "https://en.wikipedia.org/wiki/Walter_Christaller",
+      "fetched": "2026-12-16"
+    },
     "Walter Jackson Freeman III": {
       "status": "ok",
       "title": "Walter Jackson Freeman III",
@@ -8940,6 +9424,16 @@
       "description": null,
       "extract": "William T. Powers (August 29, 1926 – May 24, 2013) was a medical physicist and an independent scholar of experimental and theoretical psychology who developed the perceptual control theory (PCT) model of behavior as the control of perception. He was the son of cement scientist and economist Treval Clifford Powers.\nPCT demonstrates that rather than controlling their behavioral outputs, living things control their perceptual inputs, and explains how they vary their behavior as the means of controlling inputs to their sense organs. Living control systems differ from those specified by engineering control theory (a thermostat is a simple example), for which the reference value (setpoint) for control is specified outside the system by what is called the controller, whereas in living systems the reference variable for each feedback control loop in a control hierarchy is generated within the system, usually as a function of error output from a higher-level system or systems. Powers and his students and colleagues in diverse fields have developed many demonstrations of autonomous negative feedback control with endogenously generated reference values, and computer models or simulations that replicate observed and measured behavior of living systems (human and animal, individuals and groups of individuals) with a very high degree of fidelity (0.95 or better). Some corresponding control structures have been demonstrated neurophysiologically.\nPowers also designed the board game Trippples, originally produced by Benassi Enterprises, later transferred to Aladdin Industries and granted US Patent 3,820,791 in 1974. He published a number of science fiction stories. Through the network of science fiction writers, he was also an early advocate of Dianetics, which he abandoned in the early 1950s.",
       "url": "https://en.wikipedia.org/wiki/William_T._Powers",
+      "fetched": "2026-12-16"
+    },
+    "Wireless sensor network": {
+      "status": "ok",
+      "title": "Wireless sensor network",
+      "pageId": 1076662,
+      "revisionId": 1390683896,
+      "description": "Group of spatially dispersed and dedicated sensors",
+      "extract": "Wireless sensor networks (WSNs) refer to networks of spatially dispersed and dedicated sensors that monitor and record the physical conditions of the environment and forward the collected data to a central location. WSNs can measure environmental conditions such as temperature, sound, pollution levels, humidity and wind.\nThese are similar to wireless ad hoc networks in the sense that they rely on wireless connectivity and spontaneous formation of networks so that sensor data can be transported wirelessly. WSNs monitor physical conditions, such as temperature, sound, and pressure. Modern networks are bi-directional, both collecting data and enabling control of sensor activity. The development of these networks was motivated by military applications such as battlefield surveillance. Such networks are used in industrial and consumer applications, such as industrial process monitoring and control and machine health monitoring and agriculture.\nA WSN is built of \"nodes\" – from a few to hundreds or thousands, where each node is connected to other sensors. Each such node typically has several parts: a radio transceiver with an internal antenna or connection to an external antenna, a microcontroller, an electronic circuit for interfacing with the sensors and an energy source, usually a battery or an embedded form of energy harvesting. A sensor node might vary in size from a shoebox to (theoretically) a grain of dust, although microscopic dimensions have yet to be realized. Sensor node cost is similarly variable, ranging from a few to hundreds of dollars, depending on node sophistication. Size and cost constraints constrain resources such as energy, memory, computational speed and communications bandwidth. The topology of a WSN can vary from a simple star network to an advanced multi-hop wireless mesh network. Propagation can employ routing or flooding.\nIn computer science and telecommunications, wireless sensor networks are an active research area supporting many workshops and conferences, including the International Workshop on Embedded Networked Sensors (EmNetS), International Conference on Information Processing in Sensor Networks (IPSN), SenSys, MobiCom and European Conference on Wireless Sensor Networks (EWSN). As of 2010, wireless sensor networks had deployed approximately 120 million remote units worldwide. Wireless sensor networks can also be studied by network science.",
+      "url": "https://en.wikipedia.org/wiki/Wireless_sensor_network",
       "fetched": "2026-12-16"
     },
     "Wisdom of Crowds": {

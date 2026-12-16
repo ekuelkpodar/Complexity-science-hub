@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 335,
+  "conceptsWithContent": 353,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -78,6 +78,13 @@
       "originalStatus": "ok",
       "originalResolvedTitle": "Cascading Failures",
       "correctedUrl": "https://en.wikipedia.org/wiki/Cascading_failure"
+    },
+    {
+      "concept": "Cities as Complex Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Cities_as_Complex_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Urban_science"
     },
     {
       "concept": "Civil Wars",
@@ -416,6 +423,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Social_contagion"
     },
     {
+      "concept": "Infrastructure Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Infrastructure_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Infrastructure"
+    },
+    {
       "concept": "Innovation Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Innovation_Systems",
       "originalStatus": "missing",
@@ -463,6 +477,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Logical_depth"
+    },
+    {
+      "concept": "Logistics Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Logistics_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Logistics"
     },
     {
       "concept": "Lyapunov Exponents",
@@ -710,6 +731,34 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Temporal_network"
     },
     {
+      "concept": "Traffic Flow",
+      "originalUrl": "https://en.wikipedia.org/wiki/Traffic_Flow",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Traffic_flow"
+    },
+    {
+      "concept": "Transportation Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Transportation_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Transport_network_analysis"
+    },
+    {
+      "concept": "Urban Analytics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Urban_Analytics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Urban_informatics"
+    },
+    {
+      "concept": "Urban Growth",
+      "originalUrl": "https://en.wikipedia.org/wiki/Urban_Growth",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Urbanization"
+    },
+    {
       "concept": "Viable Systems Theory",
       "originalUrl": "https://en.wikipedia.org/wiki/Viable_Systems_Theory",
       "originalStatus": "missing",
@@ -738,7 +787,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 374,
+  "peopleWithLinks": 386,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -804,13 +853,13 @@
       "domain": "Urban Complexity",
       "order": 11,
       "concepts": 20,
-      "withContent": 0
+      "withContent": 18
     },
     {
       "domain": "Infrastructure Complexity",
       "order": 12,
       "concepts": 15,
-      "withContent": 0
+      "withContent": 1
     },
     {
       "domain": "Environmental Complexity",
