@@ -2,6 +2,36 @@
   "source": "https://en.wikipedia.org/wiki/",
   "license": "Text from Wikipedia, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)",
   "pages": {
+    "A Logical Calculus of the Ideas Immanent in Nervous Activity": {
+      "status": "ok",
+      "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+      "pageId": 78113392,
+      "revisionId": 1360606199,
+      "description": "1943 paper proposing artificial neural networks",
+      "extract": "\"A Logical Calculus of the Ideas Immanent in Nervous Activity\" is a 1943 paper written by Warren Sturgis McCulloch and Walter Pitts, published in the journal The Bulletin of Mathematical Biophysics. The paper proposed a mathematical model of the nervous system as a network of simple logical elements, later known as artificial neurons, or McCulloch–Pitts neurons. These neurons receive inputs, perform a weighted sum, and fire an output signal based on a threshold function. By connecting these units in various configurations, McCulloch and Pitts demonstrated that their model could perform all logical functions.\nIt is a seminal work in cognitive science, computational neuroscience, computer science, and artificial intelligence. It was a foundational result in automata theory. John von Neumann cited it as a significant result.",
+      "url": "https://en.wikipedia.org/wiki/A_Logical_Calculus_of_the_Ideas_Immanent_in_Nervous_Activity",
+      "fetched": "2026-12-16"
+    },
+    "A Mathematical Theory of Communication": {
+      "status": "ok",
+      "title": "A Mathematical Theory of Communication",
+      "pageId": 828061,
+      "revisionId": 1391262990,
+      "description": "1948 scholarly article by Claude Shannon",
+      "extract": "\"A Mathematical Theory of Communication\" is an article by mathematician Claude Shannon published in Bell System Technical Journal in 1948. It was renamed The Mathematical Theory of Communication in the 1949 book of the same name, a small but significant title change after realizing the generality of this work. It has tens of thousands of citations, being one of the most influential and cited scientific papers of all time, as it gave rise to the field of information theory, with Scientific American referring to the paper as the \"Magna Carta of the Information Age\", while the electrical engineer Robert G. Gallager called the paper a \"blueprint for the digital era\". Historian James Gleick rated the paper as the most important development of 1948, placing the transistor second in the same time period, with Gleick emphasizing that the paper by Shannon was \"even more profound and more fundamental\" than the transistor.\nIt is also noted that \"as did relativity and quantum theory, information theory radically changed the way scientists look at the universe\". The paper also formally introduced the term \"bit\" and serves as its theoretical foundation.",
+      "url": "https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication",
+      "fetched": "2026-12-16"
+    },
+    "A New Kind of Science": {
+      "status": "ok",
+      "title": "A New Kind of Science",
+      "pageId": 93070,
+      "revisionId": 1391443190,
+      "description": "Book by Stephen Wolfram",
+      "extract": "A New Kind of Science is a non-fiction book written by Stephen Wolfram, and self-published in 2002 under the imprint Wolfram Media. It explores how rules that control the interactions between cellular automata may generate surprisingly non-chaotic results in some specific situations. The book has been heavily criticized by many established scientists, e.g. Leo Kadanoff wrote that the book includes no new kind of science.",
+      "url": "https://en.wikipedia.org/wiki/A_New_Kind_of_Science",
+      "fetched": "2026-12-16"
+    },
     "AI for science": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -410,6 +440,16 @@
       "description": "Russian physician, philosopher, and revolutionary (1873–1928)",
       "extract": "Alexander Aleksandrovich Bogdanov (Russian: Александр Александрович Богданов; 22 August 1873 [O.S. 10 August] – 7 April 1928), born Alexander Malinovsky, was a Russian and later Soviet physician, philosopher, science fiction writer, and Bolshevik revolutionary. He was a polymath who pioneered blood transfusion, as well as general systems theory, and anticipated many of the ideas that inspired cybernetics.\nHe was a key figure in the early history of the Russian Social Democratic Labor Party, originally established 1898, and of its Bolshevik faction. In 1904–1906, he published three volumes of the philosophic treatise Empiriomonizm (Empiriomonism), in which he tried to merge Marxism with the philosophy of Ernst Mach, Wilhelm Ostwald, and Richard Avenarius. His work later affected a number of Russian Marxist theoreticians, including Nikolai Bukharin and Dov Ber Borochov.\nBogdanov co-founded the Bolsheviks in 1903, when they split with the Menshevik faction. He was a rival within the Bolsheviks to Vladimir Lenin (1870–1924), Lenin concentrated on undermining Bogdanov's reputation as a philosopher. In 1909 he published a scathing book of criticism entitled Materialism and Empiriocriticism, assaulting Bogdanov's position and accusing him of philosophical idealism. In June 1909, Bogdanov was defeated by Lenin at a Bolshevik mini-conference in Paris organized by the editorial board of the Bolshevik magazine Proletary and was expelled from the Bolsheviks. He subsequently established his own faction Vpered. Following the Russian Revolutions of 1917, when the Bolsheviks came to power in the collapsing Russian Republic, he was an influential critic of the Bolshevik government and Lenin from a Marxist leftist perspective during the first decade of the subsequent Soviet Union in the 1920s.\nBogdanov received training in medicine and psychiatry. His wide scientific and medical interests ranged from the universal systems theory to the possibility of human rejuvenation through blood transfusion. He invented an original philosophy called \"tectology\", now regarded as a forerunner of systems theory. He was also an economist, culture theorist, science fiction writer, and political activist. Lenin depicted him as one of the \"Russian Machists\".",
       "url": "https://en.wikipedia.org/wiki/Alexander_Bogdanov",
+      "fetched": "2026-12-16"
+    },
+    "Alexander King (chemist)": {
+      "status": "ok",
+      "title": "Alexander King (chemist)",
+      "pageId": 4647829,
+      "revisionId": 1387453161,
+      "description": "British chemist and environmentalist (1909–2007)",
+      "extract": "Alexander King CMG CBE (26 January 1909 – 28 February 2007) was a British chemist and pioneer of the sustainable development movement who co-founded the Club of Rome in 1968 with the Italian industrialist Aurelio Peccei. The Club was one of the first institutions to voice concerns about the impact on the environment of unprecedented economic growth in the 20th century. \"Peccei and King were lonely prophets at a time of overwhelming optimism,\" who did much to push environmental issues on to the political agenda. At the time of the Club's founding, King was Director-General for Scientific Affairs at the Paris-based Organisation for Economic Co-operation and Development (OECD).",
+      "url": "https://en.wikipedia.org/wiki/Alexander_King_(chemist)",
       "fetched": "2026-12-16"
     },
     "Alexander Oparin": {
@@ -1058,6 +1098,16 @@
       "url": "https://en.wikipedia.org/wiki/Augusta_H._Teller",
       "fetched": "2026-12-16"
     },
+    "Aurelio Peccei": {
+      "status": "ok",
+      "title": "Aurelio Peccei",
+      "pageId": 1781725,
+      "revisionId": 1390015579,
+      "description": "Italian industrialist and philanthropist",
+      "extract": "Aurelio Peccei (Italian pronunciation: [auˈrɛːljo petˈtʃɛi]; 4 July 1908 – 14 March 1984), was an Italian industrialist and philanthropist, who co-founded with Alexander King and first president of the Club of Rome, an organisation which, in 1972, produced The Limits to Growth report.",
+      "url": "https://en.wikipedia.org/wiki/Aurelio_Peccei",
+      "fetched": "2026-12-16"
+    },
     "Autocatalytic Organization": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -1378,6 +1428,16 @@
       "description": "Film of microorganisms on a surface",
       "extract": "A biofilm is a syntrophic community of microorganisms in which cells stick to each other and often also to a surface. These adherent cells become embedded within a slimy extracellular matrix composed of extracellular polymeric substances (EPSs) produced by them, which are typically a polymeric combination of extracellular polysaccharides, proteins, lipids and DNA. Because they have a three-dimensional structure and represent a community lifestyle for microorganisms, they have been metaphorically described as \"cities for microbes.\" The biofilm allows sharing of nutrients among its residents and serves as a physical barrier against harmful environmental interactions such as desiccation, toxins/antibiotics, bacterivory and attacks from a host body's immune system.\nBiofilms may form on living (biotic) or non-living (abiotic) surfaces and can be common in natural, industrial, and hospital settings. They may constitute a microbiome or be a portion of it. The microbial cells growing in a biofilm are physiologically distinct from planktonic cells of the same organism, which, by contrast, are single cells that may float or swim in a liquid medium. Biofilms can form on the teeth of most animals as dental plaque, where they may cause tooth decay and gum disease.\nMicroorganisms form a biofilm in response to a number of different factors, which may include cellular recognition of specific or non-specific attachment sites on a surface, nutritional cues, lack of light or in some cases, by exposure of planktonic cells to sub-inhibitory concentrations of antibiotics. A cell that switches to the biofilm mode of growth undergoes a phenotypic shift in behavior in which large suites of genes are differentially regulated.\nA biofilm may also be considered a hydrogel, which is a complex polymer that contains many times its dry weight in water. Biofilms are not just bacterial slime layers but biological systems; the bacteria organize themselves into a coordinated functional community, and can begin to form when a free-swimming, planktonic bacterium attaches to a surface and then proliferates monoclonally. Biofilms can attach to a surface such as a tooth or rock, and may include a single species or a diverse group of microorganisms. Subpopulations of cells within the biofilm differentiate to perform various activities for motility, matrix production, and sporulation, supporting the overall success of the biofilm.",
       "url": "https://en.wikipedia.org/wiki/Biofilm",
+      "fetched": "2026-12-16"
+    },
+    "Biological Computer Laboratory": {
+      "status": "ok",
+      "title": "Biological Computer Laboratory",
+      "pageId": 29354556,
+      "revisionId": 1381503201,
+      "description": "US research institute",
+      "extract": "The Biological Computer Laboratory (BCL) was a research institute of the Department of Electrical Engineering at the University of Illinois Urbana-Champaign. It was founded on 1 January 1958, by then Professor of Electrical Engineering Heinz von Foerster. He was head of BCL until his retirement in 1975.\nThe focus of research at BCL was systems theory and specifically the area of self-organizing systems, bionics, and bio-inspired computing; that is, analyzing, formalizing, and implementing biological processes using computers. BCL was inspired by the ideas of Warren McCulloch and the Macy Conferences, as well as many other thinkers in the field of cybernetics.\nIn the first decade of its existence, BCL was primarily a non-teaching research lab. Although students could work at BCL, they were not trained.\nUntil 1965, many researchers had a visiting professorship at BCL: W. William Ainsworth (England), Alex Andrew (England), W. Ross Ashby (England), Gordon Pask (England), Gotthard Günther (USA, Germany), Dan Cohen (Israel), Lars Löfgren (Sweden), Humberto Maturana (Chile), Francisco Varela (Chile), Ernst von Glasersfeld (Austria), Stafford Beer (England), John C. Lilly (USA). Ashby (since 1961) and Günther (since 1967) received regular professorships, and Löfgren and Pask remained in constant contact with BCL even after their visiting professorship.\nBCL was financed primarily by grants. This came in part from military organizations such as U.S. Air Force and U.S. Navy which, in the 1950s and 60s, possessed large budgets for basic research. Non-military donors included the Department of Health, Education and Welfare, Public Health Service, National Institutes of Health, National Science Foundation, Wenner-Gren Foundation for Anthropological Research in New York, National Aeronautics and Space Administration, Electronics Research Center, Boston, Massachusetts Office of Education, Bureau of Research, Washington, DC and the Point Foundation in San Francisco, California. With the beginning of the 1970s, military research funding became limited to projects that provided militarily useful results, and von Foerster was unable to identify adequate sponsors. In 1974, the BCL was closed due to lack of research funds.",
+      "url": "https://en.wikipedia.org/wiki/Biological_Computer_Laboratory",
       "fetched": "2026-12-16"
     },
     "Biological neural network": {
@@ -1970,6 +2030,16 @@
       "url": "https://en.wikipedia.org/wiki/Chaos_theory",
       "fetched": "2026-12-16"
     },
+    "Chaos: Making a New Science": {
+      "status": "ok",
+      "title": "Chaos: Making a New Science",
+      "pageId": 7458308,
+      "revisionId": 1384274242,
+      "description": "Nonfiction book by James Gleick",
+      "extract": "Chaos: Making a New Science is a debut non-fiction book by James Gleick that initially introduced the principles and early development of the chaos theory to the public. It was a finalist for the National Book Award and the Pulitzer Prize in 1987, and was shortlisted for the Science Book Prize in 1989. The book was published on October 29, 1987 by Viking Books.",
+      "url": "https://en.wikipedia.org/wiki/Chaos:_Making_a_New_Science",
+      "fetched": "2026-12-16"
+    },
     "Charles A. S. Hall": {
       "status": "ok",
       "title": "Charles A. S. Hall",
@@ -2364,6 +2434,16 @@
       "url": "https://en.wikipedia.org/wiki/Clive_Granger",
       "fetched": "2026-12-16"
     },
+    "Club of Rome": {
+      "status": "ok",
+      "title": "Club of Rome",
+      "pageId": 232689,
+      "revisionId": 1377848229,
+      "description": "Swiss-based think tank",
+      "extract": "The Club of Rome is a nonprofit, informal organization of intellectuals and business leaders whose goal is a critical discussion of pressing global issues. The Club of Rome was founded in 1968 at Accademia dei Lincei in Rome, Italy. At least until the early 2000s, the 'main club' has allegedly been limited to one hundred members, often selected from current and former heads of state and government, UN administrators, high-level politicians, diplomats, scientists, economists, and business leaders from around the globe. It stimulated considerable public attention in 1972 with the first report to the Club of Rome, The Limits to Growth. Since 1 July 2008, the organization has been based in Winterthur, Switzerland.",
+      "url": "https://en.wikipedia.org/wiki/Club_of_Rome",
+      "fetched": "2026-12-16"
+    },
     "Clustering coefficient": {
       "status": "ok",
       "title": "Clustering coefficient",
@@ -2620,6 +2700,16 @@
       "url": "https://en.wikipedia.org/wiki/Complex_Networks",
       "fetched": "2026-12-16"
     },
+    "Complex Systems (journal)": {
+      "status": "ok",
+      "title": "Complex Systems (journal)",
+      "pageId": 10703458,
+      "revisionId": 1373625018,
+      "description": "Scientific journal",
+      "extract": "Complex Systems is a quarterly peer-reviewed open access scientific journal covering subjects ranging across a number of scientific and engineering fields, including computational biology, computer science, mathematics, and physics. It was established in 1987 with Stephen Wolfram as founding editor-in-chief. The journal is published by Complex Systems Publications.",
+      "url": "https://en.wikipedia.org/wiki/Complex_Systems_(journal)",
+      "fetched": "2026-12-16"
+    },
     "Complex Systems Simulation": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -2686,6 +2776,26 @@
     },
     "Complexity Economics": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Complexity Science Hub": {
+      "status": "ok",
+      "title": "Complexity Science Hub",
+      "pageId": 59161413,
+      "revisionId": 1369798243,
+      "description": "Austrian nonprofit research organization",
+      "extract": "The Complexity Science Hub Vienna (CSH) is a Vienna-based research organisation with the aim to bundle, coordinate and advance the research of complex systems, system analysis and big data science in Austria.",
+      "url": "https://en.wikipedia.org/wiki/Complexity_Science_Hub",
+      "fetched": "2026-12-16"
+    },
+    "Complexity Science Hub Vienna": {
+      "status": "redirect",
+      "title": "Complexity Science Hub",
+      "pageId": 59161413,
+      "revisionId": 1369798243,
+      "description": "Austrian nonprofit research organization",
+      "extract": "The Complexity Science Hub Vienna (CSH) is a Vienna-based research organisation with the aim to bundle, coordinate and advance the research of complex systems, system analysis and big data science in Austria.",
+      "url": "https://en.wikipedia.org/wiki/Complexity_Science_Hub",
       "fetched": "2026-12-16"
     },
     "Complexity economics": {
@@ -3298,6 +3408,16 @@
       "url": "https://en.wikipedia.org/wiki/Cybernetics",
       "fetched": "2026-12-16"
     },
+    "Cybernetics: Or Control and Communication in the Animal and the Machine": {
+      "status": "ok",
+      "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+      "pageId": 40625991,
+      "revisionId": 1391252287,
+      "description": "1948 book written by Norbert Wiener",
+      "extract": "Cybernetics: Or Control and Communication in the Animal and the Machine is a book written by Norbert Wiener and published in 1948. It is the first public usage of the term \"cybernetics\" to refer to self-regulating mechanisms. The book laid the theoretical foundation for servomechanisms (whether electrical, mechanical or hydraulic), automatic navigation, analog computing, artificial intelligence, neuroscience, and reliable communications.\nA second edition with minor changes and two additional chapters was published in 1961.",
+      "url": "https://en.wikipedia.org/wiki/Cybernetics:_Or_Control_and_Communication_in_the_Animal_and_the_Machine",
+      "fetched": "2026-12-16"
+    },
     "Cynefin Framework": {
       "status": "redirect",
       "title": "Cynefin framework",
@@ -3410,6 +3530,16 @@
       "description": "American academic",
       "extract": "Dante R. Chialvo (born 1956) is a professor at Universidad Nacional de San Martin. Together with Per Bak, they put forward concrete models considering the brain as a critical system. Initial contributions focussed on mathematical ideas of how learning could benefit from criticality. Further work provided experimental evidence for this conjecture both at large and small scale. He was named Fulbright Scholar in 2005 and elected as a Fellow of the American Physical Society in 2007 and as Member of the Academia de Ciencias de America Latina in 2022. The Academia Nacional de Ciencias Exactas y Naturales granted the Life Achievement Award (Premio Consagración) in Mathematics, Physics & Astronomy in 2024. The School of Science of the Hong Kong Baptist University honored him as Distinguished Professor of Physics in 2024. In 2025 was inducted as Member of the Academia Nacional de Ciencias (Cordoba, Argentina).",
       "url": "https://en.wikipedia.org/wiki/Dante_R._Chialvo",
+      "fetched": "2026-12-16"
+    },
+    "Dartmouth workshop": {
+      "status": "ok",
+      "title": "Dartmouth workshop",
+      "pageId": 1124646,
+      "revisionId": 1386331308,
+      "description": "1956 scientific conference on artificial intelligence",
+      "extract": "The Dartmouth Summer Research Project on Artificial Intelligence was a 1956 summer workshop widely considered to be the founding event of artificial intelligence as a field. The workshop has been referred to as \"the Constitutional Convention of AI\". The project's four organizers, Claude Shannon, John McCarthy, Nathaniel Rochester and Marvin Minsky, are considered some of the \"founding fathers\" of AI. However it was not the first conference devoted to what would now be described as the question of artificial intelligence: it postdated meetings such as the 1951 Paris cybernetics conference and the Macy meetings.\nThe project lasted approximately six to eight weeks and consisted largely of brainstorming sessions. Eleven mathematicians and scientists originally planned to attend; not all of them attended, but more than ten others came for short times.",
+      "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop",
       "fetched": "2026-12-16"
     },
     "Data assimilation": {
@@ -3538,6 +3668,16 @@
       "description": "American philosopher (1941–2001)",
       "extract": "David Kellogg Lewis (September 28, 1941 – October 14, 2001) was an American philosopher. Lewis taught briefly at UCLA and then at Princeton University from 1970 until his death. He is closely associated with Australia, whose philosophical community he visited almost annually for more than 30 years.\nLewis made significant contributions in the philosophy of mind, philosophy of probability, epistemology, philosophical logic, aesthetics, philosophy of mathematics, philosophy of time, and philosophy of science. In most of these fields he is considered among the most important figures of recent decades. Lewis is most famous for his work in metaphysics, philosophy of language and semantics, in which his books On the Plurality of Worlds (1986) and Counterfactuals (1973) are considered classics.\nHis works on the logic and semantics of counterfactual conditionals are broadly used by philosophers and linguists along with a competing account from Robert Stalnaker; together the Stalnaker–Lewis theory of counterfactuals has become perhaps the most pervasive and influential account of its type in the philosophical and linguistic literature. His metaphysics incorporated seminal contributions to quantified modal logic, the development of counterpart theory, counterfactual causation, and the position called \"Humean supervenience\". Most comprehensively in On the Plurality of Worlds, Lewis defended modal realism: the view that possible worlds exist as concrete entities, and that our world is one among many equally real possible ones.",
       "url": "https://en.wikipedia.org/wiki/David_Lewis_(philosopher)",
+      "fetched": "2026-12-16"
+    },
+    "David Pines": {
+      "status": "ok",
+      "title": "David Pines",
+      "pageId": 9632363,
+      "revisionId": 1371985556,
+      "description": "American quantum physicist (1924–2018)",
+      "extract": "David Pines (June 8, 1924 – May 3, 2018) was a US physicist recognized for his work in quantum many-body systems in condensed matter and nuclear physics. With his advisor David Bohm, he contributed to the understanding of electron interactions in metals. Bohm and Pines introduced the plasmon, the quantum of electron density oscillations in metals. They pioneered the use of the random phase approximation. His work with John Bardeen, the Bardeen–Pines interaction between electrons and phonons led to the development of the BCS theory of superconductivity. Pines extended BCS theory to nuclear physics to explain stability of isotopes with even and odd numbers of nucleons. He also used the theory of superfluidity to explain the glitches in neutron stars.\nPines was a promoter of the concept of emergence in physics.",
+      "url": "https://en.wikipedia.org/wiki/David_Pines",
       "fetched": "2026-12-16"
     },
     "David Ruelle": {
@@ -4168,6 +4308,16 @@
       "description": "American economist (born 1950)",
       "extract": "Douglas Gale FBA is an economics professor at New York University. At NYU, Gale is a Julius Silver professor. He was elected a fellow of the British Academy in 2016. Gale is a specialist in general equilibrium theory, financial economics and banking, experimental economics and decision theory.",
       "url": "https://en.wikipedia.org/wiki/Douglas_Gale",
+      "fetched": "2026-12-16"
+    },
+    "Douglas Hofstadter": {
+      "status": "ok",
+      "title": "Douglas Hofstadter",
+      "pageId": 8758,
+      "revisionId": 1390771912,
+      "description": "American professor of cognitive science (born 1945)",
+      "extract": "Douglas Richard Hofstadter (born 15 February 1945) is an American cognitive scientist and computer scientist whose research includes concepts such as the sense of self in relation to the external world, consciousness, analogy-making, strange loops, ambigrams, artificial intelligence, and discovery in mathematics and physics. His 1979 book Gödel, Escher, Bach: An Eternal Golden Braid won the Pulitzer Prize for general nonfiction, and a National Book Award (at that time called The American Book Award) for Science. His 2007 book I Am a Strange Loop won the Los Angeles Times Book Prize for Science and Technology.",
+      "url": "https://en.wikipedia.org/wiki/Douglas_Hofstadter",
       "fetched": "2026-12-16"
     },
     "Douglass North": {
@@ -4896,6 +5046,16 @@
       "url": "https://en.wikipedia.org/wiki/Energy_system_(disambiguation)",
       "fetched": "2026-12-16"
     },
+    "Enrico Fermi": {
+      "status": "ok",
+      "title": "Enrico Fermi",
+      "pageId": 10264,
+      "revisionId": 1390512681,
+      "description": "Italian-American physicist (1901–1954)",
+      "extract": "Enrico Fermi (Italian: [enˈriːko ˈfermi]; 29 September 1901 – 28 November 1954) was an Italian and naturalized-American physicist, renowned for being the creator of the world's first artificial nuclear reactor, Chicago Pile-1, and a member of the Manhattan Project. He won the 1938 Nobel Prize in Physics \"for his demonstrations of the existence of new radioactive elements produced by neutron irradiation, and for his related discovery of nuclear reactions brought about by slow neutrons\". He has been called the \"architect of the nuclear age\" and the \"architect of the atomic bomb\". He was one of very few physicists to excel in both theoretical and experimental physics. With his colleagues, Fermi filed several patents related to the use of nuclear power, all of which were taken over by the US government. He made significant contributions to the development of statistical mechanics, quantum theory, and nuclear and particle physics.\nFermi's first major contribution involved the field of statistical mechanics. After Wolfgang Pauli formulated his exclusion principle in 1925, Fermi followed with a paper in which he applied the principle to an ideal gas, employing a statistical formulation now known as Fermi–Dirac statistics. Today, particles that obey the exclusion principle are called \"fermions\". Pauli later postulated the existence of an uncharged invisible particle emitted along with an electron during beta decay, to satisfy the law of conservation of energy. Fermi took up this idea, developing a model that incorporated the postulated particle, which he named the \"neutrino\". His theory, later referred to as Fermi's interaction and now called weak interaction, described one of the four fundamental interactions in nature. Through experiments inducing radioactivity with the recently discovered neutron, Fermi discovered that slow neutrons were more easily captured by atomic nuclei than fast ones, and he developed the Fermi age equation to describe this. After bombarding thorium and uranium with slow neutrons, he concluded that he had created new elements. Although he was awarded the Nobel Prize for this discovery, the new elements were later revealed to be nuclear fission products.\nFermi left Italy in 1938 to escape new Italian racial laws that affected his Jewish wife, Laura Capon. He immigrated to the United States, where he worked on the Manhattan Project during World War II. Fermi led the team at the University of Chicago that designed and built Chicago Pile-1, which went critical on 2 December 1942, demonstrating the first human-created, self-sustaining nuclear chain reaction. He was on hand when the X-10 Graphite Reactor at Oak Ridge, Tennessee, went critical in 1943, and when the B Reactor at the Hanford Site did so the next year. At Los Alamos, he headed F Division, part of which worked on Edward Teller's thermonuclear \"Super\" bomb. He was present at the Trinity test on 16 July 1945, the first test of a full nuclear bomb explosion, where he used his Fermi method to estimate the bomb's yield.\nAfter the war, he helped establish the Institute for Nuclear Studies in Chicago, and served on the General Advisory Committee, chaired by J. Robert Oppenheimer, which advised the Atomic Energy Commission on nuclear matters. After the detonation of the first Soviet fission bomb in August 1949, he strongly opposed the development of a hydrogen bomb on both moral and technical grounds. He was among the scientists who testified on Oppenheimer's behalf at the 1954 hearing that resulted in the denial of Oppenheimer's security clearance.\nFermi did important work in particle physics, especially related to pions and muons, and he speculated that cosmic rays arose when the material was accelerated by magnetic fields in interstellar space. Many awards, concepts, and institutions are named after Fermi, including the Fermi 1 (breeder reactor), the Fermi Explorer mission, the Enrico Fermi Nuclear Generating Station, the Enrico Fermi Award, the Enrico Fermi Institute, the Fermi National Accelerator Laboratory (Fermilab), the Fermi Gamma-ray Space Telescope, the Fermi paradox, and the synthetic element fermium, making him one of 16 scientists who have elements named after them.",
+      "url": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+      "fetched": "2026-12-16"
+    },
     "Ensemble forecasting": {
       "status": "ok",
       "title": "Ensemble forecasting",
@@ -5516,6 +5676,16 @@
       "description": "German mathematician (1868–1942)",
       "extract": "Felix Hausdorff (/ˈhaʊsdɔːrf/ HOWS-dorf, /ˈhaʊzdɔːrf/ HOWZ-dorf; November 8, 1868 – January 26, 1942) was a German mathematician, pseudonym Paul Mongré (à mon gré (Fr.) = \"according to my taste\"), who is considered to be one of the founders of modern topology and who contributed significantly to set theory, descriptive set theory, measure theory, and functional analysis.\nHausdorff was Jewish, and life became difficult for him and his family after the Kristallnacht of 1938. The next year he initiated efforts to emigrate to the United States, but was unable to make arrangements to receive a research fellowship. On 26 January 1942, Hausdorff, along with his wife and his sister-in-law, died by suicide by taking an overdose of veronal, rather than comply with German orders to move to a concentration camp in Endenich.",
       "url": "https://en.wikipedia.org/wiki/Felix_Hausdorff",
+      "fetched": "2026-12-16"
+    },
+    "Fermi–Pasta–Ulam–Tsingou problem": {
+      "status": "ok",
+      "title": "Fermi–Pasta–Ulam–Tsingou problem",
+      "pageId": 2864857,
+      "revisionId": 1369282089,
+      "description": "Apparent paradox in chaos theory",
+      "extract": "In physics, the Fermi–Pasta–Ulam–Tsingou (FPUT) problem or formerly the Fermi–Pasta–Ulam problem was the apparent paradox in chaos theory that many complicated enough physical systems exhibited almost exactly periodic behavior – called Fermi–Pasta–Ulam–Tsingou recurrence (or Fermi–Pasta–Ulam recurrence) – instead of the expected ergodic behavior. This came as a surprise, as Enrico Fermi, certainly, expected the system to thermalize in a fairly short time. That is, it was expected for all vibrational modes to eventually appear with equal strength, as per the equipartition theorem, or, more generally, the ergodic hypothesis. Yet here was a system that appeared to evade the ergodic hypothesis. Although the recurrence is easily observed, it eventually became apparent that over much, much longer time periods, the system does eventually thermalize. Multiple competing theories have been proposed to explain the behavior of the system, and it remains a topic of active research.\nThe original intent was to find a physics problem worthy of numerical simulation on the then-new MANIAC computer. Fermi felt that thermalization would pose such a challenge. As such, it represents one of the earliest uses of digital computers in mathematical research; simultaneously, the unexpected results launched the study of nonlinear systems.",
+      "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Pasta%E2%80%93Ulam%E2%80%93Tsingou_problem",
       "fetched": "2026-12-16"
     },
     "Fikret Berkes": {
@@ -6170,6 +6340,16 @@
       "url": "https://en.wikipedia.org/wiki/Georg_Simmel",
       "fetched": "2026-12-16"
     },
+    "George Cowan": {
+      "status": "ok",
+      "title": "George Cowan",
+      "pageId": 3720714,
+      "revisionId": 1388388824,
+      "description": "American physical chemist and businessperson (1920–2012)",
+      "extract": "George Arthur Cowan (/kaʊən/; February 15, 1920 – April 20, 2012) was an American physical chemist, a businessman and philanthropist.",
+      "url": "https://en.wikipedia.org/wiki/George_Cowan",
+      "fetched": "2026-12-16"
+    },
     "George David Birkhoff": {
       "status": "ok",
       "title": "George David Birkhoff",
@@ -6706,6 +6886,16 @@
       "description": "French psychologist (1841–1931)",
       "extract": "Charles-Marie Gustave Le Bon (7 May 1841 – 13 December 1931) was a leading French polymath whose areas of interest included anthropology, psychology, sociology, medicine, invention, and physics. He is best known for his 1895 work The Crowd: A Study of the Popular Mind, which is considered one of the seminal works of crowd psychology.\nA native of Nogent-le-Rotrou, Le Bon qualified as a doctor of medicine at the University of Paris in 1866. He opted against the formal practice of medicine as a physician, instead beginning his writing career the same year of his graduation. He published a number of medical articles and books before joining the French Army after the outbreak of the Franco-Prussian War. Defeat in the war coupled with being a first-hand witness to the Paris Commune of 1871 strongly shaped Le Bon's worldview. He then travelled widely, touring Europe, Asia and North Africa. He analysed the peoples and the civilisations he encountered under the umbrella of the nascent field of anthropology, developing an essentialist view of humanity, and invented a portable cephalometer during his travels.\nIn the 1890s, he turned to psychology and sociology, in which fields he released his most successful works. Le Bon developed the view that crowds are not the sum of their individual parts, proposing that within crowds there forms a new psychological entity, the characteristics of which are determined by the \"racial unconscious\" of the crowd. At the same time he created his psychological and sociological theories, he performed experiments in physics and published popular books on the subject, anticipating the mass–energy equivalence and prophesising the Atomic Age. Le Bon maintained his eclectic interests up until his death in 1931.\nIgnored or maligned by sections of the French academic and scientific establishment during his life due to his politically conservative and reactionary views, Le Bon was critical of majoritarianism and socialism.",
       "url": "https://en.wikipedia.org/wiki/Gustave_Le_Bon",
+      "fetched": "2026-12-16"
+    },
+    "Gödel, Escher, Bach": {
+      "status": "ok",
+      "title": "Gödel, Escher, Bach",
+      "pageId": 48103,
+      "revisionId": 1391434658,
+      "description": "1979 book by Douglas Hofstadter",
+      "extract": "Gödel, Escher, Bach: An Eternal Golden Braid (1979) by Douglas Hofstadter, is a book about the intellectual themes common to the lives and the works of the logician Kurt Gödel, the artist M. C. Escher, and the composer Johann Sebastian Bach, and shows the thematic connections among mathematics, symmetry, and intelligence. Through short stories, illustrations, and analyses, the book explains how systems acquire meaningful context from the \"meaningless\" elements that compose a system; self-reference and formal rules; isomorphism; the meaning of communication; how knowledge can be represented and stored; the methods and limitations of symbolic representation; and the notion of \"meaning\".\nAs a cognitive scientist, Hofstadter said that Gödel, Escher, Bach is not about the relationships of mathematics, art, and music, but about how cognition emerges from hidden neurological mechanisms, e.g. how individual neurons in the brain coordinate to create a coherent mind.\nGödel, Escher, Bach won the Pulitzer Prize for General Nonfiction and the National Book Award for Science Hardcover.",
+      "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach",
       "fetched": "2026-12-16"
     },
     "Günter Wächtershäuser": {
@@ -7296,6 +7486,16 @@
       "url": "https://en.wikipedia.org/wiki/Howard_H._Pattee",
       "fetched": "2026-12-16"
     },
+    "Howard Raiffa": {
+      "status": "ok",
+      "title": "Howard Raiffa",
+      "pageId": 2529813,
+      "revisionId": 1372180508,
+      "description": "American academic (1924–2016)",
+      "extract": "Howard Raiffa (/ˈreɪfə/ RAY-fə; January 24, 1924 – July 8, 2016) was an American academic who was the Frank P. Ramsey Professor (Emeritus) of Managerial Economics, a joint chair held by the Business School and Harvard Kennedy School at Harvard University. He was an influential Bayesian decision theorist and pioneer in the field of decision analysis, with works in statistical decision theory, game theory, behavioral decision theory, risk analysis, and negotiation analysis. He helped found and was the first director of the International Institute for Applied Systems Analysis.",
+      "url": "https://en.wikipedia.org/wiki/Howard_Raiffa",
+      "fetched": "2026-12-16"
+    },
     "Howard T. Odum": {
       "status": "ok",
       "title": "Howard T. Odum",
@@ -7752,6 +7952,16 @@
       "url": "https://en.wikipedia.org/wiki/Innovation_system",
       "fetched": "2026-12-16"
     },
+    "Institute for Scientific Interchange": {
+      "status": "ok",
+      "title": "Institute for Scientific Interchange",
+      "pageId": 33689352,
+      "revisionId": 1351129132,
+      "description": null,
+      "extract": "The Institute for Scientific Interchange (Italian: Istituto per l'Interscambio Scientifico, ISI Foundation, ISI) is an independent, resident-based research institute located in Turin (Italy, EU).\nIts primary objective is scientific research and advanced training in the fields of data science, complex systems, and the applications of data and computational models for social impact and public health.",
+      "url": "https://en.wikipedia.org/wiki/Institute_for_Scientific_Interchange",
+      "fetched": "2026-12-16"
+    },
     "Institution": {
       "status": "ok",
       "title": "Institution",
@@ -7894,6 +8104,26 @@
       "description": "Irregular alternation different types of dynamics",
       "extract": "In dynamical systems, intermittency is the irregular alternation of phases of apparently periodic and chaotic dynamics (Pomeau–Manneville dynamics), or different forms of chaotic dynamics (crisis-induced intermittency).\nExperimentally, intermittency appears as long periods of almost periodic behavior interrupted by chaotic behavior. As control variables change, the chaotic behavior become more frequent until the system is fully chaotic. This progression is known as the intermittency route to chaos.\nPomeau and Manneville described three routes to intermittency where a nearly periodic system shows irregularly spaced bursts of chaos. These (type I, II and III) correspond to the approach to a saddle-node bifurcation, a subcritical Hopf bifurcation, or an inverse period-doubling bifurcation. In the apparently periodic phases the behaviour is only nearly periodic, slowly drifting away from an unstable periodic orbit. Eventually the system gets far enough away from the periodic orbit to be affected by chaotic dynamics in the rest of the state space, until it gets close to the orbit again and returns to the nearly periodic behaviour. Since the time spent near the periodic orbit depends sensitively on how closely the system entered its vicinity (in turn determined by what happened during the chaotic period) the length of each phase is unpredictable.\nAnother kind, on-off intermittency, occurs when a previously transversally stable chaotic attractor with dimension less than the embedding space begins to lose stability. Near unstable orbits within the attractor orbits can escape into the surrounding space, producing a temporary burst before returning to the attractor.\nIn crisis-induced intermittency a chaotic attractor suffers a crisis, where two or more attractors cross the boundaries of each other's basin of attraction. As an orbit moves through the first attractor it can cross over the boundary and become attracted to the second attractor, where it will stay until its dynamics moves it across the boundary again.\nIntermittent behaviour is commonly observed in fluid flows that are turbulent or near the transition to turbulence. In highly turbulent flows, intermittency is seen in the irregular dissipation of kinetic energy and the anomalous scaling of velocity increments. Understanding and modeling atmospheric flow and turbulence under such conditions are further complicated by “turbulence intermittency,” which manifests as periods of strong turbulent activity interspersed in a more quiescent airflow. It is also seen in the irregular alternation between turbulent and non-turbulent fluid that appear in turbulent jets and other turbulent free shear flows. In pipe flow and other wall bounded shear flows, there are intermittent puffs that are central to the process of transition from laminar to turbulent flow. Intermittent behavior has also been experimentally demonstrated in circuit oscillators and chemical reactions.",
       "url": "https://en.wikipedia.org/wiki/Intermittency",
+      "fetched": "2026-12-16"
+    },
+    "International Institute for Applied Systems Analysis": {
+      "status": "ok",
+      "title": "International Institute for Applied Systems Analysis",
+      "pageId": 1826969,
+      "revisionId": 1389663124,
+      "description": "International research organization in Austria",
+      "extract": "The International Institute for Applied Systems Analysis (IIASA) is an independent International research institute located in Laxenburg, near Vienna in Austria, founded as an East-West scientific cooperation initiative during the Cold War. Through its research programs and initiatives, the institute conducts policy-oriented interdisciplinary research into issues too large or complex to be solved by a single country or academic discipline. These include climate change, energy security, population aging, and sustainable development. The results of IIASA research and the expertise of its researchers are made available to policymakers worldwide to help them make informed and evidence-based policies.",
+      "url": "https://en.wikipedia.org/wiki/International_Institute_for_Applied_Systems_Analysis",
+      "fetched": "2026-12-16"
+    },
+    "International Society for the Systems Sciences": {
+      "status": "ok",
+      "title": "International Society for the Systems Sciences",
+      "pageId": 13214027,
+      "revisionId": 1383284916,
+      "description": "Professional organization",
+      "extract": "The International Society for the Systems Sciences (ISSS) is a worldwide organization for systems sciences. The overall purpose of the ISSS is:\nConceived in 1954 as the Society for the Advancement of General Systems Theory, and started in 1955/56, the Society for General Systems Research became the first interdisciplinary and international co-operation in the field of systems theory and systems science. In 1988 it was renamed the International Society for the Systems Sciences.",
+      "url": "https://en.wikipedia.org/wiki/International_Society_for_the_Systems_Sciences",
       "fetched": "2026-12-16"
     },
     "International conflict": {
@@ -8242,6 +8472,16 @@
       "description": "American political scientist, sociologist, and economist",
       "extract": "James Gardner March (January 15, 1928 – September 27, 2018) was an American political scientist, sociologist, and economist. A professor at Stanford University in the Stanford Graduate School of Business and Stanford Graduate School of Education, he is best known for his research on organizations, his seminal work with Richard Cyert on A Behavioral Theory of the Firm, and the organizational decision making model known as the Garbage Can Model.",
       "url": "https://en.wikipedia.org/wiki/James_G._March",
+      "fetched": "2026-12-16"
+    },
+    "James Gleick": {
+      "status": "ok",
+      "title": "James Gleick",
+      "pageId": 312195,
+      "revisionId": 1391017755,
+      "description": "American author and historian of science (born 1954)",
+      "extract": "James Gleick (/ɡlɪk/ glick; born August 1, 1954) is an American author and historian of science whose work has chronicled the cultural impact of modern technology. Recognized for his writing about complex subjects through the techniques of narrative nonfiction, he has been called \"one of the great science writers of all time\". He is part of the inspiration for Jurassic Park character Ian Malcolm.\nGleick's books include the international bestsellers Chaos: Making a New Science (1987) and The Information: A History, a Theory, a Flood (2011). Three of his books have been Pulitzer Prize and National Book Award finalists; and The Information was awarded the PEN/E. O. Wilson Literary Science Writing Award and the Royal Society Winton Prize for Science Books in 2012. His books have been translated into more than thirty languages.\nPer the Wall Street Journal, \"Some writers excel at crafting a historical narrative, others at elucidating esoteric theories, still others at humanizing scientists. Mr. Gleick is a master of all these skills.\"",
+      "url": "https://en.wikipedia.org/wiki/James_Gleick",
       "fetched": "2026-12-16"
     },
     "James Grier Miller": {
@@ -8742,6 +8982,16 @@
       "description": "American scientist (1927–2011)",
       "extract": "John McCarthy (September 4, 1927 – October 24, 2011) was an American computer scientist and cognitive scientist. He was one of the founders of the discipline of artificial intelligence, and part of just a small group of artificial intelligence researchers in the 1950s and 1960s. He co-authored the proposal for the Dartmouth workshop which coined the term \"artificial intelligence\" (AI), led the development of the symbolic programming language family Lisp and had a large influence in the language ALGOL, popularized time-sharing, and created garbage collection.\nMcCarthy spent most of his career at Stanford University. He received many accolades and honors, such as the 1971 Turing Award for his contributions to the topic of AI, the United States National Medal of Science, and the Kyoto Prize.",
       "url": "https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)",
+      "fetched": "2026-12-16"
+    },
+    "John Pasta": {
+      "status": "ok",
+      "title": "John Pasta",
+      "pageId": 2864831,
+      "revisionId": 1390465898,
+      "description": "American physicist (1918–1981)",
+      "extract": "John Robert Pasta (October 22, 1918 – June 5, 1981) was an American computational physicist and computer scientist who is remembered today for the Fermi–Pasta–Ulam–Tsingou experiment, the result of which was much discussed among physicists and researchers in the fields of dynamical systems and chaos theory. He was the head of the department of Computer Science at the University of Illinois at Urbana-Champaign from 1964 to 1970.",
+      "url": "https://en.wikipedia.org/wiki/John_Pasta",
       "fetched": "2026-12-16"
     },
     "John Stuart Mill": {
@@ -9728,6 +9978,16 @@
       "url": "https://en.wikipedia.org/wiki/Link_prediction",
       "fetched": "2026-12-16"
     },
+    "Linked: The New Science of Networks": {
+      "status": "ok",
+      "title": "Linked: The New Science of Networks",
+      "pageId": 35860452,
+      "revisionId": 1387697776,
+      "description": null,
+      "extract": "Linked: The New Science of Networks is a popular science book written by the Hungarian physicist Albert-László Barabási and first published by the Perseus Books Group in 2002.\nLinked is his first book to introduces the field of network science to a broad audience. Linked has become a bestseller with more than 70,000 copies sold after fourteen printings and it was selected as one of the Best Business Books in 2002.",
+      "url": "https://en.wikipedia.org/wiki/Linked:_The_New_Science_of_Networks",
+      "fetched": "2026-12-16"
+    },
     "Linton Freeman": {
       "status": "ok",
       "title": "Linton Freeman",
@@ -10298,6 +10558,16 @@
       "url": "https://en.wikipedia.org/wiki/Marvin_Minsky",
       "fetched": "2026-12-16"
     },
+    "Mary Tsingou": {
+      "status": "ok",
+      "title": "Mary Tsingou",
+      "pageId": 37784250,
+      "revisionId": 1385634164,
+      "description": "American mathematician (1928–2026)",
+      "extract": "Mary Tsingou-Menzel (October 14, 1928 – August 27, 2026) was an American physicist and mathematician of Greek-Bulgarian descent. She was one of the first programmers on the MANIAC computer at Los Alamos National Laboratory and is best known for programming the simulations for the celebrated computer experiment with Enrico Fermi, John Pasta, and Stanisław Ulam. This experiment became an inspiration for the fields of chaos theory and scientific computing, and was a turning point in soliton theory.",
+      "url": "https://en.wikipedia.org/wiki/Mary_Tsingou",
+      "fetched": "2026-12-16"
+    },
     "Mason A. Porter": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -10404,6 +10674,16 @@
       "description": "German physicist (1858–1947)",
       "extract": "Max Karl Ernst Ludwig Planck (/plɑːŋk/, UK also /plæŋk/; German: [ˈmaks ˈplaŋk] ⓘ; 23 April 1858 – 4 October 1947) was a German theoretical physicist. Planck made many contributions to theoretical physics, primarily in his role as the originator of quantum theory and one of the founders of modern physics, which revolutionized understanding of atomic and subatomic processes. He is known for the Planck constant, h, which is of foundational importance for quantum physics, and which he used to derive a set of units, now called Planck units, expressed in terms of physical constants. The Planck relation, E=hν, states that the energy of a photon is proportional to its frequency.\nPlanck was twice President of the Kaiser Wilhelm Society. In 1948 it was renamed the Max Planck Society in his honor, and today includes 83 institutions representing a wide range of scientific disciplines. He was awarded the 1918 Nobel Prize in Physics \"for the services he rendered to the advancement of physics by his discovery of energy quanta\".",
       "url": "https://en.wikipedia.org/wiki/Max_Planck",
+      "fetched": "2026-12-16"
+    },
+    "Max Planck Institute for the Physics of Complex Systems": {
+      "status": "ok",
+      "title": "Max Planck Institute for the Physics of Complex Systems",
+      "pageId": 27440678,
+      "revisionId": 1360117846,
+      "description": "Research institute in Germany",
+      "extract": "The Max Planck Institute for the Physics of Complex systems is one of the 84 institutes of the Max-Planck-Gesellschaft, located in Dresden, Germany.",
+      "url": "https://en.wikipedia.org/wiki/Max_Planck_Institute_for_the_Physics_of_Complex_Systems",
       "fetched": "2026-12-16"
     },
     "Max Welling": {
@@ -11476,6 +11756,16 @@
       "url": "https://en.wikipedia.org/wiki/Neutral_network_(evolution)",
       "fetched": "2026-12-16"
     },
+    "New England Complex Systems Institute": {
+      "status": "ok",
+      "title": "New England Complex Systems Institute",
+      "pageId": 511796,
+      "revisionId": 1390422115,
+      "description": "American research institute",
+      "extract": "The New England Complex Systems Institute (NECSI) is an independent American research institution and think tank dedicated to advancing analytics and its application to the challenges of society, and the interaction of complex systems with the environment. NECSI offers educational programs, conducts research, and hosts the International Conference on Complex Systems. It was founded in 1996 and is located in Cambridge, Massachusetts.",
+      "url": "https://en.wikipedia.org/wiki/New_England_Complex_Systems_Institute",
+      "fetched": "2026-12-16"
+    },
     "Nichael Lynn Cramer": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -11728,6 +12018,16 @@
       "description": "German neuroscientist",
       "extract": "Olaf Sporns (born 18 September 1963) is Provost Professor in Psychological and Brain Sciences at Indiana University and scientific co-director of the university's Network Science Institute. He is the founding editor of the academic journal Network Neuroscience, published by MIT Press.\nSporns received his degree from University of Tübingen in Tübingen, West Germany, before going to New York to study at the Rockefeller University under Gerald Edelman. After receiving his doctorate, he followed Edelman to the Neurosciences Institute in La Jolla, California.\nHis focus is in the area of computational cognitive neuroscience. His topics of study include functional integration and binding in the cerebral cortex, neural models of perception and action, network structure and dynamics, applications of information theory to the brain and embodied cognitive science using robotics. He was awarded a Guggenheim Fellowship in 2011 in the Natural Sciences category.",
       "url": "https://en.wikipedia.org/wiki/Olaf_Sporns",
+      "fetched": "2026-12-16"
+    },
+    "On Growth and Form": {
+      "status": "ok",
+      "title": "On Growth and Form",
+      "pageId": 1319467,
+      "revisionId": 1390066927,
+      "description": "Book by the Scottish D'Arcy Wentworth Thompson 1917",
+      "extract": "On Growth and Form is a book by the Scottish mathematical biologist D'Arcy Wentworth Thompson (1860–1948). The book is 793 pages in the first edition of 1917, 1116 pages in the second edition of 1942.\nThe book covers many topics including the effects of scale on the shape of animals and plants, large ones necessarily being relatively thick in shape; the effects of surface tension in shaping soap films and similar structures such as cells; the logarithmic spiral as seen in mollusc shells and ruminant horns; the arrangement of leaves and other plant parts (phyllotaxis); and Thompson's own method of transformations, showing the changes in shape of animal skulls and other structures on a Cartesian grid.\nThe work is widely admired by biologists, anthropologists and architects among others, but is often not read by people who cite it. Peter Medawar explains this as being because it clearly pioneered the use of mathematics in biology, and helped to defeat mystical ideas of vitalism; but that the book is weakened by Thompson's failure to understand the role of evolution and evolutionary history in shaping living structures. Philip Ball and Michael Ruse, on the other hand, suspect that while Thompson argued for physical mechanisms, his rejection of natural selection bordered on vitalism.",
+      "url": "https://en.wikipedia.org/wiki/On_Growth_and_Form",
       "fetched": "2026-12-16"
     },
     "Open system (systems theory)": {
@@ -12216,6 +12516,16 @@
       "description": null,
       "extract": "Peter Edwin Caines, FRSC (born March 8, 1945) is a control theorist and James McGill Professor and Macdonald Chair in Department of Electrical and Computer Engineering at McGill University, Montreal, Quebec, Canada, which he joined in 1980.\nHe is a Fellow of the IEEE, SIAM, IFAC, the Institute of Mathematics and its Applications, the Canadian Institute for Advanced Research and Royal Society of Canada. He is the recipient of Bode Lecture Prize in 2009 for fundamental contributions in the areas of stochastic, adaptive, large scale and hybrid systems. He initiated the Mean Field Games (or Nash Certainty Equivalence) in engineering with Minyi Huang and Roland Malhame for the analysis and control of large population stochastic dynamic systems.\nDuring 1992-95, he served on the Board of Governors of the IEEE Control Systems Society, was a Member of the Scientific Advisory Board of the Max Planck Society from 2002 to 2007. In 2013 he received a Queen Elizabeth II Diamond Jubilee Medal for services to the community and to Canada.",
       "url": "https://en.wikipedia.org/wiki/Peter_E._Caines",
+      "fetched": "2026-12-16"
+    },
+    "Peter Fulde": {
+      "status": "ok",
+      "title": "Peter Fulde",
+      "pageId": 41005189,
+      "revisionId": 1390396589,
+      "description": "German physicist (1936–2024)",
+      "extract": "Peter Fulde (6 April 1936 – 11 April 2024) was a German physicist working in condensed matter theory and quantum chemistry.",
+      "url": "https://en.wikipedia.org/wiki/Peter_Fulde",
       "fetched": "2026-12-16"
     },
     "Peter Grassberger": {
@@ -13118,6 +13428,16 @@
       "url": "https://en.wikipedia.org/wiki/Rate%E2%80%93distortion_theory",
       "fetched": "2026-12-16"
     },
+    "Ratio Club": {
+      "status": "ok",
+      "title": "Ratio Club",
+      "pageId": 1014170,
+      "revisionId": 1386010015,
+      "description": "Early cybernetics circle",
+      "extract": "The Ratio Club was a small British informal dining club from 1949 to 1958 of young psychiatrists, psychologists, physiologists, mathematicians and engineers who met to discuss issues in cybernetics.",
+      "url": "https://en.wikipedia.org/wiki/Ratio_Club",
+      "fetched": "2026-12-16"
+    },
     "Ray Solomonoff": {
       "status": "ok",
       "title": "Ray Solomonoff",
@@ -13964,6 +14284,16 @@
     },
     "Santa Fe Artificial Stock Market": {
       "status": "missing",
+      "fetched": "2026-12-16"
+    },
+    "Santa Fe Institute": {
+      "status": "ok",
+      "title": "Santa Fe Institute",
+      "pageId": 511751,
+      "revisionId": 1391239730,
+      "description": "Nonprofit theoretical research institute in Santa Fe, New Mexico, US",
+      "extract": "The Santa Fe Institute (SFI) is an independent, nonprofit theoretical research institute located in Santa Fe, New Mexico, United States. It is dedicated to the multidisciplinary study of the fundamental principles of complex adaptive systems, including physical, computational, biological, and social systems. The institute is ranked 23rd in the Nature Index 2025-26 for North American non-profits and was ranked 24th among the world's \"Top Science and Technology Think Tanks\" and the world's \"Best Transdisciplinary Research Think Tanks\" according to the 2020 edition of the Global Go To Think Tank Index Reports, published by the University of Pennsylvania.\nThe institute consists of a small number of resident faculty and postdoctoral researchers, a larger group of external faculty whose primary appointments are at other institutions, and a number of visiting scholars. The institute is advised by a group of scholars, including several Nobel Prize-winning scientists. Although theoretical scientific research is the institute's primary focus, it also runs several summer schools on complex systems, along with other educational and outreach programs aimed at students ranging from middle school up through graduate school.\nThe institute's annual funding comes from a combination of private donors, grant-making foundations, government science agencies, and companies affiliated with its business network. Evolutionary theorist David Krakauer became the institute's president on August 1, 2015 and the 2024 budget was just over $17 million.",
+      "url": "https://en.wikipedia.org/wiki/Santa_Fe_Institute",
       "fetched": "2026-12-16"
     },
     "Santiago Ramón y Cajal": {
@@ -15006,6 +15336,16 @@
       "url": "https://en.wikipedia.org/wiki/Statistics_of_Deadly_Quarrels",
       "fetched": "2026-12-16"
     },
+    "Stefan Thurner": {
+      "status": "ok",
+      "title": "Stefan Thurner",
+      "pageId": 58575889,
+      "revisionId": 1388814984,
+      "description": "Austrian physicist (born 1969)",
+      "extract": "Stefan Thurner (born 1969) is an Austrian physicist and complexity scientist. He heads the Section for Science of Complex Systems at the Medical University of Vienna and is a co-founder and the president of the Complexity Science Hub (CSH). Thurner also serves as an external professor at the Santa Fe Institute.\nHis research focuses on extending statistical mechanics to networked complex systems out of equilibrium, with applications to the dynamics and phase transitions of social, biological, and economic systems. Notable contributions include a theory for systems out-of-equilibrium, stress-testing of healthcare systems, agent-based modelling of systemic risk in supply chains and financial networks, and the quantification of resilience. He authored Introduction to the Theory of Complex Systems, a textbook on complex systems.\nThurner has received awards including Austrian Scientist of the Year 2017 and the Paul Watzlawick Ring of Honor (2021).",
+      "url": "https://en.wikipedia.org/wiki/Stefan_Thurner",
+      "fetched": "2026-12-16"
+    },
     "Stefano Battiston": {
       "status": "missing",
       "fetched": "2026-12-16"
@@ -15070,6 +15410,16 @@
       "url": "https://en.wikipedia.org/wiki/Stephen_Wolfram",
       "fetched": "2026-12-16"
     },
+    "Steps to an Ecology of Mind": {
+      "status": "ok",
+      "title": "Steps to an Ecology of Mind",
+      "pageId": 2223945,
+      "revisionId": 1384246542,
+      "description": "1972 book by Gregory Bateson",
+      "extract": "Steps to an Ecology of Mind is a collection of Gregory Bateson's short works over his long and varied career. Subject matter includes essays on anthropology, cybernetics, psychiatry, and epistemology. It was originally published by Ballantine Books in 1972 (republished 2000 with foreword by Mary Catherine Bateson).",
+      "url": "https://en.wikipedia.org/wiki/Steps_to_an_Ecology_of_Mind",
+      "fetched": "2026-12-16"
+    },
     "Steven L. Brunton": {
       "status": "ok",
       "title": "Steven L. Brunton",
@@ -15108,6 +15458,16 @@
       "description": "Social network mechanism of indirect coordination",
       "extract": "Stigmergy (/ˈstɪɡmərdʒi/ STIG-mər-jee) is a mechanism of indirect coordination, through the environment, between agents or actions. The principle is that the trace left in the environment by an individual action stimulates the performance of a succeeding action by the same or different agent. Agents that respond to traces in the environment receive positive fitness benefits, reinforcing the likelihood of these behaviors' becoming fixed within a population over time.\nStigmergy is a form of self-organization. It produces complex, seemingly intelligent structures, without need for any planning, control, or even direct communication between the agents. As such it supports efficient collaboration between extremely simple agents, who may lack memory or individual awareness of one another. By offloading memory to the environment (as stigmergic traces), and computation to interaction between agents and traces, complex distributed cognition is performed by remarkably simple organisms. This form of cognition long predates neurons in evolutionary history.",
       "url": "https://en.wikipedia.org/wiki/Stigmergy",
+      "fetched": "2026-12-16"
+    },
+    "Stirling Colgate": {
+      "status": "ok",
+      "title": "Stirling Colgate",
+      "pageId": 7388812,
+      "revisionId": 1372282811,
+      "description": "American nuclear physicist (1925–2013)",
+      "extract": "Stirling Auchincloss Colgate (/ˈkoʊlɡeɪt/; November 14, 1925 – December 1, 2013) was an American nuclear physicist at the Los Alamos National Laboratory and a professor emeritus of physics at the New Mexico Institute of Mining and Technology from 1965 to 1974, of which he also served its president.\nA scion of the Colgate toothpaste family, he was America's premier diagnostics scientist on thermonuclear weapons during the early years at the Lawrence Livermore National Laboratory in California, and later at the Los Alamos National Laboratory (LANL). While much of his involvement with physics remains highly classified, he made many contributions in the open literature, including in physics education and astrophysics, particularly in plasma physics.",
+      "url": "https://en.wikipedia.org/wiki/Stirling_Colgate",
       "fetched": "2026-12-16"
     },
     "Stochastic Block Models": {
@@ -15790,6 +16150,16 @@
       "url": "https://en.wikipedia.org/wiki/Teuvo_Kohonen",
       "fetched": "2026-12-16"
     },
+    "The Chemical Basis of Morphogenesis": {
+      "status": "ok",
+      "title": "The Chemical Basis of Morphogenesis",
+      "pageId": 18801936,
+      "revisionId": 1387322145,
+      "description": "1952 scholarly article by Alan Turing",
+      "extract": "\"The Chemical Basis of Morphogenesis\" is an article that the English mathematician Alan Turing wrote in 1952. It describes how patterns in nature, such as stripes and spirals, can arise naturally from a homogeneous, uniform state. The theory, which can be called a reaction–diffusion theory of morphogenesis, has become a basic model in theoretical biology. Such patterns have come to be known as Turing patterns. For example, it has been postulated that the protein VEGFC can form Turing patterns to govern the formation of lymphatic vessels in the zebrafish embryo.",
+      "url": "https://en.wikipedia.org/wiki/The_Chemical_Basis_of_Morphogenesis",
+      "fetched": "2026-12-16"
+    },
     "The Evolution of Cooperation": {
       "status": "ok",
       "title": "The Evolution of Cooperation",
@@ -15798,6 +16168,16 @@
       "description": "1984 book by Robert Axelrod",
       "extract": "The Evolution of Cooperation is a 1984 book written by political scientist Robert Axelrod that expands upon a paper of the same name written by Axelrod and evolutionary biologist W.D. Hamilton. The article's summary addresses the issue in terms of \"cooperation in organisms, whether bacteria or primates\".\nThe book details a theory on the emergence of cooperation between individuals, drawing from game theory and evolutionary biology. Since 2006, reprints of the book have included a foreword by Richard Dawkins and have been marketed as a revised edition.\nThe book provides an investigation into how cooperation can emerge and persist as explained by the application of game theory. The book provides a detailed explanation of the evolution of cooperation, beyond traditional game theory. Academic literature regarding forms of cooperation that are not easily explained in traditional game theory, especially when considering evolutionary biology, largely took its modern form as a result of Axelrod's and Hamilton's influential 1981 paper and the subsequent book.",
       "url": "https://en.wikipedia.org/wiki/The_Evolution_of_Cooperation",
+      "fetched": "2026-12-16"
+    },
+    "The Fractal Geometry of Nature": {
+      "status": "ok",
+      "title": "The Fractal Geometry of Nature",
+      "pageId": 29229128,
+      "revisionId": 1384356188,
+      "description": "Book by Benoît Mandelbrot",
+      "extract": "The Fractal Geometry of Nature is a 1982 book by the Franco-American mathematician Benoît Mandelbrot.",
+      "url": "https://en.wikipedia.org/wiki/The_Fractal_Geometry_of_Nature",
       "fetched": "2026-12-16"
     },
     "The Limits to Growth": {
@@ -15818,6 +16198,36 @@
       "description": "1995 book by John Maynard Smith and Eörs Szathmáry",
       "extract": "The Major Transitions in Evolution is a book written by John Maynard Smith and Eörs Szathmáry (Oxford University Press, 1995).\nMaynard Smith and Szathmary authored a review article in Nature.\nMaynard Smith and Szathmáry identified several properties common to the transitions:\nAs stated by the authors, this book was aimed at professional biologists and assumes considerable prior knowledge. They have also published a summary of their arguments in Nature as well as a presentation of their ideas for a general readership under the title The Origins of Life — From the Birth of Life to the Origins of Language. Two decades later, Eörs Szathmáry published an \"update\" of his thesis in the original book, and this update involved demoting sex from a major transition as well as promoting new transitions, such as the origins of plastids, to the list. The major transitions generally involve the formation of new levels of units of selection, consisting of ensembles of pre-existing entities. Therefore, the evolution of the major transitions can also be seen as the framework for studying the evolution of the levels of complexity in biology.\nTheir work has generated substantial interest and further research into major transitions, including a devoted issue of papers to the subject in 2016 in the journal Philosophical Transactions of the Royal Society B. Additional suggestions to the transitions concept include the inclusion of viruses as playing a role as major catalysts for evolutionary transitions in two ways. One, parasite-host arms race often leads to the formation of complex structures and levels of complexity to combat the threat of viruses. Two, gene transfer from viruses and virus-like elements may contribute important genes for the emergence of higher levels of organization. Others have noted that the concept of transitions in macroevolutionary history focuses on increases in the levels of complexity, whereas macroevolutionary events can also proceed through simplifications which undo these hierarchical increases in complexity (e.g. multicellular organisms losing adherence genes and so transitioning into unicellular organisms, or the animal and plant lineages with degenerated organelles such as mitosomes). Furthermore, simplifications can also enable other macroevolutionary complexifications (e.g. the bacterial endosymbiont that simplified into the integrated mitochondrial organelle). Thus, incorporating simplification dynamics will help further elucidate the emergence of life's lineages. On the other hand, Szathmáry pointed out the theory of phase transitions as a potentially useful framework for defining and characterizing major transitions. This framework has proved fruitful in some cases, such as the transition from prokaryotic to eukaryotic genome, identified as an algorithmic phase transition in the functioning of genes.",
       "url": "https://en.wikipedia.org/wiki/The_Major_Transitions_in_Evolution",
+      "fetched": "2026-12-16"
+    },
+    "The Sciences of the Artificial": {
+      "status": "ok",
+      "title": "The Sciences of the Artificial",
+      "pageId": 53322302,
+      "revisionId": 1384429776,
+      "description": "1969 book by Herbert A. Simon",
+      "extract": "The Sciences of the Artificial (1969) is a book by Herbert A. Simon in the domain of the learning sciences and artificial intelligence; it is especially influential in design theory. The book is themed around how artificial phenomena ought to be categorized, discussing as to whether such phenomena belong within the domain of 'science'.\nIt has been reviewed many times in scientific literature—including as a special column in The Journal of the Learning Sciences.\nThe book was followed by two later editions—in 1981 and in 1996—in which Simon broadened the scope of his discussions.",
+      "url": "https://en.wikipedia.org/wiki/The_Sciences_of_the_Artificial",
+      "fetched": "2026-12-16"
+    },
+    "The Use of Knowledge in Society": {
+      "status": "ok",
+      "title": "The Use of Knowledge in Society",
+      "pageId": 13592568,
+      "revisionId": 1391888193,
+      "description": "1945 scholarly article by economist Friedrich Hayek",
+      "extract": "\"The Use of Knowledge in Society\" is a scholarly article written by Austrian-British academic economist Friedrich Hayek, first published in the September 1945 issue of The American Economic Review.\nWritten (along with The Meaning of Competition) as a rebuttal to fellow economist Oskar R. Lange and his endorsement of a planned economy, it was included among the twelve essays in Hayek's 1948 compendium Individualism and Economic Order. The article is considered one of the most important in the field of modern economics.\nHayek argues that information is decentralized and that that knowledge is unevenly dispersed among different members of society. As a result, decisions are best made by those with local knowledge rather than by a central authority. The article's influence extended beyond economics, Jimmy Wales, co-founder of Wikipedia, stated these concepts were \"central\" to his thinking about \"how to manage the Wikipedia project\".",
+      "url": "https://en.wikipedia.org/wiki/The_Use_of_Knowledge_in_Society",
+      "fetched": "2026-12-16"
+    },
+    "Thinking In Systems: A Primer": {
+      "status": "ok",
+      "title": "Thinking In Systems: A Primer",
+      "pageId": 70138686,
+      "revisionId": 1389435410,
+      "description": "Textbook by Donella Meadows",
+      "extract": "Thinking in Systems provides an introduction to systems thinking by Donella Meadows, the main author of the 1972 report The Limits to Growth, and describes some of the ideas behind the analysis used in that report.\nThe book was originally circulated as a draft in 1993, and versions of this draft circulated informally within the systems dynamics community for years. After the death of Meadows in 2001, the book was restructured by her colleagues at the Sustainability Institute, edited by Diana Wright, and finally published in 2008.\nThe work is heavily influenced by the work of Jay Forrester and the MIT Systems Dynamics Group, whose World3 model formed the basis of analysis in Limits to Growth.\nIn addition, Meadows drew on a wide range of other sources for examples and illustrations, including ecology, management, farming and demographics; as well as taking several examples from one week's reading of the International Herald Tribune in 1992.",
+      "url": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer",
       "fetched": "2026-12-16"
     },
     "Thomas Bayes": {
@@ -17002,6 +17412,16 @@
       "url": "https://en.wikipedia.org/wiki/William_Forster_Lloyd",
       "fetched": "2026-12-16"
     },
+    "William Grey Walter": {
+      "status": "ok",
+      "title": "William Grey Walter",
+      "pageId": 310410,
+      "revisionId": 1372012152,
+      "description": "British neurophysiologist (1910–1977)",
+      "extract": "William Grey Walter (19 February 1910 – 6 May 1977) was an American-born British neurophysiologist, cybernetician and robotician.",
+      "url": "https://en.wikipedia.org/wiki/William_Grey_Walter",
+      "fetched": "2026-12-16"
+    },
     "William H. Riker": {
       "status": "ok",
       "title": "William H. Riker",
@@ -17100,6 +17520,16 @@
       "description": "Approach emphasizing the world-system as the primary unit of social analysis",
       "extract": "World-systems theory (also known as world-systems analysis or the world-systems perspective) is a multidisciplinary approach to world history and social change which emphasizes the world-system (and not nation states) as the primary (but not exclusive) unit of social analysis. World-systems theorists argue that their theory explains the rise and fall of states, income inequality, social unrest, and imperialism.\nThe \"world-system\" refers to the inter-regional and transnational division of labor, which divides the world into core countries, semi-periphery countries, and periphery countries. Core countries have higher-skill, capital-intensive industries, and the rest of the world has low-skill, labor-intensive industries and extraction of raw materials. This constantly reinforces the dominance of the core countries. This structure is unified by the division of labour. It is a world-economy rooted in a capitalist economy. For a time, certain countries have become the world hegemon; during the last few centuries, as the world-system has extended geographically and intensified economically, this status has passed from the Netherlands, to the United Kingdom and (most recently) to the United States.\nImmanuel Wallerstein is the main proponent of world systems theory. Components of the world-systems analysis are longue durée by Fernand Braudel, \"development of underdevelopment\" by Andre Gunder Frank, and the single-society assumption. Longue durée is the concept of the gradual change through the day-to-day activities by which social systems are continually reproduced. \"Development of underdevelopment\" describes the economic processes in the periphery as the opposite of the development in the core. Poorer countries are impoverished to enable a few countries to get richer. Lastly, the single-society assumption opposes the multiple-society assumption and includes looking at the world as a whole.",
       "url": "https://en.wikipedia.org/wiki/World-systems_theory",
+      "fetched": "2026-12-16"
+    },
+    "Yaneer Bar-Yam": {
+      "status": "ok",
+      "title": "Yaneer Bar-Yam",
+      "pageId": 9251395,
+      "revisionId": 1357079984,
+      "description": "American scientist and activist",
+      "extract": "Yaneer Bar-Yam (born 1959) is an American scientist and activist specializing in complex systems. An expert in the quantitative analysis of pandemics, he advised policy makers on the Western African Ebola virus epidemic and founded EndCoronavirus.org, a global network of several volunteers formed in February 2020 to provide information, guidelines, and policy advocacy to fight the COVID-19 pandemic. He is the founding president of the New England Complex Systems Institute (NECSI), an independent research institution that studies complex systems science and its real-world applications.",
+      "url": "https://en.wikipedia.org/wiki/Yaneer_Bar-Yam",
       "fetched": "2026-12-16"
     },
     "Yann LeCun": {

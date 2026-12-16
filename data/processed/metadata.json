@@ -38,12 +38,12 @@
   "supplement": {
     "directory": "data/supplement",
     "files": {
-      "concept_content.csv": "c771de44746539ee70906bdda59909e0a5fd8350abafe0550bc389c84322fc3c",
+      "concept_content.csv": "87614b17095f69f57eadd7eac05cfe4add6a2219e3833a2bf5b5eb6feeae2f7a",
       "concepts.csv": "c057279657eebc74181257e11bc10b76b5be87226d10259322a4ebaebfedef4c",
       "domains.csv": "e775b5fcc28ef970d2e2c783dab56114d65605ad76c2d3dbe1d736a4fefca84b",
       "history.csv": "e276764b122323b51959d8b498ba529db7a0e453ea8e8137004ba77fbc3ccc60",
       "people.csv": "08306014b39c8c66b3ceb38e62d634c47b2922e50cd1b1d70975434752005720",
-      "person_links.csv": "3eb812c091fa21fc1c421627b99d0d3d3fada4d9076fa57874a96fe5a820be4d"
+      "person_links.csv": "8c3e999a562dcc97f6db95d9806b4a2ae3c4bd98cfc124fc4b0e9b9b70afcc2f"
     },
     "counts": {
       "concepts": 462,

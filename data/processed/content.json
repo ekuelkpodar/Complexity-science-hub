@@ -1,6 +1,76 @@
 {
   "license": "Wikipedia excerpts: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Summaries: editorial, unverified.",
   "concepts": {
+    "concept-a-logical-calculus-of-the-ideas-immanent-in-nervous-activity": {
+      "conceptId": "concept-a-logical-calculus-of-the-ideas-immanent-in-nervous-activity",
+      "summary": "\"A Logical Calculus of the Ideas Immanent in Nervous Activity\" is a 1943 paper by Warren Sturgis McCulloch and Walter Pitts in The Bulletin of Mathematical Biophysics. It modelled the nervous system as a network of simple logical elements — later called artificial or McCulloch–Pitts neurons — that sum weighted inputs and fire according to a threshold, and showed that networks of them can perform all logical functions. It is a seminal work in cognitive science, computational neuroscience, computer science and AI, and a foundational result in automata theory.",
+      "wikipedia": {
+        "title": "A Logical Calculus of the Ideas Immanent in Nervous Activity",
+        "url": "https://en.wikipedia.org/wiki/A_Logical_Calculus_of_the_Ideas_Immanent_in_Nervous_Activity",
+        "description": "1943 paper proposing artificial neural networks",
+        "extract": "\"A Logical Calculus of the Ideas Immanent in Nervous Activity\" is a 1943 paper written by Warren Sturgis McCulloch and Walter Pitts, published in the journal The Bulletin of Mathematical Biophysics. The paper proposed a mathematical model of the nervous system as a network of simple logical elements, later known as artificial neurons, or McCulloch–Pitts neurons. These neurons receive inputs, perform a weighted sum, and fire an output signal based on a threshold function. By connecting these units in various configurations, McCulloch and Pitts demonstrated that their model could perform all logical functions.\nIt is a seminal work in cognitive science, computational neuroscience, computer science, and artificial intelligence. It was a foundational result in automata theory. John von Neumann cited it as a significant result.",
+        "revisionId": 1360606199,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Warren McCulloch",
+        "Walter Pitts"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 738
+      }
+    },
+    "concept-a-mathematical-theory-of-communication": {
+      "conceptId": "concept-a-mathematical-theory-of-communication",
+      "summary": "\"A Mathematical Theory of Communication\" is an article by the mathematician Claude Shannon, published in the Bell System Technical Journal in 1948 and renamed The Mathematical Theory of Communication in the 1949 book of the same name, reflecting the generality of the work. One of the most influential and cited scientific papers of all time, it gave rise to the field of information theory and has been called the \"Magna Carta of the Information Age\".",
+      "wikipedia": {
+        "title": "A Mathematical Theory of Communication",
+        "url": "https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication",
+        "description": "1948 scholarly article by Claude Shannon",
+        "extract": "\"A Mathematical Theory of Communication\" is an article by mathematician Claude Shannon published in Bell System Technical Journal in 1948. It was renamed The Mathematical Theory of Communication in the 1949 book of the same name, a small but significant title change after realizing the generality of this work. It has tens of thousands of citations, being one of the most influential and cited scientific papers of all time, as it gave rise to the field of information theory, with Scientific American referring to the paper as the \"Magna Carta of the Information Age\", while the electrical engineer Robert G. Gallager called the paper a \"blueprint for the digital era\". Historian James Gleick rated the paper as the most important development of 1948, placing the transistor second in the same time period, with Gleick emphasizing that the paper by Shannon was \"even more profound and more fundamental\" than the transistor.\nIt is also noted that \"as did relativity and quantum theory, information theory radically changed the way scientists look at the universe\". The paper also formally introduced the term \"bit\" and serves as its theoretical foundation.",
+        "revisionId": 1391262990,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "information-channel",
+      "people": [
+        "Claude Shannon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 726
+      }
+    },
+    "concept-a-new-kind-of-science": {
+      "conceptId": "concept-a-new-kind-of-science",
+      "summary": "A New Kind of Science is a non-fiction book by Stephen Wolfram, self-published in 2002 under Wolfram Media. It explores how the rules governing interactions in cellular automata can produce surprisingly non-chaotic results in some situations. The book has been heavily criticised by many established scientists; Leo Kadanoff, for one, wrote that it contains no new kind of science.",
+      "wikipedia": {
+        "title": "A New Kind of Science",
+        "url": "https://en.wikipedia.org/wiki/A_New_Kind_of_Science",
+        "description": "Book by Stephen Wolfram",
+        "extract": "A New Kind of Science is a non-fiction book written by Stephen Wolfram, and self-published in 2002 under the imprint Wolfram Media. It explores how rules that control the interactions between cellular automata may generate surprisingly non-chaotic results in some specific situations. The book has been heavily criticized by many established scientists, e.g. Leo Kadanoff wrote that the book includes no new kind of science.",
+        "revisionId": 1391443190,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "cellular-automaton",
+      "people": [
+        "Stephen Wolfram"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 732
+      }
+    },
     "concept-abiogenesis": {
       "conceptId": "concept-abiogenesis",
       "summary": "Abiogenesis, or the origin of life, is the natural process by which life arises from non-living matter such as simple organic compounds. The prevailing hypothesis is that the transition on Earth was not a single event but a process of increasing complexity: forming a habitable planet, prebiotic synthesis of organic molecules, molecular self-replication, self-assembly, autocatalysis and the emergence of cell membranes. The transition has not been observed experimentally, but many proposals exist for its different stages.",
@@ -1336,6 +1406,29 @@
         "row": 220
       }
     },
+    "concept-biological-computer-laboratory": {
+      "conceptId": "concept-biological-computer-laboratory",
+      "summary": "The Biological Computer Laboratory (BCL) was a research institute of the Department of Electrical Engineering at the University of Illinois Urbana-Champaign, founded on 1 January 1958 by Heinz von Foerster, who headed it until he retired in 1975. Its research focused on systems theory, especially self-organising systems, bionics and bio-inspired computing — analysing, formalising and implementing biological processes with computers — inspired by the ideas of Warren McCulloch and the Macy Conferences.",
+      "wikipedia": {
+        "title": "Biological Computer Laboratory",
+        "url": "https://en.wikipedia.org/wiki/Biological_Computer_Laboratory",
+        "description": "US research institute",
+        "extract": "The Biological Computer Laboratory (BCL) was a research institute of the Department of Electrical Engineering at the University of Illinois Urbana-Champaign. It was founded on 1 January 1958, by then Professor of Electrical Engineering Heinz von Foerster. He was head of BCL until his retirement in 1975.\nThe focus of research at BCL was systems theory and specifically the area of self-organizing systems, bionics, and bio-inspired computing; that is, analyzing, formalizing, and implementing biological processes using computers. BCL was inspired by the ideas of Warren McCulloch and the Macy Conferences, as well as many other thinkers in the field of cybernetics.\nIn the first decade of its existence, BCL was primarily a non-teaching research lab. Although students could work at BCL, they were not trained.\nUntil 1965, many researchers had a visiting professorship at BCL: W. William Ainsworth (England), Alex Andrew (England), W. Ross Ashby (England), Gordon Pask (England), Gotthard Günther (USA, Germany), Dan Cohen (Israel), Lars Löfgren (Sweden), Humberto Maturana (Chile), Francisco Varela (Chile), Ernst von Glasersfeld (Austria), Stafford Beer (England), John C. Lilly (USA). Ashby (since 1961) and Günther (since 1967) received regular professorships, and Löfgren and Pask remained in constant contact with BCL even after their visiting professorship.\nBCL was financed primarily by grants. This came in part from military organizations such as U.S. Air Force and U.S. Navy which, in the 1950s and 60s, possessed large budgets for basic research. Non-military donors included the Department of Health, Education and Welfare, Public Health Service, National Institutes of Health, National Science Foundation, Wenner-Gren Foundation for Anthropological Research in New York, National Aeronautics and Space Administration, Electronics Research Center, Boston, Massachusetts Office of Education, Bureau of Research, Washington, DC and the Point Foundation in San Francisco, California. With the beginning of the 1970s, military research funding became limited to projects that provided militarily useful results, and von Foerster was unable to identify adequate sponsors. In 1974, the BCL was closed due to lack of research funds.",
+        "revisionId": 1381503201,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Heinz von Foerster"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 719
+      }
+    },
     "concept-biosphere": {
       "conceptId": "concept-biosphere",
       "summary": "The biosphere, also called the ecosphere, is the worldwide sum of all ecosystems — the zone of life on Earth. It is virtually closed with regard to matter, with minimal inputs and outputs, but open with regard to energy, photosynthesis capturing solar energy at a rate of around 100 terawatts. In its most general biophysiological definition it is the global ecological system integrating all living beings and their relationships.",
@@ -2001,6 +2094,29 @@
         "row": 635
       }
     },
+    "concept-chaos-making-a-new-science": {
+      "conceptId": "concept-chaos-making-a-new-science",
+      "summary": "Chaos: Making a New Science is James Gleick's debut non-fiction book, which first introduced the principles and early development of chaos theory to the public. Published in October 1987 by Viking, it was a finalist for the National Book Award and the Pulitzer Prize.",
+      "wikipedia": {
+        "title": "Chaos: Making a New Science",
+        "url": "https://en.wikipedia.org/wiki/Chaos:_Making_a_New_Science",
+        "description": "Nonfiction book by James Gleick",
+        "extract": "Chaos: Making a New Science is a debut non-fiction book by James Gleick that initially introduced the principles and early development of the chaos theory to the public. It was a finalist for the National Book Award and the Pulitzer Prize in 1987, and was shortlisted for the Science Book Prize in 1989. The book was published on October 29, 1987 by Viking Books.",
+        "revisionId": 1384274242,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "order-chaos",
+      "people": [
+        "James Gleick"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 730
+      }
+    },
     "concept-chaos-theory": {
       "conceptId": "concept-chaos-theory",
       "summary": "Chaos theory studies deterministic dynamical systems that are highly sensitive to initial conditions and were once thought to behave randomly. It holds that within apparent randomness lie underlying patterns, feedback loops, repetition, self-similarity, fractals and self-organisation. Its emblem is the butterfly effect: a small change in the state of a deterministic nonlinear system can lead to large differences later, as in the metaphor of a butterfly in Brazil setting off a tornado in Texas.",
@@ -2180,6 +2296,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 600
+      }
+    },
+    "concept-club-of-rome": {
+      "conceptId": "concept-club-of-rome",
+      "summary": "The Club of Rome is a nonprofit, informal organisation of intellectuals and business leaders that aims at critical discussion of pressing global issues. It was founded in 1968 at the Accademia dei Lincei in Rome, and its membership has drawn on current and former heads of state, UN administrators, politicians, diplomats, scientists, economists and business leaders. It attracted considerable public attention in 1972 with its first report, The Limits to Growth, and has been based in Winterthur, Switzerland, since 2008.",
+      "wikipedia": {
+        "title": "Club of Rome",
+        "url": "https://en.wikipedia.org/wiki/Club_of_Rome",
+        "description": "Swiss-based think tank",
+        "extract": "The Club of Rome is a nonprofit, informal organization of intellectuals and business leaders whose goal is a critical discussion of pressing global issues. The Club of Rome was founded in 1968 at Accademia dei Lincei in Rome, Italy. At least until the early 2000s, the 'main club' has allegedly been limited to one hundred members, often selected from current and former heads of state and government, UN administrators, high-level politicians, diplomats, scientists, economists, and business leaders from around the globe. It stimulated considerable public attention in 1972 with the first report to the Club of Rome, The Limits to Growth. Since 1 July 2008, the organization has been based in Winterthur, Switzerland.",
+        "revisionId": 1377848229,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Aurelio Peccei",
+        "Alexander King"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 718
       }
     },
     "concept-clustering-coefficient": {
@@ -2677,6 +2817,29 @@
         "row": 98
       }
     },
+    "concept-complex-systems-journal": {
+      "conceptId": "concept-complex-systems-journal",
+      "summary": "Complex Systems is a quarterly, peer-reviewed, open-access scientific journal covering subjects across scientific and engineering fields, including computational biology, computer science, mathematics and physics. It was established in 1987 with Stephen Wolfram as founding editor-in-chief and is published by Complex Systems Publications.",
+      "wikipedia": {
+        "title": "Complex Systems (journal)",
+        "url": "https://en.wikipedia.org/wiki/Complex_Systems_(journal)",
+        "description": "Scientific journal",
+        "extract": "Complex Systems is a quarterly peer-reviewed open access scientific journal covering subjects ranging across a number of scientific and engineering fields, including computational biology, computer science, mathematics, and physics. It was established in 1987 with Stephen Wolfram as founding editor-in-chief. The journal is published by Complex Systems Publications.",
+        "revisionId": 1373625018,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Stephen Wolfram"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 724
+      }
+    },
     "concept-complex-systems-simulation": {
       "conceptId": "concept-complex-systems-simulation",
       "summary": "Computer simulation runs a mathematical model on a computer to represent the behaviour or outcome of a real-world or physical system. It is used to explore systems too complex for analytical solutions, in physics, climatology, chemistry, biology and manufacturing as well as economics, social science, health care and engineering, and a model's reliability can be judged by comparing its results with the real outcomes it aims to predict.",
@@ -2759,6 +2922,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 3
+      }
+    },
+    "concept-complexity-science-hub-vienna": {
+      "conceptId": "concept-complexity-science-hub-vienna",
+      "summary": "The Complexity Science Hub Vienna (CSH) is a Vienna-based research organisation that aims to bundle, coordinate and advance research on complex systems, systems analysis and big-data science in Austria.",
+      "wikipedia": {
+        "title": "Complexity Science Hub",
+        "url": "https://en.wikipedia.org/wiki/Complexity_Science_Hub",
+        "description": "Austrian nonprofit research organization",
+        "extract": "The Complexity Science Hub Vienna (CSH) is a Vienna-based research organisation with the aim to bundle, coordinate and advance the research of complex systems, system analysis and big data science in Austria.",
+        "revisionId": 1369798243,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Stefan Thurner"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 715
       }
     },
     "concept-complexity-theory": {
@@ -3668,6 +3854,29 @@
         "row": 30
       }
     },
+    "concept-cybernetics-or-control-and-communication-in-the-animal-and-the-machine": {
+      "conceptId": "concept-cybernetics-or-control-and-communication-in-the-animal-and-the-machine",
+      "summary": "Cybernetics: Or Control and Communication in the Animal and the Machine is a book by Norbert Wiener published in 1948, the first public use of the term \"cybernetics\" for self-regulating mechanisms. It laid the theoretical foundation for servomechanisms, automatic navigation, analogue computing, artificial intelligence, neuroscience and reliable communications. A second edition with minor changes and two extra chapters appeared in 1961.",
+      "wikipedia": {
+        "title": "Cybernetics: Or Control and Communication in the Animal and the Machine",
+        "url": "https://en.wikipedia.org/wiki/Cybernetics:_Or_Control_and_Communication_in_the_Animal_and_the_Machine",
+        "description": "1948 book written by Norbert Wiener",
+        "extract": "Cybernetics: Or Control and Communication in the Animal and the Machine is a book written by Norbert Wiener and published in 1948. It is the first public usage of the term \"cybernetics\" to refer to self-regulating mechanisms. The book laid the theoretical foundation for servomechanisms (whether electrical, mechanical or hydraulic), automatic navigation, analog computing, artificial intelligence, neuroscience, and reliable communications.\nA second edition with minor changes and two additional chapters was published in 1961.",
+        "revisionId": 1391252287,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "feedback-loop",
+      "people": [
+        "Norbert Wiener"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 725
+      }
+    },
     "concept-cybersyn": {
       "conceptId": "concept-cybersyn",
       "summary": "Project Cybersyn was a Chilean project of 1971–1973, during Salvador Allende's presidency, to build a distributed decision-support system for managing the national economy. It had four modules — an economic simulator, software to check factory performance, an operations room, and a national network of telex machines linked to a single mainframe — and was based on the viable system model approach to organisational design.",
@@ -3736,6 +3945,32 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 376
+      }
+    },
+    "concept-dartmouth-workshop": {
+      "conceptId": "concept-dartmouth-workshop",
+      "summary": "The Dartmouth Summer Research Project on Artificial Intelligence was a 1956 summer workshop widely considered the founding event of artificial intelligence as a field, sometimes called \"the Constitutional Convention of AI\". Its four organisers — Claude Shannon, John McCarthy, Nathaniel Rochester and Marvin Minsky — are regarded as founding fathers of AI, though it was not the first meeting on the subject, following events such as the 1951 Paris cybernetics conference.",
+      "wikipedia": {
+        "title": "Dartmouth workshop",
+        "url": "https://en.wikipedia.org/wiki/Dartmouth_workshop",
+        "description": "1956 scientific conference on artificial intelligence",
+        "extract": "The Dartmouth Summer Research Project on Artificial Intelligence was a 1956 summer workshop widely considered to be the founding event of artificial intelligence as a field. The workshop has been referred to as \"the Constitutional Convention of AI\". The project's four organizers, Claude Shannon, John McCarthy, Nathaniel Rochester and Marvin Minsky, are considered some of the \"founding fathers\" of AI. However it was not the first conference devoted to what would now be described as the question of artificial intelligence: it postdated meetings such as the 1951 Paris cybernetics conference and the Macy meetings.\nThe project lasted approximately six to eight weeks and consisted largely of brainstorming sessions. Eleven mathematicians and scientists originally planned to attend; not all of them attended, but more than ten others came for short times.",
+        "revisionId": 1386331308,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Claude Shannon",
+        "John McCarthy",
+        "Nathaniel Rochester",
+        "Marvin Minsky"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 723
       }
     },
     "concept-data-assimilation": {
@@ -5966,6 +6201,32 @@
         "row": 70
       }
     },
+    "concept-fermi-pasta-ulam-tsingou-problem": {
+      "conceptId": "concept-fermi-pasta-ulam-tsingou-problem",
+      "summary": "The Fermi–Pasta–Ulam–Tsingou (FPUT) problem was the apparent paradox in chaos theory that many sufficiently complicated physical systems showed almost exactly periodic behaviour — FPUT recurrence — instead of the expected ergodic behaviour. This was a surprise: Enrico Fermi expected the system to thermalise fairly quickly, with all vibrational modes eventually appearing with equal strength as the equipartition theorem predicts.",
+      "wikipedia": {
+        "title": "Fermi–Pasta–Ulam–Tsingou problem",
+        "url": "https://en.wikipedia.org/wiki/Fermi%E2%80%93Pasta%E2%80%93Ulam%E2%80%93Tsingou_problem",
+        "description": "Apparent paradox in chaos theory",
+        "extract": "In physics, the Fermi–Pasta–Ulam–Tsingou (FPUT) problem or formerly the Fermi–Pasta–Ulam problem was the apparent paradox in chaos theory that many complicated enough physical systems exhibited almost exactly periodic behavior – called Fermi–Pasta–Ulam–Tsingou recurrence (or Fermi–Pasta–Ulam recurrence) – instead of the expected ergodic behavior. This came as a surprise, as Enrico Fermi, certainly, expected the system to thermalize in a fairly short time. That is, it was expected for all vibrational modes to eventually appear with equal strength, as per the equipartition theorem, or, more generally, the ergodic hypothesis. Yet here was a system that appeared to evade the ergodic hypothesis. Although the recurrence is easily observed, it eventually became apparent that over much, much longer time periods, the system does eventually thermalize. Multiple competing theories have been proposed to explain the behavior of the system, and it remains a topic of active research.\nThe original intent was to find a physics problem worthy of numerical simulation on the then-new MANIAC computer. Fermi felt that thermalization would pose such a challenge. As such, it represents one of the earliest uses of digital computers in mathematical research; simultaneously, the unexpected results launched the study of nonlinear systems.",
+        "revisionId": 1369282089,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Enrico Fermi",
+        "John Pasta",
+        "Stanislaw Ulam",
+        "Mary Tsingou"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 736
+      }
+    },
     "concept-filter-bubbles": {
       "conceptId": "concept-filter-bubbles",
       "summary": "A filter bubble is a state of intellectual isolation that arises when personalised search, recommendation systems and algorithmic curation select information for each user based on data such as location, past clicks and search history. Users are increasingly exposed to information that reinforces their beliefs and separated from content that challenges them. The internet activist Eli Pariser coined the term around 2010.",
@@ -6769,6 +7030,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 410
+      }
+    },
+    "concept-godel-escher-bach": {
+      "conceptId": "concept-godel-escher-bach",
+      "summary": "Gödel, Escher, Bach: An Eternal Golden Braid (1979) by Douglas Hofstadter explores themes common to the lives and works of the logician Kurt Gödel, the artist M. C. Escher and the composer Johann Sebastian Bach, showing connections among mathematics, symmetry and intelligence. Through stories, illustrations and analyses it explains how systems acquire meaning from \"meaningless\" elements, and discusses self-reference and formal rules, isomorphism, communication and the representation of knowledge.",
+      "wikipedia": {
+        "title": "Gödel, Escher, Bach",
+        "url": "https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach",
+        "description": "1979 book by Douglas Hofstadter",
+        "extract": "Gödel, Escher, Bach: An Eternal Golden Braid (1979) by Douglas Hofstadter, is a book about the intellectual themes common to the lives and the works of the logician Kurt Gödel, the artist M. C. Escher, and the composer Johann Sebastian Bach, and shows the thematic connections among mathematics, symmetry, and intelligence. Through short stories, illustrations, and analyses, the book explains how systems acquire meaningful context from the \"meaningless\" elements that compose a system; self-reference and formal rules; isomorphism; the meaning of communication; how knowledge can be represented and stored; the methods and limitations of symbolic representation; and the notion of \"meaning\".\nAs a cognitive scientist, Hofstadter said that Gödel, Escher, Bach is not about the relationships of mathematics, art, and music, but about how cognition emerges from hidden neurological mechanisms, e.g. how individual neurons in the brain coordinate to create a coherent mind.\nGödel, Escher, Bach won the Pulitzer Prize for General Nonfiction and the National Book Award for Science Hardcover.",
+        "revisionId": 1391434658,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "hierarchy",
+      "people": [
+        "Douglas Hofstadter"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 731
       }
     },
     "concept-good-regulator-theorem": {
@@ -8205,6 +8489,27 @@
         "row": 292
       }
     },
+    "concept-institute-for-scientific-interchange": {
+      "conceptId": "concept-institute-for-scientific-interchange",
+      "summary": "The Institute for Scientific Interchange (ISI Foundation) is an independent, resident-based research institute in Turin, Italy. Its main objective is research and advanced training in data science, complex systems, and the application of data and computational models for social impact and public health.",
+      "wikipedia": {
+        "title": "Institute for Scientific Interchange",
+        "url": "https://en.wikipedia.org/wiki/Institute_for_Scientific_Interchange",
+        "description": null,
+        "extract": "The Institute for Scientific Interchange (Italian: Istituto per l'Interscambio Scientifico, ISI Foundation, ISI) is an independent, resident-based research institute located in Turin (Italy, EU).\nIts primary objective is scientific research and advanced training in the fields of data science, complex systems, and the applications of data and computational models for social impact and public health.",
+        "revisionId": 1351129132,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 721
+      }
+    },
     "concept-institutional-analysis-and-development-framework": {
       "conceptId": "concept-institutional-analysis-and-development-framework",
       "summary": "The Institutional Analysis and Development framework is a theoretical framework for investigating how people — \"actors\" — interact with common-pool resources: goods that are rivalrous, since one person's use reduces what others can use, and non-excludable, since it is impractical to keep people out, such as forests or pastures. It was developed by Elinor Ostrom, who studied which institutional structures helped such actors use their resources sustainably.",
@@ -8370,6 +8675,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 84
+      }
+    },
+    "concept-international-institute-for-applied-systems-analysis": {
+      "conceptId": "concept-international-institute-for-applied-systems-analysis",
+      "summary": "The International Institute for Applied Systems Analysis (IIASA) is an independent international research institute in Laxenburg, near Vienna, founded as an East–West scientific cooperation initiative during the Cold War. It conducts policy-oriented interdisciplinary research on issues too large or complex for a single country or discipline, such as climate change, energy security, population ageing and sustainable development.",
+      "wikipedia": {
+        "title": "International Institute for Applied Systems Analysis",
+        "url": "https://en.wikipedia.org/wiki/International_Institute_for_Applied_Systems_Analysis",
+        "description": "International research organization in Austria",
+        "extract": "The International Institute for Applied Systems Analysis (IIASA) is an independent International research institute located in Laxenburg, near Vienna in Austria, founded as an East-West scientific cooperation initiative during the Cold War. Through its research programs and initiatives, the institute conducts policy-oriented interdisciplinary research into issues too large or complex to be solved by a single country or academic discipline. These include climate change, energy security, population aging, and sustainable development. The results of IIASA research and the expertise of its researchers are made available to policymakers worldwide to help them make informed and evidence-based policies.",
+        "revisionId": 1389663124,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Howard Raiffa"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 720
       }
     },
     "concept-internet-of-things": {
@@ -9427,6 +9755,29 @@
         "row": 131
       }
     },
+    "concept-linked-the-new-science-of-networks": {
+      "conceptId": "concept-linked-the-new-science-of-networks",
+      "summary": "Linked: The New Science of Networks is a popular science book by the Hungarian physicist Albert-László Barabási, first published in 2002, which introduced the field of network science to a broad audience. It became a bestseller and was selected as one of the best business books of 2002.",
+      "wikipedia": {
+        "title": "Linked: The New Science of Networks",
+        "url": "https://en.wikipedia.org/wiki/Linked:_The_New_Science_of_Networks",
+        "description": null,
+        "extract": "Linked: The New Science of Networks is a popular science book written by the Hungarian physicist Albert-László Barabási and first published by the Perseus Books Group in 2002.\nLinked is his first book to introduces the field of network science to a broad audience. Linked has become a bestseller with more than 70,000 copies sold after fourteen printings and it was selected as one of the Best Business Books in 2002.",
+        "revisionId": 1387697776,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Albert-László Barabási"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 735
+      }
+    },
     "concept-living-systems-theory": {
       "conceptId": "concept-living-systems-theory",
       "summary": "Living systems are life forms treated as systems: open, self-organising, interacting with their environment and maintained by flows of information, energy and matter. Several theories of living systems have been proposed, each trying to map general principles for how all living systems work.",
@@ -9915,6 +10266,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 598
+      }
+    },
+    "concept-max-planck-institute-for-the-physics-of-complex-systems": {
+      "conceptId": "concept-max-planck-institute-for-the-physics-of-complex-systems",
+      "summary": "The Max Planck Institute for the Physics of Complex Systems is one of the institutes of the Max Planck Society, located in Dresden, Germany.",
+      "wikipedia": {
+        "title": "Max Planck Institute for the Physics of Complex Systems",
+        "url": "https://en.wikipedia.org/wiki/Max_Planck_Institute_for_the_Physics_of_Complex_Systems",
+        "description": "Research institute in Germany",
+        "extract": "The Max Planck Institute for the Physics of Complex systems is one of the 84 institutes of the Max-Planck-Gesellschaft, located in Dresden, Germany.",
+        "revisionId": 1360117846,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Peter Fulde"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 716
       }
     },
     "concept-maximum-entropy-principle": {
@@ -11318,6 +11692,29 @@
         "row": 578
       }
     },
+    "concept-new-england-complex-systems-institute": {
+      "conceptId": "concept-new-england-complex-systems-institute",
+      "summary": "The New England Complex Systems Institute (NECSI) is an independent American research institution and think tank, founded in 1996 and based in Cambridge, Massachusetts. It is dedicated to advancing analytics and applying them to the challenges of society and to the interaction of complex systems with the environment. It offers educational programmes, conducts research and hosts the International Conference on Complex Systems.",
+      "wikipedia": {
+        "title": "New England Complex Systems Institute",
+        "url": "https://en.wikipedia.org/wiki/New_England_Complex_Systems_Institute",
+        "description": "American research institute",
+        "extract": "The New England Complex Systems Institute (NECSI) is an independent American research institution and think tank dedicated to advancing analytics and its application to the challenges of society, and the interaction of complex systems with the environment. NECSI offers educational programs, conducts research, and hosts the International Conference on Complex Systems. It was founded in 1996 and is located in Cambridge, Massachusetts.",
+        "revisionId": 1390422115,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Yaneer Bar-Yam"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 714
+      }
+    },
     "concept-niche-construction": {
       "conceptId": "concept-niche-construction",
       "summary": "Niche construction is the ecological process by which an organism changes its own, or another species', local environment — physically, or by actively moving to a habitat with different environmental pressures. Examples include animals building nests and burrows, and plants creating shade, influencing wind speed and altering nutrient cycling. Such changes often benefit the constructor but not always. In some evolutionary frameworks, niche construction drives ecological inheritance, creating new environments with their own selective pressures.",
@@ -11575,6 +11972,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 369
+      }
+    },
+    "concept-on-growth-and-form": {
+      "conceptId": "concept-on-growth-and-form",
+      "summary": "On Growth and Form is a book by the Scottish mathematical biologist D'Arcy Wentworth Thompson, first published in 1917 and much expanded in 1942. It covers topics such as the effects of scale on the shape of animals and plants, the role of surface tension in shaping soap films and cells, the logarithmic spiral of mollusc shells and horns, the arrangement of leaves (phyllotaxis), and Thompson's method of transformations, which shows changes in the shape of skulls and other structures on a Cartesian grid.",
+      "wikipedia": {
+        "title": "On Growth and Form",
+        "url": "https://en.wikipedia.org/wiki/On_Growth_and_Form",
+        "description": "Book by the Scottish D'Arcy Wentworth Thompson 1917",
+        "extract": "On Growth and Form is a book by the Scottish mathematical biologist D'Arcy Wentworth Thompson (1860–1948). The book is 793 pages in the first edition of 1917, 1116 pages in the second edition of 1942.\nThe book covers many topics including the effects of scale on the shape of animals and plants, large ones necessarily being relatively thick in shape; the effects of surface tension in shaping soap films and similar structures such as cells; the logarithmic spiral as seen in mollusc shells and ruminant horns; the arrangement of leaves and other plant parts (phyllotaxis); and Thompson's own method of transformations, showing the changes in shape of animal skulls and other structures on a Cartesian grid.\nThe work is widely admired by biologists, anthropologists and architects among others, but is often not read by people who cite it. Peter Medawar explains this as being because it clearly pioneered the use of mathematics in biology, and helped to defeat mystical ideas of vitalism; but that the book is weakened by Thompson's failure to understand the role of evolution and evolutionary history in shaping living structures. Philip Ball and Michael Ruse, on the other hand, suspect that while Thompson argued for physical mechanisms, his rejection of natural selection bordered on vitalism.",
+        "revisionId": 1390066927,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "scaling",
+      "people": [
+        "D'Arcy Thompson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 727
       }
     },
     "concept-open-systems": {
@@ -13228,6 +13648,29 @@
         "row": 159
       }
     },
+    "concept-ratio-club": {
+      "conceptId": "concept-ratio-club",
+      "summary": "The Ratio Club was a small, informal British dining club that met from 1949 to 1958, bringing together young psychiatrists, psychologists, physiologists, mathematicians and engineers to discuss issues in cybernetics.",
+      "wikipedia": {
+        "title": "Ratio Club",
+        "url": "https://en.wikipedia.org/wiki/Ratio_Club",
+        "description": "Early cybernetics circle",
+        "extract": "The Ratio Club was a small British informal dining club from 1949 to 1958 of young psychiatrists, psychologists, physiologists, mathematicians and engineers who met to discuss issues in cybernetics.",
+        "revisionId": 1386010015,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Grey Walter"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 722
+      }
+    },
     "concept-rayleigh-benard-convection": {
       "conceptId": "concept-rayleigh-benard-convection",
       "summary": "Rayleigh–Bénard convection is a type of natural convection in a flat horizontal layer of fluid heated from below, in which the fluid develops a regular pattern of convection cells called Bénard cells. Such systems were first investigated by Joseph Valentin Boussinesq and Anton Oberbeck in the 19th century. It is one of the most studied convection phenomena because it is accessible both analytically and experimentally.",
@@ -13951,6 +14394,33 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 534
+      }
+    },
+    "concept-santa-fe-institute": {
+      "conceptId": "concept-santa-fe-institute",
+      "summary": "The Santa Fe Institute (SFI) is an independent, nonprofit theoretical research institute in Santa Fe, New Mexico, dedicated to the multidisciplinary study of the fundamental principles of complex adaptive systems — physical, computational, biological and social.",
+      "wikipedia": {
+        "title": "Santa Fe Institute",
+        "url": "https://en.wikipedia.org/wiki/Santa_Fe_Institute",
+        "description": "Nonprofit theoretical research institute in Santa Fe, New Mexico, US",
+        "extract": "The Santa Fe Institute (SFI) is an independent, nonprofit theoretical research institute located in Santa Fe, New Mexico, United States. It is dedicated to the multidisciplinary study of the fundamental principles of complex adaptive systems, including physical, computational, biological, and social systems. The institute is ranked 23rd in the Nature Index 2025-26 for North American non-profits and was ranked 24th among the world's \"Top Science and Technology Think Tanks\" and the world's \"Best Transdisciplinary Research Think Tanks\" according to the 2020 edition of the Global Go To Think Tank Index Reports, published by the University of Pennsylvania.\nThe institute consists of a small number of resident faculty and postdoctoral researchers, a larger group of external faculty whose primary appointments are at other institutions, and a number of visiting scholars. The institute is advised by a group of scholars, including several Nobel Prize-winning scientists. Although theoretical scientific research is the institute's primary focus, it also runs several summer schools on complex systems, along with other educational and outreach programs aimed at students ranging from middle school up through graduate school.\nThe institute's annual funding comes from a combination of private donors, grant-making foundations, government science agencies, and companies affiliated with its business network. Evolutionary theorist David Krakauer became the institute's president on August 1, 2015 and the 2024 budget was just over $17 million.",
+        "revisionId": 1391239730,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "George Cowan",
+        "David Pines",
+        "Stirling Colgate",
+        "Murray Gell-Mann",
+        "Nicholas Metropolis"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 713
       }
     },
     "concept-satisficing": {
@@ -14981,6 +15451,32 @@
         "row": 169
       }
     },
+    "concept-society-for-general-systems-research": {
+      "conceptId": "concept-society-for-general-systems-research",
+      "summary": "The International Society for the Systems Sciences (ISSS) is a worldwide organisation for the systems sciences. Conceived in 1954 as the Society for the Advancement of General Systems Theory and started in 1955–56, the Society for General Systems Research was the first interdisciplinary, international cooperation in systems theory and systems science. It was renamed the International Society for the Systems Sciences in 1988.",
+      "wikipedia": {
+        "title": "International Society for the Systems Sciences",
+        "url": "https://en.wikipedia.org/wiki/International_Society_for_the_Systems_Sciences",
+        "description": "Professional organization",
+        "extract": "The International Society for the Systems Sciences (ISSS) is a worldwide organization for systems sciences. The overall purpose of the ISSS is:\nConceived in 1954 as the Society for the Advancement of General Systems Theory, and started in 1955/56, the Society for General Systems Research became the first interdisciplinary and international co-operation in the field of systems theory and systems science. In 1988 it was renamed the International Society for the Systems Sciences.",
+        "revisionId": 1383284916,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Ludwig von Bertalanffy",
+        "Kenneth Boulding",
+        "Ralph Gerard",
+        "Anatol Rapoport"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 717
+      }
+    },
     "concept-society-of-mind": {
       "conceptId": "concept-society-of-mind",
       "summary": "The Society of Mind is both a 1986 book by Marvin Minsky and his theory of natural intelligence. In it Minsky builds a model of human intelligence step by step from the interactions of simple parts called agents, which are themselves mindless; he calls the resulting system of interactions a \"society of mind\".",
@@ -15447,6 +15943,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 316
+      }
+    },
+    "concept-steps-to-an-ecology-of-mind": {
+      "conceptId": "concept-steps-to-an-ecology-of-mind",
+      "summary": "Steps to an Ecology of Mind is a collection of Gregory Bateson's shorter works from across his long and varied career, with essays on anthropology, cybernetics, psychiatry and epistemology. It was first published by Ballantine Books in 1972.",
+      "wikipedia": {
+        "title": "Steps to an Ecology of Mind",
+        "url": "https://en.wikipedia.org/wiki/Steps_to_an_Ecology_of_Mind",
+        "description": "1972 book by Gregory Bateson",
+        "extract": "Steps to an Ecology of Mind is a collection of Gregory Bateson's short works over his long and varied career. Subject matter includes essays on anthropology, cybernetics, psychiatry, and epistemology. It was originally published by Ballantine Books in 1972 (republished 2000 with foreword by Mary Catherine Bateson).",
+        "revisionId": 1384246542,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Gregory Bateson"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 728
       }
     },
     "concept-stigmergy": {
@@ -16542,6 +17061,126 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 102
+      }
+    },
+    "concept-the-chemical-basis-of-morphogenesis": {
+      "conceptId": "concept-the-chemical-basis-of-morphogenesis",
+      "summary": "\"The Chemical Basis of Morphogenesis\" is a 1952 article by the English mathematician Alan Turing describing how patterns in nature, such as stripes and spirals, can arise naturally from a homogeneous, uniform state. This reaction–diffusion theory of morphogenesis has become a basic model in theoretical biology, and such patterns are now called Turing patterns.",
+      "wikipedia": {
+        "title": "The Chemical Basis of Morphogenesis",
+        "url": "https://en.wikipedia.org/wiki/The_Chemical_Basis_of_Morphogenesis",
+        "description": "1952 scholarly article by Alan Turing",
+        "extract": "\"The Chemical Basis of Morphogenesis\" is an article that the English mathematician Alan Turing wrote in 1952. It describes how patterns in nature, such as stripes and spirals, can arise naturally from a homogeneous, uniform state. The theory, which can be called a reaction–diffusion theory of morphogenesis, has become a basic model in theoretical biology. Such patterns have come to be known as Turing patterns. For example, it has been postulated that the protein VEGFC can form Turing patterns to govern the formation of lymphatic vessels in the zebrafish embryo.",
+        "revisionId": 1387322145,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "self-organization",
+      "people": [
+        "Alan Turing"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 737
+      }
+    },
+    "concept-the-fractal-geometry-of-nature": {
+      "conceptId": "concept-the-fractal-geometry-of-nature",
+      "summary": "The Fractal Geometry of Nature is a 1982 book by the Franco-American mathematician Benoît Mandelbrot.",
+      "wikipedia": {
+        "title": "The Fractal Geometry of Nature",
+        "url": "https://en.wikipedia.org/wiki/The_Fractal_Geometry_of_Nature",
+        "description": "Book by Benoît Mandelbrot",
+        "extract": "The Fractal Geometry of Nature is a 1982 book by the Franco-American mathematician Benoît Mandelbrot.",
+        "revisionId": 1384356188,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "fractal",
+      "people": [
+        "Benoit Mandelbrot"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 734
+      }
+    },
+    "concept-the-sciences-of-the-artificial": {
+      "conceptId": "concept-the-sciences-of-the-artificial",
+      "summary": "The Sciences of the Artificial (1969) is a book by Herbert A. Simon in the domain of the learning sciences and artificial intelligence, especially influential in design theory. It is themed around how artificial phenomena should be categorised and whether they belong within the domain of science. Later editions in 1981 and 1996 broadened its scope.",
+      "wikipedia": {
+        "title": "The Sciences of the Artificial",
+        "url": "https://en.wikipedia.org/wiki/The_Sciences_of_the_Artificial",
+        "description": "1969 book by Herbert A. Simon",
+        "extract": "The Sciences of the Artificial (1969) is a book by Herbert A. Simon in the domain of the learning sciences and artificial intelligence; it is especially influential in design theory. The book is themed around how artificial phenomena ought to be categorized, discussing as to whether such phenomena belong within the domain of 'science'.\nIt has been reviewed many times in scientific literature—including as a special column in The Journal of the Learning Sciences.\nThe book was followed by two later editions—in 1981 and in 1996—in which Simon broadened the scope of his discussions.",
+        "revisionId": 1384429776,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Herbert Simon"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 729
+      }
+    },
+    "concept-the-use-of-knowledge-in-society": {
+      "conceptId": "concept-the-use-of-knowledge-in-society",
+      "summary": "\"The Use of Knowledge in Society\" is an article by the Austrian-British economist Friedrich Hayek, first published in The American Economic Review in September 1945 as a rebuttal to Oskar R. Lange's endorsement of a planned economy. Hayek argues that information is decentralised and knowledge unevenly dispersed across society, so decisions are best made by those with local knowledge rather than by a central authority. It is considered one of the most important articles in modern economics.",
+      "wikipedia": {
+        "title": "The Use of Knowledge in Society",
+        "url": "https://en.wikipedia.org/wiki/The_Use_of_Knowledge_in_Society",
+        "description": "1945 scholarly article by economist Friedrich Hayek",
+        "extract": "\"The Use of Knowledge in Society\" is a scholarly article written by Austrian-British academic economist Friedrich Hayek, first published in the September 1945 issue of The American Economic Review.\nWritten (along with The Meaning of Competition) as a rebuttal to fellow economist Oskar R. Lange and his endorsement of a planned economy, it was included among the twelve essays in Hayek's 1948 compendium Individualism and Economic Order. The article is considered one of the most important in the field of modern economics.\nHayek argues that information is decentralized and that that knowledge is unevenly dispersed among different members of society. As a result, decisions are best made by those with local knowledge rather than by a central authority. The article's influence extended beyond economics, Jimmy Wales, co-founder of Wikipedia, stated these concepts were \"central\" to his thinking about \"how to manage the Wikipedia project\".",
+        "revisionId": 1391888193,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Friedrich Hayek"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 739
+      }
+    },
+    "concept-thinking-in-systems": {
+      "conceptId": "concept-thinking-in-systems",
+      "summary": "Thinking in Systems is an introduction to systems thinking by Donella Meadows, the main author of the 1972 report The Limits to Growth, describing some of the ideas behind that report's analysis. It circulated informally as a draft from 1993 within the system dynamics community; after Meadows died in 2001 her colleagues at the Sustainability Institute restructured it, and it was published in 2008, edited by Diana Wright.",
+      "wikipedia": {
+        "title": "Thinking In Systems: A Primer",
+        "url": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer",
+        "description": "Textbook by Donella Meadows",
+        "extract": "Thinking in Systems provides an introduction to systems thinking by Donella Meadows, the main author of the 1972 report The Limits to Growth, and describes some of the ideas behind the analysis used in that report.\nThe book was originally circulated as a draft in 1993, and versions of this draft circulated informally within the systems dynamics community for years. After the death of Meadows in 2001, the book was restructured by her colleagues at the Sustainability Institute, edited by Diana Wright, and finally published in 2008.\nThe work is heavily influenced by the work of Jay Forrester and the MIT Systems Dynamics Group, whose World3 model formed the basis of analysis in Limits to Growth.\nIn addition, Meadows drew on a wide range of other sources for examples and illustrations, including ecology, management, farming and demographics; as well as taking several examples from one week's reading of the International Herald Tribune in 1992.",
+        "revisionId": 1389435410,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": null,
+        "originalStatus": "none",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer"
+      },
+      "diagram": "feedback-loop",
+      "people": [
+        "Donella Meadows"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 733
       }
     },
     "concept-three-body-problem": {
@@ -17881,6 +18520,20 @@
         "row": 42
       }
     },
+    "Alexander King": {
+      "name": "Alexander King",
+      "researcherId": "person-alexander-king",
+      "wikipedia": {
+        "title": "Alexander King (chemist)",
+        "url": "https://en.wikipedia.org/wiki/Alexander_King_(chemist)",
+        "description": "British chemist and environmentalist (1909–2007)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 684
+      }
+    },
     "Alexander Oparin": {
       "name": "Alexander Oparin",
       "researcherId": "person-alexander-oparin",
@@ -18285,6 +18938,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 210
+      }
+    },
+    "Aurelio Peccei": {
+      "name": "Aurelio Peccei",
+      "researcherId": "person-aurelio-peccei",
+      "wikipedia": {
+        "title": "Aurelio Peccei",
+        "url": "https://en.wikipedia.org/wiki/Aurelio_Peccei",
+        "description": "Italian industrialist and philanthropist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 683
       }
     },
     "Balthasar van der Pol": {
@@ -19421,6 +20088,20 @@
         "row": 643
       }
     },
+    "David Pines": {
+      "name": "David Pines",
+      "researcherId": "person-david-pines",
+      "wikipedia": {
+        "title": "David Pines",
+        "url": "https://en.wikipedia.org/wiki/David_Pines",
+        "description": "American quantum physicist (1924–2018)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 678
+      }
+    },
     "David Ruelle": {
       "name": "David Ruelle",
       "researcherId": "person-david-ruelle",
@@ -19727,6 +20408,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 322
+      }
+    },
+    "Douglas Hofstadter": {
+      "name": "Douglas Hofstadter",
+      "researcherId": "person-douglas-hofstadter",
+      "wikipedia": {
+        "title": "Douglas Hofstadter",
+        "url": "https://en.wikipedia.org/wiki/Douglas_Hofstadter",
+        "description": "American professor of cognitive science (born 1945)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 688
       }
     },
     "Douglass North": {
@@ -20049,6 +20744,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 428
+      }
+    },
+    "Enrico Fermi": {
+      "name": "Enrico Fermi",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Enrico Fermi",
+        "url": "https://en.wikipedia.org/wiki/Enrico_Fermi",
+        "description": "Italian-American physicist (1901–1954)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 689
       }
     },
     "Erik Hollnagel": {
@@ -20653,6 +21362,20 @@
         "row": 659
       }
     },
+    "George Cowan": {
+      "name": "George Cowan",
+      "researcherId": "person-george-cowan",
+      "wikipedia": {
+        "title": "George Cowan",
+        "url": "https://en.wikipedia.org/wiki/George_Cowan",
+        "description": "American physical chemist and businessperson (1920–2012)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 677
+      }
+    },
     "George Henry Lewes": {
       "name": "George Henry Lewes",
       "researcherId": "person-george-henry-lewes",
@@ -20917,6 +21640,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 406
+      }
+    },
+    "Grey Walter": {
+      "name": "Grey Walter",
+      "researcherId": "person-grey-walter",
+      "wikipedia": {
+        "title": "William Grey Walter",
+        "url": "https://en.wikipedia.org/wiki/William_Grey_Walter",
+        "description": "British neurophysiologist (1910–1977)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 686
       }
     },
     "Guido Caldarelli": {
@@ -21395,6 +22132,20 @@
         "row": 40
       }
     },
+    "Howard Raiffa": {
+      "name": "Howard Raiffa",
+      "researcherId": "person-howard-raiffa",
+      "wikipedia": {
+        "title": "Howard Raiffa",
+        "url": "https://en.wikipedia.org/wiki/Howard_Raiffa",
+        "description": "American academic (1924–2016)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 685
+      }
+    },
     "Humberto Maturana": {
       "name": "Humberto Maturana",
       "researcherId": "person-humberto-maturana",
@@ -21827,6 +22578,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 316
+      }
+    },
+    "James Gleick": {
+      "name": "James Gleick",
+      "researcherId": "person-james-gleick",
+      "wikipedia": {
+        "title": "James Gleick",
+        "url": "https://en.wikipedia.org/wiki/James_Gleick",
+        "description": "American author and historian of science (born 1954)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 687
       }
     },
     "James Grier Miller": {
@@ -22401,6 +23166,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 629
+      }
+    },
+    "John Pasta": {
+      "name": "John Pasta",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "John Pasta",
+        "url": "https://en.wikipedia.org/wiki/John_Pasta",
+        "description": "American physicist (1918–1981)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 690
       }
     },
     "John Stuart Mill": {
@@ -23677,6 +24456,20 @@
         "row": 425
       }
     },
+    "Mary Tsingou": {
+      "name": "Mary Tsingou",
+      "researcherId": "person-mary-tsingou",
+      "wikipedia": {
+        "title": "Mary Tsingou",
+        "url": "https://en.wikipedia.org/wiki/Mary_Tsingou",
+        "description": "American mathematician (1928–2026)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 691
+      }
+    },
     "Mason Porter": {
       "name": "Mason Porter",
       "researcherId": "person-mason-porter",
@@ -24683,6 +25476,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 498
+      }
+    },
+    "Peter Fulde": {
+      "name": "Peter Fulde",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Peter Fulde",
+        "url": "https://en.wikipedia.org/wiki/Peter_Fulde",
+        "description": "German physicist (1936–2024)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 682
       }
     },
     "Peter Grassberger": {
@@ -25987,6 +26794,20 @@
         "row": 576
       }
     },
+    "Stefan Thurner": {
+      "name": "Stefan Thurner",
+      "researcherId": "person-stefan-thurner",
+      "wikipedia": {
+        "title": "Stefan Thurner",
+        "url": "https://en.wikipedia.org/wiki/Stefan_Thurner",
+        "description": "Austrian physicist (born 1969)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 681
+      }
+    },
     "Stephen Carpenter": {
       "name": "Stephen Carpenter",
       "researcherId": "person-stephen-carpenter",
@@ -26111,6 +26932,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 94
+      }
+    },
+    "Stirling Colgate": {
+      "name": "Stirling Colgate",
+      "researcherId": "person-stirling-colgate",
+      "wikipedia": {
+        "title": "Stirling Colgate",
+        "url": "https://en.wikipedia.org/wiki/Stirling_Colgate",
+        "description": "American nuclear physicist (1925–2013)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 679
       }
     },
     "Stuart Kauffman": {
@@ -26965,6 +27800,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 492
+      }
+    },
+    "Yaneer Bar-Yam": {
+      "name": "Yaneer Bar-Yam",
+      "researcherId": "person-yaneer-bar-yam",
+      "wikipedia": {
+        "title": "Yaneer Bar-Yam",
+        "url": "https://en.wikipedia.org/wiki/Yaneer_Bar-Yam",
+        "description": "American scientist and activist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 680
       }
     },
     "Yann LeCun": {

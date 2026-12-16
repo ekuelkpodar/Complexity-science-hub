@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 711,
+  "conceptsWithContent": 738,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -1445,6 +1445,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Temporal_network"
     },
     {
+      "concept": "Thinking in Systems",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer"
+    },
+    {
       "concept": "Tipping Elements",
       "originalUrl": "https://en.wikipedia.org/wiki/Tipping_Elements",
       "originalStatus": "missing",
@@ -1536,7 +1543,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 675,
+  "peopleWithLinks": 690,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -1722,7 +1729,7 @@
       "domain": "Institutions and Landmark Works",
       "order": 31,
       "concepts": 48,
-      "withContent": 0
+      "withContent": 27
     }
   ]
 }
