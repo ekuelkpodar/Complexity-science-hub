@@ -107,6 +107,29 @@
         "row": 4
       }
     },
+    "concept-assortativity": {
+      "conceptId": "concept-assortativity",
+      "summary": "Assortativity, or assortative mixing, is a tendency of a network's nodes to attach to others that are similar to them, most often measured by degree. Social networks tend to be assortative, with well-connected nodes linking to other well-connected nodes, while technological and biological networks often show the opposite, disassortative pattern. Including this property makes network models closer to real networks.",
+      "wikipedia": {
+        "title": "Assortativity",
+        "url": "https://en.wikipedia.org/wiki/Assortativity",
+        "description": "Tendency for similar nodes to be connected",
+        "extract": "Assortativity, or assortative mixing, is a preference for a network's nodes to attach to others that are similar in some way. Though the specific measure of similarity may vary, network theorists often examine assortativity in terms of a node's degree. The addition of this characteristic to network models more closely approximates the behaviors of many real world networks.\nCorrelations between nodes of similar degree are often found in the mixing patterns of many observable networks. For instance, in social networks, nodes tend to be connected with other nodes with similar degree values. This tendency is referred to as assortative mixing, or assortativity. On the other hand, technological and biological networks typically show disassortative mixing, or disassortativity, as high degree nodes tend to attach to low degree nodes.",
+        "revisionId": 1386635983,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Mark Newman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 123
+      }
+    },
     "concept-attractors": {
       "conceptId": "concept-attractors",
       "summary": "An attractor is a set of states toward which a dynamical system tends to evolve from a wide variety of starting conditions; states that come close enough stay close even when slightly disturbed. For a system described by n variables, the attractor is a region of n-dimensional state space — for example positions of physical bodies, or economic variables such as inflation and unemployment — and in two or three dimensions it can be drawn geometrically.",
@@ -160,6 +183,30 @@
         "row": 17
       }
     },
+    "concept-barabasi-albert-model": {
+      "conceptId": "concept-barabasi-albert-model",
+      "summary": "The Barabási–Albert model is an algorithm that generates random scale-free networks through preferential attachment: new nodes tend to link to nodes that already have many links. It aims to explain the hubs — nodes with unusually high degree — found in approximately scale-free systems such as the Internet, the World Wide Web, citation networks and some social networks. It is named after Albert-László Barabási and Réka Albert.",
+      "wikipedia": {
+        "title": "Barabási–Albert model",
+        "url": "https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model",
+        "description": "Scale-free network generation algorithm",
+        "extract": "The Barabási–Albert (BA) model is an algorithm for generating random scale-free networks using a preferential attachment mechanism. Several natural and human-made systems, including the Internet, the World Wide Web, citation networks, and some social networks are thought to be approximately scale-free and certainly contain few nodes (called hubs) with unusually high degree as compared to the other nodes of the network. The BA model tries to explain the existence of such nodes in real networks. The algorithm is named for its inventors Albert-László Barabási and Réka Albert.",
+        "revisionId": 1389228807,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [
+        "Albert-László Barabási",
+        "Réka Albert"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 120
+      }
+    },
     "concept-belousov-zhabotinsky-reaction": {
       "conceptId": "concept-belousov-zhabotinsky-reaction",
       "summary": "The Belousov–Zhabotinsky (BZ) reaction belongs to a class of reactions that act as nonlinear chemical oscillators and are a classical example of non-equilibrium thermodynamics. They show that chemical reactions need not be dominated by equilibrium behaviour: they stay far from equilibrium for a long time and can evolve chaotically, which makes them a chemical model of non-equilibrium biological phenomena. A key feature is their excitability.",
@@ -182,6 +229,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 80
+      }
+    },
+    "concept-betweenness-centrality": {
+      "conceptId": "concept-betweenness-centrality",
+      "summary": "Betweenness centrality measures how often a node lies on the shortest paths between other pairs of nodes in a graph, where shortest means fewest edges or, in a weighted graph, smallest total weight. It was devised as a general measure of centrality and applies to many problems in network theory, including social, communication and transport networks.",
+      "wikipedia": {
+        "title": "Betweenness centrality",
+        "url": "https://en.wikipedia.org/wiki/Betweenness_centrality",
+        "description": "Measure of a graph's centrality, based on shortest paths",
+        "extract": "In graph theory, betweenness centrality is a measure of centrality in a graph based on shortest paths. Betweenness centrality measures how frequently a node appears on the shortest path between other nodes in the graph. For every pair of vertices in a connected graph, there exists at least one shortest path between the vertices, that is, there exists at least one path such that either the number of edges that the path passes through (for unweighted graphs) or the sum of the weights of the edges (for weighted graphs) is minimized.\nBetweenness centrality was devised as a general measure of centrality:. It applies to a wide range of problems in network theory, including problems related to social networks, biology, transport, and scientific cooperation. Although earlier authors had intuitively described centrality in terms of betweenness, Freeman (1977) gave the first formal definition of betweenness centrality.\nBetweenness centrality has wide application in network theory; it measures the extent to which nodes lie between one another. For example, in a telecommunications network, a node with higher betweenness centrality would have more control over the network because more information flows through it.",
+        "revisionId": 1388193590,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Linton Freeman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 116
       }
     },
     "concept-bifurcation-theory": {
@@ -208,6 +278,27 @@
         "row": 48
       }
     },
+    "concept-bipartite-networks": {
+      "conceptId": "concept-bipartite-networks",
+      "summary": "A bipartite graph has vertices that split into two disjoint sets, U and V, with every edge connecting a vertex in U to one in V and none inside a set. Equivalently, it contains no odd-length cycles, and its vertices can be coloured with two colours so that every edge joins different colours.",
+      "wikipedia": {
+        "title": "Bipartite graph",
+        "url": "https://en.wikipedia.org/wiki/Bipartite_graph",
+        "description": "Graph divided into two independent sets",
+        "extract": "In the mathematical field of graph theory, a bipartite graph (or bigraph) is a graph whose vertices can be divided into two disjoint and independent sets U and V, that is, every edge connects a vertex in U to one in V. Vertex sets U and V are usually called the parts of the graph. Equivalently, a bipartite graph is a graph that does not contain any odd-length cycles.\nThe two sets U and V may be thought of as a coloring of the graph with two colors: if one colors all nodes in U blue, and all nodes in V red, each edge has endpoints of differing colors, as is required in the graph coloring problem. In contrast, such a coloring is impossible in the case of a non-bipartite graph, such as a triangle: after one node is colored blue and another red, the third vertex of the triangle is connected to vertices of both colors, preventing it from being assigned either color.\nOne often writes G=(U,V,E) to denote a bipartite graph whose partition has the parts U and V, with E denoting the edges of the graph. If a bipartite graph is not connected, it may have more than one bipartition; in this case, the (U,V,E) notation is helpful in specifying one particular bipartition that may be of importance in an application. If |U|=|V|, that is, if the two subsets have equal cardinality, then G is called a balanced bipartite graph. If all vertices on the same side of the bipartition have the same degree, then G is called biregular.",
+        "revisionId": 1368863674,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 128
+      }
+    },
     "concept-butterfly-effect": {
       "conceptId": "concept-butterfly-effect",
       "summary": "The butterfly effect is the sensitive dependence on initial conditions in chaos theory: a small change in one state of a deterministic nonlinear system can lead to large differences in a later state. The term is associated with Edward Lorenz, who discovered the effect when runs of his weather model diverged after initial data had been rounded slightly, and who used the image of a distant butterfly influencing a tornado weeks later.",
@@ -229,6 +320,59 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 68
+      }
+    },
+    "concept-cascading-failures": {
+      "conceptId": "concept-cascading-failures",
+      "summary": "A cascading failure is a failure in a system of interconnected parts in which the failure of one or a few parts triggers failures of others, growing through positive feedback. When a part fails, others must take over its load, become overloaded and fail in turn. Such cascades occur in power grids, computer networks, finance, transport, organisms and ecosystems.",
+      "wikipedia": {
+        "title": "Cascading failure",
+        "url": "https://en.wikipedia.org/wiki/Cascading_failure",
+        "description": "Systemic risk of failure",
+        "extract": "A cascading failure is a failure in a system of interconnected parts in which the failure of one or few parts leads to the failure of other parts, growing progressively as a result of positive feedback. This can occur when a single part fails, increasing the probability that other portions of the system fail. Such a failure may happen in many types of systems, including power transmission, computer networking, finance, transportation systems, organisms, the human body, and ecosystems.\nCascading failures may occur when one part of the system fails. When this happens, other parts must then compensate for the failed component. This in turn overloads these nodes, causing them to fail as well, prompting additional nodes to fail one after another.",
+        "revisionId": 1389113145,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Cascading_Failures",
+        "originalStatus": "ok",
+        "originalResolvedTitle": "Cascading Failures",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Cascading_failure"
+      },
+      "diagram": "network",
+      "people": [
+        "Adilson Motter",
+        "Duncan Watts"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 106
+      }
+    },
+    "concept-centrality": {
+      "conceptId": "concept-centrality",
+      "summary": "Centrality indicators assign numbers or rankings to the nodes of a graph according to their position in the network. They are used to identify the most influential people in a social network, key nodes of the Internet or urban networks, super-spreaders of disease and hubs in brain networks. Centrality was first developed in social network analysis, and hundreds of distinct measures now exist.",
+      "wikipedia": {
+        "title": "Centrality",
+        "url": "https://en.wikipedia.org/wiki/Centrality",
+        "description": "Degree of connectedness within a graph",
+        "extract": "In graph theory and network analysis, indicators of centrality assign numbers or rankings to nodes within a graph corresponding to their network position. Applications include identifying the most influential person(s) in a social network, key infrastructure nodes in the Internet or urban networks, super-spreaders of disease, and brain networks. Centrality concepts were first developed in social network analysis, and many of the terms used to measure centrality reflect their sociological origin. Over time, the concept has expanded substantially, leading to the development of hundreds of distinct centrality measures, the most comprehensive listing of which is documented in the CentralityZoo online catalogue.",
+        "revisionId": 1391472073,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Alex Bavelas",
+        "Linton Freeman"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 115
       }
     },
     "concept-chaos-theory": {
@@ -256,6 +400,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 50
+      }
+    },
+    "concept-clustering-coefficient": {
+      "conceptId": "concept-clustering-coefficient",
+      "summary": "The clustering coefficient measures how much the nodes of a graph cluster together. In most real networks, especially social ones, nodes form tightly knit groups with a density of ties higher than random linking would give. There is a global version, describing clustering across the whole network, and a local version, describing how embedded a single node is among its neighbours.",
+      "wikipedia": {
+        "title": "Clustering coefficient",
+        "url": "https://en.wikipedia.org/wiki/Clustering_coefficient",
+        "description": "Measure of how connected and clustered a node is in its graph",
+        "extract": "In graph theory, a clustering coefficient is a measure of the degree to which nodes in a graph tend to cluster together. Evidence suggests that in most real-world networks, and in particular social networks, nodes tend to create tightly knit groups characterised by a relatively high density of ties; this likelihood tends to be greater than the average probability of a tie randomly established between two nodes (Holland and Leinhardt, 1971; Watts and Strogatz, 1998).\nTwo versions of this measure exist: the global and the local. The global version was designed to give an overall indication of the clustering in the network, whereas the local gives an indication of the extent of \"clustering\" of a single node.",
+        "revisionId": 1373753920,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Duncan Watts",
+        "Steven Strogatz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 114
       }
     },
     "concept-coevolution": {
@@ -311,6 +479,29 @@
         "row": 65
       }
     },
+    "concept-communication-networks": {
+      "conceptId": "concept-communication-networks",
+      "summary": "A telecommunications network is a group of nodes joined by links used to exchange messages, using circuit, message or packet switching. Nodes cooperate to pass a message from its origin to its destination over several hops, and each node has a network address used for routing. Computer networks, the Internet and telephone networks are examples.",
+      "wikipedia": {
+        "title": "Telecommunications network",
+        "url": "https://en.wikipedia.org/wiki/Telecommunications_network",
+        "description": "Network for communications over distance",
+        "extract": "A telecommunications network is a group of nodes interconnected by telecommunications links that are used to exchange messages between the nodes. The links may use a variety of technologies based on the methodologies of circuit switching, message switching, or packet switching to pass messages and signals.\nMultiple nodes may cooperate to pass a message from an originating node to a destination node via multiple network hops. For this routing function, each node in the network is assigned a network address for identification and locating it on the network. The collection of addresses in the network is called the address space of the network.\nExamples of telecommunications networks include computer networks, the Internet, the public switched telephone network (PSTN), the global Telex network, the aeronautical ACARS network, and the wireless radio networks of cell phone telecommunication providers.",
+        "revisionId": 1391321627,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Paul Baran"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 112
+      }
+    },
     "concept-complex-adaptive-systems": {
       "conceptId": "concept-complex-adaptive-systems",
       "summary": "A complex adaptive system is a dynamic network of interactions whose collective behaviour may not be predictable from the behaviour of its components, and whose individual and collective behaviour changes and self-organises in response to events. It is a large collection of similar, partially connected micro-structures that adapt to a changing environment and improve their survival as a whole. The study of such systems is interdisciplinary, blending natural and social sciences into system-level models.",
@@ -338,6 +529,37 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 55
+      }
+    },
+    "concept-complex-networks": {
+      "conceptId": "concept-complex-networks",
+      "summary": "A complex network is a graph with non-trivial topological features — features absent from simple networks such as lattices or random graphs but common in networks representing real systems. Their study has been an active research area since about 2000, driven largely by empirical findings on real computer, biological, technological, brain and social networks.",
+      "wikipedia": {
+        "title": "Complex network",
+        "url": "https://en.wikipedia.org/wiki/Complex_network",
+        "description": "Network with non-trivial topological features",
+        "extract": "In the context of network theory, a complex network is a graph (network) with non-trivial topological features—features that do not occur in simple networks such as lattices or random graphs but often occur in networks representing real systems. The study of complex networks is a young and active area of scientific research (since 2000) inspired largely by empirical findings of real-world networks such as computer networks, biological networks, technological networks, brain networks, and social networks.",
+        "revisionId": 1391174770,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Complex_Networks",
+        "originalStatus": "ok",
+        "originalResolvedTitle": "Complex Networks",
+        "correctedUrl": "https://en.wikipedia.org/wiki/Complex_network"
+      },
+      "diagram": "network",
+      "people": [
+        "Duncan Watts",
+        "Steven Strogatz",
+        "Albert-László Barabási",
+        "Réka Albert"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 98
       }
     },
     "concept-complexity-measures": {
@@ -422,6 +644,83 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 5
+      }
+    },
+    "concept-configuration-model": {
+      "conceptId": "concept-configuration-model",
+      "summary": "The configuration model is a family of random graph models that generate networks with a given degree sequence. Unlike the Erdős–Rényi model, it preserves each vertex's degree, so networks with arbitrary degree distributions can be built; it is therefore widely used as a reference model for real social, biological and technological networks. The concept was first introduced by Béla Bollobás.",
+      "wikipedia": {
+        "title": "Configuration model",
+        "url": "https://en.wikipedia.org/wiki/Configuration_model",
+        "description": "Family of random graph models",
+        "extract": "In network science, the Configuration Model is a family of random graph models designed to generate networks from a given degree sequence. Unlike simpler models such as the Erdős–Rényi model, Configuration Models preserve the degree of each vertex as a pre-defined property. This flexibility allows the modeler to construct networks with arbitrary degree distributions, making it widely used as a reference model for real-life networks, particularly in social, biological, and technological domains. The concept of \"Configuration Model\" was first introduced by Béla Bollobás, who laid the foundation for its application in graph theory and network science.",
+        "revisionId": 1390514450,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Béla Bollobás"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 121
+      }
+    },
+    "concept-contagion-models": {
+      "conceptId": "concept-contagion-models",
+      "summary": "Contagion models describe how something spreads from person to person through contacts. Complex contagion, the case covered by the cited article, is spreading in social networks where an individual adopts a new behaviour only after exposure from several sources. Unlike simple contagion, such as a disease passed on by a single contact, its spread depends on how many of one's contacts have adopted, who cannot influence one, and one's own disposition to change.",
+      "wikipedia": {
+        "title": "Complex contagion",
+        "url": "https://en.wikipedia.org/wiki/Complex_contagion",
+        "description": "Social networking phenomenon",
+        "extract": "Complex contagion is the phenomenon in social networks in which multiple sources of exposure to an innovation are required before an individual adopts the change of behavior. It differs from simple contagion in that unlike a disease, it may not be possible for the innovation to spread after only one incident of contact with an infected neighbor. The spread of complex contagion across a network of people may depend on many social and economic factors; for instance, how many of one's friends adopt the new idea as well as how many of them cannot influence the individual, as well as their own disposition in embracing change.",
+        "revisionId": 1383141857,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Contagion_Models",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Complex_contagion"
+      },
+      "diagram": "network",
+      "people": [
+        "Damon Centola",
+        "Michael Macy",
+        "William Kermack",
+        "Anderson McKendrick"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 107
+      }
+    },
+    "concept-controllability": {
+      "conceptId": "concept-controllability",
+      "summary": "Controllability is the property of a control system that some choice of input can drive it from one state to another — roughly, the ability to steer the system through its configuration space. It underlies problems such as stabilising unstable systems by feedback, tracking and optimal control. Controllability and observability are dual notions: the first is about setting the state through the input, the second about knowing the state from the output.",
+      "wikipedia": {
+        "title": "Controllability",
+        "url": "https://en.wikipedia.org/wiki/Controllability",
+        "description": "Dynamic system property",
+        "extract": "Controllability is an important property of a control system and plays a crucial role in many regulation problems, such as the stabilization of unstable systems using feedback, tracking problems, obtaining optimal control strategies, or, simply prescribing an input that has a desired effect on the state.\nControllability and observability are dual notions. Controllability pertains to regulating the state by a choice of a suitable input, while observability pertains to being able to know the state by observing the output (assuming that the input is also being observed).\nBroadly speaking, the concept of controllability relates to the ability to steer a system around in its configuration space using only certain admissible manipulations. The exact definition varies depending on the framework or the type of models dealt with.\nThe following are examples of variants of notions of controllability that have been introduced in the systems and control literature:",
+        "revisionId": 1388230721,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "regulation",
+      "people": [
+        "Rudolf Kálmán"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 109
       }
     },
     "concept-coupled-map-lattices": {
@@ -576,6 +875,27 @@
         "row": 39
       }
     },
+    "concept-degree-distribution": {
+      "conceptId": "concept-degree-distribution",
+      "summary": "In a network, a node's degree is the number of connections it has, and the degree distribution is the probability distribution of these degrees over the whole network. It is one of the most basic descriptions of a network's structure.",
+      "wikipedia": {
+        "title": "Degree distribution",
+        "url": "https://en.wikipedia.org/wiki/Degree_distribution",
+        "description": "Concept in network science",
+        "extract": "In the study of graphs and networks, the degree of a node in a network is the number of connections it has to other nodes and the degree distribution is the probability distribution of these degrees over the whole network.",
+        "revisionId": 1368876516,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 113
+      }
+    },
     "concept-deterministic-chaos": {
       "conceptId": "concept-deterministic-chaos",
       "summary": "Deterministic chaos is apparently random behaviour produced by systems that follow fixed, deterministic laws but are highly sensitive to initial conditions. Chaos theory, the field that studies it, holds that such apparent randomness contains underlying patterns, feedback loops, self-similarity and fractals. A tiny change in the starting state of a deterministic nonlinear system can lead to large differences later — the butterfly effect.",
@@ -602,6 +922,64 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 51
+      }
+    },
+    "concept-diffusion-processes": {
+      "conceptId": "concept-diffusion-processes",
+      "summary": "In probability and statistics, diffusion processes are continuous-time Markov processes whose sample paths are continuous; Brownian motion and the Ornstein–Uhlenbeck process are examples. Being stochastic, they model many real systems — a sample path describes, for instance, a particle in a fluid buffeted by random collisions — and they are used in statistical physics, information theory, neural networks and finance.",
+      "wikipedia": {
+        "title": "Diffusion process",
+        "url": "https://en.wikipedia.org/wiki/Diffusion_process",
+        "description": "Solution to a stochastic differential equation",
+        "extract": "In probability theory and statistics, diffusion processes are a class of continuous-time Markov process with almost surely continuous sample paths. Diffusion processes are stochastic in nature and hence are used to model many real-life stochastic systems. Brownian motion, reflected Brownian motion and Ornstein–Uhlenbeck processes are examples of diffusion processes. It is used heavily in statistical physics, statistical analysis, information theory, data science, neural networks, finance and marketing.\nA sample path of a diffusion process models the trajectory of a particle embedded in a flowing fluid and subjected to random displacements due to collisions with other particles, which is called Brownian motion. The position of the particle is then random; its probability density function as a function of space and time is governed by a convection–diffusion equation.",
+        "revisionId": 1318517082,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Diffusion_Processes",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Diffusion_process"
+      },
+      "diagram": null,
+      "people": [
+        "Adolf Fick",
+        "Albert Einstein"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 104
+      }
+    },
+    "concept-directed-graphs": {
+      "conceptId": "concept-directed-graphs",
+      "summary": "A directed graph, or digraph, is a graph made of vertices connected by directed edges, often called arcs: each edge points from one vertex to another, so relationships need not be symmetric.",
+      "wikipedia": {
+        "title": "Directed graph",
+        "url": "https://en.wikipedia.org/wiki/Directed_graph",
+        "description": "Graph with oriented edges",
+        "extract": "In mathematics, and more specifically in graph theory, a directed graph (or digraph) is a graph that is made up of a set of vertices connected by directed edges, often called arcs.",
+        "revisionId": 1351816889,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Directed_Graphs",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Directed_graph"
+      },
+      "diagram": "network",
+      "people": [
+        "Frank Harary",
+        "Dorwin Cartwright"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 96
       }
     },
     "concept-downward-causation": {
@@ -687,6 +1065,36 @@
         "row": 9
       }
     },
+    "concept-epidemic-spreading": {
+      "conceptId": "concept-epidemic-spreading",
+      "summary": "Mathematical models of infectious disease project how an epidemic is likely to progress and help inform public-health and plant-health interventions. They combine assumptions or collected statistics with mathematics to estimate parameters for a disease and calculate the effects of interventions such as mass vaccination, helping decide which interventions to use and which to avoid.",
+      "wikipedia": {
+        "title": "Mathematical modelling of infectious diseases",
+        "url": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases",
+        "description": "Using mathematical models to understand infectious disease transmission",
+        "extract": "Mathematical models can project how infectious diseases progress to show the likely outcome of an epidemic (including in plants) and help inform public health and plant health interventions. Models use basic assumptions or collected statistics along with mathematics to find parameters for various infectious diseases and use those parameters to calculate the effects of different interventions, like mass vaccination programs. The modelling can help decide which intervention(s) to avoid and which to trial, or can predict future growth patterns, etc.",
+        "revisionId": 1388415266,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Epidemic_Spreading",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases"
+      },
+      "diagram": null,
+      "people": [
+        "William Kermack",
+        "Anderson McKendrick",
+        "Alessandro Vespignani"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 105
+      }
+    },
     "concept-equifinality": {
       "conceptId": "concept-equifinality",
       "summary": "Equifinality is the principle that in open systems the same end state can be reached by many different means and from different starting conditions. The term is due to the developmental biologist Hans Driesch and was later applied by Ludwig von Bertalanffy in general systems theory and by William T. Powers in perceptual control theory. It contrasts with closed systems, where the final state follows directly from the initial condition.",
@@ -710,6 +1118,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 36
+      }
+    },
+    "concept-erdos-renyi-model": {
+      "conceptId": "concept-erdos-renyi-model",
+      "summary": "The Erdős–Rényi models are two closely related models for generating random graphs. In the model of Paul Erdős and Alfréd Rényi (1959), all graphs on a fixed set of vertices with a fixed number of edges are equally likely; in the model introduced independently by Edgar Gilbert, each edge is present with a fixed probability, independently of the others. They are the baseline random-graph models of network science.",
+      "wikipedia": {
+        "title": "Erdős–Rényi model",
+        "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93R%C3%A9nyi_model",
+        "description": "Two closely related models for generating random graphs",
+        "extract": "In the mathematical field of graph theory, the Erdős–Rényi models are two closely related models for generating random graphs and the evolution of a random network. These models are named after Hungarian mathematicians Paul Erdős and Alfréd Rényi, who introduced one of the models in 1959. Edgar Gilbert introduced the other model contemporaneously with and independently of Erdős and Rényi. In the model of Erdős and Rényi, all graphs on a fixed vertex set with a fixed number of edges are equally likely. In the model introduced by Gilbert, also called the Erdős–Rényi–Gilbert model, each edge has a fixed probability of being present or absent, independently of the other edges. These models can be used in the probabilistic method to prove the existence of graphs satisfying various properties, or to provide a rigorous definition of what it means for a property to hold for almost all graphs.",
+        "revisionId": 1390813399,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Paul Erdős",
+        "Alfréd Rényi",
+        "Edgar Gilbert"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 118
       }
     },
     "concept-ergodic-theory": {
@@ -783,6 +1216,27 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 79
+      }
+    },
+    "concept-exponential-random-graph-models": {
+      "conceptId": "concept-exponential-random-graph-models",
+      "summary": "Exponential family random graph models (ERGMs) are statistical models of the structure of networks. They model how likely edges are to form between nodes as a function of network features such as clustering or centrality, and are applied to social, organisational, collaboration and online networks. As members of the exponential family of distributions, they help researchers understand and predict network patterns.",
+      "wikipedia": {
+        "title": "Exponential family random graph models",
+        "url": "https://en.wikipedia.org/wiki/Exponential_family_random_graph_models",
+        "description": "Statistical models for network analysis",
+        "extract": "Exponential family random graph models (ERGMs) are a set of statistical models used to study the structure and patterns within networks, such as those in social, organizational, or scientific contexts. They analyze how connections (edges) form between individuals or entities (nodes) by modeling the likelihood of network features, like clustering or centrality, across diverse examples including knowledge networks, organizational networks, colleague networks, social media networks, networks of scientific collaboration, and more. Part of the exponential family of distributions, ERGMs help researchers understand and predict network behavior in fields ranging from sociology to data science.",
+        "revisionId": 1374359267,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 133
       }
     },
     "concept-feigenbaum-constants": {
@@ -860,6 +1314,58 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 29
+      }
+    },
+    "concept-giant-component": {
+      "conceptId": "concept-giant-component",
+      "summary": "A giant component is a connected component of a random graph that contains a significant fraction of all its vertices — a fraction that stays bounded away from zero as graphs grow large. In sufficiently dense Erdős–Rényi random graphs a giant component exists with high probability.",
+      "wikipedia": {
+        "title": "Giant component",
+        "url": "https://en.wikipedia.org/wiki/Giant_component",
+        "description": "Large connected component of a random graph",
+        "extract": "In network theory, a giant component is a connected component of a given random graph that contains a significant fraction of the entire graph's vertices.\nMore precisely, in graphs drawn randomly from a probability distribution over arbitrarily large graphs, a giant component is a connected component whose fraction of the overall number of vertices is bounded away from zero. In sufficiently dense graphs distributed according to the Erdős–Rényi model, a giant component exists with high probability.",
+        "revisionId": 1380508398,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "phase-transition",
+      "people": [
+        "Paul Erdős",
+        "Alfréd Rényi"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 122
+      }
+    },
+    "concept-graph-theory-foundations": {
+      "conceptId": "concept-graph-theory-foundations",
+      "summary": "Graph theory is the study of graphs: mathematical structures that model pairwise relations between objects, made of vertices (nodes) connected by edges (links). Edges may be undirected, linking two vertices symmetrically, or directed, linking them asymmetrically. Graphs are one of the principal objects of study in discrete mathematics and the formal basis of network science.",
+      "wikipedia": {
+        "title": "Graph theory",
+        "url": "https://en.wikipedia.org/wiki/Graph_theory",
+        "description": "Area of discrete mathematics",
+        "extract": "In mathematics and computer science, graph theory is the study of graphs, which are mathematical structures used to model pairwise relations between objects. A graph in this context is made up of vertices (also called nodes or points) which are connected by edges (also called arcs, links, or lines). A distinction is made between undirected graphs, where edges link two vertices symmetrically, and directed graphs, where edges link two vertices asymmetrically. Graphs are one of the principal objects of study in discrete mathematics.",
+        "revisionId": 1390466718,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Graph_Theory_Foundations",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Graph_theory"
+      },
+      "diagram": "network",
+      "people": [
+        "Leonhard Euler"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 94
       }
     },
     "concept-henon-map": {
@@ -1039,6 +1545,29 @@
         "row": 71
       }
     },
+    "concept-hypergraphs": {
+      "conceptId": "concept-hypergraphs",
+      "summary": "A hypergraph generalises a graph by allowing an edge — a hyperedge — to join any number of vertices, whereas an edge in an ordinary graph connects exactly two. In a directed hypergraph each hyperedge links a set of tail vertices to a set of head vertices.",
+      "wikipedia": {
+        "title": "Hypergraph",
+        "url": "https://en.wikipedia.org/wiki/Hypergraph",
+        "description": "Generalization of graph theory",
+        "extract": "In mathematics, a hypergraph is a generalization of a graph in which an edge can join any number of vertices. In contrast, in an ordinary graph, an edge connects exactly two vertices.\nFormally, a directed hypergraph is a pair (X,E), where X is a set of elements called nodes, vertices, points, or elements and E is a set of pairs of subsets of X. Each of these pairs (D,C)∈E is called an edge or hyperedge; the vertex subset D is known as its tail or domain, and C as its head or codomain.\nThe order of a hypergraph (X,E) is the number of vertices in X. The size of the hypergraph is the number of edges in E. The order of an edge e=(D,C) in a directed hypergraph is |e|=(|D|,|C|): that is, the number of vertices in its tail followed by the number of vertices in its head.\nThe definition above generalizes from a directed graph to a directed hypergraph by defining the head or tail of each edge as a set of vertices (C⊆X or D⊆X) rather than as a single vertex. A graph is then the special case where each of these sets contains only one element. Hence any standard graph theoretic concept that is independent of the edge orders |e| will generalize to hypergraph theory.\nGiven a set X with its power set 𝒫(X), furthermore a set E with E⊆𝒫(X), the pair (X,E) shall be called an undirected hypergraph.\nHypergraphs can be viewed as incidence structures. In particular, there is a bipartite \"incidence graph\" or \"Levi graph\" corresponding to every hypergraph, and conversely, every bipartite graph can be regarded as the incidence graph of a hypergraph when it is 2-colored and it is indicated which color class corresponds to hypergraph vertices and which to hypergraph edges.\nHypergraphs have many other names. In computational geometry, an undirected hypergraph may sometimes be called a range space and then the hyperedges are called ranges. In cooperative game theory, hypergraphs are called simple games (voting games); this notion is applied to solve problems in social choice theory. In some literature edges are referred to as hyperlinks or connectors.\nThe collection of hypergraphs is a category with hypergraph homomorphisms as morphisms.",
+        "revisionId": 1383340780,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Claude Berge"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 97
+      }
+    },
     "concept-hysteresis": {
       "conceptId": "concept-hysteresis",
       "summary": "Hysteresis is the dependence of a system's state on its history. A magnet, for example, can have different magnetic moments in the same field depending on how the field changed before, so plots of the moment form a loop. History dependence underlies memory in hard disks and the record of past geomagnetic fields in rocks, and hysteresis appears in ferromagnets, rubber bands, shape-memory alloys and many natural systems, often linked to phase transitions and internal friction.",
@@ -1062,6 +1591,30 @@
         "row": 86
       }
     },
+    "concept-interdependent-networks": {
+      "conceptId": "concept-interdependent-networks",
+      "summary": "The study of interdependent networks is a subfield of network science concerned with phenomena caused by interactions between networks, particularly dependency: nodes in one network require support from nodes in another.",
+      "wikipedia": {
+        "title": "Interdependent networks",
+        "url": "https://en.wikipedia.org/wiki/Interdependent_networks",
+        "description": "Subfield of network science",
+        "extract": "The study of interdependent networks is a subfield of network science dealing with phenomena caused by the interactions between complex networks. Though there may be a wide variety of interactions between networks, dependency focuses on the scenario in which the nodes in one network require support from nodes in another network.",
+        "revisionId": 1314300091,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "H. Eugene Stanley",
+        "Shlomo Havlin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 137
+      }
+    },
     "concept-intermittency": {
       "conceptId": "concept-intermittency",
       "summary": "Intermittency is the irregular alternation of apparently periodic and chaotic phases of a dynamical system, or between different kinds of chaos. Experimentally it appears as long, nearly periodic stretches interrupted by bursts of chaos that become more frequent as a control parameter changes, until the system is fully chaotic — the intermittency route to chaos. Pomeau and Manneville described three types, tied to different kinds of bifurcation.",
@@ -1083,6 +1636,55 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 84
+      }
+    },
+    "concept-intervention-theory": {
+      "conceptId": "concept-intervention-theory",
+      "summary": "Intervention theory analyses the decision problem of intervening effectively in a situation to secure desired outcomes: when it is better not to intervene, when intervention is appropriate, and how effective different types of intervention are. The term is used in health care, child protection, law enforcement and business studies.",
+      "wikipedia": {
+        "title": "Intervention theory",
+        "url": "https://en.wikipedia.org/wiki/Intervention_theory",
+        "description": null,
+        "extract": "In social studies and social policy, intervention theory is the analysis of the decision making problems of intervening effectively in a situation in order to secure desired outcomes. Intervention theory addresses the question of when it is desirable not to intervene and when it is appropriate to do so. It also examines the effectiveness of different types of intervention. The term is used across a range of social and medical practices, including health care, child protection and law enforcement. It is also used in business studies.\nWithin the theory of nursing, intervention theory is included within a larger scope of practice theories. Burns and Grove point out that it directs the implementation of a specific nursing intervention and provides theoretical explanations of how and why the intervention is effective in addressing a particular patient care problem. These theories are tested through programs of research to validate the effectiveness of the intervention in addressing the problem.\nIn Intervention Theory and Method Chris Argyris argues that in organization development, effective intervention depends on appropriate and useful knowledge that offers a range of clearly defined choices and that the target should be for as many people as possible to be committed to the option chosen and to feel responsibility for it. Overall, interventions should generate a situation in which actors believe that they are working to internal rather than external influences on decisions.",
+        "revisionId": 1296212768,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Intervention_Theory",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Intervention_theory"
+      },
+      "diagram": null,
+      "people": [
+        "Chris Argyris"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 111
+      }
+    },
+    "concept-k-core-decomposition": {
+      "conceptId": "concept-k-core-decomposition",
+      "summary": "A graph is k-degenerate if every non-empty subgraph has a vertex of degree at most k; the degeneracy is the smallest such k, also called the k-core number. It measures how sparse a graph is.",
+      "wikipedia": {
+        "title": "Degeneracy (graph theory)",
+        "url": "https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)",
+        "description": "Measurement of graph sparsity",
+        "extract": "In graph theory, a k-degenerate graph is an undirected graph in which every non-empty subgraph has at least one vertex of degree at most k. That is, some vertex in the subgraph touches k or fewer of the subgraph's edges. The degeneracy of a graph is the smallest value of k for which it is k-degenerate. The degeneracy of a graph is a measure of how sparse it is, and is within a constant factor of other sparsity measures such as the arboricity of a graph.\nDegeneracy is also known as the k-core number, width, and linkage, and is essentially the same as the coloring number or Szekeres–Wilf number (named after Szekeres and Wilf (1968)). The k-degenerate graphs have also been called k-inductive graphs. The degeneracy of a graph may be computed in linear time by an algorithm that repeatedly removes minimum-degree vertices. The connected components that are left after all vertices of degree less than k have been (repeatedly) removed are called the k-cores of the graph and the degeneracy of a graph is the largest value k such that it has a k-core.",
+        "revisionId": 1389331218,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 125
       }
     },
     "concept-kam-theory": {
@@ -1202,6 +1804,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 72
+      }
+    },
+    "concept-link-prediction": {
+      "conceptId": "concept-link-prediction",
+      "summary": "Link prediction is the problem of predicting whether a link exists between two entities in a network, such as friendships in a social network, co-authorships in a citation network or interactions between genes and proteins. It can also be temporal, predicting the links at a future time from a snapshot. It is widely used, for example in recommending items in e-commerce and deduplicating records.",
+      "wikipedia": {
+        "title": "Link prediction",
+        "url": "https://en.wikipedia.org/wiki/Link_prediction",
+        "description": "Problem in network theory",
+        "extract": "In network theory, link prediction is the problem of predicting the existence of a link between two entities in a network. Examples of link prediction include predicting friendship links among users in a social network, predicting co-authorship links in a citation network, and predicting interactions between genes and proteins in a biological network. Link prediction can also have a temporal aspect, where, given a snapshot of the set of links at time t, the goal is to predict the links at time t+1. Link prediction is widely applicable. In e-commerce, link prediction is often a subtask for recommending items to users. In the curation of citation databases, it can be used for record deduplication. In bioinformatics, it has been used to predict protein-protein interactions (PPI). It is also used to identify hidden groups of terrorists and criminals in security related applications.",
+        "revisionId": 1383242815,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Jon Kleinberg"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 131
       }
     },
     "concept-living-systems-theory": {
@@ -1328,6 +1953,30 @@
         "row": 83
       }
     },
+    "concept-louvain-method": {
+      "conceptId": "concept-louvain-method",
+      "summary": "The Louvain method is a greedy optimisation method for community detection that extracts non-overlapping communities from large networks. It was created by Blondel and colleagues at the University of Louvain, after which it is named.",
+      "wikipedia": {
+        "title": "Louvain method",
+        "url": "https://en.wikipedia.org/wiki/Louvain_method",
+        "description": "Clustering and community detection algorithm",
+        "extract": "The Louvain method for community detection is a greedy optimization method intended to extract non-overlapping communities from large networks created by Blondel et al. from the University of Louvain (the source of this method's name).",
+        "revisionId": 1378591494,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Vincent Blondel",
+        "Renaud Lambiotte"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 132
+      }
+    },
     "concept-lyapunov-exponents": {
       "conceptId": "concept-lyapunov-exponents",
       "summary": "A Lyapunov exponent measures the exponential rate at which two infinitesimally close trajectories of a dynamical system separate: an initial separation δ₀ grows roughly as e^(λt)|δ₀|. There is a spectrum of exponents, one per dimension of the phase space; the largest, the maximal Lyapunov exponent, sets how predictable the system is. A positive maximal exponent is usually taken as a sign that the system is chaotic.",
@@ -1408,6 +2057,34 @@
         "row": 25
       }
     },
+    "concept-multiplex-networks": {
+      "conceptId": "concept-multiplex-networks",
+      "summary": "Multidimensional (multiplex) networks are a special type of multilayer network in which the same nodes are connected by several kinds of relations — for example friendship, work and family ties among the same people. Modelling real systems this way has yielded insight in social network analysis, economics, transport, ecology, medicine, neuroscience, finance and other fields.",
+      "wikipedia": {
+        "title": "Multidimensional network",
+        "url": "https://en.wikipedia.org/wiki/Multidimensional_network",
+        "description": "Networks with multiple kinds of relations",
+        "extract": "In network theory, multidimensional networks, a special type of multilayer network, are networks with multiple kinds of relations. Increasingly sophisticated attempts to model real-world systems as multidimensional networks have yielded valuable insight in the fields of social network analysis, economics, urban and international transport, ecology, psychology, medicine, biology, commerce, climatology, physics, computational neuroscience, operations management, and finance.",
+        "revisionId": 1388492318,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Multiplex_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Multidimensional_network"
+      },
+      "diagram": null,
+      "people": [
+        "Mason Porter"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 101
+      }
+    },
     "concept-multistability": {
       "conceptId": "concept-multistability",
       "summary": "Multistability is the property of a dynamical system having several stable equilibrium points. Mathematically there must also be unstable equilibria between the stable ones, so which stable state the system settles into depends on where it starts and what pushes it.",
@@ -1453,6 +2130,60 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 24
+      }
+    },
+    "concept-network-control": {
+      "conceptId": "concept-network-control",
+      "summary": "Network controllability concerns the structural controllability of networks: the ability to steer a networked dynamical system from any initial state to any desired final state in finite time by a suitable choice of inputs. The controllability of general directed and weighted complex networks has recently been studied intensively by many groups across a wide variety of networks.",
+      "wikipedia": {
+        "title": "Network controllability",
+        "url": "https://en.wikipedia.org/wiki/Network_controllability",
+        "description": null,
+        "extract": "Network controllability concerns the structural controllability of a network. Controllability describes our ability to guide a dynamical system from any initial state to any desired final state in finite time, with a suitable choice of inputs. This definition agrees well with our intuitive notion of control. The controllability of general directed and weighted complex networks has recently been the subject of intense study by a number of groups in wide variety of networks, worldwide. Recent studies by Sharma et al. on multi-type biological networks (gene–gene, miRNA–gene, and protein–protein interaction networks) identified control targets in phenotypically characterized Osteosarcoma showing important role of genes and proteins responsible for maintaining tumor microenvironment.",
+        "revisionId": 1372671992,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Network_Control",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Network_controllability"
+      },
+      "diagram": "regulation",
+      "people": [
+        "Albert-László Barabási"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 108
+      }
+    },
+    "concept-network-dynamics": {
+      "conceptId": "concept-network-dynamics",
+      "summary": "Network dynamics is the study of networks whose state changes over time. The dynamics may concern the structure of the connections between units, the collective internal state of the network, or both. Such networked systems — in biology, chemistry, physics, sociology, economics and computing — are typically complex systems of many units coupled through specific, possibly changing interaction topologies.",
+      "wikipedia": {
+        "title": "Network dynamics",
+        "url": "https://en.wikipedia.org/wiki/Network_dynamics",
+        "description": "Research field",
+        "extract": "Network dynamics is a research field for the study of networks whose status changes in time. The dynamics may refer to the structure of connections of the units of a network, to the collective internal state of the network, or both. The networked systems could be from the fields of biology, chemistry, physics, sociology, economics, computer science, etc. Networked systems are typically characterized as complex systems consisting of many units coupled by specific, potentially changing, interaction topologies.\nFor a dynamical systems' approach to discrete network dynamics, see sequential dynamical system.",
+        "revisionId": 1331535971,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Network_Dynamics",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Network_dynamics"
+      },
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 103
       }
     },
     "concept-nonlinear-dynamics": {
@@ -1501,6 +2232,29 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 46
+      }
+    },
+    "concept-observability": {
+      "conceptId": "concept-observability",
+      "summary": "Observability measures how well the internal states of a system can be inferred from its external outputs. In control theory, observability and controllability of linear systems are mathematical duals. The concept was introduced by Rudolf E. Kálmán for linear dynamic systems; a system built to estimate another system's state from its outputs, such as a Kalman filter, is called a state observer.",
+      "wikipedia": {
+        "title": "Observability",
+        "url": "https://en.wikipedia.org/wiki/Observability",
+        "description": "In control theory, visible state of a system",
+        "extract": "Observability is a measure of how well internal states of a system can be inferred from knowledge of its external outputs. In control theory, the observability and controllability of a linear system are mathematical duals.\nThe concept of observability was introduced by the Hungarian-American engineer Rudolf E. Kálmán for linear dynamic systems. A dynamical system designed to estimate the state of a system from measurements of the outputs is called a state observer for that system, such as Kalman filters.",
+        "revisionId": 1358727594,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "black-box",
+      "people": [
+        "Rudolf Kálmán"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 110
       }
     },
     "concept-open-systems": {
@@ -1553,6 +2307,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 63
+      }
+    },
+    "concept-pagerank": {
+      "conceptId": "concept-pagerank",
+      "summary": "PageRank is an algorithm used by Google Search to rank web pages by measuring their importance, named after both the term \"web page\" and co-founder Larry Page. It was the first and best-known algorithm Google used to order search results, though not the only one in use today.",
+      "wikipedia": {
+        "title": "PageRank",
+        "url": "https://en.wikipedia.org/wiki/PageRank",
+        "description": "Algorithm used by Google Search to rank web pages",
+        "extract": "PageRank (PR) is an algorithm used by Google Search to rank web pages in their search engine results. It is named after both the term \"web page\" and co-founder Larry Page. PageRank is a way of measuring the importance of website pages. According to Google:\nCurrently, PageRank is not the only algorithm used by Google to order search results, but it is the first algorithm that was used by the company, and it is the best known. As of September 24, 2019, all patents associated with PageRank have expired.",
+        "revisionId": 1391059541,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Larry Page",
+        "Sergey Brin"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 117
       }
     },
     "concept-pattern-formation": {
@@ -1673,6 +2451,36 @@
         "row": 73
       }
     },
+    "concept-random-graphs": {
+      "conceptId": "concept-random-graphs",
+      "summary": "A random graph is a probability distribution over graphs, described either directly or by a random process that generates them. The theory sits between graph theory and probability theory and asks what properties typical graphs have. In practice random graph models are used wherever complex networks need to be modelled, and many models exist to mirror the variety of real networks.",
+      "wikipedia": {
+        "title": "Random graph",
+        "url": "https://en.wikipedia.org/wiki/Random_graph",
+        "description": "Graph generated by a random process",
+        "extract": "In mathematics, random graph is the general term to refer to probability distributions over graphs. Random graphs may be described simply by a probability distribution, or by a random process which generates them. The theory of random graphs lies at the intersection between graph theory and probability theory. From a mathematical perspective, random graphs are used to answer questions about the properties of typical graphs. Its practical applications are found in all areas in which complex networks need to be modeled – many random graph models are thus known, mirroring the diverse types of complex networks encountered in different areas. In a mathematical context, random graph refers almost exclusively to the Erdős–Rényi random graph model. In other contexts, any graph model may be referred to as a random graph.",
+        "revisionId": 1390560142,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Random_Graphs",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Random_graph"
+      },
+      "diagram": "network",
+      "people": [
+        "Paul Erdős",
+        "Alfréd Rényi",
+        "Edgar Gilbert"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 95
+      }
+    },
     "concept-reaction-diffusion-systems": {
       "conceptId": "concept-reaction-diffusion-systems",
       "summary": "Reaction–diffusion systems are mathematical models of quantities that change through local reactions and spread through diffusion — most commonly the concentrations of chemicals that transform into one another and diffuse across space. They also describe non-chemical processes in biology, geology, physics and ecology. Mathematically they are semi-linear parabolic partial differential equations.",
@@ -1696,6 +2504,27 @@
         "row": 81
       }
     },
+    "concept-rich-club-phenomenon": {
+      "conceptId": "concept-rich-club-phenomenon",
+      "summary": "The rich-club coefficient measures how strongly a network's well-connected nodes connect to one another. Networks with a high value show the rich-club effect, with many links among high-degree nodes. It was introduced in 2004 in a study of Internet topology and has been observed in scientific collaboration and air transport networks, but is notably lacking in protein interaction networks.",
+      "wikipedia": {
+        "title": "Rich-club coefficient",
+        "url": "https://en.wikipedia.org/wiki/Rich-club_coefficient",
+        "description": "Metric on networks",
+        "extract": "The rich-club coefficient is a metric on graphs and networks, designed to measure the extent to which well-connected nodes also connect to each other. Networks which have a relatively high rich-club coefficient are said to demonstrate the rich-club effect and will have many connections between nodes of high degree. The rich-club coefficient was first introduced in 2004 in a paper studying Internet topology.\nThe \"Rich-club\" effect has been measured and noted on scientific collaboration networks and air transportation networks. It has been shown to be significantly lacking on protein interaction networks.",
+        "revisionId": 1372590828,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 124
+      }
+    },
     "concept-rossler-attractor": {
       "conceptId": "concept-rossler-attractor",
       "summary": "The Rössler attractor is the attractor of the Rössler system, three non-linear ordinary differential equations studied by Otto Rössler in the 1970s that show chaotic dynamics tied to the fractal structure of the attractor. Rössler intended it to behave like the Lorenz attractor while being easier to analyse; orbits spiral outward around an unstable fixed point before being reinjected. He likened it to a taffy-pulling machine.",
@@ -1717,6 +2546,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 90
+      }
+    },
+    "concept-scale-free-networks": {
+      "conceptId": "concept-scale-free-networks",
+      "summary": "A scale-free network is one whose degree distribution follows a power law, at least for large degrees: the fraction of nodes with k connections falls off as k^−γ, with γ typically between 2 and 3. The name reflects that some moments of this distribution are undefined, so the network has no characteristic scale. Preferential attachment and fitness models are proposed mechanisms that generate such networks.",
+      "wikipedia": {
+        "title": "Scale-free network",
+        "url": "https://en.wikipedia.org/wiki/Scale-free_network",
+        "description": "Network whose degree distribution follows a power law",
+        "extract": "A scale-free network is a network whose degree distribution follows a power law, at least asymptotically. That is, the fraction P(k) of nodes in the network having k connections to other nodes goes for large values of k as [equation omitted — see the article]\nwhere γ is a parameter whose value is typically in the range 2<γ<3 (wherein the second moment (scale parameter) of k−𝜸 is infinite but the first moment is finite), although occasionally it may lie outside these bounds. The name \"scale-free\" could be explained by the fact that some moments of the degree distribution are not defined, so that the network does not have a characteristic scale or \"size\".\nPreferential attachment and the fitness model have been proposed as mechanisms to explain the power law degree distributions in real networks. Alternative models such as super-linear preferential attachment and second-neighbour preferential attachment may appear to generate transient scale-free networks, but the degree distribution deviates from a power law as networks become very large.",
+        "revisionId": 1378453076,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "power-law",
+      "people": [
+        "Derek de Solla Price",
+        "Albert-László Barabási",
+        "Réka Albert"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 100
       }
     },
     "concept-scale-invariance": {
@@ -1844,6 +2698,54 @@
         "row": 43
       }
     },
+    "concept-sir-model": {
+      "conceptId": "concept-sir-model",
+      "summary": "Compartmental models simulate how a population moves between states, or compartments, and are fundamental to the mathematical modelling of infectious disease. The population is divided into compartments labelled with letters — most commonly S, I and R for susceptible, infectious and removed — and the sequence of letters gives the flows between them: in the SIR model people move from susceptible to infectious to removed.",
+      "wikipedia": {
+        "title": "Compartmental models (epidemiology)",
+        "url": "https://en.wikipedia.org/wiki/Compartmental_models_(epidemiology)",
+        "description": "Type of mathematical model used for infectious diseases",
+        "extract": "Compartmental models are a mathematical framework used to simulate how populations move between different states or \"compartments\". While widely applied in various fields, they have become particularly fundamental to the mathematical modelling of infectious diseases. In these models, the population is divided into compartments labeled with shorthand notation – most commonly S, I, and R, representing Susceptible, Infectious, and Removed individuals. The sequence of letters typically indicates the flow patterns between compartments; for example, an SEIS model represents progression from susceptible to exposed to infectious and then back to susceptible again.\nThese models originated in the early 20th century through pioneering epidemiological work by several mathematicians. Key developments include Hamer's work in 1906, Ross's contributions in 1916, collaborative work by Ross and Hudson in 1917, the seminal Kermack and McKendrick model in 1927, and Kendall's work in 1956. The historically significant Reed–Frost model, though often overlooked, also substantially influenced modern epidemiological modeling approaches.\nMost implementations of compartmental models use ordinary differential equations (ODEs), providing deterministic results that are mathematically tractable. However, they can also be formulated within stochastic frameworks that incorporate randomness, offering more realistic representations of population dynamics at the cost of greater analytical complexity.\nEpidemiologists and public health officials use these models for several critical purposes: analyzing disease transmission dynamics, projecting the total number of infections and recoveries over time, estimating key epidemiological parameters such as the basic reproduction number (R0) or effective reproduction number (Rt), evaluating potential impacts of different public health interventions before implementation, and informing evidence-based policy decisions during disease outbreaks. Beyond infectious disease modeling, the approach has been adapted for applications in population ecology, pharmacokinetics, chemical kinetics, and other fields requiring the study of transitions between defined states. For such investigations and to consult decision makers, often more complex models are used.",
+        "revisionId": 1389915064,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "William Kermack",
+        "Anderson McKendrick"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 130
+      }
+    },
+    "concept-six-degrees-of-separation": {
+      "conceptId": "concept-six-degrees-of-separation",
+      "summary": "Six degrees of separation is the idea that all people are six or fewer social connections from one another, so a chain of \"friend of a friend\" links can join any two people in at most six steps. The idea was first set out in a 1929 short story by Frigyes Karinthy, and is associated with Stanley Milgram's later small-world experiments.",
+      "wikipedia": {
+        "title": "Six degrees of separation",
+        "url": "https://en.wikipedia.org/wiki/Six_degrees_of_separation",
+        "description": "Concept of social inter-connectedness",
+        "extract": "Six degrees of separation is the idea that all people are six or fewer social connections away from each other. As a result, a chain of \"friend of a friend\" statements can be made to connect any two people in a maximum of six steps. It is also known as the six handshakes rule. Mathematically it means that a person shaking hands with 30 people, and then those 30 shaking hands with 30 other people, would after repeating this six times allow every person in a population as large as the United States to have shaken hands (seven times for the whole world).\nThe concept was originally set out in a 1929 short story by Frigyes Karinthy, in which a group of people play a game of trying to connect any person in the world to themselves by a chain of five others. It was popularized in John Guare's 1990 play Six Degrees of Separation. The idea is sometimes generalized to the average social distance being logarithmic in the size of the population.",
+        "revisionId": 1385353427,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Frigyes Karinthy",
+        "Stanley Milgram"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 126
+      }
+    },
     "concept-smale-horseshoe": {
       "conceptId": "concept-smale-horseshoe",
       "summary": "The horseshoe map is a class of chaotic maps of a square into itself, introduced by Stephen Smale while studying orbits of the van der Pol oscillator. The square is squeezed, stretched into a long strip and folded into a horseshoe. Most points eventually leave the square, but those that remain under repeated iteration form a fractal invariant set. Stretching and folding of this kind are typical of chaotic systems.",
@@ -1865,6 +2767,82 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 91
+      }
+    },
+    "concept-small-world-networks": {
+      "conceptId": "concept-small-world-networks",
+      "summary": "A small-world network combines high clustering with short distances. In a social network, high clustering means two friends of a person are likely to be friends themselves, while short distances mean that a short chain of acquaintances connects any two people — the six degrees of separation effect. Formally, the typical distance between two random nodes grows only with the logarithm of the number of nodes.",
+      "wikipedia": {
+        "title": "Small-world network",
+        "url": "https://en.wikipedia.org/wiki/Small-world_network",
+        "description": "Graph where most nodes are reachable in a small number of steps",
+        "extract": "A small-world network is a graph characterized by a high clustering coefficient and low distances. In an example of a social network, high clustering implies the high probability that two friends of one person are friends themselves. The low distances, on the other hand, mean that there is a short chain of social connections between any two people (this effect is known as six degrees of separation). Specifically, a small-world network is defined to be a network where the typical distance L between two randomly chosen nodes (the number of steps required) grows proportionally to the logarithm of the number of nodes N in the network, that is: [equation omitted — see the article]\nwhile the global clustering coefficient, a measure of the degree to which nodes in a graph tend to cluster together, is not small.\nIn the context of a social network, this results in the small world phenomenon of strangers being linked by a short chain of acquaintances. Many empirical graphs show the small-world effect, including social networks, wikis such as Wikipedia, gene networks, and even the underlying architecture of the Internet. It is the inspiration for many network-on-chip architectures in contemporary computer hardware.\nA certain category of small-world networks were identified as a class of random graphs by Duncan Watts and Steven Strogatz in 1998. They noted that graphs could be classified according to two independent structural features, namely the clustering coefficient, and average node-to-node distance (also known as average shortest path length). Purely random graphs, built according to the Erdős–Rényi (ER) model, exhibit a small average shortest path length (varying typically as the logarithm of the number of nodes) along with a small clustering coefficient. Watts and Strogatz measured that in fact many real-world networks have a small average shortest path length, but also a clustering coefficient significantly higher than expected by random chance. Watts and Strogatz then proposed a novel graph model, currently named the Watts and Strogatz model, with (i) a small average shortest path length, and (ii) a large clustering coefficient. The crossover in the Watts–Strogatz model between a \"large world\" (such as a lattice) and a small world was first described by Barthelemy and Amaral in 1999. This work was followed by many studies, including exact results (Barrat and Weigt, 1999; Dorogovtsev and Mendes; Barmpoutis and Murray, 2010).",
+        "revisionId": 1391381671,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Small_World_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Small-world_network"
+      },
+      "diagram": "network",
+      "people": [
+        "Stanley Milgram",
+        "Duncan Watts",
+        "Steven Strogatz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 99
+      }
+    },
+    "concept-small-world-routing": {
+      "conceptId": "concept-small-world-routing",
+      "summary": "Small-world routing concerns finding paths in small-world networks. Such networks have relatively short paths between any two nodes, but discovering those paths can be hard for an individual node that has no information about the network as a whole.",
+      "wikipedia": {
+        "title": "Small-world routing",
+        "url": "https://en.wikipedia.org/wiki/Small-world_routing",
+        "description": "Routing methods for networks with short node paths",
+        "extract": "In network theory, small-world routing refers to routing methods for small-world networks. Networks of this type are peculiar in that relatively short paths exist between any two nodes. Determining these paths, however, can be a difficult problem from the perspective of an individual routing node in the network if no further information is known about the network as a whole.",
+        "revisionId": 1341204842,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Jon Kleinberg"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 134
+      }
+    },
+    "concept-spatial-networks": {
+      "conceptId": "concept-spatial-networks",
+      "summary": "A spatial network, or geometric graph, is a graph whose nodes or edges are located in a space with a metric, such as the plane. The simplest examples are lattices and random geometric graphs, in which nodes scattered at random are linked when they are closer than a given radius. Transport and mobility networks, the Internet, power grids, contact networks and neural networks are all shaped by the space they are embedded in.",
+      "wikipedia": {
+        "title": "Spatial network",
+        "url": "https://en.wikipedia.org/wiki/Spatial_network",
+        "description": "Network representing spatial objects",
+        "extract": "A spatial network (sometimes also geometric graph) is a graph in which the vertices or edges are spatial elements associated with geometric objects, i.e., the nodes are located in a space equipped with a certain metric. The simplest mathematical realization of spatial network is a lattice or a random geometric graph (see figure in the right), where nodes are distributed uniformly at random over a two-dimensional plane; a pair of nodes are connected if the Euclidean distance is smaller than a given neighborhood radius. Transportation and mobility networks, Internet, mobile phone networks, power grids, social and contact networks and biological neural networks are all examples where the underlying space is relevant and where the graph's topology alone does not contain all the information. Characterizing and understanding the structure, resilience and the evolution of spatial networks is crucial for many different fields ranging from urbanism to epidemiology.",
+        "revisionId": 1380201535,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Marc Barthelemy"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 129
       }
     },
     "concept-spontaneous-order": {
@@ -2007,6 +2985,29 @@
         "row": 52
       }
     },
+    "concept-strength-of-weak-ties": {
+      "conceptId": "concept-strength-of-weak-ties",
+      "summary": "Interpersonal ties are the information-carrying connections between people, and they can be strong, weak or absent. The argument of the strength of weak ties is that weak ties are responsible for much of the structure of social networks and for the spread of information through them: close friends move in the same circles and know much the same things, whereas acquaintances connect us to other circles and bring more novel information.",
+      "wikipedia": {
+        "title": "Interpersonal ties",
+        "url": "https://en.wikipedia.org/wiki/Interpersonal_ties",
+        "description": "Information-carrying connections between people",
+        "extract": "In social network analysis and mathematical sociology, interpersonal ties are defined as information-carrying connections between people. Interpersonal ties, generally, come in three varieties: strong, weak or absent. Weak social ties, it is argued, are responsible for the majority of the embeddedness and structure of social networks in society as well as the transmission of information through these networks. Specifically, more novel information flows to individuals through weak rather than strong ties. Because our close friends tend to move in the same circles that we do, the information they receive overlaps considerably with what we already know. Acquaintances, by contrast, know people that we do not, and thus receive more novel information.\nIncluded in the definition of absent ties, according to the American sociologist Mark Granovetter, are those relationships (or ties) without substantial significance, such as \"nodding\" relationships between people living on the same street, or the \"tie\", for example, to a frequent vendor one would buy from. Such relations with familiar strangers have also been called invisible ties since they are hardly observable, and are often overlooked as a relevant type of ties. They nevertheless support people's sense of familiarity and belonging. Furthermore, the fact that two people may know each other by name does not necessarily qualify the existence of a weak tie. If their interaction is negligible the tie may be absent or invisible. The \"strength\" of an interpersonal tie is a linear combination of the amount of time, the emotional intensity, the intimacy (or mutual confiding), and the reciprocal services which characterize each tie.",
+        "revisionId": 1388404817,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Mark Granovetter"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 127
+      }
+    },
     "concept-strong-emergence": {
       "conceptId": "concept-strong-emergence",
       "summary": "Strong emergence is the stronger reading of emergence, in which a whole has properties or behaviours that its components do not have on their own and that are not merely the product of those components' interactions. The cited article introduces emergence in general: properties that appear only when components interact in a wider whole, a notion central to theories of integrative levels and of complex systems.",
@@ -2034,6 +3035,31 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 11
+      }
+    },
+    "concept-structural-balance": {
+      "conceptId": "concept-structural-balance",
+      "summary": "Balance theory, proposed by Fritz Heider, is a theory of attitude change in which people are driven toward psychological balance. A set of liking or disliking relationships among people or objects is balanced if the signs multiply out to a positive result.",
+      "wikipedia": {
+        "title": "Balance theory",
+        "url": "https://en.wikipedia.org/wiki/Balance_theory",
+        "description": "Theory of attitude change",
+        "extract": "In the psychology of motivation, balance theory is a theory of attitude change, proposed by Fritz Heider. It conceptualizes the cognitive consistency motive as a drive toward psychological balance. The consistency motive is the urge to maintain one's values and beliefs over time. Heider proposed that \"sentiment\" or liking relationships are balanced if the affect valence in a system multiplies out to a positive result.\nResearch in 2020 provided neuroscientific evidence supporting Heider's balance theory. A study using neuroimaging techniques found distinct differences in brain activation when individuals were exposed to unbalanced versus balanced triads. These differences were observed in brain regions associated with processing cognitive dissonance, offering biological support for Heider's original psychological explanation of balance theory in social context.\nStructural balance theory in social network analysis is the extension proposed by Dorwin Cartwright and Frank Harary. It was the framework for the discussion at a Dartmouth College symposium in September 1975.",
+        "revisionId": 1371971514,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": null,
+      "people": [
+        "Fritz Heider",
+        "Frank Harary",
+        "Dorwin Cartwright"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 136
       }
     },
     "concept-symbolic-dynamics": {
@@ -2225,6 +3251,32 @@
         "row": 41
       }
     },
+    "concept-temporal-networks": {
+      "conceptId": "concept-temporal-networks",
+      "summary": "A temporal (time-varying) network is a network whose links are active only at certain times; each link records when it is active, possibly with a weight. They matter especially for spreading processes, such as information or disease, because each link is a contact opportunity and the order of contacts constrains what can spread. Phone-call, email and physical-proximity networks are examples.",
+      "wikipedia": {
+        "title": "Temporal network",
+        "url": "https://en.wikipedia.org/wiki/Temporal_network",
+        "description": "Network whose links change over time",
+        "extract": "A temporal network, also known as a time-varying network, is a network whose links are active only at certain points in time. Each link carries information on when it is active, along with other possible characteristics such as a weight. Time-varying networks are of particular relevance to spreading processes, like the spread of information and disease, since each link is a contact opportunity and the time ordering of contacts is included.\nExamples include communication networks with short-lived links, such as phone calls or emails. Information and some computer viruses spread over such networks. Networks of physical proximity, encoding who encounters whom and when, can be represented as time-varying networks. Some diseases, such as airborne pathogens, spread through physical proximity. Real-world data on time resolved physical proximity networks has been used to improve epidemic modeling. Neural networks and brain networks can be represented as time-varying networks since the activation of neurons are time-correlated.\nTime-varying networks are characterized by intermittent activation at the scale of individual links. This is in contrast to various models of network evolution, which may include an overall time dependence at the scale of the network as a whole.",
+        "revisionId": 1369644681,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": {
+        "originalUrl": "https://en.wikipedia.org/wiki/Temporal_Networks",
+        "originalStatus": "missing",
+        "originalResolvedTitle": null,
+        "correctedUrl": "https://en.wikipedia.org/wiki/Temporal_network"
+      },
+      "diagram": null,
+      "people": [],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 102
+      }
+    },
     "concept-three-body-problem": {
       "conceptId": "concept-three-body-problem",
       "summary": "The three-body problem is to compute the trajectories of three point masses orbiting one another from their initial positions and velocities, using Newton's laws of motion and gravitation. Unlike the two-body problem it has no general closed-form solution: the equations are not integrable, and for most initial conditions the motion is chaotic, so it can only be predicted numerically.",
@@ -2247,6 +3299,30 @@
         "workbook": "data/supplement",
         "worksheet": "concept_content.csv",
         "row": 88
+      }
+    },
+    "concept-triadic-closure": {
+      "conceptId": "concept-triadic-closure",
+      "summary": "Triadic closure is the tendency, among three people A, B and C, for a link between B and C to form when A is linked to both. The idea was first suggested by the sociologist Georg Simmel in his 1908 book Soziologie. It helps explain and predict how networks grow, although it is only one of many mechanisms by which new connections form.",
+      "wikipedia": {
+        "title": "Triadic closure",
+        "url": "https://en.wikipedia.org/wiki/Triadic_closure",
+        "description": "Concept in social network theory",
+        "extract": "Triadic closure is a concept in social network theory, first suggested by German sociologist Georg Simmel in his 1908 book Soziologie (Sociology: Inquiries into the Construction of Social Forms). Triadic closure is the property among three nodes A, B, and C (representing people, for instance), that if the connections A-B and A-C exist, there is a tendency for the new connection B-C to be formed. Triadic closure can be used to understand and predict the growth of networks, although it is only one of many mechanisms by which new connections are formed in complex networks.",
+        "revisionId": 1378045246,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Georg Simmel",
+        "Mark Granovetter"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 135
       }
     },
     "concept-turing-patterns": {
@@ -2300,6 +3376,30 @@
         "row": 31
       }
     },
+    "concept-watts-strogatz-model": {
+      "conceptId": "concept-watts-strogatz-model",
+      "summary": "The Watts–Strogatz model generates random graphs with small-world properties: short average path lengths together with high clustering. It was proposed by Duncan J. Watts and Steven Strogatz in Nature in 1998, and is also known as the beta model after the rewiring parameter β.",
+      "wikipedia": {
+        "title": "Watts–Strogatz model",
+        "url": "https://en.wikipedia.org/wiki/Watts%E2%80%93Strogatz_model",
+        "description": "Method of generating random small-world graphs",
+        "extract": "The Watts–Strogatz model is a random graph generation model that produces graphs with small-world properties, including short average path lengths and high clustering. It was proposed by Duncan J. Watts and Steven Strogatz in their article published in 1998 in the Nature scientific journal. The model also became known as the (Watts) beta model after Watts used β to formulate it in his popular science book Six Degrees.",
+        "revisionId": 1315077098,
+        "fetched": "2026-12-16"
+      },
+      "linkCorrection": null,
+      "diagram": "network",
+      "people": [
+        "Duncan Watts",
+        "Steven Strogatz"
+      ],
+      "originatorNote": null,
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "concept_content.csv",
+        "row": 119
+      }
+    },
     "concept-weak-emergence": {
       "conceptId": "concept-weak-emergence",
       "summary": "Weak emergence is the form of emergence in which a whole has properties its parts lack on their own, yet those properties arise from the interactions of the parts. In the terms of the cited article, emergence occurs when a complex entity shows properties or behaviours that appear only when its components interact in a wider whole; weak emergence is the reading on which such properties, though often surprising, are produced by those interactions.",
@@ -2344,6 +3444,34 @@
         "row": 29
       }
     },
+    "Adilson Motter": {
+      "name": "Adilson Motter",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Adilson E. Motter",
+        "url": "https://en.wikipedia.org/wiki/Adilson_E._Motter",
+        "description": "American scientist (born 1974)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 129
+      }
+    },
+    "Adolf Fick": {
+      "name": "Adolf Fick",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Adolf Eugen Fick",
+        "url": "https://en.wikipedia.org/wiki/Adolf_Eugen_Fick",
+        "description": "German physicist and physiologist (1829–1901)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 124
+      }
+    },
     "Alan Turing": {
       "name": "Alan Turing",
       "researcherId": "person-alan-turing",
@@ -2356,6 +3484,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 30
+      }
+    },
+    "Albert Einstein": {
+      "name": "Albert Einstein",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Albert Einstein",
+        "url": "https://en.wikipedia.org/wiki/Albert_Einstein",
+        "description": "German-born theoretical physicist (1879–1955)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 125
+      }
+    },
+    "Albert-László Barabási": {
+      "name": "Albert-László Barabási",
+      "researcherId": "person-albert-laszlo-barabasi",
+      "wikipedia": {
+        "title": "Albert-László Barabási",
+        "url": "https://en.wikipedia.org/wiki/Albert-L%C3%A1szl%C3%B3_Barab%C3%A1si",
+        "description": "Hungarian-American physicist (born 1967)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 119
       }
     },
     "Aleksandr Andronov": {
@@ -2384,6 +3540,34 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 63
+      }
+    },
+    "Alessandro Vespignani": {
+      "name": "Alessandro Vespignani",
+      "researcherId": "person-alessandro-vespignani",
+      "wikipedia": {
+        "title": "Alessandro Vespignani",
+        "url": "https://en.wikipedia.org/wiki/Alessandro_Vespignani",
+        "description": "Italian-American physicist (born 1965)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 128
+      }
+    },
+    "Alex Bavelas": {
+      "name": "Alex Bavelas",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Alex Bavelas",
+        "url": "https://en.wikipedia.org/wiki/Alex_Bavelas",
+        "description": "Psychosociologist (b. 1920)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 136
       }
     },
     "Alexander Bogdanov": {
@@ -2428,6 +3612,20 @@
         "row": 60
       }
     },
+    "Alfréd Rényi": {
+      "name": "Alfréd Rényi",
+      "researcherId": "person-alfred-renyi",
+      "wikipedia": {
+        "title": "Alfréd Rényi",
+        "url": "https://en.wikipedia.org/wiki/Alfr%C3%A9d_R%C3%A9nyi",
+        "description": "Hungarian mathematician (1921–1970)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 113
+      }
+    },
     "Anatol Rapoport": {
       "name": "Anatol Rapoport",
       "researcherId": "person-anatol-rapoport",
@@ -2454,6 +3652,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 98
+      }
+    },
+    "Anderson McKendrick": {
+      "name": "Anderson McKendrick",
+      "researcherId": "person-anderson-mckendrick",
+      "wikipedia": {
+        "title": "Anderson Gray McKendrick",
+        "url": "https://en.wikipedia.org/wiki/Anderson_Gray_McKendrick",
+        "description": "Scottish military physician and epidemiologist (1876–1943)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 127
       }
     },
     "Andrei Kolmogorov": {
@@ -2568,6 +3780,34 @@
         "row": 79
       }
     },
+    "Bruce Reed": {
+      "name": "Bruce Reed",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Bruce Reed (mathematician)",
+        "url": "https://en.wikipedia.org/wiki/Bruce_Reed_(mathematician)",
+        "description": "Canadian mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 141
+      }
+    },
+    "Béla Bollobás": {
+      "name": "Béla Bollobás",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Béla Bollobás",
+        "url": "https://en.wikipedia.org/wiki/B%C3%A9la_Bollob%C3%A1s",
+        "description": "Hungarian mathematician (born 1943)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 140
+      }
+    },
     "C. D. Broad": {
       "name": "C. D. Broad",
       "researcherId": "person-c-d-broad",
@@ -2624,6 +3864,20 @@
         "row": 15
       }
     },
+    "Chris Argyris": {
+      "name": "Chris Argyris",
+      "researcherId": "person-chris-argyris",
+      "wikipedia": {
+        "title": "Chris Argyris",
+        "url": "https://en.wikipedia.org/wiki/Chris_Argyris",
+        "description": "American management scientist (1923–2013)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 133
+      }
+    },
     "Christiaan Huygens": {
       "name": "Christiaan Huygens",
       "researcherId": null,
@@ -2638,6 +3892,34 @@
         "row": 80
       }
     },
+    "Christos Faloutsos": {
+      "name": "Christos Faloutsos",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Christos Faloutsos",
+        "url": "https://en.wikipedia.org/wiki/Christos_Faloutsos",
+        "description": "Greek computer scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 134
+      }
+    },
+    "Claude Berge": {
+      "name": "Claude Berge",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Claude Berge",
+        "url": "https://en.wikipedia.org/wiki/Claude_Berge",
+        "description": "French mathematician (1926–2002)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 117
+      }
+    },
     "Colin Pittendrigh": {
       "name": "Colin Pittendrigh",
       "researcherId": null,
@@ -2650,6 +3932,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 57
+      }
+    },
+    "Damon Centola": {
+      "name": "Damon Centola",
+      "researcherId": "person-damon-centola",
+      "wikipedia": {
+        "title": "Damon Centola",
+        "url": "https://en.wikipedia.org/wiki/Damon_Centola",
+        "description": "Researcher in network science and related at the University of Pennsylvania"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 130
       }
     },
     "Daniel Abrams": {
@@ -2694,6 +3990,20 @@
         "row": 69
       }
     },
+    "Derek de Solla Price": {
+      "name": "Derek de Solla Price",
+      "researcherId": "person-derek-de-solla-price",
+      "wikipedia": {
+        "title": "Derek J. de Solla Price",
+        "url": "https://en.wikipedia.org/wiki/Derek_J._de_Solla_Price",
+        "description": "British physicist and science historian (1922–1983)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 122
+      }
+    },
     "Donald T. Campbell": {
       "name": "Donald T. Campbell",
       "researcherId": "person-donald-t-campbell",
@@ -2708,6 +4018,34 @@
         "row": 21
       }
     },
+    "Dorwin Cartwright": {
+      "name": "Dorwin Cartwright",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Dorwin Cartwright",
+        "url": "https://en.wikipedia.org/wiki/Dorwin_Cartwright",
+        "description": "Social psychologist (1915–2008)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 116
+      }
+    },
+    "Duncan Watts": {
+      "name": "Duncan Watts",
+      "researcherId": "person-duncan-watts",
+      "wikipedia": {
+        "title": "Duncan J. Watts",
+        "url": "https://en.wikipedia.org/wiki/Duncan_J._Watts",
+        "description": "American sociologist (born 1971)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 118
+      }
+    },
     "Eberhard Hopf": {
       "name": "Eberhard Hopf",
       "researcherId": "person-eberhard-hopf",
@@ -2720,6 +4058,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 86
+      }
+    },
+    "Edgar Gilbert": {
+      "name": "Edgar Gilbert",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Edgar Gilbert",
+        "url": "https://en.wikipedia.org/wiki/Edgar_Gilbert",
+        "description": "American mathematician (1923–2013)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 114
       }
     },
     "Edward Lorenz": {
@@ -2750,6 +4102,20 @@
         "row": 70
       }
     },
+    "Frank Harary": {
+      "name": "Frank Harary",
+      "researcherId": "person-frank-harary",
+      "wikipedia": {
+        "title": "Frank Harary",
+        "url": "https://en.wikipedia.org/wiki/Frank_Harary",
+        "description": "American mathematician (1921–2005)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 115
+      }
+    },
     "Friedrich Hayek": {
       "name": "Friedrich Hayek",
       "researcherId": "person-friedrich-hayek",
@@ -2764,6 +4130,34 @@
         "row": 28
       }
     },
+    "Frigyes Karinthy": {
+      "name": "Frigyes Karinthy",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Frigyes Karinthy",
+        "url": "https://en.wikipedia.org/wiki/Frigyes_Karinthy",
+        "description": "Hungarian writer (1887–1938)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 143
+      }
+    },
+    "Fritz Heider": {
+      "name": "Fritz Heider",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Fritz Heider",
+        "url": "https://en.wikipedia.org/wiki/Fritz_Heider",
+        "description": "American/Austrian psychologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 150
+      }
+    },
     "Geoffrey West": {
       "name": "Geoffrey West",
       "researcherId": "person-geoffrey-west",
@@ -2776,6 +4170,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 78
+      }
+    },
+    "Georg Simmel": {
+      "name": "Georg Simmel",
+      "researcherId": "person-georg-simmel",
+      "wikipedia": {
+        "title": "Georg Simmel",
+        "url": "https://en.wikipedia.org/wiki/Georg_Simmel",
+        "description": "German sociologist and philosopher (1858–1918)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 149
       }
     },
     "George Birkhoff": {
@@ -2860,6 +4268,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 110
+      }
+    },
+    "H. Eugene Stanley": {
+      "name": "H. Eugene Stanley",
+      "researcherId": "person-h-eugene-stanley",
+      "wikipedia": {
+        "title": "H. Eugene Stanley",
+        "url": "https://en.wikipedia.org/wiki/H._Eugene_Stanley",
+        "description": "American physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 151
       }
     },
     "Hans Driesch": {
@@ -3100,6 +4522,20 @@
         "row": 92
       }
     },
+    "Jon Kleinberg": {
+      "name": "Jon Kleinberg",
+      "researcherId": "person-jon-kleinberg",
+      "wikipedia": {
+        "title": "Jon Kleinberg",
+        "url": "https://en.wikipedia.org/wiki/Jon_Kleinberg",
+        "description": "American computer scientist (born 1971)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 146
+      }
+    },
     "Josiah Willard Gibbs": {
       "name": "Josiah Willard Gibbs",
       "researcherId": "person-josiah-willard-gibbs",
@@ -3184,6 +4620,34 @@
         "row": 73
       }
     },
+    "Larry Page": {
+      "name": "Larry Page",
+      "researcherId": "person-larry-page",
+      "wikipedia": {
+        "title": "Larry Page",
+        "url": "https://en.wikipedia.org/wiki/Larry_Page",
+        "description": "American businessman (born 1973)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 138
+      }
+    },
+    "Leonhard Euler": {
+      "name": "Leonhard Euler",
+      "researcherId": "person-leonhard-euler",
+      "wikipedia": {
+        "title": "Leonhard Euler",
+        "url": "https://en.wikipedia.org/wiki/Leonhard_Euler",
+        "description": "Swiss mathematician (1707–1783)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 111
+      }
+    },
     "Leonid Levin": {
       "name": "Leonid Levin",
       "researcherId": null,
@@ -3210,6 +4674,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 75
+      }
+    },
+    "Linton Freeman": {
+      "name": "Linton Freeman",
+      "researcherId": "person-linton-freeman",
+      "wikipedia": {
+        "title": "Linton Freeman",
+        "url": "https://en.wikipedia.org/wiki/Linton_Freeman",
+        "description": "American structuralist sociologist (1927–2018)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 137
       }
     },
     "Ludwig Boltzmann": {
@@ -3254,6 +4732,20 @@
         "row": 33
       }
     },
+    "Marc Barthelemy": {
+      "name": "Marc Barthelemy",
+      "researcherId": "person-marc-barthelemy",
+      "wikipedia": {
+        "title": "Marc Barthelemy",
+        "url": "https://en.wikipedia.org/wiki/Marc_Barthelemy",
+        "description": "Physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 145
+      }
+    },
     "Margaret Mead": {
       "name": "Margaret Mead",
       "researcherId": "person-margaret-mead",
@@ -3282,6 +4774,34 @@
         "row": 19
       }
     },
+    "Mark Granovetter": {
+      "name": "Mark Granovetter",
+      "researcherId": "person-mark-granovetter",
+      "wikipedia": {
+        "title": "Mark Granovetter",
+        "url": "https://en.wikipedia.org/wiki/Mark_Granovetter",
+        "description": "American sociologist (born 1943)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 144
+      }
+    },
+    "Mark Newman": {
+      "name": "Mark Newman",
+      "researcherId": "person-mark-newman",
+      "wikipedia": {
+        "title": "Mark Newman",
+        "url": "https://en.wikipedia.org/wiki/Mark_Newman",
+        "description": "British physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 142
+      }
+    },
     "Marston Morse": {
       "name": "Marston Morse",
       "researcherId": null,
@@ -3296,6 +4816,20 @@
         "row": 109
       }
     },
+    "Mason Porter": {
+      "name": "Mason Porter",
+      "researcherId": "person-mason-porter",
+      "wikipedia": {
+        "title": "Mason Porter",
+        "url": "https://en.wikipedia.org/wiki/Mason_Porter",
+        "description": "American mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 123
+      }
+    },
     "Max Kleiber": {
       "name": "Max Kleiber",
       "researcherId": "person-max-kleiber",
@@ -3308,6 +4842,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 77
+      }
+    },
+    "Michael Macy": {
+      "name": "Michael Macy",
+      "researcherId": "person-michael-macy",
+      "wikipedia": {
+        "title": "Michael Macy",
+        "url": "https://en.wikipedia.org/wiki/Michael_Macy",
+        "description": "Sociologist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 131
       }
     },
     "Michael Polanyi": {
@@ -3394,6 +4942,20 @@
         "row": 106
       }
     },
+    "Paul Baran": {
+      "name": "Paul Baran",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Paul Baran",
+        "url": "https://en.wikipedia.org/wiki/Paul_Baran",
+        "description": "American-Jewish engineer (1926–2011)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 135
+      }
+    },
     "Paul Ehrenfest": {
       "name": "Paul Ehrenfest",
       "researcherId": null,
@@ -3420,6 +4982,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 38
+      }
+    },
+    "Paul Erdős": {
+      "name": "Paul Erdős",
+      "researcherId": "person-paul-erdos",
+      "wikipedia": {
+        "title": "Paul Erdős",
+        "url": "https://en.wikipedia.org/wiki/Paul_Erd%C5%91s",
+        "description": "Hungarian mathematician (1913–1996)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 112
       }
     },
     "Per Bak": {
@@ -3534,6 +5110,20 @@
         "row": 6
       }
     },
+    "Renaud Lambiotte": {
+      "name": "Renaud Lambiotte",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Renaud Lambiotte",
+        "url": "https://en.wikipedia.org/wiki/Renaud_Lambiotte",
+        "description": "Belgian mathematician"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 148
+      }
+    },
     "Richard Karp": {
       "name": "Richard Karp",
       "researcherId": null,
@@ -3604,6 +5194,48 @@
         "row": 22
       }
     },
+    "Rudolf Kálmán": {
+      "name": "Rudolf Kálmán",
+      "researcherId": "person-rudolf-kalman",
+      "wikipedia": {
+        "title": "Rudolf E. Kálmán",
+        "url": "https://en.wikipedia.org/wiki/Rudolf_E._K%C3%A1lm%C3%A1n",
+        "description": "Hungarian-American mathematician (1930–2016)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 132
+      }
+    },
+    "Réka Albert": {
+      "name": "Réka Albert",
+      "researcherId": "person-reka-albert",
+      "wikipedia": {
+        "title": "Réka Albert",
+        "url": "https://en.wikipedia.org/wiki/R%C3%A9ka_Albert",
+        "description": "Romanian-Hungarian scientist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 120
+      }
+    },
+    "Sergey Brin": {
+      "name": "Sergey Brin",
+      "researcherId": "person-sergey-brin",
+      "wikipedia": {
+        "title": "Sergey Brin",
+        "url": "https://en.wikipedia.org/wiki/Sergey_Brin",
+        "description": "American computer scientist (born 1973)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 139
+      }
+    },
     "Seth Lloyd": {
       "name": "Seth Lloyd",
       "researcherId": "person-seth-lloyd",
@@ -3632,6 +5264,20 @@
         "row": 37
       }
     },
+    "Shlomo Havlin": {
+      "name": "Shlomo Havlin",
+      "researcherId": "person-shlomo-havlin",
+      "wikipedia": {
+        "title": "Shlomo Havlin",
+        "url": "https://en.wikipedia.org/wiki/Shlomo_Havlin",
+        "description": "Israeli physicist"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 152
+      }
+    },
     "Stafford Beer": {
       "name": "Stafford Beer",
       "researcherId": "person-stafford-beer",
@@ -3644,6 +5290,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 51
+      }
+    },
+    "Stanley Milgram": {
+      "name": "Stanley Milgram",
+      "researcherId": "person-stanley-milgram",
+      "wikipedia": {
+        "title": "Stanley Milgram",
+        "url": "https://en.wikipedia.org/wiki/Stanley_Milgram",
+        "description": "American social psychologist (1933-1984)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 121
       }
     },
     "Stephen Cook": {
@@ -3744,6 +5404,20 @@
         "row": 66
       }
     },
+    "Vincent Blondel": {
+      "name": "Vincent Blondel",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "Vincent Blondel",
+        "url": "https://en.wikipedia.org/wiki/Vincent_Blondel",
+        "description": "Belgian mathematician and politician (born 1965)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 147
+      }
+    },
     "Vito Volterra": {
       "name": "Vito Volterra",
       "researcherId": "person-vito-volterra",
@@ -3812,6 +5486,20 @@
         "workbook": "data/supplement",
         "worksheet": "person_links.csv",
         "row": 2
+      }
+    },
+    "William Kermack": {
+      "name": "William Kermack",
+      "researcherId": null,
+      "wikipedia": {
+        "title": "William Ogilvy Kermack",
+        "url": "https://en.wikipedia.org/wiki/William_Ogilvy_Kermack",
+        "description": "Scottish biochemist (1898–1970)"
+      },
+      "provenance": {
+        "workbook": "data/supplement",
+        "worksheet": "person_links.csv",
+        "row": 126
       }
     },
     "William T. Powers": {

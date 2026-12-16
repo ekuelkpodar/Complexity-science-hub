@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 92,
+  "conceptsWithContent": 136,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -24,6 +24,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Autocatalytic_set"
     },
     {
+      "concept": "Cascading Failures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Cascading_Failures",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Cascading Failures",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Cascading_failure"
+    },
+    {
       "concept": "Collective Dynamics",
       "originalUrl": "https://en.wikipedia.org/wiki/Collective_Dynamics",
       "originalStatus": "missing",
@@ -38,6 +45,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Complex_adaptive_system"
     },
     {
+      "concept": "Complex Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complex_Networks",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Complex Networks",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_network"
+    },
+    {
       "concept": "Complexity Measures",
       "originalUrl": "https://en.wikipedia.org/wiki/Halstead_complexity_measures",
       "originalStatus": "ok",
@@ -50,6 +64,13 @@
       "originalStatus": "disambiguation",
       "originalResolvedTitle": "Complexity theory",
       "correctedUrl": "https://en.wikipedia.org/wiki/Complex_system"
+    },
+    {
+      "concept": "Contagion Models",
+      "originalUrl": "https://en.wikipedia.org/wiki/Contagion_Models",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_contagion"
     },
     {
       "concept": "Coupled Systems",
@@ -80,6 +101,20 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Chaos_theory"
     },
     {
+      "concept": "Diffusion Processes",
+      "originalUrl": "https://en.wikipedia.org/wiki/Diffusion_Processes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Diffusion_process"
+    },
+    {
+      "concept": "Directed Graphs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Directed_Graphs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Directed_graph"
+    },
+    {
       "concept": "Downward Causation",
       "originalUrl": "https://en.wikipedia.org/wiki/Downward_Causation",
       "originalStatus": "missing",
@@ -94,11 +129,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     },
     {
+      "concept": "Epidemic Spreading",
+      "originalUrl": "https://en.wikipedia.org/wiki/Epidemic_Spreading",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases"
+    },
+    {
       "concept": "Fractal Dynamics",
       "originalUrl": "https://en.wikipedia.org/wiki/Fractal_Dynamics",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Fractal"
+    },
+    {
+      "concept": "Graph Theory Foundations",
+      "originalUrl": "https://en.wikipedia.org/wiki/Graph_Theory_Foundations",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Graph_theory"
     },
     {
       "concept": "Hierarchical Dynamics",
@@ -120,6 +169,13 @@
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Holon_(philosophy)"
+    },
+    {
+      "concept": "Intervention Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Intervention_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Intervention_theory"
     },
     {
       "concept": "Learning Systems",
@@ -157,11 +213,32 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Multiscale_modeling"
     },
     {
+      "concept": "Multiplex Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multiplex_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Multidimensional_network"
+    },
+    {
       "concept": "Nested Systems",
       "originalUrl": "https://en.wikipedia.org/wiki/Nested_Systems",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy"
+    },
+    {
+      "concept": "Network Control",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Control",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_controllability"
+    },
+    {
+      "concept": "Network Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_dynamics"
     },
     {
       "concept": "Oscillator Networks",
@@ -171,11 +248,25 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Kuramoto_model"
     },
     {
+      "concept": "Random Graphs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Random_Graphs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Random_graph"
+    },
+    {
       "concept": "Scaling Laws",
       "originalUrl": "https://en.wikipedia.org/wiki/Scaling_Laws",
       "originalStatus": "missing",
       "originalResolvedTitle": null,
       "correctedUrl": "https://en.wikipedia.org/wiki/Power_law"
+    },
+    {
+      "concept": "Small World Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Small_World_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Small-world_network"
     },
     {
       "concept": "Spontaneous Order",
@@ -213,6 +304,13 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     },
     {
+      "concept": "Temporal Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Temporal_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Temporal_network"
+    },
+    {
       "concept": "Viable Systems Theory",
       "originalUrl": "https://en.wikipedia.org/wiki/Viable_Systems_Theory",
       "originalStatus": "missing",
@@ -227,7 +325,7 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
     }
   ],
-  "peopleWithLinks": 109,
+  "peopleWithLinks": 151,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
@@ -245,7 +343,7 @@
       "domain": "Network Science",
       "order": 3,
       "concepts": 49,
-      "withContent": 0
+      "withContent": 44
     },
     {
       "domain": "Information and Complexity",
