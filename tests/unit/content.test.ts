@@ -6,20 +6,41 @@ import { leadExcerpt, safeExternalUrl } from "@/lib/utils";
 
 const rows = Object.values(content.concepts);
 
-describe("concept content (data/supplement/concept_content.csv)", () => {
-  it("only describes concepts that exist, with supplement provenance", () => {
+describe("concept content (data/supplement/concept_content.csv, concept_sources.csv)", () => {
+  it("only describes concepts that exist, with supplement provenance from the file that grounds it", () => {
     for (const row of rows) {
       expect(conceptById.get(row.conceptId), row.conceptId).toBeDefined();
       expect(row.provenance.workbook).toBe("data/supplement");
-      expect(row.provenance.worksheet).toBe("concept_content.csv");
+      expect(row.provenance.worksheet).toBe(row.wikipedia ? "concept_content.csv" : "concept_sources.csv");
     }
   });
 
-  it("grounds every summary in a resolving English Wikipedia article", () => {
+  it("grounds every summary in exactly one source", () => {
     for (const row of rows) {
+      expect(row.wikipedia === null, row.conceptId).not.toBe(row.source === null);
+      expect(row.summary.length).toBeGreaterThanOrEqual(80);
+    }
+  });
+
+  it("grounds Wikipedia summaries in a resolving English Wikipedia article", () => {
+    for (const row of rows) {
+      if (!row.wikipedia) continue;
       expect(safeExternalUrl(row.wikipedia.url), row.conceptId).toMatch(/^https:\/\/en\.wikipedia\.org\/wiki\//);
       expect(row.wikipedia.extract.length, `${row.conceptId} has an empty article lead`).toBeGreaterThan(80);
-      expect(row.summary.length).toBeGreaterThanOrEqual(80);
+    }
+  });
+
+  it("cites other sources by DOI, arXiv or SEP link with metadata only and no link correction", () => {
+    const sourced = rows.filter((r) => r.source);
+    expect(sourced.length).toBeGreaterThan(0);
+    for (const row of sourced) {
+      const src = row.source!;
+      expect(safeExternalUrl(src.url), row.conceptId).toMatch(/^https:\/\/(doi\.org|arxiv\.org\/abs|plato\.stanford\.edu\/entries)\//);
+      if (src.kind === "sep") expect(src.url).toBe(`https://plato.stanford.edu/entries/${src.id}/`);
+      else expect(src.id).toMatch(/^(doi|arxiv):/);
+      expect(src.title.length).toBeGreaterThan(0);
+      expect(row.linkCorrection).toBeNull();
+      expect(Object.keys(src)).not.toContain("abstract");
     }
   });
 
@@ -28,7 +49,7 @@ describe("concept content (data/supplement/concept_content.csv)", () => {
       if (!row.linkCorrection) continue;
       const concept = conceptById.get(row.conceptId)!;
       if (row.linkCorrection.originalUrl) expect(concept.references.map((r) => r.url)).toContain(row.linkCorrection.originalUrl);
-      expect(row.linkCorrection.correctedUrl).toBe(row.wikipedia.url);
+      expect(row.linkCorrection.correctedUrl).toBe(row.wikipedia?.url);
     }
   });
 
@@ -50,8 +71,8 @@ describe("concept content (data/supplement/concept_content.csv)", () => {
   });
 
   it("marks display equations dropped from a cached lead instead of leaving a dangling sentence", () => {
-    const logistic = rows.find((r) => r.wikipedia.title === "Logistic map");
-    expect(logistic?.wikipedia.extract).toContain("difference equation [equation omitted — see the article]");
+    const logistic = rows.find((r) => r.wikipedia?.title === "Logistic map");
+    expect(logistic?.wikipedia?.extract).toContain("difference equation [equation omitted — see the article]");
   });
 
   it("draws every diagram key the data can name", () => {

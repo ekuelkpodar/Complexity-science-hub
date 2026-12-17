@@ -12,6 +12,7 @@
     "test:e2e": "playwright test",
     "data": "python3 scripts/import_excel.py && python3 scripts/build_graph.py && python3 scripts/build_content.py && python3 scripts/validate_data.py",
     "data:wikipedia": "python3 scripts/fetch_wikipedia.py && npm run data",
+    "data:sources": "python3 scripts/fetch_sources.py && npm run data",
     "data:check-urls": "python3 scripts/check_urls.py && npm run data"
   },
   "dependencies": {

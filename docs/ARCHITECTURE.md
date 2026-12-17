@@ -13,7 +13,7 @@ There is no runtime server. Everything is prerendered; interactivity runs in the
 
 | Layer | Location | Responsibility |
 |---|---|---|
-| Ingestion | `scripts/import_excel.py`, `build_graph.py`, `build_content.py`, `validate_data.py`, `check_urls.py`, `fetch_wikipedia.py` | Workbook → normalized JSON, graph, concept content, reports |
+| Ingestion | `scripts/import_excel.py`, `build_graph.py`, `build_content.py`, `validate_data.py`, `check_urls.py`, `fetch_wikipedia.py`, `fetch_sources.py` | Workbook → normalized JSON, graph, concept content, reports |
 | Schemas and types | `src/lib/data/schemas.ts`, `src/types` | Zod schemas; TypeScript types are inferred from them |
 | Data access | `src/lib/data/index.ts` (`server-only`) | Parses JSON once at build, exposes lookups and derived relations |
 | View models | `src/lib/data/cards.ts` | Slim props passed to client components |

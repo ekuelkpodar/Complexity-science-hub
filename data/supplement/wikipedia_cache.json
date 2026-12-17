@@ -1784,6 +1784,16 @@
       "url": "https://en.wikipedia.org/wiki/Canalisation_(genetics)",
       "fetched": "2026-12-16"
     },
+    "Carl Bergstrom": {
+      "status": "ok",
+      "title": "Carl Bergstrom",
+      "pageId": 29981183,
+      "revisionId": 1383689779,
+      "description": "American theoretical and evolutionary biologist",
+      "extract": "Carl Theodore Bergstrom is a theoretical and evolutionary biologist and a professor at the University of Washington in Seattle, Washington, United States. Bergstrom is a critic of low-quality or misleading scientific research. He is the co-author of a book on misinformation called Calling Bullshit: The Art of Skepticism in a Data-Driven World and teaches a class by the same name at University of Washington.",
+      "url": "https://en.wikipedia.org/wiki/Carl_Bergstrom",
+      "fetched": "2026-12-17"
+    },
     "Carl Folke": {
       "status": "ok",
       "title": "Carl Folke",
@@ -1813,6 +1823,16 @@
       "extract": "Carl Shapiro (born March 20, 1955) is an American economist and professor at the University of California, Berkeley, Haas School of Business. He is the co-author, along with Hal Varian of Information Rules: A Strategic Guide to the Network Economy, published by the Harvard Business School Press. He served on former US president Barack Obama's Council of Economic Advisers from 2011 to 2012.\nShapiro served as Deputy Assistant Attorney General for Economics in the Antitrust Division of the U.S. Department of Justice (1995–1996). He is a Senior Consultant with Charles River Associates and has consulted extensively for a wide range of private clients as well as for the U.S. Department of Justice and the Federal Trade Commission.\nShapiro was again the Deputy Assistant Attorney General for Economics of the Antitrust division of the Justice Department from 2009 to 2011.\nShapiro holds a BS in mathematics and a BS in economics from the Massachusetts Institute of Technology, an MA in mathematics from the University of California, Berkeley and a PhD in economics from the Massachusetts Institute of Technology.\nShapiro has written multiple scholarly articles on standard-essential patents (SEPs).",
       "url": "https://en.wikipedia.org/wiki/Carl_Shapiro",
       "fetched": "2026-12-16"
+    },
+    "Carl T. Bergstrom": {
+      "status": "redirect",
+      "title": "Carl Bergstrom",
+      "pageId": 29981183,
+      "revisionId": 1383689779,
+      "description": "American theoretical and evolutionary biologist",
+      "extract": "Carl Theodore Bergstrom is a theoretical and evolutionary biologist and a professor at the University of Washington in Seattle, Washington, United States. Bergstrom is a critic of low-quality or misleading scientific research. He is the co-author of a book on misinformation called Calling Bullshit: The Art of Skepticism in a Data-Driven World and teaches a class by the same name at University of Washington.",
+      "url": "https://en.wikipedia.org/wiki/Carl_Bergstrom",
+      "fetched": "2026-12-17"
     },
     "Carl Woese": {
       "status": "ok",
@@ -3828,6 +3848,16 @@
       "url": "https://en.wikipedia.org/wiki/Dennis_Meadows",
       "fetched": "2026-12-16"
     },
+    "Denny Borsboom": {
+      "status": "ok",
+      "title": "Denny Borsboom",
+      "pageId": 55870994,
+      "revisionId": 1341438006,
+      "description": "Dutch psychologist and psychometrician",
+      "extract": "Denny Borsboom (born November 9, 1973) is a Dutch psychologist and psychometrician. He has been a professor of psychology at the University of Amsterdam since 2013. His work has included applying network theory to the study of mental disorders and their symptoms. In 2018 he presented the Paul B. Baltes Lecture at the Berlin-Brandenburg Academy of Sciences and Humanities. He was the President of the Psychometric Society between 2024 and 2025.",
+      "url": "https://en.wikipedia.org/wiki/Denny_Borsboom",
+      "fetched": "2026-12-17"
+    },
     "Derek J. de Solla Price": {
       "status": "ok",
       "title": "Derek J. de Solla Price",
@@ -4075,6 +4105,16 @@
       "extract": "In statistical physics, directed percolation (DP) refers to a class of models that mimic filtering of fluids through porous materials along a given direction, due to the effect of gravity. Varying the microscopic connectivity of the pores, these models display a phase transition from a macroscopically permeable (percolating) to an impermeable (non-percolating) state. Directed percolation is also used as a simple model for epidemic spreading with a transition between survival and extinction of the disease depending on the infection rate.\nMore generally, the term directed percolation stands for a universality class of continuous phase transitions which are characterized by the same type of collective behavior on large scales. Directed percolation is probably the simplest universality class of transitions out of thermal equilibrium.",
       "url": "https://en.wikipedia.org/wiki/Directed_percolation",
       "fetched": "2026-12-16"
+    },
+    "Dirk Helbing": {
+      "status": "ok",
+      "title": "Dirk Helbing",
+      "pageId": 23455684,
+      "revisionId": 1386833132,
+      "description": "Complex-systems scientist",
+      "extract": "Dirk Helbing (born January 19, 1965) is Professor of Computational Social Science at the Department of Humanities, Social and Political Sciences of ETH Zurich and affiliate of its Computer Science Department.",
+      "url": "https://en.wikipedia.org/wiki/Dirk_Helbing",
+      "fetched": "2026-12-17"
     },
     "Disaster": {
       "status": "ok",
@@ -5189,6 +5229,16 @@
     "Eric Bonabeau": {
       "status": "missing",
       "fetched": "2026-12-16"
+    },
+    "Erik Hoel": {
+      "status": "ok",
+      "title": "Erik Hoel",
+      "pageId": 67710458,
+      "revisionId": 1385588020,
+      "description": "American neuroscientist, neurophilosopher, and author",
+      "extract": "Erik Hoel is an American neuroscientist, neurophilosopher, and fiction writer. His main areas of research are the study and philosophy of consciousness, cognition, biological function of dreams, and mathematical theories of emergence. He is noted for using information theory and causal analysis to develop mathematical models to explore and understand the basis of consciousness and dreams. Hoel holds a PhD in neuroscience from the University of Wisconsin–Madison and in 2018 was recipient of the Forbes 30 Under 30 – Science award.",
+      "url": "https://en.wikipedia.org/wiki/Erik_Hoel",
+      "fetched": "2026-12-17"
     },
     "Erik Hollnagel": {
       "status": "ok",
@@ -7728,6 +7778,16 @@
       "url": "https://en.wikipedia.org/wiki/Ian_Goodfellow",
       "fetched": "2026-12-16"
     },
+    "Ian Morris (historian)": {
+      "status": "ok",
+      "title": "Ian Morris (historian)",
+      "pageId": 27129241,
+      "revisionId": 1379625328,
+      "description": "British historian and archaeologist",
+      "extract": "Ian Matthew Morris (born 27 January 1960) is a British historian and archaeologist who is the Willard Professor of Classics at Stanford University.",
+      "url": "https://en.wikipedia.org/wiki/Ian_Morris_(historian)",
+      "fetched": "2026-12-17"
+    },
     "Ilya Prigogine": {
       "status": "ok",
       "title": "Ilya Prigogine",
@@ -8760,6 +8820,16 @@
       "url": "https://en.wikipedia.org/wiki/Jeff_Howe",
       "fetched": "2026-12-16"
     },
+    "Jens Rasmussen (human factors expert)": {
+      "status": "ok",
+      "title": "Jens Rasmussen (human factors expert)",
+      "pageId": 42878540,
+      "revisionId": 1360833528,
+      "description": "Danish system safety and human factors professor (1926–2018)",
+      "extract": "Jens Rasmussen (11 May 1926 – 5 February 2018) was a system safety, human factors and cognitive systems engineering researcher at the Risø National Laboratory in Risø, Denmark. He was highly influential within the field of safety science, human error and accident research. His contributions include the skills, rules, knowledge (SRK) framework, risk management framework, dynamic safety model, AcciMap Approach, and others.",
+      "url": "https://en.wikipedia.org/wiki/Jens_Rasmussen_(human_factors_expert)",
+      "fetched": "2026-12-17"
+    },
     "Jerome Ravetz": {
       "status": "ok",
       "title": "Jerome Ravetz",
@@ -9132,6 +9202,16 @@
       "url": "https://en.wikipedia.org/wiki/Judea_Pearl",
       "fetched": "2026-12-16"
     },
+    "Julian Bigelow": {
+      "status": "ok",
+      "title": "Julian Bigelow",
+      "pageId": 4322400,
+      "revisionId": 1312699913,
+      "description": "American computer engineer (1913–2003)",
+      "extract": "Julian Himely Bigelow (March 19, 1913 – February 17, 2003) was a pioneering American computer engineer.",
+      "url": "https://en.wikipedia.org/wiki/Julian_Bigelow",
+      "fetched": "2026-12-17"
+    },
     "Julian Huxley": {
       "status": "ok",
       "title": "Julian Huxley",
@@ -9317,6 +9397,16 @@
       "extract": "Kevin Ashton (born 1968) is a British technology pioneer who cofounded the Auto-ID Center at the Massachusetts Institute of Technology (MIT), which created a global standard system for RFID and other sensors. He is known for coining the term \"the Internet of Things\" to describe a system where the Internet is connected to the physical world via ubiquitous sensors.",
       "url": "https://en.wikipedia.org/wiki/Kevin_Ashton",
       "fetched": "2026-12-16"
+    },
+    "Kevin Crowston": {
+      "status": "ok",
+      "title": "Kevin Crowston",
+      "pageId": 82835337,
+      "revisionId": 1366591497,
+      "description": "American information scientist",
+      "extract": "Kevin Ghen Crowston is a Distinguished Professor of Information Science at the Syracuse University School of Information Studies (iSchool). Crowston's research focuses on design and empirical evaluation of coordination-intensive processes in human organizations.",
+      "url": "https://en.wikipedia.org/wiki/Kevin_Crowston",
+      "fetched": "2026-12-17"
     },
     "Kevin Lala": {
       "status": "ok",
@@ -9948,6 +10038,10 @@
       "url": "https://en.wikipedia.org/wiki/Lewis_Fry_Richardson",
       "fetched": "2026-12-16"
     },
+    "Lewis Lipsitz": {
+      "status": "missing",
+      "fetched": "2026-12-17"
+    },
     "Lewis Wolpert": {
       "status": "ok",
       "title": "Lewis Wolpert",
@@ -10548,6 +10642,10 @@
       "url": "https://en.wikipedia.org/wiki/Martin_Nowak",
       "fetched": "2026-12-16"
     },
+    "Martin Rosvall": {
+      "status": "missing",
+      "fetched": "2026-12-17"
+    },
     "Marvin Minsky": {
       "status": "ok",
       "title": "Marvin Minsky",
@@ -10759,6 +10857,16 @@
       "extract": "Mechanistic interpretability (sometimes abbreviated as mech interp, mechinterp, or MI) is a subfield of research within explainable artificial intelligence that aims to understand the internal workings of neural networks by analyzing their concrete structures, algorithms and circuits. This approach seeks to analyze neural networks in a manner similar to the reverse engineering of conventional software.",
       "url": "https://en.wikipedia.org/wiki/Mechanistic_interpretability",
       "fetched": "2026-12-16"
+    },
+    "Melanie Mitchell": {
+      "status": "ok",
+      "title": "Melanie Mitchell",
+      "pageId": 4559681,
+      "revisionId": 1378624027,
+      "description": "American computer scientist",
+      "extract": "Melanie Mitchell is an American computer scientist. She is a Professor at the Santa Fe Institute. Her major work has been in the areas of analogical reasoning, complex systems, genetic algorithms and cellular automata, and her publications in those fields are frequently cited.\nShe received her PhD in 1990 from the University of Michigan under Douglas Hofstadter and John Holland, for which she developed the Copycat cognitive architecture. She is the author of \"Analogy-Making as Perception\", essentially a book about Copycat. She has also critiqued Stephen Wolfram's A New Kind of Science and showed that genetic algorithms could find better solutions to the majority problem for one-dimensional cellular automata. She is the author of An Introduction to Genetic Algorithms, a widely known introductory book published by MIT Press in 1996. She is also author of Complexity: A Guided Tour (Oxford University Press, 2009), which won the 2010 Phi Beta Kappa Science Book Award, and Artificial Intelligence: A Guide for Thinking Humans (Farrar, Straus, and Giroux).",
+      "url": "https://en.wikipedia.org/wiki/Melanie_Mitchell",
+      "fetched": "2026-12-17"
     },
     "Melvin Conway": {
       "status": "ok",
@@ -11287,6 +11395,16 @@
       "extract": "Morphogenesis (from the Greek morphê shape and genesis creation, literally \"the generation of form\") is the biological process that causes a cell, tissue, or organism to develop its shape. It is one of three fundamental aspects of developmental biology, along with the control of tissue growth and the patterning of cellular differentiation.\nThe process controls the organized spatial distribution of cells during the embryonic development of an organism. Morphogenesis can take place also in a mature organism, such as in the normal maintenance of tissue by stem cells or in regeneration of tissues after damage. Cancer is an example of a pathological process of tissue morphogenesis, characterized by significant abnormalities. Morphogenesis also describes the development of unicellular life forms that do not have an embryonic stage in their life cycle. Morphogenesis is essential for the evolution of new forms.\nMorphogenesis is a mechanical process involving forces that generate mechanical stress, strain, and movement of cells. This process can be induced by genetic programs according to the spatial patterning of cells within tissues. Abnormal morphogenesis is called dysmorphogenesis.",
       "url": "https://en.wikipedia.org/wiki/Morphogenesis",
       "fetched": "2026-12-16"
+    },
+    "Morris H. DeGroot": {
+      "status": "ok",
+      "title": "Morris H. DeGroot",
+      "pageId": 13987034,
+      "revisionId": 1384236536,
+      "description": "American statistician",
+      "extract": "Morris Herman DeGroot (June 8, 1931 – November 2, 1989) was an American statistician.",
+      "url": "https://en.wikipedia.org/wiki/Morris_H._DeGroot",
+      "fetched": "2026-12-17"
     },
     "Morton Grodzins": {
       "status": "ok",
@@ -17422,6 +17540,16 @@
       "url": "https://en.wikipedia.org/wiki/William_Grey_Walter",
       "fetched": "2026-12-16"
     },
+    "William H. Press": {
+      "status": "ok",
+      "title": "William H. Press",
+      "pageId": 28436583,
+      "revisionId": 1372012189,
+      "description": "American scientist (born 1948)",
+      "extract": "William Henry Press (born May 23, 1948) is an astrophysicist, theoretical physicist, computer scientist, and computational biologist. He is a member of the U.S. National Academy of Sciences, the American Academy of Arts and Sciences, and the Council on Foreign Relations. In 1989, he was elected a Fellow of the American Physical Society \"in recognition of important theoretical contributions to relativistic astrophysics and to cosmology\" Other honors include the 1981 Helen B. Warner Prize for Astronomy. Press has been a member of the JASON defense advisory group since 1977 and is a past chair.\nFrom 2009 through 2016, Press served as vice-chair of President Obama's President's Council of Advisors on Science and Technology (PCAST). In 2012–2013, he served as the 165th President of the American Association for the Advancement of Science. In July, 2016, he became the elected treasurer of the U.S. National Academy of Sciences, and a member of its council and governing board.",
+      "url": "https://en.wikipedia.org/wiki/William_H._Press",
+      "fetched": "2026-12-17"
+    },
     "William H. Riker": {
       "status": "ok",
       "title": "William H. Riker",
@@ -17541,6 +17669,10 @@
       "extract": "Yann André Le Cun (/ləˈkʌn/ lə-KUN; French: [ləkœ̃]; usually spelled LeCun; born 8 July 1960) is a French-American computer scientist working in the fields of artificial intelligence, machine learning, computer vision, robotics and image compression. He is the Jacob T. Schwartz Professor of Computer Science at the Courant Institute of Mathematical Sciences at New York University (NYU). He served as Chief AI Scientist at Meta Platforms before co-founding Advanced Machine Intelligence Labs in December 2025.\nLeCun completed a computer science PhD at the Université Pierre et Marie Curie in 1987, and was briefly a postdoctoral researcher under Geoffrey Hinton at the University of Toronto. From 1988, LeCun led the development of the LeNet convolutional neural networks for optical character recognition at Bell Labs. He is one of the main creators of the DjVu image compression technology, alongside Léon Bottou and Patrick Haffner. In 2003, LeCun joined NYU, where he worked on energy-based models, computer vision, and DARPA autonomous navigation projects.\nIn 2013, LeCun joined Facebook Artificial Intelligence Research. In 2018, LeCun, Yoshua Bengio, and Geoffrey Hinton received the Turing Award from the Association for Computing Machinery for their work on deep learning. LeCun, Bengio, and Hinton are sometimes referred to as the \"Godfathers of AI\" and \"Godfathers of Deep Learning\".",
       "url": "https://en.wikipedia.org/wiki/Yann_LeCun",
       "fetched": "2026-12-16"
+    },
+    "Yi-Cheng Zhang": {
+      "status": "missing",
+      "fetched": "2026-12-17"
     },
     "Yochai Benkler": {
       "status": "ok",

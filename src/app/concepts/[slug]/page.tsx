@@ -61,8 +61,12 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
   const primaryDomain = conceptDomains[0];
   const unresolved = concept.references.some((r) => r.status === "missing" || r.status === "disambiguation");
   const content = contentForConcept(concept.id);
-  const excerpt = content ? leadExcerpt(content.wikipedia.extract) : [];
-  const articleHref = content ? safeExternalUrl(content.wikipedia.url) : null;
+  const wiki = content?.wikipedia ?? null;
+  const cited = content?.source ?? null;
+  const excerpt = wiki ? leadExcerpt(wiki.extract) : [];
+  const articleHref = wiki ? safeExternalUrl(wiki.url) : null;
+  const citedHref = cited ? safeExternalUrl(cited.url) : null;
+  const citedLabel = cited ? (cited.kind === "sep" ? "Stanford Encyclopedia of Philosophy entry" : "originating work") : null;
 
   // Concept map, built only from data recorded for this concept.
   const linkedResearchers = pick(researcherById, concept.researcherIds);
@@ -143,34 +147,62 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
                 <div data-testid="editorial-summary">
                   <p className="mb-2 flex flex-wrap items-center gap-2">
                     <Badge variant="warn">Editorial summary · unverified</Badge>
-                    <span className="text-xs text-muted">Written for this site from the Wikipedia article cited below; check it against the article and primary sources.</span>
+                    <span className="text-xs text-muted">
+                      {cited
+                        ? `Written for this site by paraphrasing the published abstract or description of the ${citedLabel} cited below; check it against the source itself.`
+                        : "Written for this site from the Wikipedia article cited below; check it against the article and primary sources."}
+                    </span>
                   </p>
                   <p className="max-w-prose text-[1.02rem] leading-relaxed text-ink">{content.summary}</p>
                 </div>
                 {content.diagram ? <CanonicalDiagram kind={content.diagram} /> : null}
-                <figure className="rounded-lg border border-line bg-panel p-4" data-testid="wikipedia-excerpt">
-                  <figcaption className="eyebrow mb-2">From Wikipedia — “{content.wikipedia.title}”</figcaption>
-                  <blockquote className="space-y-3 border-l-2 border-accent-2/50 pl-4 text-[0.95rem] leading-relaxed text-muted">
-                    {excerpt.map((para, i) => (
-                      <p key={i}>{para}</p>
-                    ))}
-                  </blockquote>
-                  <p className="mt-3 text-xs leading-relaxed text-muted">
-                    Excerpt from the lead of{" "}
-                    {articleHref ? (
-                      <a href={articleHref} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
-                        “{content.wikipedia.title}”<span className="sr-only"> (opens in a new tab)</span>
+                {wiki ? (
+                  <figure className="rounded-lg border border-line bg-panel p-4" data-testid="wikipedia-excerpt">
+                    <figcaption className="eyebrow mb-2">From Wikipedia — “{wiki.title}”</figcaption>
+                    <blockquote className="space-y-3 border-l-2 border-accent-2/50 pl-4 text-[0.95rem] leading-relaxed text-muted">
+                      {excerpt.map((para, i) => (
+                        <p key={i}>{para}</p>
+                      ))}
+                    </blockquote>
+                    <p className="mt-3 text-xs leading-relaxed text-muted">
+                      Excerpt from the lead of{" "}
+                      {articleHref ? (
+                        <a href={articleHref} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
+                          “{wiki.title}”<span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                      ) : (
+                        `“${wiki.title}”`
+                      )}{" "}
+                      on Wikipedia{wiki.revisionId ? `, revision ${wiki.revisionId}` : ""}, retrieved {wiki.fetched}, by Wikipedia contributors. Text available under{" "}
+                      <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
+                        CC BY-SA 4.0<span className="sr-only"> (opens in a new tab)</span>
                       </a>
-                    ) : (
-                      `“${content.wikipedia.title}”`
-                    )}{" "}
-                    on Wikipedia{content.wikipedia.revisionId ? `, revision ${content.wikipedia.revisionId}` : ""}, retrieved {content.wikipedia.fetched}, by Wikipedia contributors. Text available under{" "}
-                    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
-                      CC BY-SA 4.0<span className="sr-only"> (opens in a new tab)</span>
-                    </a>
-                    .
-                  </p>
-                </figure>
+                      .
+                    </p>
+                  </figure>
+                ) : null}
+                {cited ? (
+                  <figure className="rounded-lg border border-line bg-panel p-4" data-testid="source-citation">
+                    <figcaption className="eyebrow mb-2">Source · {cited.kind === "sep" ? "Stanford Encyclopedia of Philosophy" : "Originating work"}</figcaption>
+                    <p className="text-[0.95rem] leading-relaxed text-ink">
+                      {cited.authors.length > 0 ? `${cited.authors.join(", ")}${cited.year ? ` (${cited.year})` : ""}. ` : cited.year ? `(${cited.year}). ` : ""}
+                      {citedHref ? (
+                        <a href={citedHref} target="_blank" rel="noopener noreferrer" className="text-accent underline underline-offset-2">
+                          {cited.title}
+                          <span className="sr-only"> (opens in a new tab)</span>
+                        </a>
+                      ) : (
+                        cited.title
+                      )}
+                      {cited.venue ? <>. <i>{cited.venue}</i></> : null}
+                      {cited.publisher && cited.publisher !== cited.venue ? `. ${cited.publisher}` : ""}.
+                    </p>
+                    <p className="mt-3 text-xs leading-relaxed text-muted">
+                      {cited.kind === "sep" ? `Entry ${cited.revised ? `revised ${cited.revised}` : "as published"}` : `Citation metadata from ${cited.id.startsWith("arxiv:") ? "arXiv" : "Crossref"}`}, retrieved {cited.fetched}. The source&apos;s text is
+                      not reproduced here; the summary above paraphrases it and may simplify it.
+                    </p>
+                  </figure>
+                ) : null}
               </div>
             ) : (
             <AwaitingContent>
@@ -388,11 +420,11 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
         <aside className="space-y-6 lg:sticky lg:top-28 lg:self-start">
           <div className="rounded-lg border border-line bg-panel p-4">
             <h2 className="eyebrow mb-3">Wikipedia reference</h2>
-            {content?.linkCorrection && articleHref ? (
+            {content?.linkCorrection && articleHref && wiki ? (
               <div className="mb-4 border-b border-line pb-4 text-sm" data-testid="link-correction">
                 <a href={articleHref} target="_blank" rel="noopener noreferrer" className="inline-flex items-start gap-1.5 break-all font-semibold text-accent underline-offset-4 hover:underline">
                   <ExternalLink aria-hidden className="mt-0.5 size-3.5 shrink-0" />
-                  {content.wikipedia.title}
+                  {wiki.title}
                   <span className="sr-only"> (opens in a new tab)</span>
                 </a>
                 <p className="mt-1 flex items-start gap-1 text-xs leading-relaxed text-warn">
