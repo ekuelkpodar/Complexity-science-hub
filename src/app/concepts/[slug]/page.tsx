@@ -445,7 +445,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ slug: 
                 <ReferenceLink key={ref.url} reference={ref} />
               ))}
             </div>
-            {!content && (unresolved || concept.references.length === 0) ? (
+            {!wiki && (unresolved || concept.references.length === 0) ? (
               <p className="mt-4 border-t border-line pt-3 text-xs leading-relaxed text-muted">
                 {concept.references.length === 0 ? "No article link is recorded for this concept." : "The recorded link did not resolve to an article when checked. It is shown unchanged."} As an
                 alternative, you can{" "}

@@ -155,6 +155,12 @@ test.describe("concept atlas", () => {
     await expect(page.getByTestId("originator-people").getByRole("link", { name: /Wikipedia: Mark Granovetter/ })).toBeVisible();
   });
 
+  test("a source-based concept with no recorded link still offers a Wikipedia search", async ({ page }) => {
+    await page.goto("/concepts/map-equation/");
+    await expect(page.getByTestId("source-citation")).toContainText("Martin Rosvall");
+    await expect(page.getByRole("link", { name: /search Wikipedia for “Map Equation”/ })).toHaveAttribute("rel", "noopener noreferrer");
+  });
+
   test("a concept without verified content still says so", async ({ page }) => {
     await page.goto("/concepts/weighted-graphs/");
     await expect(page.locator("#definition")).toContainText("Awaiting verified content");
