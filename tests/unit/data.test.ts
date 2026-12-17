@@ -187,6 +187,11 @@ describe("editorial content", () => {
     }
   });
 
+  it("every simulation is linked from at least one learning path", () => {
+    const linked = new Set(learningPaths.flatMap((p) => p.simulationSlugs));
+    expect(simulations.filter((s) => !linked.has(s.slug)).map((s) => s.slug)).toEqual([]);
+  });
+
   it("simulations reference only concepts that exist, every registry entry has a component, and none remain planned", () => {
     expect(simulations.length).toBe(20);
     expect(new Set(simulations.map((s) => s.slug)).size).toBe(simulations.length);
