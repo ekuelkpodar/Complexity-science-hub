@@ -1,0 +1,1735 @@
+{
+  "conceptsWithContent": 738,
+  "totalConcepts": 889,
+  "linkCorrections": [
+    {
+      "concept": "Active Matter",
+      "originalUrl": "https://en.wikipedia.org/wiki/Active_Matter",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Active_matter"
+    },
+    {
+      "concept": "Adaptive Landscapes",
+      "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Landscapes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Fitness_landscape"
+    },
+    {
+      "concept": "Adaptive Markets",
+      "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Markets",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Adaptive_market_hypothesis"
+    },
+    {
+      "concept": "Adaptive Radiation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Adaptive_Radiation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Adaptive_radiation"
+    },
+    {
+      "concept": "Agent-Based Economics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Agent-Based_Economics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_computational_economics"
+    },
+    {
+      "concept": "Agent-Based Modeling",
+      "originalUrl": "https://en.wikipedia.org/wiki/Agent-Based_Modeling",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_model"
+    },
+    {
+      "concept": "Algorithmic Chemistry",
+      "originalUrl": "https://en.wikipedia.org/wiki/Algorithmic_Chemistry",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Artificial_chemistry"
+    },
+    {
+      "concept": "Algorithmic Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Algorithmic_complexity",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Algorithmic complexity",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Kolmogorov_complexity"
+    },
+    {
+      "concept": "Ant Colonies",
+      "originalUrl": "https://en.wikipedia.org/wiki/Ant_Colonies",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ant_colony"
+    },
+    {
+      "concept": "Assembly Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Assembly_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Assembly_theory"
+    },
+    {
+      "concept": "Atmospheric Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Atmospheric_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
+    },
+    {
+      "concept": "Autocatalytic Organization",
+      "originalUrl": "https://en.wikipedia.org/wiki/Autocatalytic_Organization",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Autocatalytic_set"
+    },
+    {
+      "concept": "Biodiversity Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Biodiversity_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Biodiversity"
+    },
+    {
+      "concept": "Bird Flocking",
+      "originalUrl": "https://en.wikipedia.org/wiki/Bird_Flocking",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Flocking"
+    },
+    {
+      "concept": "Black Swan Events",
+      "originalUrl": "https://en.wikipedia.org/wiki/Black_Swan_Events",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Black_swan_theory"
+    },
+    {
+      "concept": "Brain Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Brain_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Dynamical_neuroscience"
+    },
+    {
+      "concept": "Cascading Failures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Cascading_Failures",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Cascading Failures",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Cascading_failure"
+    },
+    {
+      "concept": "Catastrophe Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Catastrophe_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Catastrophe_theory"
+    },
+    {
+      "concept": "Catastrophic Risk",
+      "originalUrl": "https://en.wikipedia.org/wiki/Catastrophic_Risk",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Global_catastrophic_risk"
+    },
+    {
+      "concept": "Chaos Control",
+      "originalUrl": "https://en.wikipedia.org/wiki/Chaos_Control",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Chaos Control",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Control_of_chaos"
+    },
+    {
+      "concept": "Cities as Complex Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Cities_as_Complex_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Urban_science"
+    },
+    {
+      "concept": "Civil Wars",
+      "originalUrl": "https://en.wikipedia.org/wiki/Civil_Wars",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Civil War",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Civil_war"
+    },
+    {
+      "concept": "Climate Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Climate_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Climate_system"
+    },
+    {
+      "concept": "Coalition Formation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Coalition_Formation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Coalition"
+    },
+    {
+      "concept": "Cognitive Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Cognitive_Complexity",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Cognitive_complexity"
+    },
+    {
+      "concept": "Collective Behavior",
+      "originalUrl": "https://en.wikipedia.org/wiki/Collective_Behavior",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Collective_animal_behavior"
+    },
+    {
+      "concept": "Collective Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Collective_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Collective_motion"
+    },
+    {
+      "concept": "Collective Information Processing",
+      "originalUrl": "https://en.wikipedia.org/wiki/Collective_Information_Processing",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Collective_intelligence"
+    },
+    {
+      "concept": "Communications Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Communications_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Telecommunications_network"
+    },
+    {
+      "concept": "Community Detection",
+      "originalUrl": "https://en.wikipedia.org/wiki/Community_Detection",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Community_structure"
+    },
+    {
+      "concept": "Complex Adaptive Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complex_Adaptive_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_adaptive_system"
+    },
+    {
+      "concept": "Complex Contagion",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complex_Contagion",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_contagion"
+    },
+    {
+      "concept": "Complex Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complex_Networks",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Complex Networks",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_network"
+    },
+    {
+      "concept": "Complex Systems Simulation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complex_Systems_Simulation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Computer_simulation"
+    },
+    {
+      "concept": "Complexity Economics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complexity_Economics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complexity_economics"
+    },
+    {
+      "concept": "Complexity Measures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Halstead_complexity_measures",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Halstead complexity measures",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complexity"
+    },
+    {
+      "concept": "Complexity Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Complexity_theory",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Complexity theory",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_system"
+    },
+    {
+      "concept": "Compressibility",
+      "originalUrl": "https://en.wikipedia.org/wiki/Compressibility",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Compressibility",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Data_compression"
+    },
+    {
+      "concept": "Computational Irreducibility",
+      "originalUrl": "https://en.wikipedia.org/wiki/Computational_Irreducibility",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Computational_irreducibility"
+    },
+    {
+      "concept": "Computational Topology",
+      "originalUrl": "https://en.wikipedia.org/wiki/Computational_Topology",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Computational_topology"
+    },
+    {
+      "concept": "Contagion Models",
+      "originalUrl": "https://en.wikipedia.org/wiki/Contagion_Models",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complex_contagion"
+    },
+    {
+      "concept": "Continuous Automata",
+      "originalUrl": "https://en.wikipedia.org/wiki/Continuous_Automata",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Continuous_automaton"
+    },
+    {
+      "concept": "Convergent Cross Mapping",
+      "originalUrl": "https://en.wikipedia.org/wiki/Convergent_Cross_Mapping",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Convergent_cross_mapping"
+    },
+    {
+      "concept": "Coordination Dynamics",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Metastability_in_the_brain"
+    },
+    {
+      "concept": "Coupled Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Coupled_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Coupled_map_lattice"
+    },
+    {
+      "concept": "Critical Infrastructure",
+      "originalUrl": "https://en.wikipedia.org/wiki/Critical_Infrastructure",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_infrastructure"
+    },
+    {
+      "concept": "Critical Phenomena",
+      "originalUrl": "https://en.wikipedia.org/wiki/Critical_Phenomena",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_phenomena"
+    },
+    {
+      "concept": "Critical Transitions",
+      "originalUrl": "https://en.wikipedia.org/wiki/Critical_Transitions",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_transition"
+    },
+    {
+      "concept": "Criticality",
+      "originalUrl": "https://en.wikipedia.org/wiki/Criticality",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Criticality",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_point_(thermodynamics)"
+    },
+    {
+      "concept": "Criticality in the Brain",
+      "originalUrl": "https://en.wikipedia.org/wiki/Criticality_in_the_Brain",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Critical_brain_hypothesis"
+    },
+    {
+      "concept": "Decision Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Decision_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Decision-making"
+    },
+    {
+      "concept": "Delay Embedding",
+      "originalUrl": "https://en.wikipedia.org/wiki/Delay_Embedding",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Takens's_theorem"
+    },
+    {
+      "concept": "Deterministic Chaos",
+      "originalUrl": "https://en.wikipedia.org/wiki/Deterministic_Chaos",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Chaos_theory"
+    },
+    {
+      "concept": "Developmental Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Developmental_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Developmental_systems_theory"
+    },
+    {
+      "concept": "Diffusion Processes",
+      "originalUrl": "https://en.wikipedia.org/wiki/Diffusion_Processes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Diffusion_process"
+    },
+    {
+      "concept": "Digital Organisms",
+      "originalUrl": "https://en.wikipedia.org/wiki/Digital_Organisms",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Digital_organism"
+    },
+    {
+      "concept": "Digital Trace Analysis",
+      "originalUrl": "https://en.wikipedia.org/wiki/Digital_Trace_Analysis",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Digital_footprint"
+    },
+    {
+      "concept": "Directed Graphs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Directed_Graphs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Directed_graph"
+    },
+    {
+      "concept": "Disaster Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Disaster_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Disaster"
+    },
+    {
+      "concept": "Disease Spread",
+      "originalUrl": "https://en.wikipedia.org/wiki/Disease_Spread",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases"
+    },
+    {
+      "concept": "Dissipative Structures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Dissipative_Structures",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Dissipative_system"
+    },
+    {
+      "concept": "Downward Causation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Downward_Causation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Downward_causation"
+    },
+    {
+      "concept": "Dragon Kings",
+      "originalUrl": "https://en.wikipedia.org/wiki/Dragon_Kings",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "Dragon King",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Dragon_king_theory"
+    },
+    {
+      "concept": "Economic Simulations",
+      "originalUrl": "https://en.wikipedia.org/wiki/Economic_Simulations",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_computational_economics"
+    },
+    {
+      "concept": "Ecosystem Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Ecosystem_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ecosystem"
+    },
+    {
+      "concept": "Ecosystem Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Ecosystem_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ecological_network"
+    },
+    {
+      "concept": "El Farol Bar Problem",
+      "originalUrl": "https://en.wikipedia.org/wiki/El_Farol_Bar_Problem",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/El_Farol_Bar_problem"
+    },
+    {
+      "concept": "Elementary Automata",
+      "originalUrl": "https://en.wikipedia.org/wiki/Elementary_Automata",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Elementary_cellular_automaton"
+    },
+    {
+      "concept": "Emergence Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Emergence_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Emergent Behaviors",
+      "originalUrl": "https://en.wikipedia.org/wiki/Emergent_Behaviors",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Energy Markets",
+      "originalUrl": "https://en.wikipedia.org/wiki/Energy_Markets",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Energy_market"
+    },
+    {
+      "concept": "Energy Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Energy_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Energy_system"
+    },
+    {
+      "concept": "Entropy Measures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Entropy_Measures",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Entropy_(information_theory)"
+    },
+    {
+      "concept": "Epidemic Spreading",
+      "originalUrl": "https://en.wikipedia.org/wiki/Epidemic_Spreading",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases"
+    },
+    {
+      "concept": "Error Threshold",
+      "originalUrl": "https://en.wikipedia.org/wiki/Error_Threshold",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Error_threshold_(evolution)"
+    },
+    {
+      "concept": "Error and Attack Tolerance",
+      "originalUrl": "https://en.wikipedia.org/wiki/Error_and_Attack_Tolerance",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Robustness_of_complex_networks"
+    },
+    {
+      "concept": "Evolutionary AI",
+      "originalUrl": "https://en.wikipedia.org/wiki/Evolutionary_AI",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Evolutionary_computation"
+    },
+    {
+      "concept": "Exploration vs Exploitation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Exploration_vs_Exploitation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Exploration%E2%80%93exploitation_dilemma"
+    },
+    {
+      "concept": "Explosive Percolation",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Explosive_percolation"
+    },
+    {
+      "concept": "Feedback Loops",
+      "originalUrl": "https://en.wikipedia.org/wiki/Feedback_Loops",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Feedback"
+    },
+    {
+      "concept": "Financial Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Financial_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Financial_network"
+    },
+    {
+      "concept": "Financial Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Financial_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Financial_system"
+    },
+    {
+      "concept": "Food Webs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Food_Webs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Food_web"
+    },
+    {
+      "concept": "Fractal Dimensions",
+      "originalUrl": "https://en.wikipedia.org/wiki/Fractal_Dimensions",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Fractal_dimension"
+    },
+    {
+      "concept": "Fractal Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Fractal_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Fractal"
+    },
+    {
+      "concept": "Fractal Physiology",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Fractal_physiology"
+    },
+    {
+      "concept": "Free Energy Principle",
+      "originalUrl": "https://en.wikipedia.org/wiki/Free_Energy_Principle",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Free_energy_principle"
+    },
+    {
+      "concept": "Friendship Paradox",
+      "originalUrl": "https://en.wikipedia.org/wiki/Friendship_Paradox",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Friendship_paradox"
+    },
+    {
+      "concept": "Gene Regulatory Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Gene_Regulatory_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Gene_regulatory_network"
+    },
+    {
+      "concept": "Global Trade Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Global_Trade_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/International_trade"
+    },
+    {
+      "concept": "Good Regulator Theorem",
+      "originalUrl": "https://en.wikipedia.org/wiki/Good_Regulator_Theorem",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Good_regulator_theorem"
+    },
+    {
+      "concept": "Governance Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Governance_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Governance"
+    },
+    {
+      "concept": "Graph Theory Foundations",
+      "originalUrl": "https://en.wikipedia.org/wiki/Graph_Theory_Foundations",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Graph_theory"
+    },
+    {
+      "concept": "Heavy-Tailed Distributions",
+      "originalUrl": "https://en.wikipedia.org/wiki/Heavy-Tailed_Distributions",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Heavy-tailed_distribution"
+    },
+    {
+      "concept": "Hierarchical Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Hierarchical_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy_theory"
+    },
+    {
+      "concept": "Hierarchy Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Hierarchy_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy_theory"
+    },
+    {
+      "concept": "High-Reliability Organizations",
+      "originalUrl": "https://en.wikipedia.org/wiki/High-Reliability_Organizations",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/High_reliability_organization"
+    },
+    {
+      "concept": "Highly Optimized Tolerance",
+      "originalUrl": "https://en.wikipedia.org/wiki/Highly_Optimized_Tolerance",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Highly_optimized_tolerance"
+    },
+    {
+      "concept": "Holarchies",
+      "originalUrl": "https://en.wikipedia.org/wiki/Holarchies",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Holon_(philosophy)"
+    },
+    {
+      "concept": "Hopfield Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Hopfield_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hopfield_network"
+    },
+    {
+      "concept": "Human Collective Intelligence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Human_Collective_Intelligence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Collective_intelligence"
+    },
+    {
+      "concept": "Human-AI Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Human-AI_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Intelligence_amplification"
+    },
+    {
+      "concept": "Hypercycles",
+      "originalUrl": "https://en.wikipedia.org/wiki/Hypercycles",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hypercycle_(chemistry)"
+    },
+    {
+      "concept": "Individual Agents",
+      "originalUrl": "https://en.wikipedia.org/wiki/Individual_Agents",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Agent-based_model"
+    },
+    {
+      "concept": "Information Bottleneck",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Bottleneck",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Information_bottleneck_method"
+    },
+    {
+      "concept": "Information Cascades",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Cascades",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Information_cascade"
+    },
+    {
+      "concept": "Information Diffusion",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Diffusion",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Diffusion_of_innovations"
+    },
+    {
+      "concept": "Information Flow",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Flow",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Transfer_entropy"
+    },
+    {
+      "concept": "Information Propagation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Information_Propagation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_contagion"
+    },
+    {
+      "concept": "Infrastructure Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Infrastructure_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Infrastructure"
+    },
+    {
+      "concept": "Infrastructure Resilience",
+      "originalUrl": "https://en.wikipedia.org/wiki/Infrastructure_Resilience",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Resilience_(engineering_and_construction)"
+    },
+    {
+      "concept": "Innovation Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Innovation_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Innovation_system"
+    },
+    {
+      "concept": "Interdependent Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Interdependent_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Interdependent_networks"
+    },
+    {
+      "concept": "Intervention Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Intervention_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Intervention_theory"
+    },
+    {
+      "concept": "Ironies of Automation",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ironies_of_Automation"
+    },
+    {
+      "concept": "Knowledge Graphs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Knowledge_Graphs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Knowledge_graph"
+    },
+    {
+      "concept": "Language Evolution",
+      "originalUrl": "https://en.wikipedia.org/wiki/Language_Evolution",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Evolutionary_linguistics"
+    },
+    {
+      "concept": "Large-Scale Simulation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Large-Scale_Simulation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Computer_simulation"
+    },
+    {
+      "concept": "Learning Organization",
+      "originalUrl": "https://en.wikipedia.org/wiki/Learning_Organization",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Learning_organization"
+    },
+    {
+      "concept": "Learning Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Learning_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Learning"
+    },
+    {
+      "concept": "Leverage Points",
+      "originalUrl": "https://en.wikipedia.org/wiki/Leverage_Points",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Twelve_leverage_points"
+    },
+    {
+      "concept": "Logical Depth",
+      "originalUrl": "https://en.wikipedia.org/wiki/Logical_Depth",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Logical_depth"
+    },
+    {
+      "concept": "Logistics Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Logistics_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Logistics"
+    },
+    {
+      "concept": "Lyapunov Exponents",
+      "originalUrl": "https://en.wikipedia.org/wiki/Lyapunov_Exponents",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Lyapunov_exponent"
+    },
+    {
+      "concept": "Major Transitions in Evolution",
+      "originalUrl": "https://en.wikipedia.org/wiki/Major_Transitions_in_Evolution",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/The_Major_Transitions_in_Evolution"
+    },
+    {
+      "concept": "Management Cybernetics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Management_Cybernetics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Management_cybernetics"
+    },
+    {
+      "concept": "Market Stability",
+      "originalUrl": "https://en.wikipedia.org/wiki/Market_Stability",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Financial_stability"
+    },
+    {
+      "concept": "Maximum Entropy Principle",
+      "originalUrl": "https://en.wikipedia.org/wiki/Maximum_Entropy_Principle",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Principle_of_maximum_entropy"
+    },
+    {
+      "concept": "Meme Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Meme_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Memetics"
+    },
+    {
+      "concept": "Memory Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Memory_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Memory"
+    },
+    {
+      "concept": "Metabolic Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Metabolic_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Metabolic_network"
+    },
+    {
+      "concept": "Microbial Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Microbial_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Microbial_ecology"
+    },
+    {
+      "concept": "Minimum Description Length",
+      "originalUrl": "https://en.wikipedia.org/wiki/Minimum_Description_Length",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Minimum_description_length"
+    },
+    {
+      "concept": "Modularity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Modularity",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Modularity",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Modularity_(networks)"
+    },
+    {
+      "concept": "Multi-Agent AI",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multi-Agent_AI",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Multi-agent_system"
+    },
+    {
+      "concept": "Multi-Agent Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multi-Agent_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Multi-agent_system"
+    },
+    {
+      "concept": "Multi-Level Emergence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multi-Level_Emergence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Multi-Scale Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multi-Scale_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Multiscale_modeling"
+    },
+    {
+      "concept": "Multi-Scale Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multi-Scale_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Multiscale_modeling"
+    },
+    {
+      "concept": "Multiplex Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Multiplex_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Multidimensional_network"
+    },
+    {
+      "concept": "NK Fitness Landscapes",
+      "originalUrl": "https://en.wikipedia.org/wiki/NK_Fitness_Landscapes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/NK_model"
+    },
+    {
+      "concept": "Nested Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Nested_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Hierarchy"
+    },
+    {
+      "concept": "Network Control",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Control",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_controllability"
+    },
+    {
+      "concept": "Network Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_dynamics"
+    },
+    {
+      "concept": "Network Formation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Formation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_formation"
+    },
+    {
+      "concept": "Network Mathematics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Mathematics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_theory"
+    },
+    {
+      "concept": "Network Motifs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Network_Motifs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Network_motif"
+    },
+    {
+      "concept": "Neural Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Neural_Networks",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "Neural network",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Neural_network_(biology)"
+    },
+    {
+      "concept": "Neural Scaling Laws",
+      "originalUrl": "https://en.wikipedia.org/wiki/Neural_Scaling_Laws",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Neural_scaling_law"
+    },
+    {
+      "concept": "Neutral Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Neutral_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Neutral_network_(evolution)"
+    },
+    {
+      "concept": "Neutral Theory of Biodiversity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Neutral_Theory_of_Biodiversity",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Unified_neutral_theory_of_biodiversity"
+    },
+    {
+      "concept": "Niche Construction",
+      "originalUrl": "https://en.wikipedia.org/wiki/Niche_Construction",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Niche_construction"
+    },
+    {
+      "concept": "Non-Equilibrium Thermodynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Non-Equilibrium_Thermodynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Non-equilibrium_thermodynamics"
+    },
+    {
+      "concept": "Norm Formation",
+      "originalUrl": "https://en.wikipedia.org/wiki/Norm_Formation",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_norm"
+    },
+    {
+      "concept": "Ocean Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Ocean_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ocean"
+    },
+    {
+      "concept": "Organizational Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Organizational_Complexity",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Complexity_theory_and_organizations"
+    },
+    {
+      "concept": "Organizational Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Organizational_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Organizational_network_analysis"
+    },
+    {
+      "concept": "Oscillator Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Oscillator_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Kuramoto_model"
+    },
+    {
+      "concept": "Path Dependence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Path_Dependence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Path_dependence"
+    },
+    {
+      "concept": "Pattern-Oriented Modelling",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Pattern-oriented_modeling"
+    },
+    {
+      "concept": "Persistent Homology",
+      "originalUrl": "https://en.wikipedia.org/wiki/Persistent_Homology",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Persistent_homology"
+    },
+    {
+      "concept": "Political Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Political_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Policy_network_analysis"
+    },
+    {
+      "concept": "Population Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Population_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Population_dynamics"
+    },
+    {
+      "concept": "Power Grids",
+      "originalUrl": "https://en.wikipedia.org/wiki/Power_Grids",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Electrical_grid"
+    },
+    {
+      "concept": "Power Structures",
+      "originalUrl": "https://en.wikipedia.org/wiki/Power_Structures",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Elite_theory"
+    },
+    {
+      "concept": "Preferential Attachment",
+      "originalUrl": "https://en.wikipedia.org/wiki/Preferential_Attachment",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Preferential_attachment"
+    },
+    {
+      "concept": "Probabilistic Automata",
+      "originalUrl": "https://en.wikipedia.org/wiki/Probabilistic_Automata",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Probabilistic_automaton"
+    },
+    {
+      "concept": "Protein Interaction Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Protein_Interaction_Networks",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "Arabidopsis thaliana",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Protein%E2%80%93protein_interaction"
+    },
+    {
+      "concept": "Random Graphs",
+      "originalUrl": "https://en.wikipedia.org/wiki/Random_Graphs",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Random_graph"
+    },
+    {
+      "concept": "Random Network Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Random_Network_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Random_graph"
+    },
+    {
+      "concept": "Random Processes",
+      "originalUrl": "https://en.wikipedia.org/wiki/Random_Processes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Stochastic_process"
+    },
+    {
+      "concept": "Renewable Integration",
+      "originalUrl": "https://en.wikipedia.org/wiki/Renewable_Integration",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Variable_renewable_energy"
+    },
+    {
+      "concept": "Renormalization Group",
+      "originalUrl": "https://en.wikipedia.org/wiki/Renormalization_Group",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Renormalization_group"
+    },
+    {
+      "concept": "Reservoir Computing",
+      "originalUrl": "https://en.wikipedia.org/wiki/Reservoir_Computing",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Reservoir_computing"
+    },
+    {
+      "concept": "Resilience",
+      "originalUrl": "https://en.wikipedia.org/wiki/Resilience",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Resilience",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Ecological_resilience"
+    },
+    {
+      "concept": "Resilience Engineering",
+      "originalUrl": "https://en.wikipedia.org/wiki/Resilience_Engineering",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Resilience_engineering"
+    },
+    {
+      "concept": "Reversible Computing",
+      "originalUrl": "https://en.wikipedia.org/wiki/Reversible_Computing",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Reversible_computing"
+    },
+    {
+      "concept": "Rule 110 Universality",
+      "originalUrl": "https://en.wikipedia.org/wiki/Rule_110_Universality",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Rule_110"
+    },
+    {
+      "concept": "Scaling Laws",
+      "originalUrl": "https://en.wikipedia.org/wiki/Scaling_Laws",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Power_law"
+    },
+    {
+      "concept": "Science of Science",
+      "originalUrl": "https://en.wikipedia.org/wiki/Science_of_Science",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Metascience"
+    },
+    {
+      "concept": "Scientific Collaboration",
+      "originalUrl": "https://en.wikipedia.org/wiki/Scientific_Collaboration",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Scientific_collaboration_network"
+    },
+    {
+      "concept": "Scientific Discovery",
+      "originalUrl": "https://en.wikipedia.org/wiki/Scientific_Discovery",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Discovery_(observation)"
+    },
+    {
+      "concept": "Second-Order Cybernetics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Second-Order_Cybernetics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Second-order_cybernetics"
+    },
+    {
+      "concept": "Self-Improving Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Self-Improving_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Recursive_self-improvement"
+    },
+    {
+      "concept": "Self-Organizing AI",
+      "originalUrl": "https://en.wikipedia.org/wiki/Self-Organizing_AI",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Self-organizing_map"
+    },
+    {
+      "concept": "Shannon Information",
+      "originalUrl": "https://en.wikipedia.org/wiki/Shannon_Information",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Information_content"
+    },
+    {
+      "concept": "Small World Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Small_World_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Small-world_network"
+    },
+    {
+      "concept": "Social Simulations",
+      "originalUrl": "https://en.wikipedia.org/wiki/Social_Simulations",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Social_simulation"
+    },
+    {
+      "concept": "Socio-Ecological Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Socio-Ecological_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Socio-ecological_system"
+    },
+    {
+      "concept": "Sparse Identification of Nonlinear Dynamics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Sparse_Identification_of_Nonlinear_Dynamics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Sparse_identification_of_non-linear_dynamics"
+    },
+    {
+      "concept": "Spectral Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Spectral_Networks",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "Spectral network",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Spectral_graph_theory"
+    },
+    {
+      "concept": "Spin Glasses",
+      "originalUrl": "https://en.wikipedia.org/wiki/Spin_Glasses",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Spin_glass"
+    },
+    {
+      "concept": "Spontaneous Order",
+      "originalUrl": "https://en.wikipedia.org/wiki/Spontaneous_Order",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Spontaneous_order"
+    },
+    {
+      "concept": "Stability Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Stability_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Stability_theory"
+    },
+    {
+      "concept": "Statistical Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Statistical_Complexity",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Forecasting_complexity"
+    },
+    {
+      "concept": "Statistical Physics of Complexity",
+      "originalUrl": "https://en.wikipedia.org/wiki/Statistical_Physics_of_Complexity",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Statistical_mechanics"
+    },
+    {
+      "concept": "Statistics of Deadly Quarrels",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Statistics_of_Deadly_Quarrels"
+    },
+    {
+      "concept": "Stochastic Block Models",
+      "originalUrl": "https://en.wikipedia.org/wiki/Stochastic_Block_Models",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Stochastic_block_model"
+    },
+    {
+      "concept": "Strange Attractors",
+      "originalUrl": "https://en.wikipedia.org/wiki/Strange_Attractors",
+      "originalStatus": "ok",
+      "originalResolvedTitle": "Strange Attractors",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Attractor"
+    },
+    {
+      "concept": "Strong Emergence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Strong_Emergence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Structural Holes",
+      "originalUrl": "https://en.wikipedia.org/wiki/Structural_Holes",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Structural_holes"
+    },
+    {
+      "concept": "Supply Chains",
+      "originalUrl": "https://en.wikipedia.org/wiki/Supply_Chains",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Supply_chain"
+    },
+    {
+      "concept": "System Resilience",
+      "originalUrl": "https://en.wikipedia.org/wiki/System_Resilience",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Resilience_engineering"
+    },
+    {
+      "concept": "System Robustness",
+      "originalUrl": "https://en.wikipedia.org/wiki/System_Robustness",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Robustness"
+    },
+    {
+      "concept": "Systemic Risk",
+      "originalUrl": "https://en.wikipedia.org/wiki/Systemic_Risk",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Systemic_risk"
+    },
+    {
+      "concept": "Temporal Networks",
+      "originalUrl": "https://en.wikipedia.org/wiki/Temporal_Networks",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Temporal_network"
+    },
+    {
+      "concept": "Thinking in Systems",
+      "originalUrl": null,
+      "originalStatus": "none",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Thinking_In_Systems:_A_Primer"
+    },
+    {
+      "concept": "Tipping Elements",
+      "originalUrl": "https://en.wikipedia.org/wiki/Tipping_Elements",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Tipping_points_in_the_climate_system"
+    },
+    {
+      "concept": "Traffic Flow",
+      "originalUrl": "https://en.wikipedia.org/wiki/Traffic_Flow",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Traffic_flow"
+    },
+    {
+      "concept": "Transportation Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Transportation_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Transport_network_analysis"
+    },
+    {
+      "concept": "Undecidability",
+      "originalUrl": "https://en.wikipedia.org/wiki/Undecidability",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Undecidable",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Undecidable_problem"
+    },
+    {
+      "concept": "Universality",
+      "originalUrl": "https://en.wikipedia.org/wiki/Universality",
+      "originalStatus": "disambiguation",
+      "originalResolvedTitle": "Universality",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Universality_(dynamical_systems)"
+    },
+    {
+      "concept": "Urban Analytics",
+      "originalUrl": "https://en.wikipedia.org/wiki/Urban_Analytics",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Urban_informatics"
+    },
+    {
+      "concept": "Urban Growth",
+      "originalUrl": "https://en.wikipedia.org/wiki/Urban_Growth",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Urbanization"
+    },
+    {
+      "concept": "Viable Systems Theory",
+      "originalUrl": "https://en.wikipedia.org/wiki/Viable_Systems_Theory",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Viable_system_model"
+    },
+    {
+      "concept": "Water Systems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Water_Systems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Water_supply_network"
+    },
+    {
+      "concept": "Weak Emergence",
+      "originalUrl": "https://en.wikipedia.org/wiki/Weak_Emergence",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Emergence"
+    },
+    {
+      "concept": "Wealth Distributions",
+      "originalUrl": "https://en.wikipedia.org/wiki/Wealth_Distributions",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Distribution_of_wealth"
+    },
+    {
+      "concept": "Wicked Problems",
+      "originalUrl": "https://en.wikipedia.org/wiki/Wicked_Problems",
+      "originalStatus": "missing",
+      "originalResolvedTitle": null,
+      "correctedUrl": "https://en.wikipedia.org/wiki/Wicked_problem"
+    },
+    {
+      "concept": "Wisdom of Crowds",
+      "originalUrl": "https://en.wikipedia.org/wiki/Wisdom_of_Crowds",
+      "originalStatus": "redirect",
+      "originalResolvedTitle": "The Wisdom of Crowds",
+      "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
+    }
+  ],
+  "peopleWithLinks": 690,
+  "coverage": [
+    {
+      "domain": "Foundations of Complex Systems",
+      "order": 1,
+      "concepts": 44,
+      "withContent": 43
+    },
+    {
+      "domain": "Dynamical Systems and Complexity",
+      "order": 2,
+      "concepts": 52,
+      "withContent": 51
+    },
+    {
+      "domain": "Network Science",
+      "order": 3,
+      "concepts": 49,
+      "withContent": 44
+    },
+    {
+      "domain": "Information and Complexity",
+      "order": 4,
+      "concepts": 34,
+      "withContent": 29
+    },
+    {
+      "domain": "Computational Complexity Science",
+      "order": 5,
+      "concepts": 44,
+      "withContent": 40
+    },
+    {
+      "domain": "Biological Complexity",
+      "order": 6,
+      "concepts": 47,
+      "withContent": 46
+    },
+    {
+      "domain": "Social Complexity",
+      "order": 7,
+      "concepts": 38,
+      "withContent": 35
+    },
+    {
+      "domain": "Economic Complexity",
+      "order": 8,
+      "concepts": 30,
+      "withContent": 24
+    },
+    {
+      "domain": "Political Complexity",
+      "order": 9,
+      "concepts": 22,
+      "withContent": 11
+    },
+    {
+      "domain": "Collective Intelligence",
+      "order": 10,
+      "concepts": 27,
+      "withContent": 20
+    },
+    {
+      "domain": "Urban Complexity",
+      "order": 11,
+      "concepts": 20,
+      "withContent": 18
+    },
+    {
+      "domain": "Infrastructure Complexity",
+      "order": 12,
+      "concepts": 15,
+      "withContent": 12
+    },
+    {
+      "domain": "Environmental Complexity",
+      "order": 13,
+      "concepts": 23,
+      "withContent": 22
+    },
+    {
+      "domain": "Resilience Science",
+      "order": 14,
+      "concepts": 15,
+      "withContent": 12
+    },
+    {
+      "domain": "Cognitive Complexity",
+      "order": 15,
+      "concepts": 23,
+      "withContent": 20
+    },
+    {
+      "domain": "Complexity and Machine Learning",
+      "order": 16,
+      "concepts": 31,
+      "withContent": 25
+    },
+    {
+      "domain": "Mathematical Complexity Science",
+      "order": 17,
+      "concepts": 30,
+      "withContent": 29
+    },
+    {
+      "domain": "Complexity Applications",
+      "order": 18,
+      "concepts": 24,
+      "withContent": 13
+    },
+    {
+      "domain": "Grand Unified Complexity Science",
+      "order": 19,
+      "concepts": 12,
+      "withContent": 10
+    },
+    {
+      "domain": "Control, Regulation and Cybernetics",
+      "order": 20,
+      "concepts": 25,
+      "withContent": 24
+    },
+    {
+      "domain": "Physics of Complexity",
+      "order": 21,
+      "concepts": 31,
+      "withContent": 30
+    },
+    {
+      "domain": "Prediction, Transitions and Data-Driven Dynamics",
+      "order": 22,
+      "concepts": 26,
+      "withContent": 21
+    },
+    {
+      "domain": "Origins of Life and Major Transitions",
+      "order": 23,
+      "concepts": 31,
+      "withContent": 27
+    },
+    {
+      "domain": "Societies, History and Institutions",
+      "order": 24,
+      "concepts": 43,
+      "withContent": 28
+    },
+    {
+      "domain": "Safety and Socio-Technical Systems",
+      "order": 25,
+      "concepts": 25,
+      "withContent": 16
+    },
+    {
+      "domain": "Advanced Networks and Information",
+      "order": 26,
+      "concepts": 27,
+      "withContent": 19
+    },
+    {
+      "domain": "Game Theory and Strategic Interaction",
+      "order": 27,
+      "concepts": 19,
+      "withContent": 17
+    },
+    {
+      "domain": "Complexity in Medicine and Physiology",
+      "order": 28,
+      "concepts": 15,
+      "withContent": 11
+    },
+    {
+      "domain": "Philosophy of Complexity",
+      "order": 29,
+      "concepts": 16,
+      "withContent": 14
+    },
+    {
+      "domain": "Modelling, Inference and Methods",
+      "order": 30,
+      "concepts": 18,
+      "withContent": 15
+    },
+    {
+      "domain": "Institutions and Landmark Works",
+      "order": 31,
+      "concepts": 48,
+      "withContent": 27
+    }
+  ]
+}
