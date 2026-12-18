@@ -1,0 +1,853 @@
+{
+  "note": "Citation metadata only (Crossref, arXiv, Stanford Encyclopedia of Philosophy). Abstracts and entry text are not stored.",
+  "sources": {
+    "work:arxiv:1909.07528": {
+      "kind": "work",
+      "id": "arxiv:1909.07528",
+      "status": "ok",
+      "title": "Emergent Tool Use From Multi-Agent Autocurricula",
+      "authors": [
+        "Bowen Baker",
+        "Ingmar Kanitscheider",
+        "Todor Markov",
+        "Yi Wu",
+        "Glenn Powell",
+        "Bob McGrew",
+        "Igor Mordatch"
+      ],
+      "year": 2019,
+      "venue": "arXiv preprint",
+      "publisher": null,
+      "workType": "preprint",
+      "url": "https://arxiv.org/abs/1909.07528",
+      "fetched": "2026-12-17"
+    },
+    "work:arxiv:2206.07682": {
+      "kind": "work",
+      "id": "arxiv:2206.07682",
+      "status": "ok",
+      "title": "Emergent Abilities of Large Language Models",
+      "authors": [
+        "Jason Wei",
+        "Yi Tay",
+        "Rishi Bommasani",
+        "Colin Raffel",
+        "Barret Zoph",
+        "Sebastian Borgeaud",
+        "Dani Yogatama",
+        "Maarten Bosma",
+        "Denny Zhou",
+        "Donald Metzler",
+        "Ed H. Chi",
+        "Tatsunori Hashimoto",
+        "Oriol Vinyals",
+        "Percy Liang",
+        "Jeff Dean",
+        "William Fedus"
+      ],
+      "year": 2022,
+      "venue": "arXiv preprint",
+      "publisher": null,
+      "workType": "preprint",
+      "url": "https://arxiv.org/abs/2206.07682",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1001/jama.1992.03480130122036": {
+      "kind": "work",
+      "id": "doi:10.1001/jama.1992.03480130122036",
+      "status": "ok",
+      "title": "Loss of 'Complexity' and Aging: Potential Applications of Fractals and Chaos Theory to Senescence",
+      "authors": [
+        "Lewis A. Lipsitz"
+      ],
+      "year": 1992,
+      "venue": "JAMA",
+      "publisher": "American Medical Association (AMA)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1001/jama.1992.03480130122036",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1002/wps.20375": {
+      "kind": "work",
+      "id": "doi:10.1002/wps.20375",
+      "status": "ok",
+      "title": "A network theory of mental disorders",
+      "authors": [
+        "Denny Borsboom"
+      ],
+      "year": 2017,
+      "venue": "World Psychiatry",
+      "publisher": "Wiley",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1002/wps.20375",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1007/s12064-020-00313-7": {
+      "kind": "work",
+      "id": "doi:10.1007/s12064-020-00313-7",
+      "status": "ok",
+      "title": "The information theory of individuality",
+      "authors": [
+        "David Krakauer",
+        "Nils Bertschinger",
+        "Eckehard Olbrich",
+        "Jessica C. Flack",
+        "Nihat Ay"
+      ],
+      "year": 2020,
+      "venue": "Theory in Biosciences",
+      "publisher": "Springer Science and Business Media LLC",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1007/s12064-020-00313-7",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1016/j.physrep.2020.05.004": {
+      "kind": "work",
+      "id": "doi:10.1016/j.physrep.2020.05.004",
+      "status": "ok",
+      "title": "Networks beyond pairwise interactions: Structure and dynamics",
+      "authors": [
+        "Federico Battiston",
+        "Giulia Cencetti",
+        "Iacopo Iacopini",
+        "Vito Latora",
+        "Maxime Lucas",
+        "Alice Patania",
+        "Jean-Gabriel Young",
+        "Giovanni Petri"
+      ],
+      "year": 2020,
+      "venue": "Physics Reports",
+      "publisher": "Elsevier BV",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1016/j.physrep.2020.05.004",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1016/s0378-4371(97)00419-6": {
+      "kind": "work",
+      "id": "doi:10.1016/s0378-4371(97)00419-6",
+      "status": "ok",
+      "title": "Emergence of cooperation and organization in an evolutionary game",
+      "authors": [
+        "D. Challet",
+        "Y.-C. Zhang"
+      ],
+      "year": 1997,
+      "venue": "Physica A: Statistical Mechanics and its Applications",
+      "publisher": "Elsevier BV",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1016/s0378-4371(97)00419-6",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1017/cbo9780511807763": {
+      "kind": "work",
+      "id": "doi:10.1017/cbo9780511807763",
+      "status": "ok",
+      "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+      "authors": [
+        "Elinor Ostrom"
+      ],
+      "year": 1990,
+      "venue": null,
+      "publisher": "Cambridge University Press",
+      "workType": "monograph",
+      "url": "https://doi.org/10.1017/cbo9780511807763",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1023/a:1010388907793": {
+      "kind": "work",
+      "id": "doi:10.1023/a:1010388907793",
+      "status": "ok",
+      "title": "Computational Mechanics: Pattern and Prediction, Structure and Simplicity",
+      "authors": [
+        "Cosma Rohilla Shalizi",
+        "James P. Crutchfield"
+      ],
+      "year": 2001,
+      "venue": "Journal of Statistical Physics",
+      "publisher": "Springer Science and Business Media LLC",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1023/a:1010388907793",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1038/35019019": {
+      "kind": "work",
+      "id": "doi:10.1038/35019019",
+      "status": "ok",
+      "title": "Error and attack tolerance of complex networks",
+      "authors": [
+        "Réka Albert",
+        "Hawoong Jeong",
+        "Albert-László Barabási"
+      ],
+      "year": 2000,
+      "venue": "Nature",
+      "publisher": "Springer Science and Business Media LLC",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1038/35019019",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1038/nature06958": {
+      "kind": "work",
+      "id": "doi:10.1038/nature06958",
+      "status": "ok",
+      "title": "Understanding individual human mobility patterns",
+      "authors": [
+        "Marta C. González",
+        "César A. Hidalgo",
+        "Albert-László Barabási"
+      ],
+      "year": 2008,
+      "venue": "Nature",
+      "publisher": "Springer Science and Business Media LLC",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1038/nature06958",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1073/pnas.0706851105": {
+      "kind": "work",
+      "id": "doi:10.1073/pnas.0706851105",
+      "status": "ok",
+      "title": "Maps of random walks on complex networks reveal community structure",
+      "authors": [
+        "Martin Rosvall",
+        "Carl T. Bergstrom"
+      ],
+      "year": 2008,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1073/pnas.0706851105",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1073/pnas.092080199": {
+      "kind": "work",
+      "id": "doi:10.1073/pnas.092080199",
+      "status": "ok",
+      "title": "Modeling civil violence: An agent-based computational approach",
+      "authors": [
+        "Joshua M. Epstein"
+      ],
+      "year": 2002,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1073/pnas.092080199",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1073/pnas.1206569109": {
+      "kind": "work",
+      "id": "doi:10.1073/pnas.1206569109",
+      "status": "ok",
+      "title": "Iterated Prisoner’s Dilemma contains strategies that dominate any evolutionary opponent",
+      "authors": [
+        "William H. Press",
+        "Freeman J. Dyson"
+      ],
+      "year": 2012,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1073/pnas.1206569109",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1073/pnas.1314922110": {
+      "kind": "work",
+      "id": "doi:10.1073/pnas.1314922110",
+      "status": "ok",
+      "title": "Quantifying causal emergence shows that macro can beat micro",
+      "authors": [
+        "Erik P. Hoel",
+        "Larissa Albantakis",
+        "Giulio Tononi"
+      ],
+      "year": 2013,
+      "venue": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1073/pnas.1314922110",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1080/01621459.1974.10480137": {
+      "kind": "work",
+      "id": "doi:10.1080/01621459.1974.10480137",
+      "status": "ok",
+      "title": "Reaching a Consensus",
+      "authors": [
+        "Morris H. Degroot"
+      ],
+      "year": 1974,
+      "venue": "Journal of the American Statistical Association",
+      "publisher": "Informa UK Limited",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1080/01621459.1974.10480137",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1086/226707": {
+      "kind": "work",
+      "id": "doi:10.1086/226707",
+      "status": "ok",
+      "title": "Threshold Models of Collective Behavior",
+      "authors": [
+        "Mark Granovetter"
+      ],
+      "year": 1978,
+      "venue": "American Journal of Sociology",
+      "publisher": "University of Chicago Press",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1086/226707",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1086/286788": {
+      "kind": "work",
+      "id": "doi:10.1086/286788",
+      "status": "ok",
+      "title": "Behavior, Purpose and Teleology",
+      "authors": [
+        "Arturo Rosenblueth",
+        "Norbert Wiener",
+        "Julian Bigelow"
+      ],
+      "year": 1943,
+      "venue": "Philosophy of Science",
+      "publisher": "Cambridge University Press (CUP)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1086/286788",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1093/oso/9780195079517.001.0001": {
+      "kind": "work",
+      "id": "doi:10.1093/oso/9780195079517.001.0001",
+      "status": "ok",
+      "title": "The Origins of Order: Self-Organization and Selection in Evolution",
+      "authors": [
+        "Stuart A Kauffman"
+      ],
+      "year": 1993,
+      "venue": null,
+      "publisher": "Oxford University Press",
+      "workType": "edited-book",
+      "url": "https://doi.org/10.1093/oso/9780195079517.001.0001",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1093/oso/9780195124415.001.0001": {
+      "kind": "work",
+      "id": "doi:10.1093/oso/9780195124415.001.0001",
+      "status": "ok",
+      "title": "Complexity A Guided Tour",
+      "authors": [
+        "Melanie Mitchell"
+      ],
+      "year": 2009,
+      "venue": null,
+      "publisher": "Oxford University Press",
+      "workType": "edited-book",
+      "url": "https://doi.org/10.1093/oso/9780195124415.001.0001",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1098/rstb.2019.0750": {
+      "kind": "work",
+      "id": "doi:10.1098/rstb.2019.0750",
+      "status": "ok",
+      "title": "Reframing cognition: getting down to biological basics",
+      "authors": [
+        "Pamela Lyon",
+        "Fred Keijzer",
+        "Detlev Arendt",
+        "Michael Levin"
+      ],
+      "year": 2021,
+      "venue": "Philosophical Transactions of the Royal Society B: Biological Sciences",
+      "publisher": "The Royal Society",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1098/rstb.2019.0750",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1103/physreve.51.4282": {
+      "kind": "work",
+      "id": "doi:10.1103/physreve.51.4282",
+      "status": "ok",
+      "title": "Social force model for pedestrian dynamics",
+      "authors": [
+        "Dirk Helbing",
+        "Péter Molnár"
+      ],
+      "year": 1995,
+      "venue": "Physical Review E",
+      "publisher": "American Physical Society (APS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1103/physreve.51.4282",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1103/physreve.77.026110": {
+      "kind": "work",
+      "id": "doi:10.1103/physreve.77.026110",
+      "status": "ok",
+      "title": "Local information transfer as a spatiotemporal filter for complex systems",
+      "authors": [
+        "Joseph T. Lizier",
+        "Mikhail Prokopenko",
+        "Albert Y. Zomaya"
+      ],
+      "year": 2008,
+      "venue": "Physical Review E",
+      "publisher": "American Physical Society (APS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1103/physreve.77.026110",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1103/physrevlett.63.105": {
+      "kind": "work",
+      "id": "doi:10.1103/physrevlett.63.105",
+      "status": "ok",
+      "title": "Inferring statistical complexity",
+      "authors": [
+        "James P. Crutchfield",
+        "Karl Young"
+      ],
+      "year": 1989,
+      "venue": "Physical Review Letters",
+      "publisher": "American Physical Society (APS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1103/physrevlett.63.105",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1103/physrevlett.86.3200": {
+      "kind": "work",
+      "id": "doi:10.1103/physrevlett.86.3200",
+      "status": "ok",
+      "title": "Epidemic Spreading in Scale-Free Networks",
+      "authors": [
+        "Romualdo Pastor-Satorras",
+        "Alessandro Vespignani"
+      ],
+      "year": 2001,
+      "venue": "Physical Review Letters",
+      "publisher": "American Physical Society (APS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1103/physrevlett.86.3200",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1103/physrevlett.88.174102": {
+      "kind": "work",
+      "id": "doi:10.1103/physrevlett.88.174102",
+      "status": "ok",
+      "title": "Permutation Entropy: A Natural Complexity Measure for Time Series",
+      "authors": [
+        "Christoph Bandt",
+        "Bernd Pompe"
+      ],
+      "year": 2002,
+      "venue": "Physical Review Letters",
+      "publisher": "American Physical Society (APS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1103/physrevlett.88.174102",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1103/physrevlett.89.068102": {
+      "kind": "work",
+      "id": "doi:10.1103/physrevlett.89.068102",
+      "status": "ok",
+      "title": "Multiscale Entropy Analysis of Complex Physiologic Time Series",
+      "authors": [
+        "Madalena Costa",
+        "Ary L. Goldberger",
+        "C.-K. Peng"
+      ],
+      "year": 2002,
+      "venue": "Physical Review Letters",
+      "publisher": "American Physical Society (APS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1103/physrevlett.89.068102",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1103/physrevlett.93.174102": {
+      "kind": "work",
+      "id": "doi:10.1103/physrevlett.93.174102",
+      "status": "ok",
+      "title": "Chimera States for Coupled Oscillators",
+      "authors": [
+        "Daniel M. Abrams",
+        "Steven H. Strogatz"
+      ],
+      "year": 2004,
+      "venue": "Physical Review Letters",
+      "publisher": "American Physical Society (APS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1103/physrevlett.93.174102",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1111/j.1461-0248.2005.00877.x": {
+      "kind": "work",
+      "id": "doi:10.1111/j.1461-0248.2005.00877.x",
+      "status": "ok",
+      "title": "Rising variance: a leading indicator of ecological transition",
+      "authors": [
+        "S. R. Carpenter",
+        "W. A. Brock"
+      ],
+      "year": 2006,
+      "venue": "Ecology Letters",
+      "publisher": "Wiley",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1111/j.1461-0248.2005.00877.x",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1126/science.1091015": {
+      "kind": "work",
+      "id": "doi:10.1126/science.1091015",
+      "status": "ok",
+      "title": "The Struggle to Govern the Commons",
+      "authors": [
+        "Thomas Dietz",
+        "Elinor Ostrom",
+        "Paul C. Stern"
+      ],
+      "year": 2003,
+      "venue": "Science",
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1126/science.1091015",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1126/science.1144581": {
+      "kind": "work",
+      "id": "doi:10.1126/science.1144581",
+      "status": "ok",
+      "title": "The Product Space Conditions the Development of Nations",
+      "authors": [
+        "C. A. Hidalgo",
+        "B. Klinger",
+        "A.-L. Barabási",
+        "R. Hausmann"
+      ],
+      "year": 2007,
+      "venue": "Science",
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1126/science.1144581",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1126/science.1193147": {
+      "kind": "work",
+      "id": "doi:10.1126/science.1193147",
+      "status": "ok",
+      "title": "Evidence for a Collective Intelligence Factor in the Performance of Human Groups",
+      "authors": [
+        "Anita Williams Woolley",
+        "Christopher F. Chabris",
+        "Alex Pentland",
+        "Nada Hashmi",
+        "Thomas W. Malone"
+      ],
+      "year": 2010,
+      "venue": "Science",
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1126/science.1193147",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1126/science.267326": {
+      "kind": "work",
+      "id": "doi:10.1126/science.267326",
+      "status": "ok",
+      "title": "Oscillation and Chaos in Physiological Control Systems",
+      "authors": [
+        "Michael C. Mackey",
+        "Leon Glass"
+      ],
+      "year": 1977,
+      "venue": "Science",
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1126/science.267326",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1137/070710111": {
+      "kind": "work",
+      "id": "doi:10.1137/070710111",
+      "status": "ok",
+      "title": "Power-Law Distributions in Empirical Data",
+      "authors": [
+        "Aaron Clauset",
+        "Cosma Rohilla Shalizi",
+        "M. E. J. Newman"
+      ],
+      "year": 2009,
+      "venue": "SIAM Review",
+      "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1137/070710111",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1145/174666.174668": {
+      "kind": "work",
+      "id": "doi:10.1145/174666.174668",
+      "status": "ok",
+      "title": "The interdisciplinary study of coordination",
+      "authors": [
+        "Thomas W. Malone",
+        "Kevin Crowston"
+      ],
+      "year": 1994,
+      "venue": "ACM Computing Surveys",
+      "publisher": "Association for Computing Machinery (ACM)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1145/174666.174668",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1145/2623330.2623732": {
+      "kind": "work",
+      "id": "doi:10.1145/2623330.2623732",
+      "status": "ok",
+      "title": "DeepWalk: online learning of social representations",
+      "authors": [
+        "Bryan Perozzi",
+        "Rami Al-Rfou",
+        "Steven Skiena"
+      ],
+      "year": 2014,
+      "venue": "Proceedings of the 20th ACM SIGKDD international conference on Knowledge discovery and data mining",
+      "publisher": "ACM",
+      "workType": "proceedings-article",
+      "url": "https://doi.org/10.1145/2623330.2623732",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1145/316194.316229": {
+      "kind": "work",
+      "id": "doi:10.1145/316194.316229",
+      "status": "ok",
+      "title": "On power-law relationships of the Internet topology",
+      "authors": [
+        "Michalis Faloutsos",
+        "Petros Faloutsos",
+        "Christos Faloutsos"
+      ],
+      "year": 1999,
+      "venue": "ACM SIGCOMM Computer Communication Review",
+      "publisher": "Association for Computing Machinery (ACM)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1145/316194.316229",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1162/089976601753195969": {
+      "kind": "work",
+      "id": "doi:10.1162/089976601753195969",
+      "status": "ok",
+      "title": "Predictability, Complexity, and Learning",
+      "authors": [
+        "William Bialek",
+        "Ilya Nemenman",
+        "Naftali Tishby"
+      ],
+      "year": 2001,
+      "venue": "Neural Computation",
+      "publisher": "MIT Press",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1162/089976601753195969",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1175/1520-0469(1963)020<0130:dnf>2.0.co;2": {
+      "kind": "work",
+      "id": "doi:10.1175/1520-0469(1963)020<0130:dnf>2.0.co;2",
+      "status": "ok",
+      "title": "Deterministic Nonperiodic Flow",
+      "authors": [
+        "Edward N. Lorenz"
+      ],
+      "year": 1963,
+      "venue": "Journal of the Atmospheric Sciences",
+      "publisher": "American Meteorological Society",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1175/1520-0469(1963)020<0130:dnf>2.0.co;2",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1177/0022002797041002001": {
+      "kind": "work",
+      "id": "doi:10.1177/0022002797041002001",
+      "status": "ok",
+      "title": "The Dissemination of Culture: A Model with Local Convergence and Global Polarization",
+      "authors": [
+        "Robert Axelrod"
+      ],
+      "year": 1997,
+      "venue": "Journal of Conflict Resolution",
+      "publisher": "SAGE Publications",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1177/0022002797041002001",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1201/9781315257396": {
+      "kind": "work",
+      "id": "doi:10.1201/9781315257396",
+      "status": "ok",
+      "title": "Drift into Failure: From Hunting Broken Components to Understanding Complex Systems",
+      "authors": [
+        "Sidney Dekker"
+      ],
+      "year": 2016,
+      "venue": null,
+      "publisher": "CRC Press",
+      "workType": "monograph",
+      "url": "https://doi.org/10.1201/9781315257396",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1201/9781315607511": {
+      "kind": "work",
+      "id": "doi:10.1201/9781315607511",
+      "status": "ok",
+      "title": "Safety–I and Safety–II: The Past and Future of Safety Management",
+      "authors": [
+        "Erik Hollnagel"
+      ],
+      "year": 2018,
+      "venue": null,
+      "publisher": "CRC Press",
+      "workType": "book",
+      "url": "https://doi.org/10.1201/9781315607511",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1287/opre.41.3.435": {
+      "kind": "work",
+      "id": "doi:10.1287/opre.41.3.435",
+      "status": "ok",
+      "title": "Exploratory Modeling for Policy Analysis",
+      "authors": [
+        "Steve Bankes"
+      ],
+      "year": 1993,
+      "venue": "Operations Research",
+      "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.1287/opre.41.3.435",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1515/9781400830688": {
+      "kind": "work",
+      "id": "doi:10.1515/9781400830688",
+      "status": "ok",
+      "title": "Secular Cycles",
+      "authors": [
+        "Peter Turchin",
+        "Sergey A. Nefedov"
+      ],
+      "year": 2009,
+      "venue": null,
+      "publisher": "Princeton University Press",
+      "workType": "edited-book",
+      "url": "https://doi.org/10.1515/9781400830688",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1515/9781400835959": {
+      "kind": "work",
+      "id": "doi:10.1515/9781400835959",
+      "status": "ok",
+      "title": "Honeybee Democracy",
+      "authors": [
+        "Thomas D. Seeley"
+      ],
+      "year": 2011,
+      "venue": null,
+      "publisher": "Princeton University Press",
+      "workType": "edited-book",
+      "url": "https://doi.org/10.1515/9781400835959",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.1515/9781400844760": {
+      "kind": "work",
+      "id": "doi:10.1515/9781400844760",
+      "status": "ok",
+      "title": "The Measure of Civilization: How Social Development Decides the Fate of Nations",
+      "authors": [
+        "Ian Morris"
+      ],
+      "year": 2014,
+      "venue": null,
+      "publisher": "Princeton University Press",
+      "workType": "monograph",
+      "url": "https://doi.org/10.1515/9781400844760",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.2307/1952530": {
+      "kind": "work",
+      "id": "doi:10.2307/1952530",
+      "status": "ok",
+      "title": "The Organization of Government in Metropolitan Areas: A Theoretical Inquiry",
+      "authors": [
+        "Vincent Ostrom",
+        "Charles M. Tiebout",
+        "Robert Warren"
+      ],
+      "year": 1961,
+      "venue": "American Political Science Review",
+      "publisher": "Cambridge University Press (CUP)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.2307/1952530",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.2307/2234208": {
+      "kind": "work",
+      "id": "doi:10.2307/2234208",
+      "status": "ok",
+      "title": "Competing Technologies, Increasing Returns, and Lock-In by Historical Events",
+      "authors": [
+        "W. Brian Arthur"
+      ],
+      "year": 1989,
+      "venue": "The Economic Journal",
+      "publisher": "Oxford University Press (OUP)",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.2307/2234208",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.2307/2391875": {
+      "kind": "work",
+      "id": "doi:10.2307/2391875",
+      "status": "ok",
+      "title": "Educational Organizations as Loosely Coupled Systems",
+      "authors": [
+        "Karl E. Weick"
+      ],
+      "year": 1976,
+      "venue": "Administrative Science Quarterly",
+      "publisher": "JSTOR",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.2307/2391875",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.5751/es-00650-090205": {
+      "kind": "work",
+      "id": "doi:10.5751/es-00650-090205",
+      "status": "ok",
+      "title": "Resilience, Adaptability and Transformability in Social-ecological Systems",
+      "authors": [
+        "Brian Walker",
+        "C. S. Holling",
+        "Stephen R. Carpenter",
+        "Ann P. Kinzig"
+      ],
+      "year": 2004,
+      "venue": "Ecology and Society",
+      "publisher": "Resilience Alliance, Inc.",
+      "workType": "journal-article",
+      "url": "https://doi.org/10.5751/es-00650-090205",
+      "fetched": "2026-12-17"
+    },
+    "work:doi:10.7551/mitpress/3374.001.0001": {
+      "kind": "work",
+      "id": "doi:10.7551/mitpress/3374.001.0001",
+      "status": "ok",
+      "title": "Growing Artificial Societies: Social Science from the Bottom Up",
+      "authors": [
+        "Joshua M. Epstein",
+        "Robert L. Axtell"
+      ],
+      "year": 1996,
+      "venue": null,
+      "publisher": "The MIT Press",
+      "workType": "monograph",
+      "url": "https://doi.org/10.7551/mitpress/3374.001.0001",
+      "fetched": "2026-12-17"
+    }
+  }
+}

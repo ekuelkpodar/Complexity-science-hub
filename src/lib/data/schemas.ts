@@ -185,7 +185,7 @@ export const graphSchema = z.looseObject({
   stats: z.looseObject({ nodes: z.number(), edges: z.number() }),
 });
 
-/** data/processed/content.json, written by scripts/build_content.py from data/supplement/concept_content.csv. */
+/** data/processed/content.json, written by scripts/build_content.py from data/supplement/concept_content.csv and concept_sources.csv. */
 export const DIAGRAM_KEYS = [
   "feedback-loop", "emergence", "hierarchy", "phase-transition", "network", "power-law", "bifurcation",
   "cellular-automaton", "black-box", "order-chaos", "attractor", "adaptive-agents", "fractal", "self-organization",
@@ -198,14 +198,34 @@ export const wikipediaArticleSchema = z.object({
   description: z.string().nullish(),
 });
 
+/** Citation of a non-Wikipedia source (data/supplement/concept_sources.csv): metadata only, never its text. */
+export const SOURCE_KINDS = ["work", "sep"] as const;
+export const citedSourceSchema = z.object({
+  kind: z.enum(SOURCE_KINDS),
+  id: z.string(),
+  title: z.string().min(1),
+  authors: z.array(z.string()),
+  year: z.number().int().nullish(),
+  venue: z.string().nullish(),
+  publisher: z.string().nullish(),
+  workType: z.string().nullish(),
+  revised: z.string().nullish(),
+  url: z.string().regex(/^https:\/\/(doi\.org|arxiv\.org\/abs|plato\.stanford\.edu\/entries)\//),
+  fetched: z.string(),
+});
+
 export const conceptContentSchema = z.object({
   conceptId: z.string(),
   summary: z.string().min(80),
-  wikipedia: wikipediaArticleSchema.extend({
-    extract: z.string(),
-    revisionId: z.number().int().nullish(),
-    fetched: z.string(),
-  }),
+  /** The Wikipedia article the summary paraphrases; null when it paraphrases `source` instead. */
+  wikipedia: wikipediaArticleSchema
+    .extend({
+      extract: z.string(),
+      revisionId: z.number().int().nullish(),
+      fetched: z.string(),
+    })
+    .nullable(),
+  source: citedSourceSchema.nullable(),
   linkCorrection: z
     .object({
       originalUrl: z.string().nullable(),
@@ -218,7 +238,7 @@ export const conceptContentSchema = z.object({
   people: z.array(z.string()),
   originatorNote: z.string().nullable(),
   provenance: provenanceSchema,
-});
+}).refine((c) => (c.wikipedia === null) !== (c.source === null), { message: "a summary is grounded in exactly one of wikipedia or source" });
 
 export const personLinkSchema = z.object({
   name: z.string(),

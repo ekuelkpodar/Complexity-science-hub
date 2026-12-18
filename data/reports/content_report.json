@@ -1,5 +1,5 @@
 {
-  "conceptsWithContent": 738,
+  "conceptsWithContent": 789,
   "totalConcepts": 889,
   "linkCorrections": [
     {
@@ -1543,31 +1543,32 @@
       "correctedUrl": "https://en.wikipedia.org/wiki/Wisdom_of_the_crowd"
     }
   ],
-  "peopleWithLinks": 690,
+  "conceptsFromOtherSources": 51,
+  "peopleWithLinks": 701,
   "coverage": [
     {
       "domain": "Foundations of Complex Systems",
       "order": 1,
       "concepts": 44,
-      "withContent": 43
+      "withContent": 44
     },
     {
       "domain": "Dynamical Systems and Complexity",
       "order": 2,
       "concepts": 52,
-      "withContent": 51
+      "withContent": 52
     },
     {
       "domain": "Network Science",
       "order": 3,
       "concepts": 49,
-      "withContent": 44
+      "withContent": 46
     },
     {
       "domain": "Information and Complexity",
       "order": 4,
       "concepts": 34,
-      "withContent": 29
+      "withContent": 33
     },
     {
       "domain": "Computational Complexity Science",
@@ -1585,25 +1586,25 @@
       "domain": "Social Complexity",
       "order": 7,
       "concepts": 38,
-      "withContent": 35
+      "withContent": 37
     },
     {
       "domain": "Economic Complexity",
       "order": 8,
       "concepts": 30,
-      "withContent": 24
+      "withContent": 25
     },
     {
       "domain": "Political Complexity",
       "order": 9,
       "concepts": 22,
-      "withContent": 11
+      "withContent": 14
     },
     {
       "domain": "Collective Intelligence",
       "order": 10,
       "concepts": 27,
-      "withContent": 20
+      "withContent": 22
     },
     {
       "domain": "Urban Complexity",
@@ -1627,7 +1628,7 @@
       "domain": "Resilience Science",
       "order": 14,
       "concepts": 15,
-      "withContent": 12
+      "withContent": 13
     },
     {
       "domain": "Cognitive Complexity",
@@ -1639,7 +1640,7 @@
       "domain": "Complexity and Machine Learning",
       "order": 16,
       "concepts": 31,
-      "withContent": 25
+      "withContent": 27
     },
     {
       "domain": "Mathematical Complexity Science",
@@ -1675,43 +1676,43 @@
       "domain": "Prediction, Transitions and Data-Driven Dynamics",
       "order": 22,
       "concepts": 26,
-      "withContent": 21
+      "withContent": 22
     },
     {
       "domain": "Origins of Life and Major Transitions",
       "order": 23,
       "concepts": 31,
-      "withContent": 27
+      "withContent": 29
     },
     {
       "domain": "Societies, History and Institutions",
       "order": 24,
       "concepts": 43,
-      "withContent": 28
+      "withContent": 37
     },
     {
       "domain": "Safety and Socio-Technical Systems",
       "order": 25,
       "concepts": 25,
-      "withContent": 16
+      "withContent": 19
     },
     {
       "domain": "Advanced Networks and Information",
       "order": 26,
       "concepts": 27,
-      "withContent": 19
+      "withContent": 24
     },
     {
       "domain": "Game Theory and Strategic Interaction",
       "order": 27,
       "concepts": 19,
-      "withContent": 17
+      "withContent": 18
     },
     {
       "domain": "Complexity in Medicine and Physiology",
       "order": 28,
       "concepts": 15,
-      "withContent": 11
+      "withContent": 15
     },
     {
       "domain": "Philosophy of Complexity",
@@ -1723,13 +1724,13 @@
       "domain": "Modelling, Inference and Methods",
       "order": 30,
       "concepts": 18,
-      "withContent": 15
+      "withContent": 17
     },
     {
       "domain": "Institutions and Landmark Works",
       "order": 31,
       "concepts": 48,
-      "withContent": 27
+      "withContent": 32
     }
   ]
 }

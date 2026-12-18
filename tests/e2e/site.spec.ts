@@ -140,8 +140,29 @@ test.describe("concept atlas", () => {
     await expect(page.getByRole("link", { name: /wiki\/Complexity_theory/ })).toBeVisible();
   });
 
+  test("a concept grounded in its originating work cites it without quoting it", async ({ page }) => {
+    await page.goto("/concepts/threshold-models/");
+    const definition = page.locator("#definition");
+    await expect(definition.getByTestId("editorial-summary")).toContainText("originating work cited below");
+    await expect(definition.getByTestId("wikipedia-excerpt")).toHaveCount(0);
+    const citation = definition.getByTestId("source-citation");
+    await expect(citation).toContainText("Mark Granovetter (1978)");
+    await expect(citation).toContainText("American Journal of Sociology");
+    await expect(citation).toContainText("not reproduced here");
+    const link = citation.getByRole("link", { name: /Threshold Models of Collective Behavior/ });
+    await expect(link).toHaveAttribute("href", "https://doi.org/10.1086/226707");
+    await expect(link).toHaveAttribute("rel", "noopener noreferrer");
+    await expect(page.getByTestId("originator-people").getByRole("link", { name: /Wikipedia: Mark Granovetter/ })).toBeVisible();
+  });
+
+  test("a source-based concept with no recorded link still offers a Wikipedia search", async ({ page }) => {
+    await page.goto("/concepts/map-equation/");
+    await expect(page.getByTestId("source-citation")).toContainText("Martin Rosvall");
+    await expect(page.getByRole("link", { name: /search Wikipedia for “Map Equation”/ })).toHaveAttribute("rel", "noopener noreferrer");
+  });
+
   test("a concept without verified content still says so", async ({ page }) => {
-    await page.goto("/concepts/distributed-coordination/");
+    await page.goto("/concepts/weighted-graphs/");
     await expect(page.locator("#definition")).toContainText("Awaiting verified content");
     await expect(page.getByTestId("concept-map")).toBeVisible();
   });
